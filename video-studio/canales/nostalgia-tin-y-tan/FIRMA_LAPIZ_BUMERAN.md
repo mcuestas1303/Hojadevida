@@ -318,6 +318,36 @@ Shorts originales llevan la firma completa, sin cambios.**
 | Medidas | Las fija el Creador con Producción en la primera pieza (piloto `TIN-EN-L-001`) y se anotan aquí; hasta entonces el relevo dura lo que dure sin tapar una tarjeta ni una cifra dicha |
 | Revisión | A los cinco recortes medidos: recordación (comentarios, regreso al canal) y suscriptores por recorte. Si no se reconoce, se le presenta al dueño la firma completa con su costo en el primer segundo |
 
+**Medidas de partida del relevo en vuelo** (Creador, 2026-12-05; propuesta para la primera pieza, `TIN-EN-L-001`.
+Producción las ajusta con el primer render a la vista y aquí se anota lo que quede). A 30 fotogramas por segundo:
+
+| Lado del corte | Fase | Fotogramas | Qué pasa |
+|---|---|---|---|
+| Antes del corte (cierre del bloque) | Tin lo pasa | 8 | Tin estira el brazo de delante hacia Tan (3 f), suelta, y el lápiz hace un salto corto de mano a mano con media vuelta (4 f); Tan lo recibe y asienta (1 f) |
+| | Tan toma impulso | 4 | Brazo atrás y abajo; el torso se levanta ≈ 6° |
+| | Tan lo lanza | 4 | Brazo adelante y arriba; suelta en el último |
+| | Vuelo de ida | 8, hasta el corte | El lápiz sube por fuera y crece de 1,0 a 1,7 |
+| Después del corte (apertura del bloque) | Vuelo de vuelta | 10 | Vuelve por abajo y baja de 1,7 a 1,0 |
+| | Tan lo atrapa | 2 | Golpe corto y asiento, sin el retroceso largo de la firma completa |
+| | Tan se lo pasa a Tin | 8 | El mismo salto corto, al revés. Solo si en ese bloque lo lleva Tin |
+
+- **El corte cae en S**, el punto de empalme de la sección 2.3: el lápiz en el aire, a mitad del vuelo. Por eso el
+  recorte abre con el lápiz volviendo y cierra con el lápiz saliendo.
+- **Trayectoria:** las dos Bézier de 2.3, medidas desde la mano de Tan (H) en radios de cabeza, porque en vuelo no hay
+  pies ni suelo. Ida: H → (0,16; 0,75 arriba) → (2,41; 1,60 arriba) → S = (2,58; 0,81 arriba). Vuelta: S → (2,72; 0,18
+  arriba) → (0,70; 0,75 abajo) → H. Velocidades, giro y escala, los de 2.3 sin cambios.
+- **El salto de mano a mano** mide como mucho 1,5 radios: en esos fotogramas Tin y Tan vuelan a menos de 3 radios uno
+  del otro, Tan delante. El lápiz pasa por delante de ellos, nunca por detrás.
+- **Poses** (`herramientas/palitos_variantes.py`, `ACCION`): `pasa_lapiz` (Tin), `atrapa_vuelo`, `lanza_vuelo_atras` y
+  `lanza_vuelo` (Tan). Hoja: `pruebas/2026-12-05_piloto_universo_creador/hoja_relevo_del_lapiz_en_vuelo.jpg`. **La hoja
+  queda floja:** en collage los brazos son cortos y la cabeza los tapa, así que las cuatro poses casi no se distinguen.
+  Vale la descripción de esta tabla; la pose que se ve es la que arme Producción en el motor, con el brazo por fuera de
+  la cabeza.
+- **Dónde no puede caer:** sobre una tarjeta o una cifra dicha, en el fotograma de un golpe, ni con el rival entre los
+  dos. El lápiz no atraviesa al rival ni lo toca.
+- **Total:** 24 fotogramas antes del corte y 20 después (0,8 s y 0,67 s). Si un bloque no los tiene libres, se acorta el
+  vuelo visible, no el relevo de mano a mano, que es lo que hace que el cambio se vea.
+
 ## 5. Variaciones permitidas y límites
 
 ### 5.1 Lo que puede cambiar por video sin dejar de ser la firma

@@ -239,6 +239,15 @@ ACCION = {
                        piernas=(((-0.10, 0.50), (-0.20, 1.00)), ((0.42, 0.32), (0.15, 0.78))), alto=1.35),
     "planea": dict(lean=0.75, brazos=(((-0.70, -0.05), (-1.45, 0.02)), ((-0.65, 0.12), (-1.35, 0.30))),
                    piernas=(((-0.50, 0.22), (-1.00, 0.36)), ((-0.48, 0.30), (-0.98, 0.50))), alto=1.8),
+    # relevo del lápiz en vuelo (2026-12-05, firma «dentro de la acción», FIRMA_LAPIZ_BUMERAN.md 4.4)
+    "pasa_lapiz": dict(lean=0.92, brazos=(((0.95, -0.55), (1.80, -1.05)), ((-0.50, 0.20), (-1.10, 0.35))),
+                       piernas=(((-0.50, 0.10), (-1.00, 0.14)), ((-0.45, 0.24), (-0.95, 0.38))), alto=1.9),
+    "atrapa_vuelo": dict(lean=0.70, brazos=(((0.70, -0.75), (1.05, -1.65)), ((0.60, 0.10), (1.20, 0.20))),
+                         piernas=(((-0.50, 0.10), (-1.00, 0.14)), ((-0.45, 0.24), (-0.95, 0.38))), alto=1.85),
+    "lanza_vuelo_atras": dict(lean=0.60, brazos=(((-0.55, 0.45), (-1.15, 0.75)), ((0.80, -0.10), (1.50, -0.30))),
+                              piernas=(((-0.50, 0.10), (-1.00, 0.14)), ((-0.45, 0.24), (-0.95, 0.38))), alto=1.85),
+    "lanza_vuelo": dict(lean=0.85, brazos=(((0.85, -0.60), (1.55, -1.30)), ((-0.40, 0.30), (-0.90, 0.60))),
+                        piernas=(((-0.50, 0.10), (-1.00, 0.14)), ((-0.45, 0.24), (-0.95, 0.38))), alto=1.85),
 }
 
 
@@ -1440,6 +1449,23 @@ def main():
         num = {a.split("=")[0]: float(a.split("=")[1]) for a in sys.argv if a.startswith(("--sol=", "--largo="))}
         exporta_recortes(carpeta, [a for a in sys.argv[2:] if not a.startswith("--")] or ["papel", "collage"],
                          num.get("--sol", 35.0), num.get("--largo", 0.7))
+        return
+    if "--relevo" in sys.argv:
+        negro, pf = "#0B0C14", dict(vista="perfil")
+        im = Image.new("RGB", (W, 640), negro)
+        d = ImageDraw.Draw(im)
+        d.text((40, 22), "Relevo del lápiz en vuelo · firma dentro de la acción", font=palitos.fuente(46), fill="#F3E9D2")
+        d.text((42, 82), "Intención de las cuatro poses; el lápiz en el aire y las medidas, en FIRMA_LAPIZ_BUMERAN.md 4.4. Hoja del 2026-12-05.",
+               font=palitos.fuente(20), fill="#F3E9D2")
+        x = 40
+        for rot, pid, pose, exp in (("1 · Tin lo pasa (sale de su mano)", "tin", "pasa_lapiz", "feliz"), ("2 · Tan lo atrapa", "tan", "atrapa_vuelo", "curiosidad"),
+                                    ("3 · Tan toma impulso", "tan", "lanza_vuelo_atras", "curiosidad"), ("4 · Tan lo lanza", "tan", "lanza_vuelo", "feliz")):
+            im.paste(_img(celda_collage(pid, papel=negro, pose=pose, expresion=exp, **pf)).resize((350, 460), Image.LANCZOS), (x, 124))
+            d.rectangle([x, 124, x + 350, 584], outline="#3A3D52", width=3)
+            d.text((x + 4, 590), rot, font=palitos.fuente(20), fill="#F3E9D2")
+            x += 372
+        im.save(carpeta / "hoja_relevo_del_lapiz_en_vuelo.jpg", quality=90)
+        print(carpeta / "hoja_relevo_del_lapiz_en_vuelo.jpg")
         return
     if "--vuelo" in sys.argv:
         hoja_vuelo().save(carpeta / "hoja_vuelo_y_acciones_del_rival.jpg", quality=90)
