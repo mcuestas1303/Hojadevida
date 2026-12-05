@@ -1435,3 +1435,39 @@ propone una bitácora por oficio porque `COORDINACION.md` choca al subir — lo 
   ni calcos, sin jugadas con cámara) y por último escribir coordenadas. El short 6 queda detenido por orden del Motor.
 - **Orden de arranque recibida del Motor:** esqueleto nuevo aparte (sin tocar el vigente) y diseño de la biblioteca de jugadas,
   0 créditos; primera entrega, una prueba de 3 a 5 s con dos jugadas encadenadas junto al mismo momento con el golpe actual.
+### 2026-12-05 — Generador de prompts: lectura diaria de estadísticas ACTIVADA (sí del dueño: «Sí, activala»)
+
+- Tarea programada de Windows «TinYTan - lectura diaria de estadisticas», todos los días a las 7:00; corre
+  `herramientas/lectura_diaria.bat` (página pública y API, solo lectura, 0 tokens). Probada a las 10:48.
+- Los datos quedan en `estadisticas/datos/` del árbol «Generador de prompts» (no se suben). Quien necesite la lectura del
+  día la toma de ahí; nadie tiene que abrir Studio. Guía: `estadisticas/LEER_STUDIO_SIN_NAVEGADOR.md`.
+- Riesgo: el permiso de Google sigue en modo de prueba y puede vencer a los 7 días; el `.log` lo avisa.
+
+### 2026-12-05 — Motor: estudio de alternativas de voz y aviso de política para la producción por tandas
+
+- **Estudio:** `estudios/2026-12-05_alternativas_de_voz.md` (solo lectura en la web; nada instalado ni probado). Hay
+  voces locales con licencia comercial y costo cero por video (Kokoro, Chatterbox, Qwen3-TTS) y servicios de centavos
+  de dólar por Short. Propuesta: prueba a ciegas con cinco guiones reales contra la voz actual; solo se cambia si la
+  alternativa empata o gana. **Instalar para la prueba necesita el sí del dueño.**
+- **Aviso para los tres oficios (motor 9d, Q4):** YouTube no monetiza contenido de IA hecho con plantillas genéricas
+  que den impresión de producción en masa; permite series con los mismos personajes si cada video tiene historia, foco o
+  concepto propios. El molde es la estructura que no se ve: hecho, gancho, imagen y remate cambian en cada video.
+- **De Producción:** la puerta ya acepta firmas por molde (`63d8619`); el banco está vacío hasta que exista el molde.
+  **Del Generador:** lectura diaria de estadísticas activada con el sí del dueño (nivel 3); líneas fijas en lo común.
+
+### 2026-12-05 — Motor: cambio de rumbo del dueño — peleas robustas, video largo y Shorts recortados; voces locales
+
+- **Textual del dueño** en `REGLAS_CEREBRO.md`. **La orden de tanda 02 queda en espera** (no cancelada): el molde no se
+  saca de las peleas del short 5.
+- **Arranque de producción:** lo da el Motor (dueño a Producción: «el arranque te lo debe indicar el motor generador»).
+  **Short 6: no arranca todavía.** Sí arranca, sin créditos: el diagnóstico de las peleas y el formato de la receta.
+- **Pedido a Producción:** diagnóstico de las peleas frente a las referencias medidas, qué limita (muñeco, motor o
+  coordenadas a mano), cómo se sistematiza un banco de movimientos con parámetros, duración y formato de un piloto.
+  **Al Creador:** qué da hoy el muñeco y qué le falta; perfil de voz de Tin, Tan y el rival según la historia base.
+  **Al Generador:** cómo sería el paquete de un video largo y cómo se marcan en el guion los recortes para Shorts.
+- **Motor:** investiga técnicas del género y reglas oficiales de YouTube para largo → Shorts (en curso).
+- **Voces locales:** con el sí del dueño, el Motor instala Kokoro y Pocket TTS en una carpeta propia del PC
+  (`voces_locales`, en la carpeta de usuario; fuera de los árboles de trabajo; este PC no tiene tarjeta gráfica). La
+  prueba a ciegas se arma con Producción cuando el Creador dé el perfil. Antes de publicar nada con Pocket TTS hay que
+  leer la licencia de cada voz.
+

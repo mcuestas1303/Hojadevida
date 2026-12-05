@@ -1,6 +1,10 @@
 # Orden de tanda — Tin & Tan · tanda 02 · 2026-12-05
 
 > La emite el Motor de contenido (`MOTOR_DE_CONTENIDO.md`, sección 9b; plantilla `plantillas/orden_de_tanda.md`).
+> **EN ESPERA desde el 2026-12-05 (no cancelada).** El dueño pidió antes peleas más robustas, un video más largo si
+> hace falta y Shorts fuera de contexto sacados de él: «las peleas se siguen viendo sumamente básicas con respecto a los
+> videos que les he pasado de referencia». El molde no se saca de las peleas del short 5 (condición Q6). Primero se
+> define el formato largo y el banco de movimientos de pelea; esta orden se retoma o se reescribe con ese resultado.
 > **Estado: versión 0.4: las cuatro decisiones del dueño están tomadas (sección 8); falta el elenco del Creador.** Antes, versión 0.3 (2026-12-05: correcciones de Producción y del Generador, sección 9). Nadie gasta créditos ni produce por esta orden hasta que estén cerradas las
 > tres decisiones del dueño (sección 8) y el elenco (sección 4).
 > Pedido del dueño (2026-12-05): «Esta semana necesito que quede planificado y si es posible implementado lo de la

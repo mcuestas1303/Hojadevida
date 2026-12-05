@@ -39,7 +39,7 @@ la calidad que ya te dije que buscamos». Ningún paso sube de nivel sin cumplir
 
 | Paso | Nivel hoy | Costo hoy | Siguiente escalón | Estado |
 |---|---|---|---|---|
-| Estadísticas del canal para el brief (E1, G1) | 2: `leer_studio_api.py` y `leer_canal_publico.py`, los lanza el Generador; el resumen del brief se escribe a mano | Lectura: 0 tokens, ≈ 1 min. Resumen: sin medir | `bloque_estadisticas.py`: de la lectura sale la sección «Estadísticas en que se basa» ya escrita; después, lectura diaria programada (nivel 3; configuración permanente, necesita el sí del dueño) | Por hacer |
+| Estadísticas del canal para el brief (E1, G1) | **3 la lectura** (tarea diaria de Windows desde el 2026-12-05, `lectura_diaria.bat`); el resumen del brief se escribe a mano | Lectura: 0 tokens, ≈ 1 min. Resumen: sin medir | `bloque_estadisticas.py`: de la lectura sale la sección «Estadísticas en que se basa» ya escrita | Lectura diaria: hecha. Bloque: por hacer |
 | Demanda del tema en Trends (E2) | 0: página leída a mano en el navegador | Sin medir; lento (la página limita las consultas) | Lo absorbe el `barrido.py` del Motor: el Generador deja de repetirlo y recibe el tema ya medido en la orden de tanda | Depende del Motor |
 | Abrir el proyecto (G1) | 2: `nuevo_proyecto.py --redes` | ≈ 0 | `nueva_tanda.py`: abre la carpeta de la tanda con lo común y una hoja por video | Con las plantillas, mié 2026-12-09 |
 | Inventario de piezas y pedidos (G2, G3) | 1: tabla de bifurcaciones del método | Sin medir | Que salga de la orden de tanda (sección 4) y del catálogo de entornos y objetos, sin recorrerlo a mano | Depende del catálogo del Creador |
@@ -109,3 +109,12 @@ el 2027-02-01). En cada cierre de tanda se llena:
    vez y se reutilizan; (b) **voces de la tanda en un solo lote** con una cotización y un sí; (c) **otra fuente de voz**
    más barata o local. El Motor investiga (c) y lo entrega como estudio; probarla o instalarla necesita el sí del dueño,
    y ninguna sustituye a la actual sin una comparación a ciegas con el mismo texto.
+   **Lectura de Producción (2026-12-05, shorts 4 y 5):** ninguna línea se repite idéntica; solo dos son casi iguales (el
+   llamado de Tan a suscribirse y el cierre «As of today» de Tin): fijarlas ahorra ≈ 3 s de ≈ 20 s, del orden de 0,3 a
+   0,4 créditos de 2,9 (estimado, sin medir). **El ahorro mayor está en (b) y en no pagar voz que luego se corta**: en
+   los shorts 4 y 5 se generaron ≈ 6 s de líneas que después se quitaron. Regla que sale de ahí: el tope de palabras
+   por línea se cumple en la hoja de video, antes de generar. Una línea del banco tiene que casar en tono y nivel con
+   el lote nuevo: se comprueba de oído (condición Q5).
+   **Estudio de (c):** `estudios/2026-12-05_alternativas_de_voz.md`. Hay voces locales con licencia comercial y costo
+   cero por video (Kokoro, Chatterbox, Qwen3-TTS); falta la prueba a ciegas contra la voz actual, que necesita el sí del
+   dueño para instalar. Varias conocidas (XTTS-v2, F5-TTS) no admiten uso comercial.
