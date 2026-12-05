@@ -860,6 +860,18 @@
     "gesto": "Tan lo lanza corto al terminar la llamada; en f2040 está en el aire y Tan lo atrapa. El 010 cierra con el lanzamiento completo del largo"
    }
   ],
-  "limites": "el lápiz no golpea a nadie ni pasa por delante de una tarjeta; el relevo no tapa una cifra dicha; en la parada 7 el lápiz ya está en la mano de Tin antes del primer toque de Tan"
+  "limites": "el lápiz no golpea a nadie ni pasa por delante de una tarjeta; el relevo no tapa una cifra dicha; en la parada 7 el lápiz ya está en la mano de Tin antes del primer toque de Tan",
+  "medidas_de_partida": {
+   "antes_del_corte_f": 24,
+   "despues_del_corte_f": 20,
+   "poses": [
+    "pasa_lapiz",
+    "lanza_vuelo_atras",
+    "lanza_vuelo",
+    "atrapa_vuelo"
+   ],
+   "fuente": "Creador, FIRMA_LAPIZ_BUMERAN.md 4.4; Producción las ajusta con el primer render",
+   "no_cae_sobre": "tarjeta, cifra dicha, golpe, ni con el rival entre los dos"
+  }
  }
 }

@@ -9,8 +9,8 @@
 
 1. **Hechos.** El día de publicar se reabren las diez fuentes de la orden (sección 3). La cifra de WOH G64 está
    cambiando: si ESO publica otra, se cambia la tarjeta o se quita, no se deja sin fecha.
-2. **Créditos.** Las líneas de crédito de abajo se sustituyen por las exactas de `licencias.md` una vez que el Creador
-   las confirme. Si la parada 10 se produce en vez de integrarse, se borra el renglón de Webb.
+2. **Créditos.** Las líneas de abajo son las exactas de cada página, confirmadas por el Creador el 2026-12-05
+   (`licencias.md`, con URL y fecha). Si la parada 10 se produce en vez de integrarse, se borra el renglón de Webb.
 3. **Revisión humana** del título contra el video terminado.
 4. **En Studio:** «No, it's not made for kids»; sin restricción de edad; la respuesta de contenido alterado la fija el
    Manager según su método (la voz es sintética y las imágenes reales van transformadas).
@@ -46,9 +46,9 @@ Sizes on screen are not to scale between stops. The Milky Way image is an illust
 
 Image credits:
 Earth and heliosphere: NASA's Scientific Visualization Studio
-Milky Way: ESO (illustration), CC BY 4.0, modified
-Andromeda: ESA/Hubble, CC BY 4.0, modified
-Deep field: ESA/Webb, CC BY 4.0, modified
+Milky Way (illustration): NASA/JPL-Caltech/ESO/R. Hurt, CC BY 4.0, modified
+Andromeda: NASA, ESA, B. Williams (University of Washington), CC BY 4.0, modified
+Deep field: NASA, ESA, CSA, and STScI, CC BY 4.0, modified
 NASA, ESO and ESA do not endorse this video.
 
 Voices are synthetic. Subtitles in Spanish are part of the video.
