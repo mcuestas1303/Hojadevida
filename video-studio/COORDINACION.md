@@ -1056,3 +1056,16 @@ del dueño. No publicado.
 - **Audio y tiempos, también comunes (mismo día):** `herramientas/linea_de_tiempo.py` y `herramientas/sonido_canal.py`. Comprobados contra
   el short 4 sin tocar su carpeta: misma voz colocada, misma línea de tiempo y mismas pistas de efectos, música y mezcla, byte a byte.
   Un video nuevo no copia ningún programa: llena `codigo/video.py` (plantilla `plantillas/video_de_accion.py`).
+
+
+- **2026-12-04, 23:49: la lectura por la API oficial ya funciona.** El dueño autorizó el canal (proyecto de Google Cloud
+  «Tin y Tan estudio», app en modo de prueba: el permiso puede vencer a los 7 días). Cualquier sesión del PC puede leer
+  con `leer_studio_api.py`; la lectura de hoy está en `estadisticas/datos/2026-12-04_2349_api_en.md` (no se sube).
+  **Para el Manager de redes:** el publicador automático ya tiene permiso sobre el canal «en»; subir y publicar siguen
+  necesitando el sí del dueño.
+- **Qué dice la primera lectura completa del short 4 (en palabras; las cifras están en el archivo):** el feed lo repartió
+  un solo día y luego se apagó, igual que los anteriores; algo más de la mitad de sus vistas fueron interesadas, mejor
+  proporción que el short 2; trajo los primeros suscriptores del canal; recibió bastante más tráfico de búsqueda que
+  ningún otro, casi todo por «gta 7» (el gancho de «la pregunta siguiente» funcionó en búsqueda). **Pero retiene peor que
+  el short 2:** llega al final con cerca de un tercio de la audiencia frente a casi la mitad, y tiene un escalón de
+  caída hacia la mitad del video, donde va el pedido de suscripción. Y se repartió mucho menos en EE. UU. que el short 2.
