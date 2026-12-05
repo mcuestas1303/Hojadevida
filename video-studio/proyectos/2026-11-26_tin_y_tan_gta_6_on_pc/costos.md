@@ -36,3 +36,17 @@ quemando el presupuesto y corregir el prompt en vez de seguir tirando intentos.
 
 Costo de Claude (tokens) del equipo: **sin dato**, no se lleva en este registro (el resumen del consumo del estudio está en
 `video-studio/consumo.md`).
+
+## Cotización de voz (2026-12-04, `estimate_audio_cost`, `seed_audio`, sin generar)
+
+Texto: el de `02_prompt/prompt.md`, sección 7 («Texto para generar cada voz»), palabra por palabra.
+
+| Pieza | Voz | Créditos | Estado |
+|---|---|---|---|
+| Líneas de Tin (8) | Kevin (`f1373f24-3b96-433f-9a68-e595810ef608`) | 2,1 | Cotizado; **falta el sí del dueño** |
+| Líneas de Tan (4) | Zelda (`b7aaea29-0c88-5925-90c0-8f66754cda53`) | 0,7 | Cotizado; **falta el sí del dueño** |
+| **Total** | | **2,8** | Nada gastado. Previsto en el prompt: ≈ 2,6 a 3,0 |
+
+Pendiente de decidir antes de generar: las cifras y siglas van como en el prompt («GTA 6», «PlayStation 5», «Redemption 2») o en
+letras como en el short 4 («GTA six»); si cambia el texto, se recotiza.
+
