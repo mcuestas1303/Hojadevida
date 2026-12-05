@@ -1,17 +1,99 @@
 {
- "nota": "Banco de fondos reales de uso libre. Cada fila lleva fuente, autor y licencia; sin eso no entra. `suelo` y `alto` son fracciones del alto del cuadro 9:16: dónde pisan y cuánto mide Tin. `sol`: hacia dónde cae la sombra (0 derecha, 180 izquierda). Reglas y bancos: entornos_reales/README.md.",
+ "nota": "Banco de fondos reales de uso libre. Cada fila lleva fuente, autor y licencia; sin eso no entra. `suelo` y `alto` son fracciones del alto del cuadro 9:16: dónde pisan y cuánto mide Tin. `sol`: hacia dónde cae la sombra (0 derecha, 180 izquierda). Reglas y bancos: entornos_reales/README.md. El archivo del repositorio es la VISTA (≤ 1920 px de alto). `original`: dónde está el de tamaño de producción (lado corto ≥ 4096 px en foto, 4K con cámara quieta en video), fuera del repositorio; «sin bajar» si solo existe la vista. `naturaleza`: foto, ilustración o simulación.",
  "fondos": [
-  {"id": "cueva_wind_cave", "archivo": "fotos/cueva_wind_cave_nps.jpg", "universo": "prehistoria", "tipo": "foto", "tema": ["cuevas", "prehistoria", "geología"], "suelo": 0.90, "alto": 0.24, "sol": 150, "largo": 0.5, "difusa": 9,
-   "titulo": "Natural Entrance to Wind Cave", "autor": "NPS Photo", "licencia": "Dominio público (obra del gobierno de EE. UU.)",
-   "fuente": "https://commons.wikimedia.org/wiki/File:Natural_Entrance_to_Wind_Cave_(012a33e6-155d-4519-3e52-cff7d287aee3).jpg", "bajada": "2026-12-05"},
-  {"id": "piramides_de_guiza", "archivo": "fotos/piramides_de_guiza.jpg", "universo": "egipto", "tipo": "foto", "tema": ["Egipto", "pirámides", "lugares turísticos", "historia"], "suelo": 0.84, "alto": 0.24, "sol": 25, "largo": 0.8, "difusa": 4,
-   "titulo": "Pyramids in Giza - Egypt", "autor": "Walkerssk", "licencia": "CC0 1.0",
-   "fuente": "https://commons.wikimedia.org/wiki/File:Pyramids_in_Giza_-_Egypt.jpg", "bajada": "2026-12-05"},
-  {"id": "patio_castillo", "archivo": "fotos/patio_castillo_sucha_beskidzka.jpg", "universo": "edad_media", "tipo": "foto", "tema": ["castillos", "Edad Media", "lugares turísticos"], "suelo": 0.95, "alto": 0.24, "sol": 160, "largo": 0.6, "difusa": 6,
-   "titulo": "Sucha Beskidzka Castle Courtyard (5)", "autor": "Lahcim n", "licencia": "CC0 1.0",
-   "fuente": "https://commons.wikimedia.org/wiki/File:Sucha_Beskidzka_Castle_Courtyard_(5).jpg", "bajada": "2026-12-05"},
-  {"id": "luna_apollo17", "archivo": "fotos/luna_apollo17_estacion5.jpg", "universo": "espacio", "tipo": "foto", "tema": ["Luna", "espacio", "Apollo", "universo"], "suelo": 0.84, "alto": 0.24, "sol": 20, "largo": 1.1, "difusa": 3,
-   "titulo": "Panoramic view of Station 5 (Camelot Crater) during Apollo 17 EVA (AS17-145-22183)", "autor": "NASA", "licencia": "Dominio público (NASA); sin insignias ni nada que sugiera aval de NASA",
-   "fuente": "https://images.nasa.gov/details/as17-145-22183", "bajada": "2026-12-05"}
+  {
+   "id": "cueva_wind_cave",
+   "archivo": "fotos/cueva_wind_cave_nps.jpg",
+   "universo": "prehistoria",
+   "tipo": "foto",
+   "tema": [
+    "cuevas",
+    "prehistoria",
+    "geología"
+   ],
+   "suelo": 0.9,
+   "alto": 0.24,
+   "sol": 150,
+   "largo": 0.5,
+   "difusa": 9,
+   "titulo": "Natural Entrance to Wind Cave",
+   "autor": "NPS Photo",
+   "licencia": "Dominio público (obra del gobierno de EE. UU.)",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Natural_Entrance_to_Wind_Cave_(012a33e6-155d-4519-3e52-cff7d287aee3).jpg",
+   "bajada": "2026-12-05",
+   "naturaleza": "foto",
+   "original": "sin bajar; solo la vista"
+  },
+  {
+   "id": "piramides_de_guiza",
+   "archivo": "fotos/piramides_de_guiza.jpg",
+   "universo": "egipto",
+   "tipo": "foto",
+   "tema": [
+    "Egipto",
+    "pirámides",
+    "lugares turísticos",
+    "historia"
+   ],
+   "suelo": 0.84,
+   "alto": 0.24,
+   "sol": 25,
+   "largo": 0.8,
+   "difusa": 4,
+   "titulo": "Pyramids in Giza - Egypt",
+   "autor": "Walkerssk",
+   "licencia": "CC0 1.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Pyramids_in_Giza_-_Egypt.jpg",
+   "bajada": "2026-12-05",
+   "naturaleza": "foto",
+   "original": "sin bajar; solo la vista"
+  },
+  {
+   "id": "patio_castillo",
+   "archivo": "fotos/patio_castillo_sucha_beskidzka.jpg",
+   "universo": "edad_media",
+   "tipo": "foto",
+   "tema": [
+    "castillos",
+    "Edad Media",
+    "lugares turísticos"
+   ],
+   "suelo": 0.95,
+   "alto": 0.24,
+   "sol": 160,
+   "largo": 0.6,
+   "difusa": 6,
+   "titulo": "Sucha Beskidzka Castle Courtyard (5)",
+   "autor": "Lahcim n",
+   "licencia": "CC0 1.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Sucha_Beskidzka_Castle_Courtyard_(5).jpg",
+   "bajada": "2026-12-05",
+   "naturaleza": "foto",
+   "original": "sin bajar; solo la vista"
+  },
+  {
+   "id": "luna_apollo17",
+   "archivo": "fotos/luna_apollo17_estacion5.jpg",
+   "universo": "espacio",
+   "tipo": "foto",
+   "tema": [
+    "Luna",
+    "espacio",
+    "Apollo",
+    "universo"
+   ],
+   "suelo": 0.84,
+   "alto": 0.24,
+   "sol": 20,
+   "largo": 1.1,
+   "difusa": 3,
+   "titulo": "Panoramic view of Station 5 (Camelot Crater) during Apollo 17 EVA (AS17-145-22183)",
+   "autor": "NASA",
+   "licencia": "Dominio público (NASA); sin insignias ni nada que sugiera aval de NASA",
+   "fuente": "https://images.nasa.gov/details/as17-145-22183",
+   "bajada": "2026-12-05",
+   "naturaleza": "foto",
+   "original": "sin bajar; solo la vista"
+  }
  ]
 }

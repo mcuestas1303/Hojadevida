@@ -71,7 +71,12 @@ Vive aquí, en `entornos_reales/`, una sola lista para todos los canales:
 
 - `fondos.json`: una fila por recurso, con `tema` (lista de temas), `tipo` (foto, video, panorámica), `universo` si
   aplica, y siempre título, autor, licencia, enlace a su página y fecha de bajada.
-- `fotos/`: las imágenes, recortadas y a 1920 px de alto como máximo. **Los videos no se suben al repositorio:** van al
+- `fotos/`: la **vista** de cada imagen, recortada y a 1920 px de alto como máximo. El original a tamaño de producción
+  (lado corto ≥ 4096 px en foto; 4K con cámara quieta en video) va fuera del repositorio y la fila dice dónde (`original`).
+- `naturaleza`: foto, ilustración o simulación. Del sistema solar, la Vía Láctea y el universo observable vistos desde
+  fuera no existen fotos: si es ilustración o simulación, el video no lo presenta como foto.
+- Acordado con el Motor (`MOTOR_DE_CONTENIDO.md`, 9g.1). Por conciliar con Producción en la primera prueba de empalme:
+  ellos proponen grano y corrección de color comunes a las dos capas, sin fingir luz; aquí, borde de tijera y sombra de papel. **Los videos no se suben al repositorio:** van al
   Drive y la fila guarda dónde.
 - Bajar un recurso nuevo necesita el sí del dueño, por lista.
 
