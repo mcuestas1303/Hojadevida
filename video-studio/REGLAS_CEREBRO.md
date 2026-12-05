@@ -299,3 +299,18 @@ Qué cambia: el análisis de nicho y subnicho que el Motor generador de contenid
 una puntuación (scoring) que incluye el potencial de pago con casos documentados, además de la demanda medida. El método
 de esa puntuación es del Motor y va en `video-studio/MOTOR_DE_CONTENIDO.md`. Insumo de partida:
 `video-studio/comercial/2026-11-27_potencial_de_pago_por_nicho.md`.
+
+## Menos números, más narrativa y técnicas de animación que cambian (pedido del dueño, 2026-12-04)
+
+Textual: «Cuando se presentan los números, en algún punto se vuelve repetitivo y un tanto aburrido. Necesito que el
+contenido mantenga enganchado al que lo está viendo. Una estadística está bien, pero para el resto hay que buscar
+alternativas más de suspenso, o tipo de documental que es inconcluso pero deja preguntas, o podría ser un hecho y
+reforzar más con animaciones y no tanto con los números. Necesito videos más pensados y elaborados a nivel gráfico; por
+eso les coloco a ustedes esto, porque todo parte del prompt. Hay que ir variando animaciones, tipos de animaciones, y
+podemos conectar esos elementos; por ejemplo […] un portal como los portales para pasar a otras dimensiones y, una vez
+Tin, Tan y Duda lo pasen, el tipo de animación cambia».
+
+Estado: solicitud abierta en `video-studio/cambios/2026-12-04_menos_numeros_mas_narrativa_y_tecnicas.md` (requisitos
+propuestos A15 a A18: una cifra por video, la forma de contar rota, la técnica de animación cambia con causa, más
+elaboración gráfica). No se aplica a `PARAMETROS.md` ni a la biblia hasta que el dueño la vea; el portal toca la regla
+2.1 de la biblia y lo decide él.
