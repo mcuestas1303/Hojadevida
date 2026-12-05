@@ -36,6 +36,7 @@ C = {"tinta": "#2B2420", "verde": "#2F7F7A", "verde_osc": "#23615D", "naranja": 
      "blanco": "#FFF8EC", "rubor": "#E9967A", "crema": "#F3E9D2", "tomate": "#C8553D"}
 EXPRESIONES = ("feliz", "curiosidad", "sorpresa", "duda")
 PROPIA = {"tan": "curiosidad", "tin": "feliz"}                  # la expresión de cada uno cuando no se pide otra
+DISENOS = {}                                                    # personajes de ficha (herramientas/fabrica.py): id → diseño
 
 
 def rgb(h):
@@ -81,6 +82,31 @@ def cara_prims(pid, expresion, vista="frente"):
     expresion = "sorpresa" if arriba else expresion
     boca = {"feliz": "sonrisa", "curiosidad": "ladeada", "sorpresa": "o", "duda": "chica"}[expresion]
     e = 1.18 if expresion == "sorpresa" else 1.0
+    if pid in DISENOS:                                          # la cara de un personaje de ficha: sus ojos y cejas
+        ojos = DISENOS[pid].get("ojos", "punto")
+        pid = {"pestana": "tan", "lentes": "tin"}.get(ojos, ojos)
+    if pid in ("punto", "grande", "raya"):
+        sube = {"feliz": (0.02, 0.02), "curiosidad": (0.0, 0.08), "sorpresa": (0.13, 0.13), "duda": (-0.04, 0.10)}[expresion]
+        r = {"punto": 0.085, "grande": 0.17, "raya": 0.0}[pid] * e
+        for i, lado in enumerate((1,) if vista == "perfil" else (-1, 1)):
+            ex, ey = (0.50 if vista == "perfil" else lado * 0.38), (-0.06 if arriba else 0.04)
+            if pid == "raya":
+                ln([(ex - 0.12, ey), (ex + 0.12, ey)], t * 1.3) if expresion != "sorpresa" else d(ex, ey, 0.09, 0.09)
+            else:
+                d(ex, ey, r, r * 1.1)
+                if pid == "grande":
+                    d(ex - 0.05, ey - 0.06, 0.05, 0.05, "blanco")
+            cae = 0.05 if (expresion == "duda" and lado < 0) else 0.0
+            ln([(ex - 0.16, ey - 0.30 - sube[i]), (ex + 0.16, ey - 0.30 - sube[i] + cae)])
+        if vista == "perfil":
+            bx, by = 0.62, 0.45
+            if boca == "sonrisa":
+                ln(arco_pts(bx, by - 0.06, 0.17, 0.13, 20, 150), t * 1.2)
+            elif boca == "o":
+                d(bx + 0.05, by + 0.03, 0.08, 0.11)
+            else:
+                ln([(bx - 0.12, by), (bx + 0.15, by + (0.05 if boca == "ladeada" else 0))])
+            return out
     if vista == "perfil":
         if pid == "tan":
             sube = {"feliz": 0.02, "curiosidad": 0.07, "sorpresa": 0.13, "duda": -0.03}[expresion]
@@ -106,7 +132,9 @@ def cara_prims(pid, expresion, vista="frente"):
         else:
             ln([(bx - 0.05, by + 0.02), (bx + 0.15, by)])
         return out
-    if pid == "tan":
+    if pid in ("punto", "grande", "raya"):
+        pass
+    elif pid == "tan":
         sube = {"feliz": (0.02, 0.02), "curiosidad": (0.0, 0.07), "sorpresa": (0.13, 0.13), "duda": (-0.04, 0.10)}[expresion]
         for i, lado in enumerate((-1, 1)):
             ex, ey = lado * 0.40, (-0.08 if arriba else 0.02)
@@ -207,6 +235,11 @@ ACCION = {
 }
 
 
+def es_duda(pid):
+    """El rival o una versión suya de otro universo (ficha con base «duda»)."""
+    return pid == "duda" or (DISENOS.get(pid) or {}).get("base") == "duda"
+
+
 def esqueleto(pr):
     R, cx = pr["R"], CW / 2
     cadera = (cx, SUELO - pr["pierna"] * R)
@@ -217,8 +250,8 @@ def esqueleto(pr):
 
 def partes(pid, pr, vista="frente", pose="gesto", expresion=None):
     """Las piezas de Tin o Tan, de atrás hacia adelante: (nombre, máscara, color, clase, grosor en px)."""
-    if pid == "duda":
-        return partes_duda(pr, vista, pose)
+    if es_duda(pid):
+        return partes_duda(pr, vista, pose, DISENOS.get(pid))
     e = esqueleto(pr)
     R, g, cx, A, cadera, cuello, cab, hombro = (e[k] for k in ("R", "g", "cx", "A", "cadera", "cuello", "cab", "hombro"))
     perfil, espalda = vista == "perfil", vista == "espalda"
@@ -226,8 +259,11 @@ def partes(pid, pr, vista="frente", pose="gesto", expresion=None):
     accion = ACCION.get(pose) if perfil else None
     if espalda or (perfil and not camina and not accion):
         pose = "firme"
+    dis = DISENOS.get(pid)
     s = -1 if pid == "tan" else 1                              # el brazo del gesto: Tan a la izquierda, Tin a la derecha
     lapiz = "mano" if (pid == "tin" and pose != "mira") else ("vuelo" if pose in ("lanza", "lanza_sin") else None)
+    if dis:
+        s, lapiz = dis.get("mano", 1), ("mano" if (dis.get("objeto") and pose != "mira") else None)
     Lp = pr["pierna"] * R
     if accion:
         lean, Tt = accion["lean"], pr["torso"] * R
@@ -243,12 +279,14 @@ def partes(pid, pr, vista="frente", pose="gesto", expresion=None):
         if accion:
             bg, bo = accion["brazos"]
     else:
-        bg, bo = BRAZOS[pose][pid] if isinstance(BRAZOS[pose], dict) else BRAZOS[pose]
+        bg, bo = BRAZOS[pose].get(pid, BRAZOS[pose]["tin" if s > 0 else "tan"]) if isinstance(BRAZOS[pose], dict) else BRAZOS[pose]
         sg, so = s, -s
     codo_g, mano_g = [(hombro[0] + sg * o[0] * A, hombro[1] + o[1] * A) for o in bg]
     codo_o, mano_o = [(hombro[0] + so * o[0] * A, hombro[1] + o[1] * A) for o in bo]
     ab = pr["abre"] * R * (1.25 if camina else 0.55 if perfil else 1)
     out, cuerpo = [], pr.get("cuerpo", "tinta")
+    if dis and dis.get("cuerpo") and "cuerpo" in pr:           # en neón el cuerpo es luz: no lleva color de relleno
+        cuerpo = dis["cuerpo"]
 
     def p(nombre, m, color, clase="cuerpo", grosor=g):
         out.append((nombre, m.np(), color, clase, grosor))
@@ -265,7 +303,10 @@ def partes(pid, pr, vista="frente", pose="gesto", expresion=None):
     p("torso", Mascara().linea([cadera, cuello], g * pr.get("torso_g", 1.0)), cuerpo, grosor=g * pr.get("torso_g", 1.0))
     p("brazo", Mascara().linea([hombro, codo_o, mano_o], g), cuerpo)
     p("mano", Mascara().elipse(*mano_o, g * 0.78), cuerpo)
-    if pid == "tan":
+    if dis:
+        dis["dibuja"](p, dis, dict(cab=cab, R=R, cuello=cuello, cadera=cadera, perfil=perfil, espalda=espalda, g=g,
+                                   atras=lambda n, m, c, clase="accesorio", grosor=g: out.insert(0, (n, m.np(), c, clase, grosor))))
+    elif pid == "tan":
         nx = cuello[0]
         x0, y0 = (nx - 0.62 * R if perfil else nx - 0.23 * R if espalda else nx + 0.18 * R), cuello[1] - 0.02 * R
         punta_b = Mascara().poligono([(x0, y0), (x0 + 0.46 * R, y0 + 0.04 * R), (x0 + 0.60 * R, y0 + 1.05 * R),
@@ -290,8 +331,9 @@ def partes(pid, pr, vista="frente", pose="gesto", expresion=None):
         ang = math.radians({"gesto": -38, "firme": -72, "senala": -5, "piensa": -85, "camina": -50}.get(pose, -62))
         fin = (mano_g[0] + sg * math.cos(ang) * 1.05 * R, mano_g[1] + math.sin(ang) * 1.05 * R)
         ini = (mano_g[0] - sg * math.cos(ang) * 0.25 * R, mano_g[1] - math.sin(ang) * 0.25 * R)
-        p("lápiz", Mascara().linea([ini, fin], max(g * 0.55, 0.11 * R)), "amarillo", "accesorio", 0.1 * R)
-        p("goma", Mascara().elipse(*ini, max(g * 0.30, 0.065 * R)), "tomate", "accesorio", 0.06 * R)
+        p("lápiz", Mascara().linea([ini, fin], max(g * 0.55, 0.11 * R)), (dis or {}).get("objeto", "amarillo"), "accesorio", 0.1 * R)
+        p("goma", Mascara().elipse(*(fin if dis and not dis.get("lapiz") else ini), max(g * 0.30, 0.065 * R) * (1.9 if dis and not dis.get("lapiz") else 1)),
+          (dis or {}).get("objeto_punta", "tomate"), "accesorio", 0.06 * R)
     if accion and accion.get("herramienta"):                   # herramienta larga a dos manos (la pata de un compás)
         ux, uy = mano_g[0] - mano_o[0], mano_g[1] - mano_o[1]
         n = math.hypot(ux, uy) or 1
@@ -321,7 +363,7 @@ def partes(pid, pr, vista="frente", pose="gesto", expresion=None):
     if espalda:
         return [(n, np.fliplr(m), col, cl, gr) for n, m, col, cl, gr in out]
     capas = {"tinta": Mascara(), "blanco": Mascara(), "rubor": Mascara()}
-    for pm in cara_prims(pid, expresion or PROPIA[pid], vista):
+    for pm in cara_prims(pid, expresion or PROPIA.get(pid, "feliz"), vista):
         if pm[0] == "d":
             capas[pm[5]].elipse(cab[0] + pm[1] * R, cab[1] + pm[2] * R, pm[3] * R, pm[4] * R)
         else:
@@ -370,7 +412,7 @@ def rizo(cx, cy, hr, giro=0.0):
     return [(cx + x * c - y * sn, cy + x * sn + y * c) for x, y in pts]
 
 
-def partes_duda(pr, vista="frente", pose="parado"):
+def partes_duda(pr, vista="frente", pose="parado", dis=None):
     """El rival en un estilo de piezas: cuerpo de palitos con manos y pies, cabeza de madeja con dos huecos y rizo."""
     esc = DUDA_ESC * (1.18 if pose == "crecida" else 1)
     R = pr["R"] * esc
@@ -417,6 +459,9 @@ def partes_duda(pr, vista="frente", pose="parado"):
             cabeza.d.ellipse([(x - rx) * 2, (y - ry) * 2, (x + rx) * 2, (y + ry) * 2], fill=0)
     p("madeja", cabeza)
     p("rizo", Mascara().linea(rizo(cab[0], cab[1], hr, giro_rizo), max(g * 0.8, 0.07 * hr)))
+    if dis:                                                     # el mismo rival en otro universo: lo que se le pega encima
+        dis["dibuja"](lambda n, m, c, clase="accesorio", grosor=g: out.append((n, m.np(), c, clase, grosor)), dis,
+                      dict(cab=cab, R=hr, cuello=cuello, cadera=cadera, perfil=perfil, espalda=False, g=g, atras=None, duda=True))
     if base == "recibe" and pose == "recibe":                   # estrella de impacto, sin sangre
         est, c = Mascara(), (cab[0] + 1.25 * hr, cab[1] + 0.2 * hr)
         for k in range(8):
@@ -504,7 +549,7 @@ def celda_neon(pid, **kw):
     v += rgb("#3A2A66") * ladr[..., None] * 0.25
     v[SUELO + 6:] = rgb("#0D0920")
     tono = {"tan": {"cuerpo": "#7CFFF0", "cabeza": "#3FE8D8"}, "tin": {"cuerpo": "#FFD08A", "cabeza": "#FF8A2E"},
-            "duda": {"cuerpo": "#FF2BD6", "cabeza": "#FF2BD6"}}[pid]
+            "duda": {"cuerpo": "#FF2BD6", "cabeza": "#FF2BD6"}}.get(pid) or DISENOS[pid]["neon"]
     acc = {"mostaza": "#FFD23F", "mostaza_osc": "#FFD23F", "marron": "#FFB060", "marron_claro": "#FFB060",
            "amarillo": "#FFF04A", "tomate": "#FF5A5A"}
     ps = partes(pid, PR["neon"], **kw)
@@ -516,7 +561,7 @@ def celda_neon(pid, **kw):
             tubo = np.clip(blur(np.clip(m - (blur(m, 4) > 0.93), 0, 1), 1.2) * 1.6, 0, 1)   # solo el contorno
         col = {"cuerpo": tono["cuerpo"], "cabeza": tono["cabeza"], "cara": "#FFFFFF", "estela": "#FFFFFF"}.get(clase)
         if clase == "accesorio":
-            col = acc.get(color, "#DDE6FF")
+            col = acc.get(color, color if (pid in DISENOS and color.startswith("#")) else "#DDE6FF")
         sumar(v, col, blur(tubo, 16) * 0.85)
         sumar(v, col, blur(tubo, 5) * 0.8)
         sumar(v, "#FFFFFF", tubo * 0.85)
@@ -1038,7 +1083,7 @@ def hoja(estilo, pid):
     E = ESTILOS[estilo]
     im = Image.new("RGB", (W, H), E["fondo"])
     d = ImageDraw.Draw(im)
-    d.text((40, 22), f"{NOMBRE[pid]} · {E['nombre']}", font=palitos.fuente(46), fill=E["texto"])
+    d.text((40, 22), f"{NOMBRE.get(pid, pid)} · {E['nombre']}", font=palitos.fuente(46), fill=E["texto"])
     d.text((42, 82), E["nota"] + "  Hoja del 2026-12-05; el diseño oficial sigue siendo palitos.py.", font=palitos.fuente(20),
            fill=E["texto"])
     lados = ("frente", "tres cuartos al otro lado", "espalda") if estilo == "isometrico" else ("frente", "perfil", "espalda")
@@ -1078,7 +1123,7 @@ def hoja_poses(estilo, pid):
     E = ESTILOS[estilo]
     im = Image.new("RGB", (W, 590), E["fondo"])
     d = ImageDraw.Draw(im)
-    d.text((40, 22), f"{NOMBRE[pid]} · {E['nombre']} · poses", font=palitos.fuente(46), fill=E["texto"])
+    d.text((40, 22), f"{NOMBRE.get(pid, pid)} · {E['nombre']} · poses", font=palitos.fuente(46), fill=E["texto"])
     d.text((42, 82), "Las seis poses que faltaban. Hoja del 2026-12-05; el diseño oficial sigue siendo palitos.py.",
            font=palitos.fuente(20), fill=E["texto"])
     _fila(im, d, E, 124, 296, 390, [
@@ -1094,7 +1139,7 @@ def hoja_accion(estilo, pid):
     E = ESTILOS[estilo]
     im = Image.new("RGB", (W, 1180), E["fondo"])
     d = ImageDraw.Draw(im)
-    d.text((40, 22), f"{NOMBRE[pid]} · {E['nombre']} · acción", font=palitos.fuente(46), fill=E["texto"])
+    d.text((40, 22), f"{NOMBRE.get(pid, pid)} · {E['nombre']} · acción", font=palitos.fuente(46), fill=E["texto"])
     d.text((42, 82), "Poses de acción de perfil, mirando a la derecha (se espejan para el otro lado). Hoja del 2026-12-05.",
            font=palitos.fuente(20), fill=E["texto"])
     pf = dict(vista="perfil")
@@ -1179,7 +1224,7 @@ POSES_RECORTE["tin"] = POSES_RECORTE["tan"][:-1] + [("mira", dict(pose="mira", e
 
 def _capa_de(ps, pid):
     """A qué capa va cada pieza: cuerpo (lo de atrás), cabeza (con cara y accesorios), brazo de adelante y lápiz en vuelo."""
-    if pid == "duda":
+    if es_duda(pid):
         return ["impacto" if n == "impacto" else "cabeza" if n in ("madeja", "rizo") else "cuerpo" for n, *_ in ps]
     out, cabeza, vuelo = [], False, False
     for n, _, _, clase, _ in ps:

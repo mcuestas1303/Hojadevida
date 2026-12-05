@@ -466,3 +466,20 @@ firmas. Límite dicho al dueño: en la vía 2 ningún oficio mira la pieza enter
 - **Lección transferible:** antes de multiplicar algo en lote, la pieza de origen tiene que dar la calidad que se busca;
   si no, se sistematiza primero lo que falta (aquí, un banco de movimientos de pelea) y después se produce en masa.
 
+
+## Al cruzar un portal son otro Tin y otra Tan; fondos reales de bancos libres; fábrica en lote (dueño, 2026-12-05)
+
+- Al Creador de personajes: «si tin y tan cruzan un portal es como si estuvieran cruzando a otra dimensión por lo mismo
+  podria manter sus caracteristicas pero deberia cambiar algo lo que se me ocurre es que cambie su voz porq bajo la
+  teoria de universos en realidad es otro personaje entonce define a tin, tan y duda en esos universos […] debes velar
+  por la secuencia de la historia». Y: «busca bancos de fotos y videos que sean gratis […] y mezcles nuestro cartoon».
+  Antes, el mismo día: «sistematices la creación de sheets, nuevos personajes y nuevos entornos […] debes crear en masa y
+  lo mas barato posible».
+- **Qué rige:** (1) cada universo tiene su Tin, su Tan y el mismo rival: dos listas fijas, lo que nunca cambia y lo que
+  cambia (`personajes/universos/UNIVERSOS.md`); (2) el Creador lleva la tabla «Universos visitados»; (3) un fondo real
+  solo entra con fuente, autor y licencia libre (`entornos_reales/`); (4) personajes, entornos y universos salen de una
+  ficha de datos con `herramientas/fabrica.py`, a 0 créditos (método 3, sección 5); (5) la lámina del entorno se le
+  muestra al dueño antes de producir.
+- **Lección transferible:** para que un personaje pueda variar sin dejar de ser él, se escribe primero la lista de lo que
+  no cambia nunca; lo demás se vuelve un dato de la ficha y se puede fabricar en lote. Y un «universo» nuevo se contrasta
+  con las reglas del mundo antes de dibujarlo (aquí: nada de viajes en el tiempo; son lugares con otra estética).

@@ -1,0 +1,719 @@
+[
+ {
+  "id": "prueba_observatorio",
+  "nombre": "Prueba · azotea con observatorio",
+  "temas": [
+   "universo",
+   "espacio",
+   "ciencia"
+  ],
+  "ancho": 9,
+  "fondo_z": -6.5,
+  "pared": null,
+  "piezas": [
+   {
+    "id": "cohete",
+    "tipo": "cohete",
+    "x": -3.2,
+    "z": -4.6,
+    "rompible": false
+   },
+   {
+    "id": "pantalla",
+    "tipo": "pantalla_grande",
+    "x": 0.6,
+    "z": -6.0,
+    "rompible": true
+   },
+   {
+    "id": "cajas",
+    "tipo": "pila_de_cajas",
+    "x": 3.2,
+    "z": -4.2,
+    "rompible": true
+   },
+   {
+    "id": "banco",
+    "tipo": "banco",
+    "x": -3.4,
+    "z": -1.6,
+    "rompible": true
+   },
+   {
+    "id": "farol",
+    "tipo": "farol",
+    "x": 3.9,
+    "z": -2.7,
+    "rompible": true
+   },
+   {
+    "id": "edificio_a",
+    "tipo": "edificio",
+    "x": -6.5,
+    "z": -11
+   },
+   {
+    "id": "edificio_b",
+    "tipo": "edificio",
+    "x": 5.5,
+    "z": -13,
+    "escala": 1.3
+   }
+  ],
+  "no_se_toca": [
+   "cohete"
+  ]
+ },
+ {
+  "id": "prueba_tienda_de_telefonos",
+  "nombre": "Prueba · tienda de teléfonos",
+  "temas": [
+   "tecnología",
+   "teléfonos",
+   "compras"
+  ],
+  "ancho": 9,
+  "fondo_z": -6.5,
+  "pared": {
+   "alto": 4.6,
+   "color": "bloque_lejos"
+  },
+  "piezas": [
+   {
+    "id": "mesa_izq",
+    "tipo": "mesa",
+    "x": -2.9,
+    "z": -3.2,
+    "rompible": true
+   },
+   {
+    "id": "mesa_der",
+    "tipo": "mesa",
+    "x": 2.9,
+    "z": -3.2,
+    "rompible": true
+   },
+   {
+    "id": "mostrador",
+    "tipo": "mostrador",
+    "x": 0,
+    "z": -5.4,
+    "rompible": true
+   },
+   {
+    "id": "pantalla",
+    "tipo": "pantalla_grande",
+    "x": 0,
+    "z": -6.4,
+    "escala": 0.9
+   },
+   {
+    "id": "cartel",
+    "tipo": "cartel_de_pie",
+    "x": -3.9,
+    "z": -0.9,
+    "rompible": true
+   },
+   {
+    "id": "estante",
+    "tipo": "estante",
+    "x": 3.6,
+    "z": -6.1,
+    "rompible": true
+   },
+   {
+    "id": "puerta",
+    "tipo": "puerta",
+    "x": -3.7,
+    "z": -6.4
+   }
+  ],
+  "no_se_toca": [
+   "pantalla",
+   "puerta"
+  ]
+ },
+ {
+  "id": "prueba_centro_de_datos",
+  "nombre": "Prueba · centro de datos",
+  "temas": [
+   "inteligencia artificial",
+   "agua",
+   "energía",
+   "tecnología"
+  ],
+  "ancho": 9,
+  "fondo_z": -6.5,
+  "pared": {
+   "alto": 5.0,
+   "color": "sombra"
+  },
+  "piezas": [
+   {
+    "id": "fila_1",
+    "tipo": "maquina",
+    "x": -3.4,
+    "z": -5.6,
+    "rompible": true
+   },
+   {
+    "id": "fila_2",
+    "tipo": "maquina",
+    "x": -2.3,
+    "z": -5.6,
+    "rompible": true
+   },
+   {
+    "id": "fila_3",
+    "tipo": "maquina",
+    "x": -1.2,
+    "z": -5.6,
+    "rompible": true
+   },
+   {
+    "id": "fila_4",
+    "tipo": "maquina",
+    "x": 1.2,
+    "z": -5.6,
+    "rompible": true
+   },
+   {
+    "id": "fila_5",
+    "tipo": "maquina",
+    "x": 2.3,
+    "z": -5.6,
+    "rompible": true
+   },
+   {
+    "id": "fila_6",
+    "tipo": "maquina",
+    "x": 3.4,
+    "z": -5.6,
+    "rompible": true
+   },
+   {
+    "id": "barril_agua_1",
+    "tipo": "barril",
+    "x": -3.6,
+    "z": -2.6,
+    "rompible": true
+   },
+   {
+    "id": "barril_agua_2",
+    "tipo": "barril",
+    "x": -2.8,
+    "z": -2.9,
+    "rompible": true
+   },
+   {
+    "id": "torre",
+    "tipo": "torre_pc",
+    "x": 3.5,
+    "z": -2.4,
+    "rompible": true
+   },
+   {
+    "id": "monitor",
+    "tipo": "monitor",
+    "x": 3.5,
+    "z": -2.4,
+    "escala": 0.01
+   }
+  ],
+  "no_se_toca": []
+ },
+ {
+  "id": "prueba_carga_maxima",
+  "nombre": "Prueba de carga · 60 piezas",
+  "temas": [
+   "prueba"
+  ],
+  "ancho": 9,
+  "fondo_z": -6.5,
+  "pared": {
+   "alto": 4.4
+  },
+  "piezas": [
+   {
+    "id": "p0",
+    "tipo": "caja",
+    "x": -4.0,
+    "z": -1.6,
+    "escala": 0.45,
+    "rompible": true
+   },
+   {
+    "id": "p1",
+    "tipo": "pila_de_cajas",
+    "x": -3.1,
+    "z": -1.6,
+    "escala": 0.45,
+    "rompible": false
+   },
+   {
+    "id": "p2",
+    "tipo": "estante",
+    "x": -2.2,
+    "z": -1.6,
+    "escala": 0.45,
+    "rompible": true
+   },
+   {
+    "id": "p3",
+    "tipo": "mostrador",
+    "x": -1.2999999999999998,
+    "z": -1.6,
+    "escala": 0.45,
+    "rompible": false
+   },
+   {
+    "id": "p4",
+    "tipo": "mesa",
+    "x": -0.3999999999999999,
+    "z": -1.6,
+    "escala": 0.45,
+    "rompible": true
+   },
+   {
+    "id": "p5",
+    "tipo": "silla",
+    "x": 0.5,
+    "z": -1.6,
+    "escala": 0.45,
+    "rompible": false
+   },
+   {
+    "id": "p6",
+    "tipo": "monitor",
+    "x": 1.4000000000000004,
+    "z": -1.6,
+    "escala": 0.45,
+    "rompible": true
+   },
+   {
+    "id": "p7",
+    "tipo": "torre_pc",
+    "x": 2.3,
+    "z": -1.6,
+    "escala": 0.45,
+    "rompible": false
+   },
+   {
+    "id": "p8",
+    "tipo": "farol",
+    "x": 3.2,
+    "z": -1.6,
+    "escala": 0.45,
+    "rompible": true
+   },
+   {
+    "id": "p9",
+    "tipo": "cartel_de_pie",
+    "x": 4.1,
+    "z": -1.6,
+    "escala": 0.45,
+    "rompible": false
+   },
+   {
+    "id": "p10",
+    "tipo": "arbol",
+    "x": -4.0,
+    "z": -2.5,
+    "escala": 0.45,
+    "rompible": true
+   },
+   {
+    "id": "p11",
+    "tipo": "banco",
+    "x": -3.1,
+    "z": -2.5,
+    "escala": 0.45,
+    "rompible": false
+   },
+   {
+    "id": "p12",
+    "tipo": "barril",
+    "x": -2.2,
+    "z": -2.5,
+    "escala": 0.45,
+    "rompible": true
+   },
+   {
+    "id": "p13",
+    "tipo": "maquina",
+    "x": -1.2999999999999998,
+    "z": -2.5,
+    "escala": 0.45,
+    "rompible": false
+   },
+   {
+    "id": "p14",
+    "tipo": "podio",
+    "x": -0.3999999999999999,
+    "z": -2.5,
+    "escala": 0.45,
+    "rompible": true
+   },
+   {
+    "id": "p15",
+    "tipo": "caja",
+    "x": 0.5,
+    "z": -2.5,
+    "escala": 0.45,
+    "rompible": false
+   },
+   {
+    "id": "p16",
+    "tipo": "pila_de_cajas",
+    "x": 1.4000000000000004,
+    "z": -2.5,
+    "escala": 0.45,
+    "rompible": true
+   },
+   {
+    "id": "p17",
+    "tipo": "estante",
+    "x": 2.3,
+    "z": -2.5,
+    "escala": 0.45,
+    "rompible": false
+   },
+   {
+    "id": "p18",
+    "tipo": "mostrador",
+    "x": 3.2,
+    "z": -2.5,
+    "escala": 0.45,
+    "rompible": true
+   },
+   {
+    "id": "p19",
+    "tipo": "mesa",
+    "x": 4.1,
+    "z": -2.5,
+    "escala": 0.45,
+    "rompible": false
+   },
+   {
+    "id": "p20",
+    "tipo": "silla",
+    "x": -4.0,
+    "z": -3.4000000000000004,
+    "escala": 0.45,
+    "rompible": true
+   },
+   {
+    "id": "p21",
+    "tipo": "monitor",
+    "x": -3.1,
+    "z": -3.4000000000000004,
+    "escala": 0.45,
+    "rompible": false
+   },
+   {
+    "id": "p22",
+    "tipo": "torre_pc",
+    "x": -2.2,
+    "z": -3.4000000000000004,
+    "escala": 0.45,
+    "rompible": true
+   },
+   {
+    "id": "p23",
+    "tipo": "farol",
+    "x": -1.2999999999999998,
+    "z": -3.4000000000000004,
+    "escala": 0.45,
+    "rompible": false
+   },
+   {
+    "id": "p24",
+    "tipo": "cartel_de_pie",
+    "x": -0.3999999999999999,
+    "z": -3.4000000000000004,
+    "escala": 0.45,
+    "rompible": true
+   },
+   {
+    "id": "p25",
+    "tipo": "arbol",
+    "x": 0.5,
+    "z": -3.4000000000000004,
+    "escala": 0.45,
+    "rompible": false
+   },
+   {
+    "id": "p26",
+    "tipo": "banco",
+    "x": 1.4000000000000004,
+    "z": -3.4000000000000004,
+    "escala": 0.45,
+    "rompible": true
+   },
+   {
+    "id": "p27",
+    "tipo": "barril",
+    "x": 2.3,
+    "z": -3.4000000000000004,
+    "escala": 0.45,
+    "rompible": false
+   },
+   {
+    "id": "p28",
+    "tipo": "maquina",
+    "x": 3.2,
+    "z": -3.4000000000000004,
+    "escala": 0.45,
+    "rompible": true
+   },
+   {
+    "id": "p29",
+    "tipo": "podio",
+    "x": 4.1,
+    "z": -3.4000000000000004,
+    "escala": 0.45,
+    "rompible": false
+   },
+   {
+    "id": "p30",
+    "tipo": "caja",
+    "x": -4.0,
+    "z": -4.300000000000001,
+    "escala": 0.45,
+    "rompible": true
+   },
+   {
+    "id": "p31",
+    "tipo": "pila_de_cajas",
+    "x": -3.1,
+    "z": -4.300000000000001,
+    "escala": 0.45,
+    "rompible": false
+   },
+   {
+    "id": "p32",
+    "tipo": "estante",
+    "x": -2.2,
+    "z": -4.300000000000001,
+    "escala": 0.45,
+    "rompible": true
+   },
+   {
+    "id": "p33",
+    "tipo": "mostrador",
+    "x": -1.2999999999999998,
+    "z": -4.300000000000001,
+    "escala": 0.45,
+    "rompible": false
+   },
+   {
+    "id": "p34",
+    "tipo": "mesa",
+    "x": -0.3999999999999999,
+    "z": -4.300000000000001,
+    "escala": 0.45,
+    "rompible": true
+   },
+   {
+    "id": "p35",
+    "tipo": "silla",
+    "x": 0.5,
+    "z": -4.300000000000001,
+    "escala": 0.45,
+    "rompible": false
+   },
+   {
+    "id": "p36",
+    "tipo": "monitor",
+    "x": 1.4000000000000004,
+    "z": -4.300000000000001,
+    "escala": 0.45,
+    "rompible": true
+   },
+   {
+    "id": "p37",
+    "tipo": "torre_pc",
+    "x": 2.3,
+    "z": -4.300000000000001,
+    "escala": 0.45,
+    "rompible": false
+   },
+   {
+    "id": "p38",
+    "tipo": "farol",
+    "x": 3.2,
+    "z": -4.300000000000001,
+    "escala": 0.45,
+    "rompible": true
+   },
+   {
+    "id": "p39",
+    "tipo": "cartel_de_pie",
+    "x": 4.1,
+    "z": -4.300000000000001,
+    "escala": 0.45,
+    "rompible": false
+   },
+   {
+    "id": "p40",
+    "tipo": "arbol",
+    "x": -4.0,
+    "z": -5.2,
+    "escala": 0.45,
+    "rompible": true
+   },
+   {
+    "id": "p41",
+    "tipo": "banco",
+    "x": -3.1,
+    "z": -5.2,
+    "escala": 0.45,
+    "rompible": false
+   },
+   {
+    "id": "p42",
+    "tipo": "barril",
+    "x": -2.2,
+    "z": -5.2,
+    "escala": 0.45,
+    "rompible": true
+   },
+   {
+    "id": "p43",
+    "tipo": "maquina",
+    "x": -1.2999999999999998,
+    "z": -5.2,
+    "escala": 0.45,
+    "rompible": false
+   },
+   {
+    "id": "p44",
+    "tipo": "podio",
+    "x": -0.3999999999999999,
+    "z": -5.2,
+    "escala": 0.45,
+    "rompible": true
+   },
+   {
+    "id": "p45",
+    "tipo": "caja",
+    "x": 0.5,
+    "z": -5.2,
+    "escala": 0.45,
+    "rompible": false
+   },
+   {
+    "id": "p46",
+    "tipo": "pila_de_cajas",
+    "x": 1.4000000000000004,
+    "z": -5.2,
+    "escala": 0.45,
+    "rompible": true
+   },
+   {
+    "id": "p47",
+    "tipo": "estante",
+    "x": 2.3,
+    "z": -5.2,
+    "escala": 0.45,
+    "rompible": false
+   },
+   {
+    "id": "p48",
+    "tipo": "mostrador",
+    "x": 3.2,
+    "z": -5.2,
+    "escala": 0.45,
+    "rompible": true
+   },
+   {
+    "id": "p49",
+    "tipo": "mesa",
+    "x": 4.1,
+    "z": -5.2,
+    "escala": 0.45,
+    "rompible": false
+   },
+   {
+    "id": "p50",
+    "tipo": "silla",
+    "x": -4.0,
+    "z": -6.1,
+    "escala": 0.45,
+    "rompible": true
+   },
+   {
+    "id": "p51",
+    "tipo": "monitor",
+    "x": -3.1,
+    "z": -6.1,
+    "escala": 0.45,
+    "rompible": false
+   },
+   {
+    "id": "p52",
+    "tipo": "torre_pc",
+    "x": -2.2,
+    "z": -6.1,
+    "escala": 0.45,
+    "rompible": true
+   },
+   {
+    "id": "p53",
+    "tipo": "farol",
+    "x": -1.2999999999999998,
+    "z": -6.1,
+    "escala": 0.45,
+    "rompible": false
+   },
+   {
+    "id": "p54",
+    "tipo": "cartel_de_pie",
+    "x": -0.3999999999999999,
+    "z": -6.1,
+    "escala": 0.45,
+    "rompible": true
+   },
+   {
+    "id": "p55",
+    "tipo": "arbol",
+    "x": 0.5,
+    "z": -6.1,
+    "escala": 0.45,
+    "rompible": false
+   },
+   {
+    "id": "p56",
+    "tipo": "banco",
+    "x": 1.4000000000000004,
+    "z": -6.1,
+    "escala": 0.45,
+    "rompible": true
+   },
+   {
+    "id": "p57",
+    "tipo": "barril",
+    "x": 2.3,
+    "z": -6.1,
+    "escala": 0.45,
+    "rompible": false
+   },
+   {
+    "id": "p58",
+    "tipo": "maquina",
+    "x": 3.2,
+    "z": -6.1,
+    "escala": 0.45,
+    "rompible": true
+   },
+   {
+    "id": "p59",
+    "tipo": "podio",
+    "x": 4.1,
+    "z": -6.1,
+    "escala": 0.45,
+    "rompible": false
+   }
+  ]
+ }
+]

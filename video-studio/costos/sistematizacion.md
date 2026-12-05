@@ -24,13 +24,23 @@ la calidad que ya te dije que buscamos». Ningún paso sube de nivel sin cumplir
 
 ## 2. Creador de personajes y entornos
 
-| Paso | Nivel hoy | Costo hoy | Siguiente escalón | Estado |
+> Corregida por el Creador de personajes el 2026-12-05 con tiempos medidos ese día en la PC del dueño (4 núcleos, con
+> otras conversaciones trabajando a la vez). Créditos: 0 en todas las filas. Tokens: sin medir por fila. Detalle y límites:
+> `canales/nostalgia-tin-y-tan/pruebas/2026-12-05_fabrica_de_personajes_y_entornos/informe.md`; método 3, sección 5.
+
+| Paso | Nivel hoy | Costo hoy (medido) | Siguiente escalón | Estado |
 |---|---|---|---|---|
-| Personaje de palitos y variantes | 2: `palitos.py`, `palitos_variantes.py` (recortes por capas) | Sin medir | Pedido de lote: una fila por pieza en la orden de tanda | Espera su respuesta |
-| Personaje nuevo con concepto (rival) | 1: método 3, vueltas con el dueño | Sin medir (dos vueltas el rival) | Colores cerrados y medidos antes de la animática | Regla ya en la orden |
-| Objetos de cartón | 0: Producción los dibuja en el motor, a medida para cada video (telescopio, torre de PC, caja registradora) | Sin medir | **Biblioteca de objetos** con parámetros (forma, proporción, color medido); el Creador da forma, proporciones y colores, Producción dibuja | Por hacer (Producción) |
-| Entornos | 0–2: se escriben a mano, uno por video; una vez escritos se reutilizan (los de `motor_de_accion/entornos/`) | Sin medir | Un entorno por tanda; catálogo con paleta y contraste ya medidos contra Tin, Tan, el rival y los objetos | Por hacer (Producción) |
-| Contraste de color | 2: `revisar_color.py` | — | Que corra solo al registrar una pieza nueva | Por hacer |
+| Ideas de personaje de palitos | 2: `fabrica.py candidatos` (ficha de datos → hoja de contacto con revisión automática) | 4,5 min los 24 | Que la orden de tanda traiga una línea por pieza | Hecho |
+| Lámina completa de un personaje de palitos (4 estilos, 7 poses, 4 expresiones, cabezas para el motor) | 2: `fabrica.py personaje` | 2 a 6 min cada una; 6 a la vez, 8 min | Dibujar más rápido (hoy cada celda tarda segundos) | Hecho |
+| Tin, Tan y el rival por universo (portal) | 2: `fabrica.py universo` desde `personajes/universos/universos.json` | 11 min los cuatro (3,5 a 7,5 min cada uno) | Que Producción los lleve al motor (ropa y cabezas por paleta) | Dibujo hecho; falta el sí del dueño y el motor |
+| Personaje nuevo con concepto (como el rival) | 1: método 3, vueltas con el dueño | Sin medir (el rival: dos vueltas) | La fábrica da los candidatos de la primera vuelta | Parcial |
+| Personaje que no es de palitos (animal, objeto que actúa, mascota con volumen) | 0: dibujo a medida o generación con créditos | Sin medir | Biblioteca de cuerpos (cuadrúpedo, ave, objeto con cara) | Por hacer |
+| Objetos de cartón que no actúan | 0: Producción los dibuja en el motor; el Creador da forma, proporciones y colores medidos | Sin medir | Biblioteca de objetos con parámetros | Por hacer (Producción) |
+| Entorno del motor | 2: `fabrica.py entorno` (ficha → `.js` del motor → lámina en 3 paletas); 21 piezas de utilería de cajas | 30 a 73 s cada uno; uno de 60 piezas, 48 s | Piezas con curvas y textura; que el contraste se mida solo | Hecho para entornos de cajas |
+| Lámina de un entorno que ya existe | 2: `fabrica.py entorno-existente` | 35 a 73 s | Mostrarla al dueño antes de producir (bloqueante) | Hecho |
+| Fondo real con el cartón encima | 1–2: `fabrica.py real`; la foto se elige a mano y `suelo`, `alto` y `sol` se ponen a ojo | 52 s las cuatro | Video de fondo (Producción); piso y luz detectados solos | Imagen fija hecha |
+| Registrar un personaje nuevo en el motor | 0: hay que editar `escena.html` a mano | Sin medir | Que el motor lea las proporciones y la ropa de la ficha | Por hacer (Producción) |
+| Contraste de color | 2: la fábrica lo mide contra las 3 paletas; `revisar_color.py` | Incluido | Medirlo sobre fondo real, zona por zona | Parcial |
 
 ## 3. Generador de prompts
 

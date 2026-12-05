@@ -1,0 +1,372 @@
+[
+ {
+  "forma": "ancho",
+  "color": "#E8B33B",
+  "ojos": "punto",
+  "mano": 1,
+  "id": "cand_1_01",
+  "accesorios": [
+   {
+    "tipo": "lazo",
+    "color": "#4A3A30",
+    "color2": "#9C6A44"
+   },
+   {
+    "tipo": "corbata",
+    "color": "#23615D"
+   }
+  ]
+ },
+ {
+  "forma": "rombo",
+  "color": "#4AA3C7",
+  "ojos": "lentes",
+  "mano": -1,
+  "objeto": "#7C4DCC",
+  "objeto_punta": "#9C6A44",
+  "id": "cand_1_02",
+  "accesorios": [
+   {
+    "tipo": "gorro",
+    "color": "#9C6A44",
+    "color2": "#FFF8EC"
+   },
+   {
+    "tipo": "bufanda",
+    "color": "#9C6A44"
+   }
+  ]
+ },
+ {
+  "forma": "trapecio",
+  "color": "#7C4DCC",
+  "ojos": "pestana",
+  "mano": -1,
+  "id": "cand_1_03",
+  "accesorios": []
+ },
+ {
+  "forma": "hexagono",
+  "color": "#B8B24A",
+  "ojos": "lentes",
+  "mano": -1,
+  "id": "cand_1_04",
+  "accesorios": [
+   {
+    "tipo": "gorra",
+    "color": "#FFF8EC",
+    "color2": "#4A3A30"
+   }
+  ]
+ },
+ {
+  "forma": "rombo",
+  "color": "#5B5F97",
+  "ojos": "punto",
+  "mano": -1,
+  "id": "cand_1_05",
+  "accesorios": [
+   {
+    "tipo": "gorro",
+    "color": "#7A4B2A",
+    "color2": "#9C6A44"
+   },
+   {
+    "tipo": "bigote",
+    "color": "#FFF8EC"
+   }
+  ]
+ },
+ {
+  "forma": "cuadrado",
+  "color": "#D94F8C",
+  "ojos": "raya",
+  "mano": 1,
+  "id": "cand_1_06",
+  "accesorios": []
+ },
+ {
+  "forma": "circulo",
+  "color": "#B8B24A",
+  "ojos": "grande",
+  "mano": 1,
+  "id": "cand_1_07",
+  "accesorios": [
+   {
+    "tipo": "cuernos",
+    "color": "#C9932A",
+    "color2": "#2B2420"
+   }
+  ]
+ },
+ {
+  "forma": "triangulo_invertido",
+  "color": "#C8553D",
+  "ojos": "pestana",
+  "mano": -1,
+  "objeto": "#3F8F5F",
+  "objeto_punta": "#FFF8EC",
+  "id": "cand_1_08",
+  "accesorios": [
+   {
+    "tipo": "pelo_pincho",
+    "color": "#FFF8EC",
+    "color2": "#4A3A30"
+   },
+   {
+    "tipo": "bufanda",
+    "color": "#7C4DCC"
+   }
+  ]
+ },
+ {
+  "forma": "gota",
+  "color": "#E8B33B",
+  "ojos": "lentes",
+  "mano": 1,
+  "id": "cand_1_09",
+  "accesorios": [
+   {
+    "tipo": "cuernos",
+    "color": "#2B2420",
+    "color2": "#23615D"
+   }
+  ]
+ },
+ {
+  "forma": "trapecio",
+  "color": "#5B5F97",
+  "ojos": "grande",
+  "mano": 1,
+  "id": "cand_1_10",
+  "accesorios": [
+   {
+    "tipo": "auriculares",
+    "color": "#C9932A",
+    "color2": "#4A3A30"
+   }
+  ]
+ },
+ {
+  "forma": "gota",
+  "color": "#3F8F5F",
+  "ojos": "punto",
+  "mano": 1,
+  "id": "cand_1_11",
+  "accesorios": [
+   {
+    "tipo": "pelo_pincho",
+    "color": "#FFF8EC",
+    "color2": "#23615D"
+   }
+  ]
+ },
+ {
+  "forma": "rombo",
+  "color": "#7C4DCC",
+  "ojos": "pestana",
+  "mano": 1,
+  "id": "cand_1_12",
+  "accesorios": [
+   {
+    "tipo": "gorra",
+    "color": "#2B2420",
+    "color2": "#4A3A30"
+   }
+  ]
+ },
+ {
+  "forma": "triangulo_invertido",
+  "color": "#7C4DCC",
+  "ojos": "lentes",
+  "mano": 1,
+  "id": "cand_1_13",
+  "accesorios": [
+   {
+    "tipo": "rodete",
+    "color": "#FFF8EC",
+    "color2": "#23615D"
+   }
+  ]
+ },
+ {
+  "forma": "ancho",
+  "color": "#C8553D",
+  "ojos": "lentes",
+  "mano": 1,
+  "objeto": "#C8553D",
+  "objeto_punta": "#FFF8EC",
+  "id": "cand_1_14",
+  "accesorios": [
+   {
+    "tipo": "orejas",
+    "color": "#7A4B2A",
+    "color2": "#FFF8EC"
+   },
+   {
+    "tipo": "bufanda",
+    "color": "#2B2420"
+   }
+  ]
+ },
+ {
+  "forma": "gota",
+  "color": "#3A6FD8",
+  "ojos": "raya",
+  "mano": 1,
+  "id": "cand_1_15",
+  "accesorios": [
+   {
+    "tipo": "cuernos",
+    "color": "#C9932A",
+    "color2": "#2B2420"
+   }
+  ]
+ },
+ {
+  "forma": "triangulo",
+  "color": "#B8B24A",
+  "ojos": "raya",
+  "mano": 1,
+  "objeto": "#3F8F5F",
+  "objeto_punta": "#2B2420",
+  "id": "cand_1_16",
+  "accesorios": [
+   {
+    "tipo": "rodete",
+    "color": "#C9932A",
+    "color2": "#4A3A30"
+   },
+   {
+    "tipo": "corbata",
+    "color": "#2B2420"
+   }
+  ]
+ },
+ {
+  "forma": "cuadrado",
+  "color": "#E8B33B",
+  "ojos": "pestana",
+  "mano": -1,
+  "objeto": "#3F8F5F",
+  "objeto_punta": "#2B2420",
+  "id": "cand_1_17",
+  "accesorios": [
+   {
+    "tipo": "antena",
+    "color": "#23615D",
+    "color2": "#7A4B2A"
+   }
+  ]
+ },
+ {
+  "forma": "cuadrado",
+  "color": "#5B5F97",
+  "ojos": "punto",
+  "mano": 1,
+  "id": "cand_1_18",
+  "accesorios": [
+   {
+    "tipo": "sombrero",
+    "color": "#9C6A44",
+    "color2": "#9C6A44"
+   },
+   {
+    "tipo": "coleta",
+    "color": "#C9932A"
+   }
+  ]
+ },
+ {
+  "forma": "circulo",
+  "color": "#D94F8C",
+  "ojos": "punto",
+  "mano": -1,
+  "objeto": "#7C4DCC",
+  "objeto_punta": "#2B2420",
+  "id": "cand_1_19",
+  "accesorios": [
+   {
+    "tipo": "gorro",
+    "color": "#9C6A44",
+    "color2": "#23615D"
+   },
+   {
+    "tipo": "coleta",
+    "color": "#C9932A"
+   }
+  ]
+ },
+ {
+  "forma": "gota",
+  "color": "#5B5F97",
+  "ojos": "punto",
+  "mano": 1,
+  "id": "cand_1_20",
+  "accesorios": [
+   {
+    "tipo": "orejas",
+    "color": "#23615D",
+    "color2": "#2B2420"
+   }
+  ]
+ },
+ {
+  "forma": "cuadrado",
+  "color": "#B8B24A",
+  "ojos": "punto",
+  "mano": 1,
+  "id": "cand_1_21",
+  "accesorios": [
+   {
+    "tipo": "lazo",
+    "color": "#7A4B2A",
+    "color2": "#C9932A"
+   }
+  ]
+ },
+ {
+  "forma": "triangulo",
+  "color": "#7C4DCC",
+  "ojos": "grande",
+  "mano": -1,
+  "id": "cand_1_22",
+  "accesorios": []
+ },
+ {
+  "forma": "ancho",
+  "color": "#8C6A3F",
+  "ojos": "pestana",
+  "mano": -1,
+  "objeto": "#9B3D5A",
+  "objeto_punta": "#2B2420",
+  "id": "cand_1_23",
+  "accesorios": [
+   {
+    "tipo": "orejas",
+    "color": "#FFF8EC",
+    "color2": "#4A3A30"
+   }
+  ]
+ },
+ {
+  "forma": "hexagono",
+  "color": "#5B5F97",
+  "ojos": "grande",
+  "mano": -1,
+  "objeto": "#8C6A3F",
+  "objeto_punta": "#2B2420",
+  "id": "cand_1_24",
+  "accesorios": [
+   {
+    "tipo": "orejas",
+    "color": "#23615D",
+    "color2": "#23615D"
+   },
+   {
+    "tipo": "bigote",
+    "color": "#4A3A30"
+   }
+  ]
+ }
+]
