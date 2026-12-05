@@ -70,6 +70,27 @@ El Generador no empieza sin estas seis cosas. Si falta una, la pide; no la supon
 Regla general: **lo que toca identidad, hechos o reglas del universo bloquea; lo que es construcción (entorno, efecto,
 sonido) viaja como pedido dentro del paquete.**
 
+## 5. Elegir el estilo de dibujo y el tipo de animación (paso G2b; dueño, 2026-12-05)
+
+> Textual: «eso lo decide el Generador de prompts con base a los estilos disponibles y las estadísticas que arrojó el
+> motor». Y el 2026-12-05, en esta conversación: «con base [en el] tema del video y nicho elijas el tipo de animación».
+
+Va después del inventario de piezas (G2) y antes de la dirección (G4). Se decide una vez por video y se anota en el brief
+(«Decisiones del equipo») con la razón de cada criterio y los estilos descartados.
+
+| # | Criterio | De dónde sale | Qué pesa |
+|---|---|---|---|
+| 1 | **Disponible** | `canales/<canal>/ESTILOS_DE_DIBUJO.md` (lo mantiene el Creador de personajes) | Solo se elige un estilo del catálogo. Si le falta una pose o el rival, se abre `plantillas/pedido_de_personaje.md`; el estilo sin hojas aprobadas por el dueño bloquea producir ese tramo, no el paquete |
+| 2 | **Tema** | Los hechos del video y su forma (A16) | El estilo tiene que ayudar a mostrar el hecho sin cifras (A15, A18): qué explica mejor esa imagen |
+| 3 | **Nicho y forma que rinde** | Puntuación y contraste del Motor (`MOTOR_DE_CONTENIDO.md`, 7b): nivel de pago del nicho y cómo se ven los videos que rinden en YouTube sobre ese tema | El aspecto que ese público reconoce; lo que rinde es oferta, se dice así |
+| 4 | **Estadísticas del canal** | Lectura por la API (`herramientas/leer_studio_api.py`): retención y vistas interesadas de los videos ya publicados con cada estilo | Cuando haya dos videos o más por estilo, manda este criterio. **Hoy no hay ninguno medido** fuera de `palitos`: se dice y no se inventa |
+| 5 | **Cambio visible** (si hay portal, A17) | Director de fotografía: diferencia de luminancia y de trazo entre los dos lados | El cruce tiene que leerse en un teléfono |
+| 6 | **Producción** | Catálogo de estilos y `motor_de_accion/` | Si el estilo corre en el motor; una técnica nueva por video |
+| 7 | **No repetir** | Los dos videos anteriores | La técnica de llegada no se repite de un video al siguiente |
+
+Lo que el estilo nunca cambia: los rasgos y colores de los personajes, la firma, los subtítulos y las fuentes. Después de
+publicar, la fila del video en la lectura de estadísticas lleva su estilo, para que el criterio 4 empiece a tener datos.
+
 ## Dónde termina este método (dueño, 2026-11-26)
 
 En la entrega del paquete de prompt validado a producción, anotada en `COORDINACION.md`. El Generador no genera voz, no
