@@ -15,11 +15,13 @@
   "archivo": "sol.png",
   "diametro_km": 1392000,
   "tierras_a_lo_ancho": 109,
-  "fuente": "NASA; el Motor relee la cifra"
+  "fuente": "NASA Space Place, «about 109 times wider than Earth», https://spaceplace.nasa.gov/sun-compare/en/ (releído por el Motor, 2026-12-05)"
  },
  "estrella_gigante": {
   "archivo": "estrella_gigante.png",
-  "soles_a_lo_ancho": "≈ 2000; hecho por releer por el Motor",
+  "soles_a_lo_ancho": 2000,
+  "fuente": "ESO, «roughly 2,000 times the size of our Sun», https://www.eso.org/public/news/eso2417/ (2024-11-21; releído por el Motor, 2026-12-05)",
+  "uso": "solo en tarjeta, con su fecha",
   "no_decir": "«la estrella más grande»"
  }
 }

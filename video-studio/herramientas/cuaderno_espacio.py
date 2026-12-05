@@ -271,9 +271,10 @@ ESCALAS = {
             "la cifra real la dicen la voz y la tarjeta. Cada disco mide 956 px de diámetro dentro de un PNG de 1024.",
     "tierra": {"archivo": "tierra.png", "diametro_km": 12756, "fuente": "NASA NSSDCA"},
     "jupiter": {"archivo": "jupiter.png", "diametro_km": 142984, "tierras_a_lo_ancho": 11.2, "fuente": "NASA NSSDCA"},
-    "sol": {"archivo": "sol.png", "diametro_km": 1392000, "tierras_a_lo_ancho": 109, "fuente": "NASA; el Motor relee la cifra"},
-    "estrella_gigante": {"archivo": "estrella_gigante.png", "soles_a_lo_ancho": "≈ 2000; hecho por releer por el Motor",
-                         "no_decir": "«la estrella más grande»"},
+    "sol": {"archivo": "sol.png", "diametro_km": 1392000, "tierras_a_lo_ancho": 109, "fuente": "NASA Space Place, «about 109 times wider than Earth», https://spaceplace.nasa.gov/sun-compare/en/ (releído por el Motor, 2026-12-05)"},
+    "estrella_gigante": {"archivo": "estrella_gigante.png", "soles_a_lo_ancho": 2000,
+                         "fuente": "ESO, «roughly 2,000 times the size of our Sun», https://www.eso.org/public/news/eso2417/ (2024-11-21; releído por el Motor, 2026-12-05)",
+                         "uso": "solo en tarjeta, con su fecha", "no_decir": "«la estrella más grande»"},
 }
 
 
