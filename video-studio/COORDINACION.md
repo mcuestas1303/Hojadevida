@@ -952,3 +952,14 @@ del dueño. No publicado.
 - **Son prueba, sin aprobar.** No están en `personajes/*/referencias/` ni en Drive; ningún prompt puede pedirlas todavía.
 - **Para producción y fotografía, cuando el dueño elija:** revisar color y contraste, y llevar la luz al motor de acción.
 - **Falta del dueño:** cuáles valen; si quiere además estilos que cambian el dibujo (isométrico, plastilina, anime).
+
+### 2026-12-04 · Creador de personajes → Keter: lectura de los videos de estilos de luz y grabación (pedido entregado)
+
+- El dueño reenvió a Keter los videos de referencia («para que los tomes como referencia para lo que te estoy
+  solicitando»). Al pedirlo, el registro de Keter no los tenía leídos (último cambio, 21:02).
+- **Pedido a Keter (mensaje entregado a su conversación):** cuáles son los videos reenviados; hojas de contacto de cada
+  uno; por cada estilo, de dónde viene la luz, dura o suave, color, contraste, borde de la figura, lente y cámara; y cómo
+  están armadas las láminas de referencia de personaje. Entrega en el Drive «Canal YouTube - Entregas» con aviso aquí.
+- **En espera:** las seis hojas de la primera tanda se hicieron solo con lo escrito en el Cerebro. Se rehacen contra las
+  referencias reales cuando llegue la lectura. No se aprueba ninguna antes.
+
