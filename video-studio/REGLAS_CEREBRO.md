@@ -430,3 +430,23 @@ A la pregunta de Producción «¿Confirmás que cambie la puerta a firmas por mo
 firmadas en `motor_de_accion/banco/firmas.md` (sobre el sha256 actual de cada archivo) más los controles automáticos en PASA.
 Lo que no cambia: sin PASA no se presenta nada; una escena nueva, un cambio al molde o algo hecho a medida piden las cinco
 firmas. Límite dicho al dueño: en la vía 2 ningún oficio mira la pieza entera; el control no ve color ni si se entiende.
+## Sistematizar y repetir en ciclo es el método principal; y decisiones de la tanda 02 (dueño, 2026-12-05)
+
+- Textual: «Esta bien contabilizar pero el metod que considero mas importante es sistematizar y loopear».
+- A las tres decisiones pendientes de la orden de tanda 02 (1: dos formas alternadas y una sola técnica de llegada por
+  tanda; 2: ≈ 3 créditos de voz del short 6; 3: ver y oír el short 5 antes de sacar el molde), textual: «1. si, 2. si
+  esta bien hay que buscar alternativas para loopear la voz y bajar el costo por video sin perder la calidad, 3. si».
+- **Qué rige:** A16 y A17 se leen por tanda (cada video sigue cruzando el portal; la técnica de llegada es la misma en
+  la tanda y cambia de una tanda a otra). La voz entra a la lista de sistematización como «voz en ciclo»
+  (`costos/sistematizacion.md`, candidato 8). Método: `MOTOR_DE_CONTENIDO.md`, sección 9d.
+- **Lección transferible:** medir dice dónde está el costo; lo que lo baja es subir cada paso repetido de «a mano» a
+  plantilla, programa, cadena y ciclo, y hacerlo en cada lote.
+
+## Sistematizar sin perder calidad (regla del dueño, 2026-12-05)
+
+- Textual: «Sistematizar y loopear deben ser diseñados de manera que no se pierda la calidad que ya te dije que buscamos».
+- **Qué rige:** seis condiciones (Q1 a Q6, `MOTOR_DE_CONTENIDO.md`, sección 9d): el paso sistematizado da igual o mejor
+  resultado que a mano; los controles de calidad se automatizan, no se saltan; al banco solo entra lo firmado; lo que el
+  espectador ve cambia en cada video; una mirada humana por tanda; si la calidad baja, el escalón se deshace.
+- **Lección transferible:** toda mejora de costo lleva dos metas, la de costo y la de calidad que no puede empeorar.
+

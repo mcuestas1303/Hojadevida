@@ -1,7 +1,7 @@
 # Orden de tanda — Tin & Tan · tanda 02 · 2026-12-05
 
 > La emite el Motor de contenido (`MOTOR_DE_CONTENIDO.md`, sección 9b; plantilla `plantillas/orden_de_tanda.md`).
-> **Estado: versión 0.3, en planificación** (2026-12-05: correcciones de Producción y del Generador, sección 9). Nadie gasta créditos ni produce por esta orden hasta que estén cerradas las
+> **Estado: versión 0.4: las cuatro decisiones del dueño están tomadas (sección 8); falta el elenco del Creador.** Antes, versión 0.3 (2026-12-05: correcciones de Producción y del Generador, sección 9). Nadie gasta créditos ni produce por esta orden hasta que estén cerradas las
 > tres decisiones del dueño (sección 8) y el elenco (sección 4).
 > Pedido del dueño (2026-12-05): «Esta semana necesito que quede planificado y si es posible implementado lo de la
 > generación de prompts, de personajes, y del equipo audiovisual en masa. Vos solo el director de orquesta […] está
@@ -124,9 +124,9 @@ avisa al Motor. Rehacer una pieza, gastar créditos, instalar y publicar siguen 
 | # | Decisión | Qué propone el equipo | Qué ahorra |
 |---|---|---|---|
 | 1 | Firmas por molde — **APROBADA por el dueño el 2026-12-05** («Sí apruebo…») | Los cinco oficios firman el molde y cada escena nueva; lo ya firmado lo vigila el control automático | De ≈ 1,3 M a ≤ 0,5 M de tokens por video (hipótesis) |
-| 2 | Cuánto varía cada video | Dos formas alternadas por tanda. Cada video sigue cruzando el portal, pero la técnica de llegada es la misma en los cinco videos de la tanda y cambia de una tanda a otra (A16 y A17) | Una dirección y un entorno en vez de cinco |
-| 3 | Voz del short 6 | Autorizar ≈ 3 créditos cuando Producción los cotice | Es la pieza con la que se prueba el molde |
-| 4 | Mirar y oír el short 5 | Que una persona lo vea antes de sacar el molde de él | Evita copiar cinco veces un defecto |
+| 2 | Cuánto varía cada video — **APROBADA por el dueño el 2026-12-05** («1. si») | Dos formas alternadas por tanda. Cada video sigue cruzando el portal, pero la técnica de llegada es la misma en los cinco videos de la tanda y cambia de una tanda a otra (A16 y A17) | Una dirección y un entorno en vez de cinco |
+| 3 | Voz del short 6 — **APROBADA** («2. si esta bien hay que buscar alternativas para loopear la voz y bajar el costo por video sin perder la calidad»). Producción cotiza y dice el número antes de generar | Autorizar ≈ 3 créditos cuando Producción los cotice | Es la pieza con la que se prueba el molde |
+| 4 | Mirar y oír el short 5 — **el dueño dijo que sí** («3. si») | Que una persona lo vea antes de sacar el molde de él | Evita copiar cinco veces un defecto |
 
 ## 9. Correcciones recibidas
 
