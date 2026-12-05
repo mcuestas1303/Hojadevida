@@ -823,8 +823,12 @@ Lo que sí es método, y por eso está aquí:
 4. **Poco:** por video, una clave de estructura y como mucho dos de número.
 5. **En conteos y en la forma del plano; nunca reproduciendo un símbolo, un diagrama reconocible, un nombre ni una letra.**
 6. **Con respeto** por la tradición de origen: no como chiste, no pegada al rival como burla, sin prometer nada.
-7. **Exacto y comprobado por programa:** los números van sobre elementos declarados (no sobre lo que trae una foto) y
-   Producción los comprueba contra `eventos.json` antes de pedir firmas (`control_de_forma.py`, por construir).
+7. **El número se persigue, no se impone** (dueño, 2026-12-05: «no seas rígido en todo si salen 208 fotogramas esta
+   bien persigue esa logica pero no límites la acción q eso se puede reflejar de otra forma»). Los números van sobre
+   elementos declarados (no sobre lo que trae una foto) y Producción los **mide y reporta** contra `eventos.json`
+   (`control_de_forma.py`, por construir): una diferencia pequeña se anota, no frena. Si cumplir el número limita la
+   acción, el ritmo o la retención, **manda la acción** y la clave se refleja de otra forma (otra cuenta, otra forma del
+   plano). Lo que sí frena siempre es lo de las reglas 1 a 3 y 5.
 8. No cambia la puntuación del tema (7b) ni el título, y pasa el filtro 5b como todo lo demás.
 
 **Cómo viaja:** la orden de tanda lleva solo instrucciones ejecutables («N elementos», «el plano final tiene tal

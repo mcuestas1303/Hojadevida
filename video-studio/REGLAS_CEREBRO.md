@@ -582,3 +582,14 @@ Sus palabras textuales y el contenido de la regla son secretos del universo y es
 - **Lección del error (Motor, 2026-12-05):** la primera versión de esta regla se escribió con todas las letras en
   archivos que se suben a un repositorio público. Lo que es secreto se escribe primero en la carpeta privada; al
   repositorio solo va el método.
+
+### Precisiones del dueño sobre las claves (2026-12-05)
+
+- Historial del repositorio: «Dejemolo asi de momento y veamos como guardamos todo por si mas adelante hay q hacer algun
+  cambio». No se reescribe; la lista de commits a limpiar, si algún día se decide, está en la carpeta privada.
+- Carpeta privada: autorizó al Motor a escribir en ella («Si te autorizo»).
+- Números: «no seas rígido en todo si salen 208 fotogramas esta bien persigue esa logica pero no límites la acción q eso
+  se puede reflejar de otra forma». El número se persigue, no se impone (motor 9i, regla 7).
+- **Lección transferible:** una regla de forma sirve mientras ayuda a la obra; cuando empieza a limitarla, se cumple su
+  intención de otra manera.
+
