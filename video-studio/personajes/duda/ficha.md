@@ -140,7 +140,7 @@ cerrada (C7), fila en el registro (C8), dibujo en el motor (C9).
 | Revisión del `revisor-de-atencion` (C3): nunca se hizo; el personaje nació dentro del Generador antes de existir el método | Creador de personajes | No: el dueño ya aprobó la hoja. Se hace para dejar medido a qué público le habla |
 | Hoja en fucsia neón sobre fondo de noche: la hoja aprobada está en tinta oscura | Creador de personajes, por código, 0 créditos | No |
 | Volver a exportar los dibujos del rival de la hoja B, que aún llevan el lila anterior | Producción (lo tiene anotado en `COORDINACION.md`, 2026-11-27) | Sí para el render del short 5 |
-| Fucsia también en las hojas claras, o solo en la hoja Noche | El dueño | No |
+| Fucsia también en las hojas claras, o solo en la hoja Noche | **Resuelto para el collage sobre papel claro (dueño, 2026-12-05):** fucsia `#FF2BD6` con contorno de tinta de 4 px; fundamento en `cambios/2026-12-04_tin_y_tan_en_otros_estilos.md`. Las hojas A y C siguen sin decidir | No |
 
 ## Historia: versión 1 (sin efecto)
 
