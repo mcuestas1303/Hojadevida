@@ -427,6 +427,11 @@ marca algún otro par, se aplica el mismo filete (reserva), sin cambiar rasgos n
   tinta y la forma (madeja con rizo y dos huecos contra figura de palitos), y nunca comparten recorte.
 - **Nota de reserva:** si en la prueba en teléfono el rival no se distingue del papel, entra el magenta `#C4147F` (Y 0,1377; 4,64:1
   sobre el papel; contorno de tinta de 3 px) por solicitud de cambio.
+- **El contorno va solo en la silueta exterior** (cabeza, rizo y cuerpo), no en cada hilo de la madeja: medido el 2026-12-05 sobre la
+  hoja corregida, la cabeza pasa de `#B02296` a `#D52FB5` y el contraste se mantiene sobre 3:1 (3,55:1 la cabeza; 3,17:1 el cuerpo a
+  90 px, el punto más justo). Detalle en `evaluacion_rival_lado_b.md`, sección 6.
+- **Dueño (2026-12-05), textual:** «Prefiero fucsia, pero basado en estadísticas o psicología». Fundamento en
+  `video-studio/cambios/2026-12-04_tin_y_tan_en_otros_estilos.md`. No hay estadística del canal que compare colores: es hipótesis.
 - El humo de la salida (f813–f819) usa el tono del rival; el asterisco, tinta.
 
 **Cómo se ven Tin, Tan y el rival.** Mismos rasgos, mismos colores, mismas expresiones y poses (no se toca `palitos.py` ni el rizo ni los dos huecos). Cambia:

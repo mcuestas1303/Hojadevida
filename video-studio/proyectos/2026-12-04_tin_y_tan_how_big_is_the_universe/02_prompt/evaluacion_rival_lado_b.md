@@ -64,3 +64,39 @@ acercarse a `#FF2BD6` sin que el contraste baje de 3:1.
 
 **Qué lo cambiaría:** que en la prueba en un teléfono real (f264–f292 y el alejamiento final) el rival no se distinga del
 papel, o que `revisar_color.py` sobre el render dé menos de 3:1. Entonces entra B por solicitud de cambio.
+
+## 6. Segunda medición: hoja corregida, contorno solo en la silueta (2026-12-05)
+
+El Creador de personajes rehízo la hoja (commit `86967f5`): el contorno de tinta va solo en la silueta exterior de la
+cabeza, el rizo y el cuerpo. Se midieron la hoja anterior y la nueva **con un mismo guion** (figura «frente», píxeles de
+color y de tinta separados por distancia de color; el contraste es el del color medio de la figura contra el papel
+`#F3E9D2`). Ese guion no es idéntico al de la sección 2, así que sus cifras no se comparan con aquellas: se comparan
+entre sí, antes y después.
+
+| Rival A (fucsia) | Hoja anterior | Hoja corregida |
+|---|---|---|
+| Tinta por cada píxel de color, en la cabeza | 0,87 | **0,22** |
+| Color medio de la cabeza | `#B02296` | **`#D52FB5`** |
+| Contraste de la cabeza contra el papel | 4,94:1 | 3,55:1 |
+| Color medio del trazo del cuerpo | `#B5239A` | `#BC28A0` |
+| Contraste del cuerpo a 500 y 330 px | 4,75:1 | 4,41:1 |
+| Contraste del cuerpo a 170 px | 4,00:1 | 3,79:1 |
+| Contraste del cuerpo a 90 px | 3,49:1 | **3,17:1** |
+
+Rival B (reserva) en la hoja corregida: cabeza `#A81E70`, 5,65:1; cuerpo 6,46:1 y 3,98:1 a 90 px.
+La simulación de daltonismo de la sección 3 no cambia: depende de los colores planos, no del dibujo.
+
+**Resultado: la corrección cumple lo pedido.** La cabeza se acerca al fucsia de la ficha (`#FF2BD6`) y el contraste no
+baja de 3:1 en ningún tamaño medido. **El rival A se queda.**
+
+**Límite que hay que vigilar:** a 90 px de alto el cuerpo queda en 3,17:1, con poco margen. En el video el rival no baja
+de ese tamaño salvo en el alejamiento final; ahí producción lo comprueba con `revisar_color.py` sobre el render y en el
+teléfono. Si da menos de 3:1, primero se engrosa el contorno del cuerpo; cambiar de color pide solicitud de cambio.
+
+**Lo que sigue sin medirse:** el render en movimiento y un teléfono real.
+
+## 7. Lo que dijo el dueño (2026-12-05)
+
+Textual, en la conversación del Creador de personajes: «Prefiero fucsia, pero basado en estadísticas o psicología».
+Coincide con el veredicto. El fundamento está en `video-studio/cambios/2026-12-04_tin_y_tan_en_otros_estilos.md`
+(contrastes medidos y cuatro reglas del manual). No hay estadística del canal que compare colores: va como hipótesis.
