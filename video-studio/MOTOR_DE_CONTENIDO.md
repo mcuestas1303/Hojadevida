@@ -776,12 +776,29 @@ el título. Quien lo reconoce lo comenta, lo pausa o vuelve a ver; quien no, no 
    como mucho uno «de la semana» por video.
 7. **Medida.** De 2 a 4 por Short y hasta uno por bloque en el largo; nunca tapan a los personajes ni la tarjeta de dato.
 
+**Precisiones del Generador (2026-12-05), que cierran huecos de las reglas 3 a 5:**
+- **La forma también es marca.** Un producto reconocible va de fondo y de paso: no es el centro del plano, no recibe
+  golpes, no se muestra fallando, nadie lo usa ni lo promociona; sin nombre ni lema. Una bandera, como banderín genérico.
+- **Personas reales, ninguna.** Ni cara, ni silueta, ni peinado, ni frase. El guiño es un objeto o un lugar.
+- **La broma nunca va** en el fotograma 0 (es la portada), ni junto a una tarjeta de dato, ni con acabado de foto.
+- **No entra:** tragedias, muertes, salud, elecciones y partidos, religión, menores. Parte del público del canal es
+  adolescente (dato de Studio, en palabras). Cada guiño pasa el filtro 5b por separado. **Sin comprobar todavía:** si un
+  tema controvertido que solo aparece de fondo limita los anuncios; hasta leerlo en la fuente oficial, se evita.
+- **Vigencia en el formato largo:** los recortes salen uno por día durante semanas; un guiño de noticia puede caducar
+  antes del último. El recorte que sale después de la fecha de vigencia va sin ese guiño.
+- **En la orden, por guiño:** qué es, clase, fuente si es real, fecha de vigencia y el renglón del 5b ya pasado.
+
 **El radar de guiños (el cerebro vivo).** `comercial/radar_de_guinos.md` es un banco que se alimenta en el barrido
 semanal del Motor (el mismo de la demanda): por cada entrada — el guiño, dónde encaja (lugar o tema), por qué engancha,
 el hecho real que hay detrás con fuente y fecha, clase (real o broma), vigencia, riesgo (marca, persona, controversia)
 y cómo se hace (se produce o se integra, motor 9g). En cada barrido se añaden los nuevos y se dan de baja los vencidos.
 La orden de tanda toma de ahí los guiños de cada video (plantilla, sección 3) y el Generador los escribe como detalle
 de cuadro, no como línea.
+
+**Cómo entra en el cuadro (Producción, sin probar):** cada guiño es un «objeto de paso» pegado a su parada (PNG con
+transparencia ≥ 512 px, posición, tamaño, capa y clase); se encoge y cruza solo con el alejamiento. Para leerse en
+teléfono necesita ≥ 8 % del ancho y ≥ 12–15 fotogramas visibles: cada guiño suma ≈ 0,5 s. No cae sobre la trayectoria
+del despedido ni sobre la tarjeta. Costo ≈ ⅓ de «prueba» dentro de la prueba de empalme.
 
 **Quién hace qué.** El Motor mantiene el radar y elige. El Creador dibuja o evoca la pieza y vigila marcas. El
 Generador la coloca en el brief sin nombrarla. Producción la pone en el cuadro y continuidad comprueba que no se

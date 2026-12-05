@@ -440,6 +440,13 @@
    "nombre": "Recursos reales del espacio con licencia",
    "ruta": "video-studio/estudios/2026-12-05_recursos_reales_del_espacio.md",
    "estado": "fuentes leídas; nada descargado: la lista espera el sí del dueño"
+  },
+  {
+   "id": "radar_guinos",
+   "tipo": "comercial",
+   "nombre": "Radar de guiños",
+   "ruta": "video-studio/comercial/radar_de_guinos.md",
+   "estado": "primera carga (espacio, 15 entradas); varias fuentes por releer antes de usar"
   }
  ],
  "links": [
@@ -1143,6 +1150,12 @@
    "source": "dueno",
    "target": "est_recursos_espacio",
    "verbo": "pidió integrar recursos de fuera, de donde sale",
+   "certeza": "hecho"
+  },
+  {
+   "source": "dueno",
+   "target": "radar_guinos",
+   "verbo": "pidió los detalles vivos que alimenta",
    "certeza": "hecho"
   }
  ]
