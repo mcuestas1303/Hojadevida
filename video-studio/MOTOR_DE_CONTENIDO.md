@@ -660,9 +660,13 @@ un adorno ni repetirse. **La pelea se integra a la explicación:** cada golpe ha
   bloque y que **dos filas seguidas no repiten jugada + consecuencia**.
 - **Se construye por tanda lo que la tanda usa**, no la docena de jugadas antes. Costo estimado por Producción en
   «pruebas» (1 prueba = lo que costó la prueba del 5 dic; se vuelve número cuando anote tokens en `costos/registro.csv`):
-  gancho con parámetros 0,3 · rebote contra pared 0,3 · remate 0,2 · proyectil 0,5 (será tinta o el lápiz, que ya son
-  del canal) · combo aéreo 0,6 · agarre 0,7 · patada giratoria 1,0 con riesgo de que no convenza (el muñeco es de
+  gancho con parámetros 0,3 · rebote contra pared 0,3 · remate 0,2 · proyectil 0,5 (será **tinta**, dibujada con el lápiz; el lápiz
+  nunca es el proyectil ni un arma: es herramienta y firma) · combo aéreo 0,6 · agarre 0,7 · patada giratoria 1,0 con riesgo de que no convenza (el muñeco es de
   perfil): **se deja para el final**. Todo a 0 créditos.
+- **Quién hace qué jugada** lo fija `personajes/JUGADAS.md` (Creador): Tan pregunta → abre y coloca (agarre, barrida,
+  provoca el rebote, primeros golpes del combo aéreo); Tin responde → cierra (gancho ascendente, remate, último golpe del
+  combo); el rival empuja, crece y aparta, nunca remata. Un remate por pelea; termina cuando el rival se borra. De ahí
+  salen las columnas «pega» y «recibe» de la tabla.
 - **Primer caso, tamaños del universo:** falta el entorno «espacio» con láminas que se encogen (1,5–2), poses de vuelo de
   Tin y Tan (0,4; tocan la ficha → Creador) y cámara que sigue al rival hacia el fondo (0,2): 2,5–3 pruebas. Deja en el
   banco `despedido_por_escalas`, que sirve a cualquier tema de tamaños. Orden real de paradas: planeta → sistema solar →

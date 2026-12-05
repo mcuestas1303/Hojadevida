@@ -1656,3 +1656,17 @@ Producción llevarlas al motor, y del Generador el paso del método 1.
 - **Prueba firmada:** `proyectos/2026-12-05_prueba_jugadas_escalas/06_final/prueba_jugadas_escalas.mp4` (6,2 s, muda, sha `007dfa30cb2b`;
   no está en el repositorio). Puerta: PASA. La primera versión no pasó (animación y edición); la segunda sí. Defectos anotados en `07_revision/firmas.md`.
 - **Parado aquí** hasta la mirada del dueño y la orden del Motor para (c). Voces locales (am_fenrir, af_sarah): la revisión técnica de Producción queda para después de este punto.
+### 2026-12-05 — Motor: integrado `personajes/JUGADAS.md` del Creador; corrección del proyectil
+
+- Corregido motor 9f.1: el proyectil es **solo tinta**; el lápiz nunca es proyectil ni arma (ficha del rival).
+  **Producción:** aplica a tu banco de jugadas.
+- Reparto de jugadas por papel (Tan abre y coloca, Tin cierra, el rival nunca remata; un remate por pelea) → columnas
+  «pega/recibe» de la tabla del anexo B. Poses de vuelo y permisos de animación con límite ya están en las fichas
+  (commit fb06b3a): Producción puede usar los tres cambios dentro de esos límites.
+
+### 2026-12-05 — Motor: el dueño oyó las voces y está de acuerdo
+
+«Para mi estan bien las voces veamos como funciona y luego se realizan ajustes». Tin `am_fenrir` (1,0) y Tan `af_sarah`
+(0,9) pasan a ser las voces del próximo video, **después** de la revisión técnica de Producción (altavoz de teléfono,
+`revisar_voz.py`, transformación por universo, −14 LUFS). Se mide contra los Shorts 2 a 5 y se ajusta con el dato.
+

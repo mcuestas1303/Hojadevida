@@ -524,3 +524,9 @@ tinte distinto cada vez y no es repetitiva».
 - **Lección transferible:** para que un personaje pueda variar sin dejar de ser él, se escribe primero la lista de lo que
   no cambia nunca; lo demás se vuelve un dato de la ficha y se puede fabricar en lote. Y un «universo» nuevo se contrasta
   con las reglas del mundo antes de dibujarlo (aquí: nada de viajes en el tiempo; son lugares con otra estética).
+
+## Voces locales: el dueño las oyó y está de acuerdo (2026-12-05)
+
+Tras oír la muestra (Tin `am_fenrir`, Tan `af_sarah`), textual: «Para mi estan bien las voces veamos como funciona y
+luego se realizan ajustes». Se usan, se mide cómo rinden y se ajusta después; no es una aprobación definitiva.
+
