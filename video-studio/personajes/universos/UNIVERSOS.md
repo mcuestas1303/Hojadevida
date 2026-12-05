@@ -98,6 +98,50 @@ revisó contra esta regla el 2026-12-05.
    bajo la madeja y una piel a la cintura; Egipto, una banda dorada y un collar que no le cierra; Edad Media, una corona
    de hierro y un cinturón con hebilla; espacio, un casco de burbuja que le queda chico.
 
+## La capa mística y la historia base (motor 9i, 2026-12-05)
+
+Regla del dueño, textual en `REGLAS_CEREBRO.md`; cómo se aplica, en `MOTOR_DE_CONTENIDO.md`, 9i. Aquí solo está lo que
+toca a los personajes y a su mundo, **en general**. La clave de cada video y lo que roza las respuestas selladas no va
+en este repositorio. Esta revisión se hizo con lo que hay en las fichas y en este archivo; contra la biblia del Drive la
+tiene que pasar el Generador de prompts, que es quien la tiene.
+
+**Lo que ya resuena, sin tocar nada**
+
+| De la historia base | Por qué encaja |
+|---|---|
+| El mundo es un Cuaderno: todo lo que existe fue trazado | Un mundo que nace de un trazo, y una hoja en blanco que estaba antes |
+| Hay un solo lápiz, el mismo en todos los universos | Una sola fuente para muchos mundos |
+| Los otros cuadernos | Muchos mundos, la misma mano |
+| Tin se lanza y Tan comprueba | Impulso y medida: ninguno llega solo; el golpe sale de los dos |
+| El rival es una pregunta sin punto, sin boca ni voz, y nunca termina | Lo que falta por saber no se acaba: se le gana una vez y vuelve |
+| La firma del lápiz bumerán: se va al final y vuelve al empezar | Salida y regreso, en cada video |
+| Los números ya son del canal | Tres hojas, dos que actúan y uno que pregunta, tres guiños como máximo por short |
+
+**Lo que podría chocar, y cómo se evita**
+
+| Riesgo | Regla |
+|---|---|
+| Que el rival quede como «el mal» o que la capa se le pegue a él | El rival es una pregunta, no un demonio. Nada místico se le cuelga como burla ni como amenaza |
+| Que «borrar al rival» se lea como que los hechos borran el misterio | Se borra **esa** duda, no el misterio: por eso él vuelve siempre. El final puede dejar algo sin responder |
+| Mezclar la capa con lo que Tin afirma | Lo que se dice son hechos con fuente. La capa vive en estructura, cuenta y forma; nunca en una frase ni en un rótulo |
+| Torcer una cifra real para que dé un número | Las cifras del mundo real mandan. El número se busca en lo que es nuestro: planos, golpes, paradas, segundos |
+| Explicar quién dibujó el Cuaderno o de quién es el lápiz | No se responde ni se insinúa por aquí. Toca lo sellado: se consulta antes |
+| Convertir el lápiz en varita o en objeto mágico | El lápiz dibuja y vuelve. No brilla, no lanza nada, no es proyectil (`JUGADAS.md`) |
+| Sumar una «cuarta hoja» | Las hojas son tres y son paletas. Lo que haya más allá no se cuenta ni se nombra como hoja |
+| Llevarlo al canal infantil | Solo en Tin & Tan. En Tiky y Lumi no entra |
+
+**El final del video del universo: la hoja sin borde, más allá de la última línea** (idea del Motor, sin cerrar; la
+valida el dueño). No choca con el canon de los personajes. Condiciones:
+
+1. **No es la Hoja Día.** El blanco de ese final no puede confundirse con la paleta clara de siempre: sin rayas, sin
+   margen, sin textura de papel dibujada.
+2. **La firma se mantiene:** Tan tira el lápiz. Aquí además ayuda: el lápiz sale más allá de la última línea y en el
+   video siguiente vuelve a la mano.
+3. **Nadie dibuja ahí.** Ni Tin, ni Tan, ni el rival trazan sobre ese blanco, y el rival no entra a mancharlo.
+4. **Sin texto encima:** ni rótulo ni frase. Los créditos de las imágenes van antes o en la descripción, según su licencia.
+5. Tin y Tan conservan sus colores hasta el último cuadro en que se ven.
+6. Qué hay ahí y qué significa no se dice. Antes de cerrarlo, el Generador lo pasa por la biblia.
+
 ## Costo y control
 
 - **Voz.** Cambiar tono, velocidad o espacio de la misma grabación en edición: 0 créditos por universo. Una voz nueva
