@@ -953,6 +953,44 @@ del dueño. No publicado.
 - **Para producción y fotografía, cuando el dueño elija:** revisar color y contraste, y llevar la luz al motor de acción.
 - **Falta del dueño:** cuáles valen; si quiere además estilos que cambian el dibujo (isométrico, plastilina, anime).
 
+### 2026-12-04 · Creador de personajes → Keter: lectura de los videos de estilos de luz y grabación (pedido entregado)
+
+- El dueño reenvió a Keter los videos de referencia («para que los tomes como referencia para lo que te estoy
+  solicitando»). Al pedirlo, el registro de Keter no los tenía leídos (último cambio, 21:02).
+- **Pedido a Keter (mensaje entregado a su conversación):** cuáles son los videos reenviados; hojas de contacto de cada
+  uno; por cada estilo, de dónde viene la luz, dura o suave, color, contraste, borde de la figura, lente y cámara; y cómo
+  están armadas las láminas de referencia de personaje. Entrega en el Drive «Canal YouTube - Entregas» con aviso aquí.
+- **En espera:** las seis hojas de la primera tanda se hicieron solo con lo escrito en el Cerebro. Se rehacen contra las
+  referencias reales cuando llegue la lectura. No se aprueba ninguna antes.
+
+
+## 2026-12-04 — Motor generador de contenido: subnichos por tendencia; pedido a Keter del video de nichos
+
+- **Regla nueva del dueño (textual en `REGLAS_CEREBRO.md`, al final):** el subnicho se elige de forma estadística y por
+  tendencias; el canal puede saltar de nicho. `MOTOR_DE_CONTENIDO.md` pasa a versión 0.5 (sección 7b): barrido de
+  tendencias como fuente de candidatos, dirección de la tendencia dentro de la demanda, caducidad de cada puntuación y qué
+  se mide para saber si saltar de nicho cuesta suscriptores.
+- **Para el Generador:** un tema ya no se descarta por ser de otro nicho; cada puntuación lleva fecha y se revalida antes de
+  producir (una semana en tema de tendencia, un mes en tema estable). Ejemplo: «gta 6 pc» cayó a menos de la mitad de su
+  pico entre el 2026-11-26 y el 2026-12-04 con el Short 5 sin publicar.
+- **Pedido a Keter (mensaje entregado a su conversación):** la lectura del video sobre nichos que el dueño le envió, con
+  título, enlace, resumen por minutos, cada método y umbral que proponga, cada cifra con lo que muestra en pantalla y qué
+  afirma sin dato. **En espera:** el Motor no ha visto el video y no lo ha evaluado.
+
+## 2026-12-04 · Motor: estudio de subnichos y micronichos (motor 0.6)
+
+- **Pedido del dueño, textual:** «Considera sub nichos o micronichos capacitate acerca de eso lo mas top y de actual».
+- **Dónde está:** `video-studio/estudios/2026-12-04_subnichos_y_micronichos.md` (cada afirmación con URL y marca: oficial,
+  prensa, proveedor, académico o sin comprobar). Integrado en `MOTOR_DE_CONTENIDO.md`, sección 7b.
+- **Qué cambia para el Generador:** la tabla de entrega no cambia. El Motor añade cuatro niveles (categoría, nicho,
+  subnicho, micronicho), busca subnichos en «Rising», «Breakout» y «Trending now», usa el outlier solo como pista y
+  desempate, y aplica un freno: dos videos seguidos de un nicho nuevo por debajo de la mediana del canal y no hay
+  tercero sin lectura nueva (hipótesis del equipo).
+- **Para Keter:** mirar si Studio del canal ya muestra el «research feed» anunciado el 2026-09-23 y qué datos trae.
+  Sigue en espera su lectura del video de nichos.
+- **No hecho:** vidIQ y NexLev no están conectados (conectarlos necesita el sí del dueño); ninguna regla nueva se ha
+  probado con un video.
+
 ## 2026-12-04 — Generador: lectores automáticos de estadísticas (pedido del dueño)
 
 - **Pedido, textual:** «la idea es que creés sistemas para que podás hacer todo esto de forma automática, no que dependás

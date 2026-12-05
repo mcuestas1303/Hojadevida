@@ -3,7 +3,7 @@
  "multigraph": false,
  "graph": {
   "nombre": "Estudio de video · motor de contenido",
-  "actualizado": "2026-11-27",
+  "actualizado": "2026-12-04",
   "nota": "Formato de nodos y enlaces (node-link), el mismo que usa Graphify y que lee NetworkX. Hecho a mano; cubre lo principal."
  },
  "nodes": [
@@ -33,7 +33,7 @@
    "tipo": "metodo",
    "nombre": "Motor de contenido",
    "ruta": "video-studio/MOTOR_DE_CONTENIDO.md",
-   "estado": "versión 0.4 (añade la puntuación de nicho y subnicho, sección 7b)"
+   "estado": "versión 0.6 (subnicho por tendencia, niveles hasta micronicho, freno de saltos; sección 7b)"
   },
   {
    "id": "m_generador",
@@ -327,7 +327,7 @@
    "tipo": "metodo",
    "nombre": "Puntuación de nicho y subnicho",
    "ruta": "video-studio/MOTOR_DE_CONTENIDO.md sección 7b",
-   "estado": "pesos, escalas y cortes son hipótesis; una sola aplicación"
+   "estado": "pesos, escalas, cortes y freno de saltos son hipótesis; una sola aplicación"
   },
   {
    "id": "est_pago",
@@ -349,6 +349,13 @@
    "nombre": "Autocompletado de YouTube en EE. UU., Filipinas e India (2026-11-26)",
    "ruta": "video-studio/comercial/2026-11-27_puntuacion_de_nichos_tanda_01.md sección 5",
    "estado": "leído por el Motor"
+  },
+  {
+   "id": "est_subnichos",
+   "tipo": "estudio",
+   "nombre": "Subnichos y micronichos",
+   "ruta": "video-studio/estudios/2026-12-04_subnichos_y_micronichos.md",
+   "estado": "falta la lectura de Keter del video de nichos"
   }
  ],
  "links": [
@@ -831,6 +838,24 @@
    "target": "m_produccion",
    "verbo": "se revisa cada 5 videos con las mediciones de",
    "certeza": "hipótesis"
+  },
+  {
+   "source": "puntuacion",
+   "target": "est_subnichos",
+   "verbo": "se apoya en",
+   "certeza": "hecho"
+  },
+  {
+   "source": "dueno",
+   "target": "est_subnichos",
+   "verbo": "pidió",
+   "certeza": "hecho"
+  },
+  {
+   "source": "c_motor",
+   "target": "est_subnichos",
+   "verbo": "escribió",
+   "certeza": "hecho"
   }
  ]
 }
