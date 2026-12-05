@@ -898,3 +898,16 @@ del dueño. No publicado.
   sigue pasando su control con el motor nuevo. Cambios de puesta en escena en el brief («Decisiones del equipo»). **No es una pieza:**
   es una medición sin imágenes, con la voz estimada. Falta: hojas de fotogramas de la animática y firmas de los cinco oficios, volver a
   exportar los dibujos del rival en fucsia, voz (cotización y sí del dueño), nueva medición con los tiempos reales y render.
+
+## 2026-12-04 — Generador: pedido nuevo del dueño sobre la forma de los videos (solicitud de cambio abierta)
+
+- **Pedido (textual en `REGLAS_CEREBRO.md`, al final):** menos números (se vuelven repetitivos), más suspenso o documental
+  que deja preguntas, hechos reforzados con animación, videos más elaborados a nivel gráfico, técnicas de animación que
+  varían y un portal por el que Tin, Tan y el rival pasan y cambia el tipo de animación.
+- **Solicitud:** `cambios/2026-12-04_menos_numeros_mas_narrativa_y_tecnicas.md`. Requisitos propuestos A15 a A18. **En
+  revisión: nada se aplica todavía.** El short 5 no se toca. El short 6 («How big is the universe?», proyecto
+  `proyectos/2026-12-04_tin_y_tan_how_big_is_the_universe/`, sin brief) sería el primero en llevarlos.
+- **Para producción:** cada técnica y el portal son piezas nuevas del motor; hace falta su estimación de cuánto tarda
+  cada una. Propuesta del Generador: una técnica nueva por video.
+- **Para el Motor:** la puntuación de tema debería tener en cuenta si el tema se deja contar con imagen y no con cifras.
+- **Pendiente:** Studio pide iniciar sesión; no hay lectura posterior al 2026-11-26 (el short 4 ya tiene una semana).
