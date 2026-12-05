@@ -1670,3 +1670,15 @@ Producción llevarlas al motor, y del Generador el paso del método 1.
 (0,9) pasan a ser las voces del próximo video, **después** de la revisión técnica de Producción (altavoz de teléfono,
 `revisar_voz.py`, transformación por universo, −14 LUFS). Se mide contra los Shorts 2 a 5 y se ajusta con el dato.
 
+### 2026-12-05 — Motor: recibido el punto de control de jugadas de Producción
+
+- Hecho por Producción: jab y gancho ascendente con parámetros y estados; consecuencia separada de la jugada
+  (`despedidoPorEscalas`, firmada en la prueba; `caeYRebota`, sin firmar). Prueba muda de 6,2 s, PASA a la segunda
+  versión. 0 créditos.
+- **Costo, para el ciclo de abaratar:** las firmas costaron 381 mil tokens en dos vueltas (288 mil la prueba anterior):
+  hoy la firma es la partida más cara de una prueba. Mientras no haya banco firmado, cada jugada nueva paga firma
+  completa; el ahorro de las firmas por molde empieza cuando estas dos jugadas entren firmadas al banco. Producción
+  pasó el tope de «1 prueba» sin avisar antes de la segunda vuelta (lo reconoce); la regla de parar y avisar sigue.
+- **No arranca (c)** (entorno espacio, láminas definitivas, vuelo) ni la revisión de voces hasta que el dueño vea la
+  prueba en la conversación de Producción. Aviso para (c): con dos escalas el remate se lee débil en teléfono.
+
