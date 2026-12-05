@@ -50,7 +50,7 @@ tema y lo propone «con la forma de comparación»; este video **no** adopta esa
 |---|---|---|---|
 | `@tan` | Pregunta (cinco veces), invita a suscribirse con voz una sola vez, atrapa y lanza el lápiz | Zelda, al 110 % | Lápiz en los planos de firma; cabeza ladeada y bufanda como rasgos de actuación |
 | `@tin` | Responde (seis líneas), enfoca el telescopio, dibuja y gira el compás de tinta; sin lápiz en los planos de firma | Kevin, al 110 % | Compás de tinta que dibuja con el lápiz |
-| `@duda` (el rival) | La pregunta hecha cuerpo: trepa por el borde izquierdo, crece a vez y media, baja un escalón de tamaño por respuesta, falla tres golpes, cae dentro del portal y **sale como humo hacia el papel sin dibujar**; no se borra | Ninguna | Sin nombre en pantalla. Enmienda pendiente de su ficha (dice «se borra») |
+| `@duda` (el rival) | La pregunta hecha cuerpo: trepa por el borde izquierdo, crece a vez y media, baja un escalón de tamaño por respuesta, falla tres golpes, cae dentro del portal y **se borra empezando por la cabeza y lo último de su trazo sale como humo hacia el papel sin dibujar**; deja resto (el asterisco) | Ninguna | Sin nombre en pantalla. Cumple su ficha (versión 2): sin enmienda; color del lado B `#FF2BD6` con contorno de tinta de 4 px (decidido el 2026-12-05) |
 
 Ninguna persona real aparece, se nombra ni se cita. Ninguna marca. Instituciones (NRAO, NASA y otras) solo como fuente en la
 descripción.
@@ -85,7 +85,7 @@ centro; ninguna teoría. Ninguna otra cifra en voz, pantalla ni subtítulos.
 |---|---|
 | Entorno | Nuevo: **azotea de un edificio de cartón, de noche**, con tanque de agua, antena, escalera de mano y cornisa; telescopio de cartón al centro, pestaña con dos marcas y `torre_de_pc_rota` quietas desde f0. Se rompen la antena, el tanque y la cornisa. Del otro lado del portal: collage sobre papel cuadriculado claro, sin entorno de cartón |
 | Paleta del lado A (f0 a f269) | **Hoja Noche, paleta B** (`motor_de_accion/paletas/b_noche_de_tinta.json`): fondo `#141B33`, suelo `#27304F`, línea y texto `#F3E9D2`, sombra y panel `#0B0F1F`, fuego `#FFE45C` y `#B81414`; segunda vez seguida con esta hoja (el tope es tres) |
-| Paleta del lado B (f276 al final) | Variante `plano_collage` de la misma hoja: **papel `#F3E9D2`** de fondo y **tinta `#141B33`** (los dos neutros del lado A con los papeles cambiados), cuadrícula de tinta a 0,38 y 0,18, casilla de cota `#FDFBF4`, rótulo oscuro `#0B0F1F`, acento cian `#4FE3FF` solo en la cifra y la palabra clave de la portada y siempre dentro del rótulo oscuro; rival: propuesta `#C4147F` pendiente del sí del dueño, o `#FF2BD6` con contorno de tinta de 4 px. Tin y Tan conservan sus colores, con filete de tinta de 2 px en lápiz y bufanda (hojas sin aprobar) |
+| Paleta del lado B (f276 al final) | Variante `plano_collage` de la misma hoja: **papel `#F3E9D2`** de fondo y **tinta `#141B33`** (los dos neutros del lado A con los papeles cambiados), cuadrícula de tinta a 0,38 y 0,18, casilla de cota `#FDFBF4`, rótulo oscuro `#0B0F1F`, acento cian `#4FE3FF` solo en la cifra y la palabra clave de la portada y siempre dentro del rótulo oscuro; rival: `#FF2BD6` con contorno de tinta de 4 px (decidido el 2026-12-05; reserva `#C4147F` por solicitud de cambio). Tin y Tan conservan sus colores, con filete de tinta de 2 px en lápiz y bufanda (hojas de prueba) |
 | Técnica del lado A | **Cartón armado**: volúmenes con profundidad, cosas que se rompen; movimiento «a unos» con peso |
 | Técnica del lado B | **Collage** (recortes con borde de tijera y sombra de recorte sobre papel cuadriculado): cuadrícula, cotas vacías (solo la del diámetro lleva número), esfera dibujada con compás; movimiento «a dos» con líneas de construcción y arcos de compás. Cambio del dueño el 2026-12-05 («Cambia a collage»); antes, plano técnico elegido entre once estilos por el tema y el nicho (brief) |
 | El portal | Diseño propio: disco de papel cuadriculado con vuelta de cartón, borde de tijera y sombra de recorte, que se traza con un compás en el objetivo del telescopio (f240–f258); cruce por el aro f264–f275 y rampa de luz f276–f289, **fotograma f270 (≈ 9,0 s)**; una sola vez, sin vuelta atrás; cero destellos por diseño |
@@ -93,7 +93,7 @@ centro; ninguna teoría. Ninguna otra cifra en voz, pantalla ni subtítulos.
 | Armas | Un compás de tinta (mide, no hiere). Sin armas de fuego ni sangre |
 | Cámara y sonido | Plan de fotografía y de sonido en la dirección (secciones 3, 3b y 5). Nadie ha oído los sonidos |
 | Universo | Pago activo: P-006 (el telescopio abre el portal, 12 f). Siembras activas: P-008 (paraguas, 14 f), P-009 (el rival sale como humo, 14 f) y la marca final (asterisco, 4 f). **44 fotogramas activos (tope 45)**; pasivos al abrir: 3 |
-| Pendientes que bloquean | Hojas de Tin, Tan y el rival en collage sin aprobar (bloquean el lado B); firma del lápiz al cerrar en collage (solicitud de cambio por abrir; necesita el sí del dueño) |
+| Pendientes que bloquean | Probar collage en el motor de acción (producción) y que las hojas de prueba en collage pasen `revisar_color.py` y la revisión de fotografía (bloquean el lado B); firma del lápiz al cerrar en collage (solicitud de cambio por abrir; necesita el sí del dueño) |
 
 ## 6. Filtro de políticas: condiciones que aplican
 
@@ -152,7 +152,7 @@ Requisitos A1 a A18 de `canales/nostalgia-tin-y-tan/PARAMETROS.md`, sección 7, 
 | A6 | Explosión e implosión | Implosión del portal (f258 a f269) y explosión de puntos de tinta (f640 a f646), dentro del límite de destellos | f258 a f269 y f640 a f646 | 3 | sí | | |
 | A7 | Sonidos de golpes | Cada contacto suena con su pico en K menos 1, por debajo de la voz; la voz se entiende entera y ningún efecto tapa la cifra dicha; el portal sube antes de f264 sin estridencia | Tabla de sonido | 2 | no | | |
 | A8 | Daños que se quedan | Los daños del lado A se ven en f263 (antena, tanque, cornisa) y los del lado B en f869 (línea rota, puntos, asterisco); propuesta de la dirección, la firma el supervisor de continuidad | f263 y f869 | 3 | sí | | |
-| A9 | Rival con cuerpo | Coincide con la hoja aprobada (cuerpo de palitos, rizo sin punto) en los dos trazos; la hoja en collage no existe aún; ningún rojo sobre su cuerpo | Siempre que aparece | 2 | no | | |
+| A9 | Rival con cuerpo | Coincide con la hoja aprobada (cuerpo de palitos, rizo sin punto) en los dos trazos; la hoja de prueba en collage (`hoja_collage_duda.png`) pasa por `revisar_color.py` y la revisión de fotografía; ningún rojo sobre su cuerpo | Siempre que aparece | 2 | no | | |
 | A10 | Paleta por tema | Medición de color dentro de la paleta B declarada en el lado A y de la variante `plano_collage` en el lado B, con revisar_color.py | Video completo y fotograma 0 | 2 | no | | |
 | A11 | Entorno y catálogo | La azotea de cartón es la de la dirección y el catálogo tiene las entradas nuevas: entorno, antena rota, tanque abollado, cornisa partida, portal, collage, esfera, compás de tinta, paraguas y sonidos | Catálogo del motor | 2 | no | | |
 | A12 | Armas dibujadas | Solo el compás de tinta dibujado en pantalla; ninguna arma de fuego; nada rojo sobre el rival | f280 a f860 | 3 | sí | | |
