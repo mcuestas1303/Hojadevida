@@ -158,3 +158,32 @@ Prueba: `guiones/prueba_empalme_espacio.js`; firmas: `proyectos/2026-12-05_prueb
   en la columna central (recortable a vertical); las paradas del espacio dejan los lados vacíos y habrá que componerlas a lo ancho.
 - `control_de_forma.py` mide además `color_plano` (cuadro lleno de un solo color en un tramo de fotogramas), para apertura y cierre.
 
+## 10. Estado al 2026-12-05 (madrugada): pelea sin suelo, viaje con llegada y control de personajes (bloque B del piloto)
+
+Prueba: `guiones/prueba_bloque_b_espacio.js` (16:9, `FORMATO=16x9`). Lo nuevo en `jugadas2.js`:
+
+- **Jugadas sin suelo.** `jab` y `ganchoAscendente` usan la altura de `lugar`; con `y > 1` no hay aterrizaje ni polvo, el gancho usa
+  `ganchoAire` (brazo más arriba, cabeza atrás) y termina en `vuelaSube`. `aguanta: true`: el que recibe está crecido y no se mueve.
+  `sinPlano: true`: la cámara la pone el guion con `B.plano`.
+- **`despedidoPorEscalas` con `desdeEspacio`, `llega`, `siguen`, `centro`/`centroFin` y `vuelo`.** La pelea ya ocurre junto a la primera
+  parada; el despedido no se encoge ni se borra, llega a la última parada; los que siguen vuelan detrás alternando `vuela` y `vuelaB`
+  con vaivén (no quedan congelados); `vuelo` es el adelanto del despedido al despegar, a mitad y al llegar.
+- **Lápiz de Tin:** `B.lapiz('tin', 'aF')`. Va en la mano que NO golpea (el gancho lo da `aB`). `B.relevo(f0, f1)` declara un tramo sin
+  lápiz; `B.salida(q, f0, f1)`, una salida de cuadro.
+- **Tamaño del rival.** La escala del motor no es el número de la hoja del Creador: a escala 1 el rival de pie con rizo mide **1,30**
+  veces a Tin de pie (`guiones/calibra_tamano.js`: 341 px contra 262; `MEDIDAS2.rivalBase`). El tope «1,5» es escala **1,154**; el
+  «1,25 de siempre», 0,96. En el guion: `escala: 1.5 / MEDIDAS2.rivalBase`.
+- **Calcos:** en el aire duran 4 fotogramas (antes 6 y 9).
+- **Trampas vistas:** (1) una jugada escribía una clave en el fotograma 0 si quien pega no había golpeado antes y el guion lo había
+  movido a mano: ahora nunca escribe antes de su última clave. (2) El borde de papel entraba un fotograma tarde porque `esqueleto2` se
+  instala después del guion: ahora se instala antes de dibujar cada fotograma (`PREVIOS`). (3) Un personaje acostado mide de largo lo
+  que mide de alto: el encuadre tiene que alcanzarlo.
+
+**Control de personajes** (`herramientas/control_de_personajes.py <carpeta del render>`, sirve con `SECO=1`; 100 fotogramas ≈ 100 s).
+`jugadas2.js` mide en cada fotograma la silueta dibujada de cada uno (con su giro) en celdas de 20 px y `escena.html` añade a las
+pistas la mano y el pie de atrás. Comprueba: nadie cortado por el borde salvo salida declarada; nadie montado sobre otro fuera de un
+golpe (k−10 a k+16); calcos de 4 fotogramas o menos; rival ≤ 1,5 de Tin; lápiz de Tin en todo fotograma en que se le ve salvo relevo
+declarado; al menos una mano de Tin y de Tan a la vista; ninguna cabeza salta más de 1,2 radios en un fotograma fuera de un golpe
+(k−6 a k+3) o de un despegue. Va junto a `control_empalme.py`, antes de pedir firmas. No ve lectura ni intención.
+
+Pendiente anotado (decisión del Motor, no se toca ahora): la llegada a la Vía Láctea se lee débil (termina en ≈ 10 % del ancho).

@@ -94,6 +94,15 @@ export function instalar({ THREE, escena, personajes, U, LIENZO, CAD, C, IMG }) 
       g.drawImage(im, -s / 2, -s / 2, s, s); g.restore();
       for (const k of ['lF', 'aF']) { arco(k); miembro(e, k, opaco); }
       if (extra && extra.arma) this.arma(e, pose, px, mira, extra.arma);
+      if (extra && extra.lapiz) {                                  // el lápiz mostaza de Tin (rasgo fijo de su ficha), en la mano que NO golpea: sigue al antebrazo
+        const k = extra.lapiz, q = px(e[k][1]), c0 = px(e[k][0]), L = 0.95 * U, a = Math.atan2(q[1] - c0[1], q[0] - c0[0]) - mira * 1.15;
+        g.save(); g.globalAlpha = opaco; g.translate(q[0], q[1]); g.rotate(a); g.lineCap = 'butt';
+        g.strokeStyle = C.linea; g.lineWidth = 0.26 * U; g.beginPath(); g.moveTo(-0.5 * L, 0); g.lineTo(0.62 * L, 0); g.stroke();
+        g.strokeStyle = '#E8B33B'; g.lineWidth = 0.16 * U; g.beginPath(); g.moveTo(-0.42 * L, 0); g.lineTo(0.5 * L, 0); g.stroke();
+        g.strokeStyle = '#D9583B'; g.beginPath(); g.moveTo(-0.5 * L + 3, 0); g.lineTo(-0.36 * L, 0); g.stroke();
+        g.fillStyle = C.linea; g.beginPath(); g.moveTo(0.5 * L, -0.13 * U); g.lineTo(0.78 * L, 0); g.lineTo(0.5 * L, 0.13 * U); g.closePath(); g.fill();
+        g.restore();
+      }
       g.globalAlpha = 1; g.setTransform(1, 0, 0, 1, 0, 0);
       this.tex.needsUpdate = true; this.previa = e; this.previa2 = { e, mira };
       return e;

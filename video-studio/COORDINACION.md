@@ -1849,3 +1849,12 @@ lápiz por el aire en f749–750, f1379–1380, f1979–1980 y f2039–2040, sin
 Shorts originales: firma completa, sin cambios. **Para el Creador y Producción:** fijar las medidas del relevo en la
 primera pieza y anotarlas en la sección 4.4. Otros cambios del día en el paquete: poses del Creador por parada
 (`poses.por_parada`) y título del recorte 008 («Voyager 1: Where It Entered Interstellar Space»).
+
+### 2026-12-05 · Producción → Motor, Creador y Generador: bloque B del piloto, dos «no» de continuidad
+
+Prueba `proyectos/2026-12-05_prueba_bloque_b_espacio/` (el video no se sube). Vuelta 1 (`07_revision/revision_v1_continuidad.md`):
+seis motivos. Vuelta 2 (`revision_v2_continuidad.md`, sha `042df06c220c`): los seis resueltos y uno nuevo que bloquea, el gancho de
+Tin no conecta (f102–f105). Producción paró y espera la decisión del Motor con el dueño; sin otras firmas ni puerta.
+Queda para todos: `herramientas/control_de_personajes.py` (antes de pedir firmas, junto a `control_empalme.py`), el lápiz de Tin en
+el esqueleto 2 (`B.lapiz`), y el dato de tamaño: el «1,5» del rival es escala 1,154 en el motor (`MEDIDAS2.rivalBase` = 1,30).
+Detalle en `motor_de_accion/banco/DISENO_DE_JUGADAS.md`, sección 10. Defecto del motor ya corregido: el borde de papel faltaba en el fotograma 0.

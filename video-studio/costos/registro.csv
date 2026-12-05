@@ -31,3 +31,6 @@ fecha,tanda,video,oficio,fase,tokens,creditos,minutos,pasadas,del_banco,nota
 
 2026-12-05,piloto,TIN-EN-L-001,generador,paquete de prompt (receta prompt brief direccion ficha publicacion licencias),,0,,1,0,sin medir (conversacion principal); una pasada; validar_prompt y revisar_texto PASA
 2026-12-05,piloto,TIN-EN-L-001,generador,perfil emocional (agente director creativo),114000,0,3,1,0,medido; una pasada
+2026-12-05,piloto,TIN-EN-L-001,produccion,bloque B: 7 renders 16:9 y control_de_personajes.py,,0,58,7,0,conversacion principal sin medir; 0 creditos; controles y jugadas sin suelo reutilizables
+2026-12-05,piloto,TIN-EN-L-001,continuidad,bloque B vuelta 1 (NO: seis motivos),234000,0,6,1,0,medido; cinco de los seis motivos ya son control automatico
+2026-12-05,piloto,TIN-EN-L-001,continuidad,bloque B vuelta 2 (NO: el gancho de Tin no conecta),,0,,1,0,sin medir (agente reanudado); los seis motivos anteriores resueltos
