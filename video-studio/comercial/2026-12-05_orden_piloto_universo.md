@@ -28,7 +28,7 @@
 | Palabras | Hecho de Tin ≤ 12 palabras; pregunta de Tan ≤ 5 |
 | **Cifras dichas** | **Como mucho una por bloque y ninguna en el último (tres en total):** 109 Tierras (parada 3), la distancia de la heliopausa (5) y «more than 100,000 light-years» (7). Todas las demás van en tarjeta pequeña o solo en imagen; se prefiere la comparación al kilometraje |
 | Título a evaluar | «Size Comparison of the Universe» (el Generador propone variantes; 0 errores) |
-| Créditos | 0. Tokens: ≈ 5,5 «pruebas» (sección 8) |
+| Créditos | 0. Tokens: ≈ 6 «pruebas» (secciones 8 y 10) |
 
 ## 3. Tabla dato → jugada → consecuencia (anexo B de la plantilla)
 
@@ -120,3 +120,10 @@ Las tres contestadas el 2026-12-05 (secciones 8 y 9). Queda una sola pregunta ab
   los guiños: 80–88 s. WOH G64: el Generador pidió no decir la cifra; la fuente releída la sostiene, así que va en
   tarjeta con su fecha y no en voz.
 - **Short 6:** su «93 billion» no tiene página de NASA ni de ESA (NASA dice 92 y 94); vale con su fuente (Astronomy).
+
+## 10. Producción sobre la v0.2 (2026-12-05)
+- **Estimación: de ≈ 5,5 a ≈ 6 «pruebas»**, 0 créditos. Sube 0,5 porque el rival que actúa pide tres acciones que no
+  existen (empujar, aguantar, crecer): van en el bloque A, que pasa de 1 a 1,5. El orden B, A, C, D, E no cambia.
+- No mueven el costo: el rival que no se borra, Tin y Tan opacos, los guiños de ≥ 1,5 s, los ocho momentos de golpe.
+- El tono #F3E9D2 plano se mide en el render y entra como cuenta nueva de `control_de_forma.py` (bloque C).
+
