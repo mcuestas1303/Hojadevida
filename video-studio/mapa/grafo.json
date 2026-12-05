@@ -433,6 +433,13 @@
    "nombre": "Voz que atrae atención",
    "ruta": "video-studio/estudios/2026-12-05_voz_que_atrae_atencion.md",
    "estado": "voces elegidas por medida (Tin am_fenrir, Tan af_sarah); falta la revisión de Producción y la opinión del dueño"
+  },
+  {
+   "id": "est_recursos_espacio",
+   "tipo": "estudio",
+   "nombre": "Recursos reales del espacio con licencia",
+   "ruta": "video-studio/estudios/2026-12-05_recursos_reales_del_espacio.md",
+   "estado": "fuentes leídas; nada descargado: la lista espera el sí del dueño"
   }
  ],
  "links": [
@@ -1130,6 +1137,12 @@
    "source": "dueno",
    "target": "est_voz_atencion",
    "verbo": "pidió",
+   "certeza": "hecho"
+  },
+  {
+   "source": "dueno",
+   "target": "est_recursos_espacio",
+   "verbo": "pidió integrar recursos de fuera, de donde sale",
    "certeza": "hecho"
   }
  ]

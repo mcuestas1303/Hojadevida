@@ -1693,3 +1693,11 @@ Producción llevarlas al motor, y del Generador el paso del método 1.
 - **Generador:** en el brief, por cada entorno y objeto: se produce / se integra / del banco.
 - **Motor:** investiga las fuentes para el caso del universo (en curso) y abre el banco de recursos externos.
 
+### 2026-12-05 — Motor: fuentes del espacio con licencia y lista de descarga propuesta
+
+`estudios/2026-12-05_recursos_reales_del_espacio.md`. Válidas para uso comercial y modificación: NASA/SVS (dominio
+público), ESA/Hubble, ESA/Webb, ESO y NOIRLab (CC BY 4.0, crédito en pantalla o al final). **Descartadas:** esa.int
+general (no comercial) y «The Known Universe» del AMNH. Lista de cinco descargas (una por parada) en la sección 3:
+**espera el sí del dueño**; las baja el Creador a `entornos_reales/`, sin audio y de la ficha original. **Generador:**
+créditos textuales en la tabla; tarjeta final de créditos. **Producción:** los zooms hechos quedan solo de referencia.
+
