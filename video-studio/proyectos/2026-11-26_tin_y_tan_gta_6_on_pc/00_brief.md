@@ -232,3 +232,23 @@ publicación del calendario (2026-12-04) no se cumplió: hace falta fecha nueva.
 12 avisos** (`07_revision/control_encuadre_animatica_v5.md`, hojas `hoja_animatica_v5_0*.jpg`). Corregido respecto de la v4: la cabeza del rival
 tapada por el monitor en f541–f548. Avisos que quedan para fotografía: en ocho planos Tin y Tan miden entre 12,9 % y 15,6 % del alto.
 El control ya no vive en `codigo/` de este proyecto: es `herramientas/control_encuadre.py`; lo propio del video está en `codigo/video.py`.
+
+## Decisiones del equipo — producción, 2026-12-05 (voz real y montaje v1)
+
+- **La animación no se movió.** La voz real se colocó en la animática v5 (fotogramas clave fijos); el control volvió a pasar a la
+  primera: 0 fallos, 12 avisos. Porqué: rehacer la animática por ≈ 1 s de voz son varias vueltas; la dirección ya dice qué recortar.
+- **Sale de la voz la línea 4** («It's on PlayStation 5 and Xbox Series X and S.»): primer recorte de la dirección (2.1). Midió 3,3 s
+  al 110 % contra 2,7 s de hueco y empujaba la pregunta de Tan encima del golpe 4. El dato queda en pantalla y va en la descripción.
+- **La suscripción empieza en f423** (antes de que Tan atrape la regla) y **la línea 9 en f579** (durante la caída del telescopio; su
+  subtítulo espera a f600). Detalle: `05_audio/linea_de_tiempo.md`.
+- **Capa de datos en paleta B:** tarjeta opaca `#0B0F1F`, letra papel, placa cian con letra azul noche (dirección 3b). El subrayado de
+  las marcas va **debajo** de la letra (no en el 40 % inferior): con letra clara, el cian detrás de la letra bajaba el contraste a ≈ 1,3:1.
+- **La portada lleva tarjeta opaca:** el encuadre de portada tiene pared, cornisa y pestaña detrás del texto, no cielo liso.
+- **Tarjeta de medidas:** cada medida es título, cifra con su barra al lado y fechas (tres renglones); «about a year and a half» queda
+  en la voz y el subtítulo. Dos medidas ocupan y 404–850 (reparto del short 4: subtítulo abajo).
+- **Cuadros invertidos solo sobre la caja** (radio 165 px): con el radio del short 4 cambiaban los colores de Tin y de Tan.
+- **Sello «as of Dec 5, 2026»: provisional.** El día de publicar se relee el hecho y se pone esa fecha (es una línea de `video.py`).
+- **Música:** patrón «tic» que acelera de 90 a 150 pulsos, corte en el toque al paquete y latido lento (prompt, sección 13); todo
+  efecto que empieza bajo la voz queda en −30 dBFS o menos.
+- **Estado:** video v1 armado con audio en `06_final/` (no se sube al repositorio). **Ninguna persona lo ha visto ni oído. No está
+  firmado por los cinco oficios y no ha pasado la puerta de presentación.**

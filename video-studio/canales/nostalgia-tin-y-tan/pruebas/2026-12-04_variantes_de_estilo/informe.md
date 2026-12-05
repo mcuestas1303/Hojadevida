@@ -31,17 +31,28 @@ Tin: cabeza naranja, gorra marrón con visera y botón, lentes redondos y lápiz
 | `variante_<estilo>.png` | Los dos juntos, cada uno con su gesto |
 | `hoja_<estilo>_tan.png` | Tan: frente, perfil, espalda, pregunta, asombro; cabezas feliz, curiosidad, sorpresa y duda; lanza el lápiz bumerán |
 | `hoja_<estilo>_tin.png` | Tin: frente, perfil, espalda, explica, asombro; las mismas cuatro cabezas; sin lápiz, mirando el vuelo |
+| `hoja_<estilo>_<tan o tin>_poses.png` | Saluda, señala, piensa, encoge, celebra y camina (las que faltaban de `palitos.py`) |
+| `hoja_<estilo>_duda.png` | El rival: frente, perfil, espalda, guardia, golpe, patada, recibe, caído, crecida y borrándose |
+| `hoja_<estilo>_<tan o tin>_accion.png` | Solo papel, collage y neón: camina, corre, salta, aterriza, empuja, golpea con herramienta larga, patada, señala, mira hacia arriba y (Tan) el lanzamiento «sin retorno» |
 
 La firma sigue la especificación del canal (`FIRMA_LAPIZ_BUMERAN.md`): lanza Tan y Tin va sin lápiz.
+
+## Segunda tanda (2026-12-05)
+
+- **El dueño dijo «Sí, complétalos»** a completar poses y rival en los cinco estilos.
+- **El Generador pidió para el short 6** (collage al otro lado del portal, decisión del dueño: «Cambia a collage»): la
+  hoja del rival en collage y las poses de acción de Tin y de Tan. Hechas; valen también para papel y neón.
 
 ## Límites
 
 - **Isométrico no tiene perfil:** la vuelta es frente, tres cuartos al otro lado y espalda. Sus caras son las que menos
-  se parecen (quedan pequeñas y torcidas por la perspectiva) y de los brazos en alto se ve uno solo.
-- **Tin no tiene cejas** (la visera las tapa): sus expresiones salen de la boca y las pupilas, y cambian poco.
+  se parecen, de los brazos en alto se ve uno solo, y «piensa» y «señala» casi no se distinguen. El rizo del rival se ve poco.
+- **Bloque e isométrico no tienen poses de acción** y no caben en el esqueleto de palitos del motor de acción.
+- **El rival en bloque** es la madeja con patas, brazos, manos y pies (no tiene torso, como Tin y Tan en ese estilo): es
+  una interpretación mía de «manos, pies y cuerpo» y el dueño no la ha visto.
+- **El rival en collage** va en tinta `#1E1E1E`; el color sobre papel claro lo está proponiendo fotografía.
+- **Las hojas del rival no están a escala:** va al 78 % para caber; en escena mide ≈ 1,25 veces a Tin y Tan.
+- **Tin no tiene cejas** (la visera las tapa): sus expresiones cambian poco.
 - **Neón:** los colores son luz; se reconocen por el tono, no son los hexadecimales de la paleta.
-- **Poses:** solo firme, el gesto propio, asombro y el lanzamiento. Faltan las demás de `palitos.py` (saluda, señala,
-  piensa, encoge, celebra, camina).
-- **Motor de acción:** bloque e isométrico no caben en el esqueleto de palitos; pedirían otro armado (producción).
-- **@duda** no está redibujado en ninguno de los cinco.
+- **Las poses de acción son poses clave**, no animación; ninguna se ha probado en movimiento.
 - No pasaron por el director de fotografía, `revisar_color.py` ni el revisor de atención.

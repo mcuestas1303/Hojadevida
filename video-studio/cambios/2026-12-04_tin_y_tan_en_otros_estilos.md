@@ -57,3 +57,10 @@ estadísticas que arrojó el motor».
 - El Creador entrega el catálogo `canales/nostalgia-tin-y-tan/ESTILOS_DE_DIBUJO.md` y dibuja lo que falte cuando se lo pidan.
 - Falta, y no es del Creador: el paso en `metodo/1_generador_de_prompts.md` donde se elige el estilo (Generador) y
   probar los estilos en el motor de acción (Producción). Pasado por `COORDINACION.md`.
+
+## Completar los cinco estilos (2026-12-05)
+
+El dueño, textual: «Sí, complétalos». Se añadieron a los cinco estilos las seis poses que faltaban de `palitos.py` y el
+rival; y, a pedido del Generador para el short 6, las poses de acción en los estilos de palitos (papel, collage, neón).
+Detalle y límites: `canales/nostalgia-tin-y-tan/pruebas/2026-12-04_variantes_de_estilo/informe.md`. La ficha de `@duda`
+no se tocó: sus hojas en otros estilos esperan el sí del dueño.

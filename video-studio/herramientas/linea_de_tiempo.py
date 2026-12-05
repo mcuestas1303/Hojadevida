@@ -7,7 +7,8 @@ tono, cierra las pausas internas y coloca cada línea en su fotograma. Escribe 0
 para el motor (guiones/<GUION>.tiempos.json). Gratis: ffmpeg y numpy.
 
 Lo propio de cada video va en `<proyecto>/codigo/video.py`: LINEAS (texto, subtítulo, archivo de voz y tramos), TEMPO,
-RESPIRO, `plan(d, corte)` (dónde cae cada línea y cada fotograma clave), `post(K)`, PORTADA y `decisiones()`.
+RESPIRO, `plan(d, corte)` (dónde cae cada línea y cada fotograma clave), `post(K)`, PORTADA y `decisiones()`; opcional,
+`SUBTITULO_DESDE = {id: fotograma}` para un subtítulo que debe esperar.
 
 Uso: python herramientas/linea_de_tiempo.py <proyecto> [--salida <carpeta>]     (con --salida no toca el proyecto ni el motor)
 """
@@ -99,6 +100,9 @@ def main():
         x = clips[lid][0]; a = int(L[lid] / FPS * SR); pista[a:a + len(x)] += x
         filas.append({"id": lid, "quien": quien, "texto": texto, "es": es, "f0": L[lid], "f1": L[lid] + d[lid], "dura_f": d[lid],
                       "tramos_f": [L[lid] + c for c in corte[lid]], "archivo": archivo, "origen": [(a_, b_) for a_, b_, _ in tramos]})
+    for f in filas:                                   # subtítulo que espera (opcional): SUBTITULO_DESDE = {id: fotograma}
+        if f["id"] in getattr(V, "SUBTITULO_DESDE", {}):
+            f["sub_f0"] = max(f["f0"], V.SUBTITULO_DESDE[f["id"]])
     filas.sort(key=lambda f: f["f0"])
     for a, b in zip(filas, filas[1:]):
         assert b["f0"] >= a["f1"], f"las líneas {a['id']} y {b['id']} se pisan"
@@ -115,7 +119,7 @@ def main():
     (SAL / "motor.tiempos.json" if SAL else MOTOR / f"{V.GUION}.tiempos.json").write_text(txt, encoding="utf-8")
     # subtítulos: sin subtítulo en los planos de portada (f0–f29 y cierre)
     # cada subtítulo sale cuando entra el siguiente (antes se pisaban 67 ms: dos textos encimados 2 o 3 fotogramas)
-    sub = [dict(f, f0=max(f["f0"], 30), f1=min(f["f1"] + 4, K["cierre"], filas[i + 1]["f0"] if i + 1 < len(filas) else N)) for i, f in enumerate(filas)]
+    sub = [dict(f, f0=max(f.get("sub_f0", f["f0"]), 30), f1=min(f["f1"] + 4, K["cierre"], filas[i + 1]["f0"] if i + 1 < len(filas) else N)) for i, f in enumerate(filas)]
     (a_prompt / "subtitulos_es.srt").write_text(srt(sub, "es"), encoding="utf-8")
     (a_prompt / "subtitulos.srt").write_text(srt(sub, "texto"), encoding="utf-8")
     md = [f"# Línea de tiempo con la voz real — {V.TITULO_CORTO} ({N} f = {N / FPS:.2f} s)", "",

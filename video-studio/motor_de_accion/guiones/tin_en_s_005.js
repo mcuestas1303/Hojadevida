@@ -216,6 +216,7 @@ export async function guion(m) {
     [836, () => marca('gotas')], [856, () => marca('escurre')], [858, () => marca('silbido_corto')], [864, () => marca('atrapa')],
     [1, () => { window.MEDIDAS.inicio = { pestana: window.proyecta(E.pestana[0], 3.2, E.pestana[1]), caja_registradora_rota: window.proyecta(E.caja_registradora_rota[0], 0.2, E.caja_registradora_rota[1]), grieta: window.proyecta(E.grieta[0], 0, E.grieta[1]), monitor: window.proyecta(E.pila[0], 2.0, E.pila[1]) }; }],
     [590, () => { window.MEDIDAS.telescopio_px = window.proyecta(TEL[0], 0.1, TEL[1]).map(Math.round); }],
+    [703, () => { window.MEDIDAS.paquete_px = window.proyecta(CAJA_A[0], 0.4, CAJA_A[1]).map(Math.round); }],
     [K6 + 3, () => { window.MEDIDAS.pestana_px = window.proyecta(E.pestana[0], 3.2, E.pestana[1]).map(Math.round); }],
   ];
   HECHOS.sort((a, b) => a[0] - b[0]);
