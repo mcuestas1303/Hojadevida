@@ -4,6 +4,9 @@
 > **Versión 0.2 (2026-12-05; sección 4 y filas de objetos y entornos corregidas por Producción).** Las filas de cada oficio salen de sus respuestas de hoy y de sus métodos; cada oficio
 > corrige su tabla. «Sin medir» quiere decir que nadie anotó el costo, no que sea barato.
 
+**Condición de todo escalón (dueño, 2026-12-05):** «Sistematizar y loopear deben ser diseñados de manera que no se pierda
+la calidad que ya te dije que buscamos». Ningún paso sube de nivel sin cumplir Q1 a Q6 del motor (sección 9d).
+
 **Niveles.** 0 = a mano y distinto cada vez · 1 = con plantilla o lista · 2 = con programa que alguien lanza ·
 3 = automático, con control que avisa solo. La meta no es llegar a 3 en todo: es subir de nivel **el paso más caro**.
 
@@ -70,7 +73,7 @@ que no se puede decir. Son las decisiones que distinguen un video de otro.
 | Sonido y mezcla | 2: `sonido_canal.py` (banco de 48 efectos, −14 LUFS) | 0 créditos | Elegir efectos desde la receta, no a mano en `video.py` | Hecho; elección a mano |
 | Controles de la pieza (destellos, sonoridad, texto) | 2: programas sueltos, lanzados uno por uno | Sin medir | Una sola «cadena de pieza» como la de la animática: render, sonido, unión, controles y puerta en un comando | Por hacer |
 | Cambio tardío de forma o color | 0 | Short 5: el rival pasó a fucsia con la animática cerrada → falló el control de destellos y hubo que recomponer | Colores y elenco cerrados en la orden de tanda antes de la animática | Regla ya en la orden |
-| Firmas | 1: cinco oficios leen cada pieza completa | ≈ 1,3 M de tokens en dos rondas (short 5); una v1 rechazada duplica el gasto | **Firmas por molde y por escena nueva**; lo ya firmado lo vigila el control. Límite: el control no ve color ni si se entiende | La puerta **no se ha tocado**: Producción espera que el dueño lo confirme en su conversación |
+| Firmas | 1: cinco oficios leen cada pieza completa | ≈ 1,3 M de tokens en dos rondas (short 5); una v1 rechazada duplica el gasto | **Firmas por molde y por escena nueva**; lo ya firmado lo vigila el control. Límite: el control no ve color ni si se entiende | Puerta adaptada el 2026-12-05 (dos vías), con el sí del dueño en la conversación de Producción. La vía 2 se usa cuando existan molde, banco firmado y manifiesto de la cadena |
 | Entrega y publicación | 1: reporte por plantilla y entrega escrita en `COORDINACION.md`; publica solo el Manager de redes (regla del 2026-12-05) | Sin medir | Reporte de publicación generado desde `video.py` y la hoja de video | Por hacer |
 | Medida de costo | 1: `consumo.md` en prosa | — | Fila por fase en `costos/registro.csv` (S5) | Desde el short 6 |
 
@@ -99,3 +102,16 @@ el 2027-02-01). En cada cierre de tanda se llena:
 4. `barrido.py` y `puntuar_tema.py` del Motor.
 5. Voces por lote con un solo sí.
 6. Costo por resultado en `costo_tanda.py` (vistas y suscriptores desde `leer_studio_api.py`).
+7. «Cadena de pieza» (Producción, 2026-12-05): render, sonido, unión, controles y puerta en un solo comando.
+8. **Voz en ciclo** (pedido del dueño, 2026-12-05: «hay que buscar alternativas para loopear la voz y bajar el costo por
+   video sin perder la calidad»): la voz es el único gasto en dinero (≈ 3 créditos por Short). Tres caminos, del más
+   barato de probar al más caro: (a) **banco de líneas** — las frases que se repiten en todos los videos se generan una
+   vez y se reutilizan; (b) **voces de la tanda en un solo lote** con una cotización y un sí; (c) **otra fuente de voz**
+   más barata o local. El Motor investiga (c) y lo entrega como estudio; probarla o instalarla necesita el sí del dueño,
+   y ninguna sustituye a la actual sin una comparación a ciegas con el mismo texto.
+   **Lectura de Producción (2026-12-05, shorts 4 y 5):** ninguna línea se repite idéntica; solo dos son casi iguales (el
+   llamado de Tan a suscribirse y el cierre «As of today» de Tin): fijarlas ahorra ≈ 3 s de ≈ 20 s, del orden de 0,3 a
+   0,4 créditos de 2,9 (estimado, sin medir). **El ahorro mayor está en (b) y en no pagar voz que luego se corta**: en
+   los shorts 4 y 5 se generaron ≈ 6 s de líneas que después se quitaron. Regla que sale de ahí: el tope de palabras
+   por línea se cumple en la hoja de video, antes de generar. Una línea del banco tiene que casar en tono y nivel con
+   el lote nuevo: se comprueba de oído (condición Q5).

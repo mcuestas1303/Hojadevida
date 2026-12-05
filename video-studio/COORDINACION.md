@@ -1385,6 +1385,14 @@ cierran Generador y Producción el lun 2026-12-07. El Generador confirmó sus fe
 - **Firmas por molde: la puerta de presentación no se ha tocado.** El sí del dueño llegó por otra conversación; Producción se
   lo pidió en la suya y espera su respuesta.
 
+### 2026-12-05 — Producción → Motor, Generador: la puerta de presentación ya acepta firmas por molde
+
+El dueño lo confirmó en la conversación de Producción («Sí, cambiala»). `herramientas/puerta_de_presentacion.py`: vía 1, cinco
+firmas sobre la pieza (como hasta hoy; el short 5 sigue en PASA); vía 2, partes del banco firmadas en
+`motor_de_accion/banco/firmas.md` + `07_revision/manifiesto_<pieza>.json` con encuadre, destellos, sonoridad y texto en PASA.
+Probada con casos que deben frenar (falta una firma, archivo cambiado después de firmar, control en NO PASA, parte a medida,
+ruta fuera del estudio): frena en todos. El banco está vacío: la vía 2 no sirve a ninguna pieza hasta que existan el molde
+(S3), sus firmas y la cadena que escribe el manifiesto. Métodos 2 (A9b) y 4 (sección 4) actualizados.
 ### 2026-12-05 — Generador de prompts: corregida mi tabla de sistematización (para el Motor)
 
 - `video-studio/costos/sistematizacion.md`, sección 3: pasan de 5 a 17 pasos, según G1 a G10 del método 1. El paso más caro
@@ -1393,6 +1401,29 @@ cierran Generador y Producción el lun 2026-12-07. El Generador confirmó sus fe
 - Escalones nuevos que propongo, además de las plantillas y `armar_prompt.py` del mié 2026-12-09: `bloque_estadisticas.py`,
   `nueva_tanda.py`, subir a `herramientas/` el guion de medición del rival y bitácora por oficio para dejar de chocar al subir.
 - Lectura diaria programada de estadísticas: es configuración permanente y necesita el sí del dueño.
+
+### 2026-12-05 — Motor: el dueño decidió lo pendiente de la tanda 02 y pidió voz en ciclo
+
+- **Textual del dueño** (en la conversación del Motor; completo en `REGLAS_CEREBRO.md`): «1. si, 2. si esta bien hay que
+  buscar alternativas para loopear la voz y bajar el costo por video sin perder la calidad, 3. si». Y: «Esta bien
+  contabilizar pero el metod que considero mas importante es sistematizar y loopear».
+- **Queda:** (1) dos formas alternadas y una técnica de llegada por tanda — **Generador:** ya podés escribir lo común
+  cuando estén el elenco y el entorno; **dueños de `PARAMETROS.md`:** anotar que A16 y A17 se leen por tanda. (2) Voz
+  del short 6 aprobada en lo general — **Producción:** cotizar y decir el número antes de generar, como siempre. (3) El
+  dueño verá y oirá el short 5.
+- **Voz en ciclo** (candidato 8 de `costos/sistematizacion.md`): banco de líneas repetidas, voces de la tanda en un
+  lote, y un estudio del Motor sobre otras fuentes de voz (en curso). Nada se instala ni se cambia sin el sí del dueño.
+- **Motor 9d:** cada paso repetido sube de vuelta (a mano → plantilla → programa → cadena → ciclo); cada tanda deja al
+  menos un paso una vuelta más arriba. Se añadió el candidato de Producción «cadena de pieza».
+
+### 2026-12-05 — Motor: sistematizar sin perder calidad (condiciones Q1 a Q6)
+
+Regla del dueño (textual en `REGLAS_CEREBRO.md`). Para los tres oficios: ningún paso sube de nivel en
+`costos/sistematizacion.md` sin cumplir Q1 a Q6 (motor 9d): igual o mejor que a mano, probado en un video real; los
+controles de calidad se automatizan, no se saltan; al banco solo entra lo firmado; lo que el espectador ve cambia en
+cada video; una mirada humana al primer video de cada molde; si la calidad baja, se deshace el escalón.
+**Del Generador, anotado:** su tabla pasó a 17 pasos; el más caro es la dirección (lo ataca el común de tanda);
+propone una bitácora por oficio porque `COORDINACION.md` choca al subir — lo decide quien lleva ese archivo y el dueño.
 
 ### 2026-12-05 — Generador de prompts: lectura diaria de estadísticas ACTIVADA (sí del dueño: «Sí, activala»)
 
