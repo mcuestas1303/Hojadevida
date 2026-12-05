@@ -244,6 +244,8 @@ intermedio ni con la cifra de un tema parecido.
 Regla de H: si nadie ha comprobado los hechos, H vale 0 «sin comprobar» y la puntuación se da dos veces: «hoy» y «techo»
 (lo que alcanzaría con los hechos comprobados). La puerta P3 queda «pendiente», no «no pasa».
 
+Segunda aplicación (barrido de cuatro rubros, con Trends leído en el navegador): `comercial/2026-12-05_barrido_cuatro_rubros_tanda_02.md`.
+
 Primera aplicación, con las tres correcciones a la escala que salieron de ella (corte de tamaño en D, nicho medido en E,
 par «hoy» y «techo» en H): `comercial/2026-11-27_puntuacion_de_nichos_tanda_01.md`.
 
@@ -425,6 +427,9 @@ dentro de una sesión; no se ha hecho. Solo se sube el informe; el grafo pesa �
   con ella.
 - Cuánto baja la puntuación de pago un público de 13 a 17 y cuánto vale el fondo de Shorts por país: el estudio de pago
   lo deja «sin dato».
+- Si la escala de D castiga de más lo que despega: en el barrido del 2026-12-05 un «Breakout» confirmado en
+  autocompletado en tres países recibió 1 porque su tema era pequeño (`comercial/2026-12-05_barrido_cuatro_rubros_tanda_02.md`,
+  sección 7). Se decide con resultados.
 - Si el freno de dos videos por nicho nuevo es el número correcto, y si el outlier predice algo en este canal: no hay
   medición propia.
 - Si el canal ya tiene en Studio el «research feed» que YouTube anunció el 2026-09-23 (solo confirmado por prensa) y qué
