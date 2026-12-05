@@ -1016,3 +1016,16 @@ del dueño. No publicado.
 - **Pendiente, del Manager de redes sociales o del dueño:** mirar si Studio del canal ya muestra el «research feed»
   anunciado el 2026-09-23. Keter no entra a Studio.
 - **Pendiente, del dueño si le interesa:** la clase de 15 minutos de esa cuenta, donde estaría el método.
+
+## 2026-12-05 · Motor: barrido de tendencias de cuatro rubros (tanda 02)
+
+- **Pedido del dueño, textual:** «Haz el barrido de tendencias con esos cuatro rubros» (estadísticas en gráficas,
+  ingeniería e infraestructura, animales, noticias de IA).
+- **Dónde está:** `video-studio/comercial/2026-12-05_barrido_cuatro_rubros_tanda_02.md`. Leído: autocompletado de YouTube
+  en tres países, Trends «Explorar» (búsqueda de YouTube, 90 días) en el navegador y tendencias del día.
+- **Para el Generador:** tres candidatos llegan al corte si se comprueban sus hechos: «What animals are in GTA 6?»
+  (Short, techo 73), «iPhone Duo: how big is it?» (techo 72) y «How does AI use water?» (techo 70). Hoy ninguno pasa la
+  puerta de hechos. No reemplazan el calendario: se suman a la tabla de la tanda 01.
+- **Para el experto en monetización:** clasificar animales, ingeniería y estadísticas (hoy «sin clasificar», valen 0).
+- **Dato útil para todos:** Trends «Explorar» abre en el navegador si antes se visita la portada de Trends.
+- **No hecho:** hechos sin comprobar; «Trending now» sin leer; «gta 6» sin lectura de esta semana.

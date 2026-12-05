@@ -3,7 +3,7 @@
  "multigraph": false,
  "graph": {
   "nombre": "Estudio de video · motor de contenido",
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-05",
   "nota": "Formato de nodos y enlaces (node-link), el mismo que usa Graphify y que lee NetworkX. Hecho a mano; cubre lo principal."
  },
  "nodes": [
@@ -327,7 +327,7 @@
    "tipo": "metodo",
    "nombre": "Puntuación de nicho y subnicho",
    "ruta": "video-studio/MOTOR_DE_CONTENIDO.md sección 7b",
-   "estado": "pesos, escalas, cortes y freno de saltos son hipótesis; una sola aplicación"
+   "estado": "pesos, escalas, cortes y freno de saltos son hipótesis; dos aplicaciones"
   },
   {
    "id": "est_pago",
@@ -356,6 +356,13 @@
    "nombre": "Subnichos y micronichos",
    "ruta": "video-studio/estudios/2026-12-04_subnichos_y_micronichos.md",
    "estado": "falta la lectura de Keter del video de nichos"
+  },
+  {
+   "id": "barrido02",
+   "tipo": "comercial",
+   "nombre": "Barrido de cuatro rubros puntuado (tanda 02)",
+   "ruta": "video-studio/comercial/2026-12-05_barrido_cuatro_rubros_tanda_02.md",
+   "estado": "tres candidatos llegan al corte si se comprueban los hechos; faltan hechos y clasificación de pago"
   }
  ],
  "links": [
@@ -855,6 +862,30 @@
    "source": "c_motor",
    "target": "est_subnichos",
    "verbo": "escribió",
+   "certeza": "hecho"
+  },
+  {
+   "source": "puntuacion",
+   "target": "barrido02",
+   "verbo": "se aplicó en",
+   "certeza": "hecho"
+  },
+  {
+   "source": "barrido02",
+   "target": "est_subnichos",
+   "verbo": "parte de los rubros de",
+   "certeza": "hecho"
+  },
+  {
+   "source": "barrido02",
+   "target": "m_generador",
+   "verbo": "se entrega a",
+   "certeza": "hecho"
+  },
+  {
+   "source": "dueno",
+   "target": "barrido02",
+   "verbo": "pidió",
    "certeza": "hecho"
   }
  ]
