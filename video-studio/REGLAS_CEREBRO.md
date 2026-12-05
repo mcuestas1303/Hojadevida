@@ -359,3 +359,16 @@ sección 7b (versión 0.5). El dueño envió a Keter un video sobre nichos para 
 - Catálogo de estilos disponibles: `canales/nostalgia-tin-y-tan/ESTILOS_DE_DIBUJO.md`. Falta escribir el paso en
   `metodo/1_generador_de_prompts.md`: pendiente del Generador.
 - No cambia la identidad de Tin & Tan (sus rasgos y colores van en todos los estilos) ni la firma del lápiz bumerán.
+
+## El dueño no elige: eligen las estadísticas y las investigaciones (regla del dueño, 2026-12-05)
+
+Textual: «Recordá que no debo elegir nada yo; solo intervengo. Quien elige son las estadísticas y las investigaciones».
+
+Qué significa para todas las conversaciones: no se le presentan al dueño opciones para que escoja (color, forma, estilo,
+título, variante, orden). El equipo decide con el dato o con la investigación, deja escrito qué dato o qué fuente decidió,
+y le informa. Cuando no hay dato, decide lo que ya es canon (ficha, biblia, parámetros) o lo que la investigación
+sostiene, se dice que no hay medida, y se deja escrito qué resultado lo cambiaría. Él interviene cuando quiere. Lo único
+que sigue pidiendo su sí: gastar créditos o dinero, instalar herramientas, rehacer una pieza ya generada y publicar
+(`CLAUDE.md`, «Quién decide qué»); y lo que solo él puede hacer (cuentas, permisos, contraseñas).
+
+Corrige al Generador, que el 2026-12-05 le llevó tres elecciones (color del rival, salida del rival, plano azul o collage).
