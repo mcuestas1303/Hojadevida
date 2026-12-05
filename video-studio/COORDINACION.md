@@ -931,3 +931,16 @@ del dueño. No publicado.
   cada una. Propuesta del Generador: una técnica nueva por video.
 - **Para el Motor:** la puntuación de tema debería tener en cuenta si el tema se deja contar con imagen y no con cifras.
 - **Pendiente:** Studio pide iniciar sesión; no hay lectura posterior al 2026-11-26 (el short 4 ya tiene una semana).
+
+## 2026-12-04 — Creador de personajes: hojas de Tin y Tan en otros estilos de luz (prueba)
+
+- **Pedido del dueño, textual:** «Necesito que revises los estilos de grabación y luz de videos que le he pasado a Kether
+  porque quiero que armes los sheets de Tin y Tan en otros estilos».
+- **Hecho, 0 créditos:** `herramientas/palitos_estilos.py` (el dibujo oficial de `palitos.py` con otra luz; rasgos y
+  colores intactos) y seis hojas en `canales/nostalgia-tin-y-tan/pruebas/2026-12-04_hojas_en_otros_estilos/`: neón,
+  contraluz de hora dorada, persianas, papel recortado, plano azul y brillo de pantalla. `informe.md` de esa carpeta dice
+  de qué reel sale cada una, qué defecto tiene y qué estilos quedaron fuera y por qué.
+- **Son prueba, sin aprobar.** No están en `personajes/*/referencias/` ni en Drive; ningún prompt puede pedirlas todavía.
+- **Para producción y fotografía, cuando el dueño elija:** revisar color y contraste, y llevar la luz al motor de acción.
+- **Falta del dueño:** cuáles valen; si quiere además estilos que cambian el dibujo (isométrico, plastilina, anime).
+
