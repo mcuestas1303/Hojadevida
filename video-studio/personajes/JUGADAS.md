@@ -14,7 +14,7 @@
 | Jugada (arquetipo) | Tin | Tan | El rival | Por qué |
 |---|---|---|---|---|
 | Gancho ascendente | **Sí, es la suya** (es su «eureka»: el dato que levanta) | Solo si Tin no está en el plano | No | El golpe que despide al rival es la respuesta |
-| Remate | **Sí** | A dúo con Tin | **Nunca** | El rival no se ensaña; Tin y Tan tampoco: un remate por pelea y termina cuando el rival se borra |
+| Remate | **Sí** | A dúo con Tin | **Nunca** | El rival no se ensaña; Tin y Tan tampoco: un remate por pelea y ahí termina: el rival se borra o queda atrás, quieto y pequeño, según diga la orden del video (cómo sale el rival lo revisa el Generador contra la biblia). Después del remate nadie lo vuelve a tocar |
 | Proyectil | **De tinta:** dibuja con el lápiz y lanza lo dibujado | De tinta, si Tin le pasa el trazo | Un cabo de su propia línea, corto | **El lápiz nunca es el proyectil** (ficha del rival: «el lápiz es herramienta y firma, no arma») |
 | Agarre y lanzamiento | No (tiene el lápiz en la mano) | **Sí, es la suya** (es la que lanza el lápiz en la firma) | Solo aparta: agarra y suelta, no estrella | Tan coloca |
 | Barrida o empujón | Sí | **Sí** | **Sí, es lo suyo** | Lo que el rival hace siempre: estorbar |
@@ -22,6 +22,19 @@
 | Rebote contra la pared | Remata al rebote | **Lo provoca** | Recibe; crecido, el rebote rompe utilería | Abre Tan, cierra Tin |
 | Crecer (solo el rival) | — | — | **Sí:** crecido aguanta un golpe sin moverse | Crece mientras nadie responde |
 | Patada giratoria | Al final de la lista (el muñeco es de perfil) | Igual | No | Riesgo de Producción |
+
+## El rival también juega, y el lápiz cambia de mano a la vista (2026-12-05)
+
+Salió de revisar la orden del piloto del universo (`comercial/2026-12-05_orden_piloto_universo.md`):
+
+- **En una pelea larga el rival estorba en al menos una de cada cuatro paradas** (empuja, aguanta crecido, crece). Si
+  solo recibe, deja de ser pelea y se lee como paliza.
+- **Crece donde nadie puede responder:** un dato que nadie ha observado es su parada. Crecido mide hasta 1,5.
+- **Tin pega con la mano libre.** El lápiz va en la otra y nunca toca al rival.
+- **El lápiz cambia de mano a la vista.** La firma dice que Tan lo atrapa al empezar y lo lanza al terminar
+  (`canales/nostalgia-tin-y-tan/FIRMA_LAPIZ_BUMERAN.md`); en el cuerpo del video lo lleva Tin. Por eso hay dos relevos y
+  los dos se ven: Tan se lo pasa a Tin después de atraparlo, y Tin se lo devuelve antes del lanzamiento. Nunca aparece
+  en otra mano de un plano al siguiente.
 
 ## Lo que ninguna jugada puede hacer
 
