@@ -47,7 +47,7 @@
 ## 5. Producción
 - Reutilizado: motor de acción, firma del lápiz bumerán, banco de sonidos, compositor común. Creado: entorno «patio de tienda de
   computadoras», fuego plano común (`motor_de_accion/fuego_plano.js`), ocho sonidos nuevos, patrón de música «tic».
-- Créditos: 2,9 (solo la voz: Tin 2,1, Tan 0,7 y una línea suelta 0,1). Tokens: sin medir.
+- Créditos: 2,9 (solo la voz: Tin 2,1, Tan 0,7 y una línea suelta 0,1). Tokens: ≈ 1,3 M en las dos rondas de firma; el resto, sin medir.
 - Controles y firmas: ver `07_revision/firmas.md` y la salida de `puerta_de_presentacion.py`.
 
 ## 6. Cuándo se mide
