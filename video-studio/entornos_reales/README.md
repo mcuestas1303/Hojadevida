@@ -76,8 +76,8 @@ Vive aquí, en `entornos_reales/`, una sola lista para todos los canales:
 - `naturaleza`: foto, ilustración o simulación. Del sistema solar, la Vía Láctea y el universo observable vistos desde
   fuera no existen fotos: si es ilustración o simulación, el video no lo presenta como foto.
 - Acordado con el Motor (`MOTOR_DE_CONTENIDO.md`, 9g.1). Por conciliar con Producción en la primera prueba de empalme:
-  ellos proponen grano y corrección de color comunes a las dos capas, sin fingir luz; aquí, borde de tijera y sombra de papel. **Los videos no se suben al repositorio:** van al
-  Drive y la fila guarda dónde.
+  ellos proponen grano y corrección de color comunes a las dos capas, sin fingir luz; aquí, borde de tijera y sombra de papel.
+- **Los videos no se suben al repositorio:** van al Drive y la fila guarda dónde.
 - Bajar un recurso nuevo necesita el sí del dueño, por lista.
 
 ## Límites de hoy
