@@ -33,7 +33,7 @@
    "tipo": "metodo",
    "nombre": "Motor de contenido",
    "ruta": "video-studio/MOTOR_DE_CONTENIDO.md",
-   "estado": "versión 1.0 (dirección por tandas, 9b; ciclos para abaratar, 9c; sistematización de los tres oficios, 9d)"
+   "estado": "versión 1.1 (tandas 9b; ciclos 9c; sistematización 9d; formato por bloques de pelea 9e)"
   },
   {
    "id": "m_generador",
@@ -383,7 +383,7 @@
    "tipo": "comercial",
    "nombre": "Orden de tanda 02",
    "ruta": "video-studio/comercial/2026-12-05_orden_de_tanda_02.md",
-   "estado": "versión 0.3, en planificación; firmas por molde aprobadas; faltan el Creador y tres decisiones del dueño"
+   "estado": "en espera (no cancelada): primero peleas robustas y formato por bloques"
   },
   {
    "id": "pl_orden",
@@ -419,6 +419,13 @@
    "nombre": "Alternativas de voz",
    "ruta": "video-studio/estudios/2026-12-05_alternativas_de_voz.md",
    "estado": "leído en la web; falta la prueba a ciegas, que necesita el sí del dueño para instalar"
+  },
+  {
+   "id": "est_peleas",
+   "tipo": "estudio",
+   "nombre": "Peleas robustas y largo a Shorts",
+   "ruta": "video-studio/estudios/2026-12-05_peleas_robustas_y_largo_a_shorts.md",
+   "estado": "falta la prueba de 3 a 5 s de Producción; el umbral del Programa de socios se duplica el 2027-02-01"
   }
  ],
  "links": [
@@ -1086,6 +1093,24 @@
    "source": "dueno",
    "target": "est_voz",
    "verbo": "pidió",
+   "certeza": "hecho"
+  },
+  {
+   "source": "est_peleas",
+   "target": "motor",
+   "verbo": "fundamenta la sección 9e de",
+   "certeza": "hecho"
+  },
+  {
+   "source": "dueno",
+   "target": "est_peleas",
+   "verbo": "pidió",
+   "certeza": "hecho"
+  },
+  {
+   "source": "est_peleas",
+   "target": "orden02",
+   "verbo": "puso en espera a",
    "certeza": "hecho"
   }
  ]

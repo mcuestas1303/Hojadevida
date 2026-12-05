@@ -96,6 +96,9 @@ el 2027-02-01). En cada cierre de tanda se llena:
 
 ## 6. Candidatos a sistematizar, en orden (el Motor elige uno por tanda)
 
+**0. Primero (dueño, 2026-12-05): esqueleto nuevo del muñeco y biblioteca de jugadas de pelea** con encadenado
+automático (motor 9e). Es el molde de verdad; los candidatos 1 y 2 se retoman sobre él.
+
 1. Molde por receta y banco de escenas (Producción) — **es la mejora de la tanda 02**, junto con las firmas por molde.
 2. Común de tanda + hoja de video + `armar_prompt.py` (Generador) — entra en la tanda 02 porque es condición del lote.
 3. Biblioteca de objetos y catálogo de entornos con contraste medido (Creador y Producción).

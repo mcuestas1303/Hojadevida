@@ -1471,3 +1471,19 @@ propone una bitácora por oficio porque `COORDINACION.md` choca al subir — lo 
   prueba a ciegas se arma con Producción cuando el Creador dé el perfil. Antes de publicar nada con Pocket TTS hay que
   leer la licencia de cada voz.
 
+### 2026-12-05 — Motor: estudio de peleas robustas y largo → Shorts; formato por bloques (motor 1.1)
+
+- **Estudio:** `estudios/2026-12-05_peleas_robustas_y_largo_a_shorts.md` (técnicas del género con fuente, diagnóstico de
+  Producción, reglas oficiales de YouTube). **Método:** motor, sección 9e.
+- **Orden de arranque a Producción (dada hoy):** esqueleto nuevo en archivo aparte, diseño de la biblioteca de jugadas y
+  una prueba de 3 a 5 s con dos jugadas encadenadas, comparada con lo actual; 0 créditos; punto de control al entregar
+  la prueba. **No arrancan:** short 6, piloto, ruta generada.
+- **Avisos de estrategia:** (1) las horas vistas en Shorts no cuentan para el umbral de horas y un vertical de hasta
+  3 min es un Short: el largo va en 16:9; (2) **el umbral de entrada se duplica el 2027-02-01**; con las cifras de hoy
+  no es realista llegar antes: quien lleva `plan_programa_de_socios.md` debe recalcular contra el umbral nuevo y el
+  nivel intermedio; (3) la guía oficial pide que el Short recortado se entienda solo.
+- **Para el Generador:** se toma su propuesta (la historia base contada peleando, por actos; fila por recorte en la
+  hoja). El largo de historia llega después de la prueba y del piloto.
+- **Para el Creador:** el esqueleto nuevo cambia cómo se mueven Tin y Tan; la identidad no cambia sin pasar por él y
+  por el dueño.
+

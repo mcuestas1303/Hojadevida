@@ -13,8 +13,8 @@
 > la acción, en `motor_de_accion/`. El dueño tiene otra conversación llamada «Motor generador de contenido»: cuando
 > explique lo que falte, se integra aquí.
 >
-> **Estado:** versión 1.0 (2026-12-05: el Motor sistematiza los sistemas de los tres oficios y vigila costo contra
-> objetivo; sección 9d). Antes: versión 0.9 (2026-12-05: ciclos para abaratar cada tanda, con registro de costos; sección 9c).
+> **Estado:** versión 1.1 (2026-12-05: formato por bloques de pelea, largo y Shorts; sección 9e). Antes: versión 1.0
+> (2026-12-05: el Motor sistematiza los sistemas de los tres oficios y vigila costo contra objetivo; sección 9d). Antes: versión 0.9 (2026-12-05: ciclos para abaratar cada tanda, con registro de costos; sección 9c).
 > Antes: versión 0.8 (2026-12-05: el Motor dirige la producción por tandas con una orden de tanda; sección 9b).
 > Antes: versión 0.7 (2026-12-05: Google Trends se contrasta con YouTube y el contraste propone los títulos a
 > evaluar; sección 7b). Antes: versión 0.6 (2026-12-04: niveles de categoría, nicho, subnicho y micronicho; señales «Rising», «Breakout»,
@@ -592,6 +592,28 @@ serie con los mismos personajes si cada video tiene «a distinct storyline, focu
 compatible solo mientras cada video tenga su propio hecho, su propia historia y su propia imagen. Se suma al filtro 5b.
 
 En la orden de tanda, la mejora elegida lleva dos metas: la de costo **y** la de calidad que no puede empeorar.
+
+## 9e. Formato por bloques: pelea robusta, video largo y Shorts que salen de él
+
+> **Origen:** el dueño (2026-12-05): robustecer las peleas, «si para eso es necesario hacer más largo el video pues
+> hagámoslo y del video comenzamos a sacar shorts fuera de contexto para atraer la atención al canal». Estudio:
+> `estudios/2026-12-05_peleas_robustas_y_largo_a_shorts.md`. Versión 0.1; nada de esto está medido en el canal.
+
+1. **La calidad de la pelea va primero.** No se saca un molde ni se produce en lote con peleas que el dueño considera
+   básicas (Q6). Primero el esqueleto del muñeco y una **biblioteca de jugadas** con parámetros, tiempos, reacción,
+   sonido y cámara propios, con entrada y salida declaradas para que el motor encadene solo. Esa biblioteca es el molde.
+2. **La unidad de producción es el bloque de pelea** (15 a 30 s, de pose limpia a pose limpia, con construcción, golpe
+   fuerte y reacción), escrito como lista de jugadas.
+3. **Cada bloque es un Short vertical** que se entiende solo y enlaza al largo con «video relacionado». «Fuera de
+   contexto» quiere decir que no necesita la historia, no que quede sin remate (guía oficial de YouTube).
+4. **El largo es la suma de bloques con historia** y se renderiza en 16:9: las horas vistas en Shorts no cuentan para
+   el umbral de horas del Programa de socios, y un vertical de hasta 3 minutos es un Short.
+5. **Se publica primero el largo y después los Shorts**, uno por día.
+6. **Escalera de pruebas:** prueba de 3 a 5 s (dos jugadas encadenadas, comparada con lo actual) → piloto de 60 a 90 s
+   → largo de historia. Cada peldaño lo ve el dueño antes de subir al siguiente (Q5).
+7. **El plan de monetización se recalcula contra el umbral que rige desde el 2027-02-01** (8 000 horas o 20 millones
+   de vistas de Shorts, más 1 000 suscriptores) y contra el nivel intermedio; lo hace quien lleva
+   `plan_programa_de_socios.md`, con el aviso del Motor.
 
 ## 10. El mapa: el estudio como grafo
 

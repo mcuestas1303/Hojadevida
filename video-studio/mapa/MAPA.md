@@ -1,22 +1,22 @@
 # Mapa del estudio
 
-> Generado por `herramientas/mapa.py` desde `mapa/grafo.json` · actualizado: 2026-12-05 · 59 nodos, 111 relaciones.
+> Generado por `herramientas/mapa.py` desde `mapa/grafo.json` · actualizado: 2026-12-05 · 60 nodos, 114 relaciones.
 > **Léelo antes de buscar en archivos.** Para cambiarlo se edita `grafo.json` y se vuelve a generar.
 
 ## 1. Nodos centrales (los más conectados)
 
 | Nodo | Tipo | Relaciones | Dónde está | Estado |
 |---|---|---|---|---|
-| Motor de contenido | metodo | 16 | `video-studio/MOTOR_DE_CONTENIDO.md` | versión 1.0 (dirección por tandas, 9b; ciclos para abaratar, 9c; sistematización de los tres oficios, 9d) |
+| Motor de contenido | metodo | 17 | `video-studio/MOTOR_DE_CONTENIDO.md` | versión 1.1 (tandas 9b; ciclos 9c; sistematización 9d; formato por bloques de pelea 9e) |
 | Método del Generador de prompts | metodo | 12 | `video-studio/metodo/1_generador_de_prompts.md` | versión 0.1 |
 | Universo de Tin & Tan (biblia, registro de pistas, plan de tanda, decisiones) | universo | 12 | `Drive «Canal YouTube - Entregas» (privado)` | versión 0.1, aprobado en lo principal |
+| El dueño | persona | 11 | — | decide ideas, línea editorial, créditos, instalar, rehacer y publicar |
 | Puntuación de nicho y subnicho | metodo | 11 | `video-studio/MOTOR_DE_CONTENIDO.md sección 7b` | pesos, escalas, cortes y freno de saltos son hipótesis; dos aplicaciones |
-| El dueño | persona | 10 | — | decide ideas, línea editorial, créditos, instalar, rehacer y publicar |
+| Orden de tanda 02 | comercial | 8 | `video-studio/comercial/2026-12-05_orden_de_tanda_02.md` | en espera (no cancelada): primero peleas robustas y formato por bloques |
 | Parámetros de Tin & Tan | canal | 7 | `video-studio/canales/nostalgia-tin-y-tan/PARAMETROS.md` | versión 2.3 |
 | Lectura de Studio del 2026-11-26 | dato | 7 | `video-studio/estadisticas/datos/ (no se sube)` | dos videos medidos |
 | Short 4 | video | 7 | — | pregunta aprobada; sin brief ni prompt; primera página de la tanda 01 |
 | Motor de acción (escena 3D por código) | herramienta | 7 | `video-studio/motor_de_accion/` | funciona; guion aún dentro de la escena |
-| Orden de tanda 02 | comercial | 7 | `video-studio/comercial/2026-12-05_orden_de_tanda_02.md` | versión 0.3, en planificación; firmas por molde aprobadas; faltan el Creador y tres decisiones del dueño |
 
 ## 2. La cadena de trabajo
 
@@ -37,11 +37,11 @@
 | PC de escritorio con GTX 1070 Ti | sin conectar; por validar | aceleraría Motor de acción (escena 3D por código) |
 | Graphify (mapa estructural) | instalado el 2026-11-26; pasada de significado sin hacer | da el mapa estructural a Motor de contenido |
 | Temas de diciembre puntuados (tanda 01) | entregada al Generador; faltan hechos de cinco temas y lecturas de Trends | usa Autocompletado de YouTube en EE. UU., Filipinas e India (2026-11-26); se entrega a Método del Generador de prompts; califica los temas de Calendario de temporadas por país |
-| Orden de tanda 02 | versión 0.3, en planificación; firmas por molde aprobadas; faltan el Creador y tres decisiones del dueño | pide el paquete de tanda a Método del Generador de prompts; pide las piezas por lote a Método de producción audiovisual; pide el elenco a Método del Creador de personajes |
 | Registro de costos por fase | sembrado con lo medido de los shorts 2 a 5; casi todo sin medir | alimenta Cierre de tanda; alimenta Inventario de sistematización |
 | Cierre de tanda | versión 0.1, sin usar | ajustará la siguiente a Orden de tanda 02 |
 | Inventario de sistematización | versión 0.1; falta que cada oficio corrija su tabla | vigila el sistema de Método del Generador de prompts; vigila el sistema de Método de producción audiovisual; vigila el sistema de Método del Creador de personajes |
 | Alternativas de voz | leído en la web; falta la prueba a ciegas, que necesita el sí del dueño para instalar | respalda el candidato de voz de Inventario de sistematización |
+| Peleas robustas y largo a Shorts | falta la prueba de 3 a 5 s de Producción; el umbral del Programa de socios se duplica el 2027-02-01 | fundamenta la sección 9e de Motor de contenido; puso en espera a Orden de tanda 02 |
 
 ## 4. Por tipo
 
@@ -51,7 +51,7 @@
 - **conversacion:** Generador de prompts; Equipo de producción audiovisual; Creador de personajes; Keter (PC del dueño); Motor generador de contenido
 - **dato:** Lectura de Studio del 2026-11-26 (`video-studio/estadisticas/datos/ (no se sube)`); Datos de búsqueda del short 4 (Trends, autocompletado) (`video-studio/estadisticas/datos/ (no se sube)`); Autocompletado de YouTube en EE. UU., Filipinas e India (2026-11-26) (`video-studio/comercial/2026-11-27_puntuacion_de_nichos_tanda_01.md sección 5`); Registro de costos por fase (`video-studio/costos/registro.csv`)
 - **entorno:** Ciudad de cartón (`video-studio/motor_de_accion/entornos/ciudad_de_carton.js`)
-- **estudio:** Acción de palitos y políticas de YouTube (`video-studio/estudios/2026-11-26_accion_stickman_y_tin_y_tan.md`); Referencias de pelea medidas cuadro a cuadro (`video-studio/estudios/2026-11-26_referencias_de_pelea_estudio_de_keter.md`); Color por estadísticas y psicología (`video-studio/estudios/2026-11-26_color_por_estadisticas_y_psicologia.md`); Investigación del universo conectado (`video-studio/estudios/2026-11-26_universo_conectado_investigacion.md`); Alternativas de producción (`video-studio/estudios/2026-11-26_formato_de_accion_alternativas.md`); Subnichos y micronichos (`video-studio/estudios/2026-12-04_subnichos_y_micronichos.md`); Alternativas de voz (`video-studio/estudios/2026-12-05_alternativas_de_voz.md`)
+- **estudio:** Acción de palitos y políticas de YouTube (`video-studio/estudios/2026-11-26_accion_stickman_y_tin_y_tan.md`); Referencias de pelea medidas cuadro a cuadro (`video-studio/estudios/2026-11-26_referencias_de_pelea_estudio_de_keter.md`); Color por estadísticas y psicología (`video-studio/estudios/2026-11-26_color_por_estadisticas_y_psicologia.md`); Investigación del universo conectado (`video-studio/estudios/2026-11-26_universo_conectado_investigacion.md`); Alternativas de producción (`video-studio/estudios/2026-11-26_formato_de_accion_alternativas.md`); Subnichos y micronichos (`video-studio/estudios/2026-12-04_subnichos_y_micronichos.md`); Alternativas de voz (`video-studio/estudios/2026-12-05_alternativas_de_voz.md`); Peleas robustas y largo a Shorts (`video-studio/estudios/2026-12-05_peleas_robustas_y_largo_a_shorts.md`)
 - **herramienta:** Motor de acción (escena 3D por código) (`video-studio/motor_de_accion/`); Graphify (mapa estructural) (`video-studio/graphify-out/GRAPH_REPORT.md`)
 - **metodo:** Motor de contenido (`video-studio/MOTOR_DE_CONTENIDO.md`); Método del Generador de prompts (`video-studio/metodo/1_generador_de_prompts.md`); Método de producción audiovisual (`video-studio/metodo/2_produccion_audiovisual.md`); Método del Creador de personajes (`video-studio/metodo/3_creador_de_personajes.md`); Puntuación de nicho y subnicho (`video-studio/MOTOR_DE_CONTENIDO.md sección 7b`); Inventario de sistematización (`video-studio/costos/sistematizacion.md`)
 - **paleta:** A · Papel con fondo frío (hoja Día) (`video-studio/motor_de_accion/paletas/a_papel_con_fondo_frio.json`); B · Noche de tinta (hoja Noche) (`video-studio/motor_de_accion/paletas/b_noche_de_tinta.json`); C · Alto voltaje (hoja Voltaje) (`video-studio/motor_de_accion/paletas/c_alto_voltaje.json`)
