@@ -33,6 +33,7 @@ Por cada video, su **hoja de hechos** (anexo A): cada afirmación con su valor, 
 | Duración, voces y tope de palabras por línea | […] | […] |
 | Producir o integrar (motor 9g): por cada entorno y objeto, «se produce / se integra / del banco», con su licencia | […] | […] |
 | Guiños vivos (motor 9h): por video, 2–4 del radar, con clase (real / broma), dónde van y vigencia | […] | […] |
+| Capa mística (motor 9i): instrucciones exactas de forma y de número, **sin su porqué** (la clave no va al repositorio) | […] | […] |
 | La única variable que prueba la tanda | […] | […] |
 | Lugar en el universo: qué cobra y qué siembra la tanda | […] (lo secreto no va aquí) | […] |
 | Filtro de políticas (motor 5b) | pasado el […]; avisos: […] | […] |

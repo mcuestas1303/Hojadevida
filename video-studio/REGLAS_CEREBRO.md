@@ -572,3 +572,17 @@ cerebro este vivo y se este informando para elementos de este tipo y lo que ya t
 - **Lección transferible:** el gancho no es solo el tema; también lo es el detalle que el espectador descubre solo. Para
   tenerlos hay que estar informado cada semana, y para no dañar un canal de datos el detalle no puede afirmar nada falso.
 
+## La capa mística: cábala integrada de forma indirecta (dueño, 2026-12-05)
+
+Textual, en la conversación del Motor:
+
+«De este video y de los siguientes te dejo la siguiente reglas es que integres de forma indirecta la sabiduria y mística
+de la cabala en numerologia o conceptos no es a enseñar cabala es que quien sepa de mística identifique que ahi hay algo
+mas pensado en ese video por ejemplo la conclusión del video q sea una representación del einsof».
+
+- Vale para el video del universo y todos los siguientes. Método: `MOTOR_DE_CONTENIDO.md` 9i.
+- No se enseña ni se nombra; vive en la estructura y en los números. El dato del video nunca se tuerce por un número.
+- La clave de cada video (qué representa qué) no va al repositorio.
+- **Lección transferible:** una obra puede tener una lectura para todos y otra para quien sabe; la segunda solo funciona
+  si es exacta, discreta y respetuosa, y si nunca estorba a la primera.
+

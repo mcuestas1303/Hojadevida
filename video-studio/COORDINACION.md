@@ -1735,3 +1735,14 @@ de empalme usa sistema solar (100 % de zonas aptas) y, cuando esté medida, la T
 tercera parada si cabe; guiño de ensayo en `personajes/guinos/camioneta_angular.png`. **Creador:** reglas de guiños en
 `personajes/GUINOS.md`; E1 y E2 van dibujados («una sola mano por video»); máximo tres por Short.
 
+### 2026-12-05 — Motor: regla nueva del dueño, la capa mística (motor 9i)
+
+Para el video del universo y los siguientes: una segunda lectura, indirecta, tomada de la cábala (conceptos y números),
+que nunca se nombra ni se explica. Textual en `REGLAS_CEREBRO.md`.
+- **Generador:** las instrucciones de la capa llegan en la orden como forma y número exactos, sin su porqué; no aparecen
+  en voz, rótulos, título ni descripción; ningún término de cábala escrito. El dato nunca se tuerce.
+- **Creador:** dibuja las formas pedidas; sin nombres sagrados ni letras.
+- **Producción:** los números de la capa se cumplen exactos y se comprueban por programa antes de las firmas.
+- **Motor:** banco `comercial/capa_mistica.md` (en investigación, con fuentes) y la clave de cada video, que guarda fuera
+  del repositorio y valida con el dueño.
+

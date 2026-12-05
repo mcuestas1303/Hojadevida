@@ -805,6 +805,47 @@ Generador la coloca en el brief sin nombrarla. Producción la pone en el cuadro 
 afirma. **Cómo se sabrá si sirve [hipótesis del equipo]:** comentarios que mencionan el detalle, repeticiones en la
 curva de retención y el «visto frente a deslizado», contra videos sin guiños.
 
+## 9i. La capa mística: algo más pensado, para quien sabe verlo
+
+Regla del dueño (2026-12-05, textual en `REGLAS_CEREBRO.md`), para el video del universo y los siguientes: integrar
+**de forma indirecta** la sabiduría y la mística de la cábala, en numerología o en conceptos. **No es enseñar cábala:**
+es que quien sepa de mística identifique que en ese video hay algo más pensado. Su ejemplo: que la conclusión del video
+del universo sea una representación del Ein Sof (lo sin fin).
+
+**Qué es.** Una segunda lectura que vive en la estructura y en los números del video, nunca en lo que se dice. Es prima
+de los guiños (9h), pero más honda: el guiño conecta con lo que pasa esta semana; la capa mística, con algo que no
+caduca. Quien no la ve, ve un video completo; quien la ve, vuelve.
+
+**Reglas (todas):**
+1. **Nunca se nombra ni se explica.** Ni en voz, subtítulos, rótulos, título, descripción, etiquetas ni comentarios del
+   canal. Ningún término de cábala aparece escrito.
+2. **El dato manda.** Ninguna cifra, fuente ni hecho se tuerce para que dé un número. La capa vive en lo que el estudio
+   decide libremente: cuántos elementos se dibujan, cuántas paradas, cuántos golpes, duraciones, fotogramas, la forma de
+   un plano, el orden, el final. Si un número real coincide solo, mejor; si no, no se fuerza.
+3. **Estructura antes que adorno.** Por video: **una clave de estructura** (una forma o un movimiento del relato que
+   representa un concepto) y, como mucho, **dos claves de número**. Menos es más pensado.
+4. **Con respeto.** Es una tradición viva. No se escriben nombres sagrados ni letras que los formen, no se usan como
+   chiste ni se pegan al rival como burla, no se promete poder ni resultado, no se mezcla con otras tradiciones como si
+   fueran lo mismo. Cada concepto se usa con su sentido comprobado en una fuente seria; lo que el Motor no ha
+   comprobado no entra.
+5. **Exacto.** Un número de la capa se cumple exacto o no va: Producción lo comprueba por programa (contar elementos,
+   fotogramas, golpes) antes de las firmas.
+6. **No es el tema ni el gancho declarado.** No cambia la puntuación del tema (7b) ni el título. Y no convierte el canal
+   en contenido religioso: pasa por el filtro 5b como todo lo demás.
+
+**El banco.** `comercial/capa_mistica.md`: concepto o número → qué significa, con fuente → cómo puede aparecer sin
+nombrarse (forma, cuenta, movimiento) → en qué temas encaja. Lo llena el Motor con investigación y lo corrige el dueño,
+que es quien conoce la tradición.
+
+**La clave de cada video** (qué representa qué) es parte de los secretos del universo: **no va al repositorio**. En la
+orden de tanda va solo la instrucción ejecutable («el plano final es una hoja sin borde», «32 puntos, ni uno más»), sin
+su porqué; el porqué lo guarda el Motor fuera del repositorio y se lo cuenta al dueño.
+
+**Quién hace qué.** El Motor propone la clave y la valida con el dueño. El Generador coloca las instrucciones sin
+nombrarlas. El Creador dibuja. Producción ejecuta exacto y lo comprueba. **Cómo se sabrá si sirve [hipótesis del
+equipo]:** comentarios que digan que hay algo más, y repeticiones del final; no tiene por qué notarse en los primeros
+videos.
+
 ## 10. El mapa: el estudio como grafo
 
 Idea tomada de Graphify (herramienta que convierte una carpeta en un grafo de conocimiento con un informe que se lee
