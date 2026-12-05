@@ -17,6 +17,10 @@ se descubre.
 Sobre un fondo real, el guiño de broma lleva el mismo **borde blanco de tijera** que los personajes: es otro recorte de
 papel puesto encima.
 
+**Una sola mano por video:** si en un video hay guiños de broma y reales, los reales también se dibujan en estilo
+cuaderno, para que todos se lean como hechos por la misma mano. El recurso integrado queda para cuando el guiño real es
+el único del video o es parte del fondo. Que sea real se sostiene con su fuente en la ficha, no con el acabado.
+
 ## 2. Marcas y personas: se evoca, no se reproduce
 
 - **Nunca:** logotipo, nombre escrito, tipografía de la marca, cara, caricatura reconocible ni nombre de una persona real.
@@ -42,6 +46,12 @@ Los dos ejemplos del dueño:
 | Tiempo | Visible al menos 1,5 s seguidos. Nunca en el plano del golpe ni mientras se dice el dato |
 | Cantidad | Uno por plano y como mucho tres por short |
 | Actuación | Nadie lo mira, lo toca ni lo nombra. El rival puede pasarle por delante |
+
+## 3b. Guiños dibujados
+
+| Guiño | Archivo | Estado |
+|---|---|---|
+| Camioneta angular (de broma) | `personajes/guinos/camioneta_angular.png` (1024 × 512, transparente, con borde de tijera); prueba a 86 px de ancho sobre claro y oscuro en `camioneta_angular_prueba_tamano.jpg` | Ensayo de mecanismo para la prueba de empalme. No es pieza de video. Se lee más como coche en cuña que como camioneta: falta la caja trasera |
 
 ## 4. Control
 

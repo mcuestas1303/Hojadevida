@@ -1,5 +1,5 @@
 {
- "nota": "Banco de fondos reales de uso libre. Cada fila lleva fuente, autor y licencia; sin eso no entra. `suelo` y `alto` son fracciones del alto del cuadro 9:16: dónde pisan y cuánto mide Tin. `sol`: hacia dónde cae la sombra (0 derecha, 180 izquierda). Reglas y bancos: entornos_reales/README.md. El archivo del repositorio es la VISTA (≤ 1920 px de alto). `original`: dónde está el de tamaño de producción (lado corto ≥ 4096 px en foto, 4K con cámara quieta en video), fuera del repositorio; «sin bajar» si solo existe la vista. `naturaleza`: foto, ilustración o simulación.",
+ "nota": "Banco de fondos reales de uso libre. Cada fila lleva fuente, autor y licencia; sin eso no entra. `suelo` y `alto` son fracciones del alto del cuadro 9:16: dónde pisan y cuánto mide Tin. `sol`: hacia dónde cae la sombra (0 derecha, 180 izquierda). Reglas y bancos: entornos_reales/README.md. El archivo del repositorio es la VISTA (≤ 1920 px de alto). `original`: dónde está el de tamaño de producción (lado corto ≥ 4096 px en foto, 4K con cámara quieta en video), fuera del repositorio; «sin bajar» si solo existe la vista. `naturaleza`: foto, ilustración o simulación. `contraste` (fondos del espacio): cuadrícula de zonas sobre la vista; una zona pasa («#») si Tin, Tan y el rival en fucsia dan ≥ 3:1 contra su luminancia media y contra su percentil 95; `medio` es contra la imagen entera. En video se mide el cuadro central.",
  "fondos": [
   {
    "id": "cueva_wind_cave",
@@ -94,6 +94,207 @@
    "bajada": "2026-12-05",
    "naturaleza": "foto",
    "original": "sin bajar; solo la vista"
+  },
+  {
+   "id": "sistema_solar_svs4790",
+   "archivo": "fotos/sistema_solar_svs4790_oblicua_sin_etiquetas_2160p30.jpg",
+   "universo": "espacio",
+   "tipo": "video",
+   "tema": [
+    "sistema solar",
+    "órbitas",
+    "espacio"
+   ],
+   "titulo": "Orbit Views of our Solar System (SVS 4790), vista oblicua interior sin etiquetas",
+   "autor": "NASA's Scientific Visualization Studio",
+   "licencia": "Dominio público (NASA SVS); sin insignias ni nada que sugiera aval de NASA",
+   "fuente": "https://svs.gsfc.nasa.gov/4790",
+   "bajada": "2026-12-05",
+   "naturaleza": "visualización con órbitas reales",
+   "original": "PC del dueño, fuera del repositorio: Proyectos Claude/Banco de recursos externos/espacio/sistema_solar_svs4790_oblicua_sin_etiquetas_2160p30.mp4",
+   "tamano_original": "3840 × 2160 px",
+   "peso_original_mb": 180,
+   "captura_licencia": "PC del dueño, fuera del repositorio: Proyectos Claude/Banco de recursos externos/espacio/licencias_2026-12-05/svs_4790.html, svs_ayuda_uso.html",
+   "contraste": {
+    "zonas": "8x4",
+    "zonas_que_pasan_pct": 100,
+    "medio": {
+     "tin": 6.8,
+     "tan": 4.3,
+     "rival": 6.4,
+     "borde": 20.3
+    },
+    "mapa": [
+     "########",
+     "########",
+     "########",
+     "########"
+    ]
+   },
+   "uso": "Trae un rótulo de fecha abajo a la izquierda: se recorta o se tapa. Las órbitas, lejos de las cabezas",
+   "duracion_s": 121.8,
+   "video": "h264,3840,2160,30/1",
+   "audio": "sin pista de audio"
+  },
+  {
+   "id": "via_lactea_eso1339g",
+   "archivo": "fotos/vialactea_eso1339g.jpg",
+   "universo": "espacio",
+   "tipo": "foto",
+   "tema": [
+    "Vía Láctea",
+    "galaxia",
+    "espacio"
+   ],
+   "titulo": "Artist's impression of the Milky Way (eso1339g), sin rótulos",
+   "autor": "NASA/JPL-Caltech/ESO/R. Hurt",
+   "licencia": "CC BY 4.0; crédito textual y visible en pantalla o al final; decir que se modificó; sin logotipo ni sugerir aval",
+   "fuente": "https://www.eso.org/public/images/eso1339g/",
+   "bajada": "2026-12-05",
+   "naturaleza": "ilustración",
+   "original": "PC del dueño, fuera del repositorio: Proyectos Claude/Banco de recursos externos/espacio/vialactea_eso1339g.tif",
+   "tamano_original": "5600 × 5600 px",
+   "peso_original_mb": 33,
+   "captura_licencia": "PC del dueño, fuera del repositorio: Proyectos Claude/Banco de recursos externos/espacio/licencias_2026-12-05/eso1339g.html, eso_copyright.html",
+   "contraste": {
+    "zonas": "8x8",
+    "zonas_que_pasan_pct": 36,
+    "medio": {
+     "tin": 2.7,
+     "tan": 1.7,
+     "rival": 2.5,
+     "borde": 8.1
+    },
+    "mapa": [
+     "###.####",
+     "#.....##",
+     "#......#",
+     "........",
+     "........",
+     "#.......",
+     "#......#",
+     "########"
+    ]
+   },
+   "uso": "Llena el cuadro: se reduce a medio cuadro sobre negro; los personajes fuera del disco"
+  },
+  {
+   "id": "grupo_local_budassi",
+   "archivo": "fotos/grupo_local_top_view_budassi.jpg",
+   "universo": "espacio",
+   "tipo": "foto",
+   "tema": [
+    "Grupo Local",
+    "galaxias",
+    "espacio"
+   ],
+   "titulo": "The Local Group Top View",
+   "autor": "Pablo Carlos Budassi",
+   "licencia": "CC BY 4.0; crédito al autor con enlace a la licencia y aviso de cambios",
+   "fuente": "https://commons.wikimedia.org/wiki/File:The_Local_Group_Top_View.jpg",
+   "bajada": "2026-12-05",
+   "naturaleza": "ilustración",
+   "original": "PC del dueño, fuera del repositorio: Proyectos Claude/Banco de recursos externos/espacio/grupo_local_top_view_budassi.jpg",
+   "tamano_original": "14335 × 6692 px",
+   "peso_original_mb": 8,
+   "captura_licencia": "PC del dueño, fuera del repositorio: Proyectos Claude/Banco de recursos externos/espacio/licencias_2026-12-05/commons_local_group.html",
+   "contraste": {
+    "zonas": "8x4",
+    "zonas_que_pasan_pct": 94,
+    "medio": {
+     "tin": 6.7,
+     "tan": 4.2,
+     "rival": 6.3,
+     "borde": 20.0
+    },
+    "mapa": [
+     "########",
+     "#.###.##",
+     "########",
+     "########"
+    ]
+   },
+   "uso": "NO APTA TAL CUAL: trae nombres en inglés, dos escalas y una marca de agua. Espera decisión del Motor"
+  },
+  {
+   "id": "andromeda_heic2501a",
+   "archivo": "fotos/andromeda_heic2501a_25k.jpg",
+   "universo": "espacio",
+   "tipo": "panorámica",
+   "tema": [
+    "Andrómeda",
+    "galaxia",
+    "Grupo Local",
+    "espacio"
+   ],
+   "titulo": "Hubble's panoramic view of the Andromeda Galaxy (heic2501a), versión de 25 000 px",
+   "autor": "NASA, ESA, B. Williams (University of Washington)",
+   "licencia": "CC BY 4.0; crédito textual y visible en pantalla o al final; decir que se modificó; sin logotipo ni sugerir aval",
+   "fuente": "https://esahubble.org/images/heic2501a/",
+   "bajada": "2026-12-05",
+   "naturaleza": "foto",
+   "original": "PC del dueño, fuera del repositorio: Proyectos Claude/Banco de recursos externos/espacio/andromeda_heic2501a_25k.tif",
+   "tamano_original": "25000 × 5846 px",
+   "peso_original_mb": 371,
+   "captura_licencia": "PC del dueño, fuera del repositorio: Proyectos Claude/Banco de recursos externos/espacio/licencias_2026-12-05/heic2501a.html, esahubble_copyright.html",
+   "contraste": {
+    "zonas": "8x2",
+    "zonas_que_pasan_pct": 12,
+    "medio": {
+     "tin": 2.7,
+     "tan": 1.7,
+     "rival": 2.5,
+     "borde": 8.0
+    },
+    "mapa": [
+     ".......#",
+     ".......#"
+    ]
+   },
+   "uso": "Solo como inserto, sin personajes encima"
+  },
+  {
+   "id": "campo_profundo_webb_weic2209a",
+   "archivo": "fotos/webb_weic2209a.jpg",
+   "universo": "espacio",
+   "tipo": "foto",
+   "tema": [
+    "universo observable",
+    "campo profundo",
+    "galaxias",
+    "espacio"
+   ],
+   "titulo": "Webb's First Deep Field (weic2209a)",
+   "autor": "NASA, ESA, CSA, and STScI",
+   "licencia": "CC BY 4.0; crédito textual y visible en pantalla o al final; decir que se modificó; sin logotipo ni sugerir aval",
+   "fuente": "https://esawebb.org/images/weic2209a/",
+   "bajada": "2026-12-05",
+   "naturaleza": "foto",
+   "original": "PC del dueño, fuera del repositorio: Proyectos Claude/Banco de recursos externos/espacio/webb_weic2209a.tif",
+   "tamano_original": "4537 × 4630 px",
+   "peso_original_mb": 41,
+   "captura_licencia": "PC del dueño, fuera del repositorio: Proyectos Claude/Banco de recursos externos/espacio/licencias_2026-12-05/weic2209a.html, esawebb_copyright.html",
+   "contraste": {
+    "zonas": "8x8",
+    "zonas_que_pasan_pct": 17,
+    "medio": {
+     "tin": 4.6,
+     "tan": 2.9,
+     "rival": 4.3,
+     "borde": 13.8
+    },
+    "mapa": [
+     ".......#",
+     "#.#.....",
+     "........",
+     "#.......",
+     "#.....#.",
+     ".....##.",
+     ".....###",
+     "........"
+    ]
+   },
+   "uso": "Tan no llega a 3:1 de media: los personajes van en las zonas más oscuras o el campo se reduce"
   }
  ]
 }

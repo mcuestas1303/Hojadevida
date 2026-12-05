@@ -101,6 +101,25 @@ ocupa como mucho la mitad del cuadro y ellos van en la otra mitad. No se cambia 
 | Grupo Local (apoyo) | Andrómeda, heic2501a | Se queda solo como inserto | El disco llena la panorámica: va sin personajes encima, o ellos en una esquina negra |
 | Universo observable | Webb, weic2209a | Se queda | Fondo oscuro; evitar las estrellas con picos brillantes detrás de las cabezas |
 
+### Medido sobre los archivos bajados (2026-12-05)
+
+Bajados con el sí del dueño (en esta conversación: «Sí, bajalos»), de la ficha original, a
+`Proyectos Claude/Banco de recursos externos/espacio/` (fuera del repositorio), con la página de cada ficha y de cada
+licencia guardada en `licencias_2026-12-05/`. Filas y medidas en `fondos.json`; aquí, el resumen. «Zonas que pasan» =
+zonas de la cuadrícula donde Tin, Tan y el rival dan ≥ 3:1 contra la media y contra los puntos más brillantes.
+
+| Recurso | Tamaño | Zonas que pasan | Contraste medio (Tin / Tan / rival) | Resultado |
+|---|---|---|---|---|
+| Sistema solar, SVS 4790 oblicua sin etiquetas | 3840 × 2160, 30 c/s, 122 s, sin pista de audio | 100 % | 6,8 / 4,3 / 6,4 | Apto. Trae un rótulo de fecha abajo a la izquierda: se recorta o se tapa |
+| Vía Láctea, eso1339g (sin rótulos) | 5600 × 5600 | 36 % (solo bordes y esquinas) | 2,7 / 1,7 / 2,5 | Apto solo reducida a medio cuadro sobre negro, con ellos fuera del disco |
+| Grupo Local, Top View | 14335 × 6692 | 94 % | 6,7 / 4,2 / 6,3 | **No apto tal cual:** trae nombres en inglés, dos escalas y una marca de agua. Espera decisión del Motor |
+| Andrómeda, heic2501a a 25 000 px | 25000 × 5846 | 12 % | 2,7 / 1,7 / 2,5 | Solo inserto, sin personajes encima |
+| Campo profundo de Webb, weic2209a | 4537 × 4630 | 17 % | 4,6 / 2,9 / 4,3 | **Peor que lo calculado:** hay tantas galaxias y estrellas brillantes que Tan no llega. Ellos en las zonas oscuras (abajo a la derecha) o el campo reducido |
+| Tierra, SVS 4550 | 4K | por medir | por medir | La descarga (511 MB) no había terminado al escribir esto |
+
+Punto abierto para la prueba de empalme: la regla 0.1 no deja oscurecer el fondo. Con Webb y con la Vía Láctea eso
+obliga a reducir la imagen. Si Producción ve que reducir mata el efecto, se discute permitir bajar la exposición del fondo.
+
 ## Límites de hoy
 
 - **Imagen fija.** Sobre video de fondo la mezcla es de Producción (cámara que se mueve, que pasen detrás de un objeto).
