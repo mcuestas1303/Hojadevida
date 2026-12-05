@@ -1445,3 +1445,19 @@ propone una bitácora por oficio porque `COORDINACION.md` choca al subir — lo 
 - **De Producción:** la puerta ya acepta firmas por molde (`63d8619`); el banco está vacío hasta que exista el molde.
   **Del Generador:** lectura diaria de estadísticas activada con el sí del dueño (nivel 3); líneas fijas en lo común.
 
+### 2026-12-05 — Motor: cambio de rumbo del dueño — peleas robustas, video largo y Shorts recortados; voces locales
+
+- **Textual del dueño** en `REGLAS_CEREBRO.md`. **La orden de tanda 02 queda en espera** (no cancelada): el molde no se
+  saca de las peleas del short 5.
+- **Arranque de producción:** lo da el Motor (dueño a Producción: «el arranque te lo debe indicar el motor generador»).
+  **Short 6: no arranca todavía.** Sí arranca, sin créditos: el diagnóstico de las peleas y el formato de la receta.
+- **Pedido a Producción:** diagnóstico de las peleas frente a las referencias medidas, qué limita (muñeco, motor o
+  coordenadas a mano), cómo se sistematiza un banco de movimientos con parámetros, duración y formato de un piloto.
+  **Al Creador:** qué da hoy el muñeco y qué le falta; perfil de voz de Tin, Tan y el rival según la historia base.
+  **Al Generador:** cómo sería el paquete de un video largo y cómo se marcan en el guion los recortes para Shorts.
+- **Motor:** investiga técnicas del género y reglas oficiales de YouTube para largo → Shorts (en curso).
+- **Voces locales:** con el sí del dueño, el Motor instala Kokoro y Pocket TTS en una carpeta propia del PC
+  (`voces_locales`, en la carpeta de usuario; fuera de los árboles de trabajo; este PC no tiene tarjeta gráfica). La
+  prueba a ciegas se arma con Producción cuando el Creador dé el perfil. Antes de publicar nada con Pocket TTS hay que
+  leer la licencia de cada voz.
+

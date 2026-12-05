@@ -450,3 +450,19 @@ firmas. Límite dicho al dueño: en la vía 2 ningún oficio mira la pieza enter
   espectador ve cambia en cada video; una mirada humana por tanda; si la calidad baja, el escalón se deshace.
 - **Lección transferible:** toda mejora de costo lleva dos metas, la de costo y la de calidad que no puede empeorar.
 
+## Peleas más robustas, video más largo y Shorts fuera de contexto; voces locales a prueba (dueño, 2026-12-05)
+
+- Textual: «Si instalalas pero revisa esto con el creador de personajes porque debemos adecuarlo a la historia base de
+  tin y tan le acabo de escribir con respecto a eso. Lo otro que te queria decir es que necesito que robustezcamos la
+  animación de tin y tan mas en las peleas si para eso es necesario ahcer mas largo el video pues hagamoslo y del video
+  comenzamos a sacar shorts fuera de contexto para atraer la atención al canal porque las peleas se siguen viendo
+  sumamente basicas con respecto a los videos que les he pasado de referencia».
+- A Producción, en su conversación: «el arranque te lo debe indicar el motor generador consultale a el». **El arranque
+  de cada producción lo da el Motor.**
+- **Qué rige:** (1) autorizado instalar dos voces locales gratuitas para una prueba a ciegas; la voz se elige con el
+  perfil que dé el Creador de personajes según la historia base. (2) La calidad de la pelea va antes que la cantidad:
+  no se arma un molde con peleas que el dueño considera básicas. (3) Formato nuevo a definir: video más largo con pelea
+  robusta, del que salen Shorts fuera de contexto que llevan atención al canal.
+- **Lección transferible:** antes de multiplicar algo en lote, la pieza de origen tiene que dar la calidad que se busca;
+  si no, se sistematiza primero lo que falta (aquí, un banco de movimientos de pelea) y después se produce en masa.
+
