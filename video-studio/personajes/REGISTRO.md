@@ -11,7 +11,7 @@ Ningún prompt puede usar un personaje que no esté aquí.
 | `@spike` | Spike | Tecladista excéntrico, humor absurdo | Jóvenes y adultos | `spike/ficha.md` | `Personajes/Spike` |
 | `@tan` | Tan | Muñeca de palitos que pregunta y se asombra (v1 aprobada) | Adultos, sin edad fija; canal Tin & Tan | `tan/ficha.md` | `Personajes/Tin & Tan (palitos)` |
 | `@tin` | Tin | Muñeco de palitos que responde con datos (v1 aprobada) | Adultos, sin edad fija; canal Tin & Tan | `tin/ficha.md` | `Personajes/Tin & Tan (palitos)` |
-| `@duda` | (sin nombre en pantalla; «la Duda» es nombre de trabajo) | Rival de Tin y Tan: cuerpo de palitos con manos y pies; la cabeza es una madeja de tinta con rizo de pregunta (hoja v2 aprobada el 2026-11-26) | Solo el canal Tin & Tan | `duda/ficha.md` | pendiente de subir |
+| `@duda` | (sin nombre en pantalla; «la Duda» es nombre de trabajo) | Rival de Tin y Tan: cuerpo de palitos con manos y pies; la cabeza es una madeja de tinta con rizo de pregunta (hoja v2 aprobada el 2026-11-26; fucsia neón en la hoja Noche; ficha cerrada el 2026-12-04) | Solo el canal Tin & Tan | `duda/ficha.md` | `Personajes/Tin & Tan (palitos)/El rival (la Duda)` |
 
 Cada carpeta de Drive tiene `01 Diseño aprobado` (referencia principal), `02 Hojas de personaje` (vueltas y
 emociones, cuando existen), `03 Pruebas descartadas` (no se usa nunca) y `bitacora.md`.
