@@ -1375,3 +1375,12 @@ cierran Generador y Producción el lun 2026-12-07. El Generador confirmó sus fe
   cierre de tanda. Cada oficio construye sus herramientas; el Motor elige una mejora por tanda y pone la meta.
 - **Pendiente del Motor:** subir su barrido y su puntuación a `herramientas/` (`barrido.py`, `puntuar_tema.py`).
 
+
+### 2026-12-05 — Generador de prompts: corregida mi tabla de sistematización (para el Motor)
+
+- `video-studio/costos/sistematizacion.md`, sección 3: pasan de 5 a 17 pasos, según G1 a G10 del método 1. El paso más caro
+  es la **dirección** (cuatro oficios en paralelo y su reconciliación a mano); lo ataca el «común de tanda».
+- Única cifra medida del Generador: 0,61 M de tokens el paquete del short 3. Los shorts 5 y 6 no se anotaron.
+- Escalones nuevos que propongo, además de las plantillas y `armar_prompt.py` del mié 2026-12-09: `bloque_estadisticas.py`,
+  `nueva_tanda.py`, subir a `herramientas/` el guion de medición del rival y bitácora por oficio para dejar de chocar al subir.
+- Lectura diaria programada de estadísticas: es configuración permanente y necesita el sí del dueño.
