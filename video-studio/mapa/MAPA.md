@@ -1,17 +1,17 @@
 # Mapa del estudio
 
-> Generado por `herramientas/mapa.py` desde `mapa/grafo.json` · actualizado: 2026-12-05 · 57 nodos, 103 relaciones.
+> Generado por `herramientas/mapa.py` desde `mapa/grafo.json` · actualizado: 2026-12-05 · 58 nodos, 109 relaciones.
 > **Léelo antes de buscar en archivos.** Para cambiarlo se edita `grafo.json` y se vuelve a generar.
 
 ## 1. Nodos centrales (los más conectados)
 
 | Nodo | Tipo | Relaciones | Dónde está | Estado |
 |---|---|---|---|---|
-| Motor de contenido | metodo | 15 | `video-studio/MOTOR_DE_CONTENIDO.md` | versión 0.9 (dirección por tandas, 9b; ciclos para abaratar, 9c) |
+| Motor de contenido | metodo | 16 | `video-studio/MOTOR_DE_CONTENIDO.md` | versión 1.0 (dirección por tandas, 9b; ciclos para abaratar, 9c; sistematización de los tres oficios, 9d) |
+| Método del Generador de prompts | metodo | 12 | `video-studio/metodo/1_generador_de_prompts.md` | versión 0.1 |
 | Universo de Tin & Tan (biblia, registro de pistas, plan de tanda, decisiones) | universo | 12 | `Drive «Canal YouTube - Entregas» (privado)` | versión 0.1, aprobado en lo principal |
-| Método del Generador de prompts | metodo | 11 | `video-studio/metodo/1_generador_de_prompts.md` | versión 0.1 |
 | Puntuación de nicho y subnicho | metodo | 11 | `video-studio/MOTOR_DE_CONTENIDO.md sección 7b` | pesos, escalas, cortes y freno de saltos son hipótesis; dos aplicaciones |
-| El dueño | persona | 8 | — | decide ideas, línea editorial, créditos, instalar, rehacer y publicar |
+| El dueño | persona | 9 | — | decide ideas, línea editorial, créditos, instalar, rehacer y publicar |
 | Parámetros de Tin & Tan | canal | 7 | `video-studio/canales/nostalgia-tin-y-tan/PARAMETROS.md` | versión 2.3 |
 | Lectura de Studio del 2026-11-26 | dato | 7 | `video-studio/estadisticas/datos/ (no se sube)` | dos videos medidos |
 | Short 4 | video | 7 | — | pregunta aprobada; sin brief ni prompt; primera página de la tanda 01 |
@@ -20,7 +20,7 @@
 
 ## 2. La cadena de trabajo
 
-- **Motor de contenido** (`video-studio/MOTOR_DE_CONTENIDO.md`): entrega a Método del Generador de prompts; usa Lectura de Studio del 2026-11-26; usa Datos de búsqueda del short 4 (Trends, autocompletado); usa Radar de tendencias; usa Calendario de temporadas por país; filtra con Políticas y funciones de YouTube; coloca cada video en Universo de Tin & Tan (biblia, registro de pistas, plan de tanda, decisiones); se replica con Arranque de universo (otra marca o personajes); incluye Puntuación de nicho y subnicho; emite Orden de tanda; mide con Registro de costos por fase.
+- **Motor de contenido** (`video-studio/MOTOR_DE_CONTENIDO.md`): entrega a Método del Generador de prompts; usa Lectura de Studio del 2026-11-26; usa Datos de búsqueda del short 4 (Trends, autocompletado); usa Radar de tendencias; usa Calendario de temporadas por país; filtra con Políticas y funciones de YouTube; coloca cada video en Universo de Tin & Tan (biblia, registro de pistas, plan de tanda, decisiones); se replica con Arranque de universo (otra marca o personajes); incluye Puntuación de nicho y subnicho; emite Orden de tanda; mide con Registro de costos por fase; lleva Inventario de sistematización.
 - **Método del Generador de prompts** (`video-studio/metodo/1_generador_de_prompts.md`): entrega a Método de producción audiovisual; pide personajes a Método del Creador de personajes; llena Brief del proyecto; usa Pedido de personaje.
 - **Método del Creador de personajes** (`video-studio/metodo/3_creador_de_personajes.md`): entrega a Método del Generador de prompts; recibe Pedido de personaje.
 - **Método de producción audiovisual** (`video-studio/metodo/2_produccion_audiovisual.md`): devuelve mediciones a Motor de contenido.
@@ -38,8 +38,9 @@
 | Graphify (mapa estructural) | instalado el 2026-11-26; pasada de significado sin hacer | da el mapa estructural a Motor de contenido |
 | Temas de diciembre puntuados (tanda 01) | entregada al Generador; faltan hechos de cinco temas y lecturas de Trends | usa Autocompletado de YouTube en EE. UU., Filipinas e India (2026-11-26); se entrega a Método del Generador de prompts; califica los temas de Calendario de temporadas por país |
 | Orden de tanda 02 | versión 0.3, en planificación; firmas por molde aprobadas; faltan el Creador y tres decisiones del dueño | pide el paquete de tanda a Método del Generador de prompts; pide las piezas por lote a Método de producción audiovisual; pide el elenco a Método del Creador de personajes |
-| Registro de costos por fase | sembrado con lo medido de los shorts 2 a 5; casi todo sin medir | alimenta Cierre de tanda |
+| Registro de costos por fase | sembrado con lo medido de los shorts 2 a 5; casi todo sin medir | alimenta Cierre de tanda; alimenta Inventario de sistematización |
 | Cierre de tanda | versión 0.1, sin usar | ajustará la siguiente a Orden de tanda 02 |
+| Inventario de sistematización | versión 0.1; falta que cada oficio corrija su tabla | vigila el sistema de Método del Generador de prompts; vigila el sistema de Método de producción audiovisual; vigila el sistema de Método del Creador de personajes |
 
 ## 4. Por tipo
 
@@ -51,7 +52,7 @@
 - **entorno:** Ciudad de cartón (`video-studio/motor_de_accion/entornos/ciudad_de_carton.js`)
 - **estudio:** Acción de palitos y políticas de YouTube (`video-studio/estudios/2026-11-26_accion_stickman_y_tin_y_tan.md`); Referencias de pelea medidas cuadro a cuadro (`video-studio/estudios/2026-11-26_referencias_de_pelea_estudio_de_keter.md`); Color por estadísticas y psicología (`video-studio/estudios/2026-11-26_color_por_estadisticas_y_psicologia.md`); Investigación del universo conectado (`video-studio/estudios/2026-11-26_universo_conectado_investigacion.md`); Alternativas de producción (`video-studio/estudios/2026-11-26_formato_de_accion_alternativas.md`); Subnichos y micronichos (`video-studio/estudios/2026-12-04_subnichos_y_micronichos.md`)
 - **herramienta:** Motor de acción (escena 3D por código) (`video-studio/motor_de_accion/`); Graphify (mapa estructural) (`video-studio/graphify-out/GRAPH_REPORT.md`)
-- **metodo:** Motor de contenido (`video-studio/MOTOR_DE_CONTENIDO.md`); Método del Generador de prompts (`video-studio/metodo/1_generador_de_prompts.md`); Método de producción audiovisual (`video-studio/metodo/2_produccion_audiovisual.md`); Método del Creador de personajes (`video-studio/metodo/3_creador_de_personajes.md`); Puntuación de nicho y subnicho (`video-studio/MOTOR_DE_CONTENIDO.md sección 7b`)
+- **metodo:** Motor de contenido (`video-studio/MOTOR_DE_CONTENIDO.md`); Método del Generador de prompts (`video-studio/metodo/1_generador_de_prompts.md`); Método de producción audiovisual (`video-studio/metodo/2_produccion_audiovisual.md`); Método del Creador de personajes (`video-studio/metodo/3_creador_de_personajes.md`); Puntuación de nicho y subnicho (`video-studio/MOTOR_DE_CONTENIDO.md sección 7b`); Inventario de sistematización (`video-studio/costos/sistematizacion.md`)
 - **paleta:** A · Papel con fondo frío (hoja Día) (`video-studio/motor_de_accion/paletas/a_papel_con_fondo_frio.json`); B · Noche de tinta (hoja Noche) (`video-studio/motor_de_accion/paletas/b_noche_de_tinta.json`); C · Alto voltaje (hoja Voltaje) (`video-studio/motor_de_accion/paletas/c_alto_voltaje.json`)
 - **pendiente:** PC de escritorio con GTX 1070 Ti
 - **persona:** El dueño

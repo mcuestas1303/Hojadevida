@@ -410,3 +410,15 @@ Corrige a Producción, que el 2026-12-05 le ofreció al dueño cargar el short 5
 - **Lección transferible:** abaratar es un ciclo, no una decisión: medir, ordenar de mayor a menor, cambiar una sola
   cosa, comprobar que el resultado no empeoró, y convertir lo que funcionó en regla o en programa.
 
+## El Motor sistematiza a los tres oficios y vigila costo contra objetivo (regla del dueño, 2026-12-05)
+
+- Textual: «Tu sistema luego de definir que con la investigación debe sistematizar los sistemas del creador de personajes
+  y entornos, generador de prompts y del equipo de producción audió visual para que podamos producir de la manera mas
+  barata posible y estar monitoreando que se puede ir sistematizando cada vez mas hasta hacerlo lo mas barato posible y
+  que consiga los objetivos estrategicos y de monetización».
+- **Qué rige:** el Motor define qué se produce y además lleva el inventario de sistematización de los tres oficios y el
+  suyo (`costos/sistematizacion.md`), elige una mejora por tanda y mide costo contra avance hacia el Programa de
+  socios. Cada oficio construye sus herramientas. Método: `MOTOR_DE_CONTENIDO.md`, sección 9d.
+- **Lección transferible:** quien define el qué también vigila el cómo, pero no lo ejecuta: lleva el inventario de pasos
+  con su nivel de automatización y su costo, y sube de nivel el paso más caro, uno por ciclo.
+

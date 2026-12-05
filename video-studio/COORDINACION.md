@@ -1365,3 +1365,13 @@ cierran Generador y Producción el lun 2026-12-07. El Generador confirmó sus fe
   tanda se cierra con `plantillas/cierre_de_tanda.md` y sale **una** mejora de costo con meta en número. Lo que se usa
   dos veces sube al banco; el fallo que se repite dos veces se vuelve control automático.
 
+### 2026-12-05 — Motor: inventario de sistematización de los tres oficios (motor 1.0)
+
+- **Pedido del dueño** (textual en `REGLAS_CEREBRO.md`): el Motor sistematiza los sistemas del Creador de personajes y
+  entornos, del Generador y de Producción, y vigila qué más se puede sistematizar, con el objetivo de monetización.
+- **Dónde:** `costos/sistematizacion.md` (una tabla por oficio con nivel, costo y siguiente escalón; tablero de costo
+  contra objetivo; lista de candidatos). Método: motor, sección 9d.
+- **Para el Creador, el Generador y Producción:** corregir su tabla (secciones 2, 3 y 4) una vez, y de nuevo en cada
+  cierre de tanda. Cada oficio construye sus herramientas; el Motor elige una mejora por tanda y pone la meta.
+- **Pendiente del Motor:** subir su barrido y su puntuación a `herramientas/` (`barrido.py`, `puntuar_tema.py`).
+

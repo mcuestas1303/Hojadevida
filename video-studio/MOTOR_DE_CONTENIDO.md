@@ -13,7 +13,8 @@
 > la acción, en `motor_de_accion/`. El dueño tiene otra conversación llamada «Motor generador de contenido»: cuando
 > explique lo que falte, se integra aquí.
 >
-> **Estado:** versión 0.9 (2026-12-05: ciclos para abaratar cada tanda, con registro de costos; sección 9c).
+> **Estado:** versión 1.0 (2026-12-05: el Motor sistematiza los sistemas de los tres oficios y vigila costo contra
+> objetivo; sección 9d). Antes: versión 0.9 (2026-12-05: ciclos para abaratar cada tanda, con registro de costos; sección 9c).
 > Antes: versión 0.8 (2026-12-05: el Motor dirige la producción por tandas con una orden de tanda; sección 9b).
 > Antes: versión 0.7 (2026-12-05: Google Trends se contrasta con YouTube y el contraste propone los títulos a
 > evaluar; sección 7b). Antes: versión 0.6 (2026-12-04: niveles de categoría, nicho, subnicho y micronicho; señales «Rising», «Breakout»,
@@ -522,6 +523,40 @@ banco; el resto, sin medir. Contra eso se compara la tanda 02.
 
 **Decisión del dueño que ya rige (2026-12-05): firmas por molde.** Los cinco oficios firman el molde y cada escena
 nueva; lo ya firmado lo vigila el control automático. Producción adapta la puerta de presentación (método 2 y método 4).
+
+## 9d. El Motor sistematiza a los tres oficios y vigila costo contra objetivo
+
+> **Origen:** el dueño (2026-12-05): «Tu sistema, luego de definir qué con la investigación, debe sistematizar los
+> sistemas del creador de personajes y entornos, generador de prompts y del equipo de producción audiovisual para que
+> podamos producir de la manera más barata posible y estar monitoreando qué se puede ir sistematizando cada vez más
+> hasta hacerlo lo más barato posible y que consiga los objetivos estratégicos y de monetización».
+
+**Qué manda.** El Motor tiene dos encargos, en este orden: (1) con la investigación, definir **qué** se produce; (2)
+hacer que los sistemas del Creador de personajes y entornos, del Generador de prompts y de Producción lo produzcan
+**cada vez más barato**, sin perder de vista el objetivo: entrar al Programa de socios y monetizar. Cada oficio sigue
+siendo dueño de su método y construye sus propias herramientas; el Motor lleva el inventario, elige qué se sistematiza
+en cada tanda, pone la meta y comprueba el resultado. No construye las herramientas de otro oficio.
+
+**Con qué lo hace.** `costos/sistematizacion.md`: una tabla por oficio (incluido el propio Motor) con cada paso, su
+nivel hoy (0 a mano · 1 plantilla · 2 programa · 3 automático con control), su costo, el siguiente escalón y su estado;
+el tablero de costo contra objetivo; y la lista ordenada de candidatos.
+
+| Ciclo | Cada cuánto | Qué hace el Motor |
+|---|---|---|
+| **C7 · Inventario** | Cada cierre de tanda | Pide a cada oficio que corrija su tabla; sube el nivel de lo que se sistematizó y anota lo que apareció nuevo a mano |
+| **C8 · Elección** | Cada orden de tanda | Toma de la lista el candidato que ataca la partida más cara medida y lo escribe en la orden como la mejora de la tanda, con su meta (regla 1 de 9c) |
+| **C9 · Costo contra objetivo** | Cada cierre de tanda | Llena el tablero: videos por semana, costo por video, costo por mil vistas calificadas, costo por suscriptor y avance hacia el umbral. Si el costo baja y el avance no sube, lo que hay que cambiar es el **qué** (vuelve a 7b), no el cómo |
+
+**Reglas.**
+
+1. **Se sistematiza lo repetido y caro; no lo que se hace una vez.** Antes de pedir un programa, el paso tiene que
+   haberse hecho a mano al menos dos veces y tener costo anotado.
+2. **Un sistema nuevo se prueba en un video real** antes de darse por bueno, y debe dar el mismo resultado que el paso
+   a mano (como hizo Producción con el short 4, byte a byte).
+3. **El mismo formato en los dos lados de cada entrega:** la orden del Motor alimenta la hoja del Generador, y la hoja
+   del Generador es la receta de Producción. Cada vez que alguien reescribe lo que otro ya escribió, hay un candidato.
+4. **El Motor también se sistematiza:** su barrido, su puntuación y su orden están en el mismo inventario.
+5. **Barato no es el objetivo; es el medio.** La medida que manda es el avance hacia el umbral por unidad de costo.
 
 ## 10. El mapa: el estudio como grafo
 

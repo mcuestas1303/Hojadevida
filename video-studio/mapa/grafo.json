@@ -33,7 +33,7 @@
    "tipo": "metodo",
    "nombre": "Motor de contenido",
    "ruta": "video-studio/MOTOR_DE_CONTENIDO.md",
-   "estado": "versión 0.9 (dirección por tandas, 9b; ciclos para abaratar, 9c)"
+   "estado": "versión 1.0 (dirección por tandas, 9b; ciclos para abaratar, 9c; sistematización de los tres oficios, 9d)"
   },
   {
    "id": "m_generador",
@@ -405,6 +405,13 @@
    "nombre": "Cierre de tanda",
    "ruta": "video-studio/plantillas/cierre_de_tanda.md",
    "estado": "versión 0.1, sin usar"
+  },
+  {
+   "id": "sistematizacion",
+   "tipo": "metodo",
+   "nombre": "Inventario de sistematización",
+   "ruta": "video-studio/costos/sistematizacion.md",
+   "estado": "versión 0.1; falta que cada oficio corrija su tabla"
   }
  ],
  "links": [
@@ -1023,6 +1030,42 @@
   {
    "source": "dueno",
    "target": "costos",
+   "verbo": "pidió",
+   "certeza": "hecho"
+  },
+  {
+   "source": "motor",
+   "target": "sistematizacion",
+   "verbo": "lleva",
+   "certeza": "hecho"
+  },
+  {
+   "source": "sistematizacion",
+   "target": "m_generador",
+   "verbo": "vigila el sistema de",
+   "certeza": "hecho"
+  },
+  {
+   "source": "sistematizacion",
+   "target": "m_produccion",
+   "verbo": "vigila el sistema de",
+   "certeza": "hecho"
+  },
+  {
+   "source": "sistematizacion",
+   "target": "m_personajes",
+   "verbo": "vigila el sistema de",
+   "certeza": "hecho"
+  },
+  {
+   "source": "costos",
+   "target": "sistematizacion",
+   "verbo": "alimenta",
+   "certeza": "hecho"
+  },
+  {
+   "source": "dueno",
+   "target": "sistematizacion",
    "verbo": "pidió",
    "certeza": "hecho"
   }
