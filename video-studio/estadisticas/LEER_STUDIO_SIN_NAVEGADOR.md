@@ -1,0 +1,49 @@
+# Leer las estadísticas del canal sin navegador
+
+> Pedido del dueño (2026-12-04), textual: «Busca solucionar o alternativas para que podás leer la página […] la idea es
+> que creés sistemas para que podás hacer todo esto de forma automática, no que dependás de mí».
+>
+> Por qué hizo falta: leer Studio con un navegador falló tres veces en una semana. En el navegador de la app la sesión de
+> Google caduca; en Chrome con la extensión, la página de Studio queda en blanco en la pestaña que abre Claude.
+
+## Las dos herramientas
+
+| Herramienta | Qué lee | Qué necesita | Estado |
+|---|---|---|---|
+| `herramientas/leer_canal_publico.py` | Suscriptores, número de videos y vistas públicas de cada Short | Nada: ni sesión ni permisos | **Funciona** (probada el 2026-12-04, 23:00) |
+| `herramientas/leer_studio_api.py` | Por la API oficial de YouTube, solo lectura: vistas, vistas interesadas, minutos, duración y porcentaje medio visto, suscriptores ganados, me gusta, compartidos, comentarios; curva de retención por video; tráfico por fuente y términos de búsqueda; edad, género, países y dispositivos | El permiso del dueño, **una vez** | **Escrita, sin probar con datos**: falta el permiso |
+
+Las dos guardan con fecha y hora en `estadisticas/datos/` (que no se sube) y no cambian nada en el canal.
+
+**Lo que ninguna da:** «se quedó a mirar» frente a «descartado» del feed de Shorts y las impresiones de Shorts. Eso solo
+está en la pantalla de Studio. Lo más cercano por la API son las vistas interesadas y la curva de retención.
+
+## El paso único que solo puede dar el dueño
+
+El publicador del canal (`Canal YouTube/publicador/publicar.py`) ya pide el permiso de solo lectura de Analytics; el
+dueño lo aprobó el 2026-11-21. Nunca se autorizó: la carpeta `Canal YouTube/publicador/credenciales/` está vacía.
+
+1. **Crear el cliente en Google Cloud** (consola de Google Cloud, con una cuenta del dueño): un proyecto, activar
+   «YouTube Data API v3» y «YouTube Analytics API», configurar la pantalla de consentimiento y crear una credencial de
+   tipo «App de escritorio». Descargar el archivo y guardarlo como
+   `Canal YouTube/publicador/credenciales/client_secret.json`. Ese archivo es una llave: no se sube a ningún lado.
+2. **Publicar la pantalla de consentimiento («En producción»).** Si se deja en modo de prueba, Google suele vencer el
+   permiso a los 7 días y habría que repetir el paso 3 cada semana (comportamiento documentado por Google para apps en
+   prueba; conviene confirmarlo en la consola al hacerlo).
+3. **Autorizar una vez:** `"Canal YouTube/.venv/Scripts/python.exe" "Canal YouTube/publicador/publicar.py" autorizar --canal en`.
+   Se abre el navegador; el dueño elige la cuenta que administra Tin y Tan y acepta. Queda `token_en.json`, que se renueva
+   solo.
+
+Atención: ese mismo permiso también deja **subir y editar** videos (es el que usa el publicador). Los dos lectores no
+suben ni cambian nada, pero el permiso es más amplio que leer. Si el dueño prefiere un permiso que solo lea, se crea un
+segundo cliente con el alcance `yt-analytics.readonly` y `youtube.readonly`, y se cambia una línea de `leer_studio_api.py`.
+
+## Uso diario
+
+```
+python video-studio/herramientas/leer_canal_publico.py
+"C:/Users/HP/Desktop/Proyectos Claude/Canal YouTube/.venv/Scripts/python.exe" video-studio/herramientas/leer_studio_api.py
+```
+
+En Windows, con `PYTHONUTF8=1`. Cualquier conversación del estudio puede correrlas antes de escribir un brief. Pendiente,
+con el sí del dueño: una tarea programada que las corra todos los días a la misma hora.

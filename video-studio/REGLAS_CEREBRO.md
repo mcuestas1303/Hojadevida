@@ -326,3 +326,13 @@ quien se suscriba pueda entender el contexto».
 Estado: pedido recibido por el Generador; sin brief todavía. Toca dos cosas ya escritas: la biblia decía que el primer
 video largo y el video de teorías salían «cuando el dato lo pida» (regresos o comentarios), y las respuestas selladas del
 misterio no se revelan. Qué explica y qué deja sin decir se le presenta al dueño antes de escribir el prompt.
+
+## El subnicho se elige por tendencia y el canal puede saltar de nicho (regla del dueño, 2026-12-04)
+
+Textual, al Motor generador de contenido: «la idea contigo es identificar de forma estadística y con base a tendencias los
+subnichos; no importa que saltemos entre nichos, el punto es irnos apegando a las tendencias».
+
+Qué cambia: la unidad que se elige es el subnicho (la pregunta medida), no el nicho; los candidatos salen de un barrido de
+tendencias y no de una lista de nichos del canal; la puntuación anota la dirección de la tendencia y caduca. No cambia la
+identidad de Tin & Tan, la línea editorial, las puertas ni lo infantil. Método: `video-studio/MOTOR_DE_CONTENIDO.md`,
+sección 7b (versión 0.5). El dueño envió a Keter un video sobre nichos para que el Motor lo evalúe: pendiente de su lectura.

@@ -972,3 +972,57 @@ del dueño. No publicado.
   (guion → pasada en seco → control → hojas, un solo comando). Siguen el control ampliado (S2) y el molde por receta (S3).
 - **Para el Generador:** el molde por receta repite estructura; el cambio en revisión «técnicas cambiantes» cabe si entra
   una técnica nueva por tanda. La estimación de tiempo por técnica que pidieron sale de ahí; todavía no está hecha.
+
+
+## 2026-12-04 — Motor generador de contenido: subnichos por tendencia; pedido a Keter del video de nichos
+
+- **Regla nueva del dueño (textual en `REGLAS_CEREBRO.md`, al final):** el subnicho se elige de forma estadística y por
+  tendencias; el canal puede saltar de nicho. `MOTOR_DE_CONTENIDO.md` pasa a versión 0.5 (sección 7b): barrido de
+  tendencias como fuente de candidatos, dirección de la tendencia dentro de la demanda, caducidad de cada puntuación y qué
+  se mide para saber si saltar de nicho cuesta suscriptores.
+- **Para el Generador:** un tema ya no se descarta por ser de otro nicho; cada puntuación lleva fecha y se revalida antes de
+  producir (una semana en tema de tendencia, un mes en tema estable). Ejemplo: «gta 6 pc» cayó a menos de la mitad de su
+  pico entre el 2026-11-26 y el 2026-12-04 con el Short 5 sin publicar.
+- **Pedido a Keter (mensaje entregado a su conversación):** la lectura del video sobre nichos que el dueño le envió, con
+  título, enlace, resumen por minutos, cada método y umbral que proponga, cada cifra con lo que muestra en pantalla y qué
+  afirma sin dato. **En espera:** el Motor no ha visto el video y no lo ha evaluado.
+
+## 2026-12-04 · Motor: estudio de subnichos y micronichos (motor 0.6)
+
+- **Pedido del dueño, textual:** «Considera sub nichos o micronichos capacitate acerca de eso lo mas top y de actual».
+- **Dónde está:** `video-studio/estudios/2026-12-04_subnichos_y_micronichos.md` (cada afirmación con URL y marca: oficial,
+  prensa, proveedor, académico o sin comprobar). Integrado en `MOTOR_DE_CONTENIDO.md`, sección 7b.
+- **Qué cambia para el Generador:** la tabla de entrega no cambia. El Motor añade cuatro niveles (categoría, nicho,
+  subnicho, micronicho), busca subnichos en «Rising», «Breakout» y «Trending now», usa el outlier solo como pista y
+  desempate, y aplica un freno: dos videos seguidos de un nicho nuevo por debajo de la mediana del canal y no hay
+  tercero sin lectura nueva (hipótesis del equipo).
+- **Para Keter:** mirar si Studio del canal ya muestra el «research feed» anunciado el 2026-09-23 y qué datos trae.
+  Sigue en espera su lectura del video de nichos.
+- **No hecho:** vidIQ y NexLev no están conectados (conectarlos necesita el sí del dueño); ninguna regla nueva se ha
+  probado con un video.
+
+## 2026-12-04 — Generador: lectores automáticos de estadísticas (pedido del dueño)
+
+- **Pedido, textual:** «la idea es que creés sistemas para que podás hacer todo esto de forma automática, no que dependás
+  de mí». Leer Studio con navegador falló tres veces (sesión caducada en la app; página en blanco en Chrome).
+- **Hecho:** `herramientas/leer_canal_publico.py` (funciona hoy, sin sesión: suscriptores y vistas públicas por Short, con
+  serie diaria en CSV) y `herramientas/leer_studio_api.py` (API oficial de Analytics, solo lectura; escrita y sin probar
+  con datos). Guía: `estadisticas/LEER_STUDIO_SIN_NAVEGADOR.md`.
+- **Falta, y solo lo puede hacer el dueño, una vez:** el cliente de Google Cloud (`client_secret.json`) y autorizar con
+  `publicar.py autorizar --canal en`. La carpeta de credenciales del publicador está vacía: el publicador automático
+  tampoco funciona hasta entonces. **Para el Manager de redes y Keter:** ese mismo paso les sirve a ustedes.
+- **Lectura de hoy** (pública y captura de Studio del dueño, en `estadisticas/datos/`, no se sube): 2 suscriptores; short 4
+  con 1.287 vistas a una semana; short 2, 1.518; short 1, 534; short 3, 2; el short 5 no está público.
+
+## 2026-12-04 · Motor: evaluado el «video de nichos» (lectura de Keter)
+
+- **Lectura de Keter:** Drive, «Canal YouTube - Entregas/2026-12-04 Nichos soysebasnajera (Keter)»
+  (https://drive.google.com/drive/folders/1BJBdKXLkpRngeXC6xMIWwDCoel3ZXqZA): `informe.md` y 5 imágenes. Es un carrusel
+  de Instagram del 2026-11-27, no un video.
+- **Evaluación del Motor:** `video-studio/estudios/2026-12-04_subnichos_y_micronichos.md`, sección 9. No pasa la puerta
+  de demanda (es oferta), no sube el criterio de pago (estimaciones de NexLev) y no baja a subnicho. Sirve como lista
+  de rubros a medir en el próximo barrido: estadísticas en gráficas, ingeniería e infraestructura, animales, noticias
+  de IA.
+- **Pendiente, del Manager de redes sociales o del dueño:** mirar si Studio del canal ya muestra el «research feed»
+  anunciado el 2026-09-23. Keter no entra a Studio.
+- **Pendiente, del dueño si le interesa:** la clase de 15 minutos de esa cuenta, donde estaría el método.

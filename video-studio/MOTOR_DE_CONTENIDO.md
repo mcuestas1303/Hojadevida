@@ -13,7 +13,10 @@
 > la acción, en `motor_de_accion/`. El dueño tiene otra conversación llamada «Motor generador de contenido»: cuando
 > explique lo que falte, se integra aquí.
 >
-> **Estado:** versión 0.4 (2026-11-27: añade la puntuación de nicho y subnicho, sección 7b, escrita por la conversación
+> **Estado:** versión 0.6 (2026-12-04: niveles de categoría, nicho, subnicho y micronicho; señales «Rising», «Breakout»,
+> «Trending now» y outlier; freno de los saltos de nicho; sección 7b y `estudios/2026-12-04_subnichos_y_micronichos.md`).
+> Antes: versión 0.5 (2026-12-04: el subnicho manda y el canal puede saltar de nicho siguiendo las tendencias;
+> dirección de la tendencia y caducidad de la puntuación, sección 7b). Antes: versión 0.4 (2026-11-27: añade la puntuación de nicho y subnicho, sección 7b, escrita por la conversación
 > «Motor generador de contenido»). Antes: versión 0.3 (añade el filtro de políticas de YouTube, sección 5b; los tres métodos que siguen al motor,
 > sección 9; y el mapa en forma de grafo, sección 10). Antes: versión 0.2 (2026-11-26: se añade el método de investigación completo, secciones 6 a 9, por pedido del
 > dueño: «Todo lo que investigaste este día en las diferentes plataformas debe quedar en el método del motor para poder
@@ -269,6 +272,66 @@ como ingreso del video: se lee como el tipo de suscriptor que se junta para el v
 | 50 a 69 | Reserva: entra si falta un hueco o si una lectura nueva lo sube |
 | Menos de 50 | No se entrega, salvo fecha conocida, y se dice por qué |
 
+**El subnicho manda y el canal puede saltar de nicho (regla del dueño, 2026-12-04).** Textual: «la idea contigo es
+identificar de forma estadística y con base a tendencias los subnichos; no importa que saltemos entre nichos, el punto
+es irnos apegando a las tendencias». Qué cambia:
+
+1. **La unidad que se elige es el subnicho.** El nicho queda como etiqueta: da el nivel de pago (M) y dice si el canal
+   ya lo midió (E). Ningún candidato se descarta por ser de un nicho distinto al del video anterior.
+2. **Los candidatos salen de un barrido de tendencias, no de una lista de nichos del canal.** Cada tanda, y cada jueves
+   para la semana siguiente: RSS diario de Trends de los tres países; consultas «en ascenso» de los temas del tablero;
+   radar y calendario; página de juegos y listados de YouTube solo como pista de qué medir. Todo lo que aparezca se
+   mide igual (tema corto en Trends, sus 25 consultas, la pregunta en autocompletado) antes de puntuar.
+3. **La tendencia entra en D.** Junto al peso del tema se anota su dirección en la última lectura (sube, estable o
+   cae). Un tema que cayó a menos de la mitad de su pico dentro de la ventana leída baja un punto de D; uno que sube
+   gana los desempates. **[hipótesis del equipo]**; caso que la motivó: «gta 6 pc» pasó de su pico a menos de la mitad
+   en ocho días con el Short todavía sin publicar (lecturas del 2026-11-26 y del 2026-12-04).
+4. **Toda puntuación caduca.** Lleva la fecha de su lectura; pasada una semana en un tema de tendencia, o un mes en uno
+   estable, se vuelve a medir antes de producir. Si al revalidar cae por debajo del corte, el hueco lo hereda el
+   siguiente de la tabla y el paquete desplazado se guarda.
+5. **Lo que el salto no puede tocar:** la identidad de Tin & Tan y su universo, la línea editorial, las tres puertas, el
+   tramo de 13 a 17 y que lo infantil nunca se cruza. Saltar de nicho cambia el tema, no quién lo cuenta ni cómo.
+6. **Lo que no se sabe y se mide:** si saltar de nicho cuesta suscriptores o regresos. Por cada video se anotan
+   suscriptores por mil vistas y «se quedó a mirar» junto a su nicho; a los 5 videos se compara por nicho. Hasta
+   entonces E sigue dando un punto menos a un nicho que el canal no ha medido: no lo prohíbe, lo pone a prueba.
+
+**Subnicho y micronicho: niveles y señales (estudio del 2026-12-04, pedido del dueño: «Considera subnichos o
+micronichos; capacítate acerca de eso»).** Fuentes, citas y marcas de evidencia:
+`estudios/2026-12-04_subnichos_y_micronichos.md`. Ninguna página oficial ni proveedor define estas palabras; el motor
+las define por cómo se miden **[hipótesis del equipo]**:
+
+| Nivel | Qué es | Cómo se mide | Qué aporta a la puntuación |
+|---|---|---|---|
+| Categoría | El rubro que fija el pago (videojuegos, ciencia) | Tabla del experto en monetización | M |
+| Nicho | El tema corto («gta 6») | Trends, búsqueda de YouTube | D (tamaño y dirección) |
+| Subnicho | La pregunta tal como se escribe | 25 consultas del tema y autocompletado | D, H, P |
+| Micronicho | El subnicho con una acotación más: país, tramo de edad, formato o ángulo | Autocompletado por país; después, corte de Studio | E |
+
+Reglas que salen del estudio:
+
+1. **El subnicho que sube se busca en «Rising» (en ascenso)** del tema corto, con filtro de búsqueda de YouTube: ordena
+   por crecimiento contra el periodo anterior, no por tamaño **[oficial, Google]**. Una consulta en «Rising» cuenta
+   como dirección «sube» en D.
+2. **«Breakout» es novedad, no volumen** (creció 5000 % o más; casi siempre venía de casi nada) **[oficial, Google]**.
+   Entra como candidato solo si el autocompletado de YouTube la confirma.
+3. **«Trending now»** se suma al barrido: se lee el «trend breakdown» (las consultas que forman la tendencia son
+   subnichos ya agrupados) y el estado. Una tendencia «Ended» no se produce como tendencia.
+4. **El cero y los números bajos de Trends no deciden.** Cero es «poco volumen», no «nadie busca», y Google agrega ruido
+   que se nota más en consultas pequeñas **[oficial, Google]**. Por eso el micronicho no se mide en Trends y una
+   diferencia de pocos puntos entre dos temas pequeños no desempata.
+5. **Outlier** (video que rinde varias veces el promedio de su propio canal; así lo define vidIQ **[proveedor]**): es
+   oferta que respondió, no demanda. Sirve de pista de qué medir y de desempate, más si el canal es pequeño. No abre la
+   puerta P1 y no tiene corte fijo: los «3×» o «5×» de los blogs no están medidos.
+6. **Freno de los saltos** **[hipótesis del equipo]**, apoyado en lo que YouTube sí dice: cada video se evalúa con datos
+   nuevos y un experimento fallido no hunde el canal, pero «frequently sharing content that doesn't resonate» sí pesa
+   con el tiempo **[oficial, YouTube]**. Si dos videos seguidos de un nicho nuevo quedan por debajo de la mediana del
+   canal en «se quedó a mirar», no hay tercero en ese nicho sin una lectura nueva que lo justifique. Saltar no es el
+   riesgo; insistir en lo que no gustó, sí.
+7. **Lo que da continuidad al saltar es la forma**, no el tema: personajes, firma y estilo de título reconocibles
+   **[oficial, YouTube: «a consistent title and thumbnail style makes your videos instantly identifiable»]**.
+8. **No cuentan:** el pago por mil estimado de NexLev o vidIQ (no suben M), las cifras de «pérdida de alcance por
+   cambiar de nicho» y las listas de «nichos sin competencia». Están en la sección 7 del estudio como «sin comprobar».
+
 **Desempates y cupos** (del experto en monetización, sección 4 de su estudio; el cupo es propuesta suya, sin medir):
 
 1. Con demanda parecida (una dentro del doble de la otra en el mismo tablero), gana el nicho de mayor nivel de pago.
@@ -362,4 +425,11 @@ dentro de una sesión; no se ha hecho. Solo se sube el informe; el grafo pesa �
   con ella.
 - Cuánto baja la puntuación de pago un público de 13 a 17 y cuánto vale el fondo de Shorts por país: el estudio de pago
   lo deja «sin dato».
+- Si el freno de dos videos por nicho nuevo es el número correcto, y si el outlier predice algo en este canal: no hay
+  medición propia.
+- Si el canal ya tiene en Studio el «research feed» que YouTube anunció el 2026-09-23 (solo confirmado por prensa) y qué
+  muestra: lo mira Keter.
+- El método de la fuente de nichos que envió el dueño (carrusel del 2026-11-27): solo trae doce categorías con
+  estimaciones de NexLev; el método está en una clase aparte que no se pidió. Evaluación: sección 9 del estudio de
+  subnichos.
 - Cómo se une esto con lo que el dueño llama «Motor generador de contenido» en su otra conversación.
