@@ -8,3 +8,7 @@ fecha,tanda,video,oficio,fase,tokens,creditos,minutos,pasadas,del_banco,nota
 2026-12-05,01,TIN-EN-S-005,produccion,firmas de los cinco oficios (dos rondas),1300000,,,,,consumo.md; cifra aproximada
 2026-12-05,01,TIN-EN-S-005,produccion,firmas v1 y v2 (cinco oficios),1300000,,,2,0,consumo.md; minutos sin medir
 2026-12-05,,banco de pelea,produccion,diagnostico de peleas y formato de receta,,0,,,,tokens sin medir; orden del Motor
+2026-12-05,,fabrica de personajes y entornos,creador,herramienta y pruebas en lote,,0,,1,,tokens y minutos sin medir; informe en pruebas/2026-12-05_fabrica_de_personajes_y_entornos
+2026-12-05,,universos y fondos reales,creador,regla y cuatro universos de ejemplo y cuatro mezclas,,0,,1,,tokens y minutos sin medir; cuatro fotos de bancos libres
+2026-12-05,,prueba pelea esqueleto 2,produccion,esqueleto 2 y prueba de dos jugadas (4 pasadas de hojas),,0,,4,0,tokens de la conversacion principal sin medir; render 128 f en 177 s
+2026-12-05,,prueba pelea esqueleto 2,produccion,firmas de los cinco oficios,285000,0,4,1,0,cuatro medidos (223 mil) y continuidad estimada

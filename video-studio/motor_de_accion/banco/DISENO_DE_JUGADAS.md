@@ -1,0 +1,105 @@
+# Biblioteca de jugadas de pelea — diseño 0.1 (Producción, 2026-12-05)
+
+> Orden del Motor de contenido (2026-12-05), por el pedido del dueño: «necesito que robustezcamos la animación de Tin y Tan,
+> más en las peleas […] las peleas se siguen viendo sumamente básicas con respecto a los videos que les he pasado de referencia».
+> **Estado: diseño escrito. Construidas, solo las dos de la prueba (`jab` y `gancho_ascendente`), sin firmar.** Ninguna jugada
+> entra al banco hasta pasar en un video real y tener las cinco firmas (`firmas.md`). Formato de uso: `plantillas/receta_de_video.md`.
+
+## 1. Qué es una jugada
+
+Una función del banco que recibe **quién, a quién, hacia qué lado, a qué altura y con qué fuerza**, y escribe sola las claves de
+los dos personajes. Trae dentro, ya medido:
+
+| Parte | Qué fija | Fuente |
+|---|---|---|
+| Estados | En cuál empieza y en cuál deja a cada personaje | Sección 2 |
+| Tiempos | Anticipación, pausa quieta, contacto, pausa de impacto, seguimiento, recuperación | Sección 3 |
+| Poses clave | 3 a 6 poses del esqueleto 2 por personaje (carga, contacto, sostén, salida) | `esqueleto2.js` |
+| Reacción | Cómo queda el que recibe según altura y fuerza (sección 4) | Sección 4 |
+| Trazo | Arco de borrón del miembro que golpea, calcos, estirar/aplastar, dibujos sostenidos 2 fotogramas | Sección 3 |
+| Cámara | Su plano y su corte en el impacto, definidos respecto a los dos personajes, no al escenario | Sección 5 |
+| Sonido | Qué efecto y en qué fotograma respecto al contacto | Informe de sonido de la prueba |
+| Distancias | A cuánto se pega; cuánto retrocede el que recibe | Medidas de la prueba y `MEDIDAS` de `jugadas.js` |
+
+## 2. Estados y encadenado
+
+Estados: `guardia`, `agachado`, `extendido` (acaba de golpear, sin recoger), `en_el_aire`, `tambaleando`, `doblado`,
+`en_el_suelo`, `de_espaldas`.
+
+Cada jugada declara `entra` y `sale` para quien pega y para quien recibe. Dos jugadas encadenan si la salida de una está en la
+entrada de la otra. **La recuperación de una jugada es la anticipación de la siguiente**: `jab` deja a quien pega `extendido`;
+`gancho_ascendente` acepta `extendido` y su carga parte de ahí, sin pasar por la guardia. Eso es lo que la prueba enseña y lo
+que el banco actual no puede hacer (cada `golpeDeFrente` vuelve a la guardia y pide 13 fotogramas propios).
+
+Si no casan, el programa lo dice antes de abrir el motor y propone el puente (`levantarse`, `recuperar_guardia`, `girarse`).
+
+## 3. Tiempos (a 30 f/s)
+
+Manda la tabla medida por Keter (`estudios/2026-11-26_referencias_de_pelea_estudio_de_keter.md`, sección 3); donde no hay cifra
+propia, el estudio del Motor (`estudios/2026-12-05_peleas_robustas_y_largo_a_shorts.md`, sección 3).
+
+| Fase | Fuerza 1 (toque) | Fuerza 2 (golpe) | Fuerza 3 (remate) | En la prueba |
+|---|---|---|---|---|
+| Anticipación + pausa quieta | 4 + 2 f | 6 + 6 f | 8 + 6 f, con aplastar | Jab 6 + 6 · gancho 8 + 4 (sale del jab) |
+| Recorrido y contacto | 1 f | 1 f, miembro estirado ×1,25 y arco | 1–2 f, cuerpo estirado ×1,15 y arco | 1 f en los dos |
+| Pausa de impacto | 0–1 f | 2–3 f | 3–5 f, con temblor del que recibe | 3 f y 2 f (el temblor falta) |
+| Lanzamiento del que recibe | — | 3–4 f con calcos | 3–4 f con 3 calcos | 4 f, 3 calcos |
+| Desaceleración | — | derrape 6–8 f | 8–15 f flotando o girando en el ápice | 10 f en el ápice, con giro |
+| Recuperación de quien pega | 4 f | 6 f | 10–14 f (aterriza y recoge) | 14 f |
+
+Reglas: la pausa va **antes** del golpe; el impacto es más rápido que la preparación; estiramiento máximo en el contacto;
+golpes débiles y esquives antes del fuerte; dibujos sostenidos 2 fotogramas durante el intercambio (los contactos caen en
+fotograma par); no más de un cuadro de impacto de la capa fija por bloque.
+
+## 4. Reacción del que recibe
+
+| Altura × fuerza | Pose | Desplazamiento | Sale en |
+|---|---|---|---|
+| Cuerpo, 1–2 | Se dobla sobre el golpe (columna + 50), manos abiertas, cabeza cae | Retrocede 0,2 a 0,6 u | `doblado` |
+| Cabeza, 1 | Cabeza atrás, columna − 15 | 0,1 u | `tambaleando` |
+| Cabeza, 2–3 | Arqueado (columna − 25), estirado ×1,1 | Despedido: arriba y atrás, gira una vuelta, cae | `en_el_aire` → `en_el_suelo` |
+| Piernas (barrido) | Pies arriba, cae de espaldas | 0,3 u | `en_el_suelo` |
+| Caída al suelo | Aplastado 0,7 en el toque, rebote de 0,4 u, segundo toque 0,4, derrape con polvo y marca que se queda | 0,6 a 0,8 u | `en_el_suelo` |
+
+Falta en la prueba y entra en la siguiente vuelta: temblor de 6 a 8 fotogramas alternando lados (amplitud a la mitad cada dos).
+
+## 5. Cámara de la jugada
+
+Definida respecto al punto medio entre los dos y a la dirección del golpe, para que valga en cualquier entorno y en los dos
+encuadres (9:16 y 16:9 con la acción en la columna central: Motor, 9e):
+
+- Plano de preparación: los dos enteros, diagonal del lado hacia donde saldrá despedido el que recibe.
+- Corte en el contacto (fuerza 2–3): más cerca y más bajo, 3 a 4 fotogramas. Sin temblor: se corta.
+- Vuelo: plano abierto que acompaña al despedido; en 16:9 no hace falta moverlo.
+- Caída: corte a ras de suelo.
+- El tercero (quien no participa) queda fuera de cuadro, del lado contrario al vuelo.
+
+## 6. Lista de jugadas y orden de construcción
+
+| # | Jugada | Entra (pega / recibe) | Sale (pega / recibe) | Estado |
+|---|---|---|---|---|
+| 1 | `jab` | guardia, extendido / guardia, tambaleando | extendido / doblado o tambaleando | En la prueba |
+| 2 | `gancho_ascendente` | extendido, agachado / doblado, guardia | en_el_aire → guardia / en_el_aire | En la prueba |
+| 3 | `caida_con_rebote` | — / en_el_aire | — / en_el_suelo | En la prueba (dentro del gancho) |
+| 4 | `cruzado` | guardia, extendido / guardia | extendido / tambaleando | Por hacer |
+| 5 | `patada_frontal` | guardia / guardia, tambaleando | guardia / derrapa → guardia | Por hacer |
+| 6 | `esquive_y_contra` | guardia / extendido | agachado / extendido | Por hacer |
+| 7 | `bloqueo` | guardia / extendido | guardia / guardia | Existe sin estados |
+| 8 | `barrido` | agachado / guardia, tambaleando | agachado / en_el_suelo | Por hacer |
+| 9 | `levantarse` | en_el_suelo | guardia | Por hacer |
+| 10 | `patada_giratoria` | guardia / tambaleando | de_espaldas → guardia / en_el_aire | Por hacer; la más difícil con un muñeco de perfil |
+| 11 | `agarre_y_lanzamiento` | guardia / doblado, tambaleando | guardia / en_el_aire | Por hacer |
+| 12 | `contra_pared` u objeto | — / en_el_aire | — / en_el_suelo, con daño que se queda | Por hacer |
+| 13 | `combo` | Lista de 2 a 4 de las anteriores con una sola recuperación | | Sale del encadenado |
+
+Orden: 4, 6, 5, 9, 8 (con eso ya hay intercambio de ida y vuelta), después 11, 12, 10.
+
+## 7. Límites vistos en la prueba (no resueltos)
+
+- **Proporciones de Tin y Tan:** cabeza de ≈ 2 R de diámetro y brazo de 1,5 R. El puño no pasa de la altura de la propia
+  cabeza: un gancho solo llega al mentón de un rival más alto si el rival está doblado. La cabeza grande tapa al otro cuando
+  están a distancia de puño. No se cambian sin el Creador y el dueño; se coreografía alrededor (el golpe al cuerpo va primero).
+- **Perfil:** no hay vista de frente ni de espalda; los giros son un truco de cadera y hombros.
+- **Calcos y arco** se ven en imagen fija; si se leen en movimiento solo lo dice quien vea el video.
+- Las dos jugadas de la prueba están escritas con posiciones fijas en `guiones/prueba_pelea_v2.js`: todavía no son funciones
+  con parámetros. Pasarlas a parámetros es el paso siguiente si el dueño dice que se sigue por aquí.

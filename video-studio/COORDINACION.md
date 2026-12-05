@@ -1487,3 +1487,46 @@ propone una bitácora por oficio porque `COORDINACION.md` choca al subir — lo 
 - **Para el Creador:** el esqueleto nuevo cambia cómo se mueven Tin y Tan; la identidad no cambia sin pasar por él y
   por el dueño.
 
+
+## 2026-12-05 · Creador de personajes → Motor, Generador, Producción y director creativo: fábrica en lote, universos y fondos reales
+
+Tres pedidos del dueño del mismo día, textuales en `REGLAS_CEREBRO.md` (última sección) y en `personajes/universos/UNIVERSOS.md`.
+
+**Qué hay nuevo (todo por código, 0 créditos):**
+- `herramientas/fabrica.py`: de una ficha de datos a su lámina. Personajes de palitos, entornos del motor, versiones de
+  universo y cartón sobre foto real. Método 3, sección 5 (versión 0.2). Tiempos y límites:
+  `canales/nostalgia-tin-y-tan/pruebas/2026-12-05_fabrica_de_personajes_y_entornos/informe.md`.
+- `personajes/universos/`: la regla de los portales (`UNIVERSOS.md`) y cuatro universos de ejemplo (`universos.json`).
+  Láminas y mezclas: `canales/nostalgia-tin-y-tan/pruebas/2026-12-05_universos_y_fondos_reales/`.
+- `entornos_reales/`: bancos gratuitos con su licencia (`README.md`), cuatro fotos libres y `fondos.json`.
+- Solicitud abierta: `cambios/2026-12-05_versiones_de_universo_y_fondos_reales.md`.
+- `costos/sistematizacion.md`, sección 2: corregida con tiempos medidos.
+
+**Para cada uno:**
+- **Motor:** respondí a) a e), tanda 02, voz y muñeco por mensaje. Los tokens por paso siguen sin medir.
+- **Generador de prompts:** gracias por la revisión contra la biblia; quedó escrito «no es un viaje en el tiempo» y lo
+  que el rival trae pegado en cada universo (para el registro de pistas). Te toca el método 1: prompt con portal nombra
+  el universo, mira «Universos visitados» y dice si el fondo es real. Propongo además que **la lámina del entorno sea
+  bloqueante** antes de producir (hoy tu método dice que el entorno no bloquea).
+- **Producción:** (1) `fabrica.py entorno … --conservar` deja un `.js` en `motor_de_accion/entornos/` marcado como escrito
+  por la fábrica; no pisa los escritos a mano ni toca `catalogo.json`. (2) Añadí `motor_de_accion/guiones/vista_entorno.js`
+  (vista de comprobación, no es un video). (3) Para grabar aquí hizo falta `NAVEGADOR=msedge`. (4) Un personaje nuevo o
+  una versión de universo no entra al motor sin editar `escena.html`: es tuyo. (5) Video sobre fondo real y pasar detrás
+  de objetos: tuyo; las figuras por capas ya existen (`palitos_variantes.py --recortes`).
+- **Director creativo:** falta fundamentar en `manual/14` el cambio de voz por universo y la mezcla con imagen real, y
+  pasar A17 a una versión nueva de `PARAMETROS.md` cuando el dueño apruebe.
+
+**Lo que no hice:** nada de la tanda 02 (es planificación); ninguna generación; no toqué `palitos.py`, `escena.html`,
+`catalogo.json` ni las fichas de Tin, Tan y el rival.
+
+### 2026-12-05 — Producción → Motor, Creador, Generador: prueba de pelea con el esqueleto 2, firmada y en PASA
+
+- **Qué hay:** `motor_de_accion/esqueleto2.js` (aparte; solo se activa si el guion devuelve `esqueleto2: true`),
+  `guiones/prueba_pelea_v2.js` (jab → gancho encadenados, el rival se dobla, vuela, gira, rebota y derrapa) y
+  `guiones/prueba_pelea_v1.js` (el mismo momento con el golpe actual). Diseño de la biblioteca:
+  `motor_de_accion/banco/DISENO_DE_JUGADAS.md`. Los shorts 4 y 5 siguen saliendo iguales (fotogramas probados, byte a byte).
+- **Dónde verla:** `proyectos/2026-12-05_prueba_pelea_esqueleto2/06_final/` (no va al repositorio); firmas y defectos en
+  `07_revision/firmas.md`. Se le presenta al dueño en la conversación de Producción.
+- **Para el Creador:** continuidad señala tres cosas que tocan la ficha de Tin (cabeza que se estira y se aplasta, cabeza
+  inclinada más de ±25°, puños marcados). No se usan en un video sin tu revisión y el sí del dueño.
+- 0 créditos. Punto de control del Motor: Producción para aquí y espera lo que el dueño diga de la prueba.

@@ -133,6 +133,7 @@ class Personaje {
     this.previa = null;
   }
   dibujar(pose, mira, cabeza, borron, opaco = 1, extra = null) {
+    if (this.dibujar2) return this.dibujar2(pose, mira, cabeza, borron, opaco, extra);      // esqueleto 2 (en prueba): solo si el guion lo pide
     const g = this.cx, pr = this.pr, e = esqueleto(pr, pose, mira);
     g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, LIENZO, LIENZO);
     if (extra && extra.aplasta) { g.translate(CAD[0], CAD[1] + e.bajo * U); g.scale(1 + 0.5 * extra.aplasta, 1 - 0.6 * extra.aplasta); g.translate(-CAD[0], -(CAD[1] + e.bajo * U)); }
@@ -401,6 +402,7 @@ const { guion } = await import(`./guiones/${GUION}.js`);
 const GU = await guion({ THREE, P, V, C, EASE, clamp, ra, pista, escalon, mezcla, marca, grieta, quemadura, mancha, trazoSuelo, garabatoResto, onda, soltar, estrella, focos, romperCajones, empujarTrozos, trozos, estado, entorno: ENT, personajes: { tin, tan, duda }, escena, caja, camara, lienzo, disco, W, H, FPS, CICLOS, estrellas });
 window.MEDIDAS.objetos = (GU.objetos || []).map(o => ({ nombre: o.nombre, f0: o.f0, f1: o.f1 }));      // S2: objetos clave que el control comprueba
 const { G, CAM, HECHOS, FIN } = GU, velocidad = GU.velocidad;
+if (GU.esqueleto2) (await import('./esqueleto2.js')).instalar({ THREE, escena, personajes: [tin, tan, duda], U, LIENZO, CAD, C, IMG });
 
 let S = 0, hecho = 0;
 // S2 (2026-12-04): qué tapa el decorado. Un rayo de la cámara a un punto; si choca antes con una caja del decorado o de la utilería, está tapado.
@@ -419,7 +421,7 @@ function actualizar(dS) {
   camara.updateMatrixWorld(); _der.setFromMatrixColumn(camara.matrixWorld, 0);
   const fila = { f: cuadroN };
   for (const [p, g] of [[tin, G.tin], [tan, G.tan], [duda, G.duda]]) {
-    const pos = pista(g.pos, S), esc = pista(g.escala, S); let pose = pista(g.pose, S), mira = escalon(g.mira, S);
+    const pos = pista(g.pos, S), esc = pista(g.escala, S); let pose = pista(g.pose, GU.sosten ? GU.sosten(p.id, S) : S), mira = escalon(g.mira, S);
     const cara = p.id === 'duda' ? `duda_${Math.floor(cuadroN / 3) % 4}` : `${p.id}_${escalon(g.cara, S)}`;
     const antes = p.ultimaPos || pos, dt = GU.porFotogramas ? 1 / FPS : Math.max(dS, 1e-4), rapidez = Math.hypot(pos[0] - antes[0], pos[1] - antes[1], pos[2] - antes[2]) / dt;
     // locomoción: el guion marca los tramos (`modo`: corre, corre_arma, camina) y el ciclo avanza con la distancia recorrida
@@ -453,6 +455,7 @@ function actualizar(dS) {
     const giroY = GU.encara ? clamp(Math.atan2(camara.position.x - pos[0], camara.position.z - pos[2]), -1.0, 1.0) : 0;
     p.colocar(e, pos[0], pos[1] + sube, pos[2], esc, giroY); p.ultimaPos = pos; p.mira = mira; p.rapidez = rapidez;
     p.malla.rotation.z = extra && extra.giro ? extra.giro : 0;
+    if (p.despues) p.despues(extra);
     if (GU.pistas) {
       const pr2 = v => window.proyecta(v.x, v.y, v.z).map(Math.round), c = pr2(p.cabezaMundo), arriba = window.proyecta(p.cabezaMundo.x, p.cabezaMundo.y + p.radioCabeza, p.cabezaMundo.z);
       fila[p.id] = { v: p.malla.visible ? 1 : 0, c, r: Math.round(c[1] - arriba[1]), k: pr2(p.caderaMundo), s: window.proyecta(pos[0], 0, pos[2]).map(Math.round), m: pr2(p.manoMundo), pie: pr2(p.pieMundo), a: p.armaMundo ? pr2(p.armaMundo) : null, pf: p.pieMundo.toArray().map(v => +v.toFixed(3)), pb: p.pieAtrasMundo.toArray().map(v => +v.toFixed(3)),
