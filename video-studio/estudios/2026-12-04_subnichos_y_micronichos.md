@@ -182,3 +182,33 @@ afirmación sin dato. Ninguno trae URL ni forma de comprobarlo: no cuentan.
 
 **Lo que falta de esa fuente:** la clase de 15 minutos donde estaría el método. No se pidió (había que comentar en la
 publicación, y eso es del dueño).
+
+## 10. Dos fuentes más que el dueño le envió a Keter (2026-12-05)
+
+Lectura de Keter en Drive, «Canal YouTube - Entregas/2026-12-05 Nichos razvanpb y HacksLabs (Keter)». El Motor las
+evalúa con ese informe, sin haber visto las láminas.
+
+**Lista de 99 «nichos» con pago por mil** (razvanpb, https://www.instagram.com/p/Dgh63hukR67/). De 4 a 22 dólares por
+mil; arriba, finanzas de empresas, finanzas personales, inversión para principiantes y economía. **No trae fuente, país,
+fecha, ni dice si es video largo o Short** **[sin comprobar]**.
+
+| Qué pide el motor | Qué da | Veredicto |
+|---|---|---|
+| Demanda medida | Nada | No abre la puerta P1 |
+| Pago documentado | Cifras sin origen | No sube M. Vale menos que la lista de NexLev, que al menos dice de qué herramienta sale |
+| Tendencia | Nada: es una lista fija | No sirve para seguir tendencias |
+
+**Lo que enseña el cruce de las dos listas:** coinciden en el **orden** (finanzas, economía, negocios e IA arriba) y
+difieren en los **números**: finanzas personales 20 contra 13,4; noticias de IA 13 contra 7,0; estadísticas en
+gráficas 12 contra 2,1, casi seis veces. Dos fuentes que dan cifras tan distintas para el mismo rubro confirman la
+regla del motor: los pagos por mil que circulan sirven como orden aproximado, nunca como cifra. El orden ya estaba en
+el estudio de pago del equipo con casos documentados.
+
+**Anuncio de una plataforma para buscar nichos** (HacksLabs, https://www.instagram.com/p/DghtfIft4de/)
+**[proveedor]**. Promete una base de videos largos y Shorts con filtros por idioma, canal sin rostro y vistas. No se
+abrió ni se probó y no se vio el precio. Por lo que describe, es una base de **oferta** (videos que ya rindieron), lo
+mismo que el Motor ya lee gratis en la búsqueda de YouTube ordenada por vistas. Probarla es pagar e instalar: necesita
+el sí del dueño. El Motor no la necesita para lo que hoy hace.
+
+**Qué entra al motor:** nada nuevo. Los rubros de la lista que aún no se han medido pueden entrar al barrido del
+jueves como temas a medir, igual que cualquier otro.

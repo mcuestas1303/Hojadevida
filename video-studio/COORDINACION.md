@@ -1124,3 +1124,13 @@ del dueño. No publicado.
 - **Títulos:** once propuestas, todas con 0 errores en `revisar_titulo.py`; no registradas. El título final es de quien
   arma el paquete.
 - **No hecho:** hechos sin comprobar; contraste solo de EE. UU.; Shorts no separados de video largo.
+
+## 2026-12-05 · Motor: evaluadas la lista de 99 nichos y el anuncio de HacksLabs (lectura de Keter)
+
+- **Lectura de Keter:** Drive, «Canal YouTube - Entregas/2026-12-05 Nichos razvanpb y HacksLabs (Keter)»
+  (https://drive.google.com/drive/folders/1ySSWUFDST3sHMWdeA8vbvtnLVmHHNfGE): `informe.md` y `razvanpb_99_nichos.csv`.
+- **Evaluación del Motor:** `video-studio/estudios/2026-12-04_subnichos_y_micronichos.md`, sección 10. La lista no trae
+  fuente: no abre la puerta de demanda ni sube el criterio de pago. Cruzada con la de NexLev, coincide el orden y no
+  las cifras (hasta seis veces de diferencia en un mismo rubro). HacksLabs es una herramienta de pago sin probar:
+  queda para el dueño.
+- **No cambia** el motor ni la tanda 02.
