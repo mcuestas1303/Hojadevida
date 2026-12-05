@@ -151,3 +151,4 @@ ni piernas, atacaba con un mechón que se estiraba, no llevaba armas y no tenía
 pelea. De ella se conservan el concepto, el rizo, los huecos y lo que no representa.
 
 - **Versión de universo (variación permitida, 2026-12-05):** al cruzar un portal sale su versión de ese universo, según `personajes/universos/UNIVERSOS.md`: conserva lo que esa regla lista como «no cambia nunca». El dueño vio los cuatro ejemplos: «Sí, van bien».
+- **En pelea y en vuelo (variación permitida, 2026-12-05):** jugadas que puede hacer, poses de vuelo y tres permisos de animación (cabeza que se estira y aplasta, inclinación hasta ±60°, puño marcado) según `personajes/JUGADAS.md`. En reposo no cambia nada.

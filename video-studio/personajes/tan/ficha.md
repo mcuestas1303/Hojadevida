@@ -68,7 +68,7 @@ en un plano de los dos se dibujan con el mismo `alto`.
 - **Firma del canal (añadido el 2026-11-24, borrador):** Tan puede lanzar el lápiz de Tin en la firma del canal (lo
   lanza al final del video y lo atrapa al principio, con el brazo `bd` en `saluda`). Detalle en
   `video-studio/canales/nostalgia-tin-y-tan/FIRMA_LAPIZ_BUMERAN.md`.
-- **Lo que no es variación:** el vestuario no cambia por la temática del video. Nada de disfraces de personajes de
+- **Lo que no es variación:** el vestuario no cambia por la temática del video. La única excepción es la versión de universo al cruzar un portal (`personajes/universos/UNIVERSOS.md`, 2026-12-05). Nada de disfraces de personajes de
   terceros ni ropa que imite la de un juego, película o marca.
 
 ## Prohibido
@@ -91,3 +91,4 @@ en un plano de los dos se dibujan con el mismo `alto`.
 Los prompts de video donde sale están en `prompts/`, por tipo. La lista completa está en `prompts/INDICE.md`.
 
 - **Versión de universo (variación permitida, 2026-12-05):** al cruzar un portal sale su versión de ese universo, según `personajes/universos/UNIVERSOS.md`: conserva lo que esa regla lista como «no cambia nunca». El dueño vio los cuatro ejemplos: «Sí, van bien».
+- **En pelea y en vuelo (variación permitida, 2026-12-05):** jugadas que puede hacer, poses de vuelo y tres permisos de animación (cabeza que se estira y aplasta, inclinación hasta ±60°, puño marcado) según `personajes/JUGADAS.md`. En reposo no cambia nada.

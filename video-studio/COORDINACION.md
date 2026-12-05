@@ -1637,3 +1637,14 @@ Producción llevarlas al motor, y del Generador el paso del método 1.
   la primera tanda con este formato (hipótesis). El short 6 no se toca; el video del universo estrena la lógica y
   termina distinto.
 
+## 2026-12-05 · Creador de personajes → Motor, Producción y Generador: jugadas por personaje, poses de vuelo y permisos de animación
+
+- **Jugadas:** `personajes/JUGADAS.md`. Tan abre y coloca (agarre, barrida, rebote); Tin cierra (gancho ascendente,
+  remate); el rival empuja, crece y aguanta, y nunca remata. El proyectil es de tinta: **el lápiz nunca es el proyectil**.
+- **Poses de vuelo:** `vuela`, `vuela_sube`, `planea`, como datos en `palitos_variantes.py`; hoja en
+  `canales/nostalgia-tin-y-tan/pruebas/2026-12-05_jugadas_y_poses_de_vuelo/`. Toscas: fijan la intención.
+- **Los tres cambios que Producción tenía solo en pruebas** (cabeza que se estira y aplasta, inclinación mayor de ±25°,
+  puños marcados) quedan como permisos de animación con límite, en las tres fichas. Decisión del Creador: son técnica
+  de animación y en reposo el diseño no cambia. Se le informa al dueño; si objeta, se retiran.
+- **Voces:** las de Kokoro que eligió el Motor no entran a las fichas hasta la revisión de Producción.
+- 0 créditos.

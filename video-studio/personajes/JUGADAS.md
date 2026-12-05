@@ -1,0 +1,56 @@
+# Qué jugada de pelea puede hacer cada uno
+
+> **Versión 0.1 · 2026-12-05 · Creador de personajes.** Pedido del Motor por la regla del dueño «la pelea se integra a
+> la explicación» (`MOTOR_DE_CONTENIDO.md`, 9f; textual en `REGLAS_CEREBRO.md`). Sale de las fichas de Tin, Tan y el
+> rival: no añade rasgos, reparte las jugadas según lo que cada uno ya es. El Creador revisa con esta tabla cada fila
+> «jugada · pega · recibe» de la orden de tanda. **Hipótesis del equipo; ninguna estadística la respalda todavía.**
+
+## El reparto sale del papel de cada uno
+
+- **Tan pregunta: abre y coloca.** Es la que pone al rival donde el dato lo necesita.
+- **Tin responde: cierra.** El golpe que provoca la consecuencia (el dato) es suyo, como la respuesta.
+- **El rival estorba:** empuja, crece y aguanta. Nunca remata y nunca es cruel.
+
+| Jugada (arquetipo) | Tin | Tan | El rival | Por qué |
+|---|---|---|---|---|
+| Gancho ascendente | **Sí, es la suya** (es su «eureka»: el dato que levanta) | Solo si Tin no está en el plano | No | El golpe que despide al rival es la respuesta |
+| Remate | **Sí** | A dúo con Tin | **Nunca** | El rival no se ensaña; Tin y Tan tampoco: un remate por pelea y termina cuando el rival se borra |
+| Proyectil | **De tinta:** dibuja con el lápiz y lanza lo dibujado | De tinta, si Tin le pasa el trazo | Un cabo de su propia línea, corto | **El lápiz nunca es el proyectil** (ficha del rival: «el lápiz es herramienta y firma, no arma») |
+| Agarre y lanzamiento | No (tiene el lápiz en la mano) | **Sí, es la suya** (es la que lanza el lápiz en la firma) | Solo aparta: agarra y suelta, no estrella | Tan coloca |
+| Barrida o empujón | Sí | **Sí** | **Sí, es lo suyo** | Lo que el rival hace siempre: estorbar |
+| Combo en el aire | Sí, da el último golpe | Sí, da los primeros | Recibe | Tin y Tan pelean juntos, nunca entre sí |
+| Rebote contra la pared | Remata al rebote | **Lo provoca** | Recibe; crecido, el rebote rompe utilería | Abre Tan, cierra Tin |
+| Crecer (solo el rival) | — | — | **Sí:** crecido aguanta un golpe sin moverse | Crece mientras nadie responde |
+| Patada giratoria | Al final de la lista (el muñeco es de perfil) | Igual | No | Riesgo de Producción |
+
+## Lo que ninguna jugada puede hacer
+
+- Usar el lápiz como arma, ni romperlo. Hay un solo lápiz.
+- Sangre, rojo sobre el rival, ensañarse con el caído, golpear a una persona real.
+- Copiar el nombre, el grito, el sonido, la pose exacta o la interfaz de un juego (ni barras de vida ni «K.O.»).
+- Que Tin y Tan se peguen entre sí, o que el rival dé miedo.
+- En otro universo valen las mismas jugadas: cambia la ropa, no quién hace qué.
+
+## Poses de vuelo de Tin y Tan
+
+Tres poses de perfil, como datos en `herramientas/palitos_variantes.py` (`ACCION`): `vuela` (tendido, brazos al frente),
+`vuela_sube` (sube con el puño arriba) y `planea` (brazos atrás). Hoja:
+`canales/nostalgia-tin-y-tan/pruebas/2026-12-05_jugadas_y_poses_de_vuelo/hoja_vuelo_tin_y_tan.jpg`.
+En vuelo Tin lleva el lápiz en la mano; Tan no lleva nada.
+
+**Lo que no quedó bien en la hoja:** la bufanda de Tan cuelga en vez de ir hacia atrás con el aire; en `vuela_sube` el
+brazo alzado queda en parte tapado por la cabeza; los brazos se ven cortos. Son poses para fijar la intención: la
+versión que se anima es la del motor (Producción), que ya tiene su pose `vuela`.
+
+## Tres permisos de animación en pelea (Tin, Tan y el rival)
+
+Los pidió continuidad tras la prueba de pelea de Producción. Son deformaciones de animación, no cambios de diseño: en
+reposo el personaje es idéntico a su ficha.
+
+| Permiso | Límite |
+|---|---|
+| La cabeza se estira y se aplasta | Hasta ±20 % y durante 4 fotogramas como máximo por golpe; vuelve a redonda. Gorra, lentes, rodete y cara se deforman con ella, sin separarse |
+| La cabeza se inclina más de ±25° | Hasta ±60°, solo al recibir, al volar y al rematar. Para mirar sigue valiendo ±25° |
+| Puños marcados | La mano de punto crece hasta 1,4 veces solo en los fotogramas del golpe. No se dibujan dedos |
+
+Los límites son norma de partida del Creador; Producción puede pedir otros con la prueba a la vista.
