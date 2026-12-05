@@ -35,6 +35,14 @@ hoja y paleta · técnica de dibujo de cada acto y dónde está el portal entre 
 (suscripción y cierre, texto exacto) · reglas de color medidas · seguridad (destellos, nada de sangre, caricatura) ·
 subtítulos en español quemados, con su posición en 16:9 y en 9:16.
 
+**El entorno no es decorado** (dueño, 2026-12-05: «un hook indirecto» y «ese tinte que no es solo cartoon… cierta
+sensación que es real»). Por cada entorno el brief dice: por qué engancha (qué tiene que hace mirar antes de que pase
+nada), cómo da sensación de real (lámina, foto o video de fondo, cuando el análisis lo decida; entonces es obligatoria),
+el contraste de los personajes medido sobre ese fondo (≥ 3:1 donde actúan) y la fila de `licencias.md`.
+
+**La voz y su velocidad** las entrega el Motor, elegidas por investigación; van a la ficha tal como lleguen. Al dueño
+se le muestran para opinar, no para elegir.
+
 ## 3. Los actos
 
 Un acto = una pregunta, un entorno y un asalto. **El hecho comprobado es el golpe que funciona**; lo que nadie sabe es
@@ -72,8 +80,13 @@ la salida de un bloque casa con la entrada del siguiente (confirmado por Producc
 3. La pregunta del bloque se oye o se lee en su primer segundo.
 4. El hecho se dice entero, con su condición («as of today», «according to…»), aunque ya se haya dicho en otro bloque.
 5. El bloque termina en impacto o en una pregunta abierta; nunca a media frase ni a media jugada.
+6. **El universo se muestra, no se narra** (dueño, 2026-12-05: «entender el universo sin explicarlo»). Ninguna línea de
+   voz ni rótulo explica el Cuaderno, los otros cuadernos, el portal, el lápiz ni al rival; no se dicen «universe»,
+   «dimension», «notebook» ni «portal» como explicación. Se entiende por lo que pasa en pantalla: quién atrapa el lápiz,
+   qué cambia al cruzar, qué trae pegado el rival. La voz sigue siendo de la pregunta y del hecho. Vale para todo el
+   largo, no solo para los recortes.
 
-`armar_prompt.py` comprueba 1 y 2 con una lista de palabras; 3 a 5 los firma el director creativo.
+`armar_prompt.py` comprueba 1, 2 y 6 con una lista de palabras; 3 a 5 los firma el director creativo.
 
 ## 5. Los recortes (una fila por Short; es la lista que usa Producción)
 
