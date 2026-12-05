@@ -76,7 +76,7 @@ a ver.
 ## 5. Guiños (del radar, uno por plano, nunca nombrados, ≥ 1,5 s visibles, lejos de toda tarjeta de dato)
 | Guiño | Clase | Dónde | Estado |
 |---|---|---|---|
-| E9 telescopio dorado de espejo hexagonal, lejos | real | al dejar la Tierra (fin de la parada 1) | fuente por releer antes de la v1.0 |
+| E9 telescopio dorado de espejo hexagonal, lejos | real | **en el despegue, dentro de la parada 1, antes del tramo 1 → 2** (así en el tramo solo van E2 y E3, con aire entre ellos; aviso de Producción: tres seguidos se leen como desfile) | fuente por releer antes de la v1.0 |
 | E2 descapotable rojo con maniquí | real | paso 1 → 2, de fondo y de paso (su órbita llega más allá de la de Marte; no está «en Marte») | fuente leída |
 | E3 camioneta angular y banderín genérico, a lápiz | broma | **Entra (decisión del dueño, 2026-12-05: «Los dos»).** Al pasar Marte, en el paso 1 → 2, en un plano distinto y posterior al de E2; dibujada en estilo cuaderno, nunca foto, sin marca ni logotipo, de fondo y de paso | pieza de ensayo ya dibujada; el Generador había avisado que E2 y E3 seguidos evocan a una misma persona real: el dueño lo sabe y decide que van los dos. Ninguna persona real aparece ni se nombra |
 
