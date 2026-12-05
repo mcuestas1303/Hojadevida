@@ -586,3 +586,9 @@ mas pensado en ese video por ejemplo la conclusión del video q sea una represen
 - **Lección transferible:** una obra puede tener una lectura para todos y otra para quien sabe; la segunda solo funciona
   si es exacta, discreta y respetuosa, y si nunca estorba a la primera.
 
+### Precisión del dueño sobre la capa mística (2026-12-05)
+
+«Entonces vamos a cruzar temas cabalisticos con cientificos siempre nos basamos en hechos pero alguna simbologia o
+conceptos cabalisticos de forma indirecta». — Cada video cruza ciencia y cábala: el hecho va arriba y con fuente; el
+símbolo, debajo y sin nombrarse.
+

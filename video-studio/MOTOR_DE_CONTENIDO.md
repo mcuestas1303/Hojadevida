@@ -833,6 +833,13 @@ caduca. Quien no la ve, ve un video completo; quien la ve, vuelve.
 6. **No es el tema ni el gancho declarado.** No cambia la puntuación del tema (7b) ni el título. Y no convierte el canal
    en contenido religioso: pasa por el filtro 5b como todo lo demás.
 
+**El cruce (precisión del dueño, 2026-12-05):** cada video cruza un tema científico con uno cabalístico. Lo que se
+dice y se muestra como dato es **siempre el hecho**, con su fuente; el concepto o símbolo cabalístico va por debajo, de
+forma indirecta. Por eso la clave de un video se elige así: primero el hecho (lo que la ciencia mide), después el
+concepto que le hace eco (lo sin fin ↔ lo que queda más allá de lo observable; la contracción que deja sitio ↔ el vacío
+donde hay algo), y se usa solo si el eco es honesto: el video nunca afirma que la ciencia confirma la mística ni al
+revés. El banco lleva, por cada concepto, **con qué hechos científicos hace eco**.
+
 **El banco.** `comercial/capa_mistica.md`: concepto o número → qué significa, con fuente → cómo puede aparecer sin
 nombrarse (forma, cuenta, movimiento) → en qué temas encaja. Lo llena el Motor con investigación y lo corrige el dueño,
 que es quien conoce la tradición.
