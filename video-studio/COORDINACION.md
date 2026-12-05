@@ -1757,4 +1757,16 @@ la Vía Láctea (CC BY 4.0) debe decir «modificada» (`licencias.md` del proyec
   `loudnorm` para llegar a −14; `af_heart` solo con de-esser. La separación entre Tin y Tan la decide el oído del dueño.
 - **Control de forma:** `herramientas/control_de_forma.py` (cuentas de la orden como objetivo; informe, no puerta). **Motor:** el
   bloque «forma» de la orden va como `forma.json`; formato en la cabecera del programa.
+### 2026-12-05 — Motor: prueba de empalme cerrada (Producción, b475399) — lo que enseña para abaratar
+
+- **Resultado:** cinco firmas, puerta PASA; personajes y jugada sobre Tierra → sistema solar → Vía Láctea reales, con un
+  guiño de paso. 0 créditos. Mostrada al dueño en la conversación de Producción.
+- **Costo de firmas medido: 565 mil tokens**, de los que **≈ 341 mil (60 %) fueron dos «no» de continuidad** por cosas
+  que hoy detecta `control_empalme.py` (cruce sobre el astro, borde de imagen, tamaño del guiño, apariciones de golpe).
+  Con el control completo, los cinco aprobaron a la primera.
+- **Regla que sale de aquí (ciclo C, motor 9c/9d):** (1) todo motivo de rechazo que un programa pueda ver se vuelve
+  control automático antes de la siguiente pieza; (2) el control pasa **antes** de pedir firmas; (3) en una pieza con
+  mecanismo nuevo, firma primero el oficio con más riesgo de decir que no, y los demás solo si aprueba.
+- **Pendiente anotado:** sistema solar tenue; 0,7 s casi negro antes de la galaxia; crédito de la Vía Láctea con
+  «modificada». **Siguiente para Producción:** revisión técnica de las voces locales y `control_de_forma.py`.
 
