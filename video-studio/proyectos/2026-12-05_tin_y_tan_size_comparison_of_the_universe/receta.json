@@ -324,6 +324,16 @@
    ],
    "fuente": "NASA, 2025-05-21",
    "parada": 10
+  },
+  "voyager_hoy": {
+   "opcional": true,
+   "renglones": [
+    "Voyager 1 today",
+    "one light-day from Earth"
+   ],
+   "fuente": "NASA, «Voyager 1: What Is a Light-Day?»; dato leído por el Motor (2026-12-05)",
+   "parada": 5,
+   "nota": "Tarjeta pequeña, sin cifra dicha, solo en el recorte 008. Antes de usarla, el Generador relee la fuente y fija el texto letra por letra; la fuente da la distancia desde la Tierra, no desde el Sol."
   }
  },
  "portada": [
@@ -685,17 +695,21 @@
     750,
     1379
    ],
-   "titulo": "How Far Is Voyager 1 From the Sun?",
+   "titulo": "Voyager 1: Where It Entered Interstellar Space",
    "portada": [
     "Voyager 1",
-    "How Far?"
+    "Where It Crossed"
    ],
    "primer_fotograma": "los tres en vuelo, el rival por delante; el Sol ya en cuadro",
    "primera_linea": 7,
    "cifra": "voz:10",
    "termina_en": "pregunta abierta: la Nube de Oort a puntos y el rival crecido",
    "no_depende_de": "las paradas 1 a 3: el Sol se nombra en la línea 8",
-   "llamada_final": "video relacionado: el largo"
+   "llamada_final": "video relacionado: el largo",
+   "titulo_candidato": {
+    "titulo": "How Far Is Voyager 1 From the Sun?",
+    "condicion": "solo si el recorte muestra además la distancia de hoy (tarjeta opcional «voyager_hoy») y el Motor mide la demanda"
+   }
   },
   {
    "codigo": "TIN-EN-S-009",

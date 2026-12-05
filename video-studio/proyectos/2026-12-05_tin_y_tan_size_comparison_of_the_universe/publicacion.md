@@ -61,15 +61,11 @@ largo como «video relacionado». Ninguno nombra los guiños.
 | Código | Bloque | Título (`revisar_titulo.py --formato short`, 0 errores) | Frase buscada | Portada | Primera línea | Créditos que lleva |
 |---|---|---|---|---|---|---|
 | `TIN-EN-S-007` | apertura + B1 | How Big Is the Sun Compared to Earth? | how big is the sun compared to earth | Sun vs Earth / Facts, Checked | «How big is everything?» | NASA SVS |
-| `TIN-EN-S-008` | B2 | How Far Is Voyager 1 From the Sun? | how far is voyager 1 | Voyager 1 / How Far? | «Is any star bigger?» | NASA SVS |
+| `TIN-EN-S-008` | B2 | Voyager 1: Where It Entered Interstellar Space | voyager 1 | Voyager 1 / Where It Crossed | «Is any star bigger?» | NASA SVS |
 | `TIN-EN-S-009` | B3 | How Big Is the Milky Way? Wider Than You Think | how big is the milky way | Milky Way / How Wide? | «How wide is our galaxy?» | ESO; ESA/Hubble |
 | `TIN-EN-S-010` | B4 | Oldest Light in the Universe: As Far as We Can See | oldest light in the universe | Oldest Light / Facts, Checked | «What's the farthest light?» | ESA/Webb, si se integra |
 
-**Avisos sobre los títulos de los recortes:** el `008` promete la distancia de la Voyager 1 y el video da la distancia
-a la que **cruzó** la heliopausa (2012), no la de hoy: la descripción lo dice en su primera línea («Where Voyager 1
-crossed into interstellar space: about 19 billion km from the Sun.») y la revisión humana decide si el título se
-queda o pasa a «How Far Is the Edge of the Sun's Bubble?». El `010` pasó con un aviso menor de mayúsculas («As»).
-El `008` abre con la pregunta de la estrella y no con la de su título: es el recorte más débil en promesa y se mide aparte.
+**Avisos sobre los títulos de los recortes:** el `008` lleva el título que coincide con lo que el video da (dónde cruzó la Voyager 1, no dónde está hoy): decisión del Motor del 2026-12-05, por la regla de que el título no promete lo que el video no da. «How Far Is Voyager 1 From the Sun?» queda como candidato solo si el recorte muestra además la distancia de hoy (tarjeta opcional `voyager_hoy` de la receta) y el barrido de demanda del Motor lo respalda. El `010` pasó con un aviso menor de mayúsculas («As»). El `008` abre con la pregunta de la estrella y no con la de su título: debilidad anotada para medir, no para corregir ahora.
 
 ## Qué se mide
 
