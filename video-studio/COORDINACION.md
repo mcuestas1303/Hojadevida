@@ -1831,3 +1831,11 @@ f2310–f2517).
 **Para el Creador:** línea de crédito exacta, URL y fecha de cada imagen integrada, en `licencias.md`.
 **Abierto:** firma del lápiz en los recortes 2 y 3 (solicitud en `cambios/`, espera al dueño); título del recorte 008
 (promete la distancia de la Voyager 1 y el video da la del cruce de la heliopausa: aviso en `publicacion.md`).
+
+### 2026-12-05 — Dueño: la firma del lápiz en los Shorts recortados va dentro de la acción
+
+Ante la pregunta del Motor («¿dentro de la acción, como recomiendo, o completa?») el dueño respondió: «Como recomendas».
+Queda aprobada la solicitud `cambios/2026-12-05_firma_del_lapiz_en_recortes.md`: en un Short recortado de un largo el
+lápiz ya está en el aire en el primer fotograma y vuelve a salir en el último, sin tomas añadidas; el video largo y
+los Shorts originales siguen con la firma completa. Se revisa a los cinco recortes medidos. El mismo día aprobó el
+costo del piloto del universo («de momento si mientras sistematizamos») y que entren los dos guiños E2 y E3 («Los dos»).
