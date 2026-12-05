@@ -899,6 +899,21 @@ del dueño. No publicado.
   es una medición sin imágenes, con la voz estimada. Falta: hojas de fotogramas de la animática y firmas de los cinco oficios, volver a
   exportar los dibujos del rival en fucsia, voz (cotización y sí del dueño), nueva medición con los tiempos reales y render.
 
+## 2026-12-04 — Creador de personajes: ficha de `@duda` cerrada
+
+- **Quién:** la conversación «Creador de personajes» (método `metodo/3_creador_de_personajes.md`), con el sí del dueño
+  («Sí, cierra @duda»). 0 créditos; ningún dibujo nuevo.
+- **Hecho:** `personajes/duda/ficha.md` reescrita: la versión 2 (cuerpo de palitos, madeja como cabeza, armas dibujadas
+  con tinta, fucsia neón `#FF2BD6` en la hoja Noche) queda como único texto vigente, con bloque de identidad, medidas,
+  color por hoja y lista de comprobación nuevos; la versión 1 pasa a «Historia». `personajes/REGISTRO.md` al día.
+  Carpeta en Drive: `Personajes/Tin & Tan (palitos)/El rival (la Duda)` (hoja aprobada, hoja descartada y bitácora).
+- **Para el Generador y producción:** el bloque de identidad en inglés cambió (antes describía la madeja sin cuerpo). El
+  prompt del short 5 ya está archivado: si cita el bloque viejo, vale el de la ficha. La ficha deja escrito que el
+  diseño oficial es `duda_v2.py` y que **no** se pasó a `herramientas/palitos.py`.
+- **Queda abierto** (tabla «Estado y pendientes» de la ficha): revisión del `revisor-de-atencion`, que nunca se hizo;
+  hoja en fucsia sobre fondo de noche; de producción, volver a exportar los dibujos del rival de la hoja B; del dueño,
+  si el fucsia va también en las hojas claras.
+
 ## 2026-12-04 — Generador: pedido nuevo del dueño sobre la forma de los videos (solicitud de cambio abierta)
 
 - **Pedido (textual en `REGLAS_CEREBRO.md`, al final):** menos números (se vuelven repetitivos), más suspenso o documental
