@@ -747,5 +747,28 @@
   "nota": "No se narra. Las pistas con su código van en el registro privado, no aquí."
  },
  "accion": "LA LLENA PRODUCCIÓN con jugadas del banco sobre la sección 3 de la orden. Ocho momentos de golpe: 1 (jab de Tan + gancho de Tin), 2–3 (un solo gancho), 4 (agarre y suelta), 5 (gancho con salto), 7 (combo en el aire: Tan, Tan, Tin), 8–9 (un solo gancho), 10 (remate). En la 6 no hay golpe.",
- "sonido": "LO LLENA PRODUCCIÓN. Pedido del guion: silencio de voz desde el final de la línea 22 hasta el corte."
+ "sonido": "LO LLENA PRODUCCIÓN. Pedido del guion: silencio de voz desde el final de la línea 22 hasta el corte.",
+ "real_y_dibujado": {
+  "regla": "Lo real es «donde estamos»: fondo integrado, sin personajes encima. Lo dibujado es «la comparación que se pone al lado». El paso de uno a otro es siempre un gesto a la vista, nunca un corte seco. La voz nunca dice «this is» sobre lo dibujado. Orden, sección 13.",
+  "pasos": [
+   {
+    "paso": "1 → 2",
+    "de": "Tierra real (SVS 4550)",
+    "a": "Tierra dibujada a escala junto a Júpiter",
+    "gesto": "al terminar el tramo, Tan saca la lámina con los dos discos y la coloca en el cuadro; el rival la empuja contra él (es el empujón de la parada 2)"
+   },
+   {
+    "paso": "4 → 5",
+    "de": "estrella gigante dibujada",
+    "a": "sistema solar real con heliopausa (SVS 4790)",
+    "gesto": "Tin suelta al rival a través de la lámina de la estrella: la lámina se aparta a la vista y detrás queda el fondo real"
+   },
+   {
+    "paso": "7 → 8",
+    "de": "Vía Láctea real (eso1339g, ilustración)",
+    "a": "Grupo Local dibujado, galaxias como puntos",
+    "gesto": "Tin traza con el lápiz el punto de la Vía Láctea y el de Andrómeda sobre la lámina que Tan sostiene; el inserto real de Andrómeda entra dentro de la lámina, sin personajes encima"
+   }
+  ]
+ }
 }

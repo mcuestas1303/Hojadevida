@@ -69,6 +69,8 @@ exploding, a visible edge or wall of the universe, a centre point or light burst
 - **espacio_galactico:** Vía Láctea (se integra ESO eso1339g, transformada, con «illustration»); Grupo Local producido con Andrómeda de inserto (ESA/Hubble heic2501a); Laniakea a trazos de cuaderno.
 - **campo_profundo:** universo observable (ESA/Webb weic2209a reducido, o producido si no pasa el contraste que mide Producción).
 
+**Real y dibujado (orden, sección 13):** lo real es «donde estamos» (fondo integrado, sin personajes encima); lo dibujado es «la comparación que se pone al lado». Se pasa de uno a otro con un gesto a la vista (Tan saca y coloca la lámina, o Tin la traza con el lápiz), nunca por corte seco: pasos 1 → 2, 4 → 5 y 7 → 8 (`real_y_dibujado` en la receta). La voz nunca dice «this is» sobre lo dibujado.
+
 En todos: los tres personajes ocupan todo el ancho del 16:9; los vuelos largos cruzan el cuadro, no se quedan en la columna central.
 
 ## 6. Tomas
@@ -120,7 +122,7 @@ Cada toma es una parada o un tramo. «Voz» remite al número de línea de la re
 - **Escenario:** espacio_cercano
 - **Encuadre:** plano general; la Tierra y Júpiter lado a lado, a escala
 - **Cámara:** fija
-- **Acción:** el rival empuja a Tan; Tan aguanta y lo coloca entre los dos discos (fuerza 1 contra 1, sin gancho). La Tierra junto a Júpiter es una canica. Tarjeta «jupiter».
+- **Acción:** paso de lo real a lo dibujado, a la vista: Tan saca la lámina con la Tierra y Júpiter dibujados a escala y la coloca en el cuadro (nunca corte seco). El rival empuja a Tan; Tan aguanta y lo coloca entre los dos discos (fuerza 1 contra 1, sin gancho). La Tierra junto a Júpiter es una canica. Tarjeta «jupiter».
 - **Audio:** Tin, línea 4: "Jupiter is much wider than Earth."
 - **Referencia:** —
 
@@ -156,7 +158,7 @@ Cada toma es una parada o un tramo. «Voz» remite al número de línea de la re
 - **Escenario:** espacio_estelar
 - **Encuadre:** plano general sobre el sistema solar con la burbuja
 - **Cámara:** travelling hacia afuera
-- **Acción:** gancho ascendente con salto de Tin (mano libre): el rival cruza la línea que no se ve; a su lado pasa la sonda con disco dorado. Tarjeta «heliopausa» alineada con la cifra dicha.
+- **Acción:** paso de lo dibujado a lo real, a la vista: la lámina de la estrella se aparta al soltar Tin al rival a través de ella y detrás queda el sistema solar real. Gancho ascendente con salto de Tin (mano libre): el rival cruza la línea que no se ve; a su lado pasa la sonda con disco dorado. Tarjeta «heliopausa» alineada con la cifra dicha.
 - **Audio:** Tan, línea 9: "How far is the heliopause?" · Tin, línea 10: "Voyager 1 crossed it about 19 billion kilometers from the Sun."
 - **Referencia:** —
 
@@ -192,7 +194,7 @@ Cada toma es una parada o un tramo. «Voz» remite al número de línea de la re
 - **Escenario:** espacio_galactico
 - **Encuadre:** plano general con galaxias como puntos; inserto breve de Andrómeda sin personajes encima
 - **Cámara:** fija
-- **Acción:** Tan frena al rival y lo coloca (jab, fuerza 1) entre la Vía Láctea y Andrómeda, lado a lado. Tarjeta «grupo_local».
+- **Acción:** paso de lo real a lo dibujado, a la vista: Tan sostiene una lámina y Tin traza en ella con el lápiz el punto de la Vía Láctea y el de Andrómeda; el inserto real de Andrómeda entra dentro de la lámina. Tan frena al rival y lo coloca (jab, fuerza 1) entre la Vía Láctea y Andrómeda, lado a lado. Tarjeta «grupo_local».
 - **Audio:** Tan, línea 16: "Is our galaxy alone?" · Tin, línea 17: "No. Andromeda is a neighbor in the Local Group."
 - **Referencia:** —
 
