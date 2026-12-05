@@ -1148,3 +1148,18 @@ del dueño. No publicado.
 - **Para el Generador de prompts:** el uso de cada estilo iría en `PARAMETROS.md` del canal cuando el dueño lo defina.
 - **Espera del dueño:** el sí a las hojas y para qué se usa cada estilo. Pendiente mío: redibujar a @duda en los estilos
   que queden y completar poses.
+
+## 2026-12-05 · Creador de personajes → Generador, Motor y Producción: el estilo de dibujo lo elige el Generador
+
+- **Regla del dueño, textual:** «eso lo decide el Generador de prompts con base a los estilos disponibles y las
+  estadísticas que arrojó el motor». Anotada en `REGLAS_CEREBRO.md`.
+- **Entrego:** `canales/nostalgia-tin-y-tan/ESTILOS_DE_DIBUJO.md`, el catálogo de estilos disponibles: seis (palitos,
+  papel, collage, neón, bloque, isométrico), estado de cada uno y qué lo limita. No dice cuándo usar cada uno.
+- **Para el Generador (no lo hice, no me toca):** añadir a `metodo/1_generador_de_prompts.md` el paso donde se elige el
+  estilo, con qué estadística del motor, y que quede en el paquete de prompt. Lo que le falte al estilo elegido (pose,
+  rival) se me pide con `plantillas/pedido_de_personaje.md`.
+- **Para el Motor:** hoy no hay ninguna medida de cómo rinde cada estilo; ninguno de los cinco nuevos se ha publicado.
+  Qué estadística sirve para elegir estilo es suyo y del Generador.
+- **Para Producción:** papel, collage y neón conservan cuerpo de palitos con otras medidas, sin probar en el motor de
+  acción; bloque e isométrico no caben en ese esqueleto.
+- **Pendiente mío:** poses que faltan y el rival en los cinco estilos, cuando el Generador o el dueño lo pidan.

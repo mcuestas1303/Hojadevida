@@ -346,3 +346,16 @@ sección 7b (versión 0.5). El dueño envió a Keter un video sobre nichos para 
   para evaluar, no títulos aprobados.
 - Método: `MOTOR_DE_CONTENIDO.md`, sección 7b. Primera aplicación:
   `comercial/2026-12-05_contraste_trends_youtube_tanda_02.md`.
+
+## El estilo de dibujo de cada video lo elige el Generador de prompts (regla del dueño, 2026-12-05)
+
+- Textual, cuando el Creador de personajes le preguntó para qué iba a usar los cinco estilos de Tin & Tan que le gustaron
+  (papel recortado, collage, neón, caricatura de bloque e isométrico; plastilina no): «El estilo lo debe definir el
+  motor». Y enseguida lo precisó: «De hecho eso no se decide acá; eso lo decide el Generador de prompts con base a los
+  estilos disponibles y las estadísticas que arrojó el motor».
+- Reparto: el **Creador de personajes** dibuja los estilos y mantiene el catálogo de los disponibles; el **Motor** arroja
+  las estadísticas; el **Generador de prompts** elige el estilo de cada video con esas dos cosas y lo deja en el paquete
+  de prompt con el dato que lo motivó. Ni el Creador ni el dueño lo eligen a mano.
+- Catálogo de estilos disponibles: `canales/nostalgia-tin-y-tan/ESTILOS_DE_DIBUJO.md`. Falta escribir el paso en
+  `metodo/1_generador_de_prompts.md`: pendiente del Generador.
+- No cambia la identidad de Tin & Tan (sus rasgos y colores van en todos los estilos) ni la firma del lápiz bumerán.

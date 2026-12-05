@@ -45,3 +45,15 @@ Textual: «el único que no me gusta es el de plastilina; los demás me gustan»
   `canales/nostalgia-tin-y-tan/pruebas/2026-12-04_variantes_de_estilo/`, 0 créditos.
 - **Sigue sin responder:** para qué se usan (un estilo por video o tema, o el aspecto del canal). Hasta que lo diga, las
   hojas no entran a `personajes/*/referencias/` ni cambia ninguna ficha.
+
+## Quién elige el estilo (2026-12-05)
+
+A la pregunta de para qué se usan, el dueño respondió, textual: «El estilo lo debe definir el motor», y lo precisó:
+«De hecho eso no se decide acá; eso lo decide el Generador de prompts con base a los estilos disponibles y las
+estadísticas que arrojó el motor».
+
+- El estilo de cada video lo elige el **Generador de prompts**, con el catálogo de estilos disponibles y las
+  estadísticas del motor. No lo elige el Creador ni se elige a mano.
+- El Creador entrega el catálogo `canales/nostalgia-tin-y-tan/ESTILOS_DE_DIBUJO.md` y dibuja lo que falte cuando se lo pidan.
+- Falta, y no es del Creador: el paso en `metodo/1_generador_de_prompts.md` donde se elige el estilo (Generador) y
+  probar los estilos en el motor de acción (Producción). Pasado por `COORDINACION.md`.
