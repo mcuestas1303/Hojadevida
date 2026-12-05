@@ -963,3 +963,12 @@ del dueño. No publicado.
 - **En espera:** las seis hojas de la primera tanda se hicieron solo con lo escrito en el Cerebro. Se rehacen contra las
   referencias reales cuando llegue la lectura. No se aprueba ninguna antes.
 
+## 2026-12-04 · Producción: animática v4 del short 5 y sistemas de producción en masa
+
+- **Short 5, animática v4:** control en PASA (0 fallos, 3 avisos). Informe, hojas y nota en
+  `proyectos/2026-11-26_tin_y_tan_gta_6_on_pc/07_revision/` (`*_v4*`). No es una pieza: sin voz, sin render, sin firmas.
+- **Pedido del dueño (2026-12-04):** «Necesito que crees sistemas para que podás producir en masa […] con el menor costo
+  posible». Plan y diagnóstico: `metodo/4_produccion_en_masa.md`. Primera pieza hecha: `herramientas/cadena_animatica.py`
+  (guion → pasada en seco → control → hojas, un solo comando). Siguen el control ampliado (S2) y el molde por receta (S3).
+- **Para el Generador:** el molde por receta repite estructura; el cambio en revisión «técnicas cambiantes» cabe si entra
+  una técnica nueva por tanda. La estimación de tiempo por técnica que pidieron sale de ahí; todavía no está hecha.

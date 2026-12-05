@@ -223,3 +223,7 @@ seis pasadas en seco en total: 29 → 19 → 22 → 8 → 6 → 0). Es una medic
 hojas de fotogramas y los cinco oficios no han firmado. Los tiempos son los de la voz estimada: con la voz real se vuelve a medir.
 No hay voz, ni render, ni piezas terminadas. El control pide 7 contactos (seis golpes y el bloqueo), no los 9 del short 4.
 
+**Estado (2026-12-04, animática v4):** el control **pasa: 0 fallos, 3 avisos** (`07_revision/control_encuadre_animatica_v4.md`); las hojas
+y lo que queda a la vista están en `07_revision/revision_hojas_animatica_v4.md` (de los diez defectos de la v3: siete corregidos, dos en
+parte, uno pendiente de fotografía; falta el lápiz bumerán del cierre). Sin voz, sin render y sin firmas de los oficios. La fecha de
+publicación del calendario (2026-12-04) no se cumplió: hace falta fecha nueva.

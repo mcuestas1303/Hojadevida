@@ -34,6 +34,11 @@ al render (sección 3) y el banco de movimientos. Al cerrar cada versión se le 
 de ahí: **todo defecto que un revisor encuentre a ojo y se pueda medir se convierte en prueba del control antes de
 corregirlo.**
 
+## 0c. Producción en masa
+
+Cada vuelta de animática se corre con `herramientas/cadena_animatica.py`, no a mano. El plan para producir por tandas y con
+piezas ya aprobadas está en `metodo/4_produccion_en_masa.md`.
+
 ## 1. Qué recibe y control de entrada
 
 El paquete P1 a P12. **No se empieza a producir si falta una pieza marcada «bloquea»**; se devuelve con la lista de lo que
