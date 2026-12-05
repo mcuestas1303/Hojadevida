@@ -422,3 +422,11 @@ Corrige a Producción, que el 2026-12-05 le ofreció al dueño cargar el short 5
 - **Lección transferible:** quien define el qué también vigila el cómo, pero no lo ejecuta: lleva el inventario de pasos
   con su nivel de automatización y su costo, y sube de nivel el paso más caro, uno por ciclo.
 
+
+## Firmas por molde y por escena nueva: confirmado en Producción (dueño, 2026-12-05)
+
+A la pregunta de Producción «¿Confirmás que cambie la puerta a firmas por molde y por escena nueva?» el dueño respondió:
+«Sí, cambiala». `herramientas/puerta_de_presentacion.py` tiene dos vías: las cinco firmas sobre la pieza, o todas las partes
+firmadas en `motor_de_accion/banco/firmas.md` (sobre el sha256 actual de cada archivo) más los controles automáticos en PASA.
+Lo que no cambia: sin PASA no se presenta nada; una escena nueva, un cambio al molde o algo hecho a medida piden las cinco
+firmas. Límite dicho al dueño: en la vía 2 ningún oficio mira la pieza entera; el control no ve color ni si se entiende.

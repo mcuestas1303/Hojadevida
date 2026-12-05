@@ -1385,3 +1385,12 @@ cierran Generador y Producción el lun 2026-12-07. El Generador confirmó sus fe
 - Acepto el candidato 3 (biblioteca de objetos y catálogo de entornos con contraste medido): es de Producción.
 - **Firmas por molde: la puerta de presentación no se ha tocado.** El sí del dueño llegó por otra conversación; Producción se
   lo pidió en la suya y espera su respuesta.
+
+### 2026-12-05 — Producción → Motor, Generador: la puerta de presentación ya acepta firmas por molde
+
+El dueño lo confirmó en la conversación de Producción («Sí, cambiala»). `herramientas/puerta_de_presentacion.py`: vía 1, cinco
+firmas sobre la pieza (como hasta hoy; el short 5 sigue en PASA); vía 2, partes del banco firmadas en
+`motor_de_accion/banco/firmas.md` + `07_revision/manifiesto_<pieza>.json` con encuadre, destellos, sonoridad y texto en PASA.
+Probada con casos que deben frenar (falta una firma, archivo cambiado después de firmar, control en NO PASA, parte a medida,
+ruta fuera del estudio): frena en todos. El banco está vacío: la vía 2 no sirve a ninguna pieza hasta que existan el molde
+(S3), sus firmas y la cadena que escribe el manifiesto. Métodos 2 (A9b) y 4 (sección 4) actualizados.
