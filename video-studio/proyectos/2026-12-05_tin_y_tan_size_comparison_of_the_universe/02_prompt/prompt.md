@@ -33,6 +33,8 @@ con la voz real. La coreografía fina (campo `accion`) y el sonido son de Produc
 | @tin | Responde (trece líneas de doce palabras o menos). Lleva el lápiz en vuelo y nunca golpea con él: cierra cada salto con la mano libre; traza la Nube de Oort a puntos; da el único remate | Base, paleta del espacio | personajes/tin/referencias/principal_tin_y_tan.png y la misma hoja de vuelo |
 | @duda | El rival. Estorba: empuja (parada 2), aguanta (parada 4), crece hasta 1,5 (parada 6). Nunca remata y no se borra: al final queda pequeño, quieto y atrás. Sin nombre en pantalla ni en voz | Fucsia `#FF2BD6` sobre negro, contorno solo en la silueta exterior | personajes/duda/referencias/hoja_v2_2026-11-26.png y la misma hoja de vuelo |
 
+Poses de la hoja del Creador: Tin y Tan `vuela`, `vuela_sube`, `planea`; el rival `flota`, `despedido`, `empuja`, `aguanta`, `recibe`, y crece en tres tamaños (1,25 → 1,375 → 1,5; Tin = 1). Qué pose va en cada parada: `poses.por_parada` de la receta. En el espacio actúan sobre el negro, nunca encima del astro. Después del remate nadie toca al rival.
+
 Objetos: `lapiz` (herramienta, nunca arma; cambia de mano siempre a la vista) y `sonda_con_disco_dorado` (parada 5; ilustra el dato).
 
 ## 3. Idea en una línea

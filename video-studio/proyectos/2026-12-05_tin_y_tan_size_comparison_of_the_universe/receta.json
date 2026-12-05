@@ -770,5 +770,40 @@
     "gesto": "Tin traza con el lápiz el punto de la Vía Láctea y el de Andrómeda sobre la lámina que Tan sostiene; el inserto real de Andrómeda entra dentro de la lámina, sin personajes encima"
    }
   ]
+ },
+ "poses": {
+  "hoja": "canales/nostalgia-tin-y-tan/pruebas/2026-12-05_piloto_universo_creador/hoja_vuelo_y_acciones_del_rival.jpg",
+  "tin_y_tan": [
+   "vuela",
+   "vuela_sube",
+   "planea"
+  ],
+  "rival": [
+   "flota",
+   "despedido",
+   "empuja",
+   "aguanta",
+   "recibe"
+  ],
+  "rival_crece": [
+   1.25,
+   1.375,
+   1.5
+  ],
+  "por_parada": {
+   "1": "rival recibe → despedido; Tin y Tan vuela_sube",
+   "tramo 1 → 2": "rival flota; Tin y Tan vuela",
+   "2": "rival empuja",
+   "3": "rival recibe → despedido",
+   "4": "rival aguanta → despedido",
+   "5": "rival recibe → despedido",
+   "6": "rival flota y crece 1,25 → 1,375 → 1,5; Tin y Tan planea",
+   "7": "rival aguanta, aguanta, recibe → despedido",
+   "8": "rival flota",
+   "9": "rival recibe → despedido",
+   "10": "rival recibe; después del remate nadie lo toca",
+   "cierre": "Tin y Tan planea"
+  },
+  "regla": "En el espacio actúan sobre el negro, nunca encima del astro (entornos_reales/README.md, regla 0.1)."
  }
 }
