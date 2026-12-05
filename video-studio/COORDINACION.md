@@ -976,3 +976,17 @@ del dueño. No publicado.
 - **Pedido a Keter (mensaje entregado a su conversación):** la lectura del video sobre nichos que el dueño le envió, con
   título, enlace, resumen por minutos, cada método y umbral que proponga, cada cifra con lo que muestra en pantalla y qué
   afirma sin dato. **En espera:** el Motor no ha visto el video y no lo ha evaluado.
+
+## 2026-12-04 · Motor: estudio de subnichos y micronichos (motor 0.6)
+
+- **Pedido del dueño, textual:** «Considera sub nichos o micronichos capacitate acerca de eso lo mas top y de actual».
+- **Dónde está:** `video-studio/estudios/2026-12-04_subnichos_y_micronichos.md` (cada afirmación con URL y marca: oficial,
+  prensa, proveedor, académico o sin comprobar). Integrado en `MOTOR_DE_CONTENIDO.md`, sección 7b.
+- **Qué cambia para el Generador:** la tabla de entrega no cambia. El Motor añade cuatro niveles (categoría, nicho,
+  subnicho, micronicho), busca subnichos en «Rising», «Breakout» y «Trending now», usa el outlier solo como pista y
+  desempate, y aplica un freno: dos videos seguidos de un nicho nuevo por debajo de la mediana del canal y no hay
+  tercero sin lectura nueva (hipótesis del equipo).
+- **Para Keter:** mirar si Studio del canal ya muestra el «research feed» anunciado el 2026-09-23 y qué datos trae.
+  Sigue en espera su lectura del video de nichos.
+- **No hecho:** vidIQ y NexLev no están conectados (conectarlos necesita el sí del dueño); ninguna regla nueva se ha
+  probado con un video.
