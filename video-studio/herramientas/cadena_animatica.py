@@ -5,7 +5,7 @@ Uso:
   python herramientas/cadena_animatica.py <proyecto> <guion> <entorno> [--paleta b_noche_de_tinta] [--cuadros 930]
          [--salida <carpeta>] [--hojas] [--cada 6] [--tramo 596-730] [--etiqueta v5]
 
-  <proyecto>  carpeta de video-studio/proyectos/ (ahí está codigo/control_encuadre.py y 07_revision/)
+  <proyecto>  carpeta de video-studio/proyectos/ (ahí están codigo/video.py, lo propio del video, y 07_revision/)
   <guion>     nombre del guion de motor_de_accion/guiones/ sin .js
   --hojas     además graba 1 de cada --cada fotogramas y arma las hojas de contacto (≈ 1,5 s por fotograma)
   --tramo     graba hojas solo de ese tramo (para comprobar un arreglo sin volver a grabar todo)
@@ -23,7 +23,8 @@ import argparse, os, re, shutil, subprocess, sys, tempfile, time
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MOTOR = os.path.join(RAIZ, 'motor_de_accion')
-HOJAS = os.path.join(RAIZ, 'proyectos', '2026-11-26_tin_y_tan_what_is_gta_6', 'codigo', 'hojas.py')
+HOJAS = os.path.join(RAIZ, 'herramientas', 'hojas_de_contacto.py')
+CONTROL = os.path.join(RAIZ, 'herramientas', 'control_encuadre.py')
 
 # Código que quedó detrás de un «//» en la misma línea: una llamada con punto o una asignación seguida de «;».
 TRAGADO = re.compile(r'//[^\n]*?(\b[a-zA-Z_]\w*\.\w+\s*\([^)]*\)\s*;|\b[a-zA-Z_][\w.]*\s*=\s*(true|false|[\w.\[\]]+)\s*;)')
@@ -62,7 +63,7 @@ def main():
     o = a.parse_args()
 
     proyecto = o.proyecto if os.path.isdir(o.proyecto) else os.path.join(RAIZ, 'proyectos', o.proyecto)
-    control = os.path.join(proyecto, 'codigo', 'control_encuadre.py')
+    control = CONTROL
     guion = os.path.join(MOTOR, 'guiones', o.guion + '.js')
     for f in (control, guion, os.path.join(MOTOR, 'entornos', o.entorno + '.js')):
         if not os.path.exists(f):
@@ -88,7 +89,7 @@ def main():
 
     print('2 · control', end=' ', flush=True)
     informe = os.path.join(salida, 'control.md')
-    correr([sys.executable, control, seco, '--md', informe], RAIZ)
+    correr([sys.executable, control, seco, '--proyecto', proyecto, '--md', informe], RAIZ)
     cabeza = open(informe, encoding='utf-8').read() if os.path.exists(informe) else ''
     m = re.search(r'\*\*Resultado: (.+?)\*\* · (.+)', cabeza)
     pasa = bool(m) and m.group(1).strip() == 'PASA'

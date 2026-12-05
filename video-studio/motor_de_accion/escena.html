@@ -398,9 +398,19 @@ window.MEDIDAS = {};
 window.proyecta = (x, y, z) => { camara.updateMatrixWorld(); camara.updateProjectionMatrix(); const v = new THREE.Vector3(x, y, z).project(camara); return [(v.x + 1) / 2 * W, (1 - v.y) / 2 * H]; };
 const { guion } = await import(`./guiones/${GUION}.js`);
 const GU = await guion({ THREE, P, V, C, EASE, clamp, ra, pista, escalon, mezcla, marca, grieta, quemadura, mancha, trazoSuelo, garabatoResto, onda, soltar, estrella, focos, romperCajones, empujarTrozos, trozos, estado, entorno: ENT, personajes: { tin, tan, duda }, escena, caja, camara, lienzo, disco, W, H, FPS, CICLOS, estrellas });
+window.MEDIDAS.objetos = (GU.objetos || []).map(o => ({ nombre: o.nombre, f0: o.f0, f1: o.f1 }));      // S2: objetos clave que el control comprueba
 const { G, CAM, HECHOS, FIN } = GU, velocidad = GU.velocidad;
 
 let S = 0, hecho = 0;
+// S2 (2026-12-04): qué tapa el decorado. Un rayo de la cámara a un punto; si choca antes con una caja del decorado o de la utilería, está tapado.
+const _rayo = new THREE.Raycaster(), _dirT = new THREE.Vector3(); let _cajasF = -1, _cajas = [];
+function tapado(v, propio = null) {
+  if (_cajasF !== cuadroN) { _cajasF = cuadroN; escena.updateMatrixWorld(true); _cajas = []; escena.traverseVisible(o => { if (o.isMesh && o.geometry && o.geometry.type === 'BoxGeometry') _cajas.push(o); }); }
+  _dirT.copy(v).sub(camara.position); const d = _dirT.length(); if (d < 0.3) return 0;
+  _rayo.set(camara.position, _dirT.normalize()); _rayo.near = 0.05; _rayo.far = d - 0.15;
+  const hay = _rayo.intersectObjects(_cajas, false).filter(h => { for (let o = h.object; o; o = o.parent) if (o === propio) return false; return true; });
+  return hay.length ? 1 : 0;
+}
 const PISTAS = []; window.PISTAS = PISTAS;                  // v3: dónde cae cada personaje en el cuadro, fotograma a fotograma (control de encuadre)
 const _der = new THREE.Vector3();
 function actualizar(dS) {
@@ -446,12 +456,13 @@ function actualizar(dS) {
       const pr2 = v => window.proyecta(v.x, v.y, v.z).map(Math.round), c = pr2(p.cabezaMundo), arriba = window.proyecta(p.cabezaMundo.x, p.cabezaMundo.y + p.radioCabeza, p.cabezaMundo.z);
       fila[p.id] = { v: p.malla.visible ? 1 : 0, c, r: Math.round(c[1] - arriba[1]), k: pr2(p.caderaMundo), s: window.proyecta(pos[0], 0, pos[2]).map(Math.round), m: pr2(p.manoMundo), pie: pr2(p.pieMundo), a: p.armaMundo ? pr2(p.armaMundo) : null, pf: p.pieMundo.toArray().map(v => +v.toFixed(3)), pb: p.pieAtrasMundo.toArray().map(v => +v.toFixed(3)),
         pos: pos.map(v => +v.toFixed(3)), y: +(pos[1] + sube).toFixed(3), esc: +esc.toFixed(3), mira, modo: modo || '', rap: +rapidez.toFixed(2), dpx: (() => { const a = window.proyecta(antes[0], antes[1], antes[2]), b = window.proyecta(pos[0], pos[1], pos[2]); return +Math.hypot(a[0] - b[0], a[1] - b[1]).toFixed(1); })(), lat: +(p.pieMundo.x * _der.x + p.pieMundo.z * _der.z).toFixed(3), latB: +(p.pieAtrasMundo.x * _der.x + p.pieAtrasMundo.z * _der.z).toFixed(3), vlat: +((pos[0] - antes[0]) * _der.x + (pos[2] - antes[2]) * _der.z).toFixed(3), fase: tipo ? +(((p.dist - p.distBase) / (CICLOS[tipo].largo * esc * piernas / 1.65)) % 1).toFixed(3) : null };
+      fila[p.id].tap = [tapado(p.cabezaMundo), tapado(p.caderaMundo)];      // S2: cabeza y cadera tapadas por el decorado
     }
   }
   while (hecho < HECHOS.length && S >= HECHOS[hecho][0]) { HECHOS[hecho][1](); hecho++; }     // v3: los hechos van después de colocar (las estrellas usan el punto de contacto de este fotograma)
   if (GU.cadaCuadro) GU.cadaCuadro(S, dS, cuadroN);
   pasoFocos(S, dS); pasoParticulas(dS); pasoOndas(dS); pasoEstrellas(dS); pasoTrozos(dS);
-  if (GU.pistas) { fila.cam = [...camara.position.toArray().map(v => +v.toFixed(2)), +camara.fov.toFixed(1)]; fila.estrellas = estrellas.map(e => window.proyecta(e.s.position.x, e.s.position.y, e.s.position.z).map(Math.round)); PISTAS.push(fila); }
+  if (GU.pistas) { fila.cam = [...camara.position.toArray().map(v => +v.toFixed(2)), +camara.fov.toFixed(1)]; fila.estrellas = estrellas.map(e => window.proyecta(e.s.position.x, e.s.position.y, e.s.position.z).map(Math.round)); if (GU.objetos) { const w = new THREE.Vector3(); fila.obj = {}; for (const o of GU.objetos) { const en = !!o.obj.parent && o.obj.visible; tapado(camara.position); o.obj.getWorldPosition(w); fila.obj[o.nombre] = { v: en ? 1 : 0, px: window.proyecta(w.x, w.y, w.z).map(Math.round), tap: en ? tapado(w, o.obj) : 0 }; } } PISTAS.push(fila); }
   if (GU.camara) return;
   // cámara dentro del mundo, con temblor que se apaga (≤ 8 fotogramas fuertes)
   const cp = pista(CAM.pos, S), cm = pista(CAM.mira, S);

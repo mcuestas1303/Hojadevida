@@ -1043,3 +1043,13 @@ del dueño. No publicado.
 - **Falta del dueño:** qué luces y estilos pasan a oficiales; si se añaden vistas de 3/4 a Tin y Tan (hoy solo hay
   frente, perfil y espalda) para armar la lámina de 6 vistas del reel.
 
+## 2026-12-04 · Producción: una sola copia de lo que llevan todos los videos, y control ampliado
+
+- **Pedido del dueño:** «estás repitiendo la producción de cosas que salen en todos los videos». Desde hoy la firma del lápiz bumerán,
+  la portada, los subtítulos quemados, la tarjeta de datos y los cuadros de impacto los pone `herramientas/componer_canal.py`; el control
+  es `herramientas/control_encuadre.py` y las hojas `herramientas/hojas_de_contacto.py`. Cada video trae solo `codigo/video.py`
+  (plantilla `plantillas/video_de_accion.py`). Comprobado contra el short 4: mismos fotogramas byte a byte (21 de 21).
+- **Control ampliado (S2):** T1 tapados por el decorado, T2 tamaño de Tin y Tan, O1 objetos clave, D1 planos de detalle. El guion
+  declara sus objetos clave en `objetos: [{ nombre, obj, f0, f1 }]`.
+- **Short 5, animática v5:** control en PASA (0 fallos, 12 avisos); informe y hojas en su `07_revision/` (`*_v5*`).
+- **Pendiente:** llevar a `herramientas/` también `audio.py` y `tiempos.py` (se hace al montar el short 5). Detalle: `metodo/4_produccion_en_masa.md`.

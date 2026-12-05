@@ -227,3 +227,8 @@ No hay voz, ni render, ni piezas terminadas. El control pide 7 contactos (seis g
 y lo que queda a la vista están en `07_revision/revision_hojas_animatica_v4.md` (de los diez defectos de la v3: siete corregidos, dos en
 parte, uno pendiente de fotografía; falta el lápiz bumerán del cierre). Sin voz, sin render y sin firmas de los oficios. La fecha de
 publicación del calendario (2026-12-04) no se cumplió: hace falta fecha nueva.
+
+**Estado (2026-12-04, animática v5, control ampliado):** con las pruebas nuevas (tapados, tamaño, objetos, detalle) el control **pasa: 0 fallos,
+12 avisos** (`07_revision/control_encuadre_animatica_v5.md`, hojas `hoja_animatica_v5_0*.jpg`). Corregido respecto de la v4: la cabeza del rival
+tapada por el monitor en f541–f548. Avisos que quedan para fotografía: en ocho planos Tin y Tan miden entre 12,9 % y 15,6 % del alto.
+El control ya no vive en `codigo/` de este proyecto: es `herramientas/control_encuadre.py`; lo propio del video está en `codigo/video.py`.

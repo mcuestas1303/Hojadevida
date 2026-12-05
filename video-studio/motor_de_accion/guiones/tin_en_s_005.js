@@ -266,7 +266,7 @@ export async function guion(m) {
     encuadra('P15 golpe 5', 472, 499, ['tan', 'duda'], { az: 6 }),
     PL(500, 'P16 la persiana', [500, c([1.0, -6.0], 7.0, { az: -8, h: 3.0 })]),
     Object.assign(encuadra('P16b el pase de la regla', 532, 540, ['tin', 'tan'], { az: -6 }), { f0: 520 }),      // Tin entra corriendo al cuadro
-    encuadra('P17 respiro', 541, 575, ['tin'], { az: 6 }),
+    encuadra('P17 respiro', 541, 575, ['tin'], { az: 6, margen: 3.2 }),
     PL(576, 'P17b el objeto que cae', [576, c([2.8, -1.5], 7.5, { az: 6 })]),
     PL(600, 'P18 el paquete', [600, c([0.1, -2.7], 9.4, { az: 6, h: 3.2 })]),
     PL(632, 'P19 bloqueo', [632, c([0.1, -2.6], 10.5, { az: 12 })]),
@@ -300,5 +300,6 @@ export async function guion(m) {
   const vivo = B.reposoVivo([K1, K2, K3, K4, K5, KB, KR, K6]);
   const caras = ['duda_0', 'duda_1', 'duda_2', 'duda_3'];
   for (const p of ['tin', 'tan']) for (const e of ['curiosidad', 'sorpresa', 'eureka', 'risa', 'concentrado']) caras.push(`${p}_${e}`);
-  return { porFotogramas: true, FIN: N, velocidad: () => 1, reloj: () => 1, G, CAM: null, camara: camaraDe, HECHOS, caras, cadaCuadro, extra, encara: true, pistas: true, borron: 6.5, respira: true, vivo };
+  return { porFotogramas: true, FIN: N, velocidad: () => 1, reloj: () => 1, G, CAM: null, camara: camaraDe, HECHOS, caras, cadaCuadro, extra, encara: true, pistas: true, borron: 6.5, respira: true, vivo,
+    objetos: [{ nombre: 'paquete', obj: paquete, f0: 600, f1: 701 }] };      // S2: lo que el control comprueba que está en escena y a la vista
 }

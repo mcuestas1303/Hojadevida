@@ -23,10 +23,14 @@ exige dejar de escribir cada video y pasar a **armarlo con piezas ya aprobadas**
 | # | Sistema | Qué ahorra | Estado |
 |---|---|---|---|
 | S1 | **Cadena de un comando** — `herramientas/cadena_animatica.py`: revisa el guion, pasada en seco, control y, solo si pasa, hojas y copia a `07_revision/`. Se detiene en el paso más barato que falle | Los pasos a mano de cada vuelta y sus errores; ≈ 1 min por vuelta sin hojas | **Hecho (2026-12-04)**, usado para cerrar la animática v4 del short 5 |
-| S2 | **Control que ve lo que hoy solo se ve en las hojas:** personaje tapado por el decorado, objeto clave que no está en escena o no se ve, altura mínima de personaje por plano, contenido de los planos de detalle | Las vueltas de hojas (≈ 4 min y una lectura completa cada una): de varias a una | Por hacer. Regla ya vigente: defecto medible → prueba del control |
+| S2 | **Control que ve lo que antes solo se veía en las hojas** — `herramientas/control_encuadre.py`: T1 cabeza tapada o cuerpo escondido detrás del decorado (el motor lanza un rayo de la cámara a cada personaje), T2 tamaño mínimo de Tin y Tan por plano, O1 objeto clave en escena y a la vista, D1 plano de detalle que enseña algo | Las vueltas de hojas | **Hecho (2026-12-04).** Probado: frena la v3 del short 5 (rival escondido f630–f677 y f733–f764; plano al 10,4 % del alto), que antes pasaba con 0 fallos; encontró solo una cabeza tapada en la v4 (f541–f548) |
+| S2b | **Una sola copia de todo lo que llevan todos los videos** (pedido del dueño, 2026-12-04: «estás repitiendo la producción de cosas que salen en todos los videos»). `herramientas/componer_canal.py` pone la firma del lápiz bumerán, la portada, los subtítulos quemados, la tarjeta de datos y los cuadros de impacto; `control_encuadre.py` y `hojas_de_contacto.py` también son comunes. Cada video aporta **un** archivo corto: `codigo/video.py` (plantilla `plantillas/video_de_accion.py`) | Copiar y retocar ≈ 1 100 líneas por video (composición, control, hojas) y los errores de cada copia | **Hecho (2026-12-04).** Comprobado: con los datos del short 4 da los mismos fotogramas, byte a byte, en 21 de 21 probados. **Falta lo mismo para el audio y los tiempos** (`audio.py`, `tiempos.py`: 511 líneas por video), que se hace al montar el short 5 |
 | S3 | **Molde de short por receta:** el video se describe en ≈ 40 líneas (tema, datos, entorno y una lista de escenas del banco) y el guion de coordenadas se genera solo. Cada escena del banco trae su coreografía **y su cámara** ya medidas | El grueso: escribir y depurar 300 líneas por video. Un short nuevo con escenas ya aprobadas debería pasar el control a la primera o segunda | Por hacer. Se saca del short 5 cuando pase la puerta (una pieza solo entra al banco si pasó en un video real) |
 | S4 | **Lotes:** un entorno por tanda de 3 a 5 shorts; las voces de la tanda se cotizan y se generan juntas; la revisión de los oficios se hace sobre el molde y las escenas nuevas, no sobre lo que ya firmaron | Entornos (uno en vez de cinco), cotizaciones y lecturas repetidas | Por hacer; la parte de las firmas necesita el sí del dueño (sección 4) |
 | S5 | **Medidor de costo:** la cadena anota tiempo por paso; cada fase anota tokens y créditos en `consumo.md` | Saber qué abaratar; hoy está «sin medir» | Tiempo: hecho en S1. Tokens: por hacer |
+
+**Límite conocido del S2:** el control no ve color (un objeto del mismo color que el decorado pasa O1) ni lee si una acción se entiende; por eso sigue
+habiendo una vuelta de hojas, pero una.
 
 **Meta medible (hipótesis, se revisa a los 5 videos):** con S2 y S3, un short con escenas del banco llega a animática en PASA
 en ≤ 2 pasadas (hoy: 11) y el costo de créditos se mantiene en ≈ 3 por short (solo la voz).
@@ -35,8 +39,10 @@ en ≤ 2 pasadas (hoy: 11) y el costo de créditos se mantiene en ≈ 3 por shor
 
 1. Ninguna vuelta de animática se corre a mano: se corre la cadena (S1).
 2. Las hojas se sacan solo con el control en PASA; para comprobar un arreglo, solo el tramo (`--tramo`).
-3. Nada se escribe detrás de un comentario en la misma línea de código (lo detiene el paso 0 de la cadena).
-4. Una escena nueva se escribe pensando en el banco: parámetros arriba (quién, dónde, hacia qué lado), no números sueltos.
+3. **Nada que salga en todos los videos se escribe en la carpeta de un video.** Firma, subtítulos, tarjeta de datos, control y hojas viven
+   en `herramientas/`; el video solo trae `codigo/video.py`. Si algo de un video sirve para el siguiente, se sube a `herramientas/` antes de usarlo dos veces.
+4. Nada se escribe detrás de un comentario en la misma línea de código (lo detiene el paso 0 de la cadena).
+5. Una escena nueva se escribe pensando en el banco: parámetros arriba (quién, dónde, hacia qué lado), no números sueltos.
 
 ## 4. Lo que es decisión del dueño
 
