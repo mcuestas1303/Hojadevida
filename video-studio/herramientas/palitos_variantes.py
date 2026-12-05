@@ -394,6 +394,15 @@ POSES_DUDA = {   # inclinación del torso; brazos (codo, mano) en largos de braz
                [((-0.05, 0.5), (-0.10, 1.0)), ((0.55, -0.10), (1.15, -0.30))], 1.0),
     "recibe": (-0.38, [((-0.55, -0.25), (-1.10, -0.85)), ((0.60, -0.05), (1.15, -0.55))],
                [((-0.30, 0.45), (-0.55, 0.95)), ((0.20, 0.50), (0.30, 0.95))], 0.95),
+    # piloto del universo (2026-12-05): el rival estorba (empuja, aguanta) y va por el aire (flota, despedido)
+    "empuja": (0.34, [((0.55, 0.20), (1.30, 0.02)), ((0.50, 0.42), (1.25, 0.30))],
+               [((-0.40, 0.45), (-0.80, 0.92)), ((0.30, 0.45), (0.22, 0.92))], 0.92),
+    "aguanta": (0.16, [((-0.62, 0.42), (0.34, 0.05)), ((0.62, 0.42), (-0.34, 0.05))],
+                [((-0.42, 0.40), (-0.62, 0.84)), ((0.42, 0.40), (0.62, 0.84))], 0.84),
+    "flota": (0.10, [((-0.55, 0.45), (-1.00, 0.20)), ((0.55, 0.45), (1.00, 0.20))],
+              [((-0.12, 0.50), (-0.30, 0.92)), ((0.20, 0.42), (0.05, 0.86))], 1.55),
+    "despedido": (-0.62, [((0.50, 0.38), (1.10, 0.58)), ((0.62, 0.02), (1.28, -0.02))],
+                  [((0.35, 0.40), (0.80, 0.55)), ((0.50, 0.15), (1.05, 0.10))], 1.75),
 }
 
 
@@ -1181,6 +1190,63 @@ def hoja_duda(estilo):
     return im
 
 
+def _alto_figura(im, fondo):
+    """Alto en píxeles de lo dibujado en una celda (lo que no es fondo)."""
+    a = np.abs(np.asarray(im.convert("RGB"), dtype=np.int16) - np.array(Image.new("RGB", (1, 1), fondo).getpixel((0, 0)), dtype=np.int16)).sum(axis=2)
+    ys, xs = np.where(a.max(axis=1) > 40)[0], np.where(a.max(axis=0) > 40)[0]
+    return (ys[0], ys[-1], xs[0], xs[-1]) if len(ys) else (0, im.height - 1, 0, im.width - 1)
+
+
+def hoja_vuelo(negro="#0B0C14", fucsia="#FF2BD6"):
+    """Piloto del universo: vuelo de Tin y Tan, el rival por el aire y sus tres acciones (empuja, aguanta, crece).
+
+    En collage sobre el negro del espacio, con borde de tijera. La fila de «crece» sí está a escala: Tin = 1.
+    """
+    def cel(pid, **kw):
+        return _img(celda_collage(pid, papel=negro, rival=fucsia, **kw))
+    im = Image.new("RGB", (W, 1790), negro)
+    d = ImageDraw.Draw(im)
+    blanco, gris = "#F3E9D2", "#3A3D52"
+    d.text((40, 22), "Piloto del universo · vuelo y acciones del rival", font=palitos.fuente(46), fill=blanco)
+    d.text((42, 82), "Collage sobre el negro del espacio, de perfil o de frente, mirando a la derecha (se espejan). Fijan la intención: "
+           "la que se anima es la del motor. Hoja del 2026-12-05.", font=palitos.fuente(20), fill=blanco)
+
+    def fila(y, w, h, celdas, sep=14):
+        x = 40
+        for rot, pid, kw in celdas:
+            im.paste(cel(pid, **kw).resize((w, h), Image.LANCZOS), (x, y))
+            d.rectangle([x, y, x + w, y + h], outline=gris, width=3)
+            d.text((x + 4, y + h + 6), rot, font=palitos.fuente(20), fill=blanco)
+            x += w + sep
+    pf = dict(vista="perfil")
+    fila(124, 295, 388, [(f"{NOMBRE[pid]} · {rot}", pid, dict(pf, pose=pose, expresion=exp)) for pid in ("tin", "tan")
+                         for rot, pose, exp in (("vuela", "vuela", "feliz"), ("sube", "vuela_sube", "feliz"), ("planea", "planea", "curiosidad"))])
+    fila(566, 350, 460, [("el rival · flota (va con ellos)", "duda", dict(pose="flota")),
+                         ("despedido (tras el gancho)", "duda", dict(pose="despedido")),
+                         ("empuja (estorba)", "duda", dict(pose="empuja")),
+                         ("aguanta (crecido no se mueve)", "duda", dict(pose="aguanta")),
+                         ("recibe (ya en su hoja)", "duda", dict(pose="recibe"))])
+    # crece, a escala: Tin = 1; el rival 1,25 → 1,375 → 1,5
+    y0, base = 1090, 1090 + 640
+    d.text((40, y0), "Crece, a escala (Tin = 1): 1,25 de siempre → 1,375 → 1,5 crecido, que es el tope. Crece donde nadie puede responder.",
+           font=palitos.fuente(20), fill=blanco)
+    tin = cel("tin", pose="firme", expresion="feliz")
+    t0, t1 = _alto_figura(tin, negro)[:2]
+    u = 400 / (t1 - t0)                                          # Tin mide 400 px en esta fila
+    x = 200
+    for rot, pid, kw, k in (("Tin · 1", "tin", dict(pose="firme", expresion="feliz"), 1.0), ("1,25", "duda", dict(pose="parado"), 1.25),
+                            ("1,375", "duda", dict(pose="guardia"), 1.375), ("1,5", "duda", dict(pose="crecida"), 1.5)):
+        c = cel(pid, **kw)
+        a0, a1, b0, b1 = _alto_figura(c, negro)
+        f = (400 * k) / (a1 - a0) if pid == "duda" else u
+        c = c.crop((b0, a0, b1 + 1, a1 + 1)).resize((int((b1 - b0 + 1) * f), int((a1 - a0 + 1) * f)), Image.LANCZOS)
+        im.paste(c, (x, base - c.height))
+        d.text((x + c.width // 2 - 20, base + 8), rot, font=palitos.fuente(22), fill=blanco)
+        x += c.width + 150
+    d.line([(40, base + 2), (W - 40, base + 2)], fill=gris, width=3)
+    return im
+
+
 LADO_B = dict(papel="#F3E9D2", borde="#FDFBF4", tinta="#141B33")
 
 
@@ -1374,6 +1440,10 @@ def main():
         num = {a.split("=")[0]: float(a.split("=")[1]) for a in sys.argv if a.startswith(("--sol=", "--largo="))}
         exporta_recortes(carpeta, [a for a in sys.argv[2:] if not a.startswith("--")] or ["papel", "collage"],
                          num.get("--sol", 35.0), num.get("--largo", 0.7))
+        return
+    if "--vuelo" in sys.argv:
+        hoja_vuelo().save(carpeta / "hoja_vuelo_y_acciones_del_rival.jpg", quality=90)
+        print(carpeta / "hoja_vuelo_y_acciones_del_rival.jpg")
         return
     for estilo in ([a for a in sys.argv[2:] if not a.startswith("--")] or ESTILOS):
         salidas = ([(f"variante_{estilo}.png", lambda: duo(estilo))]
