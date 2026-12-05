@@ -83,17 +83,17 @@ centro; ninguna teoría. Ninguna otra cifra en voz, pantalla ni subtítulos.
 
 | Campo | Valor |
 |---|---|
-| Entorno | Nuevo: **azotea de un edificio de cartón, de noche**, con tanque de agua, antena, escalera de mano y cornisa; telescopio de cartón al centro, pestaña con dos marcas y `torre_de_pc_rota` quietas desde f0. Se rompen la antena, el tanque y la cornisa. Del otro lado del portal: plano técnico sobre papel azul, sin entorno de cartón |
+| Entorno | Nuevo: **azotea de un edificio de cartón, de noche**, con tanque de agua, antena, escalera de mano y cornisa; telescopio de cartón al centro, pestaña con dos marcas y `torre_de_pc_rota` quietas desde f0. Se rompen la antena, el tanque y la cornisa. Del otro lado del portal: collage sobre papel cuadriculado claro, sin entorno de cartón |
 | Paleta del lado A (f0 a f269) | **Hoja Noche, paleta B** (`motor_de_accion/paletas/b_noche_de_tinta.json`): fondo `#141B33`, suelo `#27304F`, línea y texto `#F3E9D2`, sombra y panel `#0B0F1F`, fuego `#FFE45C` y `#B81414`; segunda vez seguida con esta hoja (el tope es tres) |
-| Paleta del lado B (f276 al final) | Variante `plano_tecnico` de la misma hoja: **azul de plano `#1F4E8C`**, línea y texto `#F3E9D2`, cuadrícula `#F3E9D2` a 0,18 y 0,35, casilla de cota `#0B0F1F`, acento cian `#4FE3FF` solo en la cifra y la palabra clave de la portada, rival fucsia `#FF2BD6` con contorno hollín. Tin y Tan conservan sus colores (hoja de prueba sin aprobar) |
+| Paleta del lado B (f276 al final) | Variante `plano_collage` de la misma hoja: **papel `#F3E9D2`** de fondo y **tinta `#141B33`** (los dos neutros del lado A con los papeles cambiados), cuadrícula de tinta a 0,38 y 0,18, casilla de cota `#FDFBF4`, rótulo oscuro `#0B0F1F`, acento cian `#4FE3FF` solo en la cifra y la palabra clave de la portada y siempre dentro del rótulo oscuro; rival: propuesta `#C4147F` pendiente del sí del dueño, o `#FF2BD6` con contorno de tinta de 4 px. Tin y Tan conservan sus colores, con filete de tinta de 2 px en lápiz y bufanda (hojas sin aprobar) |
 | Técnica del lado A | **Cartón armado**: volúmenes con profundidad, cosas que se rompen; movimiento «a unos» con peso |
-| Técnica del lado B | **Plano técnico**: cuadrícula, cotas vacías (solo la del diámetro lleva número), esfera dibujada con compás; movimiento «a dos» con líneas de construcción y arcos de compás. Elegida entre once estilos el 2026-12-05 por el tema y el nicho (brief) |
-| El portal | Diseño propio: disco de papel azul que se traza con un compás en el objetivo del telescopio (f240–f258); cruce f264–f275, **fotograma f270 (≈ 9,0 s)**; una sola vez, sin vuelta atrás; cero destellos por diseño |
+| Técnica del lado B | **Collage** (recortes con borde de tijera y sombra de recorte sobre papel cuadriculado): cuadrícula, cotas vacías (solo la del diámetro lleva número), esfera dibujada con compás; movimiento «a dos» con líneas de construcción y arcos de compás. Cambio del dueño el 2026-12-05 («Cambia a collage»); antes, plano técnico elegido entre once estilos por el tema y el nicho (brief) |
+| El portal | Diseño propio: disco de papel cuadriculado con vuelta de cartón, borde de tijera y sombra de recorte, que se traza con un compás en el objetivo del telescopio (f240–f258); cruce por el aro f264–f275 y rampa de luz f276–f289, **fotograma f270 (≈ 9,0 s)**; una sola vez, sin vuelta atrás; cero destellos por diseño |
 | Qué se rompe y se queda | Lado A: `antena_rota`, tanque abollado, cornisa partida; lado B: una línea rota de la cuadrícula, los puntos que son galaxias y el asterisco |
 | Armas | Un compás de tinta (mide, no hiere). Sin armas de fuego ni sangre |
-| Cámara y sonido | Plan de fotografía y de sonido en las partes `_parte_*.md`. Nadie ha oído los sonidos |
+| Cámara y sonido | Plan de fotografía y de sonido en la dirección (secciones 3, 3b y 5). Nadie ha oído los sonidos |
 | Universo | Pago activo: P-006 (el telescopio abre el portal, 12 f). Siembras activas: P-008 (paraguas, 14 f), P-009 (el rival sale como humo, 14 f) y la marca final (asterisco, 4 f). **44 fotogramas activos (tope 45)**; pasivos al abrir: 3 |
-| Pendientes que bloquean | Hojas de Tin, Tan y el rival en plano técnico sin aprobar (bloquean el lado B); firma del lápiz al cerrar en plano técnico (solicitud de cambio por abrir; necesita el sí del dueño) |
+| Pendientes que bloquean | Hojas de Tin, Tan y el rival en collage sin aprobar (bloquean el lado B); firma del lápiz al cerrar en collage (solicitud de cambio por abrir; necesita el sí del dueño) |
 
 ## 6. Filtro de políticas: condiciones que aplican
 
@@ -152,15 +152,15 @@ Requisitos A1 a A18 de `canales/nostalgia-tin-y-tan/PARAMETROS.md`, sección 7, 
 | A6 | Explosión e implosión | Implosión del portal (f258 a f269) y explosión de puntos de tinta (f640 a f646), dentro del límite de destellos | f258 a f269 y f640 a f646 | 3 | sí | | |
 | A7 | Sonidos de golpes | Cada contacto suena con su pico en K menos 1, por debajo de la voz; la voz se entiende entera y ningún efecto tapa la cifra dicha; el portal sube antes de f264 sin estridencia | Tabla de sonido | 2 | no | | |
 | A8 | Daños que se quedan | Los daños del lado A se ven en f263 (antena, tanque, cornisa) y los del lado B en f869 (línea rota, puntos, asterisco); propuesta de la dirección, la firma el supervisor de continuidad | f263 y f869 | 3 | sí | | |
-| A9 | Rival con cuerpo | Coincide con la hoja aprobada (cuerpo de palitos, rizo sin punto) en los dos trazos; la hoja en plano técnico no existe aún; ningún rojo sobre su cuerpo | Siempre que aparece | 2 | no | | |
-| A10 | Paleta por tema | Medición de color dentro de la paleta B declarada en el lado A y de la variante de plano técnico en el lado B, con revisar_color.py | Video completo y fotograma 0 | 2 | no | | |
-| A11 | Entorno y catálogo | La azotea de cartón es la de la dirección y el catálogo tiene las entradas nuevas: entorno, antena rota, tanque abollado, cornisa partida, portal, plano técnico, esfera, compás de tinta, paraguas y sonidos | Catálogo del motor | 2 | no | | |
+| A9 | Rival con cuerpo | Coincide con la hoja aprobada (cuerpo de palitos, rizo sin punto) en los dos trazos; la hoja en collage no existe aún; ningún rojo sobre su cuerpo | Siempre que aparece | 2 | no | | |
+| A10 | Paleta por tema | Medición de color dentro de la paleta B declarada en el lado A y de la variante `plano_collage` en el lado B, con revisar_color.py | Video completo y fotograma 0 | 2 | no | | |
+| A11 | Entorno y catálogo | La azotea de cartón es la de la dirección y el catálogo tiene las entradas nuevas: entorno, antena rota, tanque abollado, cornisa partida, portal, collage, esfera, compás de tinta, paraguas y sonidos | Catálogo del motor | 2 | no | | |
 | A12 | Armas dibujadas | Solo el compás de tinta dibujado en pantalla; ninguna arma de fuego; nada rojo sobre el rival | f280 a f860 | 3 | sí | | |
 | A13 | Universo | Pago y siembras donde dice la dirección, medidos; pasa el control se entiende solo; eventos activos de 45 fotogramas o menos | f0 y f566 a f869 | 2 | no | | |
 | A14 | Escala | Una página vertical | Formato | 1 | no | | |
 | A15 | Una cifra por video | Una sola cifra dicha y escrita, «93 billion light-years»; ninguna otra en voz, en pantalla ni en subtítulos; las cotas del plano van sin número salvo la del diámetro; comprobación a mano y por búsqueda de dígitos sobre todos los textos | f368 a f452 y f800 a f869 | 3 | sí | | |
 | A16 | La forma de contar rota | Documental abierto: se dice lo que se sabe, se muestra cómo se sabe y se termina en lo que nadie sabe con la pregunta dibujada; distinto de la forma del short 4 (capas) y del short 5 (línea de tiempo) | Todo el video | 2 | no | | |
-| A17 | La técnica cambia y el cambio tiene causa | Cruce de portal en f270 (≈ 9,0 s) provocado por el enfoque del telescopio; de cartón armado a plano técnico; la técnica de llegada no repite la del video anterior; comprobar_destellos sin avisos en f236 a f289 | f204 a f289 | 3 | sí | | |
+| A17 | La técnica cambia y el cambio tiene causa | Cruce de portal en f270 (≈ 9,0 s) provocado por el enfoque del telescopio; de cartón armado a collage; la técnica de llegada no repite la del video anterior; comprobar_destellos sin avisos en f236 a f295 (cruce por el aro y rampa de luz) y prueba en un teléfono real de f264 a f292 | f204 a f295 | 3 | sí | | |
 | A18 | Más elaboración gráfica | Cada uno de los seis tramos tiene una idea visual propia que muestra algo que la voz no dice (columna de la dirección, 2.3); ninguno se resuelve con un texto y un golpe | Seis tramos | 2 | no | | |
 
 ## Lo fijo del canal y lo de producción

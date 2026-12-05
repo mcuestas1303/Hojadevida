@@ -1174,3 +1174,23 @@ del dueño. No publicado.
   `proyectos/2026-12-04_tin_y_tan_how_big_is_the_universe/02_prompt/direccion.md`.
 - **Para producción:** probar `collage` en el motor de acción antes de construir el lado B; comprobar el cruce
   (f269–f276) en un teléfono real.
+
+## 2026-12-05 — Generador → Equipo de producción: paquete de prompt del short 6 (TIN-EN-S-006), listo; falta el sí del dueño
+
+- **Proyecto:** `proyectos/2026-12-04_tin_y_tan_how_big_is_the_universe/`. «How Big Is the Universe? What We Can Measure».
+  24 tomas, 30 s, 0 s generados; solo la voz se genera. Primer video con A15 a A18 (`PARAMETROS.md` 2.4).
+- **Qué trae:** `00_brief.md` (estadísticas de la API, tema, filtro, universo, piezas, decisiones del dueño);
+  `02_prompt/direccion.md` (secciones 1 a 11, con la reconciliación 11.a a 11.m); `prompt.md` validado («Listo para
+  generar») y archivado; `ficha_tecnica.md` (rúbrica A1 a A18); `perfil_emocional.md`; `publicacion.md` (título por el
+  filtro, metas medibles por la API, políticas sobre el guion final); `licencias.md`; `costos.md`.
+- **La forma:** documental abierto; una sola cifra (los 93 mil millones de años luz); lado A en cartón armado de noche
+  (azotea), cruce de un portal de recorte hacia el segundo 9, lado B en **collage** sobre papel claro; firma «sin
+  retorno». Hechos en `comercial/2026-11-27_hechos_short6_how_big_is_the_universe.md`.
+- **Bloqueos para producir (no para el paquete):** hoja de `@duda` y poses de Tin y Tan en collage (Creador de
+  personajes; las aprueba el dueño); probar `collage` en el motor de acción; las piezas que hereda del short 5.
+- **Pendientes del dueño:** color del rival sobre papel claro (propuesta de fotografía y variante sin aprobación, las dos
+  escritas); salida del rival como humo desde los pies (las dos variantes escritas); fecha nueva de publicación.
+- **Riesgos abiertos:** el cruce de noche a papel claro va con rampa de 14 fotogramas y hay que verlo en un teléfono
+  (f264–f292); en collage los planos 13 a 24 quedan frontales (11.m); el alejamiento final sigue algo por encima del
+  límite de velocidad del manual 14; cuatro puntos del perfil emocional quedan «a revisar por el director creativo».
+- **Lectura después de publicar:** con `herramientas/leer_studio_api.py`; metas en `publicacion.md`.

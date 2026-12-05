@@ -244,7 +244,7 @@ los shorts 4 y 5.
 
 - **Fotograma del cruce: f270 (≈ 9,0 s).** Es el fotograma en que el aro del portal pasa por la cámara: fuera del aro
   todavía es cartón; dentro ya es collage. Tránsito completo: f264–f275 (12 f; dosis de «atravesar la escena»,
-  10–14 f, una por video; `manual/14`, 2.2). Desde **f276 todo el cuadro es lado B** y no se vuelve.
+  10–14 f, una por video; `manual/14`, 2.2). Desde **f276 todo el cuadro es lado B** y no se vuelve; el tono de fondo llega a papel pleno en f289 (rampa de 14 f: 3.3b, C.2).
 - **Causa visible:** Tin enfoca el telescopio (f204–f215). No hay otra explicación y nadie la da.
 - **Orden de paso:** el rival primero (cae, f258–f263), luego Tan (salta en f262) y Tin (en f264). Los tres cruzan una
   sola vez.
@@ -252,17 +252,18 @@ los shorts 4 y 5.
 
 | | Lado A · cartón armado | Lado B · collage |
 |---|---|---|
-| Mundo | Volúmenes de cartón con profundidad, cosas que se rompen | Hoja con cuadrícula, cotas sin número, línea fina sobre azul |
+| Mundo | Volúmenes de cartón con profundidad, cosas que se rompen | Hoja con cuadrícula, cotas sin número, recortes de collage sobre papel cuadriculado claro |
 | Trazo de Tin, Tan y el rival | El de siempre | **Cambia el trazo; no cambian rasgos ni colores** (hojas por aprobar: ver «Sin resolver») |
 | Cómo se mueven | Con peso: anticipación, choque, caída, restos | Con precisión: el movimiento se anuncia con líneas de construcción y sigue arcos de compás (lo define animación) |
-| Cámara | Baja y en diagonal, dentro del espacio | Vistas de plano: alzado, planta y una sola vista con profundidad para la esfera (lo define fotografía) |
-| Luz | Farol o luna, fuego cálido | La luz es la línea: no hay fuego ni sombra arrojada de fuente (lo define fotografía) |
+| Cámara | Baja y en diagonal, dentro del espacio | Frontal de mesa (alzado) en los planos 13 a 24; la esfera como diagrama de anillos (C.6; riesgo abierto, 11.m) |
+| Luz | Farol o luna, fuego cálido | La luz es la sombra de recorte (siempre abajo-derecha); no hay fuego ni luz propia (C.5) |
 | Daño | Se rompe cartón | Se rompe una línea; salta tinta |
 | Sonido | Golpes de cartón, noche, fuego | Otro material (lo define sonido); la voz no cambia |
 | Lo que **no** cambia | Las voces, los colores de Tin y Tan, la letra del canal, la franja de subtítulos, el lápiz | |
 
-- **Seguridad:** el interior del portal no es blanco ni un claro: es el azul del lado B, de luminosidad parecida a la
-  noche del lado A (lo mide fotografía). Máximo 3 destellos por segundo; `comprobar_destellos` sin avisos en f236–f289.
+- **Seguridad (collage, 2026-12-05):** el interior del portal pasa por un tono de tránsito gris `#9A9792` (Y 0,3107) y el cuadro entra al papel `#F3E9D2`
+  (Y 0,8198; sin blanco puro) **por el aro (barrido, no corte) y con una rampa de 14 fotogramas, f276–f289, máximo Y = 0,82** (3.3b, C.2).
+  El salto de luz sin suavizar ya no se admite. Máximo 3 destellos por segundo; `comprobar_destellos` sin avisos en f236–f295.
 - **Qué se mide:** la curva entre f204 y f330 (≈ 6,8 a ≈ 11 s). Si hay escalón en f264–f275, el cruce se descarta como
   está (brief, «Lo descarta»).
 
@@ -276,9 +277,26 @@ los shorts 4 y 5.
 > esta parte está calculado a mano con la fórmula WCAG** (los valores ya medidos del short 5 y del cambio del rival se
 > marcan «medido»); el supervisor de continuidad los repite con `revisar_color.py` y `comprobar_destellos`. **Toda
 > coordenada y todo tamaño en píxeles es objetivo de diseño: se mide en el render** (pendiente del supervisor).
-> Lecciones aplicadas del short 4: ninguna cámara de frente salvo la portada y dos más; nada importante detrás del
+> Lecciones aplicadas del short 4: ninguna cámara de frente salvo la portada y dos más (**lado B, collage: los planos 13 a 24 quedan frontales; riesgo abierto, 11.m**); nada importante detrás del
 > subtítulo; el rival no tapa caras. `az` positivo = la cámara se corre hacia la derecha del eje; `h` = altura de cámara en
 > u (Tin ≈ 1,9 u; ojos ≈ 1,7); FOV = ángulo vertical del motor (base 46°). Los valores son de partida, a probar en la vista previa.
+
+> **Fundido el 2026-12-05 (director de prompts) desde la parte de fotografía del lado B en collage (archivo de trabajo ya retirado), sin reescribir su contenido.**
+> Las secciones 3.0 a 3.12 y 3b ya llevan las partes C.1 a C.8 de fotografía en su sitio; las marcas de revisión del collage quedaron
+> resueltas y se quitaron. Los valores del plano azul están en notas «Reserva: plano azul» (3.2, 3.3, 3.3b y 3b).
+>
+> **Origen:** decisión del dueño (2026-12-05, textual: «Cambia a collage»). El otro lado del portal deja de ser plano azul
+> (`#1F4E8C`) y pasa a ser el estilo `collage` de `canales/nostalgia-tin-y-tan/ESTILOS_DE_DIBUJO.md` (hojas de
+> `pruebas/2026-12-04_variantes_de_estilo/`: recortes con borde blanco de tijera y trama de puntos; cabeza muy grande, cuerpo
+> fino y gris). De la hoja «collage editorial» (`pruebas/2026-12-04_hojas_en_otros_estilos/tin_y_tan_collage.png`) se toma
+> **solo el papel claro cuadriculado**; **no** se toman el sol amarillo ni la franja verde azulada: son los colores de la
+> bufanda, el lápiz y Tan, y un fondo no puede competir con el color icónico del personaje (manual 13).
+> **Lado A: no cambia nada** (hoja Noche, luna, fuego, ocular, cielo-hoja). Todo lo de abajo sustituye lo que dice en el
+> bloque «Lado B» de las secciones 3 y 3b; lo que no se nombra se queda. Sellos: (investigación), (oficio), (hipótesis del
+> equipo). **Todo contraste y toda luminancia están calculados a mano con la fórmula WCAG** (Y = luminancia relativa); el
+> supervisor los repite con `revisar_color.py`. **Toda medida en píxeles es objetivo de diseño: se mide en el render.**
+> **Reserva:** si el collage no corre en el motor o no pasa las pruebas de abajo, se vuelve a **plano azul** con las
+> secciones 3 y 3b de antes, que ahora viven en las notas «Reserva: plano azul».
 
 ### 3.0 Reparto del cuadro (despeje mínimo 30 px; se mide en el render)
 
@@ -286,8 +304,8 @@ los shorts 4 y 5.
 |---|---|---|
 | Útil | x 60–960, y 380–1440 | Caras, contactos, texto y objetos del tema. Los pies pueden bajar a y ≈ 1650 |
 | Franja de subtítulos | y 885–1105 | **Prohibida** para caras, contactos, cifra, cota, rival y portal. Panel opaco `#0B0F1F` 100 %. Todo lo que importa queda **entero encima (y ≤ 855) o entero debajo (y ≥ 1135)**, nunca cruzándola |
-| Caras de Tin, Tan y rival | y 1135–1440 | Con los pies en y ≈ 1650: personajes de ≈ 340–360 px (aviso del short 5, 3.0). El rival «de 1,5» se logra por ancho y por carril, no por altura (su cabeza no pasa de y 1135) |
-| Pestaña | x 80–330, y 400–640 | Lado A: cartón al fondo con dos marcas. Lado B: **cajetín** (rótulo de plano, rectángulo de línea `#F3E9D2`), anclado al cuadro, no al mundo, con las mismas coordenadas. Recibe la tercera marca (asterisco) en f820–f823. Texto, cifra y farol a x ≥ 360 |
+| Caras de Tin, Tan y rival | y 1135–1440 | Con los pies en y ≈ 1650: personajes de ≈ 340–360 px (aviso del short 5, 3.0). **Lado B (collage): figura entera ≤ ≈ 600 px y cabeza ≤ ≈ 245 px, entera en y 1135–1440 (C.6, punto 4).** El rival «de 1,5» se logra por ancho y por carril, no por altura (su cabeza no pasa de y 1135) |
+| Pestaña | x 80–330, y 400–640 | Lado A: cartón al fondo con dos marcas. Lado B: **cajetín** (rótulo recortado de papel casi blanco `#FDFBF4` con línea de tinta `#141B33` de 3 px, borde de tijera y sombra de recorte), anclado al cuadro, no al mundo, con las mismas coordenadas. Recibe la tercera marca (asterisco) en f820–f823. Texto, cifra y farol a x ≥ 360 |
 | Texto de portada | x 360–960, y 400–700 | Queda a la derecha de la pestaña: 600 px útiles de ancho. A tres renglones («The Universe:» / «How Big?» / «Facts, Checked») cabe a ≈ 80 px; el tamaño lo cierran dirección y edición |
 | Telescopio (portada) | objeto del centro, y ≈ 744–1075 | A 30 px o más del texto. Antes de f204 Tin lo orienta (ver 3.4) |
 | Torre rota | extremo derecho del suelo, x 800–960, y 1340–1440 | Quieta desde f0; a 30 px o más del pasillo (750) y del cuerpo de Tin en la portada |
@@ -322,105 +340,239 @@ Se lee así:
 
 ### 3.2 El portal (A17): diseño propio, «la hoja que se abre»
 
-> **EN REVISIÓN por el director de fotografía (collage):** fondo y neutros del lado B (`#1F4E8C` y lo que dependa de él), color de línea, color del rival en ese lado, contraste de la cifra y de los subtítulos, bloque JSON `color` del lado B y el diseño del disco del portal (era «papel azul»). Los valores de abajo son los del plano azul, la reserva; no se dan por vigentes. Fotografía los rehace en `_parte_fotografia_lado_b_collage.md`.
-
-
-**Qué es.** Un **disco de papel azul de plano** (`#1F4E8C`) del tamaño de un círculo trazado con compás, recortado en capas de papel y apoyado de pie en el suelo, de frente a Tin y Tan, delante del objetivo del telescopio. No es un anillo ni un óvalo ni un remolino: es una hoja redonda con grosor, un punto de apoyo en el centro y su cuadrícula esperando dentro.
-
-**Forma.** Círculo perfecto (no óvalo), ø ≈ 500 px (≈ 1,45 veces la altura de Tin; el rival de 1,2 cabe con holgura), centro ≈ (360, 1390). Borde en tres **capas de papel recortado** de escalón duro, sin degradado: capa exterior `#3A4570`, capa media `#5A6690`, línea de compás `#F3E9D2` de 3 px (a medir). Cuatro **marcas de registro** (cruces cortas de imprenta, `#F3E9D2`) fuera del borde, a las 12, 3, 6 y 9. En el centro, **el agujero del pivote del compás** (un punto con una cruz corta). Sin chispas, sin símbolos, sin números.
+**Qué es.** Un **disco recortado con tijera**: una vuelta de **cartón `#9A6A45`** (el material del lado A) y, encima, un disco de
+**papel cuadriculado** (el material del lado B), de pie en el suelo, de frente a Tin y Tan, delante del objetivo del telescopio.
+Dos materiales, una sola pieza: el portal une los dos mundos. Mismo tamaño y mismas coordenadas de 3.0 (centro ≈ (360, 1390),
+ø ≈ 500; la vuelta de cartón añade su ancho, a medir en la prueba). **Sigue siendo círculo perfecto con grosor y con el
+agujero del pivote del compás**, sin chispas, sin remolino, sin óvalo, sin borde naranja, sin agua.
 
 **Cómo se abre (f240–f261) y por qué.** Antes: Tin gira el anillo de enfoque (f204–f215) y deja el tubo a ≈ 10° sobre la horizontal, apuntando al lado izquierdo (donde carga el rival); el subjetivo (f216–f239) muestra el círculo del ocular con cielo, estrellas y retícula.
 
-| f | Qué se ve | Qué comunica |
+**Rasgos que se conservan** (3.2): línea de compás `#F3E9D2` de 3 px, **cuatro marcas de registro** (cruces cortas de imprenta
+`#F3E9D2`) fuera del borde a las 12, 3, 6 y 9, y el agujero del pivote con su cruz corta (ahora de tinta `#141B33` sobre el
+papel). La capa exterior deja de ser `#3A4570` y la media `#5A6690`: **vuelta de cartón + borde de tijera `#FDFBF4` + sombra
+de recorte** (C.5). **Mismos fotogramas** que ya estaban fijados:
+
+| f | Qué se ve (cambia solo lo que dice «collage») | Qué comunica |
 |---|---|---|
-| f240–f243 | **Corte al exterior.** En la punta del tubo nace el pivote (punto y cruz); un brazo de compás con la línea `#F3E9D2` empieza a trazar | Lo que Tin miraba sale al mundo: el círculo era un instrumento de dibujo |
-| f244–f251 | El arco se cierra en sentido horario; sobre el círculo cerrado el cielo con sus estrellas sigue dentro; escalón de las capas `#3A4570` y `#5A6690` y marcas de registro. Sobrepaso máximo de 8 % al llegar al diámetro | Una hoja con grosor, no un resplandor |
-| f248–f257 | **Cuadrícula proyectada sobre el suelo** (líneas `#F3E9D2` a 0,16 de opacidad, paso del lado B, solo dentro del óvalo de suelo delante del disco) | Luz del portal sobre el entorno: el suelo ya empieza a ser hoja. Es estática (no parpadea) |
-| f252–f258 | El cielo y las estrellas del interior se pliegan fuera; entran el azul `#1F4E8C` y las líneas de cuadrícula **trazadas del borde al centro** a velocidad constante | El cielo que se veía era la misma hoja que se mide |
-| f258–f269 | **Tirón:** fuego, humo y trozos sueltos viajan en **líneas rectas, convergentes al pivote**; la cuadrícula proyectada no se mueve. El fuego encoge sin apagarse y reaparecer (no hay rojo que parpadee) | Se lleva la parte cálida; nada gira |
-| f264–f275 | **Cruce:** ver abajo | — |
+| f240–f243 | Sin cambio: nace el pivote en la punta del tubo y el brazo de compás traza con la línea `#F3E9D2` (sobre la noche se ve) | El círculo del ocular era un instrumento de dibujo |
+| f244–f251 | El arco se cierra en sentido horario. Sobre el círculo cerrado, el cielo con estrellas sigue dentro. **Aparece la vuelta de cartón y el borde de tijera**; marcas de registro. Sobrepaso máximo 8 % al llegar al diámetro | Una pieza recortada con grosor, no un resplandor |
+| f248–f257 | Sin cambio: cuadrícula proyectada sobre el suelo (`#F3E9D2` a 0,16, estática) | El suelo ya empieza a ser hoja |
+| f252–f258 | El cielo se pliega fuera; entra el **papel de tránsito `#9A9792`** y las líneas de la cuadrícula (tinta a 0,38) **trazadas del borde al centro**, velocidad constante | El cielo que se veía era la misma hoja que se mide |
+| f258–f269 | Sin cambio: tirón en líneas rectas convergentes al pivote; el fuego encoge sin apagarse ni reaparecer | Se lleva la parte cálida; nada gira |
+| f264–f275 | **Cruce por el aro** (C.2): el aro es la línea `#F3E9D2` de 3 px y lo que deja detrás es el papel de tránsito con la cuadrícula **que aparece sin moverse** (opacidad 0 → 0,35 en f271–f289). Dentro del aro, los personajes en el aire con el trazo del collage y su borde de tijera | Un solo barrido, sin rejilla que se desplace |
 
-**Cómo se ve el cruce (f264–f275; fotograma f270).** La cámara no se mueve: lo que atraviesa el cuadro es **el aro de compás** (la línea `#F3E9D2` de 3 px), que crece desde el borde del portal hasta salir del cuadro con una curva muy acelerada (cúbica o más; el radio por fotograma lo da el motor). **f270 = el aro pasa por el centro del cuadro.** Dentro del aro, el cuadro ya es lado B (azul `#1F4E8C`, trazo de plano, los personajes en el aire con el trazo B); fuera, todavía es cartón. De f264 a f270 dentro del aro hay **solo azul liso y las cuatro marcas de registro**; la cuadrícula **aparece sin moverse** (opacidad 0 → 0,35) de f271 a f289, de modo que ninguna rejilla se desplaza a gran velocidad (patrones y mareo, R42 y R44, investigación). Desde f276 todo el cuadro es lado B.
+**Cómo se ve el cruce (f264–f289; fotograma f270).** La cámara no se mueve: lo que atraviesa el cuadro es **el aro de compás** (borde de tijera `#F3E9D2` de 3 px), que **barre** el cuadro (no corta) y deja detrás el papel de tránsito `#9A9792`; **f270 = el aro pasa por el centro del cuadro**. Desde f276 el tono sube a papel pleno en una rampa de 14 f (f276–f289). Tiempos, luminancias, radio del aro y límites en 3.3b (C.2).
 
-**Cómo queda.** No vuelve a aparecer. En f276 el aro ya salió del cuadro. **Queda la cruz del pivote** (⊕, `#F3E9D2`, sin número) en el punto de caída; es el centro del compás de Tin (f296) y el centro de la esfera hasta el final. Es el primer círculo trazado con compás del video (el ocular, el portal y la esfera son el mismo motivo, 3.7).
+**Cómo queda.** No vuelve a aparecer. **Queda la cruz del pivote ⊕ (tinta, sin número) en el punto de caída**: centro del
+compás de Tin (f296) y de la esfera hasta el final. Ocular, portal y esfera siguen siendo el mismo motivo (3.8).
 
-**Luz y color dentro de la paleta.** Todo el portal sale de la paleta B: `#1F4E8C` (azul del lado B, 3b), `#3A4570`, `#5A6690`, `#F3E9D2`. **No usa el acento** (`#4FE3FF`) ni el fucsia. Luminosidad del interior `#1F4E8C`: Y ≈ 0,0763 contra Y ≈ 0,0117 de la noche `#141B33` del lado A: **el cruce es un salto de luz deliberado y claro** (ΔL* ≈ 23; 3b), que es «el giro del video» de `manual/13` §5.3 y queda escrito aquí. Las capas del borde (`#3A4570`, Y ≈ 0,063, y `#5A6690`, Y ≈ 0,137) escalonan del lado oscuro al azul.
+**Luz y color dentro de la paleta.** El portal sale de la paleta del lado B (C.1: papel `#F3E9D2`, tinta `#141B33`, cartón `#9A6A45`, tránsito `#9A9792`, borde de tijera `#FDFBF4`). **No usa el acento** (`#4FE3FF`) ni el color del rival.
 
-**Seguridad (cálculo; la prueba la hace `comprobar_destellos` en f236–f289 y en f640–f646).** El disco ocupa ≈ 9 % del cuadro (menos del 25 % que define un destello); el cruce cambia el fondo de Y ≈ 0,0117 a Y ≈ 0,0763: **ΔY = 0,0646, o sea el 6,5 % de la escala de luminancia relativa, por debajo del 10 % que define un cambio de destello** (criterio de R42 y R43, investigación; calculado a mano). Además: es **una sola transición, sin vuelta atrás** (un destello es un par de cambios opuestos; aquí no hay segundo cambio), el aro la reparte en 12 f (en ningún fotograma cambia de golpe todo el cuadro), y **nunca hay blanco puro**: lo más claro del video es `#F3E9D2` (Y ≈ 0,82), en líneas finas. Eventos luminosos en f240–f276: aparición del disco, pliegue del cielo y aro; cada uno sube una vez y se queda; ninguno parpadea. Cero destellos por diseño; lo confirma `comprobar_destellos`.
+**Seguridad.** Ver C.2 en 3.3b: ΔY = 0,808 (14,1:1) entre los dos fondos, suavizado con barrido por el aro y rampa de 14 f; una sola transición, sin vuelta atrás; nunca blanco puro; el disco ocupa ≈ 9,5 % del cuadro; `comprobar_destellos` en f236–f295 y en f640–f646.
 
-**Rasgos que evito, uno por uno** (los portales conocidos de obras ajenas se reconocen por esto): anillo de chispas naranjas que gira; remolino verde o espiral luminosa al centro; óvalo azul con borde naranja (par de portales de colores); anillo de piedra o metal con glifos, chevrones o símbolos y superficie ondulante como agua; espejo líquido o cortina de agua; túnel de rayas o líneas de velocidad que tiran al centro; agujero negro con disco; puerta, arco o columna de luz; rasgadura luminosa con bordes que arden. Aquí no hay ningún giro, ninguna espiral, ningún borde naranja, ninguna superficie que ondule, y los trozos viajan en línea recta.
+**Rasgos que se siguen evitando** (3.2, sin cambios): anillo de chispas naranjas que gira; remolino o espiral luminosa al centro;
+óvalo con borde naranja; anillo de piedra con glifos y superficie ondulante; espejo líquido; túnel de rayas; agujero negro con
+disco; puerta o arco de luz; rasgadura luminosa con bordes que arden. Cero giros, cero espirales, cero ondas; los trozos viajan
+en línea recta. **Aviso nuevo:** una vuelta de cartón alrededor de un disco no debe parecer un aro con borde luminoso: es mate,
+plano, sin brillo.
 
-**Qué lo hace propio del canal.** (1) Es **papel y tinta**: capas recortadas de cartón y una línea de compás, como el resto del cuaderno. (2) Es **un círculo trazado con compás**, con su agujero de pivote, que es el instrumento con que Tin dibujará la esfera: el portal y la cifra comparten herramienta. (3) Su interior no es un efecto: es **la hoja azul con su cuadrícula**, el mundo al que se va. (4) La luz que proyecta es una cuadrícula quieta sobre el suelo, no un resplandor. (5) No tiene sonido ni forma propios fuera del canal (el sonido lo define sonido, 5.2).
+**Qué lo hace propio del canal, versión collage:** papel (cuadriculado), tinta (la línea de compás y la cruz), compás (su trazo y
+su pivote) y **tijera** (borde blanco y sombra de recorte): los cuatro instrumentos del cuaderno de Tin. Su interior no es un
+efecto: es la hoja con su cuadrícula, el mundo al que se va. La luz que proyecta es una cuadrícula quieta sobre el suelo.
 
 **Costo y versión segura.** Todo es vectorial y barato: círculo con capas, aro que crece, cuadrícula proyectada con opacidad. Lo caro sería girar o ondular el interior; por eso no se hace.
 
+> **Reserva: plano azul.** Disco de papel azul `#1F4E8C` (Y 0,0763) con tres capas `#3A4570` / `#5A6690` / línea `#F3E9D2` y marcas de registro `#F3E9D2`; interior azul con cuadrícula `#F3E9D2`; aro de curva cúbica en 12 f (f264–f275); cruce con ΔY 0,0646 (6,5 %, razón 2,05:1). Se vuelve a él si el collage no corre en el motor o no pasa las pruebas (C.2, reserva).
+
 ### 3.3 Lado B: «collage» (cambia el trazo, no los rasgos)
 
-> **EN REVISIÓN por el director de fotografía (collage):** fondo y neutros del lado B (`#1F4E8C` y lo que dependa de él), color de línea, color del rival en ese lado, contraste de la cifra y de los subtítulos, bloque JSON `color` del lado B y el diseño del disco del portal (era «papel azul»). Los valores de abajo son los del plano azul, la reserva; no se dan por vigentes. Fotografía los rehace en `_parte_fotografia_lado_b_collage.md`.
+**Paleta del lado B (collage; variante `plano_collage` de la hoja B si producción la aprueba).** Fondo, tintas, apoyos y colores de figura (C.1):
 
+El lado B reutiliza **los dos neutros del lado A con los papeles cambiados**: el papel `#F3E9D2` (que en el lado A era la
+línea y el texto) pasa a ser el fondo, y la noche `#141B33` (que era el fondo) pasa a ser la tinta. No se inventa ningún
+neutro; el cruce se lee como «lo mismo, dado vuelta» (R26, investigación: reconocer lo ya visto; la lectura emocional del
+dar vuelta es hipótesis del equipo).
 
-**Paleta del lado B** (la hoja B más una variante de azul; los hex nuevos van a la paleta del motor como variante `collage` si producción lo aprueba):
+| Elemento | Hex | Y | Para qué (qué comunica) |
+|---|---|---|---|
+| **Neutro 1 · papel** | `#F3E9D2` | 0,8198 | Fondo de todo el lado B, dentro y fuera de la esfera. **No es blanco puro** (Y ≈ 0,82; el blanco sería 1,00). Con grano fijo (el mismo en todos los fotogramas, R42). Comunica «hoja de trabajo», medida y calma |
+| **Neutro 2 · tinta** | `#141B33` | 0,0117 | Esfera, cotas, rastro, asterisco, texto de rótulos claros, líneas de construcción (a 0,35). Contra el papel: **14,1:1** |
+| **Acento** | `#4FE3FF` | 0,6354 | **Solo la cifra «≈ 93 billion light-years» y «Big?» del texto de portada**, siempre **dentro de un rótulo oscuro `#0B0F1F`** (sobre el papel daría 1,27:1: nunca va suelto) |
+| Rótulo oscuro (apoyo) | `#0B0F1F` | 0,0051 | Tarjeta de la cifra, panel de subtítulos, **texto de portada final (f870–f899)**, casilla llena. Recorte con borde de tijera y su sombra. Contra el papel: 15,8:1 |
+| Casilla vacía (apoyo) | relleno `#FDFBF4` (Y 0,9636, casi blanco, no puro), borde de tinta 3 px | 0,96 | Todas las cotas vacías y la del «?». Idéntica forma, vacía o llena, con sus flechas (regla 2 de 2.1). Tinta sobre ella: 16,4:1 |
+| Cuadrícula principal / secundaria | tinta a 0,38 → `#9E9B96` / tinta a 0,18 → `#CBC4B5` | — | **2,3:1 / 1,4:1** sobre el papel (antes 2,2 / 1,5): de contraste bajo a propósito (patrones, R42); paso ≥ 24 px y línea ≥ 2 px (3 px la principal) como en 3.5 |
+| Polvo / trama de puntos | `#5A6690` | 0,1369 | 4,65:1 sobre el papel. Es el polvo que resulta ser galaxias y el halo del punto de luz |
+| Cartón del portal (apoyo del lado A) | `#9A6A45` | 0,1761 | El material del lado A: contra la noche 3,66:1. Une los dos mundos en el portal |
+| Papel de tránsito | `#9A9792` (tinta y papel al 60 %) | 0,3107 | Solo entre f252 y f289 (ver C.2). Contra la tinta 5,85:1 |
+| Borde de tijera | `#FDFBF4` | 0,9636 | Línea fina alrededor de cada recorte: **no es blanco puro y nunca ocupa el cuadro** |
+| Sombra de recorte | tinta `#141B33` a 0,35 | — | Ver C.5 |
+| Cuerpo de Tin, Tan (del estilo) | gris de la hoja, ≈ `#454545` (a medir en la hoja) | ≈ 0,0595 | ≈ 7,9:1 sobre el papel |
+| Tin, Tan | los de siempre: naranja `#E07A2E`, gorra `#7A4B2A`, verde azulado `#2F7F7A`, bufanda y lápiz `#E8B33B` | — | Conservan sus colores (decisión del dueño, 2026-11-26) |
 
-| Elemento | Hex | Para qué |
-|---|---|---|
-| Hoja (azul de plano) | `#1F4E8C` | Fondo de todo el lado B, dentro y fuera de la esfera. Y ≈ 0,0763 (la noche `#141B33` es Y ≈ 0,0117): ver 3.3b |
-| Línea y texto | `#F3E9D2` | Trazo de Tin y Tan, cuadrícula, cotas, marcas, texto. El mismo neutro de los dos lados |
-| Cuadrícula | `#F3E9D2` a 0,18 (secundaria; 1,5:1) y 0,35 (principal, cada 5; 2,2:1) | Paso inicial de partida 60 px; ≥ 2 px de grosor (3 px la principal); ver 3.5 |
-| Casilla de cota | relleno `#0B0F1F`, borde `#F3E9D2` de 3 px | Idéntica forma vacía o llena (con sus dos flechas) |
-| Acento | `#4FE3FF` | Solo la cifra y la palabra clave de la portada (3b) |
-| Rival | `#FF2BD6` con contorno hollín `#0B0F1F` de ≈ 3 px | **El rival sigue en fucsia neón en el lado B**: es su tinta en toda la hoja Noche (cambio del dueño, 2026-11-27) y su reconocimiento al cruzar |
-| Punto de luz | núcleo `#F3E9D2`, halo `#5A6690` | No usa el acento |
-| Galaxias y puntos | línea `#F3E9D2`; polvo de grafito `#5A6690` | Cuando se acerca la cámara, el polvo es espiral |
-| Hachurado | tres rayas cortas `#F3E9D2` a 0,5 bajo cada pie | **Sombra de contacto en el lado B** (convención de plano; no hay sombra arrojada) |
+**Figuras contra el papel (calculado):** Tan 3,9:1 · gorra 6,1:1 · cuerpo gris ≈ 7,9:1 · Tin (cabeza naranja) **2,5:1** ·
+bufanda y lápiz **1,6:1**. Lo que queda por debajo de 3:1 por relleno (la cabeza de Tin, la bufanda y el lápiz) se resuelve
+así: la cabeza de Tin es grande y se separa por tono y por su sombra de recorte (sombra contra papel ≈ 2:1 en el lado de la
+caída); **el lápiz y la bufanda llevan un filete de tinta de 2 px** (14,1:1) porque a 1,6:1 solo con borde blanco no se
+separan. El filete es la única línea de contorno del estilo y se pide al Creador de personajes (C.8). Si `revisar_color.py`
+marca algún otro par, se aplica el mismo filete (reserva), sin cambiar rasgos ni colores.
+
+**El rival (@duda) sobre papel claro: PROPUESTA, la aprueba el dueño** (el color por hoja lo decide él).
+- El fucsia neón `#FF2BD6` (Y 0,2784) da **2,65:1** sobre el papel: **no llega a 3:1 como relleno**; solo se lee gracias a
+  un contorno de tinta de ≈ 4 px (14,1:1 contra el papel, 5,3:1 contra el relleno). Además sobre papel claro deja de ser
+  «neón» (el brillo se pierde y vibra contra la trama).
+- **Propuesta para la hoja collage: magenta profundo `#C4147F`** (Y 0,1377): **4,64:1** sobre el papel (≥ 4,5:1 sin necesitar
+  contorno), tono 324° contra 312° del fucsia (misma familia, sigue siendo «el rosa del rival»), no es rojo (la regla de «ningún
+  rojo sobre el cuerpo» se cumple). Contorno de tinta de 3 px igual (3,04:1 contra el relleno), para uniformarlo con el resto
+  de los recortes.
+- Aviso de daltonismo: `#C4147F` contra el verde azulado de Tan es 1,2:1 de luminancia (el fucsia, 1,5:1); los separa el borde
+  de tijera, el contorno de tinta y la forma (madeja con rizo y dos huecos contra figura de palitos), y nunca comparten recorte.
+- **Si el dueño no aprueba el cambio, se produce con `#FF2BD6` + contorno de tinta de 4 px.** No bloquea. El humo de la salida
+  (f806–f819) y el asterisco usan el mismo tono que se apruebe para el rival; el asterisco, tinta.
 
 **Cómo se ven Tin, Tan y el rival.** Mismos rasgos, mismos colores, mismas expresiones y poses (no se toca `palitos.py` ni el rizo ni los dos huecos). Cambia:
-1. **Trazo uniforme** (sin variación de grosor), entre la mitad y dos tercios del grosor del lado A (a medir en la hoja de prueba), con la línea `#F3E9D2`.
-2. **Líneas de construcción:** una línea discontinua fina (0,35) por el eje de cada cuerpo y una cruz de centrado sobre cada cabeza; anuncian el movimiento (lo define animación).
-3. **Hachurado** en lugar de sombra de contacto.
+1. **Trazo uniforme** (sin variación de grosor), entre la mitad y dos tercios del grosor del lado A (a medir en la hoja de prueba), con tinta `#141B33` (el papel `#F3E9D2` pasa a ser el fondo; ver C.1).
+2. **Líneas de construcción:** una línea discontinua fina (tinta a 0,35) por el eje de cada cuerpo y una cruz de centrado sobre cada cabeza; anuncian el movimiento (lo define animación).
+3. **Sombra de recorte** (C.5) en lugar de sombra de contacto; **el hachurado se retira.**
 4. **Los rellenos se quedan planos y sin sombreado.**
-5. **Contorno claro obligatorio en todas las figuras (se leen por el contorno, no por el relleno):** sobre `#1F4E8C` el naranja de Tin da 2,8:1, el verde azulado de Tan 1,8:1 y el marrón de la gorra 1,1:1 (calculado); el contorno `#F3E9D2` da 6,9:1. La hoja de prueba ya lo lleva.
+5. **Figuras sobre papel claro (C.1):** Tan 3,9:1, gorra 6,1:1, cuerpo gris ≈ 7,9:1; Tin 2,5:1 y bufanda y lápiz 1,6:1 (< 3:1): **Tin, Tan, bufanda y lápiz llevan filete de tinta de 2 px (14,1:1)**; la cabeza de Tin se separa además por tono y por su sombra de recorte.
 
-**La hoja de prueba `tin_y_tan_plano_azul.png` (2026-12-04) es la referencia del azul y NO está aprobada.** La miré: conserva rasgos y colores (cabeza naranja con gorra marrón, verde azulado con moño, bufanda mostaza, lápiz). Tomo de ella el azul `#1F4E8C` (fijado por el Generador, confirmado el collage). Lo que **no** trae y aquí se define: el trazo B (la prueba solo cambia color de línea y fondo; el grosor es el del lado A), la línea `#F3E9D2` en vez de casi blanco `#F7FAFF` (para conservar el neutro de los dos lados y no acercarme al blanco puro) y el rival. Pido al Creador de personajes una hoja nueva con estos valores y del rival; la aprueba el dueño; hasta entonces el lado B no se produce.
+**Sombras y luz del lado B (C.5).**
+
+- **La luz del lado B es la del lado A:** fuera de cuadro, arriba a la izquierda. Por eso **la sombra de recorte cae siempre hacia
+  abajo y a la derecha, en todos los planos, sin excepción** (una sola dirección: es lo que hace creíble un collage, y mantiene la
+  luna del lado A como la misma luz del mundo; sello (oficio)). Cambia el hachurado bajo los pies (sombra de contacto de plano
+  técnico) por esta sombra: **el hachurado se retira**.
+- **Color y dureza:** tinta `#141B33` a 0,35; desenfoque corto (sombra de papel, no de volumen). Desplazamiento y desenfoque se
+  miden en la hoja collage (la de `variante_collage.png` ya los trae).
+- **La altura se dice por el desplazamiento, nunca por la dirección:** pieza apoyada en el papel = sombra corta; pieza levantada
+  (el paraguas que cae, f570–f583; el lápiz de la firma; el rival que salta, f512–f519) = sombra más larga. Siempre abajo-derecha.
+- **La sombra va sobre el papel y sobre lo que quede debajo**, pero **nunca sobre una cara**: ninguna pieza se acerca a una cara
+  a menos que el despeje de 3.0 (30 px) más el desplazamiento de su sombra.
+- **Rótulos** (tarjeta de la cifra, panel de subtítulos, texto de portada final, cajetín, casillas): mismo borde de tijera y misma
+  sombra. **No hay luz propia** (ni brillo, ni fuego, ni resplandor): «la luz es la línea» pasa a ser «la luz es la sombra de recorte».
+- **Lado A, sin cambios:** luna fría, filos de 4 px, sombras largas y duras, fuego plano.
+
+**Hojas de referencia.** La del plano azul (`tin_y_tan_plano_azul.png`, 2026-12-04) queda como reserva y no está aprobada; las del collage son las de `pruebas/2026-12-04_variantes_de_estilo/` (`variante_collage.png`) y tampoco. Pido al Creador de personajes hojas nuevas con estos valores (C.8); las aprueba el dueño; hasta entonces el lado B no se produce.
+
+> **Reserva: plano azul.** Hoja `#1F4E8C` (Y 0,0763); línea y texto `#F3E9D2`; cuadrícula `#F3E9D2` a 0,18 y 0,35 (1,5:1 y 2,2:1); casilla `#0B0F1F` con borde `#F3E9D2` de 3 px; rival `#FF2BD6` con contorno hollín `#0B0F1F` de ≈ 4 px; hachurado `#F3E9D2` a 0,5 bajo cada pie; punto de luz con núcleo `#F3E9D2` y halo `#5A6690`; contorno claro `#F3E9D2` en las figuras (Tin 2,8:1, Tan 1,8:1, gorra 1,1:1 sobre el azul).
 
 ### 3.3b Los dos fondos y si el cruce se lee en un teléfono
 
-> **EN REVISIÓN por el director de fotografía (collage):** fondo y neutros del lado B (`#1F4E8C` y lo que dependa de él), color de línea, color del rival en ese lado, contraste de la cifra y de los subtítulos, bloque JSON `color` del lado B y el diseño del disco del portal (era «papel azul»). Los valores de abajo son los del plano azul, la reserva; no se dan por vigentes. Fotografía los rehace en `_parte_fotografia_lado_b_collage.md`.
+**El cruce de noche a papel claro (collage; C.2).**
 
+**Los números.**
 
-| | Lado A `#141B33` | Lado B `#1F4E8C` |
-|---|---|---|
-| Luminancia relativa Y (WCAG, calculada a mano) | 0,0117 | 0,0763 |
-| Diferencia ΔY | | **0,0646 (6,5 % de la escala)** |
-| Razón de contraste entre los dos fondos | | (0,0763 + 0,05) / (0,0117 + 0,05) = **2,05:1** |
-| Claridad L\* | 10,3 | 33,2 (**ΔL\* ≈ 23**) |
-| Matiz / saturación HSL | 226° / 44 % | 214° / 64 % (más saturado: +20 puntos) |
+| | Lado A `#141B33` | Lado B papel `#F3E9D2` | Diferencia |
+|---|---|---|---|
+| Luminancia relativa Y | 0,0117 | 0,8198 | **ΔY = 0,808 (80,8 % de la escala)** |
+| Razón de contraste | | (0,8198 + 0,05) / (0,0117 + 0,05) | **14,1:1** (con el azul era 2,05:1) |
+| Claridad L\* | 10,3 | 92,6 | ΔL\* ≈ 82 (con el azul, 23) |
+| Papel de tránsito `#9A9792` | | Y 0,3107 | A→tránsito ΔY 0,299; tránsito→papel ΔY 0,509 |
 
-**Se lee en un teléfono:** una razón de 2,05:1 y 23 puntos de L\* sobre el cuadro entero son un cambio mucho mayor que el ±3 % que mide el canal entre planos, y se suma a lo que cambia sin depender del color: la cuadrícula, el trazo uniforme, el hachurado, las cotas y la pérdida de volumen. **Nadie lo ha visto en un teléfono**; se mira el par f269–f276 en un teléfono real antes de producir el resto. Si ahí no se lee, la reserva es el collage editorial sobre papel claro (`tin_y_tan_collage.png`), que cambia más porque pasa a claro, pero obliga a otro portal (el disco azul ya no contrasta con el papel) y a revisar los destellos de un cruce de oscuro a claro (Y ≈ 0,82 de papel supera el 10 %): no lo recomiendo salvo que la prueba falle.
+**Qué pasa con la regla de destellos, dicho sin adornos.** El argumento anterior («ΔY 6,5 % < 10 %») **ya no sirve**: el salto
+es ocho veces mayor y pasa del 10 % de R43 con holgura. Lo que queda en pie, y lo que se cambia:
+1. **Un destello es un par de cambios opuestos** (R43). Aquí hay **una sola transición, monótona y sin vuelta atrás** en todo
+   el video: 0 pares. (El bucle automático de Shorts, del último fotograma al primero, vuelve de claro a oscuro una vez cada
+   ≈ 30 s: no se acerca a 3 por segundo; se anota.)
+2. **«Más peligroso si llena el campo visual» (R42) y el manual 14, sección 6** («nunca blanco puro a pantalla completa»; la fila
+   de inversión pide «zona limitada»). **Tal cual, un salto de 14:1 en 12 fotogramas sobre todo el cuadro no lo admito**, aunque no
+   sea un par: es el peor caso de la lista. Se suaviza (abajo).
+3. **El papel no es blanco puro** (Y 0,8198; el borde de tijera 0,9636 solo en líneas finas); **negro puro tampoco** (`#0B0F1F`).
 
-**Por qué el salto no cuenta como destello** (R42 y R43, investigación; calculado a mano): (1) **ΔY = 0,0646 < 0,10** de la escala: no llega al cambio mínimo que define un destello; (2) **una sola transición y sin vuelta atrás**: un destello es un par de cambios opuestos y aquí no hay segundo cambio; (3) el aro la reparte en 12 f, así que en ningún fotograma cambia todo el cuadro; (4) **nunca hay blanco puro**: lo más claro es `#F3E9D2` (Y ≈ 0,82) en líneas finas; (5) la hoja B no vuelve a oscurecerse ni a aclararse. El supervisor lo confirma con `comprobar_destellos` en f236–f289. Esto reemplaza mi primer criterio (azul casi igual de luminoso que la noche), que ocultaba el cambio.
+**Cómo se suaviza (decisión de fotografía, sello (hipótesis del equipo) con límites de R42/R43):**
 
-**Efecto en el resto del diseño** (por el fondo más claro): la fucsia del rival da solo 2,6:1 sobre el azul y no llega a 3:1 → **contorno hollín de ≈ 4 px siempre** (hollín contra fucsia 6,0:1); la cifra va sobre su casilla `#0B0F1F`; el cian directo sobre el azul daría 5,5:1, por eso nunca va fuera de su casilla.
+| f | Qué pasa | Luminancia | Por qué |
+|---|---|---|---|
+| f240–f251 | Se abre el portal (C.3): el interior sigue siendo el ocular (cielo `#27304F` con estrellas) | disco ≈ 9,5 % del cuadro, cielo oscuro | Aún no hay cambio claro |
+| f252–f258 | El cielo del interior se pliega y entra el **papel de tránsito** `#9A9792` con su cuadrícula, trazado **del borde al centro** | interior del disco sube a Y 0,31 en ≈ 9,5 % del cuadro (< 25 %: no llega al área de destello) | El disco es lo único que se aclara |
+| f264–f275 | **El aro** (borde de tijera `#F3E9D2` de 3 px) barre el cuadro y deja detrás el papel de tránsito | Y 0,0117 → 0,3107 | Es **un barrido por el aro, no un corte**: el cambio avanza en 12 f |
+| f276–f289 | **Rampa:** el tono pasa de `#9A9792` a `#F3E9D2` en 14 f, lineal en valor de pantalla | de 0,3107 a **0,8198** | **Máximo de luminancia del lado B = 0,8198**. Salto máximo entre dos fotogramas ≈ 0,05 (calculado en el último paso; el medio ≈ 0,037) |
+| f290 en adelante | Papel pleno | 0,8198 | La rampa termina antes de la primera línea hablada (f290) |
 
-**Cómo se dibuja cada cosa del lado B:**
-- **Esfera de lo observable:** **tres círculos máximos** (ecuador de 5 px y dos meridianos de 3 px, `#F3E9D2`) vistos con profundidad desde ≈ 38° (f316–f357) y ≈ 30° (f358–f425); el ecuador nace de la punta del compás con su pivote ⊕ en el centro. La línea de la esfera es la **única** línea de trazo grueso del lado B: lo que se alcanza a ver tiene borde. Sin relleno.
-- **La cota del diámetro:** línea de cota con dos flechas, dos líneas de extensión y una casilla. Las demás cotas del plano (alrededor de la torre, del tanque dibujado, del cajetín) tienen la misma casilla vacía.
-- **La hoja que se estira (tramo 4):** una sola capa de cuadrícula de líneas de 3 px, paso inicial 60 px que sube hasta ≈ 1,8 veces bajo el punto de luz (f470–f540); **no aparecen cuadros nuevos**: los mismos se ensanchan, y la línea gruesa más cercana al punto de luz se dibuja a 0,5 de opacidad para que el ojo siga el ensanche.
-- **Puntos que resultan ser galaxias:** puntos de 12–18 px de línea; al acercarse (f650–f684) se dibujan **espirales de líneas de construcción** (dos brazos, una línea punteada de eje); el polvo de grafito `#5A6690` de la hoja también lo es al alejarse.
+- **El aro no acelera sin límite:** en 3.2 el radio crecía con una curva cúbica. Ahora **el radio crece casi lineal desde f271**.
+  Cálculo con las coordenadas de 3.0 (centro del portal ≈ (360, 1390), ø ≈ 500, fotograma del cruce f270 con el aro en el centro del
+  cuadro, o sea radio ≈ 466 px): en f270 ya cubre ≈ 31 % del cuadro; los 5 fotogramas que quedan hasta salir (radio ≈ 1565 px) piden
+  ≈ 220 px por fotograma, que cubren **≈ 12 % del cuadro por fotograma como máximo**, y **ningún fotograma cambia más del 20 %**
+  (el área de un destello es 25 %). Una curva cúbica rompería ese límite. *(Cálculo del diseño; se mide en el render.)*
+- **Sin voz ni subtítulo en todo el cruce y la rampa** (f260–f289, ya era así): nada se lee mientras cambia la luz. El panel de
+  subtítulos aparece recién en f290.
+- **Qué se pierde con la suavización:** (a) el papel llega a su claridad plena en f289, **≈ 0,6 s después de f270** (con el
+  azul, en f276); (b) el cambio dura 26 f (≈ 0,9 s) en vez de 12; (c) durante la rampa los personajes están sobre un gris medio:
+  la cabeza de Tin tiene la **misma luminancia que el tono de tránsito** (Y 0,2996 contra 0,3107: 1,03:1) y se separa solo por
+  tono, por su sombra y por el borde de tijera, que contra el tránsito da **2,8:1**. Son ≤ 14 f sin texto. Se vigila en el
+  render.
+- **Reserva si `comprobar_destellos` o el supervisor lo marcan** (probar en este orden): (1) tono de tránsito más oscuro
+  (≈ Y 0,15) y rampa de 20 f (f276–f295; el panel de subtítulos es opaco, no se pierde lectura); (2) papel un paso más oscuro
+  (no hace falta que sea `#F3E9D2`); (3) plano azul.
+- **Sigue siendo el giro del video** (manual 13, 5.3) y **la razón nueva del segundo 9**: con una razón 14:1 el cambio se lee
+  en cualquier teléfono, así que **la duda de 11.i («¿se lee?») deja de ser el riesgo; el riesgo pasa a ser el escalón de caída
+  por deslumbramiento o por salida** (el espectador que ve de noche y recibe una pantalla clara). Se mide con la curva
+  f204–f330 del brief. **Comprobación obligatoria en teléfono real: f264–f292 completo** (no solo f269–f276), con el brillo al
+  máximo y al mínimo.
 
-**Contraste (calculado a mano; repetir con `revisar_color.py`):** línea `#F3E9D2` sobre `#1F4E8C` 6,9:1 (≥ 4,5:1; texto suelto sobre la hoja no hay: todo texto va en su casilla o en el panel); sobre la casilla `#0B0F1F`, 15,8:1 (≥ 7:1). **La cifra** en `#4FE3FF` sobre la casilla `#0B0F1F`: 12,5:1. El «?» y el apoyo, `#F3E9D2` sobre `#0B0F1F`. Rival `#FF2BD6` sobre `#1F4E8C`: 2,6:1 (por eso el contorno hollín); Tin 2,8:1, Tan 1,8:1, mostaza de la bufanda 4,3:1 (todos con contorno claro). Cuadrícula principal 2,2:1 y secundaria 1,5:1 (no son texto; el ojo la sigue por la regularidad).
+**Cómo se dibuja en collage lo que ya estaba (C.4).**
+
+- **Esfera de lo observable.** Los mismos tres círculos máximos (ecuador de 5 px y dos meridianos de 3 px) **en tinta `#141B33`**,
+  sin relleno; el ecuador nace de la punta del compás con ⊕ en el centro y es **la única línea gruesa del lado B** (lo que se
+  alcanza a ver tiene borde). Como los recortes no tienen vista cenital, **la esfera se dibuja como un diagrama de anillos
+  (elipses)** y los personajes son recortes que se pegan de pie delante de ella, sin inclinarse (C.6).
+- **La hoja cuadriculada.** Propuesta: la cuadrícula es **un recorte de papel cuadriculado en forma de disco** del tamaño de la huella
+  de la esfera, con su borde de tijera y su sombra de recorte, apoyado sobre el papel liso; se **traza desde el punto de caída
+  hasta ese radio en f276–f289** y el ecuador se dibuja sobre su borde (f316–f340). Así «lo que se mide» es una pieza y lo de fuera,
+  papel liso. **Versión segura** (la de antes): cuadrícula directa sobre el papel, recortada por el ecuador, sin disco ni borde.
+  La elige producción en la prueba.
+- **Las cotas.** Línea de tinta de 3 px con **dos flechas**, dos líneas de extensión y **casilla de papel casi blanco** `#FDFBF4`
+  con borde de tinta. Todas vacías salvo la del diámetro, que se llena **con el rótulo oscuro `#0B0F1F`** y el texto en cian:
+  la medida que sí existe es la única pieza oscura del plano (se mira primero, R33).
+- **La hoja que se estira (tramo 4).** Misma regla: los mismos cuadros se ensanchan (paso inicial 60 px hasta ≈ 1,8 veces bajo el punto
+  de luz, f470–f540), sin cuadros nuevos; la línea principal más cercana al punto de luz se dibuja **en tinta a 0,5** (≈ 3,2:1
+  contra el papel) para que el ojo siga el ensanche. La cuadrícula sobre papel claro tiene el contraste un poco más bajo que antes
+  (2,3 / 1,4 en vez de 2,2 / 1,5): **sigue siendo lo único que depende de verla y se prueba primero**.
+- **Punto de luz.** Sobre papel un punto no puede brillar: núcleo `#FDFBF4` con borde de tijera y sombra de recorte, **halo de tres
+  anillos de puntos de trama `#5A6690`** (la trama es la firma del estilo). Rastro de trazos de tinta `#141B33`. Si en la prueba del
+  tramo 4 el núcleo no se lee, pasa a tinta `#141B33` con el mismo halo. Nunca cian.
+- **Los puntos que resultan ser galaxias.** **Las dos cosas, según la escala:** lejos son **puntos de la trama** (recortes
+  redondos pequeños en `#5A6690`, el polvo de la hoja); **al acercarse (f650–f684) el punto es un recorte en espiral de dos brazos
+  en tinta `#141B33`, con su borde de tijera, su sombra y las líneas de construcción (tinta a 0,35)**, y los brazos se forman con
+  puntos de trama más grandes hacia el centro. Al alejarse, todos los puntos, también los que parecían polvo, son espirales. Sin
+  número. La versión segura de 3.6 (fundido de 6 f en f672 sin zoom) se mantiene.
+- **Los puntos que saltan en el golpe (f640–f646).** Puntos de tinta y de `#5A6690` con borde de tijera; sin blanco a pantalla completa.
+- **Final abierto (papel sin dibujar).** Ver C.1: al alejarse (f770–f869) la esfera se hace pequeña y **fuera de su línea no hay
+  nada: ni cuadrícula, ni cota, ni sombra, ni puntos**. La cuadrícula del disco, si se usa, se apaga con las líneas secundarias
+  cuando su paso baje de 24 px (3.5).
+- **La cota abierta del final (f826).** Del asterisco de tinta (en el costado izquierdo de la esfera, y ≈ 1230) sale **una sola
+  línea de tinta de 3 px hacia fuera que termina en la casilla «?»: sin punta de flecha en ningún extremo.** El asterisco ya es el
+  origen y la casilla es el final. **Qué comunica:** una flecha dice «sigue» (infinito) y dos puntas dicen «hay medida»; una línea
+  que choca con un «?» dice que **no hay medida**, que es lo que dice la voz (hipótesis del equipo, coherente con la regla 4 de
+  2.1: ni «infinito» ni «finito»). Línea sólida, no punteada (un punteado sugiere «continúa»). Casilla `#FDFBF4` de ≈ 145 × 90 px
+  en x 60–205, **entera bajo la franja**, quieta f831–f869; el «?» en tinta (16,4:1). Sin cian.
+- **El asterisco y la pestaña.** El cajetín (rótulo de plano, x 80–330, y 400–640) pasa a ser un **rótulo recortado de papel casi
+  blanco con línea de tinta de 3 px** y recibe la tercera marca (asterisco de tinta) en f820–f823.
+- **Texto de portada final (f870–f899).** Sobre el papel, el cian no se lee (1,27:1): el texto va en **un rótulo oscuro `#0B0F1F`**
+  recortado (x 360–960, y 400–700), con «Big?» en cian y el resto en `#F3E9D2` (15,8:1). En f0–f29 sigue sobre la noche, sin rótulo.
+- **El lápiz** (cierre y firma): mostaza con **filete de tinta de 2 px** (C.1). Cambia de 4,3:1 sobre azul a 1,6:1 sobre papel; sin
+  filete no se lee.
+
+> **Reserva: plano azul.** Fondos `#141B33` (Y 0,0117) y `#1F4E8C` (Y 0,0763): ΔY 0,0646 (6,5 %), razón 2,05:1, ΔL\* ≈ 23, matiz 226° / 214°. Se leía por tono, cuadrícula, trazo y cotas; prueba obligatoria del par f269–f276 en un teléfono; cruce de 12 f por el aro con curva cúbica; la cifra en `#4FE3FF` sobre `#0B0F1F` daba 12,5:1; el rival `#FF2BD6` daba 2,6:1 y pedía contorno hollín de ≈ 4 px; esfera con tres círculos máximos vistos desde ≈ 38° y ≈ 30°; cuadrícula `#F3E9D2` de 3 px, paso 60 px que sube a ≈ 1,8 veces.
 
 ### 3.4 Fuera de la esfera: «papel sin dibujar»
 
-Es **la misma hoja `#1F4E8C`** sin cuadrícula, sin cotas, sin trazo, con el grano fijo del canal (el mismo en todos los fotogramas, R42). **Ni más oscura ni más clara que el interior**: más oscura sería un vacío negro; más clara, un claro. Cálculo: Y ≈ 0,0763 igual que dentro (ΔL* = 0); no es un claro (el papel crema sería Y ≈ 0,82). Por qué no se lee como:
+**Fuera de la esfera: «papel sin dibujar» (sustituye 3.4).** El mismo `#F3E9D2` liso, con el grano fijo, **sin cuadrícula,
+sin cotas, sin trazo, sin sombra de recorte, sin puntos ni estrellas**. Mismo tono que el interior de la esfera (ΔL\* = 0): ni
+vacío oscuro, ni claro distinto. Lo que lo hace «papel» y no «cielo» sigue siendo el grano y que **la cuadrícula vive solo dentro
+de la línea de la esfera**; la frontera la marca el **ecuador de tinta de 5 px** (14,1:1), no un cambio de tono. Se lee como
+papel y no como niebla, muro o cielo estrellado por las razones de abajo (sin degradado ni viñeta; sin textura distinta; sin
+ningún punto fuera). La cuadrícula del cierre (f870–f899) y la franja de subtítulos siguen como en 3.11 y 3.0.
 - **niebla:** sin degradado ni viñeta; borde duro solo en la línea de la esfera;
 - **muro:** no hay borde ni textura distinta fuera;
 - **cielo estrellado:** ningún punto fuera de la esfera. Los puntos y las galaxias viven solo dentro.
 
-Lo único que lo hace «papel» y no «cielo» es el grano de hoja y la regularidad de la cuadrícula del lado de dentro. El exterior del círculo del ocular (f216–f239) **no** es este azul (aún es el lado A): es el cielo-hoja de la noche `#141B33`, sin estrellas ni silueta, y el interior del círculo va en `#27304F` con estrellas y retícula, para que el cruce siga siendo el cambio. Pendiente de la prueba: que el equipo que mire el render lo lea como hoja y no como espacio; si se lee como espacio, el remedio es un grano más visible, no un tono distinto.
+Lo único que lo hace «papel» y no «cielo» es el grano de hoja y la regularidad de la cuadrícula del lado de dentro. El exterior del círculo del ocular (f216–f239) **no** es este papel (aún es el lado A): es el cielo-hoja de la noche `#141B33`, sin estrellas ni silueta, y el interior del círculo va en `#27304F` con estrellas y retícula, para que el cruce siga siendo el cambio. Pendiente de la prueba: que el equipo que mire el render lo lea como hoja y no como espacio; si se lee como espacio, el remedio es un grano más visible, no un tono distinto.
 
 ### 3.5 Cuadrícula, seguridad y la firma
 
-- **Que no parpadee** (patrones, R42, investigación): líneas de **al menos 2 px** en pantalla; paso de cuadrícula en pantalla de **24 px o más**; en el alejamiento (f770–f869), cuando el paso secundario bajaría de 24 px las líneas secundarias se apagan con un fundido y queda solo la principal (cada 5), nunca moiré. Contraste bajo a propósito (1,5:1 y 2,2:1). Ninguna rejilla se mueve rápido: el ensanche del tramo 4 es continuo (≈ 70 f) y la cámara está quieta.
+- **Que no parpadee** (patrones, R42, investigación): líneas de **al menos 2 px** en pantalla; paso de cuadrícula en pantalla de **24 px o más**; en el alejamiento (f770–f869), cuando el paso secundario bajaría de 24 px las líneas secundarias se apagan con un fundido y queda solo la principal (cada 5), nunca moiré. Contraste bajo a propósito (sobre el papel claro: 1,4:1 la secundaria y 2,3:1 la principal; antes, sobre el plano azul: 1,5:1 y 2,2:1). Ninguna rejilla se mueve rápido: el ensanche del tramo 4 es continuo (≈ 70 f) y la cámara está quieta.
 - **Cuadrícula en el pasillo de la firma:** ver 3.11 (no la resuelvo).
 
 ### 3.6 Tabla por toma (24 planos, 22 cortes visibles en 30 s; el 24 continúa el encuadre del 23)
@@ -439,24 +591,63 @@ Los cortes son «en el movimiento». Los golpes (K) caen dentro de su plano, nun
 | 8 | 186–203 | 18 | Determinación | General bajo: Tin cruza el cuadro corriendo hacia el telescopio (se desplaza de verdad) | 1,0; +12 | 50 | **Fija** | Sombra larga que lo acompaña | `low wide shot, static, one figure sprints across the whole frame toward a cardboard telescope` |
 | 9 | 204–215 | 12 | Determinación | **Detalle:** la mano gira el anillo de enfoque; el ojo en el ocular (gorra y mano reconocibles) | 1,2; +14 | 32 (tele) | **Fija** | Filo en el anillo | `close-up of a small hand turning a focus ring on a cardboard telescope, static, one eye pressed to the eyepiece` |
 | 10 | 216–239 | 24 | Curiosidad | **Subjetivo por el ocular:** círculo con cielo, estrellas y retícula; fuera, cielo-hoja `#141B33` sin dibujar; el rival, la mano y todo lo que cae fuera del círculo no se dibuja; la mano del rival entra y se ve solo dentro | Ocular; 0 | Máscara circular de ≈ 440 px | **El círculo entero se desplaza** ≈ 5 % del ancho en 24 f (≈ 6 %/s), con el telescopio | Estrellas `#FFE45C` y borde `#F3E9D2`; interior `#27304F` | `first-person view through a telescope eyepiece, a small round field of stars with a thin crosshair, plain flat dark paper outside the circle, the circle drifts as the tube is nudged` |
-| 11 | 240–257 | 18 | Sobresalto leve | General bajo: **el portal se abre** (3.2) | 0,8; +16 | 50 | **Fija** | Capas `#3A4570` / `#5A6690`; cuadrícula quieta en el suelo | `low wide shot, static, a flat round blue paper disc unfolds in the air in front of a telescope, drawn by a compass line, a faint grid appears on the floor` |
-| 12 | 258–275 | 18 | Determinación → asombro | Medio-general ¾: tirón recto; el rival cae (f258–f263); Tan mira a Tin, Tin asiente, saltan; **el aro de f264–f275 atraviesa el cuadro** | 0,9; +20 | 44 | **Fija**; el aro (gráfico) es lo que se mueve | El fuego encoge y sale; sin fuente cálida al cruzar | `low three-quarter medium-wide shot from the right, static, loose debris slides straight into a round blue opening, a large figure tumbles in, two small figures nod and leap after it` |
-| 13 | 276–289 | 14 | Asombro | **General fijo (alzado):** la hoja se traza desde el punto de caída; ⊕; sin subtítulo | 1,3; +8 | 52 | **Fija** | La luz es la línea | `static wide shot, flat technical drawing view, thin cream lines draw a floor and a grid outward from the landing point while three figures land` |
-| 14 | 290–315 | 26 | Determinación | **Plano medio** ¾: Tan dice el pedido en movimiento; Tin dibuja y clava el compás (reconocimiento) | 1,0; −22 | 38 | **Fija** (el pedido no se subraya con movimiento) | La línea | `low three-quarter medium shot from the left, static, one figure gestures while the other plants the point of a drawing compass at his feet` |
-| 15 | 316–357 | 42 | Asombro | **Vista con profundidad** (≈ 38° sobre el plano): el compás barre (K = f318), la esfera se cierra, se traza la cota | 3,2; +26 | 50 | **Fija** | La línea; ecuador 5 px | `high three-quarter wide shot from the right, static, a drawing compass sweeps round and a thin wireframe sphere closes around three small figures` |
-| 16 | 358–425 | 68 | Asombro | **Héroe abierto, ≈ 40–47 %:** la esfera entera, los tres al centro; entra la tarjeta de la cifra (f368–f372; quieta f373–f452) | 2,4; −6 | 50 | **Fija** | La línea; tarjeta `#0B0F1F` | `high-angle wide shot, almost symmetrical, static, a thin wireframe sphere with three small figures at its center and a labelled dimension line above` |
-| 17 | 426–555 | 130 | Sorpresa de entender | **Casi planta** (≈ 70°) con la cuadrícula: el punto de luz entra por el borde izquierdo-bajo, los cuadros se ensanchan, el rival cae corto (K = f520) | 5,5; −10 | 40 | **Fija** | Punto `#F3E9D2` con halo `#5A6690` | `top-down view tilted slightly, static, a small point of light walks across a square grid while each square slowly grows wider` |
-| 18 | 556–599 | 44 | Extrañeza leve | **General fijo**, la hoja sin dibujar arriba; cae el paraguas por una rasgadura; sin subtítulo | 1,4; +6 | 52 | **Fija** | La línea | `static wide shot, flat blue paper above, a small umbrella falls through a torn slit in the paper and bounces once` |
-| 19 | 600–649 | 50 | Sorpresa | Medio-general ¾: golpe juntos (K = f640); el rival choca con la línea de la esfera por dentro; saltan puntos | 0,9; −24 | 44 | **Fija** | Puntos `#F3E9D2`; sin blanco a pantalla completa | `low three-quarter medium-wide shot from the left, static, two small figures strike together and a large figure hits a thin curved line, ink dots burst out` |
-| 20 | 650–689 | 40 | Asombro | **Acercamiento a un punto** hasta que se dibuja la espiral (f672); queda 6 f | 0,9; −24 | 44 | **Empuje ×2,0** en f650–f684 (entrada y salida suaves); sin tirón | Línea fina | `slow push-in on a single floating dot until it resolves into a drawn spiral of fine construction lines` |
-| 21 | 690–735 | 46 | Asombro | **Alejamiento** (empalme con el último fotograma de 20): todos los puntos son espirales; patada de Tan (K = f724); termina en medio-general | 0,9; −24 | 44 | **Alejamiento ×0,5** en f690–f730 (entrada suave, sin tirón al final) | Idem | `slow pull-back from a drawn spiral to a wide view, many small spirals appear as the view widens` |
-| 22 | 736–769 | 34 | Vértigo tranquilo | **Plano medio** de Tan, casi de perfil, mirando hacia fuera de la línea (reconocimiento) | 1,0; −32 | 38 | **Fija** | La línea | `low near-profile medium shot, static, a small figure looks outward past a thin curved line toward blank blue paper` |
-| 23 | 770–869 | 100 | Vértigo tranquilo | **Alejamiento lento (plano de asombro, revelado):** barrido de Tin (K = f790); línea 12; el rival sale como humo (f806); asterisco (f820); cota abierta (f826); el lápiz pasa a Tan (f856) | 1,3; +8 | 46 | **Alejamiento uniforme** 1,0 → 0,70 sobre el suelo (pivote en y ≈ 1650), ≈ 9 %/s de media: versión segura de 3.12, aplicada en 11.f y por validar | La línea; la hoja sin dibujar crece alrededor | `very slow pull-back, a thin curved line shrinks into a drawing and the blank blue paper around it stays empty` |
-| 24 | 870–899 | 30 | Curiosidad | **Cierre de firma «sin retorno» (11.a):** encuadre final del plano 23, sin corte visible; texto de portada; Tan en pose de firma, Tin sin lápiz; el lápiz sale por la derecha | 1,3; +8 | 46 | **Fija** (escala final 0,70) | La línea | `static locked-off shot, same framing as the end of the previous shot, a small pencil spins out of the frame to the right` |
+| 11 | 240–257 | 18 | Sobresalto leve | General bajo: **el portal se abre** (3.2) | 0,8; +16 | 50 | **Fija** | Vuelta de cartón, borde de tijera; cuadrícula quieta en el suelo | `low wide shot, static, a flat round disc with a cardboard rim unfolds in the air in front of a telescope, drawn by a compass line, it shows pale graph paper, a faint grid appears on the floor` |
+| 12 | 258–275 | 18 | Determinación → asombro | Medio-general ¾: tirón recto; el rival cae (f258–f263); Tan mira a Tin, Tin asiente, saltan; **el aro de f264–f275 atraviesa el cuadro** | 0,9; +20 | 44 | **Fija**; el aro (gráfico) es lo que se mueve | El fuego encoge y sale; el aro es lo que se mueve | `low three-quarter medium-wide shot from the right, static, loose debris slides straight into a round paper opening, a large figure tumbles in, two small figures nod and leap after it` |
+| 13 | 276–289 | 14 | Asombro | **General fijo (alzado):** la hoja se traza desde el punto de caída; ⊕; sin subtítulo | **Frontal de mesa** | 52 | **Fija** | Sombra de recorte abajo-derecha; rampa del tono de f276 a f289 (C.2) | `static locked-off straight-on wide shot, flat cut-paper collage, a thin grid draws itself outward from the landing point on pale paper while three cut-out figures with big round heads and white scissor edges land, soft paper shadow falling down and to the right` |
+| 14 | 290–315 | 26 | Determinación | **Plano medio** ¾: Tan dice el pedido en movimiento; Tin dibuja y clava el compás (reconocimiento) | Frontal de mesa | 38 | **Fija** (el pedido no se subraya con movimiento) | Sombra de recorte | `static straight-on medium shot, flat cut-paper collage on graph paper, one cut-out figure with a big round head gestures while the other plants the point of a drawing compass at its feet, soft paper shadow falling down and to the right` |
+| 15 | 316–357 | 42 | Asombro | **Vista con profundidad** (≈ 38° sobre el plano): el compás barre (K = f318), la esfera se cierra, se traza la cota | Frontal de mesa; esfera como diagrama | 50 | **Fija** | Sombra de recorte; ecuador de tinta de 5 px | `static straight-on wide shot, cut-paper collage on graph paper, a drawing compass sweeps round and a thin ink wireframe sphere drawn as rings closes around three small cut-out figures, soft paper shadow falling down and to the right` |
+| 16 | 358–425 | 68 | Asombro | **Héroe abierto, ≈ 40–47 %:** la esfera entera, los tres al centro; entra la tarjeta de la cifra (f368–f372; quieta f373–f452) | Frontal de mesa, casi simétrico | 50 | **Fija** | Rótulo oscuro de la cifra con su borde de tijera | `static almost symmetrical wide shot, cut-paper collage, a thin ink wireframe sphere on graph paper with three small cut-out figures at its center and a labelled dimension line above, soft paper shadow falling down and to the right` |
+| 17 | 426–555 | 130 | Sorpresa de entender | **Casi planta** (≈ 70°) con la cuadrícula: el punto de luz entra por el borde izquierdo-bajo, los cuadros se ensanchan, el rival cae corto (K = f520) | Frontal de mesa (alzado de la hoja) | 40 | **Fija** | Punto de luz de puntos de trama; sombra de recorte | `static straight-on shot, flat cut-paper collage, a small point of light made of halftone dots walks across a graph-paper grid while each square slowly grows wider, soft paper shadow falling down and to the right` |
+| 18 | 556–599 | 44 | Extrañeza leve | **General fijo**, la hoja sin dibujar arriba; cae el paraguas por una rasgadura; sin subtítulo | Frontal de mesa | 52 | **Fija** | Sombra más larga para el paraguas | `static straight-on wide shot, plain pale paper above a graph-paper sheet, a small cut-out umbrella falls through a torn slit in the paper and bounces once, soft paper shadow falling down and to the right` |
+| 19 | 600–649 | 50 | Sorpresa | Medio-general ¾: golpe juntos (K = f640); el rival choca con la línea de la esfera por dentro; saltan puntos | Frontal de mesa | 44 | **Fija** | Puntos de tinta; sin blanco a pantalla completa | `static straight-on medium-wide shot, cut-paper collage, two small cut-out figures strike together and a large scribbled figure hits a thin curved ink line, ink dots burst out, soft paper shadow falling down and to the right` |
+| 20 | 650–689 | 40 | Asombro | **Acercamiento a un punto** hasta que se dibuja la espiral (f672); queda 6 f | Frontal; empuje ×2,0 | 44 | **Empuje ×2,0** en f650–f684 (entrada y salida suaves); sin tirón | Línea fina de construcción | `slow push-in on a single halftone dot until it resolves into a cut-paper spiral with fine construction lines, soft paper shadow falling down and to the right` |
+| 21 | 690–735 | 46 | Asombro | **Alejamiento** (empalme con el último fotograma de 20): todos los puntos son espirales; patada de Tan (K = f724); termina en medio-general | Frontal; alejamiento ×0,5 | 44 | **Alejamiento ×0,5** en f690–f730 (entrada suave, sin tirón al final) | Idem | `slow pull-back from a cut-paper spiral to a wide view, many small halftone dots resolve into spirals as the view widens` |
+| 22 | 736–769 | 34 | Vértigo tranquilo | **Plano medio** de Tan, casi de perfil, mirando hacia fuera de la línea (reconocimiento) | Frontal de mesa, perfil de Tan hacia la izquierda | 38 | **Fija** | Sombra de recorte | `static medium shot, cut-paper collage, a small cut-out figure with a big round head in profile looks outward past a thin curved ink line toward blank pale paper, soft paper shadow falling down and to the right` |
+| 23 | 770–869 | 100 | Vértigo tranquilo | **Alejamiento lento (plano de asombro, revelado):** barrido de Tin (K = f790); línea 12; el rival sale como humo (f806); asterisco (f820); cota abierta (f826); el lápiz pasa a Tan (f856) | Frontal; alejamiento 1,0 → 0,70 | 46 | **Alejamiento uniforme** 1,0 → 0,70 sobre el suelo (pivote en y ≈ 1650), ≈ 9 %/s de media: versión segura de 3.12, aplicada en 11.f y por validar | Papel sin dibujar creciendo alrededor | `very slow pull-back, a thin curved ink line around a cut-out graph-paper sheet shrinks into a small drawing and the blank pale paper around it stays empty` |
+| 24 | 870–899 | 30 | Curiosidad | **Cierre de firma «sin retorno» (11.a):** encuadre final del plano 23, sin corte visible; texto de portada; Tan en pose de firma, Tin sin lápiz; el lápiz sale por la derecha | Frontal; escala final 0,70 | 46 | **Fija** (escala final 0,70) | Rótulo oscuro de portada | `static locked-off shot, same framing as the end of the previous shot, a small pencil with a thin ink edge spins out of the frame to the right` |
 
-**Cuenta:** 24 planos, 22 cortes visibles (rango del canal: 8 a 25). Frontales: 1 y, con poco ángulo, 13 y 16 (3 de 24); los otros 21 son diagonales, a ras de suelo o cenitales. **Movimientos caros:** ninguno es órbita, FPV ni dolly zoom. **Los dos que tienen versión segura:** el acercamiento a la galaxia (20) es vectorial y barato, pero si el motor no sostiene el detalle de la espiral la versión segura es pasar la espiral ya dibujada con un fundido de 6 f en el fotograma de f672 (sin zoom); la vista con profundidad de la esfera (15 y 16) pide proyectar tres círculos máximos: la versión segura es un solo círculo en perspectiva (el ecuador) con el diámetro sobre la cota, y pierde la lectura «esfera». **Lo decide el jefe de producción.**
+**Cuenta:** 24 planos, 22 cortes visibles (rango del canal: 8 a 25). Frontales: el 1 y, **en collage, los planos 13 a 24 (13 de 24; riesgo abierto, 11.m)**; los otros 11 son diagonales o a ras de suelo. **Movimientos caros:** ninguno es órbita, FPV ni dolly zoom. **Los dos que tienen versión segura:** el acercamiento a la galaxia (20) es vectorial y barato, pero si el motor no sostiene el detalle de la espiral la versión segura es pasar la espiral ya dibujada con un fundido de 6 f en el fotograma de f672 (sin zoom); la vista con profundidad de la esfera (15 y 16) pide proyectar tres círculos máximos: la versión segura es un solo círculo en perspectiva (el ecuador) con el diámetro sobre la cota, y pierde la lectura «esfera». **Lo decide el jefe de producción.**
 
 **Reconocimiento:** planos medios o más cerca de Tin y Tan: 3, 4, 5, 9, 12, 14, 19 y 22. Los generales son cortos, salvo el 17 (130 f, planta oblicua que conserva el cuerpo entero de los tres) y el 23 (100 f), que son decisión del director creativo (tramo 4 y plano de asombro).
+
+**Nota de la tabla (collage, 2026-12-05).** En las filas 11 a 24 valen las columnas Ángulo, Luz y Frase de cámara de arriba; **donde la columna Plano diga «vista con profundidad», «casi planta (≈ 70°)», «¾» o «diagonal» en las filas 13 a 24, vale «frontal de mesa» (C.6)**. Movimiento y duración no cambian.
+
+**Qué cambia por el estilo en los planos 13 a 24 (C.6).**
+
+**Qué cambia por el estilo.** Los recortes del collage tienen **tres vistas (frente, perfil, espalda) y ninguna vista en perspectiva**
+(`ESTILOS_DE_DIBUJO.md`). Consecuencias, aplicadas:
+1. **La cámara del lado B es frontal, de mesa** (alzado). No hay ¾, ni planta, ni inclinación: **desaparecen los ángulos «alto 38°»,
+   «casi planta 70°» y las diagonales de los planos 13 a 24**. La profundidad la dan el tamaño, el solapamiento de recortes y las
+   sombras; la esfera y la hoja se dibujan como **diagrama** (anillos en elipse; cuadrícula de frente con el suelo como franja) y
+   los personajes quedan **de pie y sin inclinar** delante. En el plano 17 el punto de luz recorre la cuadrícula **de izquierda a
+   derecha en vista frontal**: el ensanche y la distancia entre el rival y el punto se leen **en horizontal**, que es más claro que
+   en planta. Eje y reglas de 3.11 se mantienen (Tan a la izquierda de Tin; el rival a la izquierda).
+2. **Aviso (lección del short 4):** 3.6 decía «ninguna cámara de frente salvo la portada y dos más». Con este cambio **12 de los 24
+   planos son frontales**. Se compensa con composición y no con cámara: recortes **un poco girados** (±, a probar), figuras
+   descentradas, distancias distintas entre planos y la sombra. Si en la vista previa los planos 13 a 24 se leen como diapositivas,
+   reserva: paralaje lento de capas (≤ 8 %/s) en los planos 13 y 18, que no dependen de una cuadrícula quieta. **Lo decide el
+   jefe de producción.**
+3. **Perfiles:** el recorte de perfil mira a un solo lado. Se piden perfiles hacia la izquierda (donde está el rival) en vez de
+   voltear el recorte: voltear cambia de mano el lápiz y de lado la punta de la bufanda (C.8).
+4. **Cabezas y franja.** Con la proporción de la hoja (cabeza ≈ 40 % de la altura total, a medir), **la figura entera no puede pasar
+   de ≈ 600 px de altura** para que la cabeza con moño o gorra quepa **entera** en y 1135–1440 con 30 px de despeje (cabeza ≤ ≈ 245 px).
+   Antes eran 340–360 px de personaje y la cara era pequeña: ahora la cara se **reconoce mejor a la misma altura**, y los planos
+   «medio» (14 y 22) se logran con la figura de hasta ≈ 600 px **cortada por la cintura**, sin subir la cabeza. **Franja de subtítulos
+   885–1105: sigue prohibida** (la cabeza nunca la toca: queda entera bajo y ≥ 1135).
+5. **Nadie tapa caras.** Las cabezas son anchas (≈ 145 px a 350 px de altura): entre dos cabezas, un hueco de al menos ≈ media cabeza
+   y 30 px de despeje; el rival (1,5 de ancho) no entra al espacio de las caras de Tin y Tan; su sombra cae hacia la derecha, o sea sobre
+   quien está a su derecha: **separación mínima del rival a la cara más cercana = su sombra + 30 px**.
+6. **Reconocimiento:** planos medios o más cerca en los momentos clave (3, 4, 5, 9, 12, 14, 19, 22: los de lado B son 14, 19 y 22);
+   con las cabezas grandes, se mantienen.
+7. **Panel de subtítulos sin parpadeo en el lado B.** Un panel oscuro que se enciende y apaga entre líneas sobre un papel claro es
+   un cambio de luminancia de ≈ 11 % del cuadro repetido. **Entre líneas con hueco de 12 f o menos, el panel queda encendido y vacío**
+   (f318–f321 entre las líneas 5 y 6; los demás huecos cortos); se apaga solo en los tramos sin voz (f556–f599 y f782–f799). Se
+   anota al editor (3.7).
+
+**Otros puntos de 3.7 a 3.12 que cambian por el collage:** motivo del fondo entre planos de objeto (3.8, plano 20): «hoja `#1F4E8C` con
+polvo de grafito» pasa a **papel `#F3E9D2` con puntos de trama `#5A6690`**. El motivo del círculo con compás y el de la cota con casilla
+siguen igual (la casilla es ahora de papel casi blanco y la llena un rótulo oscuro). 3.11 (firma): el lápiz con filete (C.4). 3.7: no se
+hace nada nuevo en edición (el panel sin parpadeo del punto 7 es de composición).
 
 ### 3.7 Qué se hace en edición y qué no
 
@@ -469,7 +660,7 @@ Los cortes son «en el movimiento». Los golpes (K) caen dentro de su plano, nun
 
 - **El círculo trazado con compás:** el ocular (f216), el portal (f240), la esfera (f296–f340), la curva de la que sale el rival (f806). El mismo pivote ⊕ en el centro.
 - **La cota de casilla:** vacía en todas partes, llena una vez (f368), abierta al final con «?» (f826). Es lo que se mira: la medida que sí existe y la que no.
-- **Fondo entre planos de objeto (9 y 20):** en 9, cielo y siluetas desenfocadas; en 20, hoja `#1F4E8C` con polvo de grafito.
+- **Fondo entre planos de objeto (9 y 20):** en 9, cielo y siluetas desenfocadas; en 20, papel `#F3E9D2` con puntos de trama `#5A6690` (C.6).
 
 ### 3.9 Tipos de plano (video de 30 s)
 
@@ -496,66 +687,130 @@ esta sección queda la **(d)**: el lápiz sale del cuadro y no hay empalme con f
 pasillo ni «mismo fondo y mismas caras», y cae la dependencia del «objeto del centro del plano de cierre». Lo que sí queda para
 fotografía: el plano 24 conserva el encuadre final del plano 23 (fijo, escala 0,70) con el texto de portada en x 360–960 y 400–700;
 la cuadrícula del lado B se queda, estática, de contraste bajo y de paso de 24 px o más (si el director de animación pide que se
-atenúe a 0,08 o menos en f870–f899, se atenúa; ver 11.a). El lápiz se dibuja como siempre (mostaza, 4,3:1 sobre `#1F4E8C`); si en
+atenúe a 0,08 o menos en f870–f899, se atenúa; ver 11.a). El lápiz se dibuja como siempre (mostaza con filete de tinta de 2 px; sin filete daría 1,6:1 sobre el papel, C.1); si en
 el render no se lee, se mide y se avisa, sin cambiar su dibujo.
 
 ### 3.12 Lo que pido y avisos
 
-**A animación (director-de-animacion):** (1) Tan a la izquierda de Tin siempre; el avance de Tin en f46–f69 es en profundidad (3.11). (2) El tubo queda a ≈ 10° sobre la horizontal, apuntando al portal (izquierda), al terminar el enfoque; nada más se mueve del telescopio. (3) Trazo B: uniforme, de la mitad a dos tercios del A, líneas de construcción, hachurado bajo los pies; sin tocar rasgos ni colores. (4) El portal: disco con tres capas, brazo de compás que traza el aro, marcas de registro, cuadrícula proyectada, tirón en línea recta (sin remolino), aro que crece (3.2). (5) El humo de la salida del rival (f806–f819) es de su propia tinta fucsia, con contorno hollín, sin marrón sobre su cuerpo; el rizo y los dos huecos hasta el último fotograma. (6) El cajetín del lado B con la tercera marca (f820–f823) en x 80–330, y 400–640. (7) Las líneas de la mano del rival en f216–f239: se recortan por el círculo del ocular.
+**A animación (director-de-animacion):** (1) Tan a la izquierda de Tin siempre; el avance de Tin en f46–f69 es en profundidad (3.11). (2) El tubo queda a ≈ 10° sobre la horizontal, apuntando al portal (izquierda), al terminar el enfoque; nada más se mueve del telescopio. (3) Trazo B: uniforme, de la mitad a dos tercios del A, líneas de construcción, sombra de recorte abajo-derecha en lugar de hachurado (C.5), filete de tinta de 2 px en lápiz y bufanda (C.1); sin tocar rasgos ni colores. (4) El portal: disco de papel cuadriculado con vuelta de cartón, borde de tijera y sombra de recorte, brazo de compás que traza el aro, marcas de registro, cuadrícula proyectada, tirón en línea recta (sin remolino), aro que crece (3.2). (5) El humo de la salida del rival (f806–f819) es de su propia tinta (el tono que se apruebe para el rival, C.1), con contorno de tinta, sin marrón sobre su cuerpo; el rizo y los dos huecos hasta el último fotograma. (6) El cajetín del lado B con la tercera marca (f820–f823) en x 80–330, y 400–640. (7) Las líneas de la mano del rival en f216–f239: se recortan por el círculo del ocular.
 
-**A producción (jefe-de-produccion):** (1) **Bloqueo:** hojas aprobadas de Tin, Tan y rival en trazo B con estos valores. (2) Variante `collage` de la paleta B (`#1F4E8C`). (3) Elegir entre planos 15 y 16 con tres círculos máximos o con solo el ecuador (3.6). (4) Probar primero el tramo 4 (plano 17). (5) Pasar `comprobar_destellos` en f236–f289 y f640–f646, y `revisar_color.py` en un fotograma de cada lado y en f270; medir las zonas de 3.0 en el render. (6) **Velocidad del plano 23:** 1,0 → 0,58 en 100 f supera el 8 %/s del manual 14, sección 6, si se lee como velocidad lateral; es una escala uniforme sin tirón, y el director creativo pidió este plano como el de asombro. **Versión segura:** 1,0 → 0,70, ≈ 9 %/s de media, y la casilla «?» pasa debajo de la esfera. Lo decide el director creativo con el supervisor. **Aplicada en 11.f.** (7) Cuándo se ajustan los fotogramas a la voz real: el aro y el cruce (12 f) no se mueven.
+**A producción (jefe-de-produccion):** (1) **Bloqueo:** hojas aprobadas de Tin, Tan y rival en trazo B con estos valores. (2) Variante `plano_collage` de la paleta B (los hex de C.1). (3) Elegir entre planos 15 y 16 con tres círculos máximos o con solo el ecuador (3.6). (4) Probar primero el tramo 4 (plano 17). (5) Pasar `comprobar_destellos` en f236–f295 y f640–f646, y `revisar_color.py` en un fotograma de cada lado, en f270 y en f289 (C.7); medir las zonas de 3.0 en el render. (6) **Velocidad del plano 23:** 1,0 → 0,58 en 100 f supera el 8 %/s del manual 14, sección 6, si se lee como velocidad lateral; es una escala uniforme sin tirón, y el director creativo pidió este plano como el de asombro. **Versión segura:** 1,0 → 0,70, ≈ 9 %/s de media, y la casilla «?» pasa debajo de la esfera. Lo decide el director creativo con el supervisor. **Aplicada en 11.f.** (7) Cuándo se ajustan los fotogramas a la voz real: el aro y el cruce (12 f) no se mueven.
 
 **Cambio respecto de la dirección que aviso al director creativo:** alargo el alejamiento de f770–f799 a f770–f869 para bajar su velocidad; la cifra «dentro de la esfera» (f800–f869) queda **sobre la franja**, unida a la esfera por sus líneas de extensión, porque dentro de la esfera hay que dejar libre la franja; si no basta, se decide otra composición.
 
+**Qué se comprueba (collage; C.7).**
+
+`revisar_color.py` con una paleta de hoja B variante `plano_collage` (los hex de C.1) en un fotograma de cada lado, en f270 y en f289;
+`comprobar_destellos` en **f236–f295** (más largo que antes: incluye la rampa) y en f640–f646; el radio del aro y la fracción de cuadro
+cubierta por fotograma (C.2); las zonas de 3.0 y la proporción cabeza/altura. **Se repiten con `revisar_color.py` todos los contrastes de
+C.1 y de 3b**; lo firma el supervisor de continuidad.
+
+**Lo que pido (collage; C.8).**
+
+**Al Creador de personajes** (`plantillas/pedido_de_personaje.md`; 0 créditos, por código):
+1. **Hoja de @duda en collage** (frente, perfil hacia la izquierda, espalda, expresiones), con rizo y dos huecos hasta el último fotograma,
+   en el color que apruebe el dueño (propuesta `#C4147F`; reserva `#FF2BD6` con contorno de tinta de 4 px), con borde de tijera y trama de
+   puntos; su proporción de cabeza **no pasa del ancho de 1,5 veces el de Tan** (3.0).
+2. **Poses que faltan en collage** (hoy solo hay firme, gesto propio, asombro y lanzamiento): `dibuja`, `invita`, `mazoAbajo`, `senala`,
+   `explica` (Tin), `pregunta` (Tan, ya hay), `guardia`, `golpeDoble`, `patada`, `pensando`, `saluda`, salto y aterrizaje, y la pose de
+   «mira hacia fuera». Caras: `concentrado`, `eureka` y `pensando` (hoy hay feliz, curiosidad, sorpresa y duda).
+3. **Perfil de Tin y de Tan hacia la izquierda** y **filete de tinta de 2 px en el lápiz y la bufanda** (C.1).
+4. Confirmar el hex del gris del cuerpo y la proporción cabeza/altura medidos en la hoja.
+5. Las hojas collage **las aprueba el dueño con estos valores**; hasta entonces el lado B no se produce (bloqueo, como el que había con las
+   hojas del plano azul).
+
+**A producción (jefe-de-produccion):**
+1. **Probar `collage` en el motor de acción** (hoy «sin probar»; `ESTILOS_DE_DIBUJO.md`): cuerpo de palitos con otras medidas; es un
+   bloqueo.
+2. **Probar en un teléfono real f264–f292** (cruce y rampa) con el brillo al máximo y al mínimo y mirar si hay escalón (C.2). **Comprobar
+   f269–f276 y f276–f289 en la misma prueba.** 3. Elegir entre disco de cuadrícula o versión segura (C.4); entre 15 y 16 con anillos de
+   esfera o solo el ecuador (3.6); y confirmar los 12 planos frontales (C.6, punto 2). 4. Probar primero el tramo 4 (la cuadrícula sobre
+   papel claro es de contraste más bajo). 5. **La reserva pasa a ser plano azul** (11.i ya está escrita así).
+
+**Al dueño** (solo lo suyo): aprobar el color del rival en collage (propuesta `#C4147F`, o sigue `#FF2BD6`) y las hojas collage.
+
 ## 3b. Color con intención — director-de-fotografia (valida director-creativo)
-
-> **EN REVISIÓN por el director de fotografía (collage):** fondo y neutros del lado B (`#1F4E8C` y lo que dependa de él), color de línea, color del rival en ese lado, contraste de la cifra y de los subtítulos, bloque JSON `color` del lado B y el diseño del disco del portal (era «papel azul»). Los valores de abajo son los del plano azul, la reserva; no se dan por vigentes. Fotografía los rehace en `_parte_fotografia_lado_b_collage.md`.
-
 
 > **Pedido original del director creativo (resumen):** 2 neutros y 1 acento medidos; el acento va solo en la cifra (y, si hace falta, en la palabra clave de la portada); la cota abierta con «?» en línea neutra; el portal no usa el acento; contraste de texto de 4,5:1 o más; riesgos de daltonismo.
 
 > **Unida a esta dirección el 2026-12-05 por el director de prompts sin cambiar su contenido; los ajustes de la reconciliación están en la sección 11 y, donde difieran, valen.**
-**Partida:** hoja Noche, paleta B del canal (aprobada por el dueño el 2026-11-26), más un azul propio del lado B derivado de su noche. Todo color nuevo está dicho y explicado.
+**Partida:** hoja Noche, paleta B del canal (aprobada por el dueño el 2026-11-26), más, en el lado B, los mismos dos neutros con los papeles cambiados (collage sobre papel claro). Todo color nuevo está dicho y explicado.
 
-| | Lado A (f0–f269, azotea) | Lado B (f276 en adelante, collage) |
+| | Lado A (f0–f269) | **Lado B, collage (f276 en adelante)** |
 |---|---|---|
-| **Neutro 1** (tono, fondo) | `#141B33` noche de tinta | `#1F4E8C` azul de plano (el de la prueba de hoja; más claro y más saturado que la noche: Y 0,0763 contra 0,0117, razón 2,05:1, ΔL* ≈ 23; ver 3.3b) |
-| **Neutro 2** (línea y texto) | `#F3E9D2` papel | `#F3E9D2` papel (el mismo: continuidad al cruzar) |
-| **Acento** (uno) | `#4FE3FF` cian: **solo en la palabra «Big?» de la portada** | `#4FE3FF` cian: **solo en la cifra «≈ 93 billion light-years»** (y en «Big?» del plano de cierre) |
+| **Neutro 1** (tono, fondo) | `#141B33` noche de tinta | **`#F3E9D2` papel** (Y 0,8198; no es blanco puro). Es el neutro 2 del lado A |
+| **Neutro 2** (tinta, línea) | `#F3E9D2` papel | **`#141B33` tinta** (Y 0,0117). Es el neutro 1 del lado A. Contra el papel, 14,1:1 |
+| **Acento** (uno) | `#4FE3FF` en «Big?» | `#4FE3FF` **solo en la cifra «≈ 93 billion light-years» y en «Big?» del texto de portada final**, siempre sobre rótulo oscuro `#0B0F1F` |
 
-**Dónde va el acento y dónde no.** Va en dos sitios del video: la palabra clave «Big?» de la portada (f0–f29 y f870–f899) y la cifra (f368–f452 y f800–f869). Nunca en el portal, en la cota abierta con «?» (línea neutra), en la cuadrícula, en el punto de luz ni en el rival. Que «Big?» y la cifra compartan color es intencional: la pregunta y su respuesta son lo único en cian (hipótesis del equipo).
+**Dónde va el acento y dónde no.** Los mismos dos lugares de siempre (cifra f368–f452 y f800–f869; «Big?» en f0–f29 y f870–f899). **Nunca**
+en el portal, la cota abierta, la cuadrícula, el punto de luz, el rival ni el papel (1,27:1). Que la pregunta y la respuesta sean lo único en
+cian es intencional (hipótesis del equipo). **Por qué el cian sigue (y no el amarillo del collage editorial):** el amarillo del sol de
+`tin_y_tan_collage.png` es el de la bufanda y el lápiz de Tin y Tan; un acento que se parece a un color de personaje se lo roba y deja de ser
+«lo único distinto» (manual 13, 2.4; R33, investigación). El cian no está en ningún personaje.
 
-**Apoyos del mundo (no cuentan como neutro ni acento):** suelo `#27304F`; bloques `#3A4570` y `#1C2444`; polvo `#5A6690`; sombra y panel `#0B0F1F`; cartón `#9A6A45`; fuego `#FFE45C` / `#B81414`. **Colores de personaje (no son acento, manual 13 §2.4):** Tin naranja `#E07A2E` con gorra `#7A4B2A`; Tan `#2F7F7A` con bufanda `#E8B33B`; **rival fucsia neón `#FF2BD6`** (decisión del dueño, 2026-11-27; en el lado B conserva el color). Aviso: el fucsia y el fuego son dos colores saturados fuera de «2 neutros + 1 acento» (lo dice el estudio de color y la regla se cumple en el sentido de que la jerarquía la manda el cian y no ellos); el director creativo lo valida.
+**Apoyos del lado B (no cuentan como neutro ni acento):** rótulo `#0B0F1F`; casilla `#FDFBF4`; cuadrícula `#9E9B96` / `#CBC4B5`; polvo y
+trama `#5A6690`; cartón del portal `#9A6A45`; tono de tránsito `#9A9792` (solo f252–f289); borde de tijera `#FDFBF4`; sombra de recorte
+(tinta a 0,35). **Colores de personaje** (manual 13, 2.4): Tin, Tan y lápiz como siempre; cuerpo gris del estilo; **rival: propuesta
+`#C4147F`, aprueba el dueño** (reserva `#FF2BD6`). Aviso, como en el lado A: el rival y el fuego (que ya no existe en el lado B) son
+saturados fuera de «2 neutros + 1 acento»; la jerarquía la manda el cian dentro de su rótulo oscuro, que es la única pieza oscura del plano.
 
 **Por qué esta paleta para este público** (hombres de 25 a 44 años, cerca de un quinto de 13 a 17, teléfono y televisor; hipótesis del equipo, sin respaldo de que un color «signifique» algo):
 - **Noche azul y papel crema:** alto contraste, baja saturación; lo que se lee sin esfuerzo se cree más (R27, investigación). Es la paleta que ya aprobó el dueño.
-- **Azul de plano claramente más claro y más saturado que la noche:** el cambio de mundo se ve en el cuadro entero aunque el lado A sea de noche (razón 2,05:1 entre fondos), y se refuerza con trazo, cuadrícula y hachurado; sigue siendo de la misma familia de azul y comparte la línea `#F3E9D2`, así que no parece otro video (R26, investigación: reconocer lo ya visto). No cuenta como destello (3.3b: ΔY 6,5 %, una sola transición). La asociación del azul de plano con medida y precisión es (hipótesis del equipo).
-- **Un solo acento cian sobre neutros apagados:** el elemento distinto se mira primero y se recuerda (R33, investigación); el cian es el único color claro y frío de saturación alta sobre los neutros.
+- **Papel claro con tinta oscura:** el contraste más alto del video (14,1:1) y la baja saturación hacen que se lea sin esfuerzo, y lo que se
+  lee sin esfuerzo se cree más (R27, investigación). La asociación del papel cuadriculado con medir y calcular es (hipótesis del equipo).
+- **Mismos dos neutros del lado A, con los papeles cambiados:** el cambio de mundo se ve en el cuadro entero (razón 14,1:1 entre fondos) y a
+  la vez parece el mismo cuaderno, no otro video (R26, investigación: reconocer lo ya visto).
+- **Un solo acento cian sobre una pieza oscura:** en un plano casi todo claro, la única pieza oscura con letra de color es lo que se mira
+  primero y se recuerda (R33, investigación).
 - **Rival fucsia neón:** se separa de Tin, de Tan y del fuego por tono (ΔE 107, 122 y 91 respecto de la línea, el cian y el rojo del fuego; medido el 2026-11-27) y no se parece a sangre.
+- **Rival:** el fucsia neón pierde brillo sobre papel y baja a 2,65:1; el magenta profundo mantiene la identidad (misma familia) y llega a
+  4,64:1 (propuesta, depende del dueño).
 
-**Cómo ayuda al objetivo** (entrar al Programa de socios: retención y vistas calificadas): el ojo va primero al cian de «Big?» (curiosidad, portada) y a la cifra (el pago del video); el cruce se ve como cambio de mundo (es la «razón nueva para seguir» del segundo 9) sin ser destello, y el neutro de línea común evita que parezca otro video. Riesgo: un cambio tan visible puede ser el escalón mismo; por eso se mide la curva f204–f330. **Métrica:** retención en f358–f452 (la cifra), curva entre ≈ 7 y ≈ 11 s (cruce y pedido), porcentaje que llega al final frente al short 4 (la lectura del conjunto, brief y dirección 1: este video no separa qué cambio lo logró).
+**Cómo ayuda al objetivo** (entrar al Programa de socios: retención y vistas calificadas): el ojo va a la cifra, la única pieza oscura con
+cian del plano (el pago del video); el cruce se lee como cambio de mundo en cualquier pantalla (la «razón nueva» del segundo 9) sin ser
+destello (C.2). **Riesgo propio de este cambio:** pasar de noche a papel claro puede deslumbrar o hacer salir al espectador; por eso el cruce
+va por el aro y con rampa, y se mide la curva f204–f330 con atención a f264–f292. **Métrica:** retención en f358–f452 (la cifra), curva
+≈ 7 a ≈ 11 s (cruce y pedido), porcentaje que llega al final frente al short 4 (la lectura del conjunto, brief y dirección 1).
 
 **Contraste (calculado a mano con la fórmula WCAG el 2026-12-05; el supervisor lo repite con `revisar_color.py`):**
 
 | Par | Contraste | Nota |
 |---|---|---|
-| `#F3E9D2` sobre `#141B33` / `#1F4E8C` / `#0B0F1F` | 14,1 (medido) / 6,9 / 15,8 | Texto ≥ 4,5:1 en todo caso; el texto va en panel o casilla (15,8) |
-| `#4FE3FF` sobre `#0B0F1F` (casilla de la cifra) / `#141B33` / `#1F4E8C` | 12,5 / 11,2 (medido) / 5,5 | La cifra va siempre sobre su casilla |
-| Rival `#FF2BD6` sobre `#141B33` / `#27304F` / `#1F4E8C` | 5,3 (medido) / 4,0 (medido) / **2,6** | **No llega a 3:1 sobre el azul B: contorno hollín de ≈ 4 px siempre** (hollín contra fucsia 6,0) |
-| Tin `#E07A2E` sobre `#1F4E8C` | 2,8 | Se lee por el contorno claro (6,9) |
-| Tan `#2F7F7A` sobre `#1F4E8C` | 1,8 | Contorno claro siempre |
-| Gorra `#7A4B2A` sobre `#1F4E8C` | 1,1 | **Contorno claro obligatorio** |
-| Cuadrícula principal / secundaria sobre `#1F4E8C` | 2,2 / 1,5 | No es texto |
-| Luminosidad lado A contra lado B | Y 0,0117 contra 0,0763 (razón 2,05:1; ΔL\* ≈ 23) | **Salto deliberado**, supera el 15 % de `manual/13` §5.3 y queda escrito como el giro del video; ΔY = 6,5 % < 10 %: no es destello (3.3b) |
+| Lado A (sin cambio): `#F3E9D2` sobre `#141B33` / `#4FE3FF` sobre `#141B33` | 14,1 (medido) / 11,2 (medido) | Texto y «Big?» de la portada de apertura (f0–f29) |
+| Lado A (sin cambio): rival `#FF2BD6` sobre `#141B33` / `#27304F` | 5,3 (medido) / 4,0 (medido) | Contraluz de luna |
+| Tinta `#141B33` sobre papel `#F3E9D2` | **14,1** | Esfera, cotas, rastro, asterisco, ecuador. Texto ≥ 4,5:1 |
+| Texto `#F3E9D2` sobre rótulo `#0B0F1F` (**subtítulos en español sobre su panel**, apoyo de la cifra, texto de portada) | **15,8** | ≥ 7:1. Panel opaco al 100 % |
+| **Cifra** `#4FE3FF` sobre rótulo `#0B0F1F` | **12,4** (antes 12,5; el cálculo a mano da 12,44) | ≥ 7:1; **la cifra nunca va suelta sobre el papel (1,27)** |
+| «?» y texto de las casillas: tinta sobre `#FDFBF4` | 16,4 | |
+| Rótulo oscuro sobre papel (figura contra fondo) | 15,8 | La tarjeta se separa del fondo |
+| Cuerpo gris ≈ `#454545` sobre papel | ≈ 7,9 | |
+| Tan `#2F7F7A` / gorra `#7A4B2A` sobre papel | 3,9 / 6,1 | |
+| **Tin `#E07A2E` sobre papel** | **2,5** (< 3:1) | Se separa por tono, tamaño y sombra de recorte (C.1) |
+| **Bufanda y lápiz `#E8B33B` sobre papel** | **1,6** (< 3:1) | **Filete de tinta de 2 px obligatorio** (C.1) |
+| Rival `#FF2BD6` sobre papel | **2,65** (< 3:1) | Solo con contorno de tinta de 4 px (14,1 contra el papel) |
+| Rival `#C4147F` sobre papel (propuesta) | **4,64** | Contorno de tinta de 3 px (3,04 contra el relleno) |
+| Cuadrícula principal / secundaria | 2,3 / 1,4 | No es texto; contraste bajo por patrones (R42) |
+| Polvo y trama `#5A6690` sobre papel | 4,65 | |
+| Cartón `#9A6A45` sobre noche `#141B33` | 3,66 | Portal sobre el lado A |
+| Tinta sobre tono de tránsito `#9A9792` / borde de tijera sobre el tránsito | 5,85 / 2,8 | Solo f252–f289; Tin y el tránsito, 1,03 (luminancia igual) |
+| Luminosidad lado A contra lado B | Y 0,0117 → 0,8198 (14,1:1; ΔL\* ≈ 82) | **Giro deliberado y suavizado** (C.2): barrido por el aro y rampa de 14 f; sin blanco puro; una sola transición |
 
 **Riesgos de lectura:**
-- **Daltonismo (≈ 6 % de los hombres, H16 del estudio):** el contraste de luminosidad es lo único que no cambia. Fucsia sobre azul B, solo 2,6:1: se resuelve con el contorno hollín. **Pares sin medir en simulación (se miden antes del render):** fucsia contra cian (luminosidad 2,1:1; nunca comparten plano: la cifra está en su casilla y el rival nunca queda detrás), fucsia contra el verde azulado de Tan (luminosidad 1,5:1; los separa el contorno claro de Tan y el hollín del rival), y fucsia contra azul B por vibración cromática (se mitiga con el contorno hollín). Nunca se separa información solo por rojo y verde.
-- **Dos hojas oscuras seguidas con el short 5:** ver 3.1; la portada del 6 tiene filos, horizonte y diagonal que la del 5 no tiene.
-- **Pantalla chica y televisor:** el acento va en la cifra más grande del video (≈ 120 px) y los textos pequeños no bajan de 34 px; la cuadrícula es de contraste bajo por diseño y puede perderse en pantallas de poco contraste: lo único que depende de verla es el tramo 4, que se prueba primero.
-- **«Papel sin dibujar» leído como espacio:** 3.4.
-- **Hojas sin aprobar:** el lado B no se produce hasta que el dueño apruebe las hojas con estos valores.
+- **Deslumbramiento y destellos:** ver C.2 (único cambio monótono; límite de 20 % del cuadro por fotograma; reserva en tres pasos).
+- **Daltonismo (≈ 6 % de los hombres, H16 del estudio):** el contraste de luminosidad es lo único que no cambia. Dos pares sin medir en
+  simulación: magenta del rival contra el verde azulado de Tan (1,2:1 de luminancia; los separan borde, contorno y forma) y naranja de Tin contra
+  mostaza. Nunca se separa información solo por rojo contra verde.
+- **Pantalla chica y televisor:** el texto pequeño no baja de 34 px; la cuadrícula es de contraste bajo y puede perderse en pantallas de poco
+  contraste: lo único que depende de verla es el tramo 4 (se prueba primero). Con un papel claro en un televisor a oscuras, la pantalla es muy
+  luminosa 20 s: se mira en la prueba de teléfono y de televisor.
+- **«Papel sin dibujar» leído como espacio:** C.1.
+- **Hojas collage sin aprobar y @duda sin dibujar en collage:** el lado B no se produce hasta que el dueño apruebe las hojas con estos valores.
+- **Collage sin probar en el motor:** reserva a plano azul.
+- **Dos hojas oscuras seguidas con el short 5 (lado A):** ver 3.1; la portada del 6 tiene filos, horizonte y diagonal que la del 5 no tiene.
 
-**Medido:** pendiente (`revisar_color.py` con paleta de hoja B + `#1F4E8C` en un fotograma de cada lado y en f270, ≥ 85 % dentro de paleta; `comprobar_destellos` en f236–f289 y f640–f646; zonas de 3.0). Lo firma el supervisor de continuidad.
+**Medido:** pendiente (C.7). Lo firma el supervisor de continuidad.
+
+> **Reserva: plano azul (3b anterior).** Lado B: neutro 1 `#1F4E8C` (Y 0,0763; razón 2,05:1 con la noche; ΔL\* ≈ 23) y neutro 2 `#F3E9D2`; acento `#4FE3FF` sobre la casilla `#0B0F1F` (12,5:1); rival `#FF2BD6` con contorno hollín de ≈ 4 px (2,6:1 sobre el azul); Tin 2,8:1, Tan 1,8:1, gorra 1,1:1 y bufanda 4,3:1 con contorno claro `#F3E9D2` (6,9:1); cuadrícula 2,2:1 y 1,5:1; ΔY 6,5 % entre fondos. Bloque JSON `lado_b` de entonces: neutros `["#1F4E8C", "#F3E9D2"]`, acento `#4FE3FF`.
 
 **Bloque para `ficha.json` (campo `color`, dos lados; lo copia el director creativo al validar):**
 
@@ -564,14 +819,15 @@ el render no se lee, se mide y se avisa, sin cambiar su dibujo.
   "neutros": ["#141B33", "#F3E9D2"],
   "acento": "#4FE3FF",
   "por_que": "Lado A: hoja Noche de tinta (aprobada por el dueño, 2026-11-26) con luna como única luz fría y fuego como única luz cálida; el acento cian solo en la palabra clave «Big?» de la portada; rival fucsia neón `#FF2BD6` por decisión del dueño; Tin y Tan conservan sus colores. Hipótesis del equipo: noche y papel de alto contraste se leen sin esfuerzo y la pregunta en cian y su respuesta en cian se recuerdan juntas.",
-  "objetivo": "Entrar al Programa de socios: retención hasta la cifra (f358-f452) y hasta el final por encima del short 4; sin escalón de caída en el cruce (f264-f275) ni en el pedido (f290-f317). El lado B conserva el neutro de línea y es claramente más claro (cruce visible, no destello).",
+  "objetivo": "Entrar al Programa de socios: retención hasta la cifra (f358-f452) y hasta el final por encima del short 4; sin escalón de caída en el cruce (f264-f275) ni en el pedido (f290-f317). El lado B usa los mismos dos neutros con los papeles cambiados y es mucho más claro: cruce visible y suavizado (aro y rampa), no destello.",
   "medido": "Calculado a mano el 2026-12-05 (WCAG): texto 14,1:1 sobre `#141B33`; rival 5,3:1. Pendiente `revisar_color.py` y firma del supervisor.",
   "lado_b": {
-    "neutros": ["#1F4E8C", "#F3E9D2"],
+    "neutros": ["#F3E9D2", "#141B33"],
     "acento": "#4FE3FF",
-    "por_que": "Collage: azul de plano `#1F4E8C` (el de la prueba de hoja; más claro y saturado que la noche: Y 0,0763 contra 0,0117, razón 2,05:1; ΔY 6,5 %, una sola transición, no es destello) y la misma línea `#F3E9D2`. El cian va solo en la cifra «≈ 93 billion light-years», sobre su casilla `#0B0F1F`. El rival conserva el fucsia `#FF2BD6` con contorno hollín; Tin y Tan, sus colores con contorno claro. Fuera de la esfera, hoja sin dibujar del mismo tono. El azul de plano asociado a medida es hipótesis del equipo.",
-    "objetivo": "Que el ojo vaya a la cifra y que el cambio de técnica se lea como cambio de mundo y no como otro video.",
-    "medido": "Calculado a mano el 2026-12-05 (WCAG): línea 6,9:1 sobre `#1F4E8C`; cifra 12,5:1 sobre `#0B0F1F`; rival 2,6:1 (con contorno hollín); Tan 1,8:1 (con contorno claro); pendiente `revisar_color.py`, `comprobar_destellos` y firma del supervisor."
+    "por_que": "Collage sobre papel cuadriculado: los dos neutros del lado A con los papeles cambiados (papel #F3E9D2 de fondo, tinta #141B33), sin blanco puro (Y 0,8198 contra 0,0117, razón 14,1:1). El cruce va por el aro del portal y con una rampa de 14 fotogramas: un solo cambio, sin vuelta atrás. El cian va solo en la cifra '≈ 93 billion light-years' y en 'Big?' de la portada final, siempre sobre un rótulo oscuro #0B0F1F (12,4:1); sobre el papel daría 1,27:1. Tin y Tan conservan sus colores; el lápiz y la bufanda llevan un filete de tinta porque contra el papel dan 1,6:1. Rival: propuesta de magenta profundo #C4147F (4,64:1 sobre el papel; aprueba el dueño), reserva #FF2BD6 con contorno de tinta. No se usa el amarillo del collage editorial porque es el de la bufanda y el lápiz. El papel cuadriculado asociado a medir y calcular es hipótesis del equipo.",
+    "objetivo": "Que el ojo vaya a la cifra, la única pieza oscura con acento del plano; que el cambio de técnica se lea como cambio de mundo en cualquier pantalla sin ser destello ni provocar salida: sin escalón de caída en el cruce (f264-f292) ni en el pedido (f290-f317); retención hasta la cifra (f358-f452) y hasta el final por encima del short 4.",
+    "medido": "Calculado a mano el 2026-12-05 (WCAG): tinta 14,1:1 sobre el papel; texto 15,8:1 sobre el rótulo; cifra 12,4:1 sobre el rótulo; rival 4,64:1 (propuesta) o 2,65:1 con contorno (#FF2BD6); Tan 3,9:1; Tin 2,5:1; bufanda y lápiz 1,6:1 (con filete de tinta). Pendiente: revisar_color.py, comprobar_destellos f236-f295 y f640-f646, prueba en teléfono real f264-f292 y firma del supervisor.",
+    "reserva": "plano azul #1F4E8C (bloque lado_b anterior)"
   }
 }
 ```
@@ -609,7 +865,7 @@ Rasgos, colores, proporciones (≈ 5,5 R de alto) y voces **no cambian**. Cambia
 | Cómo se anuncia un movimiento | Anticipación del cuerpo: K−13 a K−7 el cuerpo se echa atrás 0,09 u; K−6 a K−1 pausa quieta | **Lo mismo en tiempo** (K−13 a K−7 y pausa de 6 f: tiempos medidos del canal) **más una línea de construcción** (trazo y punto fino) que se dibuja desde la mano o el pie hasta el destino en esos 6 f y se borra desde el origen entre K+6 y K+11 |
 | Trayectoria | Curvas con peso: arranque y frenada de 3 f (`trayecto`), arcos de vuelo (`despedido`) | **Arcos de compás:** cada vuelo y cada brazo que barre sigue un arco de círculo con su centro marcado por una cruz fina que dura lo que dura el arco. Las carreras siguen rectas de `trayecto`, con la misma velocidad |
 | Llegada | Frenada con restos: polvo, trozos, rebote | **Asentamiento «clic»:** llega, pasa 1 f de la marca (≤ 10 % del recorrido, sin rebote) y se fija; una cruz fina de 4 f marca el apoyo. Sin polvo |
-| Peso | Sombra, polvo y caída pesada | **Sin sombra y sin polvo** (2.5: no hay sombra arrojada). El peso se dice con la frenada y con la cruz de apoyo, no con una mancha |
+| Peso | Sombra, polvo y caída pesada | **Sin sombra y sin polvo** (2.5: no hay sombra arrojada de volumen; **en collage sí hay sombra de recorte, siempre abajo-derecha, C.5**). El peso se dice con la frenada y con la cruz de apoyo, no con una mancha |
 | Daño | Se rompe cartón; salta tinta | Se rompe una **línea** (queda rota y con las dos puntas sueltas); salta tinta |
 | Reposo vivo | Cambio de peso cada 18–24 f, amplitud ×2 (nota M1 del short 4) | El mismo cambio de peso, **pero en pasos:** 1 desplazamiento de 0,1 u cada 18–24 f, dos poses de hold. Fuera de K−14 a K+8 |
 | Lo que sigue igual | Bufanda de Tan con muelle; hervor de la madeja del rival; las caras | **La bufanda sigue con su muelle** (se calcula a 30 f/s y se dibuja a dos) y **el hervor de la madeja mantiene su cadencia de siempre**: es lo que dice «es el mismo rival» |
@@ -716,6 +972,8 @@ cuerpo hacia delante (nunca de espaldas). **Tan salta primero y Tin segundo: no 
 La implosión (f258–f269) tira de **fuego, humo y trozos**; **no tira de Tin ni de Tan**: su bufanda y la cola de
 humo del rival apuntan hacia el aro, pero ellos saltan por su pie. Es lo que sostiene «cruzan por decisión» (C11).
 
+**Luz del cruce (fotografía, 2026-12-05):** el aro barre el cuadro y deja detrás el papel de tránsito `#9A9792`; de f276 a f289 el tono sube a `#F3E9D2` (rampa de 14 f, máximo Y = 0,82). Durante f276–f289 los tres están sobre un gris medio y la cabeza de Tin tiene la misma luminancia que el tránsito: se separa por tono, sombra de recorte y borde de tijera. No cambia ningún fotograma ni gesto de animación.
+
 **El gesto del telescopio (f204–f215, 12 f; lo único que Tin hace en el pico de ese tramo):**
 
 | Tiempo | f | Qué hace Tin |
@@ -747,6 +1005,8 @@ la mano no cruza su propia cara (a ≥ 1,2 R del centro de la cabeza, como el br
 firma (`saluda` con el lápiz) ni sostiene ningún objeto. **Detrás:** Tin dibuja el compás (f280–f293) y lo clava (f294–f296); el
 rival se levanta (hasta f297) y camina hacia la línea (f299–f311). **Tres cosas se mueven a la vez, pero solo una es de primer
 plano.** El contacto f318 cae **un fotograma después de la última sílaba**: sonido, ver el pedido.
+
+**Comprobación contra la rampa de luz (2026-12-05).** La rampa va de f276 a f289 y el papel está pleno desde f290: **el subtítulo (panel y línea 5, desde f290) y la acción del gesto (f290–f317, con los pulsos y la pose final) quedan fuera de la rampa.** Lo único que cae dentro es la **anticipación de Tan en f286–f289** (se vuelve a la cámara, echa el cuerpo 0,09 u atrás y toma aire): 4 f al final de la rampa, sin voz ni texto. No se mueve; se vigila en la prueba de teléfono de f264–f292 (11.i).
 
 ### 4.6 El compás de tinta (f280–f340 y f784–f866)
 
@@ -965,7 +1225,7 @@ el trazo por la parte que ya cruzó, y que ninguna cara quede bajo el borde (4.4
 vean los cuadros y que **el hueco entre el rival y el punto se lea** (se prueba sin sonido); (4) la casilla de la cifra
 **fuera de los carriles de Tin y Tan** y sin nada entre f343 y f472; (5) la cota abierta y el asterisco fuera del pasillo
 de la firma; (6) grosor de la línea fina de los tres personajes **según la hoja aprobada**; (7) el telescopio de la
-portada de cierre, si se decide dibujarlo; (8) contraste del rival en fucsia sobre el azul **al desvanecerse**: los hilos
+portada de cierre, si se decide dibujarlo; (8) contraste del rival (fucsia `#FF2BD6` con contorno de tinta de 4 px o la propuesta `#C4147F`, 11.b y C.1) sobre el papel claro **al desvanecerse**: los hilos
 de humo y el rizo deben leerse hasta f819.
 
 **Sonido:** el sonido del lado B es de **clic de instrumento y lápiz sobre papel**, no golpe de cartón (los de cartón quedan
@@ -1180,10 +1440,12 @@ video dibuja a continuación.
 | 258–269 | **Tira hacia dentro** (implosión: fuego, humo, trozos) | `implosion` (existe), **sin voz desde f260**: el fuego y el viento del lado A se **succionan**: sus filtros se cierran hasta 200 Hz y su nivel baja a 0 en f269 | −14 | La voz termina en f259: aquí ya no hay nada que tapar |
 | 260–269 | **Aro del portal** | **`portal_aro`**: un rasguño de lápiz en círculo, **cada vez más rápido** (1,5 a 6 vueltas por segundo), que pasa de un oído a otro con el giro; ruido de 1 a 6 kHz con envolvente creciente de −26 a −14 dBFS | −14 | Suena a compás girando, no a máquina. Es el eco anticipado de f296 (el compás de Tin) |
 | 258–263 | El rival cae dentro | `silbido_caida` (existe) | −22 | Se queda tapado por el aro |
-| **264–275 (cruce en f270)** | El aro pasa por la cámara | **`cruce_hoja`**: en f269 (K −1) un **pliego grande de papel que se tensa de golpe** (golpe de papel tenso de 70 a 180 Hz + soplo de aire de 1 a 5 kHz de 120 ms), **−10 dBFS**; a la vez **todo el lado A se corta en 2 f** (viento, fuego, música cerrada). En f270–f275 queda **solo la cola del soplo**, que se va hacia los lados | **−10** | **Este es el momento más fuerte del video** y cae en el único tramo sin voz y sin cifra. No es blanco: el interior del portal es azul, y suena a papel, no a luz |
+| **264–275 (cruce en f270)** | El aro pasa por la cámara | **`cruce_hoja`**: en f269 (K −1) un **pliego grande de papel que se tensa de golpe** (golpe de papel tenso de 70 a 180 Hz + soplo de aire de 1 a 5 kHz de 120 ms), **−10 dBFS**; a la vez **todo el lado A se corta en 2 f** (viento, fuego, música cerrada). En f270–f275 queda **solo la cola del soplo**, que se va hacia los lados | **−10** | **Este es el momento más fuerte del video** y cae en el único tramo sin voz y sin cifra. No es blanco ni claridad plena: el cruce pasa por el tono de tránsito gris (la claridad plena llega en f289, rampa de f276–f289) y suena a papel, no a luz |
 | 270–289 | Se abre el lado B | La música se **abre** (filtro de 380 Hz a 6 kHz en 8 f); entra `aire_seco` en f272 | — | Ver 5.7 |
 | 276–289 | **El mundo se traza**: el collage se dibuja desde el punto donde caen | **`trazos_mundo`**: muchos trazos de lápiz finos, secos, uno tras otro (cuadrícula, cotas, horizonte), cada vez más densos; **los clics de instrumento** (regla y escuadra) marcan los trazos largos; con la reverberación de hoja grande | **−22** → −30 en f289 | **El mundo se oye dibujarse**: es la señal de A17 por el oído. Se corta limpio en f289 (Tan entra en f290) |
 | 280–293 | Tin dibuja el compás | **`compas_traza`**: bisagra del compás que se abre (un «clic» fino de 2 kHz) y la punta que raya; ≤ −24 en f280–f289; **baja a −40 desde f290** | −24 → −40 | A partir de f290 hay voz: el compás se oye apenas |
+
+**Nota de la rampa de luz (2026-12-05).** Con el cruce por el aro (f264–f275, tono de tránsito) y la rampa de f276–f289 (hasta papel pleno), se revisó qué efecto cae en la claridad plena: **ninguno**. El pico de `cruce_hoja` (f269, −10 dBFS) cae con el aro a mitad de su barrido (Y ≤ 0,31), no con la claridad plena; `trazos_mundo` baja a −30 dBFS y se corta limpio en f289 (cierre de la rampa, sin golpe); `aire_seco` (f272) y la música que se abre (f270–f278) caen durante el barrido. No cambia ningún nivel ni fotograma. Si la prueba de teléfono de f264–f292 muestra que el pliego se oye como un susto con la luz suavizada, baja 4 dB (sonido decide).
 
 **Después del portal.** El portal no vuelve a sonar. Su cola de reverberación termina en f288, **a −45 dBFS o menos**:
 Tan dice «Subscribe: facts, checked.» sobre un lado B que ya está en calma.
@@ -1456,15 +1718,15 @@ el suelo que se estira, y se mide con la curva de 17 a 21 s. (7) Los fotogramas 
 - **Voz:** al 110 % (`atempo=1.10`) y −14 LUFS por personaje; mezcla con `postpro.py mezclar` con cada sonido a su fotograma.
 - **Entrega:** `06_final/tin_y_tan_short06_v1.mp4`, 1080×1920, 30 f/s, H.264, audio AAC a 48 kHz; la portada es el fotograma 0.
   **Ninguna pista `.srt` en la entrega ni en YouTube** (regla del dueño, 2026-11-26): los subtítulos van quemados.
-- **Reservas que decide producción tras la primera prueba:** «a dos» o «a unos» (11.g) y el par f269–f276 en un teléfono (11.i).
+- **Reservas que decide producción tras la primera prueba:** «a dos» o «a unos» (11.g) y la prueba en un teléfono real de f264–f292, cruce y rampa (11.i).
 
 ## 7. Entorno, ruta de producción y presupuesto — jefe-de-produccion
 
-> **BLOQUEO (cambio del dueño, 2026-12-05, «Cambia a collage»): el lado B ya no es collage, es collage** (`canales/nostalgia-tin-y-tan/ESTILOS_DE_DIBUJO.md`).
+> **BLOQUEO (cambio del dueño, 2026-12-05, «Cambia a collage»): el lado B es collage** (`canales/nostalgia-tin-y-tan/ESTILOS_DE_DIBUJO.md`).
 > Faltan: (1) **la hoja de `@duda` en collage** (no existe); (2) **las poses de acción de Tin y Tan en collage** (solo hay cuatro dibujadas:
 > firme, gesto propio, asombro y lanzamiento; pedido al Creador de personajes; las aprueba el dueño); (3) **la prueba de collage en el
 > motor de acción** (no está probado; producción). El lado B (f276 a f899) no se produce hasta que estén. El lado A (f0–f275) sí puede
-> producirse. **La reserva pasa a ser el collage** (las hojas de prueba de `pruebas/2026-12-04_hojas_en_otros_estilos/`, también sin aprobar).
+> producirse. **La reserva pasa a ser el plano azul** (3.3 y 3b, notas «Reserva: plano azul»; las hojas de prueba de `pruebas/2026-12-04_hojas_en_otros_estilos/` tampoco están aprobadas).
 >
 > **Redactada por el director de prompts con lo decidido; la confirman el editor y el jefe de producción en producción.** No
 > estima tiempos ni esfuerzo de las piezas: eso lo hace producción.
@@ -1479,10 +1741,35 @@ el suelo que se estira, y se mide con la curva de 17 a 21 s. (7) Los fotogramas 
   la sección 5 de `prompt.md`.
 - **Fecha de publicación:** la proponen producción y el Manager de redes y la decide el dueño (el calendario dice 2026-12-06 y
   el brief la da por no realista).
-- **Decisiones que quedan en producción:** «a dos» o «a unos» (11.g); el par f269–f276 en un teléfono (11.i); esfera con tres
+- **Decisiones que quedan en producción:** «a dos» o «a unos» (11.g); la prueba en un teléfono de f264–f292 (11.i); los 12 planos frontales y si hace falta paralaje de capas (11.m); esfera con tres
   círculos máximos o solo el ecuador (3.6, planos 15 y 16); versión segura del acercamiento del plano 20; si el paraguas pasa a
   estar quieto desde el aterrizaje si se lee como exceso (9.3, aviso 2: baja los eventos activos de 44 a 30 f); orden entre imagen
   y audio (suyo, método 2).
+- **Pedidos de fotografía para el collage (2026-12-05; C.8, pegados tal cual).** Al Creador de personajes: hoja de `@duda` en collage,
+  poses y caras que faltan, perfiles hacia la izquierda y filete de tinta. A producción: probar `collage` en el motor, la prueba en teléfono de
+  f264–f292, disco de cuadrícula o versión segura, y los planos frontales. Al dueño: el color del rival en collage y las hojas collage.
+
+**Al Creador de personajes** (`plantillas/pedido_de_personaje.md`; 0 créditos, por código):
+1. **Hoja de @duda en collage** (frente, perfil hacia la izquierda, espalda, expresiones), con rizo y dos huecos hasta el último fotograma,
+   en el color que apruebe el dueño (propuesta `#C4147F`; reserva `#FF2BD6` con contorno de tinta de 4 px), con borde de tijera y trama de
+   puntos; su proporción de cabeza **no pasa del ancho de 1,5 veces el de Tan** (3.0).
+2. **Poses que faltan en collage** (hoy solo hay firme, gesto propio, asombro y lanzamiento): `dibuja`, `invita`, `mazoAbajo`, `senala`,
+   `explica` (Tin), `pregunta` (Tan, ya hay), `guardia`, `golpeDoble`, `patada`, `pensando`, `saluda`, salto y aterrizaje, y la pose de
+   «mira hacia fuera». Caras: `concentrado`, `eureka` y `pensando` (hoy hay feliz, curiosidad, sorpresa y duda).
+3. **Perfil de Tin y de Tan hacia la izquierda** y **filete de tinta de 2 px en el lápiz y la bufanda** (C.1).
+4. Confirmar el hex del gris del cuerpo y la proporción cabeza/altura medidos en la hoja.
+5. Las hojas collage **las aprueba el dueño con estos valores**; hasta entonces el lado B no se produce (bloqueo, como el que había con las
+   hojas del plano azul).
+
+**A producción (jefe-de-produccion):**
+1. **Probar `collage` en el motor de acción** (hoy «sin probar»; `ESTILOS_DE_DIBUJO.md`): cuerpo de palitos con otras medidas; es un
+   bloqueo.
+2. **Probar en un teléfono real f264–f292** (cruce y rampa) con el brillo al máximo y al mínimo y mirar si hay escalón (C.2). **Comprobar
+   f269–f276 y f276–f289 en la misma prueba.** 3. Elegir entre disco de cuadrícula o versión segura (C.4); entre 15 y 16 con anillos de
+   esfera o solo el ecuador (3.6); y confirmar los 12 planos frontales (C.6, punto 2). 4. Probar primero el tramo 4 (la cuadrícula sobre
+   papel claro es de contraste más bajo). 5. **La reserva pasa a ser plano azul** (11.i ya está escrita así).
+
+**Al dueño** (solo lo suyo): aprobar el color del rival en collage (propuesta `#C4147F`, o sigue `#FF2BD6`) y las hojas collage.
 
 ### Tabla única de piezas del motor por construir
 
@@ -1499,24 +1786,24 @@ de la última columna son las secciones de esta dirección donde está definida.
 | 6 | **Pestaña con marcas** (lado A de cartón; lado B como cajetín con la tercera marca) | Producción; fotografía | **Sí** (lado A); lado B nuevo | 3.0, 9.3 |
 | 7 | **`objeto_caido`** (mecanismo de caída de objeto) y **paraguas** con su versión rota; rasgadura de papel | Producción | **Sí** (mecanismo); paraguas nuevo | 4.10, 9.3 |
 | 8 | Hoja de `@duda` y poses de acción de Tin y Tan en collage; prueba en el motor | Creador de personajes; las aprueba el dueño | No | 3.3 |
-| 9 | Variante `collage` de la paleta B (`#1F4E8C`) | Fotografía; producción | No | 3.3, 3b |
+| 9 | Variante `plano_collage` de la paleta B (papel `#F3E9D2`, tinta `#141B33`, los hex de 3.3 C.1) | Fotografía; producción | No | 3.3, 3b |
 | 10 | Modo «a dos» del lado B (reloj de poses o `cadaCuadro`) | Producción; animación | No | 4.1 |
-| 11 | Líneas de construcción, cruces de apoyo y hachurado (capa 2D conectada a `ataque`) | Animación; producción | No | 4.1, 4.12 |
+| 11 | Líneas de construcción, cruces de apoyo y sombra de recorte (el hachurado se retira, C.5) (capa 2D conectada a `ataque`) | Animación; producción | No | 4.1, 4.12 |
 | 12 | Entrada del rival `trepaPorBorde` (16 f) | Animación | No | 4.3 |
 | 13 | Salida del rival: `salidaComoHumo` (propuesta) y borrado desde la cabeza (variante de ficha) | Animación | No | 4.3, 11.b |
 | 14 | Jugadas `falloContraMundo` (K84, K170), `empujeConjunto` (K104), `caidaCorta` (K520), `barridoDeCompas` (K318, K790) | Animación | No | 4.2 |
 | 15 | **Compás de tinta** (dibujarse, clavarse, girar entre los dedos, quedar abierto, deshacerse en gotas) | Animación; producción | No | 4.6 |
-| 16 | **Portal:** disco de papel en tres capas, brazo de compás, marcas de registro, cuadrícula proyectada, tirón en línea recta, **aro que crece** como máscara por personaje; `saltoAlAro` | Fotografía (diseño); producción (código) | No | 3.2, 4.4 |
+| 16 | **Portal:** disco de papel cuadriculado con vuelta de cartón, borde de tijera y sombra de recorte, brazo de compás, marcas de registro, cuadrícula proyectada, tirón en línea recta, **aro que crece** como máscara por personaje; `saltoAlAro` | Fotografía (diseño); producción (código) | No | 3.2, 4.4 |
 | 17 | Mundo del lado B: hoja, cuadrícula, cotas sin número, cajetín, papel sin dibujar (grano fijo) | Producción | No | 3.3, 3.4 |
-| 18 | **Esfera** (tres círculos máximos con profundidad, o solo el ecuador), cota del diámetro y casilla | Producción | No | 3.3b, 3.6 |
+| 18 | **Esfera** (diagrama de anillos de frente, o solo el ecuador), cota del diámetro y casilla | Producción | No | 3.3b, 3.6 |
 | 19 | **Tarjeta de la cifra** (capa de pantalla, `componer.py`) | Producción; edición | No | 3.0, 11.e |
 | 20 | **Tramo 4:** punto de luz de paso parejo, cuadrícula que se ensancha, marca de origen anclada, rastro anclado, dos cotas sin número | Animación; producción | No | 4.7 |
 | 21 | Puntos de tinta persistentes y **galaxia en espiral** que se dibuja al acercar la cámara | Producción | No | 3.3b, 4.12 |
-| 22 | Cámaras nuevas: planta oblicua, empuje ×2,0, alejamiento uniforme 1,0 a 0,70 | Producción | No | 3.6, 11.f |
+| 22 | Cámaras nuevas: frontal de mesa en los planos 13 a 24 (y paralaje de capas si hace falta, 11.m), empuje ×2,0, alejamiento uniforme 1,0 a 0,70 | Producción | No | 3.6, 11.f |
 | 23 | Asterisco y cota abierta con «?» | Producción | No | 4.12, 9.3 |
 | 24 | `lapiz_bumeran(variante="sin_retorno")` (no está programada) | Animación; producción | No | 11.a |
 | 25 | 21 sonidos nuevos (19 efectos y 2 camas) y la música de bordón, todo por código | Sonido | `papel_rasga`, `caida_objeto` y `fuego_crepita` si ya se programaron en el short 5 | 5.9 |
-| 26 | Verificaciones: `comprobar_destellos` (f236–f289 y f640–f646), `revisar_color.py`, `control_encuadre.py`, `comprobar_firma` | Supervisor de continuidad | No | 3.12, 4.14 |
+| 26 | Verificaciones: `comprobar_destellos` (f236–f295 y f640–f646), `revisar_color.py`, `control_encuadre.py`, `comprobar_firma` | Supervisor de continuidad | No | 3.12, 4.14 |
 | 27 | Anotar en el catálogo del motor cada entorno, utilería, efecto, sonido y paleta nuevos (A11) | Producción | No | 4.13 |
 
 **Qué depende de que el short 5 esté construido:** las filas 3, 5, 6 (lado A), 7 (mecanismo) y los tres sonidos heredados.
@@ -1713,7 +2000,7 @@ Estos controles se corrieron sobre copias de trabajo del texto, no sobre el paqu
 - **Dueño del punto:** el dueño del canal (decide); director de animación (especificación); fotografía (encuadre); sonido
   (la suelta).
 - **Queda por confirmar (no bloquea):** que el director de animación acepte que el límite «sin cuadrículas» (§8.2) no se
-  aplica al cierre de 4.2, porque la cuadrícula del lado B es estática, de contraste bajo (1,5:1 y 2,2:1) y de paso de 24 px
+  aplica al cierre de 4.2, porque la cuadrícula del lado B es estática, de contraste bajo (1,4:1 y 2,3:1 sobre el papel del collage) y de paso de 24 px
   o más. Si no lo acepta, la cuadrícula se atenúa a 0,08 o menos solo en f870–f899 (la opción (a) de fotografía), sin tocar nada
   más. Las condiciones de 4.2 sobre la pregunta abierta (manual 14, §4b.3) no se cumplen del todo; el dueño decidió con eso a
   la vista.
@@ -1746,13 +2033,25 @@ Estos controles se corrieron sobre copias de trabajo del texto, no sobre el paqu
 | **f270** | **Fotograma del cruce:** el aro pasa por el centro del cuadro | fotografía |
 | f271 | El rival aterrizó y se levanta (f271–f297) | animación |
 | f273 y f275 | Tan y Tin aterrizan con la cruz de apoyo | animación |
-| f276 | Todo el cuadro es lado B; plano 13 | fotografía |
+| f264–f275 | **Cruce por el aro** (barrido, no corte): deja detrás el tono de tránsito `#9A9792` (Y 0,3107); el aro avanza casi lineal desde f271 | fotografía |
+| **f276–f289** | **Rampa de luz:** de `#9A9792` a `#F3E9D2` en 14 f, lineal en valor de pantalla; **máximo Y = 0,82; sin blanco puro**; plano 13; sin voz ni subtítulo | fotografía |
+| f290 | Papel pleno; entra el panel de subtítulos y el pedido de Tan (f290–f317) | fotografía; animación |
 
 Lo que chocaba: la dirección decía «se abre delante del objetivo (f240–f261)» y que «saltan detrás (f262–f269)»; fotografía abre
 el disco en f240–f257 y animación salta en f262 y f264 con aterrizajes después del aro. **Valen la tabla de arriba y estas
 dos correcciones:** la apertura termina en f257 (f258–f261 ya es el tirón) y los saltos son de Tan en f262 y de Tin en f264.
 Sin voz de f260 a f289. Ningún corte dentro del aro (cortes en f258 y f276). El gesto de f204–f215 sigue cayendo en los
 segundos 5 a 10: es el pago activo del telescopio y lo revisa continuidad (9.3, aviso 1); no se mueve el cruce.
+
+**El cruce cambió (fotografía, 2026-12-05; ya fundido en 3.3b, C.2).** El salto de luz no se admite tal cual: entra por el aro (barrido, no
+corte), con un tono de tránsito `#9A9792` y una rampa de 14 fotogramas, f276–f289, máximo Y = 0,82 y sin blanco puro. Los cortes siguen en
+f258 y f276. **Prueba obligatoria de producción en un teléfono real: f264–f292.**
+
+**Pedido de suscripción de Tan (f290–f317) contra la rampa:** su subtítulo (panel y línea 5) entra en f290 y su gesto (acción y pose final)
+ocupa f290–f317, o sea **fuera de la rampa**, que termina en f289 (papel pleno desde f290). **Solo la anticipación de Tan, f286–f289**
+(vuelve a la cámara, 0,09 u atrás, toma aire), cae en la cola de la rampa, sin voz ni texto; no se mueve y se vigila en la prueba de teléfono.
+**Sonido:** ningún efecto estaba pegado a la claridad plena (5.6, nota de la rampa); no cambia ningún nivel. **Dueño del punto:** fotografía
+(rampa), animación (anticipación), sonido (niveles), producción (prueba).
 
 ### 11.d Efectos bajo la voz: se baja el efecto, nunca la voz ni el K
 
@@ -1825,12 +2124,11 @@ forma de comparación de tamaños. **Sin cambiar el guion ni añadir cifras**, s
 
 ### 11.i Dos lados que se ven distintos: comprobación obligatoria en teléfono
 
-Según el cálculo de fotografía (3.3b) los fondos son `#141B33` (lado A, Y 0,0117) y `#1F4E8C` (lado B, Y 0,0763): razón 2,05:1
-y diferencia de claridad de 23 puntos. **Nadie lo vio en un teléfono.** Queda como **comprobación obligatoria de producción**:
-mirar el par f269–f276 en un teléfono real antes de producir el resto del lado B. **Reserva si no se lee:** el collage
-editorial (`tin_y_tan_collage.png`), que obliga a otro portal (el disco azul ya no contrasta con el papel claro) y a medir otra
-vez los destellos de un cruce de oscuro a claro. Fotografía no la recomienda salvo que la prueba falle. **Dueño del punto:**
-jefe de producción; fotografía; la firma el supervisor.
+Con el collage los fondos son `#141B33` (lado A, Y 0,0117) y el papel `#F3E9D2` (lado B, Y 0,8198): razón 14,1:1, ΔL\* ≈ 82. **La duda ya
+no es si se lee, sino si el escalón de luz deslumbra o hace salir** (3.3b, C.2). Queda como **comprobación obligatoria de producción, en un
+teléfono real: f264–f292 completo** (cruce por el aro y rampa), con el brillo al máximo y al mínimo, y f269–f276 y f276–f289 en la misma
+prueba. **Reserva si `comprobar_destellos` o el supervisor lo marcan** (en este orden): (1) tono de tránsito más oscuro (≈ Y 0,15) y rampa
+de 20 f (f276–f295); (2) un papel un paso más oscuro; (3) plano azul. **Dueño del punto:** jefe de producción; fotografía; la firma el supervisor.
 
 ### 11.j Otros ajustes que hizo la reconciliación
 
@@ -1858,14 +2156,26 @@ jefe de producción; fotografía; la firma el supervisor.
   acentos lisos). El nombre «collage» sustituye a «plano técnico» y «plano azul» en toda la dirección y en `prompt.md`.
 - **Se conserva** (no depende del azul): papel cuadriculado, cotas, compás, la hoja que se estira, la esfera que se dibuja, los puntos que
   resultan ser galaxias, la firma «sin retorno» y el movimiento «a dos», que en collage se lee como recorte animado a saltos.
-- **EN REVISIÓN por el director de fotografía (collage), sin inventar:** fondo y neutros del lado B; color de línea; color del rival en ese lado; contraste de la cifra y de los
-  subtítulos; bloque JSON `color` del lado B; diseño del disco del portal. Todo hex `#1F4E8C` y los cálculos de 3.3, 3.3b y 3b son del plano
-  azul (reserva). La reserva de 11.i (collage editorial) queda sustituida: el collage ya es la técnica; la comprobación del par f269–f276 en
-  un teléfono sigue siendo obligatoria, ahora con la reserva en plano azul.
+- **Resuelto el 2026-12-05 (fotografía, fundido en 3, 3b y 7):** fondo y neutros del lado B (papel `#F3E9D2` y tinta `#141B33`), color de línea,
+  contraste de la cifra y de los subtítulos (rótulo oscuro `#0B0F1F`), bloque JSON `color` del lado B y portal como disco de papel cuadriculado
+  con vuelta de cartón, borde de tijera y sombra de recorte. Los valores del plano azul quedan en notas «Reserva: plano azul». La reserva de 11.i
+  pasó a ser el plano azul.
+- **Sigue pendiente del sí del dueño: el color del rival en el lado B.** **Propuesta** (fotografía): magenta profundo `#C4147F` (4,64:1 sobre el
+  papel; contorno de tinta de 3 px). **Variante que no necesita aprobación:** `#FF2BD6` de siempre con contorno de tinta de 4 px (2,65:1 sin contorno).
+  Producción no queda bloqueada: produce la variante si el dueño no responde. El humo de la salida y el asterisco siguen el tono que se apruebe.
 - **Pendiente:** hoja de `@duda` en collage; poses de acción de Tin y Tan en collage; prueba de collage en el motor (sección 7).
 - **Ajustes del comercial en el mismo paso:** la cota abierta del final **termina en el signo «?» sin punta de flecha** (una flecha puede leerse
   como «infinito»); título elegido «How Big Is the Universe? What We Can Measure»; **texto de portada de 4 palabras en 2 líneas: «How Big?» /
   «Facts, Checked»** (antes 6 palabras; no da la respuesta, el cian sigue solo en «Big?»).
+
+### 11.m Riesgo abierto: los planos 13 a 24 quedan frontales (collage)
+
+- **Qué pasa:** los recortes del collage tienen frente, perfil y espalda y ninguna vista en perspectiva (`ESTILOS_DE_DIBUJO.md`), así que **12 de
+  los 24 planos (13 a 24) son frontales de mesa**, más el plano 1: 13 de 24. Choca con la lección del short 4, «cámaras nunca todas de frente» (3.0).
+- **Salidas que propone fotografía (C.6, punto 2):** (1) **composición:** recortes un poco girados, figuras descentradas, distancias distintas entre
+  planos y sombra de recorte; (2) **paralaje lento de capas** (≤ 8 % por segundo) en los planos 13 y 18, que no dependen de una cuadrícula quieta.
+- **Quién decide y cuándo:** **el jefe de producción, tras la prueba en el motor** y con la vista previa de los planos 13 a 24: si se leen como
+  diapositivas, se aplica la segunda. No bloquea la dirección ni el prompt; sí cuenta para el visto bueno de la lista de tomas.
 
 ### 11.k Lo que queda pendiente, y de quién depende
 
@@ -1875,11 +2185,13 @@ jefe de producción; fotografía; la firma el supervisor.
 | Sí del dueño a la salida del rival como humo desde los pies y enmienda de la ficha | Dueño | No (hay variante, 11.b) |
 | Alejamiento 1,0 a 0,70: validar el 8 %/s | Director creativo con el supervisor | No |
 | «Sin cuadrículas» (§8.2) en el cierre | Director de animación | No |
-| Prueba del par f269–f276 en un teléfono | Jefe de producción; fotografía | Sí para producir el resto del lado B |
+| Prueba en un teléfono real de f264–f292 (cruce por el aro y rampa), con el brillo al máximo y al mínimo | Jefe de producción; fotografía | Sí para producir el resto del lado B |
 | Prueba de 2 s del tramo 4 y del «a dos» | Jefe de producción; animación; supervisor | Sí para seguir tras el tramo 4 |
 | `lapiz_bumeran(variante="sin_retorno")` por programar | Animación; producción | Sí para el cierre |
 | Telescopio, `torre_de_pc_rota`, pestaña y caída de objeto del short 5 | Producción (short 5) | Sí si el short 5 no está construido |
 | Voz: cotización y sí del dueño | Producción; dueño | Sí para el audio |
 | Fecha y hora de publicación | Producción y Manager de redes; decide el dueño | No |
 | Escucha de una persona (5.10) y filtro F8 y F9 sobre el guion final | Quien escuche; comercial | Sí antes de publicar |
-| `perfil_emocional.md` todavía habla de «bucle» y de firma pendiente (líneas sobre el cierre) | Director creativo | No; se corrige con 11.a |
+| Color del rival en collage: propuesta `#C4147F` pendiente del sí del dueño; variante `#FF2BD6` con contorno de tinta de 4 px | Dueño | No (hay variante) |
+| Planos 13 a 24 frontales: composición o paralaje de capas (11.m) | Jefe de producción, tras la prueba en el motor | No |
+| `perfil_emocional.md`: hechos corregidos el 2026-12-05 (firma «sin retorno», collage); emociones que dependían del bucle o del azul, marcadas «a revisar por el director creativo» | Director creativo | No |
