@@ -1,0 +1,8 @@
+fecha,tanda,video,oficio,fase,tokens,creditos,minutos,pasadas,del_banco,nota
+2026-11-23,00,TIN-EN-S-002,produccion,firmas y perfil y renders,1300000,,,,,consumo.md; cifra aproximada
+2026-11-24,00,TIN-EN-S-003,generador,prompt y firma del lapiz,612000,,,,,consumo.md
+2026-11-24,00,TIN-EN-S-003,produccion,montaje y renders y supervisor,1656000,3.7,,,,consumo.md
+2026-11-26,00,TIN-EN-S-004,produccion,voz,,3.1,,,,tokens sin medir
+2026-12-05,01,TIN-EN-S-005,produccion,voz,,2.9,,,,
+2026-12-05,01,TIN-EN-S-005,produccion,animatica,,,,11,0,tokens sin medir; 304 lineas de guion a mano
+2026-12-05,01,TIN-EN-S-005,produccion,firmas de los cinco oficios (dos rondas),1300000,,,,,consumo.md; cifra aproximada

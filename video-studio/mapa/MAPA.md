@@ -1,26 +1,26 @@
 # Mapa del estudio
 
-> Generado por `herramientas/mapa.py` desde `mapa/grafo.json` · actualizado: 2026-12-05 · 55 nodos, 99 relaciones.
+> Generado por `herramientas/mapa.py` desde `mapa/grafo.json` · actualizado: 2026-12-05 · 57 nodos, 103 relaciones.
 > **Léelo antes de buscar en archivos.** Para cambiarlo se edita `grafo.json` y se vuelve a generar.
 
 ## 1. Nodos centrales (los más conectados)
 
 | Nodo | Tipo | Relaciones | Dónde está | Estado |
 |---|---|---|---|---|
-| Motor de contenido | metodo | 14 | `video-studio/MOTOR_DE_CONTENIDO.md` | versión 0.8 (el Motor dirige por tandas con una orden de tanda; sección 9b) |
+| Motor de contenido | metodo | 15 | `video-studio/MOTOR_DE_CONTENIDO.md` | versión 0.9 (dirección por tandas, 9b; ciclos para abaratar, 9c) |
 | Universo de Tin & Tan (biblia, registro de pistas, plan de tanda, decisiones) | universo | 12 | `Drive «Canal YouTube - Entregas» (privado)` | versión 0.1, aprobado en lo principal |
 | Método del Generador de prompts | metodo | 11 | `video-studio/metodo/1_generador_de_prompts.md` | versión 0.1 |
 | Puntuación de nicho y subnicho | metodo | 11 | `video-studio/MOTOR_DE_CONTENIDO.md sección 7b` | pesos, escalas, cortes y freno de saltos son hipótesis; dos aplicaciones |
-| El dueño | persona | 7 | — | decide ideas, línea editorial, créditos, instalar, rehacer y publicar |
+| El dueño | persona | 8 | — | decide ideas, línea editorial, créditos, instalar, rehacer y publicar |
 | Parámetros de Tin & Tan | canal | 7 | `video-studio/canales/nostalgia-tin-y-tan/PARAMETROS.md` | versión 2.3 |
 | Lectura de Studio del 2026-11-26 | dato | 7 | `video-studio/estadisticas/datos/ (no se sube)` | dos videos medidos |
 | Short 4 | video | 7 | — | pregunta aprobada; sin brief ni prompt; primera página de la tanda 01 |
 | Motor de acción (escena 3D por código) | herramienta | 7 | `video-studio/motor_de_accion/` | funciona; guion aún dentro de la escena |
-| Orden de tanda 02 | comercial | 6 | `video-studio/comercial/2026-12-05_orden_de_tanda_02.md` | versión 0.1, en planificación; falta la respuesta del Creador y tres decisiones del dueño |
+| Orden de tanda 02 | comercial | 7 | `video-studio/comercial/2026-12-05_orden_de_tanda_02.md` | versión 0.3, en planificación; firmas por molde aprobadas; faltan el Creador y tres decisiones del dueño |
 
 ## 2. La cadena de trabajo
 
-- **Motor de contenido** (`video-studio/MOTOR_DE_CONTENIDO.md`): entrega a Método del Generador de prompts; usa Lectura de Studio del 2026-11-26; usa Datos de búsqueda del short 4 (Trends, autocompletado); usa Radar de tendencias; usa Calendario de temporadas por país; filtra con Políticas y funciones de YouTube; coloca cada video en Universo de Tin & Tan (biblia, registro de pistas, plan de tanda, decisiones); se replica con Arranque de universo (otra marca o personajes); incluye Puntuación de nicho y subnicho; emite Orden de tanda.
+- **Motor de contenido** (`video-studio/MOTOR_DE_CONTENIDO.md`): entrega a Método del Generador de prompts; usa Lectura de Studio del 2026-11-26; usa Datos de búsqueda del short 4 (Trends, autocompletado); usa Radar de tendencias; usa Calendario de temporadas por país; filtra con Políticas y funciones de YouTube; coloca cada video en Universo de Tin & Tan (biblia, registro de pistas, plan de tanda, decisiones); se replica con Arranque de universo (otra marca o personajes); incluye Puntuación de nicho y subnicho; emite Orden de tanda; mide con Registro de costos por fase.
 - **Método del Generador de prompts** (`video-studio/metodo/1_generador_de_prompts.md`): entrega a Método de producción audiovisual; pide personajes a Método del Creador de personajes; llena Brief del proyecto; usa Pedido de personaje.
 - **Método del Creador de personajes** (`video-studio/metodo/3_creador_de_personajes.md`): entrega a Método del Generador de prompts; recibe Pedido de personaje.
 - **Método de producción audiovisual** (`video-studio/metodo/2_produccion_audiovisual.md`): devuelve mediciones a Motor de contenido.
@@ -37,7 +37,9 @@
 | PC de escritorio con GTX 1070 Ti | sin conectar; por validar | aceleraría Motor de acción (escena 3D por código) |
 | Graphify (mapa estructural) | instalado el 2026-11-26; pasada de significado sin hacer | da el mapa estructural a Motor de contenido |
 | Temas de diciembre puntuados (tanda 01) | entregada al Generador; faltan hechos de cinco temas y lecturas de Trends | usa Autocompletado de YouTube en EE. UU., Filipinas e India (2026-11-26); se entrega a Método del Generador de prompts; califica los temas de Calendario de temporadas por país |
-| Orden de tanda 02 | versión 0.1, en planificación; falta la respuesta del Creador y tres decisiones del dueño | pide el paquete de tanda a Método del Generador de prompts; pide las piezas por lote a Método de producción audiovisual; pide el elenco a Método del Creador de personajes |
+| Orden de tanda 02 | versión 0.3, en planificación; firmas por molde aprobadas; faltan el Creador y tres decisiones del dueño | pide el paquete de tanda a Método del Generador de prompts; pide las piezas por lote a Método de producción audiovisual; pide el elenco a Método del Creador de personajes |
+| Registro de costos por fase | sembrado con lo medido de los shorts 2 a 5; casi todo sin medir | alimenta Cierre de tanda |
+| Cierre de tanda | versión 0.1, sin usar | ajustará la siguiente a Orden de tanda 02 |
 
 ## 4. Por tipo
 
@@ -45,7 +47,7 @@
 - **canal:** Parámetros de Tin & Tan (`video-studio/canales/nostalgia-tin-y-tan/PARAMETROS.md`)
 - **comercial:** Radar de tendencias (`video-studio/comercial/radar_de_tendencias.md`); Calendario de temporadas por país (`video-studio/comercial/2026-11-26_calendario_de_temporadas_por_pais.md`); Tema del short 4 (`video-studio/comercial/2026-11-26_tema_short4_tin_y_tan.md`); Potencial de pago por nicho (`video-studio/comercial/2026-11-27_potencial_de_pago_por_nicho.md`); Temas de diciembre puntuados (tanda 01) (`video-studio/comercial/2026-11-27_puntuacion_de_nichos_tanda_01.md`); Barrido de cuatro rubros puntuado (tanda 02) (`video-studio/comercial/2026-12-05_barrido_cuatro_rubros_tanda_02.md`); Contraste Trends–YouTube y títulos a evaluar (tanda 02) (`video-studio/comercial/2026-12-05_contraste_trends_youtube_tanda_02.md`); Hechos comprobados de la tanda 02 (`video-studio/comercial/2026-12-05_hechos_tanda_02.md`); Orden de tanda 02 (`video-studio/comercial/2026-12-05_orden_de_tanda_02.md`)
 - **conversacion:** Generador de prompts; Equipo de producción audiovisual; Creador de personajes; Keter (PC del dueño); Motor generador de contenido
-- **dato:** Lectura de Studio del 2026-11-26 (`video-studio/estadisticas/datos/ (no se sube)`); Datos de búsqueda del short 4 (Trends, autocompletado) (`video-studio/estadisticas/datos/ (no se sube)`); Autocompletado de YouTube en EE. UU., Filipinas e India (2026-11-26) (`video-studio/comercial/2026-11-27_puntuacion_de_nichos_tanda_01.md sección 5`)
+- **dato:** Lectura de Studio del 2026-11-26 (`video-studio/estadisticas/datos/ (no se sube)`); Datos de búsqueda del short 4 (Trends, autocompletado) (`video-studio/estadisticas/datos/ (no se sube)`); Autocompletado de YouTube en EE. UU., Filipinas e India (2026-11-26) (`video-studio/comercial/2026-11-27_puntuacion_de_nichos_tanda_01.md sección 5`); Registro de costos por fase (`video-studio/costos/registro.csv`)
 - **entorno:** Ciudad de cartón (`video-studio/motor_de_accion/entornos/ciudad_de_carton.js`)
 - **estudio:** Acción de palitos y políticas de YouTube (`video-studio/estudios/2026-11-26_accion_stickman_y_tin_y_tan.md`); Referencias de pelea medidas cuadro a cuadro (`video-studio/estudios/2026-11-26_referencias_de_pelea_estudio_de_keter.md`); Color por estadísticas y psicología (`video-studio/estudios/2026-11-26_color_por_estadisticas_y_psicologia.md`); Investigación del universo conectado (`video-studio/estudios/2026-11-26_universo_conectado_investigacion.md`); Alternativas de producción (`video-studio/estudios/2026-11-26_formato_de_accion_alternativas.md`); Subnichos y micronichos (`video-studio/estudios/2026-12-04_subnichos_y_micronichos.md`)
 - **herramienta:** Motor de acción (escena 3D por código) (`video-studio/motor_de_accion/`); Graphify (mapa estructural) (`video-studio/graphify-out/GRAPH_REPORT.md`)
@@ -54,7 +56,7 @@
 - **pendiente:** PC de escritorio con GTX 1070 Ti
 - **persona:** El dueño
 - **personaje:** Tin (`video-studio/personajes/tin/ficha.md`); Tan (`video-studio/personajes/tan/ficha.md`); El rival (la duda) (`video-studio/personajes/duda/ficha.md`)
-- **plantilla:** Arranque de universo (otra marca o personajes) (`video-studio/plantillas/arranque_de_universo.md`); Pedido de personaje (`video-studio/plantillas/pedido_de_personaje.md`); Brief del proyecto (`video-studio/plantillas/proyecto/00_brief.md`); Orden de tanda (`video-studio/plantillas/orden_de_tanda.md`)
+- **plantilla:** Arranque de universo (otra marca o personajes) (`video-studio/plantillas/arranque_de_universo.md`); Pedido de personaje (`video-studio/plantillas/pedido_de_personaje.md`); Brief del proyecto (`video-studio/plantillas/proyecto/00_brief.md`); Orden de tanda (`video-studio/plantillas/orden_de_tanda.md`); Cierre de tanda (`video-studio/plantillas/cierre_de_tanda.md`)
 - **plataforma:** Políticas y funciones de YouTube (`video-studio/MOTOR_DE_CONTENIDO.md sección 5b`)
 - **prueba:** Prueba del mundo 3D (alternativa 4) (`video-studio/canales/nostalgia-tin-y-tan/pruebas/2026-11-26_accion_mundo_3d/informe.md`)
 - **regla:** Reglas del dueño (`CLAUDE.md`); Reglas para el Cerebro (`video-studio/REGLAS_CEREBRO.md`); Firma del lápiz bumerán (`video-studio/canales/nostalgia-tin-y-tan/FIRMA_LAPIZ_BUMERAN.md`)

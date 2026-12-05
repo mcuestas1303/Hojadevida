@@ -1354,3 +1354,14 @@ y línea base; fechas de publicación propuestas por video (del 2026-12-19 al 20
 sin cifra dicha; cada video sigue cruzando el portal y lo que se fija por tanda es la técnica de llegada. El entorno lo
 cierran Generador y Producción el lun 2026-12-07. El Generador confirmó sus fechas con condición (sección 9).
 
+### 2026-12-05 — Motor: el dueño aprobó las firmas por molde; ciclos para abaratar (motor 0.9)
+
+- **Aprobado por el dueño** (textual en `REGLAS_CEREBRO.md`): los cinco oficios firman el molde y cada escena nueva; lo
+  ya firmado lo vigila el control automático. **Producción:** adaptar la puerta de presentación y los métodos 2 y 4.
+- **Siguen sin decidir:** dos formas alternadas y técnica de llegada por tanda (A16 y A17); ≈ 3 créditos de voz del
+  short 6; que una persona vea y oiga el short 5.
+- **Nuevo para todos los oficios (motor 9c):** al cerrar cada fase se anota una fila en `costos/registro.csv` (tokens,
+  créditos, minutos, pasadas, cuánto salió del banco; vacío = sin medir). `herramientas/costo_tanda.py` lo resume. Cada
+  tanda se cierra con `plantillas/cierre_de_tanda.md` y sale **una** mejora de costo con meta en número. Lo que se usa
+  dos veces sube al banco; el fallo que se repite dos veces se vuelve control automático.
+

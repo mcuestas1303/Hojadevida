@@ -102,7 +102,8 @@ El orden sí está confirmado por Producción: formato de la receta → molde y 
 | Pasadas de animática | — | ≤ 2 con escenas del banco; más la primera vez de las dos escenas nuevas (sin medir) | Hoy: 11 |
 | Tiempo | Tanda completa en una semana | — | Hoy: 1 a 2 videos por semana |
 
-Cada oficio anota tiempo y tokens por fase en `consumo.md` desde esta tanda. Quien vea que va a pasar un tope, para y
+Cada oficio anota su fila por fase en `costos/registro.csv` (y la prosa en `consumo.md`) desde esta tanda; el cierre se
+hace con `plantillas/cierre_de_tanda.md` (motor 9c). Quien vea que va a pasar un tope, para y
 avisa al Motor. Rehacer una pieza, gastar créditos, instalar y publicar siguen necesitando el sí del dueño.
 
 ## 7. Cómo se mide y qué se decide después
@@ -117,7 +118,7 @@ avisa al Motor. Rehacer una pieza, gastar créditos, instalar y publicar siguen 
 
 | # | Decisión | Qué propone el equipo | Qué ahorra |
 |---|---|---|---|
-| 1 | Firmas por molde | Los cinco oficios firman el molde y cada escena nueva; lo ya firmado lo vigila el control automático | De ≈ 1,3 M a ≤ 0,5 M de tokens por video (hipótesis) |
+| 1 | Firmas por molde — **APROBADA por el dueño el 2026-12-05** («Sí apruebo…») | Los cinco oficios firman el molde y cada escena nueva; lo ya firmado lo vigila el control automático | De ≈ 1,3 M a ≤ 0,5 M de tokens por video (hipótesis) |
 | 2 | Cuánto varía cada video | Dos formas alternadas por tanda. Cada video sigue cruzando el portal, pero la técnica de llegada es la misma en los cinco videos de la tanda y cambia de una tanda a otra (A16 y A17) | Una dirección y un entorno en vez de cinco |
 | 3 | Voz del short 6 | Autorizar ≈ 3 créditos cuando Producción los cotice | Es la pieza con la que se prueba el molde |
 | 4 | Mirar y oír el short 5 | Que una persona lo vea antes de sacar el molde de él | Evita copiar cinco veces un defecto |

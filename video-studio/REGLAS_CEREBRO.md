@@ -398,3 +398,15 @@ Corrige a Producción, que el 2026-12-05 le ofreció al dueño cargar el short 5
 - **Lección transferible:** cuando producir sale caro y lento, primero se mide dónde se va el costo (aquí: trabajo a
   mano y revisiones repetidas, no créditos) y después se agrupa: lo que se repite se decide y se revisa una vez por lote.
 
+## Firmas por molde y ciclos para abaratar (regla del dueño, 2026-12-05)
+
+- A la pregunta del Motor «¿Aprobás que los cinco oficios firmen el molde y las escenas nuevas, en vez de cada video?»,
+  el dueño respondió, textual: «Si apruebo e incorpora un metodo para seguir viendo como hacerlo cada vez mas barato
+  debes sistematizar todo y diseñar los loops necesarios».
+- **Qué rige:** (1) los cinco oficios firman el molde y cada escena nueva; lo ya firmado lo vigila el control
+  automático. (2) Cada fase de cada video anota su costo en `costos/registro.csv`; cada tanda se cierra con
+  `plantillas/cierre_de_tanda.md` y de ahí sale una sola mejora de costo, con meta en número, para la tanda siguiente.
+  Método: `MOTOR_DE_CONTENIDO.md`, sección 9c.
+- **Lección transferible:** abaratar es un ciclo, no una decisión: medir, ordenar de mayor a menor, cambiar una sola
+  cosa, comprobar que el resultado no empeoró, y convertir lo que funcionó en regla o en programa.
+

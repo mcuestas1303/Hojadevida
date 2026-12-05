@@ -13,7 +13,8 @@
 > la acción, en `motor_de_accion/`. El dueño tiene otra conversación llamada «Motor generador de contenido»: cuando
 > explique lo que falte, se integra aquí.
 >
-> **Estado:** versión 0.8 (2026-12-05: el Motor dirige la producción por tandas con una orden de tanda; sección 9b).
+> **Estado:** versión 0.9 (2026-12-05: ciclos para abaratar cada tanda, con registro de costos; sección 9c).
+> Antes: versión 0.8 (2026-12-05: el Motor dirige la producción por tandas con una orden de tanda; sección 9b).
 > Antes: versión 0.7 (2026-12-05: Google Trends se contrasta con YouTube y el contraste propone los títulos a
 > evaluar; sección 7b). Antes: versión 0.6 (2026-12-04: niveles de categoría, nicho, subnicho y micronicho; señales «Rising», «Breakout»,
 > «Trending now» y outlier; freno de los saltos de nicho; sección 7b y `estudios/2026-12-04_subnichos_y_micronichos.md`).
@@ -479,6 +480,48 @@ solo en firmas); cada hoja de video al 10–15 % del costo de un paquete actual;
 
 **Primera aplicación:** `comercial/2026-12-05_orden_de_tanda_02.md`, con los hechos en
 `comercial/2026-12-05_hechos_tanda_02.md`.
+
+## 9c. Abaratar sin parar: los ciclos de medida y mejora
+
+> **Origen:** el dueño (2026-12-05), al aprobar las firmas por molde: «Sí apruebo, e incorpora un método para seguir
+> viendo cómo hacerlo cada vez más barato; debes sistematizar todo y diseñar los loops necesarios».
+> Versión 0.1. Los ciclos son diseño de hoy; ninguno ha dado todavía una vuelta completa.
+
+**Idea.** El costo de un video no se baja opinando: se mide, se ordena de mayor a menor, se ataca **una** partida por
+tanda con una meta en número, y se comprueba que el rendimiento no cayó. Lo que funciona se vuelve regla o programa; lo
+que no, se retira.
+
+**Dónde vive la medida.** `costos/registro.csv`: una fila por fase de cada video (fecha, tanda, video, oficio, fase,
+tokens, créditos, minutos, pasadas, cuánto salió del banco). Lo llena cada oficio al terminar su fase; una celda vacía
+es «sin medir», nunca cero. `python video-studio/herramientas/costo_tanda.py [--tanda NN]` da el costo por video, la
+comparación con el short 5 (línea base) y las tres partidas más caras. `consumo.md` sigue siendo la bitácora en prosa.
+
+| Ciclo | Cada cuánto | Quién | Qué hace | Qué produce |
+|---|---|---|---|---|
+| **C1 · Medida** | Cada fase de cada video | Cada oficio | Anota su fila en `costos/registro.csv`. Fase sin fila = fase sin cerrar | El dato |
+| **C2 · Cierre de tanda** | Cada tanda | Motor | Corre `costo_tanda.py`, llena `plantillas/cierre_de_tanda.md`: costo por video, las tres partidas más caras y si la mejora anterior cumplió su meta | **Una** mejora para la tanda siguiente, con meta, dueño y forma de comprobarla |
+| **C3 · Banco** | Cada video | Producción, Generador y Creador | Lo que se usa por segunda vez (escena, objeto, bloque de texto, paso manual) sube a lo común antes de usarse una tercera | Sube el porcentaje de cada video que sale del banco |
+| **C4 · Fallos** | Cada video | El oficio que lo sufrió | Anota el fallo en `metodo/registro_de_fallos.md`. Un fallo que aparece dos veces se convierte en control automático o en campo obligatorio de la orden | Menos vueltas |
+| **C5 · Guardarraíl de rendimiento** | Cada tanda, a 7 días | Motor con el Manager de redes | Compara la mediana de la tanda con la línea base del canal. Si un recorte coincide con una caída, se revierte y se prueba otro | Abaratar no cuesta vistas |
+| **C6 · Semana del Motor** | Cada semana | Motor | Jueves: barrido y contraste. Viernes: hechos y orden de tanda. Lunes siguiente: los oficios arrancan. Al cumplirse 7 días del último video: cierre (C2 y C5) | Cadencia fija |
+
+**Reglas de los ciclos.**
+
+1. **Una mejora por tanda.** Si se cambian dos cosas a la vez no se sabe cuál bajó el costo. (La tanda 02 ya lleva la
+   suya: armar por lote con molde y firmas por molde.)
+2. **Toda mejora nace con meta en número y fecha de revisión.** Si en dos tandas no la cumple, se retira.
+3. **Se ataca la partida más cara que se pueda medir.** Lo «sin medir» se mide primero: es la primera tarea, no una excusa.
+4. **Lo que se abarata nunca es** la comprobación de hechos, el filtro de políticas, la seguridad, la línea editorial ni
+   el sí del dueño.
+5. **Medidas que se siguen de tanda en tanda:** tokens por video, créditos por video, minutos por video, pasadas de
+   animática, porcentaje del video que sale del banco, videos por semana y costo por cada mil vistas a 7 días.
+6. **El cierre se le presenta al dueño** como decisión tomada y su razón, con el costo antes y después.
+
+**Línea base (short 5, tanda 01):** 2,9 créditos; ≈ 1,3 M de tokens solo en firmas; 11 pasadas de animática; 0 % del
+banco; el resto, sin medir. Contra eso se compara la tanda 02.
+
+**Decisión del dueño que ya rige (2026-12-05): firmas por molde.** Los cinco oficios firman el molde y cada escena
+nueva; lo ya firmado lo vigila el control automático. Producción adapta la puerta de presentación (método 2 y método 4).
 
 ## 10. El mapa: el estudio como grafo
 

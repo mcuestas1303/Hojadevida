@@ -33,7 +33,7 @@
    "tipo": "metodo",
    "nombre": "Motor de contenido",
    "ruta": "video-studio/MOTOR_DE_CONTENIDO.md",
-   "estado": "versión 0.8 (el Motor dirige por tandas con una orden de tanda; sección 9b)"
+   "estado": "versión 0.9 (dirección por tandas, 9b; ciclos para abaratar, 9c)"
   },
   {
    "id": "m_generador",
@@ -383,7 +383,7 @@
    "tipo": "comercial",
    "nombre": "Orden de tanda 02",
    "ruta": "video-studio/comercial/2026-12-05_orden_de_tanda_02.md",
-   "estado": "versión 0.1, en planificación; falta la respuesta del Creador y tres decisiones del dueño"
+   "estado": "versión 0.3, en planificación; firmas por molde aprobadas; faltan el Creador y tres decisiones del dueño"
   },
   {
    "id": "pl_orden",
@@ -391,6 +391,20 @@
    "nombre": "Orden de tanda",
    "ruta": "video-studio/plantillas/orden_de_tanda.md",
    "estado": "versión 0.1, con los campos que pidieron Producción y el Generador"
+  },
+  {
+   "id": "costos",
+   "tipo": "dato",
+   "nombre": "Registro de costos por fase",
+   "ruta": "video-studio/costos/registro.csv",
+   "estado": "sembrado con lo medido de los shorts 2 a 5; casi todo sin medir"
+  },
+  {
+   "id": "pl_cierre",
+   "tipo": "plantilla",
+   "nombre": "Cierre de tanda",
+   "ruta": "video-studio/plantillas/cierre_de_tanda.md",
+   "estado": "versión 0.1, sin usar"
   }
  ],
  "links": [
@@ -986,6 +1000,30 @@
    "source": "orden02",
    "target": "m_personajes",
    "verbo": "pide el elenco a",
+   "certeza": "hecho"
+  },
+  {
+   "source": "motor",
+   "target": "costos",
+   "verbo": "mide con",
+   "certeza": "hecho"
+  },
+  {
+   "source": "costos",
+   "target": "pl_cierre",
+   "verbo": "alimenta",
+   "certeza": "hecho"
+  },
+  {
+   "source": "pl_cierre",
+   "target": "orden02",
+   "verbo": "ajustará la siguiente a",
+   "certeza": "hecho"
+  },
+  {
+   "source": "dueno",
+   "target": "costos",
+   "verbo": "pidió",
    "certeza": "hecho"
   }
  ]
