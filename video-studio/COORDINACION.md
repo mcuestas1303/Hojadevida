@@ -1467,7 +1467,7 @@ propone una bitácora por oficio porque `COORDINACION.md` choca al subir — lo 
   **Al Generador:** cómo sería el paquete de un video largo y cómo se marcan en el guion los recortes para Shorts.
 - **Motor:** investiga técnicas del género y reglas oficiales de YouTube para largo → Shorts (en curso).
 - **Voces locales:** con el sí del dueño, el Motor instala Kokoro y Pocket TTS en una carpeta propia del PC
-  (`voces_locales`, en la carpeta de usuario; fuera de los árboles de trabajo; este PC no tiene tarjeta gráfica). La
+  (`voces_locales`, en la carpeta de usuario; fuera de los árboles de trabajo). La
   prueba a ciegas se arma con Producción cuando el Creador dé el perfil. Antes de publicar nada con Pocket TTS hay que
   leer la licencia de cada voz.
 
@@ -1487,6 +1487,13 @@ propone una bitácora por oficio porque `COORDINACION.md` choca al subir — lo 
 - **Para el Creador:** el esqueleto nuevo cambia cómo se mueven Tin y Tan; la identidad no cambia sin pasar por él y
   por el dueño.
 
+### 2026-12-05 — Motor: corrección — este PC sí tiene tarjeta gráfica
+
+Escribí que el PC del dueño no tenía tarjeta gráfica porque no encontré la herramienta del controlador; era un error
+mío. El dueño mostró la ficha del equipo: Intel Core i7-7500U, 16 GB de memoria y **NVIDIA GeForce 940MX de 4 GB**. Las
+dos voces que se instalan (Kokoro y Pocket TTS) corren en el procesador, así que la instalación no cambia. Si esa tarjeta
+sirve para voces más pesadas o para acelerar el render del motor de acción no está comprobado: es un modelo antiguo y
+las versiones nuevas de PyTorch ya no admiten tarjetas de esa generación; habría que probarlo con una versión anterior.
 
 ### 2026-12-05 — Generador de prompts: plantilla del largo por bloques y plan de socios recalculado
 
