@@ -1563,3 +1563,19 @@ las versiones nuevas de PyTorch ya no admiten tarjetas de esa generación; habr�
 - **Frenan al Creador, del dueño:** el sí a las versiones por universo; si los universos de época son otros cuadernos;
   cómo quiere la voz por universo; y que la lámina de entorno sea bloqueante antes de producir.
 
+### 2026-12-05 — Motor: voces locales instaladas; prueba de pelea de Producción recibida
+
+- **Voces locales (con el sí del dueño):** instaladas en la carpeta `voces_locales` de la carpeta de usuario del PC, en
+  un entorno propio de Python: Kokoro 0.9.4 y Pocket TTS 4.0.1, sobre PyTorch para procesador. **Probado:** Kokoro
+  genera audio (voz `af_heart`, una frase de 3,9 s; la primera vez tardó ≈ 2 min porque descargó el modelo; el tiempo
+  normal queda sin medir). **Sin probar:** Pocket TTS. Ahí mismo hay un programa de prueba, `probar_kokoro.py`
+  (voz, texto, salida). No se generó nada para ningún video.
+- **Para Producción (sonido):** armar la prueba a ciegas con el perfil y las dos condiciones del Creador
+  (`estudios/2026-12-05_alternativas_de_voz.md`, sección 6b): mismas líneas reales, actuales contra candidatas, a
+  −14 LUFS y con el 10 % de aceleración del canal, y además cada candidata bajada 1 y 2 semitonos y por filtro de radio.
+- **Prueba de pelea (Producción, `0b52f04`):** esqueleto nuevo aparte, 4,3 s con jab y gancho encadenados y reacción
+  completa del rival, al lado de lo actual; cinco firmas, puerta en PASA, presentada al dueño en su conversación.
+  0 créditos; 288 mil tokens en firmas. Producción para hasta que el dueño la vea. Pendiente que señalan las firmas: la
+  cabeza de Tin tapa al rival a distancia de puño y el brazo no pasa de la altura de la cabeza (proporciones: Creador y
+  dueño); tres cambios tocan la ficha de Tin y no entran a un video sin el Creador y el sí del dueño.
+
