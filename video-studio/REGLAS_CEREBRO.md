@@ -557,3 +557,18 @@ haga de manear sistematica o en loops lo que ya habiamos hablado».
 - **Sí condicionado** («si funciona») a descargar o acceder a bancos de recursos de forma sistemática: empieza cuando
   la primera prueba de empalme pase. Ciclo en `MOTOR_DE_CONTENIDO.md` 9g.2. Pagar o abrir cuentas no está incluido.
 
+## Detalles que conectan con la realidad y la tendencia, de forma indirecta (dueño, 2026-12-05)
+
+Textual, en la conversación del Motor:
+
+«Aqui te va otra para que quede en el equipo creativo del motor integrar con la realidad de forma indirecta tambien son
+hooks indirectos y aqui cuidamos los detalles y necesito que los video que produzcas cuiden los detalles y produzcan con
+detalles, por ejemplo cuando vaya saliendo del planeta y vayan pasando por marte podria haber un una bandera de Spacex y
+un cibertruck y luego siguen saliendo, esta habilidad necesito que la tengas de conectar detalles con elementos
+tendenciales o de noticias en tendencia o de cosas que generan controversia pero de forma indirecta necesito que tu
+cerebro este vivo y se este informando para elementos de este tipo y lo que ya te explique».
+
+- Método: `MOTOR_DE_CONTENIDO.md` 9h (guiños vivos) y `comercial/radar_de_guinos.md`.
+- **Lección transferible:** el gancho no es solo el tema; también lo es el detalle que el espectador descubre solo. Para
+  tenerlos hay que estar informado cada semana, y para no dañar un canal de datos el detalle no puede afirmar nada falso.
+
