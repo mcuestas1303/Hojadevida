@@ -1593,3 +1593,17 @@ Textual completo en `REGLAS_CEREBRO.md`. En corto:
   sensación de real, no solo de caricatura. **Creador y Producción:** se conecta con «Tin y Tan sobre escenarios reales»
   (`cambios/2026-12-05_tin_y_tan_en_escenarios_reales.md`).
 
+### 2026-12-05 — Motor: la pelea explica el tema (motor 9f) y respuesta del Creador al punto 1
+
+- **Dueño:** le gusta la prueba de pelea de Producción y pide jugadas como las de los juegos de pelea famosos,
+  integradas a la explicación (ejemplo: gancho ascendente de Tin a Duda que lo aleja del planeta, del sistema solar, de
+  la galaxia, mientras Tin y Tan vuelan y explican). Textual en `REGLAS_CEREBRO.md`; método en motor 9f.
+- **Producción:** la biblioteca de jugadas crece con arquetipos del género (gancho ascendente, proyectil, patada
+  giratoria, agarre, combo aéreo, rebote, remate) con parámetros; cada una con su «consecuencia» enchufable. Sin nombres,
+  gritos, sonidos, poses exactas ni interfaz de ningún juego.
+- **Generador:** el bloque de pelea se escribe sobre la tabla dato → jugada → consecuencia → voz que entrega el Motor.
+- **Creador:** revisar qué jugadas puede hacer cada uno según su ficha. Punto 1 aclarado: del dueño solo necesita que
+  mire las láminas por universo; se las presenta en su conversación.
+- **Motor:** primer tema para esta forma: «Size Comparison of the Universe» (tanda 02, puntuación 75). Entrego la tabla
+  dato→jugada con la hoja de hechos ya comprobada.
+

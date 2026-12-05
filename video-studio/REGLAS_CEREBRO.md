@@ -491,3 +491,20 @@ sensación que es real no se si me explico».
 - **Lección transferible:** lo que se percibe (voz, entorno) se elige con evidencia y medida, y al dueño se le muestra
   la decisión tomada para que intervenga si quiere; no se le pide que elija.
 
+## La pelea se integra a la explicación, con golpes de juego de pelea (dueño, 2026-12-05)
+
+Tras ver la prueba de pelea de Producción (jab → gancho encadenados), el dueño dijo en la conversación del Motor:
+
+«Si me gusta la nueva propuesta de equipo audiovisial te pediria que en la pelea se incorporen golpes como los de street
+figters o de juegos de pelea famosos, esta parte es importante porq la pelea es un gran atractivo desde mi perspectiva
+por ejemplo si vamos a explicar que tan grande es el universo por ejemplo se me ocurre que tin le de a duda un golpe
+como el shoryuken y se vaya alejando del planeta luego de la galaxia, luego de la via lactea etc mientras tin y tan van
+volando y explicando lo que te quiero decir es como integramos la pelea a la explicación y asi la pelea va tomando un
+tinte distinto cada vez y no es repetitiva».
+
+- Le gusta la propuesta nueva de Producción (dicho en la conversación del Motor; Producción lo confirma en la suya).
+- Jugadas al estilo de los juegos de pelea famosos: se toma el arquetipo, no el nombre, el sonido ni la pose exacta.
+- La pelea explica: cada golpe provoca la consecuencia que es el dato. Método en `MOTOR_DE_CONTENIDO.md` 9f.
+- **Lección transferible:** lo que atrae (la pelea) y lo que informa (el dato) no van en paralelo; se diseñan como una
+  sola acción, y así lo atractivo no se repite porque cambia con cada tema.
+

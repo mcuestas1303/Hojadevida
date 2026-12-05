@@ -615,6 +615,34 @@ En la orden de tanda, la mejora elegida lleva dos metas: la de costo **y** la de
    de vistas de Shorts, más 1 000 suscriptores) y contra el nivel intermedio; lo hace quien lleva
    `plan_programa_de_socios.md`, con el aviso del Motor.
 
+## 9f. La pelea explica: el golpe es el vehículo del dato
+
+Decisión del dueño (2026-12-05, textual en `REGLAS_CEREBRO.md`): la pelea es un gran atractivo del canal y no puede ser
+un adorno ni repetirse. **La pelea se integra a la explicación:** cada golpe hace avanzar el tema.
+
+- **Regla del golpe con consecuencia.** Todo golpe fuerte produce una consecuencia que *es* el dato del video. Ejemplo del
+  dueño, para «qué tan grande es el universo»: Tin le da a Duda un gancho ascendente y Duda sale despedido; se aleja del
+  planeta, del sistema solar, de la galaxia… mientras Tin y Tan vuelan detrás explicando cada escala. El golpe es la
+  cámara que recorre la comparación.
+- **Tabla que el Motor entrega con cada tema** (entra en la orden de tanda, por video): `dato o paso de la explicación →
+  jugada que lo provoca → qué se ve como consecuencia → qué dice la voz encima`. Si un dato no tiene jugada, o una jugada
+  no tiene dato, se quita o se cambia. La voz sigue diciendo la pregunta y el hecho con su fuente; lo que cambia es que
+  el hecho llega empujado por la pelea.
+- **Jugadas de género.** Se usan los arquetipos de los juegos de pelea famosos (gancho ascendente que levanta, proyectil,
+  patada giratoria, agarre y lanzamiento, combo en el aire, rebote contra la pared, remate): son lenguaje común del
+  género. **No se copia** el nombre de la jugada, el grito, el efecto de sonido, la pose exacta, la interfaz (barras de
+  vida, rótulos de «K.O.») ni los personajes de ningún juego: eso tiene dueño y además cae en el filtro 5b.
+- **Cada tema, otra pelea.** Como la consecuencia depende del dato, la pelea toma un tinte distinto en cada video: en
+  tamaños, el golpe aleja o agranda; en comparaciones, el golpe pone a los dos objetos lado a lado; en cuentas, cada
+  golpe suma uno. Esto es también la condición Q4 (lo que ve el espectador cambia en cada video): el esqueleto y las
+  jugadas salen del banco, la consecuencia no.
+- **Quién hace qué.** El Motor entrega la tabla dato→jugada. Producción construye la jugada en su biblioteca
+  (`banco/DISENO_DE_JUGADAS.md`) con parámetros, para que la siguiente vez salga del banco. El Generador escribe el
+  bloque con la tabla. El Creador revisa que la jugada no rompa la ficha de Tin, Tan y Duda (quién pega, quién recibe,
+  qué puede hacer cada uno).
+- **Hipótesis del equipo, a medir:** que la pelea integrada sube la retención frente a la pelea de adorno. Se compara
+  contra los Shorts ya publicados cuando haya lectura de Studio.
+
 ## 10. El mapa: el estudio como grafo
 
 Idea tomada de Graphify (herramienta que convierte una carpeta en un grafo de conocimiento con un informe que se lee
