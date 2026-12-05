@@ -314,3 +314,15 @@ Estado: solicitud abierta en `video-studio/cambios/2026-12-04_menos_numeros_mas_
 propuestos A15 a A18: una cifra por video, la forma de contar rota, la técnica de animación cambia con causa, más
 elaboración gráfica). No se aplica a `PARAMETROS.md` ni a la biblia hasta que el dueño la vea; el portal toca la regla
 2.1 de la biblia y lo decide él.
+
+Decisión del dueño sobre el portal (2026-12-04): «De otras dimensiones». `PARAMETROS.md` de Tin & Tan pasa a la versión
+2.4 con A15 a A18 y la biblia (privada) admite el portal, con diseño propio y dentro del límite de destellos.
+
+## Video largo que explica el universo de Tin & Tan (pedido del dueño, 2026-12-04)
+
+Textual: «Hay que armar el video donde explica el universo de Tin y Tan, y podría ser el primer video largo, para que
+quien se suscriba pueda entender el contexto».
+
+Estado: pedido recibido por el Generador; sin brief todavía. Toca dos cosas ya escritas: la biblia decía que el primer
+video largo y el video de teorías salían «cuando el dato lo pida» (regresos o comentarios), y las respuestas selladas del
+misterio no se revelan. Qué explica y qué deja sin decir se le presenta al dueño antes de escribir el prompt.

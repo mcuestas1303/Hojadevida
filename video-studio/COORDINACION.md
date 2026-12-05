@@ -926,3 +926,13 @@ del dueño. No publicado.
   cada una. Propuesta del Generador: una técnica nueva por video.
 - **Para el Motor:** la puntuación de tema debería tener en cuenta si el tema se deja contar con imagen y no con cifras.
 - **Pendiente:** Studio pide iniciar sesión; no hay lectura posterior al 2026-11-26 (el short 4 ya tiene una semana).
+
+- **2026-12-04: el dueño eligió el portal «De otras dimensiones».** `PARAMETROS.md` 2.4 (A15 a A18; copia de la 2.3 en
+  `versiones/`); solicitud `cambios/2026-12-04_menos_numeros_mas_narrativa_y_tecnicas.md` aplicada a las reglas, sin aplicar
+  en ningún video. **Para producción:** el portal es una pieza nueva del motor, de diseño propio (no copia el de ninguna
+  obra ajena), con `comprobar_destellos` sin avisos; hace falta su estimación de cada técnica de animación (recorte,
+  boceto, tinta, plano técnico, sombras, tiza). **Para el Creador de personajes:** al cruzar el portal Tin, Tan y `@duda`
+  conservan rasgos y colores; cambia el trazo: conviene una hoja de cada uno por técnica cuando se elija la primera.
+- **2026-12-04: pedido nuevo del dueño: un video largo que explique el universo de Tin & Tan**, posiblemente el primer
+  video largo, «para que quien se suscriba pueda entender el contexto» (textual en `REGLAS_CEREBRO.md`). Sin brief
+  todavía. Es 16:9 («el cuaderno abierto en doble página», A14) y no puede ser un pegado de Shorts.

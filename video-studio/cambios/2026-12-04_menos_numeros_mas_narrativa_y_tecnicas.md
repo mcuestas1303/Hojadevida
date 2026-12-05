@@ -10,7 +10,9 @@
   se me ocurre que haya un portal como los portales para pasar a otras dimensiones y, una vez Tin, Tan y Duda lo pasen,
   el tipo de animación cambia, etc.»
 - **Quién la abre:** el Generador de prompts («todo parte del prompt»).
-- **Estado:** EN REVISIÓN. Nada de esto se aplica a `PARAMETROS.md`, a la biblia ni a un prompt hasta que el dueño lo vea.
+- **Estado:** APLICADA A LAS REGLAS el 2026-12-04; sin aplicar todavía en ningún video. El dueño eligió el portal
+  **«De otras dimensiones»** (opción B). `PARAMETROS.md` pasa a 2.4 (A15 a A18; copia de la 2.3 en `versiones/`) y la regla
+  2.1 de la biblia (privada) admite el portal. El short 5 no se toca. Siguen abiertas las dudas 2 y 3 del final.
 
 ## Qué pide, dicho en requisitos
 
