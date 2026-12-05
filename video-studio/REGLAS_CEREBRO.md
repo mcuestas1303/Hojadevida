@@ -572,23 +572,13 @@ cerebro este vivo y se este informando para elementos de este tipo y lo que ya t
 - **Lección transferible:** el gancho no es solo el tema; también lo es el detalle que el espectador descubre solo. Para
   tenerlos hay que estar informado cada semana, y para no dañar un canal de datos el detalle no puede afirmar nada falso.
 
-## La capa mística: cábala integrada de forma indirecta (dueño, 2026-12-05)
+## Claves de estructura y de número (dueño, 2026-12-05)
 
-Textual, en la conversación del Motor:
-
-«De este video y de los siguientes te dejo la siguiente reglas es que integres de forma indirecta la sabiduria y mística
-de la cabala en numerologia o conceptos no es a enseñar cabala es que quien sepa de mística identifique que ahi hay algo
-mas pensado en ese video por ejemplo la conclusión del video q sea una representación del einsof».
-
-- Vale para el video del universo y todos los siguientes. Método: `MOTOR_DE_CONTENIDO.md` 9i.
-- No se enseña ni se nombra; vive en la estructura y en los números. El dato del video nunca se tuerce por un número.
-- La clave de cada video (qué representa qué) no va al repositorio.
+El dueño dio una regla para el video del universo y los siguientes: una segunda lectura indirecta, que nunca se nombra.
+Sus palabras textuales y el contenido de la regla son secretos del universo y están en la carpeta privada
+(`canales/nostalgia-tin-y-tan/universo/capa_de_claves.md`, que no se sube). Método público: `MOTOR_DE_CONTENIDO.md` 9i.
 - **Lección transferible:** una obra puede tener una lectura para todos y otra para quien sabe; la segunda solo funciona
   si es exacta, discreta y respetuosa, y si nunca estorba a la primera.
-
-### Precisión del dueño sobre la capa mística (2026-12-05)
-
-«Entonces vamos a cruzar temas cabalisticos con cientificos siempre nos basamos en hechos pero alguna simbologia o
-conceptos cabalisticos de forma indirecta». — Cada video cruza ciencia y cábala: el hecho va arriba y con fuente; el
-símbolo, debajo y sin nombrarse.
-
+- **Lección del error (Motor, 2026-12-05):** la primera versión de esta regla se escribió con todas las letras en
+  archivos que se suben a un repositorio público. Lo que es secreto se escribe primero en la carpeta privada; al
+  repositorio solo va el método.
