@@ -160,7 +160,7 @@ vida, «K.O.», «Round 1», «Fight!», contador de combo) de un juego de pelea
 > Llegan en la orden del Motor como **instrucciones exactas de forma y de número, sin su porqué**. El porqué es secreto
 > del universo: no se escribe en el paquete ni en ningún archivo del repositorio.
 
-| Clave | Tipo: estructura / número | Instrucción exacta | Dónde se cumple (bloque y fotogramas) | Cómo se comprueba |
+| Clave | Tipo: estructura / número | Instrucción (objetivo) | Dónde se cumple (bloque y fotogramas) | Cómo se comprueba |
 |---|---|---|---|---|
 | […] | […] | […] | […] | conteo / forma del plano |
 
@@ -175,6 +175,9 @@ vida, «K.O.», «Round 1», «Fight!», contador de combo) de un juego de pelea
    contradecir la lista de «lo que no se afirma».
 6. Un número de la clave no es la cifra única (A15) mientras no aparezca escrito ni dicho.
 7. Pasa el filtro de políticas (5b) como cualquier otro elemento.
+8. **El número se persigue, no se impone** (dueño, 2026-12-05). Es un objetivo: se mide y se reporta en la ficha; una
+   diferencia pequeña no frena. Si cumplirlo limita la acción, el ritmo o la retención, manda la acción y la clave se
+   refleja de otra forma. Lo que sí frena siempre son los puntos 2 a 5.
 
 ## 5. Los recortes (una fila por Short; es la lista que usa Producción)
 
