@@ -3,7 +3,8 @@
 - **Pidió:** el dueño, en la conversación del Creador de personajes. Textual: «Ok ahorita que ya tenés los otros
   estilos cambia a Tin y Tan con base a los estilos; es como que si surgieran más de un tipo de sheets; parecerían
   otros personajes, pero ya sabemos que es Tin y Tan pero con otros estilos».
-- **Estado:** PRUEBA presentada, sin aprobar. Nada de esto es diseño oficial.
+- **Estado:** cinco estilos con el visto bueno del dueño; plastilina retirada. Hojas completas presentadas el
+  2026-12-05, a la espera de su sí. El diseño oficial sigue siendo `palitos.py`.
 - **Costo:** 0 créditos. Todo es código (`herramientas/palitos_variantes.py`).
 
 ## Qué cambia
@@ -33,3 +34,14 @@ El dibujo: proporciones, material y trazo. Hasta ahora solo había cambiado la l
 
 1. ¿Cuáles de las seis variantes valen para seguir?
 2. ¿Para qué las quiere: un estilo por video o por tema, o cambiar el aspecto del canal entero?
+
+## Decisión del dueño (2026-12-05)
+
+Textual: «el único que no me gusta es el de plastilina; los demás me gustan».
+
+- **Plastilina: retirada.** Se borró su hoja y su código.
+- **Papel recortado, collage, neón, caricatura de bloque e isométrico: siguen.** A cada uno se le dibujó la hoja
+  completa de Tan y la de Tin (vuelta, dos poses, cuatro expresiones y el lápiz bumerán): diez hojas en
+  `canales/nostalgia-tin-y-tan/pruebas/2026-12-04_variantes_de_estilo/`, 0 créditos.
+- **Sigue sin responder:** para qué se usan (un estilo por video o tema, o el aspecto del canal). Hasta que lo diga, las
+  hojas no entran a `personajes/*/referencias/` ni cambia ninguna ficha.

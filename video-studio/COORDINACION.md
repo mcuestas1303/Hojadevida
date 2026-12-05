@@ -1124,3 +1124,27 @@ del dueño. No publicado.
 - **Títulos:** once propuestas, todas con 0 errores en `revisar_titulo.py`; no registradas. El título final es de quien
   arma el paquete.
 - **No hecho:** hechos sin comprobar; contraste solo de EE. UU.; Shorts no separados de video largo.
+
+## 2026-12-05 · Motor: evaluadas la lista de 99 nichos y el anuncio de HacksLabs (lectura de Keter)
+
+- **Lectura de Keter:** Drive, «Canal YouTube - Entregas/2026-12-05 Nichos razvanpb y HacksLabs (Keter)»
+  (https://drive.google.com/drive/folders/1ySSWUFDST3sHMWdeA8vbvtnLVmHHNfGE): `informe.md` y `razvanpb_99_nichos.csv`.
+- **Evaluación del Motor:** `video-studio/estudios/2026-12-04_subnichos_y_micronichos.md`, sección 10. La lista no trae
+  fuente: no abre la puerta de demanda ni sube el criterio de pago. Cruzada con la de NexLev, coincide el orden y no
+  las cifras (hasta seis veces de diferencia en un mismo rubro). HacksLabs es una herramienta de pago sin probar:
+  queda para el dueño.
+- **No cambia** el motor ni la tanda 02.
+
+## 2026-12-05 · Creador de personajes: cinco estilos con hoja completa; plastilina retirada
+
+- **Decisión del dueño, textual:** «el único que no me gusta es el de plastilina; los demás me gustan».
+- **Hecho (0 créditos):** plastilina borrada. Papel recortado, collage, neón, caricatura de bloque e isométrico tienen
+  hoja completa de Tan y de Tin (vuelta, poses, cuatro expresiones y lápiz bumerán): diez hojas en
+  `canales/nostalgia-tin-y-tan/pruebas/2026-12-04_variantes_de_estilo/` (`hoja_<estilo>_<tan|tin>.png`), con `informe.md`.
+  Se rehacen con `herramientas/palitos_variantes.py`.
+- **No cambia nada oficial todavía:** `palitos.py` 1.4 sigue siendo el diseño; fichas y `referencias/` sin tocar.
+- **Para Producción:** si el dueño manda usar bloque o isométrico en un video, no caben en el esqueleto de palitos del
+  motor de acción. Papel, collage y neón sí conservan cuerpo de palitos (otras proporciones).
+- **Para el Generador de prompts:** el uso de cada estilo iría en `PARAMETROS.md` del canal cuando el dueño lo defina.
+- **Espera del dueño:** el sí a las hojas y para qué se usa cada estilo. Pendiente mío: redibujar a @duda en los estilos
+  que queden y completar poses.
