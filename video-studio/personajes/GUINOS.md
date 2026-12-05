@@ -49,9 +49,19 @@ Los dos ejemplos del dueño:
 
 ## 3b. Guiños dibujados
 
-| Guiño | Archivo | Estado |
-|---|---|---|
-| Camioneta angular (de broma) | `personajes/guinos/camioneta_angular.png` (1024 × 512, transparente, con borde de tijera); prueba a 86 px de ancho sobre claro y oscuro en `camioneta_angular_prueba_tamano.jpg` | Ensayo de mecanismo para la prueba de empalme. No es pieza de video. Se lee más como coche en cuña que como camioneta: falta la caja trasera |
+Todos salen de `herramientas/cuaderno_espacio.py` (una sola mano: trazo de lápiz con temblor, relleno plano y borde de
+tijera; 15 s y 0 créditos los doce dibujos). PNG con transparencia en `personajes/guinos/`.
+
+| Guiño | Clase | Archivo | Cómo evoca | Lo que no lleva |
+|---|---|---|---|---|
+| Camioneta angular | broma | `camioneta_angular.png` (1024 × 512) | Cuña de caras planas con caja trasera, una línea de trompa a cola, raya de luz | Emblema, nombre, colores |
+| Banderín | broma | `banderin.png` (512 × 768) | Asta torcida, bandera lisa con un cohete de palitos | Letras, logotipo |
+| Descapotable con maniquí | real | `descapotable_maniqui.png` (1024 × 512) | Descapotable bajo en rojo apagado; maniquí de palitos con cabeza lisa, sin cara | Marca, emblema, traje reconocible |
+| Telescopio de espejo hexagonal | real | `telescopio_hexagonal.png` (768 × 768) | Dieciocho hexágonos en mostaza apagado y parasol por capas | Insignias de agencia |
+| Sonda con disco dorado | ilustración del dato (parada 5) | `sonda_disco.png` (1024 × 768) | Plato, dos brazos y un disco mostaza en el cuerpo | Nombre, insignias |
+
+Aviso que sigue en pie (lo dio el Generador): la camioneta y el descapotable evocan a empresas de una misma persona
+real. El dueño decidió que entren los dos; van en planos distintos y nadie los mira ni los nombra.
 
 Primera prueba de empalme (Producción, 2026-12-05): la camioneta salió a 0,25 cabezas y no cumplía el tamaño; se corrige
 al rango de la tabla. El tamaño se mide contra la cabeza de Tin en ese mismo plano, no contra el ancho del cuadro.
