@@ -39,6 +39,42 @@ python herramientas/fabrica.py real <carpeta> entornos_reales/fondos.json person
 Recorta la foto a 1080 × 1920, pone a Tin, Tan y el rival del universo de esa foto como recortes de collage, a la escala
 de la fila (`alto`), pisando donde dice `suelo`, con la sombra tendida hacia donde dice `sol`. Es una imagen fija.
 
+## Cómo deben verse Tin, Tan y el rival sobre un fondo real (regla 0.1, 2026-12-05)
+
+Pedida por el Motor por la regla del dueño «producir o integrar» (`MOTOR_DE_CONTENIDO.md`, 9g). Sale de cuatro pruebas
+de imagen fija (`canales/nostalgia-tin-y-tan/pruebas/2026-12-05_universos_y_fondos_reales/`): es norma de partida, no
+está medida con estadísticas ni probada sobre video.
+
+**La idea:** ellos son de papel y el mundo es real. No se intenta que parezcan reales; se intenta que parezcan
+**recortes de papel puestos dentro de ese lugar**. Eso es lo que los mantiene siendo ellos.
+
+| Qué | Regla | Por qué |
+|---|---|---|
+| Estilo | Recorte: collage o papel recortado. Nunca línea suelta de tinta ni neón sobre foto | La línea fina se pierde sobre una textura real |
+| Borde | Borde blanco de tijera alrededor de toda la figura, de 0,06 a 0,08 radios de cabeza; en el rival, igual | Los separa de cualquier fondo sin tocar sus colores |
+| Color | Los suyos, planos, sin teñir con la luz del lugar. Como mucho se oscurece o aclara **toda** la figura hasta un 12 % | Decisión del dueño (2026-11-26): conservan sus colores |
+| Sombra | Dos: la de papel (corta, pegada a la figura, dentro del borde) y la del piso, tendida hacia donde cae la sombra en la foto, con el mismo borde duro o blando que las sombras reales del cuadro | Sin sombra de piso flotan; con sombra equivocada se ven pegados |
+| Piso | Pisan una superficie que se vea plana en la foto. Sobre rocas, agua o escalones no se apoyan: vuelan, saltan o se pone delante un objeto real recortado | En la prueba de la cueva se ven pegados |
+| Escala | Fija por fondo y dicha en su fila (`alto`). Tin y Tan miden lo mismo; el rival, 1,25 veces, y hasta 1,5 crecido | Si la escala baila de plano a plano, deja de parecer un lugar |
+| Contraste | ≥ 3:1 entre cada cabeza y la zona de la foto donde actúa, medido por fondo. Si no llega, se mueve la figura o se elige otra foto; **no** se cambia su color | Regla de color del canal |
+| Fondo | Se puede desenfocar un poco o bajar su saturación hasta un 20 % para que mande la figura. No se le pinta encima | El fondo es gancho y da sensación de real; el protagonista sigue siendo el cartón |
+| Lo que nunca | Volumen, brillo, degradados o textura fotográfica sobre Tin, Tan o el rival; sombras de color; reflejos | Dejarían de ser de papel |
+| El rival | Su línea va en su color de la hoja (tinta en las claras, fucsia `#FF2BD6` en las oscuras) con el mismo borde blanco. Nunca rojo | Ficha del rival |
+
+**Qué se integra y qué se dibuja** (propuesta del Creador para 9g): se integra de fuera lo que el dibujo de cajas no
+puede dar bien (la Tierra, el espacio, paisajes, monumentos, multitudes, agua, fuego real); se dibuja lo que actúa o se
+rompe (personajes, utilería que reciben golpes, el portal, los rótulos de dato).
+
+## El banco de recursos externos
+
+Vive aquí, en `entornos_reales/`, una sola lista para todos los canales:
+
+- `fondos.json`: una fila por recurso, con `tema` (lista de temas), `tipo` (foto, video, panorámica), `universo` si
+  aplica, y siempre título, autor, licencia, enlace a su página y fecha de bajada.
+- `fotos/`: las imágenes, recortadas y a 1920 px de alto como máximo. **Los videos no se suben al repositorio:** van al
+  Drive y la fila guarda dónde.
+- Bajar un recurso nuevo necesita el sí del dueño, por lista.
+
 ## Límites de hoy
 
 - **Imagen fija.** Sobre video de fondo la mezcla es de Producción (cámara que se mueve, que pasen detrás de un objeto).
