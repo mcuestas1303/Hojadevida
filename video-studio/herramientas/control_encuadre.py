@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Control automático de encuadre y de movimiento del short 5 (copia del control del short 4, con sus planos de detalle; lo pidieron fotografía y animación al revisar la v2).
+"""Control automático de encuadre y de movimiento de un short de acción. Una sola copia para todos los videos (antes se copiaba a cada proyecto).
+Lo propio de cada video (planos de detalle, número de contactos, título) va en `<proyecto>/codigo/video.py`, en `CONTROL`.
 
 Lee lo que el motor escribe al grabar (`pistas.json`: dónde cae cada personaje en el cuadro y en el mundo, fotograma a
 fotograma; `eventos.json`: medidas de cada contacto) y comprueba, sin mirar ninguna imagen:
@@ -11,8 +12,10 @@ fotograma; `eventos.json`: medidas de cada contacto) y comprueba, sin mirar ning
   M1 cada carrera recorre distancia de verdad (u, u/s, px en pantalla, fotogramas por paso) y el pie de apoyo no resbala;
   M2 ningún salto de posición fuera de los contactos;
   M3 cada golpe cae sobre el rival, en su mismo carril, y la estrella no tapa la cara de quien pega;
+  T1 nadie queda con la cabeza tapada por el decorado 6 f o más ni con el cuerpo escondido 24 f o más; T2 Tin y Tan no miden menos del 12,5 % del alto en un plano que no es de detalle;
+  O1 cada objeto clave que declara el guion (`objetos`) está en escena, en cuadro y a la vista; D1 un plano de detalle enseña algo (S2, 2026-12-04: lo que antes solo se veía en las hojas);
   M4 nadie está idéntico más de 8 fotogramas; M5 ningún cuerpo clavado (mano y cabeza casi sin moverse 24 f; revisión de animación de la v3, A1); G1 ninguna clave cruzada en el guion.
-Uso: python3 control_encuadre.py <carpeta de la grabación> [--md salida.md]      (código 1 si hay algún fallo)
+Uso: python herramientas/control_encuadre.py <carpeta de la grabación> --proyecto <proyecto> [--md salida.md]      (código 1 si hay algún fallo)
 """
 import json, math, sys
 from pathlib import Path
@@ -20,7 +23,8 @@ from pathlib import Path
 W, H = 1080, 1920
 ZONA = (705, 1376)            # y: debajo de la tarjeta del dato, encima del subtítulo
 BORDE = 70                    # px: el centro de la cabeza no se acerca más que esto al borde si el personaje está en cuadro
-DETALLE = ('P05', 'P10', 'P12', 'P14', 'P20', 'P21')   # planos de detalle, de impacto (2 f) y héroe: el encuadre corta a propósito
+DETALLE = ()                  # planos de detalle, de impacto (2 f) y héroe: los da CONTROL['detalle'] del video
+ALTO_MIN, ALTO_AVISO = 240, 300   # px de alto de Tin o Tan en un plano que no es de detalle (12,5 % y 15,6 % de 1920)
 QUIEN = {'tin': 'Tin', 'tan': 'Tan', 'duda': 'rival'}
 
 
@@ -42,11 +46,21 @@ def seg_a_punto(a, b, p):
 
 
 def main():
+    global DETALLE
     carpeta = Path(sys.argv[1])
+    AQUI = Path(__file__).resolve().parent
+    pr = sys.argv[sys.argv.index('--proyecto') + 1]
+    PROY = (Path(pr) if Path(pr).is_dir() else AQUI.parent / 'proyectos' / pr).resolve()
+    CFG = {'titulo': PROY.name, 'detalle': (), 'contactos': 0}
+    vp = PROY / 'codigo' / 'video.py'
+    if vp.is_file():
+        import importlib.util
+        sp = importlib.util.spec_from_file_location('video', vp); V = importlib.util.module_from_spec(sp); sp.loader.exec_module(V); CFG.update(getattr(V, 'CONTROL', {}))
+    DETALLE = tuple(CFG['detalle'])
     P = json.loads((carpeta / 'pistas.json').read_text())
     EV = json.loads((carpeta / 'eventos.json').read_text())
     M = EV['medidas']
-    TL = json.loads((Path(__file__).resolve().parent.parent / '05_audio' / 'linea_de_tiempo.json').read_text(encoding='utf-8'))
+    TL = json.loads((PROY / '05_audio' / 'linea_de_tiempo.json').read_text(encoding='utf-8'))
     K = TL['K']
     planos = M['planos']
     def plano(f):
@@ -220,8 +234,63 @@ def main():
         if '--ajuste' in sys.argv: print('   ajuste', c['nombre'], c.get('vector'))
         lineas.append(f"| {c['nombre']} | {c['parte']} | {c['golpe_a_rival_u']:.2f} | {c['dz_u']:.2f} | {c['estrella_a_cabeza_de_quien_pega_u']:.2f} | {'; '.join(mal) or 'bien'} |")
         if mal: fallos.append(f"M3: {c['nombre']}: {', '.join(mal)}")
-    if len(M.get('contactos', [])) < 7:      # short 5: seis golpes y el bloqueo (el short 4 tenía nueve)
+    if len(M.get('contactos', [])) < CFG['contactos']:
         fallos.append('M3: faltan contactos medidos')
+
+    # ------------------------------------------------------------ S2: lo que antes solo se veía en las hojas
+    en_cuadro = lambda d: d['v'] and 0 < d['c'][0] < W and 0 < d['c'][1] < H
+    sec('T1 · Tapados por el decorado (rayo de la cámara a la cabeza y a la cadera)')
+    hay_t = False
+    if P and 'tap' not in P[0]['tin']: lineas.append('La grabación no trae la medida (motor anterior al 2026-12-04).'); avisos.append('T1: sin medida de tapados')
+    else:
+        for q in QUIEN:
+            cab_t = [x['f'] for x in P if plano(x['f']) != 'firma' and not plano(x['f']).startswith(DETALLE) and en_cuadro(x[q]) and x[q]['tap'][0]]
+            cad_t = [x['f'] for x in P if plano(x['f']) != 'firma' and not plano(x['f']).startswith(DETALLE) and en_cuadro(x[q]) and x[q]['tap'][1] and not x[q]['tap'][0]]
+            largos = [t for t in tramos(cab_t).split(', ') if t and '–' in t and int(t.split('–')[1][1:]) - int(t.split('–')[0][1:]) >= 5]
+            if largos: hay_t = True; lineas.append(f"- {QUIEN[q]}, cabeza tapada: {', '.join(largos)}"); fallos.append(f"T1: {QUIEN[q]} con la cabeza tapada por el decorado en {', '.join(largos)}")
+            seguidos = [t for t in tramos(cad_t).split(', ') if t and '–' in t and int(t.split('–')[1][1:]) - int(t.split('–')[0][1:]) >= 23]      # 24 f o más con el cuerpo detrás del decorado: escondido
+            if seguidos: hay_t = True; lineas.append(f"- {QUIEN[q]}, cuerpo escondido 24 f o más: {', '.join(seguidos)}"); fallos.append(f"T1: {QUIEN[q]} escondido detrás del decorado en {', '.join(seguidos)}")
+            elif len(cad_t) >= 12: hay_t = True; lineas.append(f'- {QUIEN[q]}, cuerpo tapado (cabeza a la vista): {tramos(cad_t)}'); avisos.append(f'T1: {QUIEN[q]} con el cuerpo tapado en {tramos(cad_t)}')
+        if not hay_t: lineas.append('Nadie.')
+
+    sec(f'T2 · Tamaño de Tin y de Tan por plano (mínimo {ALTO_MIN} px; aviso por debajo de {ALTO_AVISO} px)')
+    chicos = False
+    for pl in dict.fromkeys(plano(x['f']) for x in P):
+        if pl == 'firma' or pl.startswith(DETALLE): continue
+        al = sorted(x[q]['s'][1] - (x[q]['c'][1] - x[q]['r']) for x in P if plano(x['f']) == pl for q in ('tin', 'tan') if en_cuadro(x[q]) and x[q]['y'] < 0.05)
+        if len(al) < 6: continue
+        med = al[len(al) // 2]
+        if med < ALTO_AVISO:
+            chicos = True; lineas.append(f'- {pl}: {int(med)} px ({med / H * 100:.1f} % del alto)')
+            (fallos if med < ALTO_MIN else avisos).append(f'T2: {pl}: Tin o Tan miden {int(med)} px ({med / H * 100:.1f} % del alto)')
+    if not chicos: lineas.append('Todos los planos por encima del aviso.')
+
+    sec('O1 · Objetos clave que declara el guion')
+    objs = M.get('objetos', [])
+    if not objs: lineas.append('El guion no declara ninguno.')
+    for o in objs:
+        fs = [x for x in P if o['f0'] <= x['f'] <= o['f1'] and 'obj' in x]
+        n = len(fs) or 1
+        esta = sum(1 for x in fs if x['obj'][o['nombre']]['v'])
+        ve = sum(1 for x in fs if x['obj'][o['nombre']]['v'] and not x['obj'][o['nombre']]['tap'] and 40 < x['obj'][o['nombre']]['px'][0] < W - 40 and ZONA[0] - 300 < x['obj'][o['nombre']]['px'][1] < ZONA[1])
+        ok = esta / n >= 0.9 and ve / n >= 0.7
+        lineas.append(f"- {o['nombre']} (f{o['f0']}–f{o['f1']}): en escena {esta / n * 100:.0f} % de los fotogramas; en cuadro y sin tapar {ve / n * 100:.0f} % · {'bien' if ok else 'NO SE VE'}")
+        if not ok: fallos.append(f"O1: {o['nombre']}: en escena {esta / n * 100:.0f} %, a la vista {ve / n * 100:.0f} % (f{o['f0']}–f{o['f1']})")
+
+    sec('D1 · Planos de detalle: algo que mirar (una cabeza, una mano, un arma o un objeto clave dentro del cuadro)')
+    vacios = False
+    for p0 in planos:
+        pl = p0['nombre']
+        if not pl.startswith(DETALLE): continue
+        fs = [x for x in P if plano(x['f']) == pl]
+        if len(fs) < 8: continue        # los cuadros de impacto de 2 f no cuentan
+        def algo(x):
+            if any(x[q]['v'] and 80 < x[q]['c'][0] < W - 80 and 100 < x[q]['c'][1] < H - 100 and not x[q].get('tap', [0])[0] for q in QUIEN): return True
+            if any(x[q]['v'] and pt and 80 < pt[0] < W - 80 and 100 < pt[1] < H - 100 for q in ('tin', 'tan') for pt in (x[q]['m'], x[q]['a'])): return True      # una mano o un arma: primer plano de lo que hace
+            return any(v['v'] and not v['tap'] and 80 < v['px'][0] < W - 80 and 100 < v['px'][1] < H - 100 for v in x.get('obj', {}).values())
+        parte = sum(1 for x in fs if algo(x)) / len(fs)
+        if parte < 0.5: vacios = True; lineas.append(f'- {pl}: solo el {parte * 100:.0f} % de sus fotogramas enseña algo'); fallos.append(f'D1: {pl} no enseña nada ({parte * 100:.0f} % de sus fotogramas)')
+    if not vacios: lineas.append('Todos enseñan algo.')
 
     # M4 quietud
     sec('M4 · Quietud (mano de Tin o de Tan sin moverse más de 8 f estando en cuadro)')
@@ -271,8 +340,8 @@ def main():
                     if q != 'duda' and d['y'] < 0.05: altos.append(d['s'][1] - (d['c'][1] - d['r']))
         lineas.append(f"| {pl} | f{filas[0]['f']}–f{filas[-1]['f']} | {col[0]} | {col[1]} | {col[2]} | {ymin} | {ymax} | {int(sorted(altos)[len(altos)//2]) if altos else '—'} |")
 
-    cab = ['# Control automático de encuadre y movimiento — short 5, animática muda', '',
-           f'Grabación: `{carpeta.name}` · {len(P)} fotogramas · hecho por `codigo/control_encuadre.py`.', '',
+    cab = ['# Control automático de encuadre y movimiento — ' + CFG['titulo'], '',
+           f'Grabación: `{carpeta.name}` · {len(P)} fotogramas · hecho por `herramientas/control_encuadre.py`.', '',
            f"**Resultado: {'PASA' if not fallos else 'NO PASA'}** · {len(fallos)} fallos, {len(avisos)} avisos.", '']
     if fallos: cab += ['Fallos:'] + [f'- {x}' for x in fallos] + ['']
     if avisos: cab += ['Avisos (no bloquean; se miran en las hojas):'] + [f'- {x}' for x in avisos] + ['']
