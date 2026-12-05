@@ -47,6 +47,6 @@ Texto: el de `02_prompt/prompt.md`, sección 7 («Texto para generar cada voz»)
 | Líneas de Tan (4) | Zelda (`b7aaea29-0c88-5925-90c0-8f66754cda53`) | 0,7 | Cotizado; **falta el sí del dueño** |
 | **Total** | | **2,8** | Nada gastado. Previsto en el prompt: ≈ 2,6 a 3,0 |
 
-Pendiente de decidir antes de generar: las cifras y siglas van como en el prompt («GTA 6», «PlayStation 5», «Redemption 2») o en
-letras como en el short 4 («GTA six»); si cambia el texto, se recotiza.
-
+**Decisión de producción:** las cifras van en letras («GTA six», «PlayStation five», «GTA five», «Red Dead Redemption two»), como en el
+short 4, donde la voz salió con 0 diferencias; las palabras habladas son las mismas del prompt. Recotizado con ese texto: mismo costo
+(Tin 2,1 y Tan 0,7; referencias `quote:e6Vl97J_hkmUuE_xSx0_ew` y `quote:ZxPLL4jHbtkptSz5e4pqvQ`).
