@@ -1,59 +1,117 @@
-# Perfil emocional — [TÍTULO]
+# Perfil emocional — How Big Is the Universe?
 
 <!--
-Regla del dueño (2026-11-23). Va en la ficha de cada video o contenido: por cada elemento, qué emoción buscamos
-provocar y cómo esa emoción nos acerca al objetivo. Lo escribe el director creativo (en series infantiles, la
-psicóloga infantil decide las filas que tocan al niño) con lo que aporten fotografía, animación, sonido y edición.
-Reglas para llenarlo:
-- «Qué hacemos» es algo que se puede medir o señalar en el video (hex, segundos, velocidad, nivel), no un adjetivo.
-- Cada emoción lleva su fundamento: fuente con fecha, capítulo del manual, dato propio del canal, o «hipótesis».
-- Cada fila termina en una métrica que dirá si funcionó. Sin métrica no hay fila.
-- El dueño acompaña justo esta parte (ideas y psicología): las dudas emocionales se le llevan a él.
-Los textos entre corchetes se reemplazan; validar_prompt.py no deja pasar corchetes sin llenar.
+Regla del dueño (2026-11-23). Va en la ficha de cada video: por cada elemento, qué emoción buscamos provocar y cómo
+esa emoción nos acerca al objetivo. Lo escribe el director creativo con lo que aporten fotografía, animación, sonido y
+edición. «Qué hacemos» se puede medir o señalar; cada emoción lleva su fundamento; cada fila termina en una métrica.
+validar_prompt.py no deja pasar corchetes sin llenar: por eso aquí los sellos de manual/14 van entre paréntesis.
 -->
 
-- **Objetivo comercial del brief:** [el que fijó el dueño, con sus palabras y la fecha; si no lo ha fijado, se le pregunta antes de seguir]
-- **Cómo se mide ese objetivo y con qué meta:** [métrica, meta o «línea base», plazo]
-- **Público:** [quién, dónde, edad]
-- **Qué queremos que haga al terminar:** [una sola acción principal]
-- **Arco emocional:** [segundo 1 → mitad → final]
+Escrito el 2026-12-05 por el director creativo y comercial, sobre `direccion.md` (plan de 900 fotogramas con la voz
+estimada: los fotogramas se recalculan con la voz real). Los códigos R1, R2… son los del banco de respaldos de
+`video-studio/manual/14_efectos_y_emocion.md`. Sellos: (investigación), (oficio) e (hipótesis del equipo); equivalen a
+los de la sección 0 de ese manual. Ninguna de esas fuentes midió Shorts verticales: que un mecanismo mejore una métrica
+de YouTube es siempre (hipótesis del equipo) hasta medirlo. «Lado A» es la azotea de cartón (f0–f269); «lado B», el
+plano técnico (f276 al final); el cruce es f270 (≈ 9,0 s). **Las filas de color, luz, movimiento, música y efectos de
+sonido llevan la intención y los límites; las dosis exactas las cierran fotografía, animación y sonido en sus secciones
+de la dirección, que hoy están abiertas, y entonces se completa esta tabla.**
+
+- **Objetivo comercial del brief:** entrar al Programa de socios de YouTube lo antes posible (lo fijó el dueño el 2026-11-23).
+- **Cómo se mide ese objetivo y con qué meta:** vistas calificadas de Shorts y suscriptores (los umbrales del Programa). En este video: porcentaje de la audiencia que llega al final por encima del short 4 a la misma edad (el short 4 llega con cerca de un tercio); porcentaje medio visto mayor que el del short 4; ningún escalón de caída en el cruce (f264–f275) ni en el pedido de suscripción (f290–f317); fila «SHORTS» presente; ningún aviso. Suscriptores por mil vistas, comentarios y compartidos: línea base. Lecturas a 48 horas, 7 días y 28 días. Este video dice si el conjunto de cambios retiene más; no dice cuál de ellos.
+- **Público:** el que mide la API (2026-12-04): mayoría hombres de 25 a 44 años, con cerca de un quinto de 13 a 17; EE. UU. primero, luego Filipinas e India; teléfono, y cerca de un tercio de las vistas en tableta y televisor.
+- **Qué queremos que haga al terminar:** suscribirse (una sola invitación, con voz, de ≈ 0,9 s, justo después del cruce).
+- **Arco emocional:** **curiosidad** del segundo 0 al ≈ 4,9 (la pregunta, el rival que trepa, una respuesta que abre otra) → **curiosidad que sube a determinación** del ≈ 4,9 al ≈ 9,2 (el telescopio, el círculo de lo visible, el portal, el salto) → **asombro** del ≈ 9,2 al ≈ 23,8 (otro mundo, la esfera, la única cifra, el suelo que se estira, los puntos que son galaxias) → **vértigo tranquilo** hasta el final (la cámara se aleja, nadie sabe, la pregunta se va hacia el papel sin dibujar) y curiosidad que vuelve con el lápiz lanzado.
+
+## Lo que muestra la imagen que la voz no dice (A18), tramo por tramo
+
+| Tramo | f | Idea visual | Lo que la imagen dice y la voz calla | Emoción | Métrica |
+|---|---|---|---|---|---|
+| 1. Pregunta | 0–69 | El rival trepa por el borde de la página; el telescopio ya está ahí | La pregunta viene de fuera y el instrumento la estaba esperando | Curiosidad | «Se quedó a mirar»; retención en los segundos 1 a 3 |
+| 2. Lo que se alcanza a ver | 70–269 | Subjetivo por el ocular: un círculo con cielo y nada fuera; el círculo se mueve con quien mira | El límite es de la mirada y va centrado en uno; fuera no hay negro, hay papel sin dibujar. Tin y Tan cruzan por decisión | Curiosidad que sube | Retención en los segundos 5 a 9 |
+| 3. La cifra | 276–425 | Un compás dibuja la esfera alrededor de los tres; todas las cotas vacías menos una | Es un diámetro, ellos están en el centro, sale de un instrumento (es un cálculo) y es lo único que se puede escribir | Asombro | Retención en f358–f452 |
+| 4. La paradoja | 426–599 | Un punto de luz camina con paso parejo mientras los cuadros del suelo se ensanchan | La luz no corrió más: creció el suelo, en todas partes; el lugar de salida ya no está donde estaba. Nada adelanta a la luz | Sorpresa de entender | Retención en f440–f555 |
+| 5. Lo que hay dentro | 600–735 | La cámara se acerca a una salpicadura y es una galaxia; al alejarse, todas lo son | La escala y la cantidad, sin contarla: cuanto más lejos se mira, más hay | Asombro | Retención y picos en f640–f730 |
+| 6. Final abierto | 736–899 | La cámara se aleja; fuera de la esfera el plano no sigue; el rival sale como humo; una cota sin segundo extremo | Lo que nadie sabe no es oscuridad: es papel sin dibujar. La pregunta no fue vencida, se fue hacia allí | Vértigo tranquilo | Porcentaje que llega al final; caída o no en f800–f861 |
 
 ## Emoción buscada, elemento por elemento
 
 | Elemento | Qué hacemos (medible) | Emoción que busca provocar | Fundamento | Cómo nos acerca al objetivo | Métrica que lo dirá | Riesgo si se pasa de la raya |
 |---|---|---|---|---|---|---|
-| Contenido (tema e idea) | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
-| Gancho (primer segundo y portada) | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
-| Estructura y giro | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
-| Personajes y actuación | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
-| Perfil de colores | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
-| Animaciones y movimiento | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
-| Efectos de luz | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
-| Velocidad del video (ritmo de cortes) | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
-| Velocidad del audio (voz) | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
-| Voces (timbre y trato) | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
-| Música | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
-| Efectos de sonido | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
-| Texto en pantalla y tipografía | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
-| Cierre y bucle | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
-| Título y descripción | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
+| Contenido (tema e idea) | La pregunta medida «how big is the universe» respondida con doce líneas y **una sola cifra** (A15): solo se mide lo que se ve; la mejor estimación es de unos 93 mil millones de años luz; el espacio se estiró mientras la luz venía; está lleno de galaxias; nadie sabe el tamaño del resto | Curiosidad que se paga con asombro, y respeto por lo que no se sabe | R28 (investigación): brecha de información. R37 (investigación): asombro ante lo que es mucho mayor que uno. Dato de búsqueda: única pregunta completa de las medidas que se busca todas las semanas y primera sugerencia de su inicio en YouTube (Trends y autocompletado; Generador, 2026-11-26 y 2026-12-04). Pedido del dueño (2026-12-04): los números repetidos aburren | Un tema que se busca todo el año trae vistas calificadas; un nicho de ciencia junta suscriptores que valen para el video largo | «Se quedó a mirar»; vistas calificadas a 48 horas y 7 días; fila «SHORTS» | Que «solo lo observable» se sienta como respuesta a medias: por eso la cifra llega en ≈ 12 s y el título avisa de «la parte que nadie puede medir» |
+| Gancho (primer segundo y portada) | Fotograma 0: «The Universe: How Big?» y «Facts, Checked», telescopio de cartón al centro, el lápiz en el aire que Tan atrapa en f10; voz de Tan desde f14 con la pregunta tal como se busca; el rival trepa por el borde izquierdo en f30; Tin responde desde f72 con un límite, no con el dato | Curiosidad y orientación; una segunda brecha («¿cuál parte?») antes de cerrar la primera | R28 y R10 (investigación): la incertidumbre despierta curiosidad y lo nuevo dispara la orientación. Dato del canal: el arranque con pregunta y rival dio la mejor proporción de vistas interesadas (short 4, API del 2026-12-04) y el short 4 recibió tráfico de búsqueda por la pregunta de su gancho. Que una respuesta que abre otra retenga más: (hipótesis del equipo) | Todo se juega en la primera tanda de reparto del feed: sin quedarse no hay vista calificada | «Se quedó a mirar» frente a «descartado»; retención en los segundos 1 a 5 | Que la portada sin cifra parezca vaga: se compara con los videos que la llevaban. Abrir tres incógnitas a la vez: en el gancho solo hay dos |
+| Estructura y giro | Documental abierto (A16): lo que se sabe, cómo se sabe y lo que nadie sabe. El giro no es un dato: es el cruce en f270, tras el que cambia cómo está dibujado todo. Una imagen nueva cada ≈ 2,7 s o menos (lista en la dirección, 2.4). El rival no es vencido: sale | Asombro en el giro; al final, asombro sin resolver | R35 (investigación): la sorpresa es la diferencia con lo esperado. R10 (investigación): lo repetido pierde efecto, por eso cada pico es de otra naturaleza (pelea, dibujo, viaje de cámara). R34 y R48 (investigación, con el límite de que no son videos): pico y final pesan en el recuerdo. R51 (investigación): quien no soporta lo ambiguo siente el final abierto como falta; por eso la pregunta del gancho sí se responde con la cifra y lo que queda abierto es una pregunta distinta | Ataca el problema medido del short 4 (engancha y luego pierde gente) y hace este video distinto de los dos anteriores (política de contenido repetitivo) | Porcentaje que llega al final frente al short 4; porcentaje medio visto; curva entre ≈ 7 y ≈ 11 s | Que el cruce parezca otro video pegado: la causa se ve (Tin enfoca) y los colores de Tin y Tan no cambian. Que el final suene a misterio inventado: se dice «nobody knows» y nada más |
+| Personajes y actuación | Tan hace cinco preguntas cortas; Tin responde sin adjetivos. Antes de saltar, Tan mira a Tin y Tin asiente una vez (f262–f269): cruzan por decisión. Tin mide con un compás en vez de pegar. El rival falla tres veces por su cuenta (f84, f170, f520), nunca los alcanza y se va solo | Simpatía y complicidad; valentía tranquila; el rival cae bien | R24 (investigación): la intención se lee en el movimiento. R22 (oficio): anticipación. R36 (investigación): violación benigna, el daño de dibujo se percibe inofensivo. Ficha del rival: nunca da miedo. Que el apego a los personajes traiga suscriptores: (hipótesis del equipo) | A Tin y a Tan es a quienes se suscribe la gente; el brief pide que se les reconozca la próxima vez | Suscriptores por mil vistas; comentarios que nombran a Tin, a Tan o al rival | Que el portal los arrastre y parezcan víctimas, o que el rival deshecho en humo parezca muerte: sale entero de forma, con su rizo y sus dos huecos visibles hasta el último fotograma |
+| Perfil de colores | Hoja Noche, paleta B, en el lado A; azul de plano técnico en el lado B (hex por cerrar: fotografía). Tin y Tan con sus colores en los dos lados; el rival en fucsia neón. **Un solo acento y solo en la cifra**; la cota con «?» va en línea neutra | Concentración; «lo resaltado es lo único medido»; continuidad al cruzar | R33 (investigación): el único elemento distinto se mira primero y se recuerda. R27 (investigación): lo que se lee fácil se cree más. R26 (investigación): reconocer los mismos colores de Tin y Tan. Que el azul de plano se asocie a medida y precisión: (hipótesis del equipo) | El ojo va a la cifra, que es el pago del video; y el espectador no se pierde al cambiar la técnica | Retención en f358–f452; `revisar_color.py` en los dos lados; escalón o no en f264–f275 | Dos hojas oscuras seguidas con el short 5: el primer cuadro podría parecerse en el feed (lo cuida fotografía). Fucsia, acento y azul cercanos para un daltónico: se miden |
+| Animaciones y movimiento | Lado A: pelea con peso, tres piezas que se rompen y se quedan rotas, carrera con desplazamiento real. Lado B: el movimiento se anuncia con líneas de construcción y sigue arcos de compás (por cerrar: animación). Un compás que dibuja la esfera en 45 f; cuadros que se ensanchan en 70 f; un punto de luz de paso parejo | Expectativa y descarga en el lado A; en el lado B, la satisfacción de ver cómo se construye algo | R22 (oficio): anticipación y arcos. R23 (investigación, resumen): los cambios de velocidad dan vida. R1, R2 y R3 (investigación): profundidad en el lado A. R28 (investigación): un trazo a medio hacer abre curiosidad. Que un cambio de manera de moverse se lea como «otro mundo»: (hipótesis del equipo) | Es el pedido del dueño: hechos reforzados con animación y videos más elaborados; da una razón para seguir en cada tramo | Retención en cada contacto (f84, f104, f170, f318, f520, f640, f724, f790) y en f296–f340 y f470–f540 | Que el lado B se sienta frío o lento tras la pelea: lleva cinco contactos y dos movimientos de cámara. Que el suelo que se estira no se entienda sin sonido: se prueba primero |
+| Efectos de luz | Fuego plano pequeño desde f84, única luz cálida, que el portal se lleva al abrirse. Portal de diseño propio, con interior del azul del lado B, sin blanco puro ni claro a pantalla completa; máximo 3 destellos por segundo. Un estallido de puntos de tinta en f640–f646. Fuera de la esfera, papel sin dibujar que no es un claro. Dosis: fotografía y animación | Sobresalto leve al abrirse el portal; asombro al cruzar; calma al final | R35 (investigación): sorpresa. R42 y R43 (investigación): límite de destellos. R44 (investigación): atravesar la escena puede marear, por eso una sola vez y en 12 f. Que cruzar provoque sensación de viaje: (hipótesis del equipo) | Un cruce que se nota sin riesgo de salud ni de aviso | `comprobar_destellos` sin avisos en f236–f289 y en f640–f646; retención en f264–f275 | Un portal brillante sobre hoja oscura deslumbra más que sobre papel: se mide en esta paleta. Que se parezca al portal de una obra ajena: se escribe en qué se diferencia |
+| Velocidad del video (ritmo de cortes) | Un pico denso de pelea (tres contactos en ≈ 2,9 s), un cruce de 12 f, un pico de asombro con la cifra quieta 90 f, un plano largo de planta, un respiro sin voz de ≈ 1,5 s, un pico de cámara y una salida lenta con alejamiento. Número de cortes: lo cierran fotografía y edición, entre 8 y 25 | Urgencia al principio; tiempo para mirar después; vértigo al final | R18 (oficio): planos cortos dan urgencia y largos, calma. Cap. 01, fila «Asombro (wow)»: ritmo lento y plano amplio (oficio). R10 (investigación). Picos y respiros, cap. 11 (hipótesis del equipo) | El asombro necesita tiempo de pantalla; la novedad constante evita la caída de la segunda mitad | Curva de retención por segundo; línea plana en f556–f599; porcentaje medio visto | Que la salida lenta se sienta como final anticipado y se deslice antes de la última línea: por eso el rival sale y la cota aparece después de f800 |
+| Velocidad del audio (voz) | Voz al 110 %, siempre igual; plan con el ritmo medido del short 4 (≈ 4,4 sílabas por segundo); ≈ 653 f de voz en 900; voz callada en f260–f289 (cruce), f556–f599 y f782–f799 | Claridad y confianza; el silencio de voz agranda el cruce y el remate | R27 (investigación). Silencio antes del dato o del remate (oficio; manual 14, tabla 2.8). Velocidad elegida por el dueño el 2026-11-21; medidas de voz del short 4 (dato del canal) | Se entiende a la primera (la repetición no es vista calificada) y deja que la imagen trabaje | Retención en la línea 6 (f322–f417) y en la línea 12 (f800–f861) | Que «ninety-three billion light-years» suene atropellado: se escucha antes de aprobar y no se regenera sin el sí del dueño |
+| Voces (timbre y trato) | Tan con Zelda y Tin con Kevin (elegidas por el dueño), una generación cada una. Tin no opina y dice «our best estimate»; la última línea se dice llana, sin tono de misterio | Familiaridad y confianza; honestidad | R26 (investigación): lo ya oído gusta más. R27 (investigación). Que decir «estimate» dé más confianza que una cifra seca: (hipótesis del equipo) | Reconocer al canal; que el dato se crea aunque sea una estimación | Espectadores que regresan; suscriptores por mil vistas; comentarios que discuten la cifra | Que «Nobody knows» suene a suspenso de película: sería insinuar. Se dice bajo y seco |
+| Música | Sin melodía reconocible, atenuada bajo la voz; baja o calla en f318–f357 (antes de la cifra) y en f782–f799 (antes del remate); si cambia de carácter al cruzar, lo decide sonido | Energía contenida en el lado A; amplitud en el lado B; expectación en los silencios | R39 (oficio). R10 (investigación): el cambio brusco es novedad. Cap. 01, fila «Asombro (wow)»: sonido que se abre (oficio). Que el cambio de música ayude a leer el cambio de mundo: (hipótesis del equipo) | Empuja hacia la cifra y hacia el final sin tapar la voz | Retención en f318–f420 y en f770–f861; `revisar_voz.py` sin palabras perdidas | Que tape el pedido de suscripción; que recuerde a música ajena de películas de espacio |
+| Efectos de sonido | Dos materiales: cartón, noche y fuego en el lado A; otro material en el lado B (propuesta: lápiz sobre papel de dibujo y clics de instrumento). Sonido propio del portal con subida antes de f264. Cada contacto con su golpe. `papel_rasga` y caída del paraguas, bajos, en f566–f583. Catálogo y niveles: sonido | Impacto; «estamos en otro sitio» al cruzar; extrañeza leve y breve cuando cae el objeto | R39 (oficio): el sonido es la mitad del efecto. R35 (investigación). Subida antes de la revelación (oficio; manual 14, tabla 2.8). Que el cambio de material se perciba como cambio de mundo: (hipótesis del equipo) | El cruce se entiende también por el oído; el objeto que cae no debe costar retención | Curva entre ≈ 7 y ≈ 11 s; curva entre ≈ 17 y ≈ 21 s | Sonidos sintéticos pobres o iguales: nadie del equipo los ha oído; hace falta la escucha de una persona. Un portal estridente asusta |
+| Texto en pantalla y tipografía | Letra del canal. **Una sola cifra escrita:** «≈ 93 billion light-years», quieta 90 f, con el apoyo «observable universe · model estimate». Todas las demás cotas, con la casilla vacía. Una cota abierta con «?» al final, quieta 39 f. Subtítulos en español quemados; el de la cifra dice «93 mil millones» | Claridad; el peso de un único número; honestidad sobre lo que no se mide | R33 (investigación): entre casillas vacías, la única llena se mira y se recuerda. R27 (investigación). Pedido del dueño de subtítulos en español (2026-11-24) y de una sola cifra (2026-12-04). Dosis de la tabla 2.7 del manual 14 (hipótesis del equipo) | Se sigue sin sonido y en televisor; la cifra única es lo que se puede citar y compartir | Retención en f358–f452 y en f826–f869; compartidos por mil vistas (línea base) | Que las casillas vacías parezcan un error de render: tienen sus dos flechas y la misma forma que la llena. Que «?» se lea como broma: va en línea neutra y pequeña |
+| Cierre y bucle | Alejamiento; «Nobody knows how big the rest is.»; el rival sale como humo hacia el papel sin dibujar (f806–f819); asterisco; cota abierta; Tan lanza el lápiz. El cierre ocurre en el lado B: **cómo empalma con el fotograma 0 está pendiente de una solicitud de cambio** (dirección, 9.1). La invitación no está aquí: va en f290–f317 | Vértigo tranquilo y ganas de comentar; reconocimiento del canal | R37 (investigación). R34 y R48 (investigación): el final pesa. R32 (investigación): lo que activa se comparte más; que este final active y no apague: (hipótesis del equipo). R26 (investigación) para la firma. R49 no se usa: lo inacabado no se recuerda mejor | Un final que deja algo que contestar puede abrir los comentarios, que hoy están en cero, sin pedirlos con voz | Porcentaje que llega al último segundo; comentarios; caída o no en f800–f861 | Tercer video seguido que termina en «no se sabe»: puede cansar o parecer evasiva. Que el asombro se vuelva angustia en el tramo de 13 a 17: el final es claro, lento y sin oscuridad |
+| Título y descripción | Título candidato «How Big Is the Universe? The Part Nobody Can Measure» (pasa `revisar_titulo.py` con 0 errores y 2 avisos, 2026-12-05); sin cifra. Descripción (comercial): la respuesta en la primera línea, la misma cifra con «≈», fuentes con fecha, «no creado para niños» | Curiosidad y confianza | `comercial/titulos.md`; R28 y R27 (investigación); filtros F8 y F9 del brief | El título lleva la frase que se busca y promete lo que el tramo 6 entrega | «Se quedó a mirar»; tráfico de búsqueda; ningún aviso | Que «nobody can measure» se lea como anticiencia: la descripción dice qué sí se estima y con qué fuentes |
+
+Fuera de los quince: **el universo del canal** no busca emoción en quien no lo nota (hipótesis del equipo). Suma 44 f de
+eventos activos, sin voz ni texto; su métrica es que la curva no baje en el segundo en que cae el objeto (≈ 19,0 s), y
+los comentarios que nombren una pista. **La firma del lápiz** lleva su perfil fijo (`FIRMA_LAPIZ_BUMERAN.md`, 1.3):
+reconocimiento y ganas de volver; aquí su cierre depende de la solicitud de cambio.
 
 ## Emociones que NO queremos provocar
 
-- [emoción, por qué la evitamos y dónde hay riesgo de que aparezca]
+- **Miedo o angustia ante lo inmenso:** el asombro está «en el límite del miedo» (R37). Se evita con un final lento, claro y sin oscuridad: fuera de la esfera hay papel, no un vacío negro; el rival no amenaza; nadie cae al vacío.
+- **Aburrimiento por cifras:** es la razón de ser del video. Una sola cifra; ninguna cota lleva número.
+- **Engaño:** que el título parezca prometer el tamaño total. La voz dice «the part we can see», «our best estimate» y «nobody knows».
+- **Sensación de misterio fabricado o de teoría:** nada de «some say», nada dibujado fuera de la esfera, ninguna música de suspenso en la última línea.
+- **Desorientación en el cruce:** que parezca otro video. Los colores de Tin y Tan, sus voces, la letra y la franja de subtítulos no cambian, y la causa del cruce se ve.
+- **Parecido con una obra ajena:** el portal es diseño propio en forma, color y sonido.
+- **Crueldad:** nadie golpea a un caído; sin sangre ni rojo sobre el rival; el rival no muere, se va.
+- **Súplica:** una sola invitación, de cuatro sílabas, sin promesa ni recompensa.
+- **Mareo o molestia visual:** un solo cruce de 12 f, destellos dentro del límite, cuadrícula medida para que no parpadee al estirarse.
 
 ## Para la ficha de entrega (`ficha.json`, campo `emociones`)
 
 ```text
-[objetivo, arco, y una línea por elemento: «elemento: emoción → cómo ayuda → métrica»]
+Objetivo: entrar al Programa de socios lo antes posible (dueño, 2026-11-23). Arco: curiosidad (0-4,9 s) → curiosidad que sube a determinación (4,9-9,2 s; cruce en 9,0 s) → asombro (9,2-23,8 s) → vértigo tranquilo y curiosidad que vuelve (23,8-30,0 s).
+contenido: curiosidad pagada con asombro (una sola cifra, lo demás con imagen) → vistas calificadas → se quedó a mirar
+gancho: curiosidad y orientación (la pregunta tal cual, rival que trepa, respuesta que abre otra) → baja los descartes → se quedó a mirar y retención en los segundos 1 a 5
+estructura y giro: asombro (documental abierto; el giro es el cruce) → sostiene la segunda mitad → porcentaje que llega al final frente al short 4
+personajes y actuación: simpatía y valentía tranquila (cruzan por decisión; Tin mide) → apego → suscriptores por mil vistas
+colores: concentración; acento solo en la cifra; mismos colores de Tin y Tan en los dos lados → el ojo va al pago y no se pierde al cruzar → retención en f358-f452
+animaciones: descarga en el lado A y construcción en el lado B (compás, suelo que se estira) → una razón nueva en cada tramo → retención en cada contacto y en f470-f540
+efectos de luz: sobresalto leve y asombro en el portal, sin blanco puro → cruce visible sin riesgo → comprobar_destellos y retención en f264-f275
+velocidad del video: urgencia, luego tiempo para mirar, luego vértigo → asombro con tiempo de pantalla → curva por segundo
+velocidad del audio: claridad (voz al 110 %, tres silencios de voz) → se entiende a la primera → retención en las líneas 6 y 12
+voces: familiaridad y honestidad (Zelda y Kevin; «our best estimate») → reconocer el canal → espectadores que regresan
+música: energía contenida, amplitud y silencio antes de la cifra y del remate → empuja a los dos pagos → retención en f318-f420 y f770-f861
+efectos de sonido: impacto y cambio de material al cruzar → el cruce se entiende por el oído → curva entre 7 y 11 s
+texto: claridad y peso de un único número (cotas vacías menos una; cota abierta) → se sigue sin sonido y se puede citar → retención en f358-f452
+cierre y bucle: vértigo tranquilo y ganas de comentar (el rival sale; asterisco) → comentarios y regreso → porcentaje que llega al final
+título y descripción: curiosidad y confianza → se quedó a mirar sin avisos → se quedó a mirar; avisos
 ```
 
 ## Preguntas para el dueño
 
-- [lo emocional o psicológico que el equipo no debe decidir solo]
+- **Terminar por tercera vez en «no se sabe».** El short 4 cerró en «no está anunciado», el 5 en «no hay fecha» y este en «nadie sabe». Aquí es la forma que usted pidió (documental abierto) y es la verdad del tema; aun así, tres seguidos pueden cansar o volverse la marca del canal. ¿Quiere que el siguiente cierre con respuesta completa?
+- **Asombro sin resolver con un quinto del público de 13 a 17.** El equipo apuesta por un vértigo tranquilo: claro, lento, sin oscuridad. Si al ver la prueba siente que deja inquietud y no ganas de saber más, se cambia el último plano.
+- **El pedido de suscripción justo al llegar al otro mundo.** Dura menos de un segundo y va en movimiento, pero cae en el momento más nuevo del video. Si al verlo le rompe la emoción del cruce, se mueve a después de la cifra y se mide en otro video.
+- **El rival que se va por su cuenta.** Aquí la pregunta no pierde: se marcha hacia lo que no se sabe. Es una idea sobre su personaje; si prefiere que siempre sea vencido, cambia el final.
+- **La firma del lápiz al otro lado del portal.** El video termina en plano técnico y empieza en cartón: el bucle cambia de dibujo. Va en una solicitud de cambio aparte; es su firma y la decide usted.
 
 ## Después de publicar
 
 | Métrica | Meta | Resultado a 7 días | Resultado a 28 días | Qué elemento se ajusta |
 |---|---|---|---|---|
-| [ ] | [ ] | [ ] | [ ] | [ ] |
+| Porcentaje que llega al final | Por encima del short 4 a la misma edad | pendiente | pendiente | Estructura: el conjunto de A15 a A18 |
+| Porcentaje medio visto | Mayor que el del short 4 | pendiente | pendiente | Ritmo; duración |
+| Se quedó a mirar (48 horas) | Línea base frente al short 4 | pendiente | pendiente | Gancho: portada sin cifra, entrada del rival, respuesta que abre otra |
+| Curva entre ≈ 7 y ≈ 11 s | Sin escalón en el cruce (f264–f275) ni en el pedido (f290–f317) | pendiente | pendiente | Portal y cambio de técnica; lugar y largo del pedido (este video no los separa) |
+| Retención en f358–f452 | Línea plana mientras la cifra está quieta | pendiente | pendiente | La cifra única; el compás y la esfera |
+| Retención en f440–f555 | Sin caída en la explicación sin números | pendiente | pendiente | El suelo que se estira |
+| Curva entre ≈ 17 y ≈ 21 s | Sin escalón en el segundo del objeto que cae | pendiente | pendiente | El paraguas: lugar, duración, sonido |
+| Retención en f640–f730 | Pico visible | pendiente | pendiente | El punto que es galaxia |
+| Retención en f800–f861 | Sin caída al oír «Nobody knows» | pendiente | pendiente | El final abierto y cómo se dice |
+| Suscriptores por mil vistas | Línea base | pendiente | pendiente | Pedido tras el cruce frente a pedido a mitad (short 5) |
+| Comentarios y compartidos | Línea base (hoy, cero) | pendiente | pendiente | Final abierto; cota con «?»; universo |
+| Avisos y fila «SHORTS» | Ningún aviso; fila presente | pendiente | pendiente | Si hay aviso, se detiene y se le lleva al dueño |

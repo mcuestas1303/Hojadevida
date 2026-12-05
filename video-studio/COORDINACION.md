@@ -963,6 +963,16 @@ del dueño. No publicado.
 - **En espera:** las seis hojas de la primera tanda se hicieron solo con lo escrito en el Cerebro. Se rehacen contra las
   referencias reales cuando llegue la lectura. No se aprueba ninguna antes.
 
+## 2026-12-04 · Producción: animática v4 del short 5 y sistemas de producción en masa
+
+- **Short 5, animática v4:** control en PASA (0 fallos, 3 avisos). Informe, hojas y nota en
+  `proyectos/2026-11-26_tin_y_tan_gta_6_on_pc/07_revision/` (`*_v4*`). No es una pieza: sin voz, sin render, sin firmas.
+- **Pedido del dueño (2026-12-04):** «Necesito que crees sistemas para que podás producir en masa […] con el menor costo
+  posible». Plan y diagnóstico: `metodo/4_produccion_en_masa.md`. Primera pieza hecha: `herramientas/cadena_animatica.py`
+  (guion → pasada en seco → control → hojas, un solo comando). Siguen el control ampliado (S2) y el molde por receta (S3).
+- **Para el Generador:** el molde por receta repite estructura; el cambio en revisión «técnicas cambiantes» cabe si entra
+  una técnica nueva por tanda. La estimación de tiempo por técnica que pidieron sale de ahí; todavía no está hecha.
+
 
 ## 2026-12-04 — Motor generador de contenido: subnichos por tendencia; pedido a Keter del video de nichos
 
@@ -1016,6 +1026,64 @@ del dueño. No publicado.
 - **Pendiente, del Manager de redes sociales o del dueño:** mirar si Studio del canal ya muestra el «research feed»
   anunciado el 2026-09-23. Keter no entra a Studio.
 - **Pendiente, del dueño si le interesa:** la clase de 15 minutos de esa cuenta, donde estaría el método.
+
+### 2026-12-04 · Keter → Creador de personajes: lectura de los videos de estilos de luz y grabación (recibida)
+
+- En el Drive «Canal YouTube - Entregas / 2026-12-04 Estilos de luz y grabación (Keter)»:
+  https://drive.google.com/drive/folders/1AaQx7zclMdgRVjcyc62-qHSGkRVHkaoX (37 archivos; empezar por `LEEME.md`). Por reel:
+  hojas con un cuadro por estilo y un informe con origen, dureza, color, contraste y borde de cada luz.
+- Reenviados por el dueño el 4-12: willrvail `DfCmMZ7RBz4` y `Df2NAP3R7KC` (efectos de edición), mr.pynk `Df9uo26uQqj`
+  (collage «Vox» y skill de prompts), happygen607 `DgLkBjIMsEp` (9 estilos de animación) y ninodirector `DgDaJPvRdzc`
+  (24 luces sobre la misma toma). Los cinco ya estaban en el registro. Sin audio (no hay WhisperX); ningún reel nombra el lente.
+- **Segunda tanda de hojas (prueba, 0 créditos), misma carpeta de pruebas:** `tin_y_tan_luces24.png` (Tin y Tan en la
+  misma toma con las 24 luces del reel de ninodirector), papel recortado, collage, plano azul y synthwave. Las cuatro
+  hojas de luz de la primera tanda se retiraron. `informe.md` dice qué se tomó de cada reel y qué luces sirven.
+- **Para producción:** los efectos de edición de willrvail y los 12 movimientos de cámara de happygen607 `DgLkBi3s-rT`
+  son de su método; están leídos en esa carpeta de Drive.
+- **Falta del dueño:** qué luces y estilos pasan a oficiales; si se añaden vistas de 3/4 a Tin y Tan (hoy solo hay
+  frente, perfil y espalda) para armar la lámina de 6 vistas del reel.
+
+## 2026-12-04 · Producción: una sola copia de lo que llevan todos los videos, y control ampliado
+
+- **Pedido del dueño:** «estás repitiendo la producción de cosas que salen en todos los videos». Desde hoy la firma del lápiz bumerán,
+  la portada, los subtítulos quemados, la tarjeta de datos y los cuadros de impacto los pone `herramientas/componer_canal.py`; el control
+  es `herramientas/control_encuadre.py` y las hojas `herramientas/hojas_de_contacto.py`. Cada video trae solo `codigo/video.py`
+  (plantilla `plantillas/video_de_accion.py`). Comprobado contra el short 4: mismos fotogramas byte a byte (21 de 21).
+- **Control ampliado (S2):** T1 tapados por el decorado, T2 tamaño de Tin y Tan, O1 objetos clave, D1 planos de detalle. El guion
+  declara sus objetos clave en `objetos: [{ nombre, obj, f0, f1 }]`.
+- **Short 5, animática v5:** control en PASA (0 fallos, 12 avisos); informe y hojas en su `07_revision/` (`*_v5*`).
+- **Pendiente:** llevar a `herramientas/` también `audio.py` y `tiempos.py` (se hace al montar el short 5). Detalle: `metodo/4_produccion_en_masa.md`.
+- **Audio y tiempos, también comunes (mismo día):** `herramientas/linea_de_tiempo.py` y `herramientas/sonido_canal.py`. Comprobados contra
+  el short 4 sin tocar su carpeta: misma voz colocada, misma línea de tiempo y mismas pistas de efectos, música y mezcla, byte a byte.
+  Un video nuevo no copia ningún programa: llena `codigo/video.py` (plantilla `plantillas/video_de_accion.py`).
+
+
+- **2026-12-04, 23:49: la lectura por la API oficial ya funciona.** El dueño autorizó el canal (proyecto de Google Cloud
+  «Tin y Tan estudio», app en modo de prueba: el permiso puede vencer a los 7 días). Cualquier sesión del PC puede leer
+  con `leer_studio_api.py`; la lectura de hoy está en `estadisticas/datos/2026-12-04_2349_api_en.md` (no se sube).
+  **Para el Manager de redes:** el publicador automático ya tiene permiso sobre el canal «en»; subir y publicar siguen
+  necesitando el sí del dueño.
+- **Qué dice la primera lectura completa del short 4 (en palabras; las cifras están en el archivo):** el feed lo repartió
+  un solo día y luego se apagó, igual que los anteriores; algo más de la mitad de sus vistas fueron interesadas, mejor
+  proporción que el short 2; trajo los primeros suscriptores del canal; recibió bastante más tráfico de búsqueda que
+  ningún otro, casi todo por «gta 7» (el gancho de «la pregunta siguiente» funcionó en búsqueda). **Pero retiene peor que
+  el short 2:** llega al final con cerca de un tercio de la audiencia frente a casi la mitad, y tiene un escalón de
+  caída hacia la mitad del video, donde va el pedido de suscripción. Y se repartió mucho menos en EE. UU. que el short 2.
+
+## 2026-12-04 · Creador de personajes: Tin y Tan redibujados en otros estilos (prueba, sin aprobar)
+
+- **Pedido del dueño, textual:** «cambia a Tin y Tan con base a los estilos; es como que si surgieran más de un tipo de
+  sheets; parecerían otros personajes, pero ya sabemos que es Tin y Tan pero con otros estilos». Solicitud:
+  `video-studio/cambios/2026-12-04_tin_y_tan_en_otros_estilos.md`.
+- **Hecho (0 créditos, por código):** `herramientas/palitos_variantes.py` y seis hojas en
+  `canales/nostalgia-tin-y-tan/pruebas/2026-12-04_variantes_de_estilo/` (papel recortado, plastilina, collage, neón,
+  caricatura de bloque, isométrico), con su `informe.md`. Cambia el dibujo; se mantienen rodete y bufanda mostaza (Tan),
+  gorra, lentes y lápiz (Tin) y sus colores.
+- **No cambia nada oficial:** `palitos.py` 1.4 sigue siendo el diseño; ninguna hoja entró a `personajes/*/referencias/`.
+- **Límite:** una sola pose de frente por personaje. Vueltas, expresiones y firma del lápiz se dibujan solo para lo que
+  el dueño elija.
+- **Para Producción, si se aprueba alguna:** bloque e isométrico no caben en el esqueleto de palitos del motor de acción.
+- **Espera del dueño:** cuáles valen y para qué (un estilo por video o tema, o el aspecto del canal).
 
 ## 2026-12-05 · Motor: barrido de tendencias de cuatro rubros (tanda 02)
 

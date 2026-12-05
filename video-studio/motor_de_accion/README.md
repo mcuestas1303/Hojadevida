@@ -59,10 +59,10 @@ python3 sonidos/sonido.py salida/eventos.json salida/sonido.wav
 ## Primer video hecho con el motor: TIN-EN-S-004 (2026-11-26)
 
 ```bash
-python3 ../proyectos/2026-11-26_tin_y_tan_what_is_gta_6/codigo/tiempos.py        # voz real → fotogramas (y guiones/tin_en_s_004.tiempos.json)
+python ../herramientas/linea_de_tiempo.py <proyecto>        # voz real → fotogramas (y guiones/tin_en_s_004.tiempos.json)
 node render.js <carpeta> 1000 c_alto_voltaje tienda_de_videojuegos 1 tin_en_s_004   # ≈ 7 min; SOLO=0,82,... graba solo esos fotogramas (≈ 30 s)
-python3 ../proyectos/2026-11-26_tin_y_tan_what_is_gta_6/codigo/audio.py <carpeta>/eventos.json
-python3 ../proyectos/2026-11-26_tin_y_tan_what_is_gta_6/codigo/componer.py <carpeta>/fotogramas --video
+python ../herramientas/sonido_canal.py <proyecto> <carpeta>/eventos.json
+python ../herramientas/componer_canal.py <proyecto> <carpeta>/fotogramas --video   # capa fija del canal; lo propio del video va en <proyecto>/codigo/video.py
 ```
 
 - **Reloj por fotogramas** (`porFotogramas`): el guion escribe en fotogramas; `reloj(f)` solo frena la física.
@@ -81,7 +81,7 @@ python3 ../proyectos/2026-11-26_tin_y_tan_what_is_gta_6/codigo/componer.py <carp
   - **Los hechos van después de colocar a los personajes**: `contacto()` pone la estrella en el punto real del golpe.
   - **Pistas** (`pistas.json`, lo escribe `render.js`): dónde cae cada personaje en el cuadro y en el mundo, fotograma a
     fotograma. `SECO=1 node render.js …` las saca en ≈ 5 s sin grabar ninguna imagen; con ellas trabaja
-    `codigo/control_encuadre.py` del proyecto.
+    `herramientas/control_encuadre.py` (común; se corre con `herramientas/cadena_animatica.py`).
   - Todo el video se hace con `bash codigo/hacer.sh <carpeta de trabajo>` desde el proyecto.
 - Límites vistos: los personajes son planos de perfil (no hay espaldas ni vistas laterales reales); los vuelos no llevan
   borrón de movimiento; las poses son de esqueleto simple. Detalle en `07_revision/controles.md` del proyecto.

@@ -11,7 +11,7 @@
 | Herramienta | Qué lee | Qué necesita | Estado |
 |---|---|---|---|
 | `herramientas/leer_canal_publico.py` | Suscriptores, número de videos y vistas públicas de cada Short | Nada: ni sesión ni permisos | **Funciona** (probada el 2026-12-04, 23:00) |
-| `herramientas/leer_studio_api.py` | Por la API oficial de YouTube, solo lectura: vistas, vistas interesadas, minutos, duración y porcentaje medio visto, suscriptores ganados, me gusta, compartidos, comentarios; curva de retención por video; tráfico por fuente y términos de búsqueda; edad, género, países y dispositivos | El permiso del dueño, **una vez** | **Escrita, sin probar con datos**: falta el permiso |
+| `herramientas/leer_studio_api.py` | Por la API oficial de YouTube, solo lectura: vistas, vistas interesadas, minutos, duración y porcentaje medio visto, suscriptores ganados, me gusta, compartidos, comentarios; curva de retención por video; tráfico por fuente y términos de búsqueda; edad, género, países y dispositivos | El permiso del dueño | **Funciona** (probada el 2026-12-04, 23:49: canal, por video, retención en 100 puntos, tráfico, búsquedas, edad, países y dispositivos; solo falló la consulta de suscritos frente a no suscritos, con error 500 de Google) |
 
 Las dos guardan con fecha y hora en `estadisticas/datos/` (que no se sube) y no cambian nada en el canal.
 
@@ -47,3 +47,14 @@ python video-studio/herramientas/leer_canal_publico.py
 
 En Windows, con `PYTHONUTF8=1`. Cualquier conversación del estudio puede correrlas antes de escribir un brief. Pendiente,
 con el sí del dueño: una tarea programada que las corra todos los días a la misma hora.
+
+## Estado al 2026-12-04
+
+- Proyecto de Google Cloud «Tin y Tan estudio» (en la cuenta personal del dueño), con las dos API activadas, pantalla de
+  consentimiento y cliente de escritorio «Publicador PC». Lo configuró el Generador en el navegador de la app con el sí
+  del dueño; el dueño aceptó los permisos con la cuenta que administra el canal.
+- `client_secret.json`, `token_en.json` y `canales.json` están en `Canal YouTube/publicador/` (fuera de este repositorio).
+- **La app está en modo «Prueba»:** Google no dejó publicarla (pide completar la página de marca). En ese modo el permiso
+  suele vencer a los 7 días: si `leer_studio_api.py` dice que el permiso venció, el dueño repite solo
+  `publicar.py autorizar --canal en` (un clic). Pendiente: publicar la app para que no venza.
+- La cuenta del canal está en la lista de usuarios de prueba; sin eso Google responde «Acceso bloqueado» (403).

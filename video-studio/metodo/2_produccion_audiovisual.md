@@ -13,7 +13,7 @@ El dueño propuso: «el video va primero y después va el audio». **Producción
 con una precisión:** lo primero es la imagen *en borrador*, no la imagen terminada.
 
 1. **Animática muda** (pasada en seco del motor, 0 créditos, ≈ 1 min): coreografía, cámaras y tiempos de cada golpe,
-   medidos con `codigo/control_encuadre.py` hasta que dé PASA. Aquí se decide cuánto dura cada tramo.
+   medidos con `herramientas/cadena_animatica.py` (guion, pasada en seco y control) hasta que dé PASA. Aquí se decide cuánto dura cada tramo.
 2. **Voz**, generada una sola vez, con la duración de cada línea ya conocida por la animática. Si una línea sale más
    larga o más corta, se absorbe en edición (velocidad del canal ±10 %) y en los tramos de reposo de la imagen, que
    están para eso; no se regenera.
@@ -33,6 +33,13 @@ Se lee `metodo/registro_de_fallos.md`: los patrones de fallo que ya costaron ver
 al render (sección 3) y el banco de movimientos. Al cerrar cada versión se le añade una fila a su bitácora. Regla que sale
 de ahí: **todo defecto que un revisor encuentre a ojo y se pueda medir se convierte en prueba del control antes de
 corregirlo.**
+
+## 0c. Producción en masa
+
+Cada vuelta de animática se corre con `herramientas/cadena_animatica.py`, no a mano. La firma del lápiz bumerán, la portada, los subtítulos quemados y la
+tarjeta de datos los pone `herramientas/componer_canal.py`; el control es `herramientas/control_encuadre.py`. La voz se corta y se coloca con `herramientas/linea_de_tiempo.py` y los efectos, la percusión y la mezcla salen de `herramientas/sonido_canal.py`. **Nada de eso se copia a
+la carpeta del video:** el video solo trae `codigo/video.py` (plantilla `plantillas/video_de_accion.py`). El plan para producir por tandas y con
+piezas ya aprobadas está en `metodo/4_produccion_en_masa.md`.
 
 ## 1. Qué recibe y control de entrada
 
