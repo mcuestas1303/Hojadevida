@@ -41,6 +41,21 @@ tarjeta de datos los pone `herramientas/componer_canal.py`; el control es `herra
 la carpeta del video:** el video solo trae `codigo/video.py` (plantilla `plantillas/video_de_accion.py`). El plan para producir por tandas y con
 piezas ya aprobadas está en `metodo/4_produccion_en_masa.md`.
 
+**Del guion animado al video con audio, en cinco comandos (2026-12-05, short 5; 0 créditos):**
+
+1. `python herramientas/cadena_animatica.py <proyecto> <guion> <entorno>`: la animática muda, hasta PASA.
+2. `python herramientas/linea_de_tiempo.py <proyecto>`: coloca la voz real. **La animación ya medida no se mueve:** `plan()` deja fijos
+   los fotogramas clave y cada línea entra en su hueco, terminando antes de la pausa del golpe siguiente. Si una línea no cabe, se
+   aplica el orden de recorte de la dirección (no se regenera voz ni se rehace la animática). Se vuelve a correr el paso 1: debe seguir en PASA.
+3. `node render.js <carpeta> <cuadros> <paleta> <entorno> 1 <guion>` (≈ 1,3 s por fotograma).
+4. `python herramientas/sonido_canal.py <proyecto> <carpeta>/eventos.json`: efectos, música y mezcla a −14 LUFS.
+5. `python herramientas/componer_canal.py <proyecto> <carpeta>/fotogramas --video`: firma, portada, datos y subtítulos; si ya está la
+   mezcla, deja también el video con audio en `06_final/`.
+
+Lo que cambia de un video a otro se declara en `codigo/video.py`, sin tocar las herramientas: `ESTILO` (colores de la paleta en tarjetas,
+subtítulos y firma), barras de medida en una tarjeta (`"barra:ahora:final"`), `SUBTITULO_DESDE` (un subtítulo que espera), `PICO_PX`,
+y en `sonido()`: `musica="tic"`, `tope_bajo_voz` y `niveles`.
+
 ## 1. Qué recibe y control de entrada
 
 El paquete P1 a P12. **No se empieza a producir si falta una pieza marcada «bloquea»**; se devuelve con la lista de lo que

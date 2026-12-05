@@ -1,15 +1,297 @@
 {
- "estimada": true,
- "nota": "Tiempos de la voz ESTIMADA (dirección 2.2). Se recalculan con la voz real; sirven solo para la animática muda.",
- "fps": 30,
- "N": 930,
- "duracion_s": 31.0,
+ "planos": [
+  {
+   "f0": 0,
+   "nombre": "P1 portada",
+   "cx": 0.0,
+   "z": 0.0,
+   "D": 8.66,
+   "h": 2.03,
+   "tipo": "firma"
+  },
+  {
+   "f0": 900,
+   "nombre": "P22 portada",
+   "cx": 0.0,
+   "z": 0.0,
+   "D": 8.66,
+   "h": 2.03,
+   "tipo": "firma"
+  }
+ ],
+ "post": {
+  "impacto": [],
+  "invertidos": [
+   702,
+   703
+  ],
+  "radiales": [
+   704,
+   705,
+   706,
+   707,
+   708
+  ],
+  "claro": [
+   709,
+   710,
+   711,
+   712
+  ]
+ },
  "portada": {
   "cx": 0.0,
   "z": 0.0,
   "D": 8.66,
   "h": 2.03
  },
+ "fps": 30,
+ "N": 930,
+ "duracion_s": 31.0,
+ "tempo": 1.1,
+ "respiro_f": 2,
+ "lineas": [
+  {
+   "id": "1",
+   "quien": "Tan",
+   "texto": "Is GTA 6 coming to PC?",
+   "es": "¿GTA 6 va a salir en PC?",
+   "f0": 14,
+   "f1": 73,
+   "dura_f": 59,
+   "tramos_f": [
+    14
+   ],
+   "archivo": "voz_tan_zelda.wav",
+   "origen": [
+    [
+     0.462,
+     2.549
+    ]
+   ]
+  },
+  {
+   "id": "2",
+   "quien": "Tin",
+   "texto": "Not announced.",
+   "es": "No está anunciado.",
+   "f0": 90,
+   "f1": 108,
+   "dura_f": 18,
+   "tramos_f": [
+    90
+   ],
+   "archivo": "voz_tin_kevin_linea1.wav",
+   "origen": [
+    [
+     0.46,
+     1.02
+    ]
+   ]
+  },
+  {
+   "id": "3",
+   "quien": "Tin",
+   "texto": "Rockstar hasn't announced a PC version.",
+   "es": "Rockstar no ha anunciado ninguna versión de PC.",
+   "f0": 132,
+   "f1": 196,
+   "dura_f": 64,
+   "tramos_f": [
+    132
+   ],
+   "archivo": "voz_tin_kevin.wav",
+   "origen": [
+    [
+     0.488,
+     2.754
+    ]
+   ]
+  },
+  {
+   "id": "5",
+   "quien": "Tan",
+   "texto": "How long last time?",
+   "es": "¿Cuánto tardó la vez pasada?",
+   "f0": 288,
+   "f1": 330,
+   "dura_f": 42,
+   "tramos_f": [
+    288
+   ],
+   "archivo": "voz_tan_zelda.wav",
+   "origen": [
+    [
+     3.537,
+     4.98
+    ]
+   ]
+  },
+  {
+   "id": "6",
+   "quien": "Tin",
+   "texto": "GTA 5 took about a year and a half to reach PC.",
+   "es": "GTA 5 tardó cerca de un año y medio en llegar a PC.",
+   "f0": 338,
+   "f1": 421,
+   "dura_f": 83,
+   "tramos_f": [
+    338
+   ],
+   "archivo": "voz_tin_kevin.wav",
+   "origen": [
+    [
+     15.975,
+     18.936
+    ]
+   ]
+  },
+  {
+   "id": "7",
+   "quien": "Tan",
+   "texto": "Subscribe for facts, checked.",
+   "es": "Suscríbete: aquí los datos van comprobados.",
+   "f0": 423,
+   "f1": 481,
+   "dura_f": 58,
+   "tramos_f": [
+    423,
+    464
+   ],
+   "archivo": "voz_tan_zelda.wav",
+   "origen": [
+    [
+     5.711,
+     7.089
+    ],
+    [
+     7.341,
+     7.91
+    ]
+   ]
+  },
+  {
+   "id": "8",
+   "quien": "Tin",
+   "texto": "Red Dead Redemption 2: about a year.",
+   "es": "Red Dead Redemption 2: cerca de un año.",
+   "f0": 486,
+   "f1": 543,
+   "dura_f": 57,
+   "tramos_f": [
+    486
+   ],
+   "archivo": "voz_tin_kevin.wav",
+   "origen": [
+    [
+     19.449,
+     21.472
+    ]
+   ]
+  },
+  {
+   "id": "9",
+   "quien": "Tin",
+   "texto": "Files that say 'GTA 6 for PC' are not from Rockstar.",
+   "es": "Los archivos que dicen ser “GTA 6 para PC” no son de Rockstar.",
+   "f0": 579,
+   "f1": 694,
+   "dura_f": 115,
+   "tramos_f": [
+    579,
+    606,
+    656,
+    672
+   ],
+   "archivo": "voz_tin_kevin.wav",
+   "origen": [
+    [
+     21.844,
+     22.739
+    ],
+    [
+     23.057,
+     24.837
+    ],
+    [
+     25.387,
+     25.919
+    ],
+    [
+     26.132,
+     26.896
+    ]
+   ],
+   "sub_f0": 600
+  },
+  {
+   "id": "10",
+   "quien": "Tin",
+   "texto": "Some carry malware.",
+   "es": "Algunos traen programas maliciosos.",
+   "f0": 724,
+   "f1": 766,
+   "dura_f": 42,
+   "tramos_f": [
+    724
+   ],
+   "archivo": "voz_tin_kevin.wav",
+   "origen": [
+    [
+     27.872,
+     29.331
+    ]
+   ]
+  },
+  {
+   "id": "11",
+   "quien": "Tan",
+   "texto": "Don't download them.",
+   "es": "No los descargues.",
+   "f0": 768,
+   "f1": 807,
+   "dura_f": 39,
+   "tramos_f": [
+    768,
+    779
+   ],
+   "archivo": "voz_tan_zelda.wav",
+   "origen": [
+    [
+     8.922,
+     9.231
+    ],
+    [
+     9.456,
+     10.44
+    ]
+   ]
+  },
+  {
+   "id": "12",
+   "quien": "Tin",
+   "texto": "No official PC date. As of today.",
+   "es": "No hay fecha oficial para PC. A hoy.",
+   "f0": 814,
+   "f1": 885,
+   "dura_f": 71,
+   "tramos_f": [
+    814,
+    861
+   ],
+   "archivo": "voz_tin_kevin.wav",
+   "origen": [
+    [
+     30.239,
+     31.693
+    ],
+    [
+     32.343,
+     33.148
+    ]
+   ]
+  }
+ ],
  "K": {
   "rival_entra": 30,
   "K1": 88,
@@ -26,90 +308,12 @@
   "cierre": 900,
   "N": 930
  },
- "lineas": [
-  {
-   "id": "1",
-   "quien": "Tan",
-   "texto": "Is GTA 6 coming to PC?",
-   "f0": 14,
-   "f1": 82
-  },
-  {
-   "id": "2",
-   "quien": "Tin",
-   "texto": "Not announced.",
-   "f0": 90,
-   "f1": 117
-  },
-  {
-   "id": "3",
-   "quien": "Tin",
-   "texto": "Rockstar hasn't announced a PC version.",
-   "f0": 132,
-   "f1": 206
-  },
-  {
-   "id": "4",
-   "quien": "Tin",
-   "texto": "It's on PlayStation 5 and Xbox Series X and S.",
-   "f0": 214,
-   "f1": 295
-  },
-  {
-   "id": "5",
-   "quien": "Tan",
-   "texto": "How long last time?",
-   "f0": 302,
-   "f1": 328
-  },
-  {
-   "id": "6",
-   "quien": "Tin",
-   "texto": "GTA 5 took about a year and a half to reach PC.",
-   "f0": 338,
-   "f1": 432
-  },
-  {
-   "id": "7",
-   "quien": "Tan",
-   "texto": "Subscribe for facts, checked.",
-   "f0": 438,
-   "f1": 471
-  },
-  {
-   "id": "8",
-   "quien": "Tin",
-   "texto": "Red Dead Redemption 2: about a year.",
-   "f0": 486,
-   "f1": 553
-  },
-  {
-   "id": "9",
-   "quien": "Tin",
-   "texto": "Files that say 'GTA 6 for PC' are not from Rockstar.",
-   "f0": 600,
-   "f1": 694
-  },
-  {
-   "id": "10",
-   "quien": "Tin",
-   "texto": "Some carry malware.",
-   "f0": 728,
-   "f1": 761
-  },
-  {
-   "id": "11",
-   "quien": "Tan",
-   "texto": "Don't download them.",
-   "f0": 768,
-   "f1": 794
-  },
-  {
-   "id": "12",
-   "quien": "Tin",
-   "texto": "No official PC date. As of today.",
-   "f0": 814,
-   "f1": 888
-  }
- ]
+ "quitada": {
+  "id": "4",
+  "texto": "It's on PlayStation 5 and Xbox Series X and S.",
+  "origen": [
+   5.882,
+   9.954
+  ]
+ }
 }

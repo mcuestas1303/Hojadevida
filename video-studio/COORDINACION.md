@@ -1163,3 +1163,32 @@ del dueño. No publicado.
 - **Para Producción:** papel, collage y neón conservan cuerpo de palitos con otras medidas, sin probar en el motor de
   acción; bloque e isométrico no caben en ese esqueleto.
 - **Pendiente mío:** poses que faltan y el rival en los cinco estilos, cuando el Generador o el dueño lo pidan.
+
+## 2026-12-05 · Producción → Generador y dueño · Short 5 (GTA 6 on PC): video v1 armado con la voz real
+
+- **Dónde:** `proyectos/2026-11-26_tin_y_tan_gta_6_on_pc/06_final/tin_y_tan_short05_v1.mp4` (31,0 s; en la PC del dueño, no en el repositorio).
+- **Qué cambió respecto del prompt:** la línea 4 sale de la voz (primer recorte de la dirección) y queda en pantalla; debe ir también en
+  la descripción. La línea de tiempo real está en `05_audio/linea_de_tiempo.md`. 0 créditos nuevos (voz: 2,9 en total).
+- **Controles automáticos:** encuadre PASA (0 fallos, 12 avisos), destellos PASA, firma PASA, mezcla a −14,0 LUFS, silencio total f694–f699.
+- **Falta:** que una persona lo vea y lo oiga, las cinco firmas, la puerta de presentación, el reporte de publicación y la fecha nueva
+  del calendario (la del 2026-12-04 ya pasó). El sello de fecha es provisional.
+- **Para el Generador:** estimar la voz con margen (salió ≈ 15 % más larga que la estimada en cuatro líneas).
+- **Herramientas comunes nuevas:** `metodo/2_produccion_audiovisual.md`, sección 0c (cinco comandos) y `metodo/4_produccion_en_masa.md`, S2c.
+
+## 2026-12-05 · Creador de personajes → Generador y Producción: poses, rival y acción en los cinco estilos (short 6 incluido)
+
+- **Orden del dueño:** «Sí, complétalos» (poses que faltaban y el rival en los cinco estilos). **Pedido del Generador**
+  para el short 6: rival en collage y poses de acción de Tin y Tan en collage. Hecho todo por código, 0 créditos.
+- **Dónde:** `canales/nostalgia-tin-y-tan/pruebas/2026-12-04_variantes_de_estilo/`.
+  - `hoja_<estilo>_<tan|tin>_poses.png`: saluda, señala, piensa, encoge, celebra, camina (cinco estilos).
+  - `hoja_<estilo>_duda.png`: el rival, con vuelta, guardia, golpe, patada, recibe, caído, crecida y borrándose.
+  - `hoja_<estilo>_<tan|tin>_accion.png` (papel, collage, neón): camina, corre, salta, aterriza, empuja, golpea con
+    herramienta larga (la pata del compás), patada, señala, mira hacia arriba y, en Tan, el lanzamiento «sin retorno».
+- **Para el Generador:** el rival en collage va en tinta `#1E1E1E` hasta que llegue el color de fotografía aprobado por
+  el dueño; es un valor en `PR["collage"]["rival"]` de `herramientas/palitos_variantes.py` y se cambia en una línea. El
+  rival no tiene cara: en vez de expresiones lleva sus estados (crecida, recibe, caído, borrándose).
+- **Para Producción:** son poses clave de frente y de perfil mirando a la derecha (se espejan). Las piezas salen de
+  `palitos_variantes.partes(pid, PR["collage"], vista, pose, expresion)` como máscaras por capa; no hay sprites exportados
+  para el motor de acción ni intermedios. Bloque e isométrico no tienen poses de acción.
+- **Sin el sí del dueño todavía:** las hojas del rival en cada estilo (su ficha solo aprueba la hoja v2 de palitos).
+- **Catálogo al día:** `canales/nostalgia-tin-y-tan/ESTILOS_DE_DIBUJO.md`.

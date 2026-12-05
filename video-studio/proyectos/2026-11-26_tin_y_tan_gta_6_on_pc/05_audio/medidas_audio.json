@@ -1,0 +1,205 @@
+{
+ "mezcla_LUFS": -14.0,
+ "mezcla_pico_dBTP": -1.5,
+ "voz_LUFS": -16.5,
+ "musica_LUFS": -38.8,
+ "efectos_LUFS": -33.6,
+ "efectos_pico_dBFS": -8.0,
+ "silencio_total_f": [
+  694,
+  699
+ ],
+ "pico_en_el_silencio": 0.0,
+ "eventos": [
+  {
+   "f": 0,
+   "sonido": "firma_whoosh_regreso",
+   "pico_dBFS": -18
+  },
+  {
+   "f": 10,
+   "sonido": "firma_atrapada",
+   "pico_dBFS": -12
+  },
+  {
+   "f": 30,
+   "sonido": "grieta_abre",
+   "pico_dBFS": -34
+  },
+  {
+   "f": 87,
+   "sonido": "golpe",
+   "pico_dBFS": -13
+  },
+  {
+   "f": 100,
+   "sonido": "choque_madera",
+   "pico_dBFS": -30
+  },
+  {
+   "f": 129,
+   "sonido": "golpe_grave",
+   "pico_dBFS": -13
+  },
+  {
+   "f": 146,
+   "sonido": "cajas_caen",
+   "pico_dBFS": -30
+  },
+  {
+   "f": 182,
+   "sonido": "silbido",
+   "pico_dBFS": -30
+  },
+  {
+   "f": 192,
+   "sonido": "roce_suelo",
+   "pico_dBFS": -30
+  },
+  {
+   "f": 211,
+   "sonido": "golpe_agudo",
+   "pico_dBFS": -13
+  },
+  {
+   "f": 226,
+   "sonido": "chispas",
+   "pico_dBFS": -22
+  },
+  {
+   "f": 226,
+   "sonido": "vidrio_grieta",
+   "pico_dBFS": -17
+  },
+  {
+   "f": 262,
+   "sonido": "caida_objeto",
+   "pico_dBFS": -22
+  },
+  {
+   "f": 300,
+   "sonido": "trazo_de_tinta",
+   "pico_dBFS": -30
+  },
+  {
+   "f": 335,
+   "sonido": "regla_golpe",
+   "pico_dBFS": -13
+  },
+  {
+   "f": 344,
+   "sonido": "chispas",
+   "pico_dBFS": -30
+  },
+  {
+   "f": 344,
+   "sonido": "farol_choque",
+   "pico_dBFS": -30
+  },
+  {
+   "f": 356,
+   "sonido": "fuego_enciende",
+   "pico_dBFS": -30
+  },
+  {
+   "f": 438,
+   "sonido": "silbido_corto",
+   "pico_dBFS": -30
+  },
+  {
+   "f": 483,
+   "sonido": "regla_golpe",
+   "pico_dBFS": -13
+  },
+  {
+   "f": 500,
+   "sonido": "persiana_choque",
+   "pico_dBFS": -30
+  },
+  {
+   "f": 573,
+   "sonido": "papel_rasga",
+   "pico_dBFS": -26
+  },
+  {
+   "f": 588,
+   "sonido": "caida_objeto",
+   "pico_dBFS": -30
+  },
+  {
+   "f": 596,
+   "sonido": "trazo_de_tinta",
+   "pico_dBFS": -30
+  },
+  {
+   "f": 612,
+   "sonido": "paquete_desliza",
+   "pico_dBFS": -30
+  },
+  {
+   "f": 652,
+   "sonido": "bloqueo_tinta",
+   "pico_dBFS": -30
+  },
+  {
+   "f": 700,
+   "sonido": "toque_regla",
+   "pico_dBFS": -22
+  },
+  {
+   "f": 702,
+   "sonido": "explosion",
+   "pico_dBFS": -8
+  },
+  {
+   "f": 726,
+   "sonido": "cola_explosion",
+   "pico_dBFS": -30
+  },
+  {
+   "f": 811,
+   "sonido": "regla_golpe",
+   "pico_dBFS": -13
+  },
+  {
+   "f": 812,
+   "sonido": "asterisco_tic",
+   "pico_dBFS": -30
+  },
+  {
+   "f": 814,
+   "sonido": "implosion",
+   "pico_dBFS": -30
+  },
+  {
+   "f": 836,
+   "sonido": "gotas",
+   "pico_dBFS": -30
+  },
+  {
+   "f": 856,
+   "sonido": "escurre",
+   "pico_dBFS": -30
+  },
+  {
+   "f": 858,
+   "sonido": "silbido_corto",
+   "pico_dBFS": -30
+  },
+  {
+   "f": 864,
+   "sonido": "atrapa",
+   "pico_dBFS": -30
+  },
+  {
+   "f": 913,
+   "sonido": "firma_chasquido",
+   "pico_dBFS": -20
+  },
+  {
+   "f": 915,
+   "sonido": "firma_whoosh_ida",
+   "pico_dBFS": -20
+  }
+ ]
+}

@@ -1,0 +1,176 @@
+{
+ "firma": {
+  "empalme_v_px_f": [
+   5.17,
+   4.73
+  ],
+  "empalme_omega_grados_f": [
+   4.4,
+   3.97
+  ],
+  "empalme_direccion_grados": [
+   77.9,
+   77.7
+  ],
+  "v_max_px_f": 58.9,
+  "omega_max_grados_f": 24.9,
+  "giro_total_grados": 330.0,
+  "escala_max": 1.7,
+  "brazo_en_c_-1": [
+   94.7,
+   107.67
+  ],
+  "cuerpo_dx_en_c_-1": -0.31,
+  "cabeza_en_c_-1": 24.97,
+  "despejes_px": {
+   "texto_min": 451.1,
+   "objeto_min": 99.1,
+   "cabeza_tan_min": 27.1,
+   "cabeza_tin_min": 45.7,
+   "centro_en_zona_util": true,
+   "caras_min": 27.1,
+   "cabeza_tan_en_c": -14,
+   "cabeza_tin_en_c": 0
+  },
+  "pasa": true
+ },
+ "portada": {
+  "R": 88.06509945750452,
+  "x_tan": 259.2,
+  "x_tin": 810.0,
+  "suelo": 1651.0,
+  "texto": [
+   100,
+   400,
+   760,
+   700
+  ],
+  "objeto": [
+   418,
+   884,
+   662,
+   1052
+  ],
+  "cara_tan": [
+   121,
+   1201,
+   303,
+   1364
+  ],
+  "cara_tin": [
+   741,
+   1163,
+   944,
+   1364
+  ]
+ },
+ "fecha_sello": "Dec 5, 2026",
+ "datos": [
+  {
+   "dato": "no anunciado",
+   "entra": 92,
+   "quieto_desde": 97,
+   "sale": 207,
+   "quieto_f": 107,
+   "caja": [
+    100,
+    418,
+    793,
+    687
+   ]
+  },
+  {
+   "dato": "consolas",
+   "entra": 216,
+   "quieto_desde": 221,
+   "sale": 299,
+   "quieto_f": 75,
+   "caja": [
+    100,
+    418,
+    627,
+    685
+   ]
+  },
+  {
+   "dato": "tarjeta 1",
+   "entra": 374,
+   "quieto_desde": 379,
+   "sale": 529,
+   "quieto_f": 147,
+   "caja": [
+    100,
+    415,
+    868,
+    629
+   ]
+  },
+  {
+   "dato": "archivos",
+   "entra": 654,
+   "quieto_desde": 659,
+   "sale": 699,
+   "quieto_f": 37,
+   "caja": [
+    100,
+    418,
+    830,
+    605
+   ]
+  },
+  {
+   "dato": "malware",
+   "entra": 730,
+   "quieto_desde": 735,
+   "sale": 801,
+   "quieto_f": 63,
+   "caja": [
+    100,
+    428,
+    926,
+    652
+   ]
+  },
+  {
+   "dato": "sin fecha",
+   "entra": 816,
+   "quieto_desde": 821,
+   "sale": 893,
+   "quieto_f": 69,
+   "caja": [
+    100,
+    418,
+    746,
+    682
+   ]
+  }
+ ],
+ "destellos": {
+  "fotogramas": 930,
+  "cambios_bruscos": 11,
+  "fotogramas_con_cambio": [
+   100,
+   112,
+   296,
+   330,
+   344,
+   438,
+   520,
+   576,
+   678,
+   700,
+   709
+  ],
+  "max_cambios_en_1_s": 2,
+  "segundo_del_maximo": 3.33,
+  "mayor_salto_de_luminosidad": 39.8,
+  "segundo_del_mayor_salto": 11.0,
+  "saltos_a_pantalla_completa": [],
+  "limites": {
+   "umbral": 10.0,
+   "max_por_segundo": 3,
+   "salto_max": 40.0
+  },
+  "pasa": true
+ }
+}

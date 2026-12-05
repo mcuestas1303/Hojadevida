@@ -147,6 +147,15 @@ SONIDOS = {  # nombre: (función, pico en dBFS)
     "firma_atrapada": (lambda: suma(golpe(220, 0.08), ruido(0.02, 1500, 7000) * env(0.02, 0.0003, 4)), -12),
     "firma_chasquido": (lambda: ruido(3 / FPS, 1500, 8000) * env(3 / FPS, 0.0005, 5), -20),
     "firma_whoosh_ida": (lambda: silbido(700, 2400, 15 / FPS), -20),
+    # añadidos con el short 5 (regla de tinta, patio de la tienda, paquete)
+    "regla_golpe": (lambda: suma(tono(520, 0.12, 9, ((1, 1), (2.3, 0.5))), ruido(0.02, 1200, 8000) * env(0.02, 0.0005, 4)), -13),
+    "toque_regla": (lambda: suma(tono(1400, 0.08, 8), 0.4 * ruido(0.01, 2000, 9000) * env(0.01, 0.0003, 4)), -22),
+    "farol_choque": (lambda: metal(900), -24),
+    "persiana_choque": (lambda: suma(*[retraso(metal(f), i * 2 / FPS) for i, f in enumerate((600, 760, 540))], 0.5 * ruido(0.3, 300, 3000) * env(0.3, 0.002, 4)), -22),
+    "papel_rasga": (lambda: ruido(0.2, 2000, 9000) * (0.6 + 0.4 * np.sin(2 * np.pi * 40 * t_(0.2))) * (t_(0.2) / 0.2) ** 0.7, -26),
+    "caida_objeto": (lambda: suma(0.35 * silbido(1800, 600, 11 / FPS), retraso(golpe(260, 0.08), 11 / FPS), retraso(0.4 * golpe(300, 0.06), 18 / FPS)), -22),
+    "paquete_desliza": (lambda: ruido(28 / FPS, 200, 1800) * np.sin(np.pi * t_(28 / FPS) / (28 / FPS)), -30),
+    "grieta_abre": (lambda: ruido(1.2, 40, 220) * np.sin(np.pi * t_(1.2) / 1.2), -34),
 }
 
 
@@ -191,6 +200,10 @@ def pista_efectos(eventos):
         if e["nombre"] not in SONIDOS:
             raise SystemExit(f"Falta el sonido «{e['nombre']}»")
         fn, pico = SONIDOS[e["nombre"]]
+        pico = CFG.get("niveles", {}).get(e["nombre"], pico)                       # nivel propio del video para un sonido
+        tope = CFG.get("tope_bajo_voz")                                            # ningún efecto tapa la voz: tope si empieza dentro de una línea
+        if tope is not None and any(l["f0"] - 2 <= e["cuadro"] <= l["f1"] for l in TL["lineas"]):
+            pico = min(pico, tope)
         poner(p, fn(), e["cuadro"], pico); usados.append((e["cuadro"], e["nombre"], pico))
     for f, n in ((0, "firma_whoosh_regreso"), (10, "firma_atrapada"), (N - 17, "firma_chasquido"), (N - 15, "firma_whoosh_ida")):
         fn, pico = SONIDOS[n]; poner(p, fn(), f, pico); usados.append((f, n, pico))
@@ -201,6 +214,26 @@ def pista_efectos(eventos):
     g = puerta()
     # el contacto (K−1 / K) no se calla: la puerta termina en K−1
     return p * g, sorted(usados)
+
+
+def pista_musica_tic():
+    """Patrón «tic»: un tic que acelera de 90 a 150 pulsos por minuto hasta el remate, corte total, y después un latido lento
+    hasta el cierre. CFG["tic"] = dict(desde, hasta, vuelve, ultimo): fotogramas."""
+    p = np.zeros(int(DUR * SR))
+    c = CFG["tic"]
+    tic = lambda: suma(tono(1800, 0.03, 6, ((1, 1), (2.1, 0.3))), 0.4 * ruido(0.01, 2500, 9000) * env(0.01, 0.0003, 4))
+    latido = lambda: suma(barrido(95, 45, 0.14) * env(0.14, 0.001, 5), retraso(0.6 * barrido(85, 42, 0.12) * env(0.12, 0.001, 5), 0.2))
+    f = float(c["desde"])
+    while f < c["hasta"]:
+        u = (f - c["desde"]) / (c["hasta"] - c["desde"])
+        poner(p, tic(), f, -30 + 4 * u)
+        f += FPS * 60 / (90 + 60 * u)
+    f = float(c["vuelve"])
+    while f < c["ultimo"] - 20:
+        poner(p, latido(), f, -27); f += FPS * 60 / 56
+    poner(p, tic(), c["ultimo"], -28)
+    g = puerta()
+    return p * g
 
 
 def pista_musica():
@@ -270,7 +303,7 @@ def main():
     n = int(DUR * SR)
     voz = leer(AUDIO / "dialogo_110.wav"); voz = np.pad(voz, (0, max(0, n - len(voz))))[:n]
     efectos, usados = pista_efectos(ev)
-    musica = pista_musica() * db(12.0)       # ≈ −30 LUFS: por debajo de la voz y de los golpes
+    musica = (pista_musica_tic() if CFG.get("musica") == "tic" else pista_musica()) * db(12.0)       # ≈ −30 LUFS: por debajo de la voz y de los golpes
     # la música y los efectos largos se agachan bajo la voz (envolvente de la voz, 60 ms)
     e = np.abs(voz); k = int(0.06 * SR); e = np.convolve(e, np.ones(k) / k, mode="same")
     agacha = 1 - 0.45 * np.clip(e / 0.05, 0, 1)

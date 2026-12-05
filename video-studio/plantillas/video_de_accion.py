@@ -4,6 +4,10 @@ Lo propio de este video para la capa fija del canal (`herramientas/componer_cana
 
 Es el ÚNICO archivo de composición que se escribe por video. Todo lo demás (firma del lápiz bumerán, subtítulos quemados,
 tarjeta de datos, cuadros de impacto, control de encuadre, hojas) es común y vive en `herramientas/`.
+
+Opcionales (ejemplo completo con paleta de noche, barras de medida y voz colocada en una animática fija: el `video.py` del short 5,
+`proyectos/2026-11-26_tin_y_tan_gta_6_on_pc/codigo/video.py`): `ESTILO`, `PICO_PX`, `SUBTITULO_DESDE`; en `sonido()`: `musica="tic"` con `tic`,
+`tope_bajo_voz`, `niveles`.
 """
 NOMBRE = "tin_y_tan_short04"          # nombre del archivo de salida
 VERSION = "v5_sello"
