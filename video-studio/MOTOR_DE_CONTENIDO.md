@@ -720,7 +720,12 @@ el entorno y lleva las licencias; Producción empalma; el Generador lo escribe e
 - **Veracidad:** del sistema solar, la Vía Láctea, el Grupo Local y el universo observable vistos desde fuera **no
   existen fotos**; son ilustraciones o simulaciones, y se dice en la descripción (y en pantalla si el filtro lo pide).
 - **Costo estimado:** 1 «prueba» para imagen fija con 2–3 paradas, 1 más para clip; el primer caso no pide suelo real.
-- Los recursos descargados no se suben al repositorio; van fuera, con su fila en `licencias.md`.
+- **Dónde vive el banco:** `video-studio/entornos_reales/` (Creador): `fondos.json` con tema, tipo, universo, título,
+  autor, licencia, enlace y fecha. En el repositorio va solo una **vista** de cada foto (≤ 1920 px de alto); el
+  **original** a tamaño de producción (≥ 4096 px) y los videos van fuera del repositorio, y la fila dice dónde.
+- **Cómo se ven los personajes sobre un fondo real:** `entornos_reales/README.md`, sección 0.1 (Creador): son recortes
+  de papel puestos dentro del lugar — borde blanco de tijera, colores planos sin teñir, sombra de papel; nunca volumen
+  ni brillo. Si el contraste no llega, se mueve la figura o se cambia la foto, nunca su color. Sin probar sobre video.
 
 ## 10. El mapa: el estudio como grafo
 
