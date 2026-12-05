@@ -70,3 +70,20 @@ Finalistas, con un texto de ≈ 40 palabras:
 - **Cómo se sabrá si acierta:** retención y «visto frente a deslizado» del primer video con estas voces contra los
   Shorts 2 a 5; si baja, se deshace (condición Q6).
 - Al dueño se le muestra la muestra de ≈ 13 s (elegidas y suplente) para que opine; no elige.
+
+## 5. Revisión técnica de Producción (2026-12-05): APTA CON AJUSTE
+
+Detalle en `canales/nostalgia-tin-y-tan/voces.md`. 0 créditos.
+- **Palabras:** 43 de 43 bien dichas en las ocho variantes probadas (normal, teléfono, universo a −1 y −2 semitonos con
+  filtro de radio).
+- **Teléfono:** se entiende igual; pierde volumen porque un tercio de la energía está por debajo de 300 Hz.
+- **Cambio de voz por universo:** funciona sin volver a generar, con las palabras intactas.
+- **Ajuste 1:** para llegar a −14 LUFS hace falta compresor suave y limitador antes de normalizar.
+- **Ajuste 2:** nivelar cada línea por sonoridad (hoy Tan queda ≈ 2 dB sobre Tin).
+- **La suplente `af_heart` queda descartada salvo con corrector de eses:** tiene eses y tes muy duras.
+- **Sin resolver con números — lo decide el oído del dueño en el teléfono:** cuando Tin se emociona su tono sube hasta
+  el de Tan, y el timbre casi no las separa. Si se confunden: primero Tin un semitono más grave o menos expresivo en las
+  líneas altas; después `af_heart` con corrector de eses.
+- **Decisión del Motor:** se mantienen `am_fenrir` (1,0) y `af_sarah` (0,9) con los dos ajustes; entran en el primer
+  video y se mide.
+
