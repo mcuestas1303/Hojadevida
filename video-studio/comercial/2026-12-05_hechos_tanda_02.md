@@ -121,6 +121,17 @@ de PC o publique una cifra oficial del mapa.
 - **Frases seguras:** «one of the largest stars known» · «about 93 billion light-years across».
 - **Cifra única:** ninguna dicha. Los 93 mil millones de años luz ya son el remate del short 6; aquí todos los escalones se ven (corrección del Generador).
 
+#### 3.5 bis. Releído el 2026-12-05 para el piloto (páginas abiertas y leídas)
+
+| Afirmación | Lo que dice la fuente | Fuente y URL | Fecha | Qué cambia |
+|---|---|---|---|---|
+| Júpiter frente a la Tierra | «Jupiter is 11 times wider than Earth» | NASA · https://science.nasa.gov/jupiter/jupiter-facts/ | 2026-10-15 | Frase segura: «11 times wider than Earth» |
+| Sol frente a la Tierra | «109 times wider than Earth»; otra página de NASA redondea a «about 100 times» | NASA Space Place · https://spaceplace.nasa.gov/sun-compare/en/ | 2026-07-31 | Frase segura: «about 109 times wider than Earth» |
+| WOH G64 | «With a size roughly 2000 times that of our Sun» | ESO · https://www.eso.org/public/news/eso2417/ | 2024-11-21 | **«one of the largest stars known» no está en ESO:** no se le atribuye. Frase segura: «roughly 2,000 times the size of our Sun» |
+| Laniakea | «500 million light-years in diameter»; la Vía Láctea está en sus afueras | Universidad de Hawái · https://www.hawaii.edu/news/2014/09/03/uh-scientist-maps-supercluster-of-galaxies-names-it-laniakea/ | 2014-09-03 | Confirmado (antes solo resumen del buscador) |
+| Universo observable | NASA dice «about 92 billion light-years across» (2025) y otra página de NASA, 94; el 93 está en Astronomy Magazine y, por resumen, en Britannica | NASA · https://www.nasa.gov/science-research/astrophysics/how-big-is-space-we-asked-a-nasa-expert-episode-61/ | 2025-05-21 | **No hay página de NASA ni ESA con 93.** Frase segura para el piloto: «more than 90 billion light-years across». El short 6 usa 93: vale con su fuente (Astronomy), pero el Generador debe saberlo |
+| La luz más antigua | «the oldest light in the universe», emitida unos 370 000–380 000 años después del Big Bang según la página | NASA SVS · https://svs.gsfc.nasa.gov/30133 · NASA WMAP · https://science.nasa.gov/mission/wmap/wmap-overview/ · ESA Planck | 2024-10-10 / 2026-04-16 | Frase segura: «the oldest light in the universe». «…we can see» no aparece literal: no se usa como cita |
+
 ### 3.6 How does AI use water?
 
 | Afirmación | Valor | Quién y qué cuenta | URL | Fecha | Confianza |

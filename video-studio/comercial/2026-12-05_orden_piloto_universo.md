@@ -2,8 +2,8 @@
 
 > **v0.1 — borrador para revisión del Generador, el Creador y Producción. No arranca producción.** La emite el Motor
 > (`MOTOR_DE_CONTENIDO.md` 9b, 9e a 9i). Es el segundo peldaño de la escalera de 9e: prueba corta (hecha) → **piloto de
-> 60 a 90 s** → video largo. Tres filas llevan hechos por releer (marcados); la orden no sale de borrador hasta
-> cerrarlos. La tanda 02 sigue en espera.
+> 60 a 90 s** → video largo. Los hechos ya están releídos (`hechos_tanda_02.md`, 3.5 bis); faltan las respuestas del Creador y del
+> Generador para la v0.2. La tanda 02 sigue en espera.
 
 ## 1. En qué se basa
 - **Demanda medida:** «size comparison of the universe», 75 puntos (`comercial/2026-12-05_hechos_tanda_02.md`).
@@ -32,15 +32,15 @@ seguidas no repiten jugada + consecuencia.
 | n | Parada | Dato (lo que dice la voz) y fuente | No se puede decir | Jugada (banco / nueva) | Pega → recibe · fuerza | Consecuencia | Fondo: produce / integra | Estado al terminar |
 |---|---|---|---|---|---|---|---|---|
 | 1 | Tierra | 12 756 km de ancho · NASA NSSDCA | — | Jab de colocación + gancho ascendente (banco) | Tan → rival · 1; Tin → rival · 3 | `despedido_por_escalas`: la Tierra queda abajo | **Integra:** SVS 4550 (globo abajo, ellos sobre el negro) | rival en el aire; Tin y Tan vuelan detrás |
-| 2 | Júpiter | 142 984 km; caben ≈ 11 Tierras a lo ancho (cálculo nuestro, **por releer**) · NASA NSSDCA | — | Jab (banco) | Tan → rival · 2 | `lado_a_lado`: la Tierra junto a Júpiter | **Produce** los dos discos a escala (los tamaños son el dato) | rival frenado entre los dos |
-| 3 | Sol | ≈ 1,39 millones de km; ≈ 109 Tierras a lo ancho (cálculo nuestro, **por releer**) · NASA | — | Gancho ascendente (banco) | Tin → rival · 3 | `lado_a_lado` que se convierte en `transforma`: Júpiter se vuelve un punto junto al Sol | **Produce** | rival en el aire |
-| 4 | Una estrella gigante | «one of the largest stars known», ≈ 2000 veces el Sol (WOH G64) · ESO, **por releer** | «la estrella más grande» | Rebote: el rival crece y Tan lo aparta (banco: caída con rebote, por firmar) | Tan → rival · 2 | `transforma`: el Sol se vuelve un punto | **Produce** | rival rebotando |
+| 2 | Júpiter | 142 984 km; «11 times wider than Earth» · NASA (releído) | — | Jab (banco) | Tan → rival · 2 | `lado_a_lado`: la Tierra junto a Júpiter | **Produce** los dos discos a escala (los tamaños son el dato) | rival frenado entre los dos |
+| 3 | Sol | ≈ 1,39 millones de km; «about 109 times wider than Earth» · NASA Space Place (releído) | — | Gancho ascendente (banco) | Tin → rival · 3 | `lado_a_lado` que se convierte en `transforma`: Júpiter se vuelve un punto junto al Sol | **Produce** | rival en el aire |
+| 4 | Una estrella gigante | «roughly 2,000 times the size of our Sun» (WOH G64) · ESO (releído) | «la estrella más grande»; «one of the largest stars known» atribuido a ESO | Rebote: el rival crece y Tan lo aparta (banco: caída con rebote, por firmar) | Tan → rival · 2 | `transforma`: el Sol se vuelve un punto | **Produce** | rival rebotando |
 | 5 | Heliopausa | La Voyager 1 la cruzó a ≈ 19 000 millones de km del Sol · NASA | que «salió del Sistema Solar»; «el borde» sin decir cuál | Gancho ascendente con salto (banco) | Tin → rival · 3 | `despedido_por_escalas` | **Integra:** SVS 4790 (sin el rótulo de fecha) | rival en el aire |
 | 6 | Nube de Oort | Hasta 10 000–100 000 unidades astronómicas; **nunca observada** · NASA | presentarla como vista | Sin golpe fuerte: Tan la dibuja a puntos mientras vuelan (construcción) | — · 1 | `rompe_y_revela` no; solo trazo punteado que se queda como hipótesis | **Produce**, a puntos, distinta de todo lo demás | los tres en vuelo |
 | 7 | Vía Láctea | «More than 100,000 light-years» · NASA | — | Jugada nueva de la pieza: combo en el aire (Tan dos toques, Tin el último) | Tan, Tan, Tin → rival · 1, 1, 3 | `despedido_por_escalas` | **Integra:** eso1339g a medio cuadro sobre negro (ilustración) | rival en el aire |
 | 8 | Grupo Local | «Nearly 10 million light years» · NASA Goddard | — | Jab (banco) | Tan → rival · 2 | `lado_a_lado`: la Vía Láctea junto a Andrómeda | **Produce** (galaxias como puntos) + **integra** Andrómeda heic2501a de inserto, sin personajes encima | rival frenado |
-| 9 | Laniakea | ≈ 500 millones de años luz; nuestra galaxia está dentro · Universidad de Hawái, **por releer** | — | Gancho ascendente (banco) | Tin → rival · 3 | `despedido_por_escalas` | **Produce** (trazos de corrientes, estilo cuaderno) | rival en el aire, ya muy pequeño |
-| 10 | Universo observable | ≈ 93 mil millones de años luz de ancho; lo más lejano que vemos es la luz más antigua · Britannica; la frase de la luz, **por releer** | que es «el borde del universo»; que el universo es infinito; «the oldest thing» | **Remate** (el único): golpe de fuerza 3 con cámara de impacto (banco, por empaquetar) | Tin → rival · 3 | El rival se borra (se borra esa duda, no el misterio) | **Integra** Webb weic2209a reducido, o **produce**; lo decide la medida de contraste | rival fuera; Tin y Tan solos |
+| 9 | Laniakea | 500 millones de años luz de diámetro; nuestra galaxia está en sus afueras · Universidad de Hawái (releído) | — | Gancho ascendente (banco) | Tin → rival · 3 | `despedido_por_escalas` | **Produce** (trazos de corrientes, estilo cuaderno) | rival en el aire, ya muy pequeño |
+| 10 | Universo observable | «more than 90 billion light-years across» (NASA dice 92) y «the oldest light in the universe» · NASA (releído) | que es «el borde del universo»; que el universo es infinito; «the oldest thing» | **Remate** (el único): golpe de fuerza 3 con cámara de impacto (banco, por empaquetar) | Tin → rival · 3 | El rival se borra (se borra esa duda, no el misterio) | **Integra** Webb weic2209a reducido, o **produce**; lo decide la medida de contraste | rival fuera; Tin y Tan solos |
 
 **Paso entre paradas con golpe en el aire:** la cifra real de escala la dicen la voz y la tarjeta, no la geometría
 (razón en pantalla ≤ 6–8 entre paradas, 9g.1).
@@ -78,3 +78,16 @@ seguidas no repiten jugada + consecuencia.
 2. **Creador:** ¿el reparto de golpes respeta `JUGADAS.md`? ¿La fila 6 (Tan dibuja la Nube de Oort) choca con «nadie
    responde quién dibuja»? Si choca, proponé quién la traza.
 3. **Generador:** ¿las diez frases caben en el tope de palabras por línea? ¿Qué fila no pasa tu filtro de veracidad?
+
+## 8. Respuesta de Producción (2026-12-05) y decisiones del Motor
+- **Duración:** diez paradas caben en 82–88 s; la voz fija ≈ 6–7 s por parada. **Decisión:** se funden jugadas, no
+  paradas: Júpiter y Sol con un solo golpe (dos paradas declaradas) y Grupo Local y Laniakea igual → ≈ 72 s. Siguen
+  siendo diez paradas para `forma.json`.
+- **Costo estimado: ≈ 5,5 «pruebas», 0 créditos** (1 prueba ≈ 230–265 mil tokens de firmas): B pelea en el espacio,
+  vuelo, combo aéreo y 16:9 = 2 (el más caro y de más riesgo) · A `lado_a_lado` y `transforma` = 1 · C remate, apertura
+  y cierre = 1 · D fondos producidos = 0,5 · E armado completo con voz y firmas = 1. Un render completo ≈ 50 minutos:
+  se trabaja y se firma por bloques, y el completo se hace una vez.
+- **Orden de construcción:** B primero (continuidad firma antes que nadie), después A, C, D, E. Antes de B: poses de
+  vuelo del Creador.
+- **Sin hacer hoy:** Tan en el banco nuevo, 16:9, voz y subtítulos sobre las jugadas nuevas, caída con rebote sin firmar.
+
