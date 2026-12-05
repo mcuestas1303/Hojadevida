@@ -458,7 +458,11 @@ repite de un video a otro (sin medir). Una tanda comparte todo eso.
    Los campos que cada oficio necesita están en la plantilla; salieron de sus respuestas del 2026-12-05.
 2. **Nada empieza con algo abierto.** Elenco, colores y entorno se cierran antes de la animática.
 3. **Lo común se decide una vez:** dos formas alternadas, un entorno, una paleta, una técnica de llegada. Como mucho
-   una escena nueva por video y una técnica nueva por tanda; lo nuevo entra al banco solo si pasó en un video real.
+   **dos escenas nuevas por tanda**, escritas con parámetros y reutilizadas entre sus videos, y una técnica nueva por
+   tanda; lo nuevo entra al banco solo si pasó en un video real. Antes de elegir las formas, el Motor mira qué escenas
+   tiene el banco: una forma que el banco no cubre es trabajo a medida (corrección de Producción, 2026-12-05).
+9. **El título no promete lo que la pieza no cumple:** una duración o una cifra en el título tiene que ser la del video.
+10. **Las fechas de la orden son orden de trabajo:** cada conversación avanza cuando el dueño la abre.
 4. **Una cifra por video (A15):** la hoja de hechos propone cuál; el Generador decide.
 5. **Se prefieren hechos que no caduquen en la semana.** Un video con sello de fecha obliga a publicar ese día y rompe el lote.
 6. **Topes a la vista:** créditos, tokens y tiempo por tanda y por video. Quien vaya a pasar uno, para y avisa al Motor.

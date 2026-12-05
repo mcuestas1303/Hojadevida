@@ -1,7 +1,7 @@
 # Orden de tanda — Tin & Tan · tanda 02 · 2026-12-05
 
 > La emite el Motor de contenido (`MOTOR_DE_CONTENIDO.md`, sección 9b; plantilla `plantillas/orden_de_tanda.md`).
-> **Estado: versión 0.1, en planificación.** Nadie gasta créditos ni produce por esta orden hasta que estén cerradas las
+> **Estado: versión 0.2, en planificación** (2026-12-05: cinco correcciones de Producción, sección 9). Nadie gasta créditos ni produce por esta orden hasta que estén cerradas las
 > tres decisiones del dueño (sección 8) y el elenco (sección 4).
 > Pedido del dueño (2026-12-05): «Esta semana necesito que quede planificado y si es posible implementado lo de la
 > generación de prompts, de personajes, y del equipo audiovisual en masa. Vos solo el director de orquesta […] está
@@ -24,7 +24,7 @@
 | 2 | How does AI use water? | 70 | «How Much Water Does One AI Question Use?» | Cinco gotas (Google), con su condición | Un solo hecho, con giro |
 | 3 | GTA 6 map size | 68, prueba | «How Long to Cross the GTA 6 Map on Foot?» | 3 h 21 min caminando | Comparación que se ve |
 | 4 | GTA 6 animals | 68, prueba | «GTA 6 Animals: How Many Can You Find?» | «Over 170» | Un solo hecho |
-| 5 | Size comparison of the universe | 75 | «Size Comparison of the Universe in 40 Seconds» | 93 mil millones de años luz | Comparación que se ve |
+| 5 | Size comparison of the universe | 75 | «Size Comparison of the Universe in 30 Seconds» | 93 mil millones de años luz | Comparación que se ve |
 
 - El orden pone primero lo mejor comprobado y deja el universo al final para no pegarlo al short 6 (recomendación del
   Generador) y para decidirlo con la medición del short 6.
@@ -39,11 +39,11 @@
 | Qué | Decisión del Motor | Por qué |
 |---|---|---|
 | Formas | **Dos, alternadas:** «comparación que se ve» y «un solo hecho» | Tres de los cinco temas son comparaciones de tamaño; alternar cumple A16 (no más de dos seguidos con la misma forma) sin escribir cinco direcciones |
-| Entorno | **Uno para los cinco.** Lo eligen Generador y Producción entre los ya construidos o el lado B del short 6; se dice cuál antes de la animática | Un entorno por tanda es el ahorro que pide el método 4 (S4) |
+| Entorno | **Uno para los cinco.** Propuesta de Producción: el del short 6, si su paleta da ≥ 3:1 con los objetos nuevos; lo confirma con el Generador cuando exista | Un entorno por tanda es el ahorro que pide el método 4 (S4) |
 | Hoja y paleta | Una, la que ya esté medida sobre ese entorno | Los colores cerrados antes de empezar: el cambio tardío del rival costó una vuelta entera en el short 5 |
-| Técnica de llegada tras el portal | **Una para la tanda**, propuesta por Producción | A17 pide que no se repita de un video a otro; se propone al dueño leerlo «de una tanda a otra» (sección 8) |
+| Técnica de llegada tras el portal | **Una para la tanda**; Producción la propone junto con el formato de la receta | A17 pide que no se repita de un video a otro; se propone al dueño leerlo «de una tanda a otra» (sección 8) |
 | Duración y voz | ≤ 31 s; voces de siempre; líneas numeradas y finales, con orden de recorte | Campo que pidió Producción |
-| Escenas | Del banco; **como mucho una escena nueva por video** | Lo caro es el guion de coordenadas a mano |
+| Escenas | **Dos escenas nuevas en toda la tanda**, escritas con parámetros y reutilizadas: «comparar A contra B» (videos 1, 3 y 5; el short 6 puede ser su primera prueba) y «un objeto se transforma» (videos 2 y 4). Lo demás, del banco | El banco actual solo tiene escenas de pelea (shorts 4 y 5): no cubre las dos formas de la tanda (Producción) |
 | Lugar en el universo | Lo fija el Generador con el plan de tanda (privado); las pistas van en la hoja de cada video, no en lo común | Corrección del Generador |
 | Filtro de políticas (5b) | Sin bloqueos en los cinco temas. Avisos: GTA 6 es un juego para adultos (nada de violencia realista ni imágenes del juego: se dibuja); marcas de Apple, Samsung, Google y Rockstar solo nombradas, sin logotipos | Motor 5b; se repite sobre el guion final |
 
@@ -55,8 +55,11 @@
 | Dos teléfonos plegables de cartón (uno más grueso) y un teléfono normal | Nuevos, por código | 1 | Se abren, se apilan, se comparan de canto |
 | Gota de agua, torre de enfriamiento y botella | Nuevos, por código | 2 | La gota se evapora; la torre suelta vapor |
 | Mapa en forma de tablero y regla o cinta de medir | Nuevos, por código | 3 | Tin lo cruza caminando; la regla marca el tiempo |
-| Tres o cuatro animales de cartón (flamenco, caimán, manatí, iguana) | Nuevos, por código | 4 | Aparecen y se cuentan |
+| Dos a cuatro animales de cartón (flamenco, caimán, manatí, iguana) | Nuevos, por código | 4 | Aparecen y se cuentan **sin caminar** (el movimiento propio es lo más caro de la lista) |
 | Escalera de esferas (Luna, Tierra, Júpiter, Sol, estrella gigante, galaxia) | Se adapta de lo del short 6 | 5 | Cada una deja pequeña a la anterior |
+
+**Quién dibuja qué (Producción):** los objetos por código los dibuja Producción en el motor, en cartón plano; el Creador
+entrega forma, proporciones y colores medidos sobre el entorno, no recortes por capas, salvo que un objeto actúe como personaje.
 
 **Pendiente:** el Creador de personajes no había respondido al cierre de esta versión. La lista es propuesta del Motor;
 él dice qué sale por lote con código y 0 créditos, qué no, y para cuándo. Ninguna pieza copia el diseño de una marca.
@@ -67,14 +70,15 @@
 |---|---|---|---|
 | Motor | Esta orden, hechos y títulos | Hecho (2026-12-05) | — |
 | Creador de personajes | Respuesta y elenco de la tanda: hojas, recortes por capas y contraste medido (≥ 3:1) sobre el entorno elegido | Mié 2026-12-09 | Entorno elegido |
-| Producción | Formato de la receta (S3) para que la hoja de video del Generador se convierta en receta | Lun 2026-12-07 | — |
+| Producción | Formato de la receta (S3), sacado del guion del short 5, y técnica de llegada propuesta | Lun 2026-12-07 | Que el dueño abra esa conversación |
 | Generador de prompts | Plantillas `comun_de_tanda.md` y `hoja_de_video.md`, y `armar_prompt.py` (común + hoja → prompt que pasa `validar_prompt.py`) | Mié 2026-12-09 | Formato de la receta |
-| Producción | Molde por receta (S3) construido con el short 6; banco de escenas del short 5 pasado a parámetros | Vie 2026-12-11 | — |
+| Producción | Molde por receta (S3) construido con el short 6; banco de escenas del short 5 pasado a parámetros | Vie 2026-12-11 | **El sí del dueño a ≈ 3 créditos de voz del short 6**: sin short 6 no hay molde probado |
 | Generador de prompts | Paquete de tanda 02: lo común una vez y cinco hojas | Vie 2026-12-11 | Elenco, plantillas |
 | Producción | Las cinco piezas por lote (S4): voces cotizadas y generadas juntas | Semana del 14 de diciembre | Paquete; el sí del dueño al costo de las voces |
 | Manager de redes | Publicación y lecturas de Studio a 48 h y 7 días | Huecos «radar» del calendario desde el 2026-12-13 | Piezas firmadas; el sí del dueño |
 
-Las fechas son propuesta del Motor; cada oficio las confirma o las corrige con su capacidad.
+Las fechas son **orden de trabajo, no compromiso de calendario**: cada conversación avanza solo cuando el dueño la abre.
+El orden sí está confirmado por Producción: formato de la receta → molde y banco con el short 6 → tanda.
 
 ## 6. Topes y medida
 
@@ -83,7 +87,7 @@ Las fechas son propuesta del Motor; cada oficio las confirma o las corrige con s
 | Créditos | ≈ 15 | ≈ 3 (solo voz) | Medido en los shorts 4 y 5. Se cotiza y se pide el sí antes de generar |
 | Tokens de producción | ≤ 2,5 M | ≤ 0,5 M | **Hipótesis** de Producción; hoy ≈ 1,3 M solo en firmas |
 | Tokens del paquete | Lo común ≈ un paquete actual; cada hoja 10 a 15 % de eso | — | **Hipótesis** del Generador; hoy sin medir |
-| Pasadas de animática | — | ≤ 2 | Hoy: 11 |
+| Pasadas de animática | — | ≤ 2 con escenas del banco; más la primera vez de las dos escenas nuevas (sin medir) | Hoy: 11 |
 | Tiempo | Tanda completa en una semana | — | Hoy: 1 a 2 videos por semana |
 
 Cada oficio anota tiempo y tokens por fase en `consumo.md` desde esta tanda. Quien vea que va a pasar un tope, para y
@@ -103,7 +107,15 @@ avisa al Motor. Rehacer una pieza, gastar créditos, instalar y publicar siguen 
 |---|---|---|---|
 | 1 | Firmas por molde | Los cinco oficios firman el molde y cada escena nueva; lo ya firmado lo vigila el control automático | De ≈ 1,3 M a ≤ 0,5 M de tokens por video (hipótesis) |
 | 2 | Cuánto varía cada video | Dos formas alternadas por tanda y una técnica de llegada por tanda (A16 y A17 leídas «de una tanda a otra») | Una dirección y un entorno en vez de cinco |
-| 3 | Mirar y oír el short 5 | Que una persona lo vea antes de sacar el molde de él | Evita copiar cinco veces un defecto |
+| 3 | Voz del short 6 | Autorizar ≈ 3 créditos cuando Producción los cotice | Es la pieza con la que se prueba el molde |
+| 4 | Mirar y oír el short 5 | Que una persona lo vea antes de sacar el molde de él | Evita copiar cinco veces un defecto |
+
+## 9. Correcciones recibidas
+
+- **Producción (2026-12-05), aceptadas las cinco:** fechas como orden de trabajo; dos escenas nuevas por tanda en vez de
+  una por video; el título 5 no puede prometer 40 segundos en una pieza de ≤ 31 s (pasa a «…in 30 Seconds», PASA con 0
+  errores; la duración real del video debe cumplirlo); los objetos los dibuja Producción y los animales no caminan;
+  entorno del short 6 y técnica de llegada junto con la receta.
 
 ## Anexo A. Hojas de hechos
 

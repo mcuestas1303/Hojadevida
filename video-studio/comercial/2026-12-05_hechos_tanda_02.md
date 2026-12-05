@@ -32,7 +32,7 @@ de PC o publique una cifra oficial del mapa.
 | GTA 6 map | «How Long to Cross the GTA 6 Map on Foot?» (el mejor sostenido) · «GTA 6 Map Size vs GTA 5: How Much Bigger?» (respuesta: el doble, según Rockstar) | «How Big Is the GTA 6 Map? We Measured It»: nosotros no medimos |
 | GTA 6 animals | «GTA 6 Animals: How Many Can You Find?» | «What Animals Are in GTA 6? We Counted»: nosotros no contamos |
 | iPhone Duo | «iPhone Duo Size Comparison: How Big Is It?» · **nuevo:** «iPhone Duo vs Galaxy Z Fold8: Which Is Bigger?» (PASA, 0 errores) | «iPhone Duo vs Fold 8…»: «Fold 8» es ambiguo, Samsung lanzó dos modelos |
-| Universe | Los dos | — |
+| Universe | «How Big Is the Universe? A Size Comparison» · **nuevo:** «Size Comparison of the Universe in 30 Seconds» (PASA, 0 errores) | «…in 40 Seconds»: la pieza dura ≤ 31 s (Producción) |
 | AI water | Los dos | — |
 
 ## 3. Hojas de hechos

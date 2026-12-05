@@ -1337,3 +1337,12 @@ combina el cartón de tin tan con escenarios reales». Revisión con qué sirve 
 - **Decide el dueño:** firmas por molde; dos formas alternadas y una técnica de llegada por tanda (A16 y A17); que una
   persona vea y oiga el short 5 antes de sacar el molde. Nadie gasta créditos ni produce por esta orden hasta entonces.
 
+### 2026-12-05 — Motor: orden de tanda 02 en versión 0.2 (correcciones de Producción)
+
+Producción aceptó la orden con cinco correcciones y entraron todas (`comercial/2026-12-05_orden_de_tanda_02.md`, sección 9;
+motor 9b, reglas 3, 9 y 10): fechas como orden de trabajo; **dos escenas nuevas por tanda** («comparar A contra B» y «un
+objeto se transforma») porque el banco solo tiene peleas; el título 5 pasa a «Size Comparison of the Universe in 30
+Seconds»; los objetos por código los dibuja Producción (el Creador da forma, proporciones y colores medidos) y los
+animales no caminan; entorno del short 6 y técnica de llegada junto con la receta. **Nuevo para el dueño:** el short 6
+necesita su sí a ≈ 3 créditos de voz; sin él no hay molde probado.
+
