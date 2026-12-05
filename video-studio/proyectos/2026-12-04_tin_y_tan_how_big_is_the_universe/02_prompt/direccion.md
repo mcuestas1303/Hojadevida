@@ -253,7 +253,7 @@ los shorts 4 y 5.
 | | Lado A · cartón armado | Lado B · collage |
 |---|---|---|
 | Mundo | Volúmenes de cartón con profundidad, cosas que se rompen | Hoja con cuadrícula, cotas sin número, recortes de collage sobre papel cuadriculado claro |
-| Trazo de Tin, Tan y el rival | El de siempre | **Cambia el trazo; no cambian rasgos ni colores** (hojas por aprobar: ver «Sin resolver») |
+| Trazo de Tin, Tan y el rival | El de siempre | **Cambia el trazo; no cambian rasgos ni colores** (hojas de prueba; falta probar collage en el motor: ver «Sin resolver») |
 | Cómo se mueven | Con peso: anticipación, choque, caída, restos | Con precisión: el movimiento se anuncia con líneas de construcción y sigue arcos de compás (lo define animación) |
 | Cámara | Baja y en diagonal, dentro del espacio | Frontal de mesa (alzado) en los planos 13 a 24; la esfera como diagrama de anillos (C.6; riesgo abierto, 11.m) |
 | Luz | Farol o luna, fuego cálido | La luz es la sombra de recorte (siempre abajo-derecha); no hay fuego ni luz propia (C.5) |
@@ -417,18 +417,17 @@ caída); **el lápiz y la bufanda llevan un filete de tinta de 2 px** (14,1:1) p
 separan. El filete es la única línea de contorno del estilo y se pide al Creador de personajes (C.8). Si `revisar_color.py`
 marca algún otro par, se aplica el mismo filete (reserva), sin cambiar rasgos ni colores.
 
-**El rival (@duda) sobre papel claro: PROPUESTA, la aprueba el dueño** (el color por hoja lo decide él).
+**El rival (@duda) sobre papel claro: DECIDIDO (2026-12-05, canon e investigación): `#FF2BD6` con contorno de tinta `#141B33` de 4 px.**
 - El fucsia neón `#FF2BD6` (Y 0,2784) da **2,65:1** sobre el papel: **no llega a 3:1 como relleno**; solo se lee gracias a
   un contorno de tinta de ≈ 4 px (14,1:1 contra el papel, 5,3:1 contra el relleno). Además sobre papel claro deja de ser
   «neón» (el brillo se pierde y vibra contra la trama).
-- **Propuesta para la hoja collage: magenta profundo `#C4147F`** (Y 0,1377): **4,64:1** sobre el papel (≥ 4,5:1 sin necesitar
-  contorno), tono 324° contra 312° del fucsia (misma familia, sigue siendo «el rosa del rival»), no es rojo (la regla de «ningún
-  rojo sobre el cuerpo» se cumple). Contorno de tinta de 3 px igual (3,04:1 contra el relleno), para uniformarlo con el resto
-  de los recortes.
-- Aviso de daltonismo: `#C4147F` contra el verde azulado de Tan es 1,2:1 de luminancia (el fucsia, 1,5:1); los separa el borde
-  de tijera, el contorno de tinta y la forma (madeja con rizo y dos huecos contra figura de palitos), y nunca comparten recorte.
-- **Si el dueño no aprueba el cambio, se produce con `#FF2BD6` + contorno de tinta de 4 px.** No bloquea. El humo de la salida
-  (f806–f819) y el asterisco usan el mismo tono que se apruebe para el rival; el asterisco, tinta.
+- **Decisión:** el rival toma el color de la hoja en que está (biblia, 2.2); el lado B sigue siendo la hoja Noche y cruzar el
+  portal cambia la técnica, no la hoja. Con el contorno de tinta de 4 px el color contiguo es la tinta (≈ 5:1; WCAG 2.1, 1.4.11, pide 3:1).
+- Aviso de daltonismo: `#FF2BD6` contra el verde azulado de Tan es 1,5:1 de luminancia; los separan el borde de tijera, el contorno de
+  tinta y la forma (madeja con rizo y dos huecos contra figura de palitos), y nunca comparten recorte.
+- **Nota de reserva:** si en la prueba en teléfono el rival no se distingue del papel, entra el magenta `#C4147F` (Y 0,1377; 4,64:1
+  sobre el papel; contorno de tinta de 3 px) por solicitud de cambio.
+- El humo de la salida (f813–f819) usa el tono del rival; el asterisco, tinta.
 
 **Cómo se ven Tin, Tan y el rival.** Mismos rasgos, mismos colores, mismas expresiones y poses (no se toca `palitos.py` ni el rizo ni los dos huecos). Cambia:
 1. **Trazo uniforme** (sin variación de grosor), entre la mitad y dos tercios del grosor del lado A (a medir en la hoja de prueba), con tinta `#141B33` (el papel `#F3E9D2` pasa a ser el fondo; ver C.1).
@@ -453,7 +452,7 @@ marca algún otro par, se aplica el mismo filete (reserva), sin cambiar rasgos n
   sombra. **No hay luz propia** (ni brillo, ni fuego, ni resplandor): «la luz es la línea» pasa a ser «la luz es la sombra de recorte».
 - **Lado A, sin cambios:** luna fría, filos de 4 px, sombras largas y duras, fuego plano.
 
-**Hojas de referencia.** La del plano azul (`tin_y_tan_plano_azul.png`, 2026-12-04) queda como reserva y no está aprobada; las del collage son las de `pruebas/2026-12-04_variantes_de_estilo/` (`variante_collage.png`) y tampoco. Pido al Creador de personajes hojas nuevas con estos valores (C.8); las aprueba el dueño; hasta entonces el lado B no se produce.
+**Hojas de referencia.** La del plano azul (`tin_y_tan_plano_azul.png`, 2026-12-04) queda como reserva y no está aprobada; las del collage existen como prueba en `canales/nostalgia-tin-y-tan/pruebas/2026-12-04_variantes_de_estilo/` (`hoja_collage_duda.png`, `hoja_collage_tan_accion.png`, `hoja_collage_tin_accion.png`, `hoja_collage_tan_poses.png`, `hoja_collage_tin_poses.png` y `hoja_collage_lado_b.png`, con los valores de este video). Son poses clave de perfil, no animación. Antes del lado B: probar collage en el motor de acción (producción) y que esas hojas pasen `revisar_color.py` y la revisión de fotografía.
 
 > **Reserva: plano azul.** Hoja `#1F4E8C` (Y 0,0763); línea y texto `#F3E9D2`; cuadrícula `#F3E9D2` a 0,18 y 0,35 (1,5:1 y 2,2:1); casilla `#0B0F1F` con borde `#F3E9D2` de 3 px; rival `#FF2BD6` con contorno hollín `#0B0F1F` de ≈ 4 px; hachurado `#F3E9D2` a 0,5 bajo cada pie; punto de luz con núcleo `#F3E9D2` y halo `#5A6690`; contorno claro `#F3E9D2` en las figuras (Tin 2,8:1, Tan 1,8:1, gorra 1,1:1 sobre el azul).
 
@@ -692,9 +691,9 @@ el render no se lee, se mide y se avisa, sin cambiar su dibujo.
 
 ### 3.12 Lo que pido y avisos
 
-**A animación (director-de-animacion):** (1) Tan a la izquierda de Tin siempre; el avance de Tin en f46–f69 es en profundidad (3.11). (2) El tubo queda a ≈ 10° sobre la horizontal, apuntando al portal (izquierda), al terminar el enfoque; nada más se mueve del telescopio. (3) Trazo B: uniforme, de la mitad a dos tercios del A, líneas de construcción, sombra de recorte abajo-derecha en lugar de hachurado (C.5), filete de tinta de 2 px en lápiz y bufanda (C.1); sin tocar rasgos ni colores. (4) El portal: disco de papel cuadriculado con vuelta de cartón, borde de tijera y sombra de recorte, brazo de compás que traza el aro, marcas de registro, cuadrícula proyectada, tirón en línea recta (sin remolino), aro que crece (3.2). (5) El humo de la salida del rival (f806–f819) es de su propia tinta (el tono que se apruebe para el rival, C.1), con contorno de tinta, sin marrón sobre su cuerpo; el rizo y los dos huecos hasta el último fotograma. (6) El cajetín del lado B con la tercera marca (f820–f823) en x 80–330, y 400–640. (7) Las líneas de la mano del rival en f216–f239: se recortan por el círculo del ocular.
+**A animación (director-de-animacion):** (1) Tan a la izquierda de Tin siempre; el avance de Tin en f46–f69 es en profundidad (3.11). (2) El tubo queda a ≈ 10° sobre la horizontal, apuntando al portal (izquierda), al terminar el enfoque; nada más se mueve del telescopio. (3) Trazo B: uniforme, de la mitad a dos tercios del A, líneas de construcción, sombra de recorte abajo-derecha en lugar de hachurado (C.5), filete de tinta de 2 px en lápiz y bufanda (C.1); sin tocar rasgos ni colores. (4) El portal: disco de papel cuadriculado con vuelta de cartón, borde de tijera y sombra de recorte, brazo de compás que traza el aro, marcas de registro, cuadrícula proyectada, tirón en línea recta (sin remolino), aro que crece (3.2). (5) El humo de la salida del rival (f806–f819) es de su propia tinta (el tono del rival, `#FF2BD6`, C.1), con contorno de tinta, sin marrón sobre su cuerpo; el rizo y los dos huecos hasta el último fotograma. (6) El cajetín del lado B con la tercera marca (f820–f823) en x 80–330, y 400–640. (7) Las líneas de la mano del rival en f216–f239: se recortan por el círculo del ocular.
 
-**A producción (jefe-de-produccion):** (1) **Bloqueo:** hojas aprobadas de Tin, Tan y rival en trazo B con estos valores. (2) Variante `plano_collage` de la paleta B (los hex de C.1). (3) Elegir entre planos 15 y 16 con tres círculos máximos o con solo el ecuador (3.6). (4) Probar primero el tramo 4 (plano 17). (5) Pasar `comprobar_destellos` en f236–f295 y f640–f646, y `revisar_color.py` en un fotograma de cada lado, en f270 y en f289 (C.7); medir las zonas de 3.0 en el render. (6) **Velocidad del plano 23:** 1,0 → 0,58 en 100 f supera el 8 %/s del manual 14, sección 6, si se lee como velocidad lateral; es una escala uniforme sin tirón, y el director creativo pidió este plano como el de asombro. **Versión segura:** 1,0 → 0,70, ≈ 9 %/s de media, y la casilla «?» pasa debajo de la esfera. Lo decide el director creativo con el supervisor. **Aplicada en 11.f.** (7) Cuándo se ajustan los fotogramas a la voz real: el aro y el cruce (12 f) no se mueven.
+**A producción (jefe-de-produccion):** (1) **Bloqueo:** probar collage en el motor de acción; hojas de prueba de Tin, Tan y rival en trazo B con estos valores, por `revisar_color.py` y la revisión de fotografía. (2) Variante `plano_collage` de la paleta B (los hex de C.1). (3) Elegir entre planos 15 y 16 con tres círculos máximos o con solo el ecuador (3.6). (4) Probar primero el tramo 4 (plano 17). (5) Pasar `comprobar_destellos` en f236–f295 y f640–f646, y `revisar_color.py` en un fotograma de cada lado, en f270 y en f289 (C.7); medir las zonas de 3.0 en el render. (6) **Velocidad del plano 23:** 1,0 → 0,58 en 100 f supera el 8 %/s del manual 14, sección 6, si se lee como velocidad lateral; es una escala uniforme sin tirón, y el director creativo pidió este plano como el de asombro. **Versión segura:** 1,0 → 0,70, ≈ 9 %/s de media, y la casilla «?» pasa debajo de la esfera. Lo decide el director creativo con el supervisor. **Aplicada en 11.f.** (7) Cuándo se ajustan los fotogramas a la voz real: el aro y el cruce (12 f) no se mueven.
 
 **Cambio respecto de la dirección que aviso al director creativo:** alargo el alejamiento de f770–f799 a f770–f869 para bajar su velocidad; la cifra «dentro de la esfera» (f800–f869) queda **sobre la franja**, unida a la esfera por sus líneas de extensión, porque dentro de la esfera hay que dejar libre la franja; si no basta, se decide otra composición.
 
@@ -708,16 +707,16 @@ C.1 y de 3b**; lo firma el supervisor de continuidad.
 **Lo que pido (collage; C.8).**
 
 **Al Creador de personajes** (`plantillas/pedido_de_personaje.md`; 0 créditos, por código):
-1. **Hoja de @duda en collage** (frente, perfil hacia la izquierda, espalda, expresiones), con rizo y dos huecos hasta el último fotograma,
-   en el color que apruebe el dueño (propuesta `#C4147F`; reserva `#FF2BD6` con contorno de tinta de 4 px), con borde de tijera y trama de
+1. **Hoja de @duda en collage** (hay prueba: `hoja_collage_duda.png`; frente, perfil hacia la izquierda, espalda, expresiones), con rizo y dos huecos hasta el último fotograma,
+   en `#FF2BD6` con contorno de tinta de 4 px (nota de reserva: `#C4147F`), con borde de tijera y trama de
    puntos; su proporción de cabeza **no pasa del ancho de 1,5 veces el de Tan** (3.0).
 2. **Poses que faltan en collage** (hoy solo hay firme, gesto propio, asombro y lanzamiento): `dibuja`, `invita`, `mazoAbajo`, `senala`,
    `explica` (Tin), `pregunta` (Tan, ya hay), `guardia`, `golpeDoble`, `patada`, `pensando`, `saluda`, salto y aterrizaje, y la pose de
    «mira hacia fuera». Caras: `concentrado`, `eureka` y `pensando` (hoy hay feliz, curiosidad, sorpresa y duda).
 3. **Perfil de Tin y de Tan hacia la izquierda** y **filete de tinta de 2 px en el lápiz y la bufanda** (C.1).
 4. Confirmar el hex del gris del cuerpo y la proporción cabeza/altura medidos en la hoja.
-5. Las hojas collage **las aprueba el dueño con estos valores**; hasta entonces el lado B no se produce (bloqueo, como el que había con las
-   hojas del plano azul).
+5. Las hojas collage pasan `revisar_color.py` y la revisión de fotografía con estos valores; la aprobación como referencia oficial la lleva el
+   Creador de personajes. Hasta entonces el lado B no se produce.
 
 **A producción (jefe-de-produccion):**
 1. **Probar `collage` en el motor de acción** (hoy «sin probar»; `ESTILOS_DE_DIBUJO.md`): cuerpo de palitos con otras medidas; es un
@@ -727,7 +726,7 @@ C.1 y de 3b**; lo firma el supervisor de continuidad.
    esfera o solo el ecuador (3.6); y confirmar los 12 planos frontales (C.6, punto 2). 4. Probar primero el tramo 4 (la cuadrícula sobre
    papel claro es de contraste más bajo). 5. **La reserva pasa a ser plano azul** (11.i ya está escrita así).
 
-**Al dueño** (solo lo suyo): aprobar el color del rival en collage (propuesta `#C4147F`, o sigue `#FF2BD6`) y las hojas collage.
+**Al dueño:** nada que elegir en este bloque (color del rival decidido; regla del 2026-12-05).
 
 ## 3b. Color con intención — director-de-fotografia (valida director-creativo)
 
@@ -750,8 +749,8 @@ cian es intencional (hipótesis del equipo). **Por qué el cian sigue (y no el a
 
 **Apoyos del lado B (no cuentan como neutro ni acento):** rótulo `#0B0F1F`; casilla `#FDFBF4`; cuadrícula `#9E9B96` / `#CBC4B5`; polvo y
 trama `#5A6690`; cartón del portal `#9A6A45`; tono de tránsito `#9A9792` (solo f252–f289); borde de tijera `#FDFBF4`; sombra de recorte
-(tinta a 0,35). **Colores de personaje** (manual 13, 2.4): Tin, Tan y lápiz como siempre; cuerpo gris del estilo; **rival: propuesta
-`#C4147F`, aprueba el dueño** (reserva `#FF2BD6`). Aviso, como en el lado A: el rival y el fuego (que ya no existe en el lado B) son
+(tinta a 0,35). **Colores de personaje** (manual 13, 2.4): Tin, Tan y lápiz como siempre; cuerpo gris del estilo; **rival: `#FF2BD6`
+con contorno de tinta de 4 px** (reserva `#C4147F`, por solicitud de cambio). Aviso, como en el lado A: el rival y el fuego (que ya no existe en el lado B) son
 saturados fuera de «2 neutros + 1 acento»; la jerarquía la manda el cian dentro de su rótulo oscuro, que es la única pieza oscura del plano.
 
 **Por qué esta paleta para este público** (hombres de 25 a 44 años, cerca de un quinto de 13 a 17, teléfono y televisor; hipótesis del equipo, sin respaldo de que un color «signifique» algo):
@@ -764,7 +763,7 @@ saturados fuera de «2 neutros + 1 acento»; la jerarquía la manda el cian dent
   primero y se recuerda (R33, investigación).
 - **Rival fucsia neón:** se separa de Tin, de Tan y del fuego por tono (ΔE 107, 122 y 91 respecto de la línea, el cian y el rojo del fuego; medido el 2026-11-27) y no se parece a sangre.
 - **Rival:** el fucsia neón pierde brillo sobre papel y baja a 2,65:1; el magenta profundo mantiene la identidad (misma familia) y llega a
-  4,64:1 (propuesta, depende del dueño).
+  4,64:1 (queda como reserva si la prueba en teléfono lo pide; solicitud de cambio).
 
 **Cómo ayuda al objetivo** (entrar al Programa de socios: retención y vistas calificadas): el ojo va a la cifra, la única pieza oscura con
 cian del plano (el pago del video); el cruce se lee como cambio de mundo en cualquier pantalla (la «razón nueva» del segundo 9) sin ser
@@ -788,7 +787,7 @@ va por el aro y con rampa, y se mide la curva f204–f330 con atención a f264�
 | **Tin `#E07A2E` sobre papel** | **2,5** (< 3:1) | Se separa por tono, tamaño y sombra de recorte (C.1) |
 | **Bufanda y lápiz `#E8B33B` sobre papel** | **1,6** (< 3:1) | **Filete de tinta de 2 px obligatorio** (C.1) |
 | Rival `#FF2BD6` sobre papel | **2,65** (< 3:1) | Solo con contorno de tinta de 4 px (14,1 contra el papel) |
-| Rival `#C4147F` sobre papel (propuesta) | **4,64** | Contorno de tinta de 3 px (3,04 contra el relleno) |
+| Rival `#C4147F` sobre papel (reserva) | **4,64** | Contorno de tinta de 3 px (3,04 contra el relleno) |
 | Cuadrícula principal / secundaria | 2,3 / 1,4 | No es texto; contraste bajo por patrones (R42) |
 | Polvo y trama `#5A6690` sobre papel | 4,65 | |
 | Cartón `#9A6A45` sobre noche `#141B33` | 3,66 | Portal sobre el lado A |
@@ -804,7 +803,7 @@ va por el aro y con rampa, y se mide la curva f204–f330 con atención a f264�
   contraste: lo único que depende de verla es el tramo 4 (se prueba primero). Con un papel claro en un televisor a oscuras, la pantalla es muy
   luminosa 20 s: se mira en la prueba de teléfono y de televisor.
 - **«Papel sin dibujar» leído como espacio:** C.1.
-- **Hojas collage sin aprobar y @duda sin dibujar en collage:** el lado B no se produce hasta que el dueño apruebe las hojas con estos valores.
+- **Hojas collage solo como prueba:** el lado B no se produce hasta probar collage en el motor de acción (producción) y hasta que las hojas de prueba pasen `revisar_color.py` y la revisión de fotografía.
 - **Collage sin probar en el motor:** reserva a plano azul.
 - **Dos hojas oscuras seguidas con el short 5 (lado A):** ver 3.1; la portada del 6 tiene filos, horizonte y diagonal que la del 5 no tiene.
 
@@ -826,7 +825,7 @@ va por el aro y con rampa, y se mide la curva f204–f330 con atención a f264�
     "acento": "#4FE3FF",
     "por_que": "Collage sobre papel cuadriculado: los dos neutros del lado A con los papeles cambiados (papel #F3E9D2 de fondo, tinta #141B33), sin blanco puro (Y 0,8198 contra 0,0117, razón 14,1:1). El cruce va por el aro del portal y con una rampa de 14 fotogramas: un solo cambio, sin vuelta atrás. El cian va solo en la cifra '≈ 93 billion light-years' y en 'Big?' de la portada final, siempre sobre un rótulo oscuro #0B0F1F (12,4:1); sobre el papel daría 1,27:1. Tin y Tan conservan sus colores; el lápiz y la bufanda llevan un filete de tinta porque contra el papel dan 1,6:1. Rival: propuesta de magenta profundo #C4147F (4,64:1 sobre el papel; aprueba el dueño), reserva #FF2BD6 con contorno de tinta. No se usa el amarillo del collage editorial porque es el de la bufanda y el lápiz. El papel cuadriculado asociado a medir y calcular es hipótesis del equipo.",
     "objetivo": "Que el ojo vaya a la cifra, la única pieza oscura con acento del plano; que el cambio de técnica se lea como cambio de mundo en cualquier pantalla sin ser destello ni provocar salida: sin escalón de caída en el cruce (f264-f292) ni en el pedido (f290-f317); retención hasta la cifra (f358-f452) y hasta el final por encima del short 4.",
-    "medido": "Calculado a mano el 2026-12-05 (WCAG): tinta 14,1:1 sobre el papel; texto 15,8:1 sobre el rótulo; cifra 12,4:1 sobre el rótulo; rival 4,64:1 (propuesta) o 2,65:1 con contorno (#FF2BD6); Tan 3,9:1; Tin 2,5:1; bufanda y lápiz 1,6:1 (con filete de tinta). Pendiente: revisar_color.py, comprobar_destellos f236-f295 y f640-f646, prueba en teléfono real f264-f292 y firma del supervisor.",
+    "medido": "Calculado a mano el 2026-12-05 (WCAG): tinta 14,1:1 sobre el papel; texto 15,8:1 sobre el rótulo; cifra 12,4:1 sobre el rótulo; rival 2,65:1 sin contorno y con contorno de tinta de 4 px (#FF2BD6; reserva #C4147F, 4,64:1); Tan 3,9:1; Tin 2,5:1; bufanda y lápiz 1,6:1 (con filete de tinta). Pendiente: revisar_color.py, comprobar_destellos f236-f295 y f640-f646, prueba en teléfono real f264-f292 y firma del supervisor.",
     "reserva": "plano azul #1F4E8C (bloque lado_b anterior)"
   }
 }
@@ -937,14 +936,10 @@ inevitable** y se acepta; E4 (cuerpo sobre una cabeza) se vigila: Tan está a �
 | Tiempo | f | Qué hace | Regla |
 |---|---|---|---|
 | Preparación | f800–f805 | Se pone de pie en `guardiaBaja` y el rizo se vuelve hacia fuera de la línea (ya lo estaba mirando desde f760) | No huye: **va** |
-| Salida | f806–f819 | Camina dos pasos hacia la línea (≈ 0,9 u a ≈ 2,2 u/s) y la cruza; su trazo se suelta en **hilos de humo de contorno que suben y se van hacia el papel sin dibujar**, **empezando por los pies y subiendo**; **la madeja con el rizo y los dos huecos es lo último que desaparece, y lo es en f819** | Ningún fotograma lo muestra caído, quemado, sin rizo o sin huecos; no se encoge (sale con 0,8 desde f731) |
+| Salida | f806–f819 | Camina dos pasos hacia la línea (≈ 0,9 u a ≈ 2,2 u/s) y la cruza; cruza la línea con el cuerpo entero (f806–f812) y ya sobre el papel sin dibujar **se borra empezando por la cabeza** (f813–f819); lo último de su trazo sale como **humo de contorno hacia el papel sin dibujar**; deja resto (el asterisco). **Rizo y huecos se ven hasta f812** | Ningún fotograma lo muestra caído, quemado, sin rizo o sin huecos; no se encoge (sale con 0,8 desde f731) |
 | Marca | f820–f823 | En el punto exacto donde la madeja cruzó la línea, **un asterisco** (4 f); nadie más se mueve esos 4 f (solo reposo vivo y mirada) | Una sola cosa nueva en pantalla (se dibuja a la vez la marca de la pestaña) |
 
-**Enmienda que pide la ficha del rival (hace falta el sí del dueño: es su personaje y toca «lo que nunca cambia»):** hoy dice
-«se borra, empezando por la cabeza». Para que el rizo y los dos huecos duren hasta el último fotograma, **la salida de este
-video se deshace desde los pies**. Texto propuesto para «Variaciones permitidas»: *«Salida (short 6): puede irse caminando
-mientras su trazo se deshace en humo desde los pies; la madeja, con su rizo y sus dos huecos, es lo último que se ve. No muere:
-sale hacia lo que no está dibujado.»* Sin enmienda no se puede hacer la salida como está pedida.
+**Sin enmienda de la ficha (decidido el 2026-12-05):** la salida cumple la ficha de `@duda` (versión 2) tal cual: «se borra, empezando por la cabeza», y lo último de su trazo sale como humo. La variante «desde los pies» queda descartada (11.b).
 
 **Tamaño del rival** (marcador de avance; cede con un `guardiaBaja` y 12 f de escala con `eo`, nunca en un golpe):
 1,25 → 1,5 (f46–f69); **1,35 en f148–f158**; 1,2 mientras cae en el portal (f258–f263) y 1,1 al aterrizar; **1,0 en f453–f464
@@ -1180,9 +1175,9 @@ sonidos `trazo_de_tinta`, `asterisco_tic`, `implosion`, `gotas`, `escurre`, `gol
 
 **Hay que construir** (cada una con su prueba antes de renderizar):
 
-1. **Trazo de collage de Tin, Tan y el rival** (hojas sin aprobar: **bloquea el lado B**) y el modo «a dos» (`cadaCuadro`
+1. **Trazo de collage de Tin, Tan y el rival** (hojas de prueba aún sin probar en el motor: **bloquea el lado B**) y el modo «a dos» (`cadaCuadro`
    del contrato del guion, si lo permite; si no, un reloj de poses en el motor).
-2. `trepaPorBorde` (entrada del rival, 16 f) y `salidaComoHumo` (hilos de humo desde los pies, madeja al final).
+2. `trepaPorBorde` (entrada del rival, 16 f) y `salidaComoHumo` (camina f806–f812; se borra desde la cabeza f813–f819; humo hacia el papel sin dibujar).
 3. `falloContraMundo` (K84 y K170), `empujeConjunto` (K104), `caidaCorta` (K520), `barridoDeCompas` (K318 y K790, **con
    medida nueva** de distancia al radio de la esfera).
 4. Objeto **compás de tinta** (dibujarse, clavarse, girar entre los dedos, quedar abierto, deshacerse en gotas).
@@ -1225,14 +1220,13 @@ el trazo por la parte que ya cruzó, y que ninguna cara quede bajo el borde (4.4
 vean los cuadros y que **el hueco entre el rival y el punto se lea** (se prueba sin sonido); (4) la casilla de la cifra
 **fuera de los carriles de Tin y Tan** y sin nada entre f343 y f472; (5) la cota abierta y el asterisco fuera del pasillo
 de la firma; (6) grosor de la línea fina de los tres personajes **según la hoja aprobada**; (7) el telescopio de la
-portada de cierre, si se decide dibujarlo; (8) contraste del rival (fucsia `#FF2BD6` con contorno de tinta de 4 px o la propuesta `#C4147F`, 11.b y C.1) sobre el papel claro **al desvanecerse**: los hilos
-de humo y el rizo deben leerse hasta f819.
+portada de cierre, si se decide dibujarlo; (8) contraste del rival (fucsia `#FF2BD6` con contorno de tinta de 4 px; reserva `#C4147F`, 11.b y C.1) sobre el papel claro **al borrarse**: el rizo y los huecos se leen hasta f812 y el humo hasta f819.
 
 **Sonido:** el sonido del lado B es de **clic de instrumento y lápiz sobre papel**, no golpe de cartón (los de cartón quedan
 en el lado A). Puntos de sincronía: sonido del golpe en K o en K−1 (estudio de Keter); **roce de lápiz de 6 f** en cada línea de
 construcción (K−13 a K−7); manos del rival agarrando el borde (f30, f34); rizo y madeja al asomar (f34–f37); implosión
 (f258–f269); clic de aterrizaje en f273 y f275; giro del compás entre f296 y f340, con una subida de la velocidad a los
-22 f; **roce, no golpe, en f790**; humo de contorno en f806–f819 (aire seco, no «goma»); asterisco (`asterisco_tic`) en f820; clic
+22 f; **roce, no golpe, en f790**; humo de contorno en f813–f819 (aire seco, no «goma»); asterisco (`asterisco_tic`) en f820; clic
 de la casilla en f826 y f832; paraguas y `papel_rasga` en f566–f583. **Silencio de música en f318–f357 y f782–f799:** el
 golpe de f318 se oye aunque la música calle.
 
@@ -1242,8 +1236,7 @@ golpe de f318 se oye aunque la música calle.
 Tin (f46 en adelante): pido que el corte del gancho cubra ese paso, como en los shorts 4 y 5. (3) El rival y el número de
 siembras (9.3, avisos 1 y 2). (4) A8: dos fotogramas, f263 y f869. (5) **El «a dos» se firma con la prueba de 2 s** (4.1).
 
-**Pendientes de otros (no los resuelvo):** hojas de collage sin aprobar (Creador de personajes y dueño); enmienda de la
-ficha del rival (dueño); solicitud de cambio de la firma de cierre (Generador y dueño); caída de objeto del short 5
+**Pendientes de otros (no los resuelvo):** prueba de collage en el motor (producción) y revisión de las hojas de prueba (fotografía); solicitud de cambio de la firma de cierre (Generador y dueño); caída de objeto del short 5
 (producción); decisión sobre el telescopio en el cierre (director creativo).
 
 
@@ -1561,7 +1554,7 @@ Tin se corta con fundido ≤ 80 ms y queda bajo −26 dBFS en K+2.
 | **782–799** | **Silencio de voz (18 f) y de música** | **Silencio.** El único sonido de todo el tramo: | — | — |
 | **789 (K −1; K = f790)** | **Contacto 8: Tin barre con el compás; el rival no se borra** | **`compas_barrido` blando** (5.8, K318 con otros niveles): **un barrido de aire con arrastre de papel, sin golpe**, **−18 dBFS**, cola bajo −40 en f798 | **−18** | Sin voz; **Tin entra en f800 (10 f después)** |
 | 800–861 | Tin: «Nobody knows how big the rest is.» | Cama y la quinta sola (≥ 20 dB bajo la voz) | — | **Línea 12, Tin** |
-| **806–819** | **El rival sale como humo** hacia el papel sin dibujar | **`humo_sale`** (nuevo): **una exhalación grave que se aleja**: ruido de 60 a 220 Hz, **−34 dBFS**, que baja a −50 y pierde brillo; **no sube y no tiene eco**: suena a algo que **se va y no queda** | **−34** | Línea 12 («Nobody knows how»): **palabras clave**: ver nota D |
+| **813–819** (camina f806–f812 solo con sus pasos) | **El rival se borra desde la cabeza y su trazo sale como humo** hacia el papel sin dibujar | **`humo_sale`** (nuevo; **empieza en f813**, con el borrado): **una exhalación grave que se aleja**: ruido de 60 a 220 Hz, **−34 dBFS**, que baja a −50 y pierde brillo; **no sube y no tiene eco**: suena a algo que **se va y no queda** | **−34** | Línea 12 («Nobody knows how»): **palabras clave**: ver nota D |
 | **820–823** | **Asterisco y tercera marca de la pestaña** | **`asterisco_tic`** (existe; aquí **dos tics**, no seis; **−40**); **si no cabe en un hueco de la voz, se omite** | **−40** | Línea 12: nota D |
 | 826–838 | La cota abierta con «?» sale del asterisco | `trazo_de_tinta` suave (existe), **−36**, una sola línea sin remate | −36 | Línea 12 |
 | 856–866 | El compás se deshace en gotas y Tin pasa el lápiz a Tan | `gotas` (existe, tono bajado), **−40**, f860–f866; **ningún sonido de entrega del lápiz** | −40 | Línea 12 acaba en f861 |
@@ -1590,7 +1583,7 @@ f321. **El director creativo debe confirmar** si la línea 6 entra más tarde.
 voz. **Si la persona que escucha dice que el trazo mudo se siente como un error de render**, se prueba un único trazo
 a −46 dBFS y **solo hasta f336**; no más tarde, nunca bajo «about».
 
-**Nota D (la salida del rival y el asterisco bajo «Nobody knows how»).** `humo_sale` (f806–f819) y el asterisco
+**Nota D (la salida del rival y el asterisco bajo «Nobody knows how»).** `humo_sale` (f813–f819) y el asterisco
 (f820–f823) caen sobre las primeras palabras de la línea 12 (la voz estimada va de f800 a f861; «Nobody knows» ≈
 f800–f827). **Tienen la dosis más baja**: `humo_sale` solo grave (<250 Hz) a −34; el asterisco, a −40 y solo si cae
 entre palabras. Si al oír «Nobody knows» se pierde algo, **se quitan los dos** (la imagen y el silencio de música
@@ -1637,7 +1630,7 @@ agudo** (que no suene a notificación) y sin metal. Se añaden a la tabla `SONID
 | **`tinta_salpica`** | El estallido de puntos | 12 a 16 «plic» de ruido sin tono, repartidos en estéreo | 7 f (f640–f646) | −16 a −30 |
 | **`galaxia_florece`** | Un punto que es una galaxia | Soplo de 150 Hz a 1,2 kHz que se abre | 12 f | −30 |
 | **`galaxias_aparecen`** | Muchas, sin contarlas | Soplos pequeños de la misma familia, de 1 cada 12 f a 1 cada 3 f | f690–f730 | −44 → −30 |
-| **`humo_sale`** | El rival se va | Exhalación grave de 60 a 220 Hz que se aleja | 14 f | −34 |
+| **`humo_sale`** | El rival se va (empieza en f813) | Exhalación grave de 60 a 220 Hz que se aleja | 7 f | −34 |
 | **`bordon_musica`** | La música | Quinta La–Mi (55 y 82,4 Hz) de timbre mate; filtro a 380 Hz (A) y a 6 kHz (B); respiración de 3 dB cada 240 f; parciales cada 90 f | Mapa de 5.7 | −32 LUFS (A) / −30 (B) |
 
 Además se cambian: **`caida_objeto`** para el paraguas (varilla de madera y tela, ver tabla de 5.8), y **`asterisco_tic`**
@@ -1723,10 +1716,51 @@ el suelo que se estira, y se mide con la curva de 17 a 21 s. (7) Los fotogramas 
 ## 7. Entorno, ruta de producción y presupuesto — jefe-de-produccion
 
 > **BLOQUEO (cambio del dueño, 2026-12-05, «Cambia a collage»): el lado B es collage** (`canales/nostalgia-tin-y-tan/ESTILOS_DE_DIBUJO.md`).
-> Faltan: (1) **la hoja de `@duda` en collage** (no existe); (2) **las poses de acción de Tin y Tan en collage** (solo hay cuatro dibujadas:
-> firme, gesto propio, asombro y lanzamiento; pedido al Creador de personajes; las aprueba el dueño); (3) **la prueba de collage en el
-> motor de acción** (no está probado; producción). El lado B (f276 a f899) no se produce hasta que estén. El lado A (f0–f275) sí puede
-> producirse. **La reserva pasa a ser el plano azul** (3.3 y 3b, notas «Reserva: plano azul»; las hojas de prueba de `pruebas/2026-12-04_hojas_en_otros_estilos/` tampoco están aprobadas).
+> Las hojas en collage ya existen como prueba en `canales/nostalgia-tin-y-tan/pruebas/2026-12-04_variantes_de_estilo/`: `hoja_collage_duda.png`,
+> `hoja_collage_tan_accion.png`, `hoja_collage_tin_accion.png`, `hoja_collage_tan_poses.png`, `hoja_collage_tin_poses.png` y
+> `hoja_collage_lado_b.png` (con los valores de este video). Son **poses clave de perfil, no animación**. Lo que falta: (1) **probar collage en el
+> motor de acción** (producción; no está probado) y (2) que esas hojas **pasen `revisar_color.py` y la revisión de fotografía**. El lado B
+> (f276 a f899) no se produce hasta que ambas estén; el lado A (f0–f275) sí puede producirse. **La reserva es el plano azul** (3.3 y 3b, notas
+> «Reserva: plano azul»).
+>
+> **Redactada por el director de prompts con lo decidido; la confirman el editor y el jefe de producción en producción.**
+> Responde al pedido del director creativo (mapa de ritmo, franja de subtítulos, cifra quieta, tramos sin subtítulo, ajuste a la
+> voz real, voz al 110 %, ninguna pista `.srt`, comprobación de A15).
+
+- **Orden y cortes:** planos 1 a 24 de 3.6, con los ajustes de 11. **22 cortes visibles**, en f30, f46, f70, f100, f120, f166,
+  f186, f204, f216, f240, f258, f276, f290, f316, f358, f426, f556, f600, f650, f690, f736 y f770. **El plano 24 (f870–f899)
+  continúa el encuadre del 23 sin corte.** Cortes en el movimiento los de fotografía; ninguno dentro del aro (f264–f275). El
+  corte de f426 pasa por debajo de la tarjeta de la cifra, que no se mueve (11.j, punto 2). Ningún golpe K cae en el primer
+  fotograma de su plano (K318 es el tercero de su plano).
+- **Mapa de ritmo:** el de 2.4 (picos en f70–f185, f276–f425 y f600–f735; respiro de 1,5 s en f556–f599; vértigo en f736–f869;
+  firma en f870–f899), con los cortes de arriba. Cada hueco entre dos «razones nuevas para seguir» es de ≈ 2,7 s o menos.
+- **Capa de pantalla (se compone en el render, nunca dentro del mundo):** portada, tarjeta de la cifra y subtítulos. La tarjeta
+  es del motor o de `componer.py`, no se escala con el alejamiento ni hereda la cuadrícula. No se hacen en edición: zooms,
+  `whip pan`, cámara lenta (movería la voz y los K) ni reencuadre.
+- **Subtítulos:** español, quemados, panel opaco `#0B0F1F` al 100 % en la franja y 885–1105, una frase corta cada vez y dentro de
+  la franja. **Sin subtítulo** en los dos planos de portada (f0–f29 y f870–f899) ni en los tramos sin voz de más de 12 f
+  (f260–f289, f556–f599, f715–f739 y f782–f799). En huecos de 12 f o menos entre líneas el panel se queda.
+- **La cifra:** quieta 80 f (f373–f452), nunca junto a un golpe ni a un corte de la capa; vuelve en f800–f869. El subtítulo de la
+  línea 6 dice «93 mil millones», no «93 billones».
+- **Comprobación de A15 en cada fotograma:** ninguna otra cifra escrita (se hace con la lista de la sección 12 y mirando la
+  hoja de contacto).
+- **Ajuste a la voz real:** se recalculan todos los fotogramas **sin mover el orden de los tramos, las distancias de 9.3 ni los
+  fotogramas relativos de cada K**. Las tres dependencias que se vuelven a medir: que la primera respuesta termine antes del
+  segundo 5, que el pedido dure un segundo o menos y que el cruce quede entre los segundos 8 y 10.
+- **Voz:** al 110 % (`atempo=1.10`) y −14 LUFS por personaje; mezcla con `postpro.py mezclar` con cada sonido a su fotograma.
+- **Entrega:** `06_final/tin_y_tan_short06_v1.mp4`, 1080×1920, 30 f/s, H.264, audio AAC a 48 kHz; la portada es el fotograma 0.
+  **Ninguna pista `.srt` en la entrega ni en YouTube** (regla del dueño, 2026-11-26): los subtítulos van quemados.
+- **Reservas que decide producción tras la primera prueba:** «a dos» o «a unos» (11.g) y la prueba en un teléfono real de f264–f292, cruce y rampa (11.i).
+
+## 7. Entorno, ruta de producción y presupuesto — jefe-de-produccion
+
+> **BLOQUEO (cambio del dueño, 2026-12-05, «Cambia a collage»): el lado B es collage** (`canales/nostalgia-tin-y-tan/ESTILOS_DE_DIBUJO.md`).
+> Las hojas en collage ya existen como prueba en `canales/nostalgia-tin-y-tan/pruebas/2026-12-04_variantes_de_estilo/`: `hoja_collage_duda.png`,
+> `hoja_collage_tan_accion.png`, `hoja_collage_tin_accion.png`, `hoja_collage_tan_poses.png`, `hoja_collage_tin_poses.png` y
+> `hoja_collage_lado_b.png` (con los valores de este video). Son **poses clave de perfil, no animación**. Lo que falta: (1) **probar collage en el
+> motor de acción** (producción; no está probado) y (2) que esas hojas **pasen `revisar_color.py` y la revisión de fotografía**. El lado B
+> (f276 a f899) no se produce hasta que ambas estén; el lado A (f0–f275) sí puede producirse. **La reserva es el plano azul** (3.3 y 3b, notas
+> «Reserva: plano azul»).
 >
 > **Redactada por el director de prompts con lo decidido; la confirman el editor y el jefe de producción en producción.** No
 > estima tiempos ni esfuerzo de las piezas: eso lo hace producción.
@@ -1747,19 +1781,19 @@ el suelo que se estira, y se mide con la curva de 17 a 21 s. (7) Los fotogramas 
   y audio (suyo, método 2).
 - **Pedidos de fotografía para el collage (2026-12-05; C.8, pegados tal cual).** Al Creador de personajes: hoja de `@duda` en collage,
   poses y caras que faltan, perfiles hacia la izquierda y filete de tinta. A producción: probar `collage` en el motor, la prueba en teléfono de
-  f264–f292, disco de cuadrícula o versión segura, y los planos frontales. Al dueño: el color del rival en collage y las hojas collage.
+  f264–f292, disco de cuadrícula o versión segura, y los planos frontales. Al dueño: nada que elegir (decidido el 2026-12-05).
 
 **Al Creador de personajes** (`plantillas/pedido_de_personaje.md`; 0 créditos, por código):
-1. **Hoja de @duda en collage** (frente, perfil hacia la izquierda, espalda, expresiones), con rizo y dos huecos hasta el último fotograma,
-   en el color que apruebe el dueño (propuesta `#C4147F`; reserva `#FF2BD6` con contorno de tinta de 4 px), con borde de tijera y trama de
+1. **Hoja de @duda en collage** (hay prueba: `hoja_collage_duda.png`; frente, perfil hacia la izquierda, espalda, expresiones), con rizo y dos huecos hasta el último fotograma,
+   en `#FF2BD6` con contorno de tinta de 4 px (nota de reserva: `#C4147F`), con borde de tijera y trama de
    puntos; su proporción de cabeza **no pasa del ancho de 1,5 veces el de Tan** (3.0).
 2. **Poses que faltan en collage** (hoy solo hay firme, gesto propio, asombro y lanzamiento): `dibuja`, `invita`, `mazoAbajo`, `senala`,
    `explica` (Tin), `pregunta` (Tan, ya hay), `guardia`, `golpeDoble`, `patada`, `pensando`, `saluda`, salto y aterrizaje, y la pose de
    «mira hacia fuera». Caras: `concentrado`, `eureka` y `pensando` (hoy hay feliz, curiosidad, sorpresa y duda).
 3. **Perfil de Tin y de Tan hacia la izquierda** y **filete de tinta de 2 px en el lápiz y la bufanda** (C.1).
 4. Confirmar el hex del gris del cuerpo y la proporción cabeza/altura medidos en la hoja.
-5. Las hojas collage **las aprueba el dueño con estos valores**; hasta entonces el lado B no se produce (bloqueo, como el que había con las
-   hojas del plano azul).
+5. Las hojas collage pasan `revisar_color.py` y la revisión de fotografía con estos valores; la aprobación como referencia oficial la lleva el
+   Creador de personajes. Hasta entonces el lado B no se produce.
 
 **A producción (jefe-de-produccion):**
 1. **Probar `collage` en el motor de acción** (hoy «sin probar»; `ESTILOS_DE_DIBUJO.md`): cuerpo de palitos con otras medidas; es un
@@ -1769,7 +1803,7 @@ el suelo que se estira, y se mide con la curva de 17 a 21 s. (7) Los fotogramas 
    esfera o solo el ecuador (3.6); y confirmar los 12 planos frontales (C.6, punto 2). 4. Probar primero el tramo 4 (la cuadrícula sobre
    papel claro es de contraste más bajo). 5. **La reserva pasa a ser plano azul** (11.i ya está escrita así).
 
-**Al dueño** (solo lo suyo): aprobar el color del rival en collage (propuesta `#C4147F`, o sigue `#FF2BD6`) y las hojas collage.
+**Al dueño:** nada que elegir (color del rival decidido; regla del 2026-12-05).
 
 ### Tabla única de piezas del motor por construir
 
@@ -1785,12 +1819,12 @@ de la última columna son las secciones de esta dirección donde está definida.
 | 5 | **`torre_de_pc_rota`**, quieta en un extremo | Producción | **Sí** | 9.3 |
 | 6 | **Pestaña con marcas** (lado A de cartón; lado B como cajetín con la tercera marca) | Producción; fotografía | **Sí** (lado A); lado B nuevo | 3.0, 9.3 |
 | 7 | **`objeto_caido`** (mecanismo de caída de objeto) y **paraguas** con su versión rota; rasgadura de papel | Producción | **Sí** (mecanismo); paraguas nuevo | 4.10, 9.3 |
-| 8 | Hoja de `@duda` y poses de acción de Tin y Tan en collage; prueba en el motor | Creador de personajes; las aprueba el dueño | No | 3.3 |
+| 8 | Hoja de `@duda` y poses de acción de Tin y Tan en collage; prueba en el motor | Creador de personajes (hojas de prueba hechas); producción (motor); fotografía (color) | No | 3.3 |
 | 9 | Variante `plano_collage` de la paleta B (papel `#F3E9D2`, tinta `#141B33`, los hex de 3.3 C.1) | Fotografía; producción | No | 3.3, 3b |
 | 10 | Modo «a dos» del lado B (reloj de poses o `cadaCuadro`) | Producción; animación | No | 4.1 |
 | 11 | Líneas de construcción, cruces de apoyo y sombra de recorte (el hachurado se retira, C.5) (capa 2D conectada a `ataque`) | Animación; producción | No | 4.1, 4.12 |
 | 12 | Entrada del rival `trepaPorBorde` (16 f) | Animación | No | 4.3 |
-| 13 | Salida del rival: `salidaComoHumo` (propuesta) y borrado desde la cabeza (variante de ficha) | Animación | No | 4.3, 11.b |
+| 13 | Salida del rival: `salidaComoHumo`: camina y se borra desde la cabeza, humo al final (decidido, 11.b) | Animación | No | 4.3, 11.b |
 | 14 | Jugadas `falloContraMundo` (K84, K170), `empujeConjunto` (K104), `caidaCorta` (K520), `barridoDeCompas` (K318, K790) | Animación | No | 4.2 |
 | 15 | **Compás de tinta** (dibujarse, clavarse, girar entre los dedos, quedar abierto, deshacerse en gotas) | Animación; producción | No | 4.6 |
 | 16 | **Portal:** disco de papel cuadriculado con vuelta de cartón, borde de tijera y sombra de recorte, brazo de compás, marcas de registro, cuadrícula proyectada, tirón en línea recta, **aro que crece** como máscara por personaje; `saltoAlAro` | Fotografía (diseño); producción (código) | No | 3.2, 4.4 |
@@ -1807,7 +1841,7 @@ de la última columna son las secciones de esta dirección donde está definida.
 | 27 | Anotar en el catálogo del motor cada entorno, utilería, efecto, sonido y paleta nuevos (A11) | Producción | No | 4.13 |
 
 **Qué depende de que el short 5 esté construido:** las filas 3, 5, 6 (lado A), 7 (mecanismo) y los tres sonidos heredados.
-**Qué depende de las hojas del dueño:** todo el lado B (filas 8 y siguientes que lo dibujan).
+**Qué depende de las hojas en collage (prueba en el motor y revisión):** todo el lado B (filas 8 y siguientes que lo dibujan).
 
 ## 8. Publicación y medición — director-creativo
 
@@ -1939,10 +1973,9 @@ el tope. **Avisos para el supervisor de continuidad:**
 ### Sin resolver (con de quién depende)
 
 1. **Firma del lápiz en el lado B (9.1): resuelta por el dueño el 2026-12-05 («Sí, sin retorno»).** Ya no bloquea. Queda por confirmar con el director de animación que «sin cuadrículas» (§8.2) no aplica al cierre de 4.2 (11.a).
-2. **Hojas de Tin, Tan y el rival en collage:** sin aprobar (Creador de personajes; las aprueba el dueño).
-   **Bloquea** producir el lado B; ningún prompt puede pedir una hoja sin aprobar.
-3. **Ficha del rival:** dice que «se borra empezando por la cabeza»; aquí sale como humo. Enmienda pendiente del
-   director de animación y del dueño (es su personaje).
+2. **Hojas de Tin, Tan y el rival en collage:** existen como prueba; falta probar collage en el motor (producción) y pasar `revisar_color.py` y la revisión de fotografía.
+   **Bloquea** producir el lado B hasta entonces.
+3. **Ficha del rival:** dice que «se borra empezando por la cabeza»; la salida lo cumple (11.b). Sin enmienda.
 4. **Filtro de políticas sobre este guion** (F8 en las líneas 11 y 12 y en la cota con «?»; F9 en el título frente al
    tramo 6): comercial.
 5. **El pago activo en los segundos 5 a 10** y el número de siembras activas (9.3, avisos 1 y 2): supervisor de
@@ -2005,19 +2038,17 @@ Estos controles se corrieron sobre copias de trabajo del texto, no sobre el paqu
   más. Las condiciones de 4.2 sobre la pregunta abierta (manual 14, §4b.3) no se cumplen del todo; el dueño decidió con eso a
   la vista.
 
-### 11.b Salida del rival (P-009): propuesta pendiente y variante que cumple la ficha
+### 11.b Salida del rival (P-009): decidida, cumple su ficha
 
-| | Propuesta (animación, 4.3) | **Variante que cumple la ficha tal cual** |
-|---|---|---|
-| Estado | **PENDIENTE DEL SÍ DEL DUEÑO.** El dueño todavía no respondió (brief, «Decisiones del dueño»). Pide enmendar la ficha de `@duda` | **No necesita ningún sí:** la ficha dice «se borra empezando por la cabeza» |
-| Qué se ve | Camina dos pasos, cruza la línea de la esfera y su trazo se suelta en hilos de humo de contorno **desde los pies hacia arriba**; la madeja con el rizo y los dos huecos es lo último que se ve, hasta f819 | Camina hasta la línea y la cruza con el cuerpo entero dibujado (rizo y huecos visibles); ya sobre el papel sin dibujar **se borra empezando por la cabeza**: la madeja primero, luego el torso y las piernas, con hilos de humo de contorno que suben y se van |
-| Fotogramas | Camina f806–f819 (14 f); asterisco f820–f823 | Camina f806–f812 (7 f, a paso más vivo; animación lo ajusta en la prueba); se borra f813–f819 (7 f); asterisco f820–f823 igual |
-| Qué se reconoce | El rizo y los dos huecos, hasta el último fotograma | Rizo y huecos, hasta f812; después, las piernas y el humo fucsia con contorno hollín |
-| Qué cambia respecto del resto | Nada fuera de f806–f819 | Nada fuera de f806–f819: marca, cota, sonido y firma no se mueven |
+**Decisión (2026-12-05, canon):** el rival camina hasta la línea y la cruza con el cuerpo entero dibujado (f806–f812, 7 f, a paso más vivo;
+animación lo ajusta en la prueba; rizo y huecos visibles); ya sobre el papel sin dibujar **se borra empezando por la cabeza** (f813–f819, 7 f):
+la madeja primero, luego el torso y las piernas, y lo último de su trazo sale como humo de contorno hacia el papel sin dibujar; deja resto
+(el asterisco, f820–f823). Nada cambia fuera de f806–f819: marca, cota, firma no se mueven. El sonido `humo_sale` empieza en f813, pegado al borrado (7 f).
 
-- **Producción no queda bloqueada:** si el dueño no responde, se produce la variante de la derecha. Si responde que sí, solo
-  se cambia la animación de f806–f819 (y la ficha de `@duda`, texto propuesto en 4.3). No toca ningún otro plano.
-- **Dueño del punto:** el dueño del canal (es su personaje); director de animación (la pieza).
+- **Por qué:** ficha de `@duda` (versión 2, cerrada el 2026-12-04) y biblia 2.2 («sale por donde entra»; «lo que sale es lo último del trazo»).
+- **Descartada:** la salida «desde los pies» (exigía enmendar la ficha); no hay dato que justifique cambiar la identidad del personaje.
+- **Qué la cambiaría:** un dato de retención que muestre una caída en ese fotograma.
+- **Dueño de la pieza:** director de animación.
 
 ### 11.c Una sola línea de tiempo del portal
 
@@ -2160,10 +2191,10 @@ de 20 f (f276–f295); (2) un papel un paso más oscuro; (3) plano azul. **Dueñ
   contraste de la cifra y de los subtítulos (rótulo oscuro `#0B0F1F`), bloque JSON `color` del lado B y portal como disco de papel cuadriculado
   con vuelta de cartón, borde de tijera y sombra de recorte. Los valores del plano azul quedan en notas «Reserva: plano azul». La reserva de 11.i
   pasó a ser el plano azul.
-- **Sigue pendiente del sí del dueño: el color del rival en el lado B.** **Propuesta** (fotografía): magenta profundo `#C4147F` (4,64:1 sobre el
-  papel; contorno de tinta de 3 px). **Variante que no necesita aprobación:** `#FF2BD6` de siempre con contorno de tinta de 4 px (2,65:1 sin contorno).
-  Producción no queda bloqueada: produce la variante si el dueño no responde. El humo de la salida y el asterisco siguen el tono que se apruebe.
-- **Pendiente:** hoja de `@duda` en collage; poses de acción de Tin y Tan en collage; prueba de collage en el motor (sección 7).
+- **Decidido el 2026-12-05 (canon e investigación): color del rival en el lado B.** `#FF2BD6` con contorno de tinta `#141B33` de 4 px (2,65:1 sin
+  contorno; con él el color contiguo es la tinta). **Nota de reserva:** si en la prueba en teléfono el rival no se distingue del papel, entra el magenta
+  `#C4147F` (4,64:1; contorno de 3 px) por solicitud de cambio. El humo de la salida sigue el tono del rival y el asterisco es de tinta.
+- **Pendiente:** probar collage en el motor de acción (producción) y pasar las hojas de prueba por `revisar_color.py` y la revisión de fotografía (sección 7).
 - **Ajustes del comercial en el mismo paso:** la cota abierta del final **termina en el signo «?» sin punta de flecha** (una flecha puede leerse
   como «infinito»); título elegido «How Big Is the Universe? What We Can Measure»; **texto de portada de 4 palabras en 2 líneas: «How Big?» /
   «Facts, Checked»** (antes 6 palabras; no da la respuesta, el cian sigue solo en «Big?»).
@@ -2181,8 +2212,7 @@ de 20 f (f276–f295); (2) un papel un paso más oscuro; (3) plano azul. **Dueñ
 
 | Pendiente | De quién | ¿Bloquea? |
 |---|---|---|
-| Hoja de `@duda` y poses de acción de Tin y Tan en collage; prueba de collage en el motor | Creador de personajes (dueño aprueba); producción | **Sí: el lado B no se produce** |
-| Sí del dueño a la salida del rival como humo desde los pies y enmienda de la ficha | Dueño | No (hay variante, 11.b) |
+| Prueba de collage en el motor; hojas de prueba por `revisar_color.py` y revisión de fotografía | Producción; fotografía | **Sí: el lado B no se produce** |
 | Alejamiento 1,0 a 0,70: validar el 8 %/s | Director creativo con el supervisor | No |
 | «Sin cuadrículas» (§8.2) en el cierre | Director de animación | No |
 | Prueba en un teléfono real de f264–f292 (cruce por el aro y rampa), con el brillo al máximo y al mínimo | Jefe de producción; fotografía | Sí para producir el resto del lado B |
@@ -2192,6 +2222,14 @@ de 20 f (f276–f295); (2) un papel un paso más oscuro; (3) plano azul. **Dueñ
 | Voz: cotización y sí del dueño | Producción; dueño | Sí para el audio |
 | Fecha y hora de publicación | Producción y Manager de redes; decide el dueño | No |
 | Escucha de una persona (5.10) y filtro F8 y F9 sobre el guion final | Quien escuche; comercial | Sí antes de publicar |
-| Color del rival en collage: propuesta `#C4147F` pendiente del sí del dueño; variante `#FF2BD6` con contorno de tinta de 4 px | Dueño | No (hay variante) |
 | Planos 13 a 24 frontales: composición o paralaje de capas (11.m) | Jefe de producción, tras la prueba en el motor | No |
 | `perfil_emocional.md`: hechos corregidos el 2026-12-05 (firma «sin retorno», collage); emociones que dependían del bucle o del azul, marcadas «a revisar por el director creativo» | Director creativo | No |
+
+### 11.n Regla del dueño (2026-12-05) y lo que se cerró con ella
+
+«Recordá que no debo elegir nada yo; solo intervengo. Quien elige son las estadísticas y las investigaciones». Por eso en este paquete no
+queda ninguna elección pendiente del dueño. Cerrado: (1) color del rival en el lado B: `#FF2BD6` con contorno de tinta de 4 px (reserva `#C4147F`
+por solicitud de cambio si la prueba en teléfono lo pide); (2) salida del rival: se borra desde la cabeza y su trazo sale como humo (f813–f819),
+sin enmendar la ficha; `humo_sale` empieza en f813; (3) bloqueo de la sección 7: hojas collage ya existen como prueba; falta probar collage en el
+motor (producción) y `revisar_color.py` más la revisión de fotografía; (4) entrega del paquete sin pedir aprobación. Siguen pidiendo su sí, por regla:
+gastar créditos (la voz), instalar, rehacer una pieza generada y publicar.

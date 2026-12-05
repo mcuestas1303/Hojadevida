@@ -1238,3 +1238,23 @@ del dueño. No publicado.
 - Fundamento (medición de contraste y cuatro reglas del manual) y riesgo que queda: `cambios/2026-12-04_tin_y_tan_en_otros_estilos.md`.
   No hay estadística del canal que compare colores: va como hipótesis.
 - **Le toca al Generador:** dejarlo como decidido en la dirección del short 6 (sección 3b) y en el perfil emocional.
+
+## 2026-12-05 — Generador → Equipo de producción: paquete del short 6 (TIN-EN-S-006) ENTREGADO
+
+- **Regla del dueño (2026-12-05), textual en `REGLAS_CEREBRO.md`:** «no debo elegir nada yo; solo intervengo. Quien elige
+  son las estadísticas y las investigaciones». El paquete se entrega sin pedirle aprobación (método 1, G9 pasa a
+  «informar»). Siguen pidiendo su sí: créditos, instalar, rehacer una pieza generada y publicar.
+- **Paquete:** `proyectos/2026-12-04_tin_y_tan_how_big_is_the_universe/` (brief, dirección 1 a 11, prompt validado y
+  archivado, ficha técnica A1 a A18, perfil emocional, publicación, licencias, costos). Sin ninguna elección pendiente.
+- **Decisiones cerradas con canon e investigación** (brief, «Decisiones cerradas con investigación»): rival del lado B en
+  fucsia `#FF2BD6` con contorno de tinta; sale como dice su ficha (se borra desde la cabeza, el último trazo sale como
+  humo, deja el asterisco); firma «sin retorno» y lado B en collage (decisiones del dueño).
+- **Evaluación medida del rival:** `02_prompt/evaluacion_rival_lado_b.md`. El A cumple 3:1 a todos los tamaños (≈ 4,3:1
+  con su contorno). **Corrección de dibujo para el Creador de personajes y fotografía:** el contorno de tinta va solo en
+  la silueta exterior de la cabeza y del cuerpo, no en cada hilo de la madeja (es lo que apaga el fucsia).
+- **Para producción, antes de construir el lado B:** probar `collage` en el motor de acción; pasar las hojas de prueba por
+  `revisar_color.py` y fotografía; comprobar el cruce (f264–f292) y el alejamiento final en un teléfono real; decidir
+  cómo se compensa que los planos 13 a 24 queden frontales (11.m). Hereda del short 5 el telescopio, la torre rota, la
+  pestaña y la caída de objeto. Voz: estimación ≈ 2,6–2,8 créditos, no es cotización.
+- **Fecha:** el 2026-12-06 del calendario no se cumple. El tema es estable (Trends, 30 días): la fecha la fijan producción
+  y el Manager de redes por capacidad; el Generador no la decide.
