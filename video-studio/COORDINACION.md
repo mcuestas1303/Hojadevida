@@ -913,3 +913,9 @@ del dueño. No publicado.
 - **Queda abierto** (tabla «Estado y pendientes» de la ficha): revisión del `revisor-de-atencion`, que nunca se hizo;
   hoja en fucsia sobre fondo de noche; de producción, volver a exportar los dibujos del rival de la hoja B; del dueño,
   si el fucsia va también en las hojas claras.
+
+- **2026-12-04 · Producción · Short 5, animática v3: hojas de fotogramas y dibujos del rival en fucsia.** Hojas en
+  `proyectos/2026-11-26_tin_y_tan_gta_6_on_pc/07_revision/hoja_animatica_v3_00..07.jpg` y lo que se ve en ellas en
+  `revision_hojas_animatica_v3.md`: diez defectos que el control no mide (el peor: el rival escondido detrás de la pila en P22).
+  No es una pieza; los cinco oficios no han firmado. **Fecha:** el calendario tenía este short para hoy, 2026-12-04 a las 16:00, y no
+  hay voz ni render: no sale hoy. Dos dudas para fuera de producción: si el cuerpo del rival también va en fucsia y el tamaño del polvo.
