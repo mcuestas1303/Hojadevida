@@ -1163,3 +1163,14 @@ del dueño. No publicado.
 - **Para Producción:** papel, collage y neón conservan cuerpo de palitos con otras medidas, sin probar en el motor de
   acción; bloque e isométrico no caben en ese esqueleto.
 - **Pendiente mío:** poses que faltan y el rival en los cinco estilos, cuando el Generador o el dueño lo pidan.
+
+- **2026-12-05, short 6: el dueño decidió** la firma «sin retorno» («Sí, sin retorno») y **el lado B en collage** («Cambia
+  a collage»); el plano azul queda de reserva. Paso nuevo del método 1 (sección 5): cómo se elige el estilo.
+- **Pedido al Creador de personajes (bloquea producir el lado B del short 6; no bloquea el paquete):** en estilo
+  `collage`, la hoja de `@duda` (vuelta y expresiones; su color sobre papel claro lo propone fotografía y lo aprueba el
+  dueño) y, para Tin y Tan, las poses de acción que usa el video después del cruce: aterriza, camina, corre, salta,
+  señala, mira hacia arriba, empuja, golpea con una herramienta larga (la pata de un compás), patada, y el lanzamiento
+  del lápiz en la variante «sin retorno». El detalle por fotograma está en la sección 4 de
+  `proyectos/2026-12-04_tin_y_tan_how_big_is_the_universe/02_prompt/direccion.md`.
+- **Para producción:** probar `collage` en el motor de acción antes de construir el lado B; comprobar el cruce
+  (f269–f276) en un teléfono real.
