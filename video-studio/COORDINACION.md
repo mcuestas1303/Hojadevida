@@ -1777,3 +1777,13 @@ integra), apertura y cierre, tres guiños y cuentas objetivo. **No arranca produ
 oficio (Producción: si caben diez paradas y cuánto cuesta; Creador: reparto de golpes y fila 6; Generador: tope de
 palabras y veracidad). El Motor relee tres hechos (en curso).
 
+### 2026-12-05 — Motor: orden de piloto del universo, v0.2 (respuestas de los tres oficios integradas)
+
+`comercial/2026-12-05_orden_piloto_universo.md`. **Sigue sin arrancar producción.** Cambios: 80–88 s en cuatro bloques
+(1–3, 4–6, 7–9, 10 y cierre); ocho momentos de golpe para diez paradas; tres cifras dichas y el resto en tarjeta; el
+rival estorba (2), aguanta (4) y crece (6) y **no se borra** en la 10: queda pequeño y atrás; la Nube de Oort la traza
+Tin; Tin y Tan no se disuelven en el cierre; frase segura «That's as far as we can see from Earth.»; guiños ≥ 1,5 s:
+E9 y E2; E1 pasa a ilustración del dato; **E3 espera la decisión del dueño**. Hechos releídos en
+`2026-12-05_hechos_tanda_02.md`, 3.5 bis. **Creador:** lo primero son las poses de vuelo, pero nadie dibuja ni produce
+hasta la orden de arranque del Motor. **Generador:** el «93 billion» del short 6 no tiene página de NASA ni ESA.
+

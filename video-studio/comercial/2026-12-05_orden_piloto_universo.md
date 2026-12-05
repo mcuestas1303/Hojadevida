@@ -1,83 +1,98 @@
 # Orden de piloto — Tin & Tan · «Size Comparison of the Universe» · 2026-12-05
 
-> **v0.1 — borrador para revisión del Generador, el Creador y Producción. No arranca producción.** La emite el Motor
-> (`MOTOR_DE_CONTENIDO.md` 9b, 9e a 9i). Es el segundo peldaño de la escalera de 9e: prueba corta (hecha) → **piloto de
-> 60 a 90 s** → video largo. Los hechos ya están releídos (`hechos_tanda_02.md`, 3.5 bis); faltan las respuestas del Creador y del
-> Generador para la v0.2. La tanda 02 sigue en espera.
+> **v0.2 — con las respuestas de los tres oficios integradas. Todavía no arranca producción:** falta una decisión del
+> dueño (sección 5, guiño E3) y su visto bueno al costo (sección 8). La emite el Motor (`MOTOR_DE_CONTENIDO.md` 9b, 9e a
+> 9i). Es el segundo peldaño de la escalera de 9e: prueba corta (hecha) → **piloto** → video largo. La tanda 02 sigue en
+> espera.
 
 ## 1. En qué se basa
+- **Estadísticas del canal (lectura del 2026-12-05; cifras en `estadisticas/datos/`, que no se sube):** hay solo dos
+  Shorts de referencia medidos; casi todas las vistas vienen del feed de Shorts y muy pocas de búsqueda; lo que más
+  falta para el umbral son suscriptores. **No hay ningún video largo medido y no hay dato propio de que este público
+  mire 90 s:** por eso esto es un piloto y no una tanda.
 - **Demanda medida:** «size comparison of the universe», 75 puntos (`comercial/2026-12-05_hechos_tanda_02.md`).
 - **Decisiones del dueño del 2026-12-05** (`REGLAS_CEREBRO.md`): pelea robusta con jugadas de género e integrada a la
   explicación (9f); fondos reales empalmados (9g); guiños vivos (9h); claves de estructura y de número (9i); voces
-  locales elegidas por medida.
+  locales elegidas por medida. Y la del 2026-12-04: los números dichos uno tras otro aburren.
 - **Lo ya probado:** jugadas con parámetros, consecuencia «despedido por escalas» y empalme sobre imagen real, con
   puerta pasada (`motor_de_accion/banco/DISENO_DE_JUGADAS.md`, secciones 8 y 9).
-- **Qué prueba el piloto (una variable):** si la pelea que explica, sobre fondos reales, sostiene 60 a 90 s. **Métrica
+- **Qué prueba el piloto (una variable):** si la pelea que explica, sobre fondos reales, sostiene 80 a 90 s. **Métrica
   [hipótesis del equipo]:** retención media y «visto frente a deslizado» de sus recortes contra los Shorts 2 a 5.
 
 ## 2. La pieza
 | Qué | Decisión |
 |---|---|
-| Formato | 16:9, 60 a 90 s, 30 fotogramas por segundo; cada parada es un bloque que debe poder recortarse en vertical (9e) |
+| Formato | 16:9, **80 a 88 s**, 30 fotogramas por segundo |
+| Bloques recortables (9e) | Cuatro: paradas 1–3 · 4–6 · 7–9 · 10 con el cierre. Los recortes verticales salen de esos cuatro |
 | Voces | Tin `am_fenrir` a 1,0 · Tan `af_sarah` a 0,9 (Kokoro, 0 créditos), con los dos ajustes de mezcla de Producción |
+| Palabras | Hecho de Tin ≤ 12 palabras; pregunta de Tan ≤ 5 |
+| **Cifras dichas** | **Como mucho una por bloque y ninguna en el último (tres en total):** 109 Tierras (parada 3), la distancia de la heliopausa (5) y «more than 100,000 light-years» (7). Todas las demás van en tarjeta pequeña o solo en imagen; se prefiere la comparación al kilometraje |
 | Título a evaluar | «Size Comparison of the Universe» (el Generador propone variantes; 0 errores) |
-| Créditos | 0. Tope de tokens: por estimar por cada oficio antes de arrancar |
+| Créditos | 0. Tokens: ≈ 5,5 «pruebas» (sección 8) |
 
 ## 3. Tabla dato → jugada → consecuencia (anexo B de la plantilla)
 
-Diez paradas, en orden de tamaño creciente. Reparto según `personajes/JUGADAS.md`: Tan abre y coloca, Tin cierra, el
-rival empuja y crece, nunca remata; un solo remate. Fuerza 3 exige dato; 1 y 2 pueden ser construcción. Dos filas
-seguidas no repiten jugada + consecuencia.
+Diez paradas, en orden de tamaño creciente; **ocho momentos de golpe** (se funden jugadas, no paradas). Reparto según
+`personajes/JUGADAS.md`: Tan abre y coloca, Tin cierra, el rival **estorba** (empuja en la 2, aguanta en la 4, crece en
+la 6) y nunca remata; un solo remate. En todos los ganchos Tin pega con la mano libre: el lápiz nunca golpea. Rival
+crecido: hasta 1,5 de su tamaño, no más. Dos filas seguidas no repiten jugada + consecuencia.
 
-| n | Parada | Dato (lo que dice la voz) y fuente | No se puede decir | Jugada (banco / nueva) | Pega → recibe · fuerza | Consecuencia | Fondo: produce / integra | Estado al terminar |
-|---|---|---|---|---|---|---|---|---|
-| 1 | Tierra | 12 756 km de ancho · NASA NSSDCA | — | Jab de colocación + gancho ascendente (banco) | Tan → rival · 1; Tin → rival · 3 | `despedido_por_escalas`: la Tierra queda abajo | **Integra:** SVS 4550 (globo abajo, ellos sobre el negro) | rival en el aire; Tin y Tan vuelan detrás |
-| 2 | Júpiter | 142 984 km; «11 times wider than Earth» · NASA (releído) | — | Jab (banco) | Tan → rival · 2 | `lado_a_lado`: la Tierra junto a Júpiter | **Produce** los dos discos a escala (los tamaños son el dato) | rival frenado entre los dos |
-| 3 | Sol | ≈ 1,39 millones de km; «about 109 times wider than Earth» · NASA Space Place (releído) | — | Gancho ascendente (banco) | Tin → rival · 3 | `lado_a_lado` que se convierte en `transforma`: Júpiter se vuelve un punto junto al Sol | **Produce** | rival en el aire |
-| 4 | Una estrella gigante | «roughly 2,000 times the size of our Sun» (WOH G64) · ESO (releído) | «la estrella más grande»; «one of the largest stars known» atribuido a ESO | Rebote: el rival crece y Tan lo aparta (banco: caída con rebote, por firmar) | Tan → rival · 2 | `transforma`: el Sol se vuelve un punto | **Produce** | rival rebotando |
-| 5 | Heliopausa | La Voyager 1 la cruzó a ≈ 19 000 millones de km del Sol · NASA | que «salió del Sistema Solar»; «el borde» sin decir cuál | Gancho ascendente con salto (banco) | Tin → rival · 3 | `despedido_por_escalas` | **Integra:** SVS 4790 (sin el rótulo de fecha) | rival en el aire |
-| 6 | Nube de Oort | Hasta 10 000–100 000 unidades astronómicas; **nunca observada** · NASA | presentarla como vista | Sin golpe fuerte: Tan la dibuja a puntos mientras vuelan (construcción) | — · 1 | `rompe_y_revela` no; solo trazo punteado que se queda como hipótesis | **Produce**, a puntos, distinta de todo lo demás | los tres en vuelo |
-| 7 | Vía Láctea | «More than 100,000 light-years» · NASA | — | Jugada nueva de la pieza: combo en el aire (Tan dos toques, Tin el último) | Tan, Tan, Tin → rival · 1, 1, 3 | `despedido_por_escalas` | **Integra:** eso1339g a medio cuadro sobre negro (ilustración) | rival en el aire |
-| 8 | Grupo Local | «Nearly 10 million light years» · NASA Goddard | — | Jab (banco) | Tan → rival · 2 | `lado_a_lado`: la Vía Láctea junto a Andrómeda | **Produce** (galaxias como puntos) + **integra** Andrómeda heic2501a de inserto, sin personajes encima | rival frenado |
-| 9 | Laniakea | 500 millones de años luz de diámetro; nuestra galaxia está en sus afueras · Universidad de Hawái (releído) | — | Gancho ascendente (banco) | Tin → rival · 3 | `despedido_por_escalas` | **Produce** (trazos de corrientes, estilo cuaderno) | rival en el aire, ya muy pequeño |
-| 10 | Universo observable | «more than 90 billion light-years across» (NASA dice 92) y «the oldest light in the universe» · NASA (releído) | que es «el borde del universo»; que el universo es infinito; «the oldest thing» | **Remate** (el único): golpe de fuerza 3 con cámara de impacto (banco, por empaquetar) | Tin → rival · 3 | El rival se borra (se borra esa duda, no el misterio) | **Integra** Webb weic2209a reducido, o **produce**; lo decide la medida de contraste | rival fuera; Tin y Tan solos |
+| n | Parada | Dato y fuente (releído) | Voz / tarjeta | No se puede decir | Jugada | Pega → recibe · fuerza | Consecuencia | Fondo: produce / integra | Estado al terminar |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | Tierra | 12 756 km de ancho · NASA NSSDCA | tarjeta | — | Jab de colocación + gancho ascendente (banco) | Tan → rival · 1; Tin → rival · 3 | `despedido_por_escalas`: la Tierra queda abajo | **Integra:** SVS 4550 (globo abajo, ellos sobre el negro) | rival en el aire; Tin y Tan vuelan detrás |
+| 2 | Júpiter | «11 times wider than Earth» · NASA | **sin cifra dicha**: «about eleven Earths, side by side» lo muestra la imagen; tarjeta | — | El rival empuja a Tan; Tan aguanta y lo coloca (construcción) | rival → Tan · 1; Tan → rival · 1 | `lado_a_lado`: la Tierra junto a Júpiter | **Produce** los dos discos a escala (los tamaños son el dato) | rival colocado entre los dos |
+| 3 | Sol | «about 109 times wider than Earth» · NASA Space Place | **cifra dicha del bloque 1** | — | Gancho ascendente (banco): **el único golpe de las paradas 2 y 3** | Tin → rival · 3 | el `lado_a_lado` se convierte en `transforma`: Júpiter se vuelve un punto junto al Sol | **Produce** | rival en el aire |
+| 4 | Una estrella gigante | «roughly 2,000 times the size of our Sun» (WOH G64) · ESO, nota del 2024-11-21 | **sin cifra dicha**; en tarjeta, con fuente y fecha. La voz dice «wider», nunca «bigger» | «la estrella más grande»; «one of the largest stars known» atribuido a ESO; cualquier cifra sin su fecha (la estrella está cambiando) | Agarre y suelta: el rival, crecido, aguanta el primer toque sin moverse y Tan lo aparta al segundo (banco: caída con rebote, por firmar) | Tan → rival · 1, 2 | `transforma`: el Sol se vuelve un punto | **Produce** | rival rebotando |
+| 5 | Heliopausa | La Voyager 1 la cruzó a ≈ 19 000 millones de km **del Sol** · NASA | **cifra dicha del bloque 2**, con «from the Sun» y «where Voyager 1 crossed» | que «salió del Sistema Solar»; «el borde» sin decir cuál; decirla como un ancho | Gancho ascendente con salto (banco) | Tin → rival · 3 | `despedido_por_escalas` | **Integra:** SVS 4790 (sin el rótulo de fecha). La sonda con disco dorado se dibuja como **ilustración del dato**, no como guiño | rival en el aire |
+| 6 | Nube de Oort | Hasta 10 000–100 000 unidades astronómicas; **nunca observada** · NASA | sin cifra dicha; Tan dice que nunca se ha visto | presentarla como vista | Sin golpe: **Tin** la traza a puntos con el lápiz mientras vuelan; **el rival crece** porque ahí nadie responde (construcción) | — | trazo punteado en tinta que queda como hipótesis; distinto de la línea continua del rival y de las estrellas; nunca fucsia | **Produce**, a puntos | los tres en vuelo; rival crecido |
+| 7 | Vía Láctea | «More than 100,000 light-years» · NASA | **cifra dicha del bloque 3**; la voz no dice «this is» | presentarla como foto | Jugada nueva de la pieza: combo en el aire (el rival crecido aguanta los dos toques de Tan y cae con el de Tin) | Tan, Tan, Tin → rival · 1, 1, 3 | `despedido_por_escalas` | **Integra:** eso1339g a medio cuadro sobre negro, transformada, con crédito «illustration» y «modificada» | rival en el aire, otra vez de su tamaño |
+| 8 | Grupo Local | «Nearly 10 million light years» · NASA Goddard | tarjeta | — | Tan lo frena y lo coloca (banco: jab) | Tan → rival · 1 | `lado_a_lado`: la Vía Láctea junto a Andrómeda | **Produce** (galaxias como puntos) + **integra** Andrómeda heic2501a de inserto, sin personajes encima | rival colocado |
+| 9 | Laniakea | 500 millones de años luz de diámetro; nuestra galaxia está en sus afueras · Universidad de Hawái | sin cifra dicha; la voz dice «as mapped in 2014» | darla por definitiva | Gancho ascendente (banco): **el único golpe de las paradas 8 y 9** | Tin → rival · 3 | `despedido_por_escalas` | **Produce** (trazos de corrientes, estilo cuaderno, sin copiar la figura de la fuente) | rival en el aire, ya muy pequeño |
+| 10 | Universo observable | «more than 90 billion light-years across» (NASA dice 92) y «the oldest light in the universe» · NASA | **sin cifra dicha**; tarjeta | «el borde», «the edge»; que el universo es infinito; que hay un «afuera»; «the oldest thing» | **Remate** (el único): golpe de fuerza 3 con cámara de impacto (banco, por empaquetar) | Tin → rival · 3 | **El rival no se borra:** queda muy pequeño, dentro de lo dibujado, y se queda atrás con todo lo demás | **Integra** Webb weic2209a reducido, o **produce**; lo decide la medida de contraste | rival quieto y diminuto, atrás; Tin y Tan solos |
 
-**Paso entre paradas con golpe en el aire:** la cifra real de escala la dicen la voz y la tarjeta, no la geometría
+**Paso entre paradas con golpe en el aire:** la cifra real de escala la dicen la voz o la tarjeta, no la geometría
 (razón en pantalla ≤ 6–8 entre paradas, 9g.1).
 
+**Lo que la pieza no afirma (fila propia, vale para voz, tarjeta, título y descripción):** que el universo es infinito;
+que tiene borde; que hay algo afuera; que lo que se ve al final es un lugar. La frase segura es sobre lo que se alcanza
+a ver.
+
 ## 4. Apertura y cierre (instrucciones ejecutables)
-- **Apertura:** seis fotogramas con el cuadro lleno del tono del papel (#F3E9D2), sin borde, textura ni rayas; el lápiz
-  entra volando; la portada con el sujeto entra en el fotograma 7. Gancho hablado en el primer segundo.
-- **Antes del cierre:** tras la parada 10, la voz dice la frase segura con «observable» (propuesta: «That's as far as
-  we can see.»). Silencio de voz.
+- **Apertura:** seis fotogramas con el cuadro lleno del tono del papel (#F3E9D2) **plano**: sin borde, textura, rayas ni
+  margen (no es la Hoja Día; Producción lo confirma al medir). El lápiz entra volando; la portada con el sujeto entra
+  en el fotograma 7. Gancho hablado en el primer segundo. Ningún guiño en los fotogramas 0 a 7.
+- **Antes del cierre:** la llamada va antes de la parada 10. Tras el remate, **el rival termina de quedarse quieto y
+  atrás antes de que empiece la rampa**. La voz dice la frase segura: «That's as far as we can see from Earth.»
+  Silencio de voz.
 - **Cierre:** el alejamiento sigue al mismo ritmo, lo dibujado queda atrás y el cuadro se llena, en una sola rampa
-  lenta, del mismo tono del papel de la apertura. Sin centro, sin punto, sin destello, sin texto encima. Tan lanza el
-  lápiz dentro del plano y se pierde. Duración objetivo del plano: **207 fotogramas** desde que la última parada sale
-  de cuadro (objetivo, no puerta: se mide con `control_de_forma.py`). Sin pantalla final ni llamada encima; la llamada
-  va antes de la parada 10. Nada borrado va hacia esa zona y el rival no entra.
+  lenta, del mismo tono plano de la apertura. Sin centro, sin punto, sin destello, sin texto encima. **Tin y Tan no se
+  disuelven:** siguen opacos y con sus colores hasta el último cuadro en que se ven, y salen por su propio vuelo o
+  quedan chicos, nunca borrados. Tan lanza el lápiz dentro del plano y se pierde (antes, a la vista, Tin se lo pasa:
+  en vuelo el lápiz lo lleva Tin). Duración objetivo del plano: **≈ 207 fotogramas** desde que la última parada sale de
+  cuadro (objetivo, no puerta: uno más o uno menos no se corrige; se mide con `control_de_forma.py`). Sin pantalla
+  final. Nada borrado va hacia esa zona y el rival no entra.
+- **Créditos** de los recursos integrados: antes del cierre o en la descripción, nunca sobre el plano final.
 - **Cuentas objetivo para `forma.json`:** 10 paradas; 1 remate; plano final ≈ 207 fotogramas.
 
-## 5. Guiños (del radar, uno por plano, nunca nombrados)
+## 5. Guiños (del radar, uno por plano, nunca nombrados, ≥ 1,5 s visibles, lejos de toda tarjeta de dato)
 | Guiño | Clase | Dónde | Estado |
 |---|---|---|---|
-| E2 descapotable rojo con maniquí | real | al salir de la Tierra (paso 1 → 2) | fuente leída |
-| E3 camioneta angular y banderín, a lápiz | broma | junto a la órbita de Marte, en la vista de la parada 5 | fuente por releer; pieza de ensayo ya dibujada |
-| E1 sonda con disco dorado | real | al pasar la heliopausa (paso 5 → 6) | fuente leída |
+| E9 telescopio dorado de espejo hexagonal, lejos | real | al dejar la Tierra (fin de la parada 1) | fuente por releer antes de la v1.0 |
+| E2 descapotable rojo con maniquí | real | paso 1 → 2, de fondo y de paso (su órbita llega más allá de la de Marte; no está «en Marte») | fuente leída |
+| E3 camioneta angular y banderín, a lápiz | broma | **en espera de la decisión del dueño.** Aviso del Generador: E2 y E3 seguidos evocan a las empresas de una misma persona real, y juntos dejan de ser un detalle para volverse un comentario sobre alguien. Si entra, va en el paso 1 → 2, no en la parada 5 (a esa escala la órbita de Marte mide ≈ 1 % del cuadro) | pieza de ensayo ya dibujada |
 
-## 6. Qué entrega cada oficio (cuando salga de borrador)
+La sonda con disco dorado (E1) ya no cuenta como guiño: la voz la nombra en la parada 5.
+
+## 6. Qué entrega cada oficio
 | Oficio | Entrega |
 |---|---|
-| Creador | Los tres guiños dibujados con una sola mano; Júpiter, Sol y estrella a escala; Nube de Oort a puntos; Grupo Local y Laniakea en estilo cuaderno; poses de vuelo; fila de licencias de los cuatro recursos integrados |
-| Generador | Paquete del piloto por bloques sobre esta tabla; líneas de voz; título; tarjeta de créditos (los CC BY, con «modificada» donde toque) antes del cierre o en la descripción |
-| Producción | Estimación en «pruebas» por bloque antes de arrancar; combo en el aire como única jugada nueva; remate empaquetado; `forma.json` |
-| Motor | Cerrar los hechos por releer; filtro 5b de cada guiño; orden v1.0 |
+| Creador | **Poses de vuelo (lo primero: Producción las necesita antes del bloque B)**; guiños E9 y E2 con una sola mano; sonda de la parada 5; Júpiter, Sol y estrella a escala, Nube de Oort a puntos y Grupo Local como PNG a escala (0 créditos); Laniakea a trazos tras leer la fuente (Tully, Courtois, Hoffman y Pomarède, *Nature* 513, 71–73, 2014; resumen en la página de la Universidad de Hawái citada en `hechos_tanda_02.md`, 3.5 bis); filas de licencia de los **cinco** recursos integrados (Tierra, sistema solar, Vía Láctea, Andrómeda, Webb) |
+| Generador | Paquete del piloto en cuatro bloques sobre esta tabla; líneas de voz con el tope de palabras y las tres cifras dichas; título; tarjeta de créditos (los CC BY, con «modificada» e «illustration» donde toque) |
+| Producción | Construcción por bloques en el orden B, A, C, D, E (sección 8); combo en el aire como única jugada nueva; remate empaquetado; `forma.json`; confirmar el tono plano de apertura y cierre |
+| Motor | Releer la fuente de E9; filtro 5b de cada guiño; orden v1.0 y arranque por bloques cuando el dueño decida lo de la sección 5 y el costo |
 
-## 7. Preguntas del Motor a los oficios (contestar una vez y juntas)
-1. **Producción:** ¿diez paradas caben en 60–90 s con tu duración mínima por parada y los 0,5 s por guiño? ¿Cuánto
-   costaría en «pruebas» y qué bloque es el más caro?
-2. **Creador:** ¿el reparto de golpes respeta `JUGADAS.md`? ¿La fila 6 (Tan dibuja la Nube de Oort) choca con «nadie
-   responde quién dibuja»? Si choca, proponé quién la traza.
-3. **Generador:** ¿las diez frases caben en el tope de palabras por línea? ¿Qué fila no pasa tu filtro de veracidad?
+## 7. Estado de las preguntas
+Las tres contestadas el 2026-12-05 (secciones 8 y 9). Queda una sola pregunta abierta, y es del dueño: E3.
 
 ## 8. Respuesta de Producción (2026-12-05) y decisiones del Motor
 - **Duración:** diez paradas caben en 82–88 s; la voz fija ≈ 6–7 s por parada. **Decisión:** se funden jugadas, no
@@ -91,3 +106,17 @@ seguidas no repiten jugada + consecuencia.
   vuelo del Creador.
 - **Sin hacer hoy:** Tan en el banco nuevo, 16:9, voz y subtítulos sobre las jugadas nuevas, caída con rebote sin firmar.
 
+## 9. Respuestas del Creador y del Generador (2026-12-05) y lo que cambió en la v0.2
+- **Creador:** el reparto respetaba `JUGADAS.md`, pero el rival casi no hacía nada y diez golpes seguidos se leían como
+  paliza → ahora estorba en la 2, aguanta en la 4 y crece en la 6 (que justifica el combo de la 7). La Nube de Oort la
+  traza Tin (el lápiz es suyo) y Tan dice que nunca se ha visto; que los personajes dibujen ya es canon y no toca lo
+  sellado. Cierre: Tin y Tan no se disuelven; el rival termina antes de la rampa; tono plano. Guiños: ≥ 1,5 s.
+- **Generador:** 80–90 s sí, 60 no; cuatro bloques; una cifra dicha por bloque como mucho; la heliopausa es una
+  distancia desde el Sol, no un ancho; la Vía Láctea integrada es una ilustración y no se presenta como foto; Laniakea
+  con su fecha; el rival no se borra (sería la salida del short 6 y tocaría lo sellado): queda pequeño y atrás; frase
+  segura con «from Earth»; E1 deja de ser guiño; E2 y E3 juntos, no.
+- **Decisión del Motor donde los oficios no coincidían:** Producción pedía ≈ 72 s fundiendo jugadas y el Generador
+  85–90 s para la voz → se funden las jugadas (menos animación que firmar) y el tiempo ganado se le da a la voz y a
+  los guiños: 80–88 s. WOH G64: el Generador pidió no decir la cifra; la fuente releída la sostiene, así que va en
+  tarjeta con su fecha y no en voz.
+- **Short 6:** su «93 billion» no tiene página de NASA ni de ESA (NASA dice 92 y 94); vale con su fuente (Astronomy).
