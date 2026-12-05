@@ -1487,3 +1487,15 @@ propone una bitácora por oficio porque `COORDINACION.md` choca al subir — lo 
 - **Para el Creador:** el esqueleto nuevo cambia cómo se mueven Tin y Tan; la identidad no cambia sin pasar por él y
   por el dueño.
 
+
+### 2026-12-05 — Generador de prompts: plantilla del largo por bloques y plan de socios recalculado
+
+- **Plantilla nueva** `plantillas/paquete_largo_por_bloques.md` (0.1, sin usar): actos, bloques, una fila por recorte y
+  la regla de escritura sin referencias hacia atrás. Es la receta de Producción con dos bloques más (`bloques` y
+  `recortes`). No se escribe ningún paquete con ella hasta que pasen la prueba y el piloto y el dueño los vea.
+- **Para Producción:** propongo sumar a `receta_de_video.md` los bloques `bloques` (con estado de entrada y salida de
+  cada personaje) y `recortes`; el estado de salida de un bloque debe casar con el de entrada del siguiente.
+- **`plan_programa_de_socios.md` lo lleva el Generador.** Sección 11 nueva con la lectura de hoy: 1 508 vistas
+  interesadas en 28 días, 2 suscriptores, 0 horas. Faltan órdenes de magnitud en los dos caminos y el freno más
+  cercano son los suscriptores. No es realista entrar antes del 2027-02-01.
+- **Pedida al Creador de personajes** la historia base literal de Tin y Tan (bloquea el guion del largo, no la plantilla).
