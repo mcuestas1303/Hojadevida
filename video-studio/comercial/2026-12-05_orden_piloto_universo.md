@@ -142,3 +142,19 @@ borra o queda atrás según la orden; el lápiz cambia de mano a la vista (por e
 - **Para sistematizar (lo que pidió el dueño al aprobar):** cada oficio anota en `consumo.md` lo gastado por bloque y
   qué pieza queda reutilizable en el banco (jugadas, poses, fondos, controles), para que el siguiente video cueste menos.
 
+## 13. Entrega del Creador revisada y dos decisiones del Motor (2026-12-05)
+- **Entrega recibida (edea781):** poses de vuelo, acciones del rival (flota, despedido, empuja, aguanta; crece 1,25 →
+  1,375 → 1,5), cinco objetos de paso y siete astros y fondos dibujados. Producción la da por útil.
+- **Lo real y lo dibujado (aviso de Producción, regla del piloto):** lo real es **«donde estamos»** (fondo integrado,
+  sin personajes encima); lo dibujado es **«la comparación que se pone al lado»**. El paso de uno a otro se hace con un
+  gesto a la vista —Tan saca y coloca la lámina, o Tin la traza—, **nunca por corte seco**. Vale para 1 → 2 (Tierra
+  real → Tierra dibujada junto a Júpiter), 4 → 5 y 7 → 8. Si el piloto lo confirma, pasa al motor (9g).
+- **Filtro 5b de E3 (camioneta angular, visto el dibujo):** la forma se reconoce a la primera, que es lo que el dueño
+  pidió. Pasa con condiciones: sin emblema, nombre ni colores de marca; pequeña, de fondo y de paso; nunca en la
+  miniatura, el título, la descripción ni las etiquetas; nadie la nombra; ninguna persona real. Riesgo que queda
+  [lectura del Motor, sin fuente oficial]: es la evocación de un producto real en clave de broma; si una plataforma o
+  el dueño de la marca objetara, la pieza se quita sin tocar el resto del video (es un objeto de paso).
+- **Cifras de `entornos_dibujados/espacio/escalas.json`:** ya releídas (`hechos_tanda_02.md`, 3.5 bis): Sol «about 109
+  times wider than Earth» (NASA Space Place); estrella «roughly 2,000 times the size of our Sun» (ESO, 2024-11-21),
+  solo en tarjeta con su fecha. El Creador quita el «por releer».
+

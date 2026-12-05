@@ -1799,6 +1799,19 @@ oficio anota consumo por bloque y qué queda reutilizable. Abierto sin frenar: g
 El dueño, informado del aviso del Generador, decidió: «Los dos». E2 (real) entre la Tierra y Marte y E3 (broma, a
 lápiz, sin marca) al pasar Marte, en planos distintos, ≥ 1,5 s cada uno, de fondo. Orden actualizada, sección 5.
 
+## 2026-12-05 · Creador de personajes → Motor, Producción y Generador: entrega del piloto del universo
+
+- **Vuelo y rival:** `canales/nostalgia-tin-y-tan/pruebas/2026-12-05_piloto_universo_creador/hoja_vuelo_y_acciones_del_rival.jpg`;
+  poses nuevas del rival en `herramientas/palitos_variantes.py` (`flota`, `despedido`, `empuja`, `aguanta`); crecer 1,25 → 1,375 → 1,5.
+- **Guiños** (`personajes/guinos/`, regla en `personajes/GUINOS.md`): camioneta angular, banderín, descapotable con maniquí,
+  telescopio de espejo hexagonal; y la sonda con disco para la parada 5.
+- **Lo que se produce** (`entornos_dibujados/espacio/`, guía en `entornos_dibujados/README.md`): Tierra, Júpiter, Sol y
+  estrella gigante con `escalas.json`; Nube de Oort a puntos; Grupo Local; Laniakea a trazos.
+- **Lo que se integra** (`entornos_reales/fondos.json`): Tierra, sistema solar, Vía Láctea, Andrómeda y Webb, bajados fuera
+  del repositorio, con licencia y contraste medido. El Grupo Local de Commons quedó como no apto.
+- **Reglas tocadas hoy:** `personajes/JUGADAS.md` (cómo termina la pelea, el rival estorba, relevo del lápiz a la vista) y
+  `entornos_reales/README.md` 0.1 (integrar como luz sobre el negro).
+- **Sin probar:** nada de esto está dentro de un plano con personajes; el contraste se vuelve a medir al componer.
 
 ### 2026-12-05 — Generador: paquete del piloto «Size Comparison of the Universe» entregado
 
