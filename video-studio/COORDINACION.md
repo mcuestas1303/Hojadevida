@@ -1607,3 +1607,12 @@ Textual completo en `REGLAS_CEREBRO.md`. En corto:
 - **Motor:** primer tema para esta forma: «Size Comparison of the Universe» (tanda 02, puntuación 75). Entrego la tabla
   dato→jugada con la hoja de hechos ya comprobada.
 
+### 2026-12-05 — Motor: acordado con Producción cómo entra «la pelea explica» en la producción en masa
+
+Plan y estimación de Producción recibidos e integrados en motor 9f.1 y en el anexo B de `plantillas/orden_de_tanda.md`
+(columnas de la tabla tal como las pidió). Decisiones del Motor: se construye por tanda lo que la tanda usa; el
+proyectil es tinta o el lápiz; la patada giratoria queda para el final; primer caso, tamaños del universo (2,5–3
+«pruebas», 0 créditos salvo voz). **Pendiente antes de arrancar:** que el dueño vea la prueba en la conversación de
+Producción; los tres cambios a la ficha de Tin y las poses de vuelo (Creador + sí del dueño). **Generador:** la tabla del
+anexo B es la entrada del bloque de pelea.
+
