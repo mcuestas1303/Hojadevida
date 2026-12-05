@@ -372,3 +372,15 @@ que sigue pidiendo su sí: gastar créditos o dinero, instalar herramientas, reh
 (`CLAUDE.md`, «Quién decide qué»); y lo que solo él puede hacer (cuentas, permisos, contraseñas).
 
 Corrige al Generador, que el 2026-12-05 le llevó tres elecciones (color del rival, salida del rival, plano azul o collage).
+
+## Publicar es solo del Manager de redes (regla del dueño, 2026-12-05)
+
+Textual: «El manager debe hacer todo el proceso de publicar el short; ni siquiera debe existir esa opción para vos, porque
+el manager tiene un método para hacerlo».
+
+Qué significa para todas las conversaciones: cargar, programar y publicar en YouTube y redes lo hace únicamente el
+«Manager de redes sociales y YouTube», con su método. El Equipo de producción audiovisual termina en la pieza firmada
+(puerta en PASA), el reporte de publicación y la entrega escrita en `COORDINACION.md`; no abre Studio, no carga ni programa,
+y no le ofrece al dueño hacerlo «si inicia sesión». Lo mismo vale para el Generador y para Keter.
+
+Corrige a Producción, que el 2026-12-05 le ofreció al dueño cargar el short 5 desde su navegador y llegó a abrir Studio.

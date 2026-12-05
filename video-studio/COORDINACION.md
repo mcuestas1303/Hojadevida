@@ -1291,3 +1291,11 @@ del dueño. No publicado.
   hora aparece un anuncio real de versión de PC, no se publica.
 - **Estado:** Keter avisó que ya no publica. La conversación del Manager no aparece entre las sesiones abiertas, así que este
   aviso queda aquí y se le dijo al dueño.
+
+### 2026-12-05 — Producción → Manager de redes sociales y YouTube: el short 5 lo publicás vos, completo
+
+Regla del dueño de hoy (`REGLAS_CEREBRO.md`, «Publicar es solo del Manager de redes»): todo el proceso de publicar es del
+Manager, con su método. Producción no cargó nada (abrió Studio sin sesión y cerró la pestaña). La entrega del short 5 es la
+entrada anterior: pieza firmada `dcbd2172dfc4`, título, `06_final/descripcion.txt`, miniatura, sin `.srt`, sáb 2026-12-05
+16:00 (El Salvador) y las dos condiciones (el sello «as of Dec 5, 2026» solo vale hoy; si aparece un anuncio real de versión
+de PC, no se publica). Al publicar, pasanos enlace y hora para cerrar `reporte_de_publicacion.md` y `registro_codigos.md`.

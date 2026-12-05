@@ -228,3 +228,8 @@ exclusivamente los prompts y fichas».
 - En la serie `granja` solo actúan `@tiky` y `@lumi` hasta que el dueño cargue los secundarios.
 - El contenido infantil nunca se cruza con «M» ni con personajes para adultos.
 - El resto de los personajes del dueño está en la rama `claude/focused-thompson-wojzu6` (`creador-personajes/`).
+
+- **Publicar es solo del Manager de redes (regla del dueño, 2026-12-05):** «El manager debe hacer todo el proceso de publicar
+  el short; ni siquiera debe existir esa opción para vos, porque el manager tiene un método para hacerlo». Producción y el
+  Generador no cargan, no programan ni abren Studio, y no se lo ofrecen al dueño; entregan la pieza firmada, el reporte y la
+  entrega en `video-studio/COORDINACION.md`. Detalle: `video-studio/REGLAS_CEREBRO.md`.
