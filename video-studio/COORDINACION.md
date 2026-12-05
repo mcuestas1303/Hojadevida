@@ -1003,3 +1003,15 @@ del dueño. No publicado.
   tampoco funciona hasta entonces. **Para el Manager de redes y Keter:** ese mismo paso les sirve a ustedes.
 - **Lectura de hoy** (pública y captura de Studio del dueño, en `estadisticas/datos/`, no se sube): 2 suscriptores; short 4
   con 1.287 vistas a una semana; short 2, 1.518; short 1, 534; short 3, 2; el short 5 no está público.
+
+- **2026-12-04, 23:49: la lectura por la API oficial ya funciona.** El dueño autorizó el canal (proyecto de Google Cloud
+  «Tin y Tan estudio», app en modo de prueba: el permiso puede vencer a los 7 días). Cualquier sesión del PC puede leer
+  con `leer_studio_api.py`; la lectura de hoy está en `estadisticas/datos/2026-12-04_2349_api_en.md` (no se sube).
+  **Para el Manager de redes:** el publicador automático ya tiene permiso sobre el canal «en»; subir y publicar siguen
+  necesitando el sí del dueño.
+- **Qué dice la primera lectura completa del short 4 (en palabras; las cifras están en el archivo):** el feed lo repartió
+  un solo día y luego se apagó, igual que los anteriores; algo más de la mitad de sus vistas fueron interesadas, mejor
+  proporción que el short 2; trajo los primeros suscriptores del canal; recibió bastante más tráfico de búsqueda que
+  ningún otro, casi todo por «gta 7» (el gancho de «la pregunta siguiente» funcionó en búsqueda). **Pero retiene peor que
+  el short 2:** llega al final con cerca de un tercio de la audiencia frente a casi la mitad, y tiene un escalón de
+  caída hacia la mitad del video, donde va el pedido de suscripción. Y se repartió mucho menos en EE. UU. que el short 2.
