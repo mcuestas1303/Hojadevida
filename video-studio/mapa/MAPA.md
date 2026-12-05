@@ -1,21 +1,21 @@
 # Mapa del estudio
 
-> Generado por `herramientas/mapa.py` desde `mapa/grafo.json` · actualizado: 2026-12-05 · 51 nodos, 87 relaciones.
+> Generado por `herramientas/mapa.py` desde `mapa/grafo.json` · actualizado: 2026-12-05 · 52 nodos, 91 relaciones.
 > **Léelo antes de buscar en archivos.** Para cambiarlo se edita `grafo.json` y se vuelve a generar.
 
 ## 1. Nodos centrales (los más conectados)
 
 | Nodo | Tipo | Relaciones | Dónde está | Estado |
 |---|---|---|---|---|
-| Motor de contenido | metodo | 13 | `video-studio/MOTOR_DE_CONTENIDO.md` | versión 0.6 (subnicho por tendencia, niveles hasta micronicho, freno de saltos; sección 7b) |
+| Motor de contenido | metodo | 13 | `video-studio/MOTOR_DE_CONTENIDO.md` | versión 0.7 (contraste de Trends con YouTube y títulos a evaluar; sección 7b) |
 | Universo de Tin & Tan (biblia, registro de pistas, plan de tanda, decisiones) | universo | 12 | `Drive «Canal YouTube - Entregas» (privado)` | versión 0.1, aprobado en lo principal |
-| Puntuación de nicho y subnicho | metodo | 10 | `video-studio/MOTOR_DE_CONTENIDO.md sección 7b` | pesos, escalas, cortes y freno de saltos son hipótesis; dos aplicaciones |
-| Método del Generador de prompts | metodo | 9 | `video-studio/metodo/1_generador_de_prompts.md` | versión 0.1 |
+| Puntuación de nicho y subnicho | metodo | 11 | `video-studio/MOTOR_DE_CONTENIDO.md sección 7b` | pesos, escalas, cortes y freno de saltos son hipótesis; dos aplicaciones |
+| Método del Generador de prompts | metodo | 10 | `video-studio/metodo/1_generador_de_prompts.md` | versión 0.1 |
 | Parámetros de Tin & Tan | canal | 7 | `video-studio/canales/nostalgia-tin-y-tan/PARAMETROS.md` | versión 2.3 |
 | Lectura de Studio del 2026-11-26 | dato | 7 | `video-studio/estadisticas/datos/ (no se sube)` | dos videos medidos |
 | Short 4 | video | 7 | — | pregunta aprobada; sin brief ni prompt; primera página de la tanda 01 |
 | Motor de acción (escena 3D por código) | herramienta | 7 | `video-studio/motor_de_accion/` | funciona; guion aún dentro de la escena |
-| El dueño | persona | 5 | — | decide ideas, línea editorial, créditos, instalar, rehacer y publicar |
+| El dueño | persona | 6 | — | decide ideas, línea editorial, créditos, instalar, rehacer y publicar |
 | Keter (PC del dueño) | conversacion | 5 | — | Studio, Trends, descargas, publicación, Cerebro |
 
 ## 2. La cadena de trabajo
@@ -38,13 +38,14 @@
 | Graphify (mapa estructural) | instalado el 2026-11-26; pasada de significado sin hacer | da el mapa estructural a Motor de contenido |
 | Temas de diciembre puntuados (tanda 01) | entregada al Generador; faltan hechos de cinco temas y lecturas de Trends | usa Autocompletado de YouTube en EE. UU., Filipinas e India (2026-11-26); se entrega a Método del Generador de prompts; califica los temas de Calendario de temporadas por país |
 | Subnichos y micronichos | falta la lectura de Keter del video de nichos | — |
-| Barrido de cuatro rubros puntuado (tanda 02) | tres candidatos llegan al corte si se comprueban los hechos; faltan hechos y clasificación de pago | parte de los rubros de Subnichos y micronichos; se entrega a Método del Generador de prompts |
+| Barrido de cuatro rubros puntuado (tanda 02) | tres candidatos llegan al corte si se comprueban los hechos; faltan hechos y clasificación de pago | parte de los rubros de Subnichos y micronichos; se entrega a Método del Generador de prompts; se contrastó en Contraste Trends–YouTube y títulos a evaluar (tanda 02) |
+| Contraste Trends–YouTube y títulos a evaluar (tanda 02) | cinco subnichos propuestos y once títulos a evaluar; faltan hechos; aviso: GTA 6 ya salió | se entrega a Método del Generador de prompts |
 
 ## 4. Por tipo
 
 - **biblioteca:** Catálogo de elementos (`video-studio/motor_de_accion/catalogo.json`)
 - **canal:** Parámetros de Tin & Tan (`video-studio/canales/nostalgia-tin-y-tan/PARAMETROS.md`)
-- **comercial:** Radar de tendencias (`video-studio/comercial/radar_de_tendencias.md`); Calendario de temporadas por país (`video-studio/comercial/2026-11-26_calendario_de_temporadas_por_pais.md`); Tema del short 4 (`video-studio/comercial/2026-11-26_tema_short4_tin_y_tan.md`); Potencial de pago por nicho (`video-studio/comercial/2026-11-27_potencial_de_pago_por_nicho.md`); Temas de diciembre puntuados (tanda 01) (`video-studio/comercial/2026-11-27_puntuacion_de_nichos_tanda_01.md`); Barrido de cuatro rubros puntuado (tanda 02) (`video-studio/comercial/2026-12-05_barrido_cuatro_rubros_tanda_02.md`)
+- **comercial:** Radar de tendencias (`video-studio/comercial/radar_de_tendencias.md`); Calendario de temporadas por país (`video-studio/comercial/2026-11-26_calendario_de_temporadas_por_pais.md`); Tema del short 4 (`video-studio/comercial/2026-11-26_tema_short4_tin_y_tan.md`); Potencial de pago por nicho (`video-studio/comercial/2026-11-27_potencial_de_pago_por_nicho.md`); Temas de diciembre puntuados (tanda 01) (`video-studio/comercial/2026-11-27_puntuacion_de_nichos_tanda_01.md`); Barrido de cuatro rubros puntuado (tanda 02) (`video-studio/comercial/2026-12-05_barrido_cuatro_rubros_tanda_02.md`); Contraste Trends–YouTube y títulos a evaluar (tanda 02) (`video-studio/comercial/2026-12-05_contraste_trends_youtube_tanda_02.md`)
 - **conversacion:** Generador de prompts; Equipo de producción audiovisual; Creador de personajes; Keter (PC del dueño); Motor generador de contenido
 - **dato:** Lectura de Studio del 2026-11-26 (`video-studio/estadisticas/datos/ (no se sube)`); Datos de búsqueda del short 4 (Trends, autocompletado) (`video-studio/estadisticas/datos/ (no se sube)`); Autocompletado de YouTube en EE. UU., Filipinas e India (2026-11-26) (`video-studio/comercial/2026-11-27_puntuacion_de_nichos_tanda_01.md sección 5`)
 - **entorno:** Ciudad de cartón (`video-studio/motor_de_accion/entornos/ciudad_de_carton.js`)
