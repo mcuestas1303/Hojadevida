@@ -672,6 +672,40 @@ un adorno ni repetirse. **La pelea se integra a la explicación:** cada golpe ha
   banco `despedido_por_escalas`, que sirve a cualquier tema de tamaños. Orden real de paradas: planeta → sistema solar →
   Vía Láctea → Grupo Local → universo observable («galaxia» y «Vía Láctea» son la misma parada).
 
+## 9g. Producir o integrar: cuándo se empalma un recurso de fuera
+
+Decisión del dueño (2026-12-05, textual en `REGLAS_CEREBRO.md`): el golpe mejoró mucho, pero la Tierra y el universo
+dibujados por el estudio no le gustan. La sistematización tiene que saber **cuándo combinar lo que producimos con lo que
+ya está producido fuera**, porque el estudio tiene límites para producir; empalmando recursos de fuera se puede lograr
+algo impresionante, bien hecho y bien animado. Va con su pedido anterior: el entorno es gancho indirecto y da sensación
+de real.
+
+**La regla de decisión (se aplica a cada pieza del video, en la orden de tanda):**
+
+| Pregunta | Si la respuesta es sí |
+|---|---|
+| ¿Es identidad del canal? (Tin, Tan, Duda, el lápiz, la tinta, el cuaderno, las jugadas, las tarjetas de dato) | **Se produce.** Nunca se reemplaza por material ajeno |
+| ¿El espectador sabe cómo se ve de verdad? (la Tierra, el espacio, una ciudad, un producto, un mapa, un animal) | **Se integra** un recurso real, salvo que no exista con licencia válida |
+| ¿Nuestra versión, vista en teléfono junto a la referencia real, se ve más pobre? | **Se integra** |
+| ¿No existe fuera, o es una idea que solo se puede dibujar? (lo que nadie ha fotografiado, una metáfora) | **Se produce**, en el estilo del cuaderno |
+
+**Condiciones para que un recurso de fuera entre (todas):**
+1. **Licencia** que permita uso comercial y modificación, comprobada en la página del propio recurso (no en la portada
+   del sitio). Fila en el registro de licencias: fuente, URL, autor, licencia, fecha de consulta, crédito exigido.
+2. Sin marcas, logotipos ni personas reconocibles; sin música ni material que dispare reclamos automáticos.
+3. **Transformado, no reutilizado:** encima van nuestros personajes, la pelea, la voz y el dato. Un recurso ajeno nunca
+   va solo en pantalla más de un instante (política de contenido reutilizado de YouTube y filtro 5b).
+4. **Empalme con oficio:** los personajes se leen sobre el fondo (contraste ≥ 3:1 donde actúan), comparten dirección de
+   luz y sombra, y el fondo se mueve con la cámara de la jugada. Si el empalme se nota, no pasa la firma.
+5. Descargar archivos de fuera y pagar por recursos necesitan el sí del dueño, por lista y por tanda.
+
+**Sistematizado:** los recursos aprobados entran a un **banco de recursos externos** por tema (espacio, ciudades,
+objetos…), con su licencia; la siguiente tanda del mismo tema los toma del banco sin volver a buscar. La orden de tanda
+dice por cada pieza «se produce / se integra / del banco». El Motor investiga y propone las fuentes; el Creador decide
+el entorno y lleva las licencias; Producción empalma; el Generador lo escribe en el brief.
+
+**Hipótesis del equipo, a medir:** que el fondo real sube la retención frente al fondo dibujado.
+
 ## 10. El mapa: el estudio como grafo
 
 Idea tomada de Graphify (herramienta que convierte una carpeta en un grafo de conocimiento con un informe que se lee

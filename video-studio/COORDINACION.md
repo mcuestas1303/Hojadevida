@@ -1682,3 +1682,14 @@ Producción llevarlas al motor, y del Generador el paso del método 1.
 - **No arranca (c)** (entorno espacio, láminas definitivas, vuelo) ni la revisión de voces hasta que el dueño vea la
   prueba en la conversación de Producción. Aviso para (c): con dos escalas el remate se lee débil en teléfono.
 
+### 2026-12-05 — Motor: el dueño vio la prueba de jugadas; regla nueva «producir o integrar» (motor 9g)
+
+- **Golpe:** «ha mejorado mucho»; se ajusta tras un par de producciones. **Fondos:** la Tierra y el universo dibujados
+  no le gustan; pide integrar y empalmar recursos de fuera. Textual en `REGLAS_CEREBRO.md`.
+- **Producción:** la fase (c) cambia — **no** dibujes láminas del espacio por código. (c) pasa a ser: empalme de los
+  personajes sobre imagen o video real (contraste, luz y sombra, cámara) + poses de vuelo. Espera la lista de recursos.
+- **Creador:** el entorno «espacio» sale de recursos reales con licencia; llevás la fila de licencias. Conecta con
+  «Tin y Tan sobre escenarios reales».
+- **Generador:** en el brief, por cada entorno y objeto: se produce / se integra / del banco.
+- **Motor:** investiga las fuentes para el caso del universo (en curso) y abre el banco de recursos externos.
+

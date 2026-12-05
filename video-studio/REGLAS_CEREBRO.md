@@ -530,3 +530,19 @@ tinte distinto cada vez y no es repetitiva».
 Tras oír la muestra (Tin `am_fenrir`, Tan `af_sarah`), textual: «Para mi estan bien las voces veamos como funciona y
 luego se realizan ajustes». Se usan, se mide cómo rinden y se ajusta después; no es una aprobación definitiva.
 
+## El golpe mejoró; los fondos no: combinar lo producido con recursos de fuera (dueño, 2026-12-05)
+
+Tras ver la prueba de jugadas y escalas de Producción, textual:
+
+«Si el objetivo es mostrarme la mejora del golpe considero que si ha mejorado mucho veamos despues de un par de
+producciones si vamos ajustando. Lo demas del video no me gusta por ejmplo al representación de la tierra y del universo,
+aqui es donde para mi la sistematización debe entender cuando combinar elementos producidos con ya producidos porque vos
+tenes limitantes para producir ahi es donde podemos integrar y empalmar recursos de fuera y crear algo impresionante,
+bien hecho, bien animado etc».
+
+- El golpe queda aprobado como camino; se ajusta después de un par de producciones.
+- La Tierra y el universo dibujados por el estudio no gustan: no se siguen dibujando por código.
+- Regla nueva del sistema: `MOTOR_DE_CONTENIDO.md` 9g (producir o integrar).
+- **Lección transferible:** sistematizar no es producirlo todo uno mismo; es saber qué es identidad (se produce) y qué
+  ya existe mejor hecho fuera (se integra con licencia y se empalma bien).
+

@@ -31,6 +31,7 @@ Por cada video, su **hoja de hechos** (anexo A): cada afirmación con su valor, 
 | Técnica nueva de la tanda (como mucho una) | […] | […] |
 | Escenas nuevas (como mucho dos por tanda, con parámetros) | […] ¿las formas elegidas están en el banco? | […] |
 | Duración, voces y tope de palabras por línea | […] | […] |
+| Producir o integrar (motor 9g): por cada entorno y objeto, «se produce / se integra / del banco», con su licencia | […] | […] |
 | La única variable que prueba la tanda | […] | […] |
 | Lugar en el universo: qué cobra y qué siembra la tanda | […] (lo secreto no va aquí) | […] |
 | Filtro de políticas (motor 5b) | pasado el […]; avisos: […] | […] |
