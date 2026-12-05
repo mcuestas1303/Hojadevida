@@ -180,6 +180,31 @@ no pierde valor por moverse. La fecha nueva la proponen producción y el Manager
 | El pedido de suscripción se acorta y se pega al cruce | La curva del short 4 cae donde iba el pedido; aun así ese video trajo los primeros suscriptores |
 | La marca final es un asterisco | El tamaño total no se sabe |
 
+**Decisiones del director creativo (2026-12-05; detalle en `02_prompt/direccion.md`, sección 10).** No cambian nada de lo
+ya decidido arriba.
+
+| Decisión | Porqué |
+|---|---|
+| Emoción dominante: asombro, con vértigo tranquilo al final (no tensión) | El tema es de escala; el short 5 fue tensión; el plano que lo produce es el alejamiento final |
+| En el gancho Tin responde con un límite («We can only measure the part we can see.»), no con el dato | Abre una segunda pregunta antes de pagar la primera; la cifra llega en ≈ 12 s |
+| La cifra no va en la portada ni en el título | Con una sola cifra, es el pago del video: si está en el fotograma 0 no queda qué esperar |
+| La voz dice «our best estimate» y la pantalla «model estimate» | El archivo de hechos pide que no suene a medida directa |
+| El pedido de suscripción («Subscribe: facts, checked.», ≈ 0,9 s) va en f290–f317: después del cruce (f270, ≈ 9,0 s) y antes de la cifra | La curva del short 4 cae donde iba el pedido; aquí cae con la pregunta todavía abierta y mientras se dibuja la esfera. Costo: el cruce y el pedido quedan a ≈ 0,5 s y este video no podrá separar sus efectos en la curva |
+| Las cotas del plano técnico van vacías; solo la del diámetro lleva número | Vuelve A15 una imagen y evita cifras de adorno en una técnica que las pide |
+| El arma del video es un compás de tinta que dibuja la esfera | Mide en vez de pegar; no repite bastón, mazo ni regla; la cifra sale de un instrumento |
+| La paradoja se cuenta con cuadros que se ensanchan (no se añaden) y nada adelanta al punto de luz | Es lo que dicen las fuentes y lo que el archivo de hechos prohíbe insinuar |
+| Fuera de la esfera no se dibuja nada y la última cota no tiene segundo extremo, con «?» | «Nobody knows» y nada más (F8): papel sin dibujar no es una teoría |
+| El rival no baja de tamaño con la última línea y sale por su cuenta | «Nadie sabe» no es un dato que lo venza |
+| Tin y Tan cruzan por decisión (mirada y asentimiento), no arrastrados | Persiguen la pregunta; arrastrados, el portal parecería una amenaza |
+| Ocho contactos en todo el video (tres son fallos del rival) y ≈ 653 f de voz en 900 | El dueño pidió reforzar con animación; el video se sostiene por imagen y se siente distinto de los shorts 4 y 5 |
+| El paraguas cae en ≈ 19,0 s (f570–f583), casi el mismo segundo que el objeto del short 5 | Permite comparar los dos videos en ese punto de la curva; queda a 153 f de la cifra dicha |
+| Texto de portada: «The Universe: How Big?» / «Facts, Checked» | Cuatro palabras y el lema; la pregunta tal como se busca va en la voz |
+
+**Pendientes que abrió la dirección** (no son decisiones): la firma del lápiz al cerrar en plano técnico choca con su
+especificación («sin cuadrículas», mismo fondo y mismas caras en el empalme) y pide una solicitud de cambio con el sí del
+dueño; el pago activo del telescopio cae en los segundos 5 a 10 y lo revisa continuidad; la ficha del rival no recoge
+todavía la salida como humo.
+
 ## Lo que necesita el sí del dueño
 
 1. El paquete de prompt completo, cuando esté.
