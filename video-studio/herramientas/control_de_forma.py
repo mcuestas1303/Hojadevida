@@ -19,7 +19,10 @@ la acción: se avisa al Motor con este informe. Sale con 1 solo con `--estricto`
       { "que": "planos", "esperado": 5 },
       { "que": "eventos", "nombre": "golpe", "esperado": 2 },   // marcas con ese nombre
       { "que": "entre", "de": "contacto#2", "a": "escala_via_lactea", "esperado": 110, "tolerancia": 6 }   // fotogramas entre dos marcas; #n = la enésima
+      { "que": "color_plano", "fotogramas": [0, 5], "esperado": "#F3E9D2", "tolerancia": 6 }   // cuadro lleno de un solo color, sin textura
   ] }
+`color_plano` lee los fotogramas grabados (hace falta la carpeta del render, no solo eventos.json): da la mayor distancia de
+canal entre cualquier punto del cuadro y el color pedido (0 a 255) en ese tramo; cumple si no pasa de la tolerancia.
 Marcas para «entre»: `contacto#n` (fotograma de contacto de la enésima jugada), `despegue`, `escala_<nombre de la parada>` y
 cualquier otra marca de sonido que el guion deje en eventos.json (`golpe`, `golpe_grave`…).
 Solo cuenta lo DECLARADO al motor (jugadas, paradas, objetos, marcas): lo que venga dentro de una foto no se cuenta. No ve
@@ -33,6 +36,19 @@ def marca(eventos, ref, jugadas=()):
     fs = [j['k'] for j in jugadas] if nombre == 'contacto' else [e['cuadro'] for e in eventos if e['nombre'] == nombre]
     i = int(n) - 1 if n else 0
     return fs[i] if 0 <= i < len(fs) else None
+
+
+def color_plano(c, carpeta):
+    import numpy as np
+    from PIL import Image
+    h = c['esperado'].lstrip('#'); obj = np.array([int(h[i:i + 2], 16) for i in (0, 2, 4)])
+    f0, f1 = c['fotogramas']; peor = None
+    for f in range(f0, f1 + 1):
+        ruta = carpeta / 'fotogramas' / f'f_{f:04d}.jpg'
+        if not ruta.exists(): return None
+        a = np.asarray(Image.open(ruta).convert('RGB').resize((192, 192))).astype(int)   # reducido: no cuenta el grano de un punto
+        d = int(np.abs(a - obj).max()); peor = d if peor is None else max(peor, d)
+    return peor
 
 
 def medir(c, e):
@@ -62,6 +78,12 @@ def main():
     estricto, falla, fuera = '--estricto' in sys.argv, False, 0
     print('| Cuenta | Esperado | Obtenido | Diferencia | Estado |\n|---|---|---|---|---|')
     for c in forma.get('cuentas', []):
+        if c['que'] == 'color_plano':
+            v = color_plano(c, p.parent); d = None if v is None else max(0, v - c.get('tolerancia', 0))
+            estado = 'NO SE PUDO MEDIR' if v is None else ('cumple' if d == 0 else 'DIFIERE')
+            if estado != 'cumple': fuera += 1; falla |= estricto or c.get('puerta', False)
+            print(f"| color_plano f{c['fotogramas'][0]}–f{c['fotogramas'][1]} | {c['esperado']} ± {c.get('tolerancia', 0)} | {'—' if v is None else 'distancia máxima ' + str(v)} | {'—' if v is None else f'{d:+d}'} | {estado} |")
+            continue
         v, esp, tol = medir(c, e), c['esperado'], c.get('tolerancia', 0)
         rot = c['que'] + ''.join(f" {k}={c[k]}" for k in ('de', 'a', 'nombre') if k in c)
         if v is None:

@@ -152,3 +152,9 @@ Prueba: `guiones/prueba_empalme_espacio.js`; firmas: `proyectos/2026-12-05_prueb
   <forma.json>` compara las cuentas de la orden (fotogramas, golpes, jugadas, paradas, objetos, planos, marcas y fotogramas entre
   dos marcas) con lo que midió el motor y reporta esperado, obtenido y diferencia. Es informe, no puerta: si una cuenta obliga a
   estirar o cortar la acción, manda la acción y se avisa al Motor. Solo cuenta lo declarado al motor, no lo que trae una foto.
+- **Formato 16:9 (2026-12-05, adelanto del piloto):** `FORMATO=16x9 node render.js …` graba en 1920x1080; `escena.html` lo recibe
+  como `formato=16x9`. Sin la variable sale el Short de siempre (comparados 6 fotogramas de la prueba de empalme: idénticos). El
+  alto de cámara `yP` se sigue escribiendo sobre 1920 y se reparte solo. Visto en fotogramas sueltos, sin firmar: la acción queda
+  en la columna central (recortable a vertical); las paradas del espacio dejan los lados vacíos y habrá que componerlas a lo ancho.
+- `control_de_forma.py` mide además `color_plano` (cuadro lleno de un solo color en un tramo de fotogramas), para apertura y cierre.
+

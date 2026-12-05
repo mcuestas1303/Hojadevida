@@ -13,7 +13,8 @@
 // A4 fuego y humo, A5 choques, A6 explosión e implosión, A7 sonido (los eventos salen en window.EVENTOS), A8 daños.
 import * as THREE from './node_modules/three/build/three.module.js';
 
-const W = 1080, H = 1920, FPS = 30;
+const APAISADO = new URLSearchParams(location.search).get('formato') === '16x9';   // formato=16x9: video largo (1920x1080); sin el parámetro, el Short de siempre
+const W = APAISADO ? 1920 : 1080, H = APAISADO ? 1080 : 1920, FPS = 30;
 const Q = new URLSearchParams(location.search);
 const PALETA = Q.get('paleta') || 'a_papel_con_fondo_frio', ENTORNO = Q.get('entorno') || 'ciudad_de_carton', GUION = Q.get('guion') || 'prueba_2026-11-26';
 const PAL = await (await fetch(`paletas/${PALETA}.json`)).json();

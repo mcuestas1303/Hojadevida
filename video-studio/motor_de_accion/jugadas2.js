@@ -230,7 +230,7 @@ export function banco2(m, ids = ['tin', 'tan', 'duda']) {
       let p = PLANOS[0]; for (const w of PLANOS) if (f >= w[0]) p = w;
       const v = pista(p[1], f), a = v.az * Math.PI / 180, foco = (m.H / 2) / Math.tan(v.fov * Math.PI / 360);
       if (Math.abs(cam.fov - v.fov) > 1e-6) { cam.fov = v.fov; cam.updateProjectionMatrix(); }
-      const baja = Math.atan2(v.h - v.ty, v.D) - Math.atan((v.yP - m.H / 2) / foco);
+      const baja = Math.atan2(v.h - v.ty, v.D) - Math.atan((v.yP * m.H / 1920 - m.H / 2) / foco);   // yP se escribe sobre 1920 de alto; en 16:9 se reparte igual
       cam.position.set(v.t[0] + Math.sin(a) * v.D, v.h, v.t[1] + Math.cos(a) * v.D); cam.lookAt(v.t[0], v.h - v.D * Math.tan(baja), v.t[1]);
     };
     window.MEDIDAS = window.MEDIDAS || {}; Object.assign(window.MEDIDAS, { planos: PLANOS.map((p, i) => ({ f0: p[0], nombre: 'P' + (i + 1) })), jugadas: registro.map(r => ({ ...r, giro: undefined })), avisos, claves_cruzadas: cruces });

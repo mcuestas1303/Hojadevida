@@ -6,6 +6,7 @@ const http = require('http'), fs = require('fs'), path = require('path');
 const desde = parseInt(process.env.DESDE || '0', 10), solo = (process.env.SOLO || '').split(',').filter(Boolean).map(Number);
 const salida = process.argv[2] || 'salida', maximo = parseInt(process.argv[3] || '230', 10);
 const paleta = process.argv[4] || 'a_papel_con_fondo_frio', entorno = process.argv[5] || 'ciudad_de_carton', cada = parseInt(process.argv[6] || '1', 10), guion = process.argv[7] || 'prueba_2026-11-26';
+const apaisado = process.env.FORMATO === '16x9';   // FORMATO=16x9 graba en 1920x1080 (video largo)
 const tipos = { '.html': 'text/html', '.js': 'text/javascript', '.png': 'image/png', '.json': 'application/json' };
 const srv = http.createServer((q, r) => {
   const f = path.join(__dirname, decodeURIComponent(q.url.split('?')[0]));
@@ -13,10 +14,10 @@ const srv = http.createServer((q, r) => {
 });
 (async () => {
   await new Promise(ok => srv.listen(0, '127.0.0.1', ok));
-  const url = `http://127.0.0.1:${srv.address().port}/escena.html?paleta=${paleta}&entorno=${entorno}&guion=${guion}`;
+  const url = `http://127.0.0.1:${srv.address().port}/escena.html?paleta=${paleta}&entorno=${entorno}&guion=${guion}${apaisado ? '&formato=16x9' : ''}`;
   fs.mkdirSync(path.join(salida, 'fotogramas'), { recursive: true });
   const b = await chromium.launch({ channel: process.env.NAVEGADOR || undefined, args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
-  const p = await b.newPage({ viewport: { width: 1080, height: 1920 } });
+  const p = await b.newPage({ viewport: apaisado ? { width: 1920, height: 1080 } : { width: 1080, height: 1920 } });
   p.on('console', m => { if (m.type() === 'error') console.log('consola:', m.text()); });
   p.on('pageerror', e => console.log('error de página:', e.message));
   await p.goto(url); await p.waitForFunction('window.LISTO === true', null, { timeout: 60000 });
