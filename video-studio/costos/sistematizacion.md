@@ -109,3 +109,9 @@ el 2027-02-01). En cada cierre de tanda se llena:
    vez y se reutilizan; (b) **voces de la tanda en un solo lote** con una cotización y un sí; (c) **otra fuente de voz**
    más barata o local. El Motor investiga (c) y lo entrega como estudio; probarla o instalarla necesita el sí del dueño,
    y ninguna sustituye a la actual sin una comparación a ciegas con el mismo texto.
+   **Lectura de Producción (2026-12-05, shorts 4 y 5):** ninguna línea se repite idéntica; solo dos son casi iguales (el
+   llamado de Tan a suscribirse y el cierre «As of today» de Tin): fijarlas ahorra ≈ 3 s de ≈ 20 s, del orden de 0,3 a
+   0,4 créditos de 2,9 (estimado, sin medir). **El ahorro mayor está en (b) y en no pagar voz que luego se corta**: en
+   los shorts 4 y 5 se generaron ≈ 6 s de líneas que después se quitaron. Regla que sale de ahí: el tope de palabras
+   por línea se cumple en la hoja de video, antes de generar. Una línea del banco tiene que casar en tono y nivel con
+   el lote nuevo: se comprueba de oído (condición Q5).
