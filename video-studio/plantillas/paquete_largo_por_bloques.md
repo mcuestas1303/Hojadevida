@@ -40,6 +40,21 @@ sensación que es real»). Por cada entorno el brief dice: por qué engancha (qu
 nada), cómo da sensación de real (lámina, foto o video de fondo, cuando el análisis lo decida; entonces es obligatoria),
 el contraste de los personajes medido sobre ese fondo (≥ 3:1 donde actúan) y la fila de `licencias.md`.
 
+**Producir o integrar** (motor, 9g; dueño, 2026-12-05: «…combinar elementos producidos con ya producidos […] integrar y
+empalmar recursos de fuera y crear algo impresionante»). El brief lleva una fila por cada entorno y objeto:
+
+| Pieza | Origen: se produce / se integra / del banco | Si se integra: fuente, autor y URL | Licencia (uso comercial y modificación) | Cómo se transforma | Crédito exigido en la descripción | Fila en `licencias.md` |
+|---|---|---|---|---|---|---|
+| […] | […] | […] | […] | […] | […] | sí / no |
+
+- **Siempre se produce** lo que es identidad: personajes, jugadas, lápiz, tinta y tarjetas.
+- **Se integra** lo que el espectador sabe cómo se ve de verdad (la Tierra, el espacio, un lugar real): con licencia
+  que permita uso comercial y modificación, **transformado** (nunca solo en pantalla más de un instante: siempre con
+  personajes, tinta o tarjeta encima) y con su crédito.
+- `armar_prompt.py` comprueba que toda pieza «se integra» tenga licencia, crédito y fila en `licencias.md`; si falta
+  una, el paquete no sale.
+- El contraste de los personajes se mide sobre cada recurso integrado (≥ 3:1 donde actúan).
+
 **La voz y su velocidad** las entrega el Motor, elegidas por investigación; van a la ficha tal como lleguen. Al dueño
 se le muestran para opinar, no para elegir.
 
