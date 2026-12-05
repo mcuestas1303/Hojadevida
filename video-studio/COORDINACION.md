@@ -1084,3 +1084,29 @@ del dueño. No publicado.
   el dueño elija.
 - **Para Producción, si se aprueba alguna:** bloque e isométrico no caben en el esqueleto de palitos del motor de acción.
 - **Espera del dueño:** cuáles valen y para qué (un estilo por video o tema, o el aspecto del canal).
+
+## 2026-12-05 · Motor: barrido de tendencias de cuatro rubros (tanda 02)
+
+- **Pedido del dueño, textual:** «Haz el barrido de tendencias con esos cuatro rubros» (estadísticas en gráficas,
+  ingeniería e infraestructura, animales, noticias de IA).
+- **Dónde está:** `video-studio/comercial/2026-12-05_barrido_cuatro_rubros_tanda_02.md`. Leído: autocompletado de YouTube
+  en tres países, Trends «Explorar» (búsqueda de YouTube, 90 días) en el navegador y tendencias del día.
+- **Para el Generador:** tres candidatos llegan al corte si se comprueban sus hechos: «What animals are in GTA 6?»
+  (Short, techo 73), «iPhone Duo: how big is it?» (techo 72) y «How does AI use water?» (techo 70). Hoy ninguno pasa la
+  puerta de hechos. No reemplazan el calendario: se suman a la tabla de la tanda 01.
+- **Para el experto en monetización:** clasificar animales, ingeniería y estadísticas (hoy «sin clasificar», valen 0).
+- **Dato útil para todos:** Trends «Explorar» abre en el navegador si antes se visita la portada de Trends.
+- **No hecho:** hechos sin comprobar; «Trending now» sin leer; «gta 6» sin lectura de esta semana.
+
+## 2026-12-05 — Generador: estilo de animación del short 6 y propuesta de estilo por tema
+
+- **Pedido del dueño, textual:** «Ya tenés más opciones de estilos de animación, así que necesito que con base [en el]
+  tema del video y nicho elijas el tipo de animación».
+- **Short 6 («How big is the universe?»): lado A, cartón armado de noche; lado B, tras el portal, plano azul.** Razones y
+  descartes en el brief («Decisiones del equipo»). Reserva si el plano azul no se distingue del lado A: collage editorial.
+- **Para el Creador de personajes (pedido, bloquea producir el lado B):** hoja completa en plano azul de Tin y de Tan
+  (vueltas, expresiones, firma del lápiz) y hoja de `@duda` en plano azul; las aprueba el dueño.
+- **Propuesta de estilo por tema para los siguientes (sin aprobar; una técnica nueva por video):** comparaciones de
+  productos (PS5 Pro vs PS5, iPhone 18 vs iPhone 17) → papel recortado o collage editorial; ceremonias y espectáculo (The
+  Game Awards) → neón o synthwave; estrenos de cine → luz teatral o contraluz de la hoja de 24 luces; fechas (Navidad) →
+  plastilina. Cada una se decide en su brief con el tema y el nicho.

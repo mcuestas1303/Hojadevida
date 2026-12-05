@@ -176,9 +176,35 @@ no pierde valor por moverse. La fecha nueva la proponen producción y el Manager
 | La única cifra es el diámetro de lo observable | Es la respuesta directa a la pregunta que se busca; la edad y el número de galaxias se muestran sin número |
 | Un solo cruce de portal y una sola técnica nueva | Cada técnica es construcción nueva; con una se puede leer el resultado y producción puede hacerla |
 | El video termina del otro lado, sin volver | El final abierto pide no cerrar el círculo; y ahorra un segundo cruce |
-| Técnica: plano técnico | Sirve a la única cifra y a las medidas; ya hay una prueba de hoja de Tin y Tan en ese estilo |
+| Técnica del otro lado: **plano azul**, elegida entre los once estilos disponibles el 2026-12-05 (dueño: «con base en el tema del video y nicho elegí el tipo de animación») | **Por el tema:** el video trata de lo que se puede medir y de dónde se acaba la medida; un plano dibuja exactamente eso, con cotas, y el papel sin dibujar de fuera del plano es el final abierto. **Por el nicho** (ciencia y educación): es el aspecto de «cómo funciona», el que pide un público que viene a que le expliquen. **Por producción:** es el mismo dibujo con otra línea, cabe en el esqueleto del motor y conserva los colores de Tin y Tan. |
+| Descartados para este video | Neón y synthwave: lo más parecido a «espacio», pero es oscuro sobre oscuro frente a la azotea de noche (el cruce casi no se vería), su color es luz y no los tonos de la paleta, y suma riesgo de destellos con el portal. Collage editorial: es la reserva si el plano azul no se distingue lo bastante del lado A; encaja mejor con noticias y comparaciones de productos. Papel recortado: mejor para comparar tamaños de objetos. Plastilina: tono de humor. Bloque e isométrico: no caben en el esqueleto del motor. Las 24 luces cambian la luz, no la técnica. |
 | El pedido de suscripción se acorta y se pega al cruce | La curva del short 4 cae donde iba el pedido; aun así ese video trajo los primeros suscriptores |
 | La marca final es un asterisco | El tamaño total no se sabe |
+
+**Decisiones del director creativo (2026-12-05; detalle en `02_prompt/direccion.md`, sección 10).** No cambian nada de lo
+ya decidido arriba.
+
+| Decisión | Porqué |
+|---|---|
+| Emoción dominante: asombro, con vértigo tranquilo al final (no tensión) | El tema es de escala; el short 5 fue tensión; el plano que lo produce es el alejamiento final |
+| En el gancho Tin responde con un límite («We can only measure the part we can see.»), no con el dato | Abre una segunda pregunta antes de pagar la primera; la cifra llega en ≈ 12 s |
+| La cifra no va en la portada ni en el título | Con una sola cifra, es el pago del video: si está en el fotograma 0 no queda qué esperar |
+| La voz dice «our best estimate» y la pantalla «model estimate» | El archivo de hechos pide que no suene a medida directa |
+| El pedido de suscripción («Subscribe: facts, checked.», ≈ 0,9 s) va en f290–f317: después del cruce (f270, ≈ 9,0 s) y antes de la cifra | La curva del short 4 cae donde iba el pedido; aquí cae con la pregunta todavía abierta y mientras se dibuja la esfera. Costo: el cruce y el pedido quedan a ≈ 0,5 s y este video no podrá separar sus efectos en la curva |
+| Las cotas del plano técnico van vacías; solo la del diámetro lleva número | Vuelve A15 una imagen y evita cifras de adorno en una técnica que las pide |
+| El arma del video es un compás de tinta que dibuja la esfera | Mide en vez de pegar; no repite bastón, mazo ni regla; la cifra sale de un instrumento |
+| La paradoja se cuenta con cuadros que se ensanchan (no se añaden) y nada adelanta al punto de luz | Es lo que dicen las fuentes y lo que el archivo de hechos prohíbe insinuar |
+| Fuera de la esfera no se dibuja nada y la última cota no tiene segundo extremo, con «?» | «Nobody knows» y nada más (F8): papel sin dibujar no es una teoría |
+| El rival no baja de tamaño con la última línea y sale por su cuenta | «Nadie sabe» no es un dato que lo venza |
+| Tin y Tan cruzan por decisión (mirada y asentimiento), no arrastrados | Persiguen la pregunta; arrastrados, el portal parecería una amenaza |
+| Ocho contactos en todo el video (tres son fallos del rival) y ≈ 653 f de voz en 900 | El dueño pidió reforzar con animación; el video se sostiene por imagen y se siente distinto de los shorts 4 y 5 |
+| El paraguas cae en ≈ 19,0 s (f570–f583), casi el mismo segundo que el objeto del short 5 | Permite comparar los dos videos en ese punto de la curva; queda a 153 f de la cifra dicha |
+| Texto de portada: «The Universe: How Big?» / «Facts, Checked» | Cuatro palabras y el lema; la pregunta tal como se busca va en la voz |
+
+**Pendientes que abrió la dirección** (no son decisiones): la firma del lápiz al cerrar en plano técnico choca con su
+especificación («sin cuadrículas», mismo fondo y mismas caras en el empalme) y pide una solicitud de cambio con el sí del
+dueño; el pago activo del telescopio cae en los segundos 5 a 10 y lo revisa continuidad; la ficha del rival no recoge
+todavía la salida como humo.
 
 ## Lo que necesita el sí del dueño
 
