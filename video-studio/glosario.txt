@@ -69,3 +69,17 @@ redemption
 malwarebytes
 # sigla de la institución citada como fuente en la descripción del short 6 de Tin & Tan (NRAO: Observatorio Nacional de Radioastronomía de EE. UU.); es su sigla oficial y solo se nombra, sin su material
 nrao
+# términos de astronomía del piloto largo de Tin & Tan (TIN-EN-L-001), tal como los escriben la NASA y la Universidad de Hawái: límite de la burbuja del Sol (inglés y español)
+heliopause
+heliopausa
+# supercúmulo de galaxias trazado en 2014 (nombre propio hawaiano, igual en inglés y español)
+laniakea
+# término técnico: cúmulo de cúmulos de galaxias (inglés y español)
+supercluster
+supercúmulo
+# apellido del astrónomo Jan Oort; nombre propio de la Nube de Oort
+oort
+# nombre propio de la galaxia vecina, en español con tilde
+andrómeda
+# nombre propio de la sonda de la NASA (no se traduce)
+voyager

@@ -23,4 +23,6 @@ _Ninguno todavía._
 
 ## Otros
 
-_Ninguno todavía._
+| # | Título | Serie | Duración | Con | Prompt | Ficha técnica |
+|---|---|---|---|---|---|---|
+| — | Size Comparison of the Universe | — | 84 s (objetivo 2 517 fotogramas a 30 f/s; tolerancia 80 a 88 s; se recalcula con la voz real) | @tan, @duda | [otro_size_comparison_of_the_universe.md](../../tan/prompts/otros/otro_size_comparison_of_the_universe.md) | [SIN EVALUAR (falta construir, renderizar y firmar)](../../tan/prompts/otros/otro_size_comparison_of_the_universe_ficha.md) |

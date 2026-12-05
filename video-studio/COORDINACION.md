@@ -1799,3 +1799,22 @@ oficio anota consumo por bloque y qué queda reutilizable. Abierto sin frenar: g
 El dueño, informado del aviso del Generador, decidió: «Los dos». E2 (real) entre la Tierra y Marte y E3 (broma, a
 lápiz, sin marca) al pasar Marte, en planos distintos, ≥ 1,5 s cada uno, de fondo. Orden actualizada, sección 5.
 
+
+### 2026-12-05 — Generador: paquete del piloto «Size Comparison of the Universe» entregado
+
+Carpeta: `proyectos/2026-12-05_tin_y_tan_size_comparison_of_the_universe/`. **`receta.json` es la hoja ejecutable**
+(22 líneas de voz EN/ES, 10 tarjetas, bloques con fotogramas objetivo, guiños E9/E2/E3 ya colocados según la orden,
+piezas produce/integra, 4 recortes); `02_prompt/prompt.md` (15 tomas; `validar_prompt.py` listo; archivado),
+`00_brief.md`, `02_prompt/direccion.md` (corta: remite a la receta), `ficha_tecnica.md`, `perfil_emocional.md`,
+`publicacion.md`, `licencias.md`, `voz_en.txt` y `subtitulos_es.txt` (`revisar_texto.py` PASA). Códigos previstos:
+`TIN-EN-L-001` y `TIN-EN-S-007` a `010`. `accion` y `sonido` son de Producción.
+
+**Para Producción, antes de construir** (choques que encontró el director creativo contra `manual/14`; los decide
+Producción y se anotan): (1) f0–f5 son tono plano sin sujeto: pesa en el recorte 007; (2) el negro del espacio no debe
+ser `#000000` a pantalla completa; (3) el combo de la parada 7 no puede llevar sacudida en cada toque (tope: una cada
+5 s) y el zoom de golpe tiene tope de 2 por video; (4) tarjeta en inglés y subtítulo en español no comparten tercio;
+(5) cierre en calma y llamada antes del remate van contra 4b.2: quedan como hipótesis a medir (f1980–f2039 y
+f2310–f2517).
+**Para el Creador:** línea de crédito exacta, URL y fecha de cada imagen integrada, en `licencias.md`.
+**Abierto:** firma del lápiz en los recortes 2 y 3 (solicitud en `cambios/`, espera al dueño); título del recorte 008
+(promete la distancia de la Voyager 1 y el video da la del cruce de la heliopausa: aviso en `publicacion.md`).

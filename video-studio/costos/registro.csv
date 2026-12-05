@@ -26,3 +26,5 @@ fecha,tanda,video,oficio,fase,tokens,creditos,minutos,pasadas,del_banco,nota
 2026-12-05,,prueba empalme espacio,produccion,firmas de los otros cuatro oficios sobre el sha aprobado,191000,0,1,1,0,medido: 54+50+46+41 mil; todos APROBADO a la primera
 2026-12-05,,voces locales,produccion,revision tecnica de voces Kokoro (palabras telefono universo LUFS artefactos separacion),,0,,1,0,sin medir (conversacion principal); 0 creditos; generacion local
 2026-12-05,,herramientas,produccion,control_de_forma.py (cuentas de la orden como objetivo),,0,,1,0,sin medir (conversacion principal)
+2026-12-05,piloto,TIN-EN-L-001,generador,paquete de prompt (receta prompt brief direccion ficha publicacion licencias),,0,,1,0,sin medir (conversacion principal); una pasada; validar_prompt y revisar_texto PASA
+2026-12-05,piloto,TIN-EN-L-001,generador,perfil emocional (agente director creativo),114000,0,3,1,0,medido; una pasada
