@@ -706,6 +706,22 @@ el entorno y lleva las licencias; Producción empalma; el Generador lo escribe e
 
 **Hipótesis del equipo, a medir:** que el fondo real sube la retención frente al fondo dibujado.
 
+### 9g.1 Qué tiene que cumplir un recurso para poder empalmarlo (Producción, 2026-12-05; sin probar todavía)
+
+- **Imagen fija:** JPG o PNG, sin texto, logotipos ni marca de agua; lado corto ≥ 4096 px (ideal 8192, no más). Con
+  cada una: dónde vive la parada anterior dentro de ella (ancla) y si es foto, ilustración o simulación.
+- **Clip de video:** mp4 a velocidad de cuadro constante, sin texto ni logotipos, 4K si es horizontal, cámara quieta o
+  muy lenta, ≈ 6 s como tope por clip. Es lo más incierto.
+- **Zoom entre dos imágenes reales:** se puede (empalme tapado por movimiento), con razón en pantalla ≤ 6–8 entre
+  paradas; la cifra real de escala la dicen la voz y la tarjeta, no la geometría.
+- **Para que no se note:** contraste medido donde actúan (sobre la Tierra iluminada puede fallar: contorno o lado
+  oscuro); la imagen entra por movimiento, no por fundido (destellos); el mismo grano, corrección de color y borrón de
+  movimiento sobre las dos capas; sin luz realista fingida sobre los palitos.
+- **Veracidad:** del sistema solar, la Vía Láctea, el Grupo Local y el universo observable vistos desde fuera **no
+  existen fotos**; son ilustraciones o simulaciones, y se dice en la descripción (y en pantalla si el filtro lo pide).
+- **Costo estimado:** 1 «prueba» para imagen fija con 2–3 paradas, 1 más para clip; el primer caso no pide suelo real.
+- Los recursos descargados no se suben al repositorio; van fuera, con su fila en `licencias.md`.
+
 ## 10. El mapa: el estudio como grafo
 
 Idea tomada de Graphify (herramienta que convierte una carpeta en un grafo de conocimiento con un informe que se lee
