@@ -963,3 +963,16 @@ del dueño. No publicado.
 - **En espera:** las seis hojas de la primera tanda se hicieron solo con lo escrito en el Cerebro. Se rehacen contra las
   referencias reales cuando llegue la lectura. No se aprueba ninguna antes.
 
+
+## 2026-12-04 — Motor generador de contenido: subnichos por tendencia; pedido a Keter del video de nichos
+
+- **Regla nueva del dueño (textual en `REGLAS_CEREBRO.md`, al final):** el subnicho se elige de forma estadística y por
+  tendencias; el canal puede saltar de nicho. `MOTOR_DE_CONTENIDO.md` pasa a versión 0.5 (sección 7b): barrido de
+  tendencias como fuente de candidatos, dirección de la tendencia dentro de la demanda, caducidad de cada puntuación y qué
+  se mide para saber si saltar de nicho cuesta suscriptores.
+- **Para el Generador:** un tema ya no se descarta por ser de otro nicho; cada puntuación lleva fecha y se revalida antes de
+  producir (una semana en tema de tendencia, un mes en tema estable). Ejemplo: «gta 6 pc» cayó a menos de la mitad de su
+  pico entre el 2026-11-26 y el 2026-12-04 con el Short 5 sin publicar.
+- **Pedido a Keter (mensaje entregado a su conversación):** la lectura del video sobre nichos que el dueño le envió, con
+  título, enlace, resumen por minutos, cada método y umbral que proponga, cada cifra con lo que muestra en pantalla y qué
+  afirma sin dato. **En espera:** el Motor no ha visto el video y no lo ha evaluado.

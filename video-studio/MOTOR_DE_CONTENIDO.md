@@ -13,7 +13,8 @@
 > la acción, en `motor_de_accion/`. El dueño tiene otra conversación llamada «Motor generador de contenido»: cuando
 > explique lo que falte, se integra aquí.
 >
-> **Estado:** versión 0.4 (2026-11-27: añade la puntuación de nicho y subnicho, sección 7b, escrita por la conversación
+> **Estado:** versión 0.5 (2026-12-04: el subnicho manda y el canal puede saltar de nicho siguiendo las tendencias;
+> dirección de la tendencia y caducidad de la puntuación, sección 7b). Antes: versión 0.4 (2026-11-27: añade la puntuación de nicho y subnicho, sección 7b, escrita por la conversación
 > «Motor generador de contenido»). Antes: versión 0.3 (añade el filtro de políticas de YouTube, sección 5b; los tres métodos que siguen al motor,
 > sección 9; y el mapa en forma de grafo, sección 10). Antes: versión 0.2 (2026-11-26: se añade el método de investigación completo, secciones 6 a 9, por pedido del
 > dueño: «Todo lo que investigaste este día en las diferentes plataformas debe quedar en el método del motor para poder
@@ -268,6 +269,29 @@ como ingreso del video: se lee como el tipo de suscriptor que se junta para el v
 | 70 o más | Se propone para ese formato |
 | 50 a 69 | Reserva: entra si falta un hueco o si una lectura nueva lo sube |
 | Menos de 50 | No se entrega, salvo fecha conocida, y se dice por qué |
+
+**El subnicho manda y el canal puede saltar de nicho (regla del dueño, 2026-12-04).** Textual: «la idea contigo es
+identificar de forma estadística y con base a tendencias los subnichos; no importa que saltemos entre nichos, el punto
+es irnos apegando a las tendencias». Qué cambia:
+
+1. **La unidad que se elige es el subnicho.** El nicho queda como etiqueta: da el nivel de pago (M) y dice si el canal
+   ya lo midió (E). Ningún candidato se descarta por ser de un nicho distinto al del video anterior.
+2. **Los candidatos salen de un barrido de tendencias, no de una lista de nichos del canal.** Cada tanda, y cada jueves
+   para la semana siguiente: RSS diario de Trends de los tres países; consultas «en ascenso» de los temas del tablero;
+   radar y calendario; página de juegos y listados de YouTube solo como pista de qué medir. Todo lo que aparezca se
+   mide igual (tema corto en Trends, sus 25 consultas, la pregunta en autocompletado) antes de puntuar.
+3. **La tendencia entra en D.** Junto al peso del tema se anota su dirección en la última lectura (sube, estable o
+   cae). Un tema que cayó a menos de la mitad de su pico dentro de la ventana leída baja un punto de D; uno que sube
+   gana los desempates. **[hipótesis del equipo]**; caso que la motivó: «gta 6 pc» pasó de su pico a menos de la mitad
+   en ocho días con el Short todavía sin publicar (lecturas del 2026-11-26 y del 2026-12-04).
+4. **Toda puntuación caduca.** Lleva la fecha de su lectura; pasada una semana en un tema de tendencia, o un mes en uno
+   estable, se vuelve a medir antes de producir. Si al revalidar cae por debajo del corte, el hueco lo hereda el
+   siguiente de la tabla y el paquete desplazado se guarda.
+5. **Lo que el salto no puede tocar:** la identidad de Tin & Tan y su universo, la línea editorial, las tres puertas, el
+   tramo de 13 a 17 y que lo infantil nunca se cruza. Saltar de nicho cambia el tema, no quién lo cuenta ni cómo.
+6. **Lo que no se sabe y se mide:** si saltar de nicho cuesta suscriptores o regresos. Por cada video se anotan
+   suscriptores por mil vistas y «se quedó a mirar» junto a su nicho; a los 5 videos se compara por nicho. Hasta
+   entonces E sigue dando un punto menos a un nicho que el canal no ha medido: no lo prohíbe, lo pone a prueba.
 
 **Desempates y cupos** (del experto en monetización, sección 4 de su estudio; el cupo es propuesta suya, sin medir):
 
