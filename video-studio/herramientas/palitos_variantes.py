@@ -12,8 +12,10 @@ trazo. Lo que no cambia es lo que los hace reconocibles:
     Tin: cabeza naranja, gorra marrón con visera y botón, lentes redondos, lápiz amarillo en la mano.
 
 Uso:  python palitos_variantes.py <carpeta> [papel collage neon bloque isometrico]
-Por cada estilo escribe: variante_<estilo>.png (los dos juntos), hoja_<estilo>_tan.png y hoja_<estilo>_tin.png
-(vuelta, poses, expresiones y el lápiz bumerán).
+Por cada estilo escribe: variante_<estilo>.png (los dos juntos); hoja_<estilo>_tan.png y hoja_<estilo>_tin.png
+(vuelta, poses, expresiones y el lápiz bumerán); hoja_<estilo>_<tan|tin>_poses.png (saluda, señala, piensa, encoge,
+celebra, camina), hoja_<estilo>_duda.png (el rival) y, en papel, collage y neón, hoja_<estilo>_<tan|tin>_accion.png.
+Con --poses, --duda o --accion escribe solo esas hojas.
 Requiere Pillow y numpy.
 """
 import math
@@ -73,6 +75,8 @@ def cara_prims(pid, expresion, vista="frente"):
     def ln(pts, w=t, tono="tinta"):
         out.append(("l", pts, w, tono))
 
+    arriba = expresion == "arriba"                               # mira hacia arriba: la sorpresa con los ojos altos
+    expresion = "sorpresa" if arriba else expresion
     boca = {"feliz": "sonrisa", "curiosidad": "ladeada", "sorpresa": "o", "duda": "chica"}[expresion]
     e = 1.18 if expresion == "sorpresa" else 1.0
     if vista == "perfil":
@@ -103,14 +107,15 @@ def cara_prims(pid, expresion, vista="frente"):
     if pid == "tan":
         sube = {"feliz": (0.02, 0.02), "curiosidad": (0.0, 0.07), "sorpresa": (0.13, 0.13), "duda": (-0.04, 0.10)}[expresion]
         for i, lado in enumerate((-1, 1)):
-            ex, ey = lado * 0.40, 0.02
+            ex, ey = lado * 0.40, (-0.08 if arriba else 0.02)
             d(ex, ey, 0.135 * e, 0.15 * e)
-            d(ex - 0.04, ey - 0.05, 0.045, 0.045, "blanco")
+            d(ex - 0.04, ey - 0.05 - (0.04 if arriba else 0), 0.045, 0.045, "blanco")
             ln([(ex + lado * 0.12, ey - 0.07), (ex + lado * 0.27, ey - 0.15)])                  # pestaña
             cae = 0.05 if (expresion == "duda" and lado < 0) else 0.0
             ln([(ex - 0.17, ey - 0.34 - sube[i]), (ex + 0.17, ey - 0.34 - sube[i] + cae)])      # ceja
     else:
         mx, my = {"feliz": (0, 0), "curiosidad": (0.06, 0), "sorpresa": (0, 0), "duda": (-0.05, -0.05)}[expresion]
+        my -= 0.11 if arriba else 0
         for lado in (-1, 1):
             ex, ey = lado * 0.37, 0.12
             if expresion == "feliz":
@@ -167,15 +172,37 @@ PR = {"papel": dict(R=118, pierna=1.45, torso=1.25, cuello=0.05, brazo=0.82, gro
                     cuerpo="#4A3A30"),
       "collage": dict(R=150, pierna=1.25, torso=0.95, cuello=0.0, brazo=0.78, grosor=0.20, abre=0.32, torso_g=1.2,
                       cuerpo="#4B4B4B"),
-      "neon": dict(R=92, pierna=2.35, torso=2.0, cuello=0.12, brazo=1.15, grosor=0.10, abre=0.42)}
+      "neon": dict(R=92, pierna=2.35, torso=2.0, cuello=0.12, brazo=1.15, grosor=0.10, abre=0.42, rival="#FF2BD6")}
+PR["papel"]["rival"], PR["collage"]["rival"] = "#2B2420", "#1E1E1E"
 
 # brazos: (codo, mano) del brazo del gesto y del otro, en largos de brazo desde el hombro; x hacia afuera, y hacia abajo
 _BAJO = ((0.28, 0.80), (0.40, 1.60))
 _ALTO = ((1.00, -0.15), (1.55, -0.85))
 BRAZOS = {"firme": (_BAJO, _BAJO), "asombro": (_ALTO, _ALTO), "lanza": (((0.95, -0.20), (1.55, -0.90)), ((0.45, 0.70), (0.95, 1.20))),
-          "mira": (_ALTO, _BAJO),
+          "lanza_sin": (((0.95, -0.20), (1.55, -0.90)), ((0.45, 0.70), (0.95, 1.20))),
+          "mira": (_ALTO, _BAJO), "saluda": (((0.85, -0.05), (1.15, -0.95)), _BAJO),
+          "senala": (((0.85, 0.05), (1.70, -0.05)), _BAJO), "piensa": (((0.70, 0.55), (0.30, -0.15)), ((0.50, 0.60), (-0.10, 0.75))),
+          "encoge": (((0.75, 0.45), (1.25, -0.05)),) * 2, "celebra": (((1.00, -0.45), (1.60, -1.30)),) * 2,
           "gesto": {"tan": (((0.78, 0.50), (1.20, -0.30)), ((0.28, 0.78), (0.42, 1.56))),
                     "tin": (((0.62, 0.56), (1.40, 0.42)), ((0.62, 0.62), (1.44, 0.80)))}}
+
+
+# poses de acción, de perfil y mirando a la derecha: inclinación del torso; brazos (adelante, atrás) como (codo, mano) en
+# largos de brazo; piernas (atrás, adelante) como (rodilla, pie) en largos de pierna desde la cadera; alto de la cadera
+ACCION = {
+    "corre": dict(lean=0.25, brazos=(((0.55, 0.55), (1.05, 0.05)), ((-0.55, 0.45), (-0.95, 0.95))),
+                  piernas=(((-0.30, 0.55), (-0.90, 0.45)), ((0.55, 0.35), (0.75, 0.85))), alto=0.92),
+    "salta": dict(lean=0.05, brazos=(((0.90, -0.20), (1.60, -0.90)), ((-0.90, -0.10), (-1.50, -0.70))),
+                  piernas=(((-0.15, 0.45), (-0.50, 0.75)), ((0.35, 0.35), (0.10, 0.70))), alto=1.45),
+    "aterriza": dict(lean=0.30, brazos=(((0.80, 0.30), (1.30, 0.75)), ((-0.90, 0.10), (-1.50, -0.30))),
+                     piernas=(((-0.40, 0.25), (-0.35, 0.55)), ((0.45, 0.25), (0.30, 0.55))), alto=0.55),
+    "empuja": dict(lean=0.30, brazos=(((0.85, 0.10), (1.65, 0.00)), ((0.80, 0.25), (1.60, 0.20))),
+                   piernas=(((-0.45, 0.50), (-0.95, 0.95)), ((0.40, 0.50), (0.25, 0.95))), alto=0.95),
+    "golpea": dict(lean=0.18, brazos=(((0.50, -0.30), (0.90, -0.90)), ((0.30, -0.10), (0.70, -0.60))), herramienta=True,
+                   piernas=(((-0.35, 0.50), (-0.70, 0.95)), ((0.35, 0.45), (0.45, 0.95))), alto=0.95),
+    "patada": dict(lean=-0.20, brazos=(((0.40, 0.50), (0.80, 0.10)), ((-0.60, 0.30), (-1.00, -0.20))),
+                   piernas=(((-0.02, 0.50), (-0.05, 1.00)), ((0.55, -0.05), (1.10, -0.20))), alto=1.0),
+}
 
 
 def esqueleto(pr):
@@ -188,36 +215,57 @@ def esqueleto(pr):
 
 def partes(pid, pr, vista="frente", pose="gesto", expresion=None):
     """Las piezas de Tin o Tan, de atrás hacia adelante: (nombre, máscara, color, clase, grosor en px)."""
+    if pid == "duda":
+        return partes_duda(pr, vista, pose)
     e = esqueleto(pr)
     R, g, cx, A, cadera, cuello, cab, hombro = (e[k] for k in ("R", "g", "cx", "A", "cadera", "cuello", "cab", "hombro"))
     perfil, espalda = vista == "perfil", vista == "espalda"
-    if perfil or espalda:
+    camina = perfil and pose == "camina"
+    accion = ACCION.get(pose) if perfil else None
+    if espalda or (perfil and not camina and not accion):
         pose = "firme"
     s = -1 if pid == "tan" else 1                              # el brazo del gesto: Tan a la izquierda, Tin a la derecha
-    lapiz = "mano" if (pid == "tin" and pose != "mira") else ("vuelo" if pose == "lanza" else None)
+    lapiz = "mano" if (pid == "tin" and pose != "mira") else ("vuelo" if pose in ("lanza", "lanza_sin") else None)
+    Lp = pr["pierna"] * R
+    if accion:
+        lean, Tt = accion["lean"], pr["torso"] * R
+        cadera = (cx - lean * Tt * 0.5, SUELO - g * 0.4 - accion["alto"] * Lp)
+        cuello = (cadera[0] + lean * Tt, cadera[1] - Tt * math.sqrt(1 - lean * lean))
+        cab = (cuello[0] + lean * 0.4 * R, cuello[1] - pr["cuello"] * R - R * 0.92)
+        hombro = (cuello[0], cuello[1] + 0.16 * R)
+        lapiz = None if accion.get("herramienta") else lapiz
     if perfil:
         bg, bo, sg, so = ((0.10, 0.85), (0.22, 1.68)), ((-0.12, 0.85), (-0.05, 1.68)), 1, 1
+        if camina:
+            bg, bo = ((0.45, 0.75), (0.85, 1.35)), ((-0.45, 0.75), (-0.80, 1.35))
+        if accion:
+            bg, bo = accion["brazos"]
     else:
         bg, bo = BRAZOS[pose][pid] if isinstance(BRAZOS[pose], dict) else BRAZOS[pose]
         sg, so = s, -s
     codo_g, mano_g = [(hombro[0] + sg * o[0] * A, hombro[1] + o[1] * A) for o in bg]
     codo_o, mano_o = [(hombro[0] + so * o[0] * A, hombro[1] + o[1] * A) for o in bo]
-    ab = pr["abre"] * R * (0.55 if perfil else 1)
+    ab = pr["abre"] * R * (1.25 if camina else 0.55 if perfil else 1)
     out, cuerpo = [], pr.get("cuerpo", "tinta")
 
     def p(nombre, m, color, clase="cuerpo", grosor=g):
         out.append((nombre, m.np(), color, clase, grosor))
 
-    for lado in (-1, 1):
+    for i, lado in enumerate((-1, 1)):
         pie = (cx + lado * ab, SUELO - g * 0.4)
+        pata = [cadera, pie]
+        if accion:
+            pata = [cadera] + [(cadera[0] + x * Lp, cadera[1] + y * Lp) for x, y in accion["piernas"][i]]
+            pie = pata[-1]
         punta = 1 if perfil else lado
-        p("pierna", Mascara().linea([cadera, pie], g), cuerpo)
-        p("zapato", Mascara().elipse(pie[0] + punta * g * 0.5, SUELO - g * 0.45, g * 1.15, g * 0.6), cuerpo)
+        p("pierna", Mascara().linea(pata, g), cuerpo)
+        p("zapato", Mascara().elipse(pie[0] + punta * g * 0.5, pie[1] - g * 0.05, g * 1.15, g * 0.6), cuerpo)
     p("torso", Mascara().linea([cadera, cuello], g * pr.get("torso_g", 1.0)), cuerpo, grosor=g * pr.get("torso_g", 1.0))
     p("brazo", Mascara().linea([hombro, codo_o, mano_o], g), cuerpo)
     p("mano", Mascara().elipse(*mano_o, g * 0.78), cuerpo)
     if pid == "tan":
-        x0, y0 = (cx - 0.62 * R if perfil else cx - 0.23 * R if espalda else cx + 0.18 * R), cuello[1] - 0.02 * R
+        nx = cuello[0]
+        x0, y0 = (nx - 0.62 * R if perfil else nx - 0.23 * R if espalda else nx + 0.18 * R), cuello[1] - 0.02 * R
         punta_b = Mascara().poligono([(x0, y0), (x0 + 0.46 * R, y0 + 0.04 * R), (x0 + 0.60 * R, y0 + 1.05 * R),
                                       (x0 + 0.20 * R, y0 + 1.12 * R)])
         if not espalda:
@@ -225,7 +273,7 @@ def partes(pid, pr, vista="frente", pose="gesto", expresion=None):
         p("rodete", Mascara().elipse(cab[0] - (0.45 * R if perfil else 0), cab[1] - (1.12 if perfil else 1.22) * R, 0.44 * R),
           "verde_osc", "cabeza", 0.44 * R)
         p("cabeza", Mascara().elipse(*cab, R), "verde", "cabeza", R)
-        p("bufanda", Mascara().elipse(cx, cuello[1] - 0.04 * R, 0.66 * R, 0.23 * R), "mostaza", "accesorio", 0.24 * R)
+        p("bufanda", Mascara().elipse(nx, cuello[1] - 0.04 * R, 0.66 * R, 0.23 * R), "mostaza", "accesorio", 0.24 * R)
         if espalda:
             p("punta de bufanda", punta_b, "mostaza_osc", "accesorio", 0.3 * R)
     else:
@@ -237,20 +285,33 @@ def partes(pid, pr, vista="frente", pose="gesto", expresion=None):
             p("visera", Mascara().elipse(cab[0] + 0.10 * R, cab[1] - 0.31 * R, 1.16 * R, 0.13 * R), "marron_claro", "accesorio", 0.13 * R)
         p("botón", Mascara().elipse(cab[0], cab[1] - 1.07 * R, 0.09 * R), "marron", "accesorio", 0.09 * R)
     if lapiz == "mano":
-        ang = math.radians({"gesto": -38, "firme": -72}.get(pose, -62))
+        ang = math.radians({"gesto": -38, "firme": -72, "senala": -5, "piensa": -85, "camina": -50}.get(pose, -62))
         fin = (mano_g[0] + sg * math.cos(ang) * 1.05 * R, mano_g[1] + math.sin(ang) * 1.05 * R)
         ini = (mano_g[0] - sg * math.cos(ang) * 0.25 * R, mano_g[1] - math.sin(ang) * 0.25 * R)
         p("lápiz", Mascara().linea([ini, fin], max(g * 0.55, 0.11 * R)), "amarillo", "accesorio", 0.1 * R)
         p("goma", Mascara().elipse(*ini, max(g * 0.30, 0.065 * R)), "tomate", "accesorio", 0.06 * R)
+    if accion and accion.get("herramienta"):                   # herramienta larga a dos manos (la pata de un compás)
+        ux, uy = mano_g[0] - mano_o[0], mano_g[1] - mano_o[1]
+        n = math.hypot(ux, uy) or 1
+        ux, uy = ux / n, uy / n
+        p("herramienta", Mascara().linea([(mano_o[0] - ux * 0.5 * R, mano_o[1] - uy * 0.5 * R),
+                                          (mano_g[0] + ux * 2.4 * R, mano_g[1] + uy * 2.4 * R)], max(g * 0.5, 0.09 * R)),
+          "#7D7F86", "accesorio", 0.09 * R)
     p("brazo", Mascara().linea([hombro, codo_g, mano_g], g), cuerpo)
     p("mano", Mascara().elipse(*mano_g, g * 0.78), cuerpo)
     if lapiz == "vuelo":                                       # la firma: el lápiz bumerán recién lanzado
-        c = (mano_g[0] + sg * 0.2 * R, mano_g[1] - 1.5 * R)
-        ang = math.radians(-25)
+        sin_retorno = pose == "lanza_sin"                       # variante del cierre: el lápiz se va recto y no vuelve
+        c = (mano_g[0] + sg * (0.45 if sin_retorno else 0.2) * R, mano_g[1] - (1.75 if sin_retorno else 1.5) * R)
+        ang = math.radians(-62 if sin_retorno else -25)
         dx, dy = sg * math.cos(ang) * 0.65 * R, math.sin(ang) * 0.65 * R
         est = Mascara()
         for r in (1.0, 1.28):
-            est.linea(arco_pts(c[0], c[1], r * R, r * R, 62, 118, 8), max(0.035 * R, 3))
+            if sin_retorno:                                     # rayas rectas de velocidad, sin curva de regreso
+                k = (r - 1.14) * 1.6
+                est.linea([(c[0] - dx * 1.25 - dy * k, c[1] - dy * 1.25 + dx * k), (c[0] - dx * 1.85 - dy * k, c[1] - dy * 1.85 + dx * k)],
+                          max(0.035 * R, 3))
+            else:
+                est.linea(arco_pts(c[0], c[1], r * R, r * R, 62, 118, 8), max(0.035 * R, 3))
         p("estela", est, "tinta", "estela", 0.04 * R)
         p("lápiz", Mascara().linea([(c[0] - dx, c[1] - dy), (c[0] + dx, c[1] + dy)], max(g * 0.55, 0.11 * R)), "amarillo",
           "accesorio", 0.1 * R)
@@ -267,6 +328,108 @@ def partes(pid, pr, vista="frente", pose="gesto", expresion=None):
     out.append(("rubor", capas["rubor"].np(), "rubor", "rubor", t))
     out.append(("cara", capas["tinta"].np(), "tinta", "cara", t))
     out.append(("brillos", capas["blanco"].np(), "blanco", "brillo", t))
+    return out
+
+
+DUDA_ESC = 0.78                                                  # el rival se dibuja al 78 % para que quepa en la celda
+POSES_DUDA = {   # inclinación del torso; brazos (codo, mano) en largos de brazo; piernas (rodilla, pie) en largos de pierna
+    "parado": (0.06, [((-0.30, 0.80), (-0.42, 1.60)), ((0.30, 0.80), (0.42, 1.60))],
+               [((-0.14, 0.5), (-0.28, 1.0)), ((0.14, 0.5), (0.28, 1.0))], 1.0),
+    "guardia": (0.14, [((-0.10, 0.70), (0.50, 0.15)), ((0.55, 0.50), (1.00, -0.20))],
+                [((-0.30, 0.45), (-0.55, 0.92)), ((0.35, 0.42), (0.45, 0.92))], 0.92),
+    "golpe": (0.30, [((-0.55, 0.45), (-0.35, -0.10)), ((0.90, -0.02), (1.80, -0.06))],
+              [((-0.40, 0.42), (-0.75, 0.85)), ((0.45, 0.35), (0.50, 0.85))], 0.85),
+    "patada": (-0.28, [((-0.60, 0.35), (-1.05, -0.25)), ((0.40, 0.65), (0.85, 0.30))],
+               [((-0.05, 0.5), (-0.10, 1.0)), ((0.55, -0.10), (1.15, -0.30))], 1.0),
+    "recibe": (-0.38, [((-0.55, -0.25), (-1.10, -0.85)), ((0.60, -0.05), (1.15, -0.55))],
+               [((-0.30, 0.45), (-0.55, 0.95)), ((0.20, 0.50), (0.30, 0.95))], 0.95),
+}
+
+
+def madeja(cx, cy, hr, n=420):
+    """La cabeza del rival: una sola línea que se enreda en una bola."""
+    pts = []
+    for k in range(n + 1):
+        t = k / n
+        a = t * 2 * math.pi * 11
+        r = hr * (0.47 + 0.25 * math.sin(t * 2 * math.pi * 7.3 + 0.6) + 0.17 * math.sin(t * 2 * math.pi * 17.9 + 2.0))
+        pts.append((cx + r * math.cos(a), cy + r * math.sin(a) * 0.96))
+    for k in range(61):                                         # y cierra con una vuelta por fuera
+        a = k / 60 * 2 * math.pi
+        r = hr * (0.90 + 0.06 * math.sin(5 * a))
+        pts.append((cx + r * math.cos(a), cy + r * math.sin(a)))
+    return pts
+
+
+def rizo(cx, cy, hr, giro=0.0):
+    """El rizo de pregunta, sin el punto, saliendo de arriba de la madeja (o girado, si está caído)."""
+    pts = [(0, -0.92 * hr), (0, -1.20 * hr)] + arco_pts(0, -1.48 * hr, 0.28 * hr, 0.28 * hr, 90, -180, 16)
+    c, sn = math.cos(giro), math.sin(giro)
+    return [(cx + x * c - y * sn, cy + x * sn + y * c) for x, y in pts]
+
+
+def partes_duda(pr, vista="frente", pose="parado"):
+    """El rival en un estilo de piezas: cuerpo de palitos con manos y pies, cabeza de madeja con dos huecos y rizo."""
+    esc = DUDA_ESC * (1.18 if pose == "crecida" else 1)
+    R = pr["R"] * esc
+    g, hr, cx, col = max(pr["grosor"] * R * 0.95, 4), 1.25 * R, CW / 2, pr["rival"]
+    L, T, A = pr["pierna"] * 1.15 * R, pr["torso"] * 1.2 * R, pr["brazo"] * 1.15 * R
+    perfil, espalda = vista == "perfil", vista == "espalda"
+    base = pose if (vista == "frente" and pose in POSES_DUDA) else "parado"
+    out, giro_rizo = [], 0.0
+
+    def p(nombre, m, clase="cuerpo"):
+        out.append((nombre, m.np(), col, clase, g))
+
+    if pose == "caido" and vista == "frente":
+        xl = cx - (2 * hr + T + L) / 2 + 0.38 * hr
+        cab, cuello = (xl + hr, SUELO - hr), (xl + 1.95 * hr, SUELO - 0.45 * hr)
+        cadera, giro_rizo = (cuello[0] + T, SUELO - g), -math.pi / 2
+        piernas = [[cadera, (cadera[0] + 0.5 * L, SUELO - g), (cadera[0] + L, SUELO - g * 0.5)],
+                   [cadera, (cadera[0] + 0.5 * L, SUELO - 0.45 * L), (cadera[0] + 0.95 * L, SUELO - g * 0.5)]]
+        brazos = [[cuello, (cuello[0] + 0.5 * A, SUELO - g), (cuello[0] + 1.2 * A, SUELO - g * 0.6)],
+                  [cuello, (cuello[0] + 0.3 * A, cuello[1] - 0.7 * A), (cuello[0] + 0.9 * A, cuello[1] - 0.5 * A)]]
+    else:
+        lean, bz, pn, cy = POSES_DUDA[base]
+        if perfil:
+            lean, pn = 0.12, [((-0.07, 0.5), (-0.14, 1.0)), ((0.07, 0.5), (0.14, 1.0))]
+            bz = [((-0.10, 0.82), (-0.04, 1.62)), ((0.10, 0.82), (0.24, 1.62))]
+        cadera = (cx - lean * T * 0.5, SUELO - g * 0.4 - cy * L)
+        cuello = (cadera[0] + lean * T, cadera[1] - T * math.sqrt(1 - lean * lean))
+        cab = (cuello[0] + lean * 0.5 * hr, cuello[1] - 0.15 * R - hr * 0.92)
+        hombro = (cuello[0], cuello[1] + 0.12 * R)
+        piernas = [[cadera] + [(cadera[0] + x * L, cadera[1] + y * L) for x, y in par] for par in pn]
+        brazos = [[hombro] + [(hombro[0] + x * A, hombro[1] + y * A) for x, y in par] for par in bz]
+    for pts in piernas:
+        punta = 1 if (perfil or pts[-1][0] >= cadera[0]) else -1
+        p("pierna", Mascara().linea(pts, g))
+        p("pie", Mascara().elipse(pts[-1][0] + punta * g * 0.5, pts[-1][1], g * 1.15, g * 0.6))
+    p("torso", Mascara().linea([cadera, cuello], g))
+    for pts in brazos:
+        p("brazo", Mascara().linea(pts, g))
+        p("mano", Mascara().elipse(*pts[-1], g * 0.8))
+    cabeza = Mascara().linea(madeja(cab[0], cab[1], hr), max(g * 0.42, 0.035 * hr))
+    if not espalda:                                             # los dos huecos, sin pupilas
+        for hx in ((0.45,) if perfil else (-0.38, 0.38)):
+            x, y, rx, ry = cab[0] + hx * hr, cab[1] - 0.05 * hr, (0.15 if perfil else 0.20) * hr, 0.28 * hr
+            cabeza.d.ellipse([(x - rx) * 2, (y - ry) * 2, (x + rx) * 2, (y + ry) * 2], fill=0)
+    p("madeja", cabeza)
+    p("rizo", Mascara().linea(rizo(cab[0], cab[1], hr, giro_rizo), max(g * 0.8, 0.07 * hr)))
+    if base == "recibe" and pose == "recibe":                   # estrella de impacto, sin sangre
+        est, c = Mascara(), (cab[0] + 1.25 * hr, cab[1] + 0.2 * hr)
+        for k in range(8):
+            a = k * math.pi / 4
+            est.linea([(c[0] + math.cos(a) * 0.22 * hr, c[1] + math.sin(a) * 0.22 * hr),
+                       (c[0] + math.cos(a) * 0.48 * hr, c[1] + math.sin(a) * 0.48 * hr)], max(0.05 * hr, 3))
+        out.append(("impacto", est.np(), "tinta", "estela", g))
+    if pose == "borrandose":                                    # se borra empezando por la cabeza
+        yy, xx = np.mgrid[0:CH, 0:CW]
+        w = yy + 10 * np.sin(xx / 11.0)
+        E = np.where(w > cab[1] + 1.0 * hr, 1.0, np.where(w > cab[1] - 0.2 * hr, ((xx + yy) % 16 < 8) * 1.0,
+                                                          ((xx * 3 + yy) % 40 < 4) * 0.6)).astype(np.float32)
+        out = [(n, m * E, c2, cl, gr) for n, m, c2, cl, gr in out]
+    if espalda:
+        out = [(n, np.fliplr(m), c2, cl, gr) for n, m, c2, cl, gr in out]
     return out
 
 
@@ -316,7 +479,8 @@ def celda_neon(pid, **kw):
     ladr = (((yy % 46) < 2) | (((xx + (yy // 46) * 46) % 92) < 2)).astype(np.float32) * (yy < SUELO)
     v += rgb("#3A2A66") * ladr[..., None] * 0.25
     v[SUELO + 6:] = rgb("#0D0920")
-    tono = {"tan": {"cuerpo": "#7CFFF0", "cabeza": "#3FE8D8"}, "tin": {"cuerpo": "#FFD08A", "cabeza": "#FF8A2E"}}[pid]
+    tono = {"tan": {"cuerpo": "#7CFFF0", "cabeza": "#3FE8D8"}, "tin": {"cuerpo": "#FFD08A", "cabeza": "#FF8A2E"},
+            "duda": {"cuerpo": "#FF2BD6", "cabeza": "#FF2BD6"}}[pid]
     acc = {"mostaza": "#FFD23F", "mostaza_osc": "#FFD23F", "marron": "#FFB060", "marron_claro": "#FFB060",
            "amarillo": "#FFF04A", "tomate": "#FF5A5A"}
     ps = partes(pid, PR["neon"], **kw)
@@ -328,7 +492,7 @@ def celda_neon(pid, **kw):
             tubo = np.clip(blur(np.clip(m - (blur(m, 4) > 0.93), 0, 1), 1.2) * 1.6, 0, 1)   # solo el contorno
         col = {"cuerpo": tono["cuerpo"], "cabeza": tono["cabeza"], "cara": "#FFFFFF", "estela": "#FFFFFF"}.get(clase)
         if clase == "accesorio":
-            col = acc[color]
+            col = acc.get(color, "#DDE6FF")
         sumar(v, col, blur(tubo, 16) * 0.85)
         sumar(v, col, blur(tubo, 5) * 0.8)
         sumar(v, "#FFFFFF", tubo * 0.85)
@@ -393,10 +557,13 @@ class Tabla:
 
 def celda_bloque(pid, vista="frente", pose="gesto", expresion=None):
     """Caricatura de bloque: la cabeza y el cuerpo son una sola pieza cuadrada con patas cortas y contorno grueso."""
+    if pid == "duda":
+        return celda_bloque_duda(vista, pose)
     t = Tabla("#F6EEDB")
     T, g, cx = "tinta", 13, CW / 2
     perfil, espalda = vista == "perfil", vista == "espalda"
-    if perfil or espalda:
+    camina = perfil and pose == "camina"
+    if espalda or (perfil and not camina):
         pose = "firme"
     m = 130 if perfil else 190
     x0, x1, y1 = cx - m, cx + m, SUELO - 105
@@ -405,7 +572,11 @@ def celda_bloque(pid, vista="frente", pose="gesto", expresion=None):
     t.elipse(cx, SUELO + 8, m + 20, 16, "#E4D7B8")
     for lado in (-1, 1):                                                       # patas
         px = cx + lado * (45 if perfil else 95)
-        t.linea([(px, y1 - 10), (px, SUELO - 14)], T, g)
+        if camina:
+            t.linea([(cx + lado * 40, y1 - 10), (cx + lado * 85, SUELO - 14)], T, g)
+            px = cx + lado * 85
+        else:
+            t.linea([(px, y1 - 10), (px, SUELO - 14)], T, g)
         t.elipse(px + (1 if perfil else lado) * 14, SUELO - 12, 30, 15, T)
 
     def brazo(pts):
@@ -415,7 +586,8 @@ def celda_bloque(pid, vista="frente", pose="gesto", expresion=None):
     bajo_i, bajo_d = [(x0 + 8, y0 + 205), (x0 - 45, y0 + 300)], [(x1 - 8, y0 + 205), (x1 + 45, y0 + 300)]
     alto_i = [(x0 + 8, y0 + 200), (x0 - 70, y0 + 150), (x0 - 95, y0 + 40)]
     alto_d = [(x1 - 8, y0 + 200), (x1 + 70, y0 + 150), (x1 + 95, y0 + 40)]
-    lap = None                                                                 # el lápiz: (goma, punta)
+    lap, delante = None, []                                                    # el lápiz: (goma, punta)
+    lap_f = ((x1 + 40, y0 + 310), (x1 + 92, y0 + 212))
     if perfil:
         izq = der = None
     elif pose == "firme":
@@ -428,6 +600,22 @@ def celda_bloque(pid, vista="frente", pose="gesto", expresion=None):
         izq, der = alto_i, bajo_d
     elif pose == "mira":
         izq, der = bajo_i, alto_d
+    elif pose == "saluda":
+        izq, der = alto_i, bajo_d
+        lap = lap_f if pid == "tin" else None
+    elif pose == "senala":
+        izq, der = bajo_i, [(x1 - 8, y0 + 205), (x1 + 80, y0 + 200)]
+        lap = ((x1 + 72, y0 + 201), (x1 + 165, y0 + 190)) if pid == "tin" else None
+    elif pose == "piensa":
+        izq, der = bajo_i, None
+        delante = [[(x1 - 8, y0 + 250), (x1 + 45, y0 + 292), (cx + 100, y0 + 262)]]
+        lap = ((x0 - 40, y0 + 310), (x0 - 92, y0 + 212)) if pid == "tin" else None
+    elif pose == "encoge":
+        izq, der = [(x0 + 8, y0 + 205), (x0 - 60, y0 + 240), (x0 - 110, y0 + 190)], [(x1 - 8, y0 + 205), (x1 + 60, y0 + 240), (x1 + 110, y0 + 190)]
+        lap = ((x1 + 104, y0 + 200), (x1 + 150, y0 + 110)) if pid == "tin" else None
+    elif pose == "celebra":
+        izq, der = [(x0 + 8, y0 + 200), (x0 - 80, y0 + 120), (x0 - 120, y0 + 10)], [(x1 - 8, y0 + 200), (x1 + 80, y0 + 120), (x1 + 120, y0 + 10)]
+        lap = ((x1 + 112, y0 + 26), (x1 + 160, y0 - 70)) if pid == "tin" else None
     elif pid == "tan":
         izq, der = [(x0 + 8, y0 + 200), (x0 - 70, y0 + 235), (x0 - 105, y0 + 120)], [(x1 - 8, y0 + 210), (x1 + 60, y0 + 290)]
     else:
@@ -439,7 +627,8 @@ def celda_bloque(pid, vista="frente", pose="gesto", expresion=None):
         brazo(izq)
         if lap:
             t.lapiz(*lap)
-        brazo(der)
+        if der:
+            brazo(der)
     if pid == "tan":
         t.elipse(cx - (50 if perfil else 0), y0 - 34, 62, 62, "verde_osc", T, g)        # rodete
         t.caja(x0, y0, x1, y1, 46, "verde", T, g)
@@ -462,7 +651,14 @@ def celda_bloque(pid, vista="frente", pose="gesto", expresion=None):
         sube = 18 if pid == "tan" else 0
         t.cara(cara_prims(pid, expresion or PROPIA[pid], vista), cx - (28 if perfil and pid == "tin" else 0),
                y0 + (150 if perfil else 146) - sube, 150 if perfil else 200)
-    if perfil:                                                                  # el brazo de adelante, sobre el bloque
+    for pts in delante:
+        brazo(pts)
+    if camina:                                                                  # los dos brazos en vaivén, sobre el bloque
+        brazo([(cx - 25, y0 + 222), (cx - 85, y0 + 285)])
+        if pid == "tin":
+            t.lapiz((cx + 52, y0 + 300), (cx + 120, y0 + 214))
+        brazo([(cx + 5, y0 + 222), (cx + 60, y0 + 290)])
+    elif perfil:                                                                # el brazo de adelante, sobre el bloque
         if pid == "tin":
             t.lapiz((cx + 10, y0 + 312), (cx + 78, y0 + 226))
         brazo([(cx - 10, y0 + 222), (cx + 15, y0 + 305)])
@@ -472,6 +668,80 @@ def celda_bloque(pid, vista="frente", pose="gesto", expresion=None):
             t.linea(arco_pts(c[0], c[1], r, r, 60, 116, 8), T, 6)
         t.lapiz((c[0] + 62, c[1] + 30), (c[0] - 62, c[1] - 30))
     return t.np()
+
+
+def borra_tabla(t, fondo, y_arriba, y_medio):
+    """El rival borrándose desde la cabeza: lo de arriba ya no está y lo del medio queda a rayas."""
+    corte = y_arriba + 0.40 * (y_medio - y_arriba)
+    t.caja(0, 0, CW, corte, 0, fondo)
+    for x in range(-CH, CW + 40, 22):
+        t.linea([(x, y_medio), (x + (y_medio - corte), corte)], fondo, 10)
+    for k in range(9):                                                          # migas de goma
+        t.elipse(120 + k * 62 + (k % 3) * 9, corte - 30 - (k * 37) % 90, 5, 4, "tinta")
+
+
+def celda_bloque_duda(vista="frente", pose="parado"):
+    """El rival en bloque: la madeja es la pieza única, con patas, brazos de palito, manos y pies."""
+    fondo, T, cx = "#F6EEDB", "tinta", CW / 2
+    t = Tabla(fondo)
+    s = 1.18 if pose == "crecida" else 1.0
+    base = pose if (vista == "frente" and pose in ("guardia", "golpe", "patada", "recibe", "caido")) else "parado"
+    g = 13 * s
+    t.linea([(40, SUELO + 4), (CW - 40, SUELO + 4)], "#D9CBA8", 6)
+
+    def P(x, y):                                                                # y hacia arriba desde el suelo
+        return (cx + x * s, SUELO - 6 - y * s)
+
+    def palo(pts, pie=False):
+        q = [P(*a) for a in pts]
+        t.linea(q, T, g)
+        if pie:
+            d = 1 if pts[-1][0] >= pts[0][0] else -1
+            t.elipse(q[-1][0] + d * 14 * s, q[-1][1] + 2, 30 * s, 15 * s, T)
+        else:
+            t.elipse(q[-1][0], q[-1][1], 15 * s, 15 * s, T)
+
+    C, giro = (0, 300), 0.0
+    piernas = [[(-70, 150), (-80, 0)], [(70, 150), (80, 0)]]
+    brazos = [[(-165, 300), (-215, 200)], [(165, 300), (215, 200)]]
+    if base == "guardia":
+        piernas = [[(-70, 150), (-120, 0)], [(70, 150), (120, 0)]]
+        brazos = [[(-165, 300), (-215, 330), (-190, 410)], [(165, 310), (230, 330), (250, 420)]]
+    elif base == "golpe":
+        C = (25, 300)
+        piernas = [[(-45, 150), (-130, 0)], [(95, 150), (110, 0)]]
+        brazos = [[(-140, 300), (-200, 250)], [(190, 320), (345, 325)]]
+    elif base == "patada":
+        C = (-30, 300)
+        piernas = [[(-80, 150), (-70, 0)], [(60, 170), (190, 200), (300, 250)]]
+        brazos = [[(-195, 320), (-270, 380)], [(135, 300), (200, 240)]]
+    elif base == "recibe":
+        C = (-30, 300)
+        piernas = [[(-100, 150), (-150, 0)], [(40, 150), (20, 0)]]
+        brazos = [[(-190, 340), (-280, 430)], [(130, 340), (215, 425)]]
+    elif base == "caido":
+        C, giro = (-70, 170), -1.25
+        piernas = [[(70, 110), (230, 12)], [(90, 180), (190, 230), (270, 150)]]
+        brazos = [[(-230, 110), (-300, 20)], [(60, 290), (130, 350)]]
+    for pts in piernas:
+        palo(pts, pie=True)
+    for pts in brazos:
+        palo(pts)
+    c = P(*C)
+    t.linea(madeja(c[0], c[1], 170 * s), T, 10 * s)
+    if vista != "espalda":
+        for hx in ((0.45,) if vista == "perfil" else (-0.38, 0.38)):
+            t.elipse(c[0] + hx * 170 * s, c[1] - 8 * s, (26 if vista == "perfil" else 34) * s, 48 * s, fondo)
+    t.linea(rizo(c[0], c[1], 170 * s, giro), T, 12 * s)
+    if base == "recibe":
+        e = P(205, 330)
+        for k in range(8):
+            a = k * math.pi / 4
+            t.linea([(e[0] + math.cos(a) * 30, e[1] + math.sin(a) * 30), (e[0] + math.cos(a) * 62, e[1] + math.sin(a) * 62)], T, 7)
+    if pose == "borrandose":
+        borra_tabla(t, fondo, c[1] - 1.8 * 170, c[1] + 120)
+    a = t.np()
+    return a[:, ::-1].copy() if vista == "espalda" else a
 
 
 ISO_U, ISO_O, ISO_C = 105, (CW / 2, 700), (0.47, 0.55)
@@ -516,6 +786,31 @@ def modelo_iso(pid, pose):
         bajo(-0.12), alto(True)
         b(-0.22, 1.60, 3.80, 0.12, 0.16, 0.16, "tomate")                       # el lápiz bumerán, en el aire
         b(-0.10, 1.60, 3.80, 1.15, 0.16, 0.16, "amarillo")
+    elif pose in ("saluda", "celebra"):
+        alto(True), (alto(False) if pose == "celebra" else bajo(-0.12))
+        if pid == "tin":
+            b(0.36, 1.60, 3.13, 0.16, 0.16, 1.00, "amarillo")
+    elif pose == "senala":
+        bajo(-0.12)
+        b(0.30, 0.96, 2.00, 1.15, 0.26, 0.28, cu)                              # brazo hacia adelante
+        if pid == "tin":
+            b(1.45, 1.01, 2.06, 0.60, 0.16, 0.16, "amarillo")
+    elif pose == "piensa":
+        bajo(-0.12)
+        b(0.30, 1.05, 1.60, 0.72, 0.26, 0.28, cu)                              # antebrazo al frente, mano arriba
+        b(0.80, 1.05, 1.88, 0.22, 0.26, 0.50, cu)
+    elif pose == "encoge":
+        b(0.30, 0.96, 2.00, 0.28, 0.85, 0.28, cu)
+        b(0.30, -0.71, 2.00, 0.28, 0.85, 0.28, cu)
+        if pid == "tin":
+            b(0.36, 1.60, 2.28, 0.16, 0.16, 1.00, "amarillo")
+    elif pose == "camina":
+        B[0][0], B[1][0] = 0.02, 0.58                                          # una pierna atrás y otra adelante
+        b(0.52, 0.96, 1.25, 0.34, 0.26, 1.10, cu)
+        b(0.08, -0.12, 1.25, 0.34, 0.26, 1.10, cu)
+        if pid == "tin":
+            b(0.86, 1.00, 0.93, 0.16, 0.16, 0.12, "tomate")
+            b(0.86, 1.00, 1.05, 0.16, 0.16, 1.10, "amarillo")
     elif pid == "tan":
         bajo(-0.12), alto(True)
     else:
@@ -533,6 +828,49 @@ def modelo_iso(pid, pose):
         b(-0.30, -0.38, 3.86, 1.54, 1.86, 0.44, "marron")                      # gorra
         b(1.24, -0.38, 3.86, 0.50, 1.86, 0.10, "marron_claro")                 # visera
         b(0.36, 0.40, 4.30, 0.22, 0.26, 0.12, "marron")                        # botón
+    if pose == "celebra":                                                       # salta
+        for bx in B:
+            bx[2] += 0.35
+    return B
+
+
+def modelo_iso_duda(pose):
+    """El rival en cajas: cuerpo oscuro, cabeza cúbica de madeja con dos huecos y el rizo armado con tres cajas."""
+    B, cu = [], "#3A302A"
+
+    def b(*a, marca=""):
+        B.append(list(a) + [marca])
+
+    hx = 0.0
+    if pose == "caido":                                                         # tendido a lo largo de y
+        b(0.10, 1.25, 0.0, 0.30, 1.45, 0.34, cu), b(0.55, 1.25, 0.0, 0.30, 1.45, 0.34, cu)
+        b(0.05, -0.30, 0.0, 0.82, 1.55, 0.50, cu)
+        b(-0.48, -2.20, 0.0, 1.90, 1.90, 1.90, cu, marca="cabeza")
+        b(0.37, -1.35, 1.90, 0.20, 0.20, 0.55, cu), b(0.37, -1.35, 2.45, 0.20, 0.75, 0.20, cu), b(0.37, -0.80, 2.05, 0.20, 0.20, 0.40, cu)
+        return B
+    b(0.30, 0.18, 0.0, 0.34, 0.30, 1.45, cu)
+    if pose == "patada":
+        b(0.30, 0.62, 0.95, 0.34, 0.30, 0.50, cu)
+        b(0.64, 0.62, 0.95, 1.20, 0.30, 0.34, cu)                              # la pierna que patea
+    else:
+        b(0.30, 0.62, 0.0, 0.34, 0.30, 1.45, cu)
+    b(0.22, 0.14, 1.45, 0.50, 0.82, 1.55, cu)                                  # torso
+    if pose == "guardia":
+        for y in (-0.12, 0.96):
+            b(0.30, y, 2.30, 0.75, 0.26, 0.28, cu)
+            b(0.85, y, 2.58, 0.20, 0.26, 0.40, cu)
+    elif pose == "golpe":
+        b(0.30, -0.12, 1.75, 0.34, 0.26, 1.15, cu)
+        b(0.30, 0.96, 2.40, 1.60, 0.26, 0.28, cu)
+    elif pose == "recibe":
+        hx = -0.30
+        b(0.30, 0.96, 2.40, 0.28, 0.95, 0.28, cu), b(0.30, -0.81, 2.40, 0.28, 0.95, 0.28, cu)
+    else:
+        b(0.30, -0.12, 1.75, 0.34, 0.26, 1.15, cu), b(0.30, 0.96, 1.75, 0.34, 0.26, 1.15, cu)
+    b(-0.48 + hx, -0.40, 3.00, 1.90, 1.90, 1.90, cu, marca="cabeza")
+    b(0.37 + hx, 0.45, 4.90, 0.20, 0.20, 0.55, cu)                             # el rizo
+    b(0.37 + hx, 0.45, 5.45, 0.20, 0.75, 0.20, cu)
+    b(0.37 + hx, 1.00, 5.05, 0.20, 0.20, 0.40, cu)
     return B
 
 
@@ -568,10 +906,16 @@ def orden_iso(B):
 
 def celda_isometrico(pid, vista="frente", pose="gesto", expresion=None):
     """Isométrico: armados con cajas vistas desde arriba, en tres tonos por cara y sin línea."""
+    global ISO_U
     t = Tabla("#EFE7D2")
     giro = {"frente": 0, "perfil": 1, "espalda": 2}[vista]
-    if giro:
+    if giro and pose != "camina":
         pose = "firme"
+    pide = pose
+    if pid == "duda":
+        pose = pide if (giro == 0 and pide in ("guardia", "golpe", "patada", "recibe", "caido")) else "parado"
+    u_antes = ISO_U
+    ISO_U = ISO_U * (1.12 if pide == "crecida" else 0.86) if pid == "duda" else ISO_U
 
     def tono(col, f):
         return tuple(int(min(255, v * 255 * f)) for v in rgb(col))
@@ -581,7 +925,7 @@ def celda_isometrico(pid, vista="frente", pose="gesto", expresion=None):
                 iso_p(cxm - 1.4, cym + 1.4, 0)], "#E2D6B8")                                           # su losa
     t.poligono([iso_p(cxm - 0.5, cym - 0.3, 0), iso_p(cxm + 1.0, cym - 0.3, 0), iso_p(cxm + 1.0, cym + 1.1, 0),
                 iso_p(cxm - 0.5, cym + 1.1, 0)], "#CDBF9C")                                           # sombra
-    B = modelo_iso(pid, pose)
+    B = modelo_iso_duda(pose) if pid == "duda" else modelo_iso(pid, pose)
     for bx in B:
         x, y, dx, dy = bx[0], bx[1], bx[3], bx[4]
         if giro == 1:
@@ -593,6 +937,17 @@ def celda_isometrico(pid, vista="frente", pose="gesto", expresion=None):
         t.poligono([P(x, y, z + dz), P(x + dx, y, z + dz), P(x + dx, y + dy, z + dz), P(x, y + dy, z + dz)], tono(col, 1.16))
         t.poligono([P(x + dx, y, z), P(x + dx, y + dy, z), P(x + dx, y + dy, z + dz), P(x + dx, y, z + dz)], tono(col, 1.0))
         t.poligono([P(x, y + dy, z), P(x + dx, y + dy, z), P(x + dx, y + dy, z + dz), P(x, y + dy, z + dz)], tono(col, 0.74))
+        if marca == "cabeza" and pid == "duda":                                 # la madeja sobre las tres caras que se ven
+            xc, yc, zc, hebra = x + dx / 2, y + dy / 2, z + dz / 2, madeja(0, 0, 0.90, 260)
+            lados = (lambda p, q: P(x + dx, yc - p * dy / 2, zc - q * dz / 2), lambda p, q: P(xc + p * dx / 2, y + dy, zc - q * dz / 2),
+                     lambda p, q: P(xc + p * dx / 2, yc + q * dy / 2, z + dz))
+            for f in lados:
+                t.linea([f(p, q) for p, q in hebra], "#7A6A5E", 4)
+            if giro < 2:
+                f = lados[giro]
+                for hx in (-0.38, 0.38):
+                    t.poligono([f(hx + 0.20 * math.cos(k / 9 * math.pi), -0.05 + 0.30 * math.sin(k / 9 * math.pi)) for k in range(18)], "#EFE7D2")
+            continue
         if marca == "cabeza" and giro < 2:                                      # la cara, sobre la cara de la caja que se ve
             def fa(u, v):
                 a, bb = 0.5 + 0.52 * u, 0.55 - 0.62 * v
@@ -605,6 +960,9 @@ def celda_isometrico(pid, vista="frente", pose="gesto", expresion=None):
                                 for k in range(18)], pm[5])
                 else:
                     t.linea([fa(u, v) for u, v in pm[1]], pm[3], max(pm[2] * 95, 4))
+    if pid == "duda" and pide == "borrandose":
+        borra_tabla(t, "#EFE7D2", iso_p(cxm, cym, 6.0)[1], iso_p(cxm, cym, 2.6)[1])
+    ISO_U = u_antes
     return t.np()
 
 
@@ -682,15 +1040,88 @@ def hoja(estilo, pid):
     return im
 
 
+def _fila(im, d, E, y, w, h, celdas, sep=22):
+    x = 40
+    for rotulo, pid, kw in celdas:
+        im.paste(_img(E["celda"](pid, **kw)).resize((w, h), Image.LANCZOS), (x, y))
+        d.rectangle([x, y, x + w, y + h], outline=E["marco"], width=3)
+        d.text((x + 4, y + h + 6), rotulo, font=palitos.fuente(22), fill=E["texto"])
+        x += w + sep
+
+
+def hoja_poses(estilo, pid):
+    """Las seis poses que completan el juego de `palitos.py`: saluda, señala, piensa, encoge, celebra y camina."""
+    E = ESTILOS[estilo]
+    im = Image.new("RGB", (W, 590), E["fondo"])
+    d = ImageDraw.Draw(im)
+    d.text((40, 22), f"{NOMBRE[pid]} · {E['nombre']} · poses", font=palitos.fuente(46), fill=E["texto"])
+    d.text((42, 82), "Las seis poses que faltaban. Hoja del 2026-12-05; el diseño oficial sigue siendo palitos.py.",
+           font=palitos.fuente(20), fill=E["texto"])
+    _fila(im, d, E, 124, 296, 390, [
+        ("saluda", pid, dict(pose="saluda", expresion="feliz")), ("señala", pid, dict(pose="senala", expresion="feliz")),
+        ("piensa", pid, dict(pose="piensa", expresion="duda")), ("encoge", pid, dict(pose="encoge", expresion="duda")),
+        ("celebra", pid, dict(pose="celebra", expresion="feliz")),
+        ("camina", pid, dict(vista="perfil", pose="camina", expresion="feliz"))], sep=14)
+    return im
+
+
+def hoja_accion(estilo, pid):
+    """Poses de acción (pedido del Generador para el short 6): solo en los estilos que conservan cuerpo de palitos."""
+    E = ESTILOS[estilo]
+    im = Image.new("RGB", (W, 1180), E["fondo"])
+    d = ImageDraw.Draw(im)
+    d.text((40, 22), f"{NOMBRE[pid]} · {E['nombre']} · acción", font=palitos.fuente(46), fill=E["texto"])
+    d.text((42, 82), "Poses de acción de perfil, mirando a la derecha (se espejan para el otro lado). Hoja del 2026-12-05.",
+           font=palitos.fuente(20), fill=E["texto"])
+    pf = dict(vista="perfil")
+    _fila(im, d, E, 124, 350, 460, [("camina", pid, dict(pf, pose="camina", expresion="feliz")), ("corre", pid, dict(pf, pose="corre")),
+                                    ("salta", pid, dict(pf, pose="salta", expresion="sorpresa")),
+                                    ("aterriza", pid, dict(pf, pose="aterriza", expresion="sorpresa")),
+                                    ("empuja", pid, dict(pf, pose="empuja", expresion="duda"))])
+    ultima = (("lanza el lápiz, sin retorno", pid, dict(pose="lanza_sin", expresion="feliz")) if pid == "tan"
+              else ("asiente (firme)", pid, dict(pose="firme", expresion="feliz")))
+    _fila(im, d, E, 640, 350, 460, [("golpea con herramienta larga", pid, dict(pf, pose="golpea", expresion="duda")),
+                                    ("patada", pid, dict(pf, pose="patada", expresion="duda")),
+                                    ("señala", pid, dict(pose="senala", expresion="feliz")),
+                                    ("mira hacia arriba", pid, dict(pose="mira", expresion="arriba")), ultima])
+    return im
+
+
+def hoja_duda(estilo):
+    """El rival en un estilo: vuelta, las poses de pelea de su ficha y sus dos estados."""
+    E = ESTILOS[estilo]
+    im = Image.new("RGB", (W, H), E["fondo"])
+    d = ImageDraw.Draw(im)
+    d.text((40, 22), f"El rival · {E['nombre']}", font=palitos.fuente(46), fill=E["texto"])
+    d.text((42, 82), "Cuerpo con manos y pies, cabeza de madeja con dos huecos y rizo de pregunta sin punto. Sin nombre en pantalla. "
+           "No está a escala: en escena mide ≈ 1,25 veces a Tin y Tan.", font=palitos.fuente(20), fill=E["texto"])
+    otro = "tres cuartos al otro lado" if estilo == "isometrico" else "perfil"
+    _fila(im, d, E, 124, 350, 460, [("frente", "duda", dict(pose="parado")), (otro, "duda", dict(vista="perfil", pose="parado")),
+                                    ("espalda", "duda", dict(vista="espalda", pose="parado")), ("guardia", "duda", dict(pose="guardia")),
+                                    ("golpe", "duda", dict(pose="golpe"))])
+    _fila(im, d, E, 640, 283, 372, [("patada", "duda", dict(pose="patada")), ("recibe", "duda", dict(pose="recibe")),
+                                    ("caído", "duda", dict(pose="caido")), ("crecida", "duda", dict(pose="crecida")),
+                                    ("borrándose", "duda", dict(pose="borrandose"))])
+    return im
+
+
 def main():
     if len(sys.argv) < 2:
         sys.exit(__doc__)
     carpeta = Path(sys.argv[1])
     carpeta.mkdir(parents=True, exist_ok=True)
-    for estilo in (sys.argv[2:] or ESTILOS):
-        salidas = [(f"variante_{estilo}.png", duo(estilo))] + [(f"hoja_{estilo}_{pid}.png", hoja(estilo, pid)) for pid in ("tan", "tin")]
-        for nombre, im in salidas:
-            im.save(carpeta / nombre)
+    for estilo in ([a for a in sys.argv[2:] if not a.startswith("--")] or ESTILOS):
+        salidas = ([(f"variante_{estilo}.png", lambda: duo(estilo))]
+                   + [(f"hoja_{estilo}_{pid}.png", lambda pid=pid: hoja(estilo, pid)) for pid in ("tan", "tin")]
+                   + [(f"hoja_{estilo}_{pid}_poses.png", lambda pid=pid: hoja_poses(estilo, pid)) for pid in ("tan", "tin")]
+                   + [(f"hoja_{estilo}_duda.png", lambda: hoja_duda(estilo))]
+                   + ([(f"hoja_{estilo}_{pid}_accion.png", lambda pid=pid: hoja_accion(estilo, pid)) for pid in ("tan", "tin")]
+                      if estilo in PR else []))
+        solo = [a[2:] for a in sys.argv if a.startswith("--")]                 # --poses, --duda: solo esas hojas
+        for nombre, hace in salidas:
+            if solo and not any(k in nombre for k in solo):
+                continue
+            hace().save(carpeta / nombre)
             print(carpeta / nombre)
 
 

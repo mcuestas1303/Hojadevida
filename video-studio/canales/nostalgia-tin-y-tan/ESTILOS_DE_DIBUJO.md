@@ -18,13 +18,15 @@
 | Id | Estilo | Qué es | Con qué se dibuja | Estado |
 |---|---|---|---|---|
 | `palitos` | Palitos (el de siempre) | Línea de tinta gruesa sobre papel | `herramientas/palitos.py` 1.4 | **Oficial.** Hojas completas, todas las poses, rival incluido, probado en el motor de acción |
-| `papel` | Papel recortado | Recortes de cartulina sin línea, por capas con sombra; cuerpo ancho y corto | `herramientas/palitos_variantes.py` | Le gusta al dueño (2026-12-05). Hoja completa |
+| `papel` | Papel recortado | Recortes de cartulina sin línea, por capas con sombra; cuerpo ancho y corto | `herramientas/palitos_variantes.py` | Le gusta al dueño (2026-12-05). Hojas completas |
 | `collage` | Collage | Recortes con borde blanco de tijera y trama de puntos; cabeza muy grande, cuerpo fino y gris | `herramientas/palitos_variantes.py` | Le gusta al dueño. Hoja completa |
 | `neon` | Neón | Solo el tubo encendido sobre fondo oscuro; figura alta y delgada | `herramientas/palitos_variantes.py` | Le gusta al dueño. Hoja completa |
 | `bloque` | Caricatura de bloque | Cabeza y cuerpo en una pieza cuadrada, patas cortas, contorno grueso | `herramientas/palitos_variantes.py` | Le gusta al dueño. Hoja completa |
 | `isometrico` | Isométrico | Armados con cajas vistas desde arriba, sin línea | `herramientas/palitos_variantes.py` | Le gusta al dueño. Hoja completa; el más flojo en caras |
 
-Hojas de los cinco nuevos: `canales/nostalgia-tin-y-tan/pruebas/2026-12-04_variantes_de_estilo/hoja_<id>_tan.png` y `hoja_<id>_tin.png`; los dos juntos en
+Hojas de los cinco nuevos, en `canales/nostalgia-tin-y-tan/pruebas/2026-12-04_variantes_de_estilo/`: `hoja_<id>_<tan|tin>.png` (vuelta, gesto, asombro,
+expresiones, lápiz bumerán), `hoja_<id>_<tan|tin>_poses.png` (saluda, señala, piensa, encoge, celebra, camina),
+`hoja_<id>_duda.png` (el rival) y, en papel, collage y neón, `hoja_<id>_<tan|tin>_accion.png`. Los dos juntos:
 `variante_<id>.png`. Retirado: plastilina (al dueño no le gustó).
 
 Además hay cambios de **luz** sobre el dibujo de palitos (24 luces, plano azul, synthwave), que no son otro dibujo:
@@ -32,28 +34,35 @@ Además hay cambios de **luz** sobre el dibujo de palitos (24 luces, plano azul,
 
 ## Lo que limita elegir cada estilo hoy
 
-| Id | Vuelta | Poses dibujadas | El rival (@duda) | Motor de acción | Otros límites |
-|---|---|---|---|---|---|
-| `palitos` | frente, perfil, espalda | todas | sí | sí | ninguno |
-| `papel` | frente, perfil, espalda | firme, gesto propio, asombro, lanzamiento | no | cuerpo de palitos con otras medidas; **sin probar** | |
-| `collage` | frente, perfil, espalda | las mismas cuatro | no | igual que papel; **sin probar** | |
-| `neon` | frente, perfil, espalda | las mismas cuatro | no | igual que papel; **sin probar** | fondo oscuro obligado; los colores son luz, no los de la paleta; `manual/14` aún deja fuera el neón |
-| `bloque` | frente, perfil, espalda | las mismas cuatro | no | **no cabe** en el esqueleto de palitos | no tiene torso ni cuello: las jugadas de pelea no le sirven tal cual |
-| `isometrico` | frente, tres cuartos al otro lado, espalda (sin perfil) | las mismas cuatro | no | **no cabe** | caras pequeñas; de los brazos en alto se ve uno |
+| Id | Vuelta | Poses de la hoja de `palitos.py` | Poses de acción | El rival (@duda) | Motor de acción | Otros límites |
+|---|---|---|---|---|---|---|
+| `palitos` | frente, perfil, espalda | todas | las del banco del motor | sí | sí | ninguno |
+| `papel` | frente, perfil, espalda | todas | sí (hoja de acción) | sí | cuerpo de palitos con otras medidas; **sin probar** | |
+| `collage` | frente, perfil, espalda | todas | sí (pedido del short 6) | sí | igual que papel; **sin probar** | el color del rival sobre papel claro lo propone fotografía y lo aprueba el dueño; hoy va en tinta `#1E1E1E` |
+| `neon` | frente, perfil, espalda | todas | sí | sí, en fucsia neón `#FF2BD6` | igual que papel; **sin probar** | fondo oscuro obligado; los colores son luz; `manual/14` aún deja fuera el neón |
+| `bloque` | frente, perfil, espalda | todas | **no** | sí | **no cabe** en el esqueleto de palitos | no tiene torso ni cuello; el rival es la madeja con patas y brazos (interpretación del Creador, sin aprobar) |
+| `isometrico` | frente, tres cuartos al otro lado, espalda (sin perfil) | todas; «piensa» y «señala» se leen poco | **no** | sí; el rizo se ve poco | **no cabe** | caras pequeñas; de los brazos en alto se ve uno |
 
-Expresiones en los cinco nuevos: feliz, curiosidad, sorpresa y duda. Tin cambia poco (la visera le tapa las cejas).
+- **Expresiones** en los cinco: feliz, curiosidad, sorpresa, duda y «arriba» (mira hacia arriba). Tin cambia poco: la
+  visera le tapa las cejas.
+- **Poses de acción** (papel, collage, neón; de perfil, mirando a la derecha, se espejan): camina, corre, salta, aterriza,
+  empuja, golpea con herramienta larga, patada; de frente: señala, mira hacia arriba y el lanzamiento del lápiz «sin
+  retorno» (solo Tan). Son poses clave, no animación: los intermedios los hace producción.
+- **El rival** en cada estilo: frente, perfil, espalda, guardia, golpe, patada, recibe, caído, crecida y borrándose. Las
+  hojas no están a escala (va al 78 % para caber); en escena mide ≈ 1,25 veces a Tin y Tan.
 
 ## Qué pasa cuando el Generador elige un estilo que no es `palitos`
 
 1. El Generador lo anota en el paquete de prompt con la estadística del motor que lo motivó.
-2. Si al estilo le falta algo que el video necesita (una pose, el rival), abre un pedido al Creador de personajes
-   (`plantillas/pedido_de_personaje.md`): se dibuja por código, 0 créditos.
+2. Si al estilo le falta algo que el video necesita (una pose, un objeto), abre un pedido al Creador de personajes
+   (`plantillas/pedido_de_personaje.md` o una entrada en `COORDINACION.md`): se dibuja por código, 0 créditos.
 3. Producción revisa si el estilo corre en el motor de acción; si no, lo dice antes de producir (método 2).
 
 ## Qué falta para que los cinco estén al nivel de `palitos`
 
-- Las poses que faltan (saluda, señala, piensa, encoge, celebra, camina) y el rival en cada estilo: Creador de personajes.
+- Poses de acción en bloque e isométrico (piden otro armado, no solo otra pose).
 - Probar papel, collage y neón en el motor de acción, y resolver bloque e isométrico: Producción.
 - Revisión de color (`revisar_color.py`), del director de fotografía y del revisor de atención.
 - Enmendar `manual/14_efectos_y_emocion.md` (neón y degradados): director creativo.
 - Ninguno de los cinco se ha probado en un video publicado: no hay ninguna medida de cómo rinden.
+- El sí del dueño a las hojas del rival en cada estilo (su ficha solo aprueba la hoja v2 de palitos).
