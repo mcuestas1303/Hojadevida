@@ -466,3 +466,28 @@ firmas. Límite dicho al dueño: en la vía 2 ningún oficio mira la pieza enter
 - **Lección transferible:** antes de multiplicar algo en lote, la pieza de origen tiene que dar la calidad que se busca;
   si no, se sistematiza primero lo que falta (aquí, un banco de movimientos de pelea) y después se produce en masa.
 
+## Universos como cuadernos, voz elegida por investigación y entornos con sensación de real (dueño, 2026-12-05)
+
+El Motor le llevó cuatro decisiones que esperaba el Creador de personajes (1: el sí a las versiones de Tin, Tan y el
+rival por universo; 2: si los universos de época son otros cuadernos; 3: cómo quiere la voz por universo; 4: que la
+lámina del entorno sea obligatoria antes de producir). Respuesta textual:
+
+«1. Te referis a que yo als valide o a que, 2. Sí son otros cuadernos ahora que ya aclaramos esto en el video largo eso
+se debe explicar obviamente no como algo informativo sino como entender el universo sin explicarlo, 3. Otra vez elegí la
+voz con base a voces que atraen atención por aspectos psicologicos y de frecuencia de sonido lo de la velocidad tambien
+tomala en cuenta una vez las tengas me las mostras pero seria solo para saber y darte un feedback si es necesario
+ajustar algo de lo contrario basalo en lo que te menciono 4. si en los casos donde lo decidas con base a tu analisis
+desde mi perspectiva es crear un hook indirecto y tambien darle ese tinte que no es solo cartoon es como generar cierta
+sensación que es real no se si me explico».
+
+- **1 quedó como pregunta del dueño** (qué se le pide exactamente): se le responde; no es un sí.
+- **2. Los universos de época son otros cuadernos.** En el video largo eso se entiende viéndolo, no se explica: el
+  universo se muestra, no se narra.
+- **3. La voz la elige el equipo con investigación** (psicología de la atención, frecuencia del sonido y velocidad), no
+  el gusto ni una prueba a ciegas del dueño. Se le muestran las elegidas solo para que sepa y dé su opinión si hay que
+  ajustar. Vale también para la voz de cada universo.
+- **4. La lámina del entorno es obligatoria cuando el análisis del equipo lo decida.** Para el dueño el entorno es un
+  gancho indirecto y lo que le quita al video el aire de «solo caricatura»: tiene que dar cierta sensación de real.
+- **Lección transferible:** lo que se percibe (voz, entorno) se elige con evidencia y medida, y al dueño se le muestra
+  la decisión tomada para que intervenga si quiere; no se le pide que elija.
+

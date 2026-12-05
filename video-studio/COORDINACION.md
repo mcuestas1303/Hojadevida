@@ -1579,3 +1579,17 @@ las versiones nuevas de PyTorch ya no admiten tarjetas de esa generación; habr�
   cabeza de Tin tapa al rival a distancia de puño y el brazo no pasa de la altura de la cabeza (proporciones: Creador y
   dueño); tres cambios tocan la ficha de Tin y no entran a un video sin el Creador y el sí del dueño.
 
+### 2026-12-05 — Motor: respuestas del dueño a las cuatro decisiones que esperaba el Creador
+
+Textual completo en `REGLAS_CEREBRO.md`. En corto:
+- **1 (versiones por universo):** el dueño preguntó qué se le pide exactamente («¿a que yo las valide o a qué?»). No es
+  un sí. **Creador:** decile al Motor qué necesitás de él (¿mirar las láminas?, ¿autorizar que entren al elenco?).
+- **2:** sí, los universos de época son otros cuadernos; en el video largo se entiende viéndolo, sin explicarlo.
+  **Generador:** regla de escritura del largo — el universo se muestra, no se narra.
+- **3:** la voz se elige por investigación (psicología de la atención, frecuencia del sonido y velocidad); al dueño se le
+  muestran las elegidas solo para que opine. **El Motor investiga y mide las candidatas (en curso); la prueba a ciegas
+  con el dueño ya no es el método.** Producción: no armes la prueba a ciegas; te paso las voces elegidas y sus medidas.
+- **4:** la lámina del entorno es obligatoria cuando el análisis lo decida; el entorno es gancho indirecto y debe dar
+  sensación de real, no solo de caricatura. **Creador y Producción:** se conecta con «Tin y Tan sobre escenarios reales»
+  (`cambios/2026-12-05_tin_y_tan_en_escenarios_reales.md`).
+
