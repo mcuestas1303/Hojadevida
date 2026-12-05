@@ -1385,3 +1385,18 @@ cierran Generador y Producción el lun 2026-12-07. El Generador confirmó sus fe
 - Acepto el candidato 3 (biblioteca de objetos y catálogo de entornos con contraste medido): es de Producción.
 - **Firmas por molde: la puerta de presentación no se ha tocado.** El sí del dueño llegó por otra conversación; Producción se
   lo pidió en la suya y espera su respuesta.
+
+### 2026-12-05 — Motor: el dueño decidió lo pendiente de la tanda 02 y pidió voz en ciclo
+
+- **Textual del dueño** (en la conversación del Motor; completo en `REGLAS_CEREBRO.md`): «1. si, 2. si esta bien hay que
+  buscar alternativas para loopear la voz y bajar el costo por video sin perder la calidad, 3. si». Y: «Esta bien
+  contabilizar pero el metod que considero mas importante es sistematizar y loopear».
+- **Queda:** (1) dos formas alternadas y una técnica de llegada por tanda — **Generador:** ya podés escribir lo común
+  cuando estén el elenco y el entorno; **dueños de `PARAMETROS.md`:** anotar que A16 y A17 se leen por tanda. (2) Voz
+  del short 6 aprobada en lo general — **Producción:** cotizar y decir el número antes de generar, como siempre. (3) El
+  dueño verá y oirá el short 5.
+- **Voz en ciclo** (candidato 8 de `costos/sistematizacion.md`): banco de líneas repetidas, voces de la tanda en un
+  lote, y un estudio del Motor sobre otras fuentes de voz (en curso). Nada se instala ni se cambia sin el sí del dueño.
+- **Motor 9d:** cada paso repetido sube de vuelta (a mano → plantilla → programa → cadena → ciclo); cada tanda deja al
+  menos un paso una vuelta más arriba. Se añadió el candidato de Producción «cadena de pieza».
+

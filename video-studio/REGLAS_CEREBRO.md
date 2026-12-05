@@ -422,3 +422,15 @@ Corrige a Producción, que el 2026-12-05 le ofreció al dueño cargar el short 5
 - **Lección transferible:** quien define el qué también vigila el cómo, pero no lo ejecuta: lleva el inventario de pasos
   con su nivel de automatización y su costo, y sube de nivel el paso más caro, uno por ciclo.
 
+## Sistematizar y repetir en ciclo es el método principal; y decisiones de la tanda 02 (dueño, 2026-12-05)
+
+- Textual: «Esta bien contabilizar pero el metod que considero mas importante es sistematizar y loopear».
+- A las tres decisiones pendientes de la orden de tanda 02 (1: dos formas alternadas y una sola técnica de llegada por
+  tanda; 2: ≈ 3 créditos de voz del short 6; 3: ver y oír el short 5 antes de sacar el molde), textual: «1. si, 2. si
+  esta bien hay que buscar alternativas para loopear la voz y bajar el costo por video sin perder la calidad, 3. si».
+- **Qué rige:** A16 y A17 se leen por tanda (cada video sigue cruzando el portal; la técnica de llegada es la misma en
+  la tanda y cambia de una tanda a otra). La voz entra a la lista de sistematización como «voz en ciclo»
+  (`costos/sistematizacion.md`, candidato 8). Método: `MOTOR_DE_CONTENIDO.md`, sección 9d.
+- **Lección transferible:** medir dice dónde está el costo; lo que lo baja es subir cada paso repetido de «a mano» a
+  plantilla, programa, cadena y ciclo, y hacerlo en cada lote.
+

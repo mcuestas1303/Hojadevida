@@ -531,6 +531,21 @@ nueva; lo ya firmado lo vigila el control automático. Producción adapta la pue
 > podamos producir de la manera más barata posible y estar monitoreando qué se puede ir sistematizando cada vez más
 > hasta hacerlo lo más barato posible y que consiga los objetivos estratégicos y de monetización».
 
+**Lo principal es sistematizar y repetir en ciclo; contar es el apoyo.** El dueño (2026-12-05): «Está bien
+contabilizar, pero el método que considero más importante es sistematizar y loopear». La medida de 9c sirve para saber
+qué atacar y si funcionó; el trabajo de fondo es este recorrido, que se le aplica a **cada paso que se repite**:
+
+| Vuelta | Qué pasa con el paso | Señal de que toca la siguiente |
+|---|---|---|
+| 1 | Se hace a mano y se anota cómo | Se va a hacer por segunda vez |
+| 2 | Se vuelve **plantilla** o pieza del banco con parámetros | Se usa en dos videos sin retoques |
+| 3 | Se vuelve **programa** que alguien lanza | Da el mismo resultado que a mano en un video real |
+| 4 | Se **encadena**: corre solo dentro de una cadena, con un control que frena y avisa | El control atrapa los fallos sin que nadie mire |
+| 5 | Se **repite en ciclo**: la salida de un video alimenta el siguiente (banco, hojas de hechos, líneas de voz, entornos) | — |
+
+Cada tanda tiene que dejar al menos un paso una vuelta más arriba. Un paso que lleva dos tandas en la misma vuelta y
+sigue costando es el primer candidato de la lista.
+
 **Qué manda.** El Motor tiene dos encargos, en este orden: (1) con la investigación, definir **qué** se produce; (2)
 hacer que los sistemas del Creador de personajes y entornos, del Generador de prompts y de Producción lo produzcan
 **cada vez más barato**, sin perder de vista el objetivo: entrar al Programa de socios y monetizar. Cada oficio sigue

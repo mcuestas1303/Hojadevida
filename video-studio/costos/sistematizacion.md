@@ -81,3 +81,10 @@ el 2027-02-01). En cada cierre de tanda se llena:
 4. `barrido.py` y `puntuar_tema.py` del Motor.
 5. Voces por lote con un solo sí.
 6. Costo por resultado en `costo_tanda.py` (vistas y suscriptores desde `leer_studio_api.py`).
+7. «Cadena de pieza» (Producción, 2026-12-05): render, sonido, unión, controles y puerta en un solo comando.
+8. **Voz en ciclo** (pedido del dueño, 2026-12-05: «hay que buscar alternativas para loopear la voz y bajar el costo por
+   video sin perder la calidad»): la voz es el único gasto en dinero (≈ 3 créditos por Short). Tres caminos, del más
+   barato de probar al más caro: (a) **banco de líneas** — las frases que se repiten en todos los videos se generan una
+   vez y se reutilizan; (b) **voces de la tanda en un solo lote** con una cotización y un sí; (c) **otra fuente de voz**
+   más barata o local. El Motor investiga (c) y lo entrega como estudio; probarla o instalarla necesita el sí del dueño,
+   y ninguna sustituye a la actual sin una comparación a ciegas con el mismo texto.
