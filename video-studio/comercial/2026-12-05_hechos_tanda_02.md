@@ -97,7 +97,7 @@ de PC o publique una cifra oficial del mapa.
 
 - **No se puede decir:** «Fold 8» a secas (hay Z Fold8 y Z Fold8 Ultra; el comparable es el Z Fold8); 7,8" (error de un medio).
 - **Lo que se ve sin decir cifras:** el Duo es más grueso y más pesado que el Z Fold8 (5,2 frente a 4,5 mm; 254 frente a 201 g).
-- **Cifra única que recomienda el Motor:** 5,2 mm abierto («the thinnest iPhone ever», según Apple).
+- **Cifra única:** la decide el Generador; tiene que contestar la pregunta del título. Si el título es «Which Is Bigger?», sirve la pantalla (7,6" en los dos) o el peso; los 5,2 mm responden a «cuál es más delgado» (corrección del Generador).
 
 ### 3.5 Size comparison of the universe
 
@@ -119,7 +119,7 @@ de PC o publique una cifra oficial del mapa.
 - **No se puede decir:** «la estrella más grande» (no hay consenso: UY Scuti ya no lo es y Stephenson 2-18 no tiene fuente
   primaria comprobada); que la Voyager «salió del Sistema Solar»; el borde del Sistema Solar sin decir cuál.
 - **Frases seguras:** «one of the largest stars known» · «about 93 billion light-years across».
-- **Cifra única que recomienda el Motor:** 93 mil millones de años luz, como remate; los demás escalones se ven, no se dicen.
+- **Cifra única:** ninguna dicha. Los 93 mil millones de años luz ya son el remate del short 6; aquí todos los escalones se ven (corrección del Generador).
 
 ### 3.6 How does AI use water?
 

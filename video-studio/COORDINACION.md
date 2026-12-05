@@ -1346,3 +1346,11 @@ Seconds»; los objetos por código los dibuja Producción (el Creador da forma, 
 animales no caminan; entorno del short 6 y técnica de llegada junto con la receta. **Nuevo para el dueño:** el short 6
 necesita su sí a ≈ 3 créditos de voz; sin él no hay molde probado.
 
+### 2026-12-05 — Motor: orden de tanda 02 en versión 0.3 (correcciones del Generador)
+
+Entraron todas (`comercial/2026-12-05_orden_de_tanda_02.md`, secciones 1, 2, 3, 6 y 9): objetivo con métrica, meta, plazo
+y línea base; fechas de publicación propuestas por video (del 2026-12-19 al 2027-01-02); tope del paquete en número
+(≤ 1,1 M de tokens, hipótesis); la cifra del video 1 la decide el Generador y debe contestar el título; el video 5 va
+sin cifra dicha; cada video sigue cruzando el portal y lo que se fija por tanda es la técnica de llegada. El entorno lo
+cierran Generador y Producción el lun 2026-12-07. El Generador confirmó sus fechas con condición (sección 9).
+

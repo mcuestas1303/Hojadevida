@@ -10,6 +10,7 @@
 - **Estadísticas del canal** (en palabras; las cifras están en `estadisticas/datos/`, que no se sube): […] · lectura del […]
 - **Demanda medida:** barrido y contraste de donde salen los temas: […]
 - **Estrategia del canal que aplica a la tanda:** […] (objetivo: Programa de socios; qué umbral empuja esta tanda)
+- **Métrica, meta, plazo y línea base** (en número; contra qué videos se compara): […]
 
 ## 2. Los videos
 

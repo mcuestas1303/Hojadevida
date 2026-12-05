@@ -463,9 +463,11 @@ repite de un video a otro (sin medir). Una tanda comparte todo eso.
    tiene el banco: una forma que el banco no cubre es trabajo a medida (corrección de Producción, 2026-12-05).
 9. **El título no promete lo que la pieza no cumple:** una duración o una cifra en el título tiene que ser la del video.
 10. **Las fechas de la orden son orden de trabajo:** cada conversación avanza cuando el dueño la abre.
-4. **Una cifra por video (A15):** la hoja de hechos propone cuál; el Generador decide.
+4. **Una cifra por video (A15):** la hoja de hechos propone cuál; el Generador decide. La cifra **contesta la pregunta
+   del título** y no repite el remate de otro video del canal; si no hay una así, el video va sin cifra dicha.
 5. **Se prefieren hechos que no caduquen en la semana.** Un video con sello de fecha obliga a publicar ese día y rompe el lote.
-6. **Topes a la vista:** créditos, tokens y tiempo por tanda y por video. Quien vaya a pasar uno, para y avisa al Motor.
+6. **Topes a la vista y en número:** créditos, tokens y tiempo por tanda y por video; la orden trae también el objetivo
+   con métrica, meta, plazo y línea base, y la fecha de publicación propuesta de cada video. Quien vaya a pasar uno, para y avisa al Motor.
    Cada oficio anota tiempo y tokens por fase en `consumo.md`.
 7. **Una variable por tanda.** La orden dice qué prueba la tanda; lo demás se deja igual para poder leer el resultado.
 8. **Lo que no cambia:** gastar créditos, instalar, rehacer una pieza y publicar necesitan el sí del dueño; la puerta
