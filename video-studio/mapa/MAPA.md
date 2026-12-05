@@ -1,6 +1,6 @@
 # Mapa del estudio
 
-> Generado por `herramientas/mapa.py` desde `mapa/grafo.json` · actualizado: 2026-12-05 · 63 nodos, 118 relaciones.
+> Generado por `herramientas/mapa.py` desde `mapa/grafo.json` · actualizado: 2026-12-05 · 64 nodos, 120 relaciones.
 > **Léelo antes de buscar en archivos.** Para cambiarlo se edita `grafo.json` y se vuelve a generar.
 
 ## 1. Nodos centrales (los más conectados)
@@ -47,7 +47,7 @@
 
 - **biblioteca:** Catálogo de elementos (`video-studio/motor_de_accion/catalogo.json`)
 - **canal:** Parámetros de Tin & Tan (`video-studio/canales/nostalgia-tin-y-tan/PARAMETROS.md`)
-- **comercial:** Radar de tendencias (`video-studio/comercial/radar_de_tendencias.md`); Calendario de temporadas por país (`video-studio/comercial/2026-11-26_calendario_de_temporadas_por_pais.md`); Tema del short 4 (`video-studio/comercial/2026-11-26_tema_short4_tin_y_tan.md`); Potencial de pago por nicho (`video-studio/comercial/2026-11-27_potencial_de_pago_por_nicho.md`); Temas de diciembre puntuados (tanda 01) (`video-studio/comercial/2026-11-27_puntuacion_de_nichos_tanda_01.md`); Barrido de cuatro rubros puntuado (tanda 02) (`video-studio/comercial/2026-12-05_barrido_cuatro_rubros_tanda_02.md`); Contraste Trends–YouTube y títulos a evaluar (tanda 02) (`video-studio/comercial/2026-12-05_contraste_trends_youtube_tanda_02.md`); Hechos comprobados de la tanda 02 (`video-studio/comercial/2026-12-05_hechos_tanda_02.md`); Orden de tanda 02 (`video-studio/comercial/2026-12-05_orden_de_tanda_02.md`); Radar de guiños (`video-studio/comercial/radar_de_guinos.md`)
+- **comercial:** Radar de tendencias (`video-studio/comercial/radar_de_tendencias.md`); Calendario de temporadas por país (`video-studio/comercial/2026-11-26_calendario_de_temporadas_por_pais.md`); Tema del short 4 (`video-studio/comercial/2026-11-26_tema_short4_tin_y_tan.md`); Potencial de pago por nicho (`video-studio/comercial/2026-11-27_potencial_de_pago_por_nicho.md`); Temas de diciembre puntuados (tanda 01) (`video-studio/comercial/2026-11-27_puntuacion_de_nichos_tanda_01.md`); Barrido de cuatro rubros puntuado (tanda 02) (`video-studio/comercial/2026-12-05_barrido_cuatro_rubros_tanda_02.md`); Contraste Trends–YouTube y títulos a evaluar (tanda 02) (`video-studio/comercial/2026-12-05_contraste_trends_youtube_tanda_02.md`); Hechos comprobados de la tanda 02 (`video-studio/comercial/2026-12-05_hechos_tanda_02.md`); Orden de tanda 02 (`video-studio/comercial/2026-12-05_orden_de_tanda_02.md`); Radar de guiños (`video-studio/comercial/radar_de_guinos.md`); Orden de piloto: tamaños del universo (`video-studio/comercial/2026-12-05_orden_piloto_universo.md`)
 - **conversacion:** Generador de prompts; Equipo de producción audiovisual; Creador de personajes; Keter (PC del dueño); Motor generador de contenido
 - **dato:** Lectura de Studio del 2026-11-26 (`video-studio/estadisticas/datos/ (no se sube)`); Datos de búsqueda del short 4 (Trends, autocompletado) (`video-studio/estadisticas/datos/ (no se sube)`); Autocompletado de YouTube en EE. UU., Filipinas e India (2026-11-26) (`video-studio/comercial/2026-11-27_puntuacion_de_nichos_tanda_01.md sección 5`); Registro de costos por fase (`video-studio/costos/registro.csv`)
 - **entorno:** Ciudad de cartón (`video-studio/motor_de_accion/entornos/ciudad_de_carton.js`)

@@ -447,6 +447,13 @@
    "nombre": "Radar de guiños",
    "ruta": "video-studio/comercial/radar_de_guinos.md",
    "estado": "primera carga (espacio, 15 entradas); varias fuentes por releer antes de usar"
+  },
+  {
+   "id": "orden_piloto_universo",
+   "tipo": "comercial",
+   "nombre": "Orden de piloto: tamaños del universo",
+   "ruta": "video-studio/comercial/2026-12-05_orden_piloto_universo.md",
+   "estado": "borrador v0.1; hechos por releer y preguntas abiertas a los tres oficios; no arranca"
   }
  ],
  "links": [
@@ -1156,6 +1163,18 @@
    "source": "dueno",
    "target": "radar_guinos",
    "verbo": "pidió los detalles vivos que alimenta",
+   "certeza": "hecho"
+  },
+  {
+   "source": "orden_piloto_universo",
+   "target": "hechos02",
+   "verbo": "toma sus hechos de",
+   "certeza": "hecho"
+  },
+  {
+   "source": "orden_piloto_universo",
+   "target": "radar_guinos",
+   "verbo": "toma sus guiños de",
    "certeza": "hecho"
   }
  ]

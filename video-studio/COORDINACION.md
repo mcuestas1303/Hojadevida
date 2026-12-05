@@ -1770,3 +1770,10 @@ la Vía Láctea (CC BY 4.0) debe decir «modificada» (`licencias.md` del proyec
 - **Pendiente anotado:** sistema solar tenue; 0,7 s casi negro antes de la galaxia; crédito de la Vía Láctea con
   «modificada». **Siguiente para Producción:** revisión técnica de las voces locales y `control_de_forma.py`.
 
+### 2026-12-05 — Motor: orden de piloto del universo, borrador v0.1
+
+`comercial/2026-12-05_orden_piloto_universo.md`: diez paradas con su dato, jugada, consecuencia y fondo (produce o
+integra), apertura y cierre, tres guiños y cuentas objetivo. **No arranca producción.** Sección 7: una pregunta a cada
+oficio (Producción: si caben diez paradas y cuánto cuesta; Creador: reparto de golpes y fila 6; Generador: tope de
+palabras y veracidad). El Motor relee tres hechos (en curso).
+
