@@ -206,6 +206,13 @@ especificación («sin cuadrículas», mismo fondo y mismas caras en el empalme)
 dueño; el pago activo del telescopio cae en los segundos 5 a 10 y lo revisa continuidad; la ficha del rival no recoge
 todavía la salida como humo.
 
+## Decisiones del dueño sobre este video
+
+| Decisión | Textual | Fecha |
+|---|---|---|
+| La firma del lápiz cierra en la variante **«sin retorno»** (`FIRMA_LAPIZ_BUMERAN.md`, 4.2): Tan lanza el lápiz, sale del cuadro y el video no hace bucle. La especificación de la firma no cambia | «Sí, sin retorno» | 2026-12-05 |
+| La salida del rival como humo **desde los pies** (su ficha dice que se borra empezando por la cabeza) | **Sin respuesta todavía.** El prompt la lleva como propuesta marcada; no se produce así sin su sí | — |
+
 ## Lo que necesita el sí del dueño
 
 1. El paquete de prompt completo, cuando esté.
