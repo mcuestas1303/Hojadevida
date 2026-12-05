@@ -67,3 +67,5 @@ dead
 redemption
 # nombre de la empresa de seguridad citada como fuente en la descripción del short 5 de Tin & Tan (aviso sobre archivos falsos).
 malwarebytes
+# sigla de la institución citada como fuente en la descripción del short 6 de Tin & Tan (NRAO: Observatorio Nacional de Radioastronomía de EE. UU.); es su sigla oficial y solo se nombra, sin su material
+nrao

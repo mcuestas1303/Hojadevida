@@ -211,6 +211,7 @@ todavía la salida como humo.
 | Decisión | Textual | Fecha |
 |---|---|---|
 | La firma del lápiz cierra en la variante **«sin retorno»** (`FIRMA_LAPIZ_BUMERAN.md`, 4.2): Tan lanza el lápiz, sale del cuadro y el video no hace bucle. La especificación de la firma no cambia | «Sí, sin retorno» | 2026-12-05 |
+| El otro lado del portal va en el estilo **collage** (catálogo `ESTILOS_DE_DIBUJO.md`), no en plano azul. El plano azul que había elegido el Generador no estaba entre los cinco estilos que le gustan al dueño; pasa a ser la reserva. Donde este brief dice «plano técnico» o «plano azul», léase collage sobre papel claro cuadriculado: se conservan cotas, compás y la hoja que se estira | «Cambia a collage» | 2026-12-05 |
 | La salida del rival como humo **desde los pies** (su ficha dice que se borra empezando por la cabeza) | **Sin respuesta todavía.** El prompt la lleva como propuesta marcada; no se produce así sin su sí | — |
 
 ## Lo que necesita el sí del dueño
