@@ -19,6 +19,11 @@
   7 días, en vistas y en «se quedó a mirar», es igual o mayor que la mediana de los shorts 4 y 5 a 7 días (línea base
   en `estadisticas/datos/`, no se sube). *Costo:* tokens de producción por video ≤ 40 % de los del short 5 (≈ 1,3 M en
   firmas) y créditos ≈ 3. *Plazo:* 7 días después de publicar el quinto.
+- **Aviso sobre la línea base (lectura del Generador, 2026-12-05; cifras en `estadisticas/datos/`):** hay solo dos
+  videos de referencia, así que la «mediana» es el promedio de dos y no una medida firme. El feed de Shorts repartió
+  cada video en un solo día: la cifra a 7 días es la misma que a 48 horas. Casi todas las vistas del canal vienen del
+  feed y muy pocas de búsqueda; los suscriptores ganados se cuentan con los dedos de una mano. **Lo que más falta para
+  el umbral son suscriptores**, no solo vistas: el cierre de la tanda mira los dos.
 - **Estadísticas:** la lectura de 7 días del short 4 la saca el Generador con `leer_studio_api.py`; la de 48 h del
   short 5 existe desde el 2026-12-07 a las 16:00. El brief común abre con la del 4 y se actualiza con la del 5.
 
