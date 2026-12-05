@@ -302,6 +302,22 @@ Tin y la voz sigue siendo de Tan (dos focos: pérdida de la lectura A); (2) en e
 extendido sin lápiz y Tin con la mano arriba (dos poses nuevas en la portada); (3) la voz puede entrar antes (f4) porque
 el golpe no cae en el personaje que habla. Se renderiza en la prueba técnica solo si el dueño lo pide.
 
+### 4.4 Variante «dentro de la acción» (solo Shorts recortados de un video largo)
+
+Aprobada por el dueño el 2026-12-05 («Como recomendas», a la pregunta del Motor «¿dentro de la acción, como recomiendo,
+o completa?»). Solicitud: `video-studio/cambios/2026-12-05_firma_del_lapiz_en_recortes.md`. **El video largo y los
+Shorts originales llevan la firma completa, sin cambios.**
+
+| Qué | Regla |
+|---|---|
+| Primer fotograma del recorte | El lápiz **ya está en el aire**, volviendo. Tan lo atrapa dentro de la acción y, si en ese bloque lo lleva Tin, se lo pasa a la vista |
+| Último fotograma del recorte | El lápiz **está saliendo**: si lo lleva Tin, se lo pasa a Tan a la vista, y Tan lo lanza dentro de la acción |
+| Tomas | No se añade ninguna: el recorte usa los mismos fotogramas del largo. Por eso el largo lleva, en cada frontera de bloque que es punto de corte, un relevo corto del lápiz por el aire |
+| Lo que no cambia | Un solo lápiz; es herramienta, nunca arma, y no golpea a nadie (`personajes/JUGADAS.md`); cambia de mano solo a la vista; el giro y la trayectoria son los de la sección 2.3; ningún destello nuevo |
+| Lo que no lleva | Plano propio de 30 f, portada sobre la atrapada, empalme de bucle (sección 4.1) ni sonido de firma por encima de la voz |
+| Medidas | Las fija el Creador con Producción en la primera pieza (piloto `TIN-EN-L-001`) y se anotan aquí; hasta entonces el relevo dura lo que dure sin tapar una tarjeta ni una cifra dicha |
+| Revisión | A los cinco recortes medidos: recordación (comentarios, regreso al canal) y suscriptores por recorte. Si no se reconoce, se le presenta al dueño la firma completa con su costo en el primer segundo |
+
 ## 5. Variaciones permitidas y límites
 
 ### 5.1 Lo que puede cambiar por video sin dejar de ser la firma

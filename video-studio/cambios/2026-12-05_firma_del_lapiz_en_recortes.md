@@ -4,8 +4,10 @@
 - **Quién la abre:** el Generador de prompts, con el visto técnico de Producción.
 - **Origen:** pedido del dueño al Motor (2026-12-05): «…del video comenzamos a sacar shorts fuera de contexto para atraer
   la atención al canal». Formato: `MOTOR_DE_CONTENIDO.md`, sección 9e.
-- **Estado:** ABIERTA. Necesita el sí del dueño: la firma es regla suya para todos los videos (2026-11-24).
-  Se le presenta junto con la prueba de pelea, no antes.
+- **Estado:** **APROBADA Y APLICADA el 2026-12-05.** El dueño, a la pregunta del Motor «¿dentro de la acción, como
+  recomiendo, o completa?», respondió: «Como recomendas» (`REGLAS_CEREBRO.md`). Aplicada en `FIRMA_LAPIZ_BUMERAN.md` 4.4,
+  `PARAMETROS.md` v2.6 y el paquete del piloto (`firma_en_recortes` de su receta). Largo y Shorts originales, sin
+  cambios. Se revisa a los cinco recortes medidos. Falta: las medidas del relevo, que fijan el Creador y Producción.
 
 ## Qué dice la regla hoy
 

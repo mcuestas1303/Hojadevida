@@ -17,7 +17,8 @@
 5. **Ningún `.srt`** se sube: los subtítulos van quemados.
 6. **Orden de salida propuesto:** el largo primero; los recortes después, uno por día, cada uno con el largo como
    «video relacionado». Las fechas las propone el Manager y las decide el dueño; van al calendario y a Google Calendar.
-7. **Recortes 2 y 3:** no se publican hasta que se resuelva la solicitud de la firma del lápiz en recortes.
+7. **Firma en los recortes:** «dentro de la acción» (aprobada por el dueño el 2026-12-05); continuidad comprueba en cada
+   recorte que el lápiz está en el aire en el primer fotograma y saliendo en el último.
 
 ## Largo — `TIN-EN-L-001`
 

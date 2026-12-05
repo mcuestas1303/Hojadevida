@@ -220,7 +220,7 @@ Cada toma es una parada o un tramo. «Voz» remite al número de línea de la re
 - **Escenario:** espacio_galactico
 - **Encuadre:** plano medio de Tan, los otros dos al fondo
 - **Cámara:** acompaña el vuelo
-- **Acción:** Tan mira a cámara y pide la suscripción sin detenerse. Tin le devuelve el lápiz a Tan, a la vista.
+- **Acción:** Tan atrapa el lápiz que él mismo lanzó al terminar la parada 9, mira a cámara y pide la suscripción sin detenerse; al terminar lo lanza corto y lo vuelve a atrapar al empezar la parada 10.
 - **Audio:** Tan, línea 19: "Subscribe for facts, checked."
 - **Referencia:** —
 
@@ -259,6 +259,13 @@ Cada toma es una parada o un tramo. «Voz» remite al número de línea de la re
 - **Acción:** desde que la última parada sale de cuadro (objetivo ≈ 207 fotogramas): lo dibujado queda atrás y el cuadro se llena, en una sola rampa lenta, del tono plano de la apertura. Sin centro, punto ni destello; sin texto ni tarjeta. Tan lanza el lápiz dentro del plano y se pierde. Tin y Tan siguen opacos y con sus colores hasta el último cuadro en que se ven; salen por su vuelo o quedan chicos, nunca borrados. Corte en movimiento. Sin pantalla final. El rival no entra.
 - **Audio:** sin voz
 - **Referencia:** —
+
+**Firma del lápiz en los recortes (`FIRMA_LAPIZ_BUMERAN.md` 4.4; dueño, 2026-12-05):** en cada frontera que es punto de
+corte (f749–750, f1379–1380, f1979–1980 y f2039–2040) el lápiz hace un relevo por el aire dentro de la acción: Tin se
+lo pasa a Tan a la vista, Tan lo lanza hacia adelante, lo atrapa al empezar el bloque siguiente y se lo pasa a Tin a
+la vista (desde la llamada se lo queda Tan). Así cada recorte abre con el lápiz en el aire y cierra con el lápiz
+saliendo, sin ninguna toma añadida. El lápiz no golpea a nadie, no pasa por delante de una tarjeta y no tapa una cifra
+dicha. Detalle: `firma_en_recortes` de la receta. El largo conserva su firma completa al abrir y al cerrar.
 
 ## 7. Audio
 

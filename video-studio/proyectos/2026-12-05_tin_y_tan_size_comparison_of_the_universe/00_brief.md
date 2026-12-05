@@ -84,13 +84,13 @@ YouTube ya está mostrando para este tema; el título usa la consulta tal como s
 | Fecha | Decisión |
 |---|---|
 | 2026-12-05 | Aprobó el costo del piloto (orden v1.0) |
+| 2026-12-05 | Firma del lápiz en los recortes: «Como recomendas» (dentro de la acción; en la conversación del Motor) |
 | 2026-12-05 | Guiños E2 y E3: «Los dos» (en la conversación del Motor; orden, sección 5) |
 
 ## Requisitos del formato
 
-Los de `PARAMETROS.md` v2.5 que aplican a un largo (firma del lápiz al abrir y al cerrar, subtítulos en español
+Los de `PARAMETROS.md` v2.6 que aplican a un largo (firma del lápiz al abrir y al cerrar, subtítulos en español
 quemados, ningún `.srt`, rival con contraste medido, una idea visual por tramo) más los de la plantilla
-`paquete_largo_por_bloques.md`, sección 7. Los marca Producción uno por uno antes de presentar la pieza. **Choque
-abierto:** la firma del lápiz en los recortes 2, 3 y 4 (que no contienen ni la apertura ni el cierre) depende de la
-solicitud `cambios/2026-12-05_firma_del_lapiz_en_recortes.md`, que espera el sí del dueño; hasta entonces esos
-recortes no se dan por listos para publicar.
+`paquete_largo_por_bloques.md`, sección 7. Los marca Producción uno por uno antes de presentar la pieza. **Firma en los
+recortes:** resuelta el 2026-12-05 (dueño: «Como recomendas»): va «dentro de la acción», `FIRMA_LAPIZ_BUMERAN.md` 4.4 y
+`PARAMETROS.md` v2.6; el largo conserva la firma completa.

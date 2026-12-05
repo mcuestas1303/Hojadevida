@@ -1,6 +1,6 @@
 # Parámetros del canal Tin & Tan
 
-> **Versión 2.5 · 2026-12-05.** Este archivo se versiona desde hoy por pedido del dueño: «Mejor versiona los parámetros
+> **Versión 2.6 · 2026-12-05.** Este archivo se versiona desde hoy por pedido del dueño: «Mejor versiona los parámetros
 > porque hay cosas que ya te había pedido que no están implementadas». Cada versión anterior queda entera en
 > `versiones/`. La sección 8 lleva la lista de lo pedido y si está hecho o no.
 
@@ -14,6 +14,7 @@
 | 2.3 | 2026-11-26 | Escalas del universo (A14): el Short es una página y el video largo es el cuaderno abierto en doble página; más cuadernos. El método pasa a `video-studio/MOTOR_DE_CONTENIDO.md` para replicarlo con otros personajes o marcas | `versiones/PARAMETROS_v2.3_2026-11-26.md` |
 | 2.4 | 2026-12-04 | **Menos números, más narrativa y técnicas que cambian** (A15 a A18): una cifra por video, la forma de contar rota, la técnica de animación cambia al cruzar un **portal de otras dimensiones**, más elaboración gráfica. Pedido del dueño del 2026-12-04; solicitud en `video-studio/cambios/2026-12-04_menos_numeros_mas_narrativa_y_tecnicas.md` | `versiones/PARAMETROS_v2.4_2026-12-04.md` |
 | 2.5 | 2026-12-05 | **A16 y A17 se leen por tanda** (producción en lote de 3 a 5 videos): dos formas de contar alternadas por tanda y una sola técnica de llegada por tanda; cada video sigue cruzando el portal. Decisión del dueño del 2026-12-05 al Motor de contenido («1. si»), por costo y lentitud; condición suya: sistematizar «de manera que no se pierda la calidad». Orden de tanda: `video-studio/comercial/2026-12-05_orden_de_tanda_02.md` | este archivo |
+| 2.6 | 2026-12-05 | Firma del lápiz «dentro de la acción» en los Shorts recortados de un largo (dueño: «Como recomendas»); se revisa a los cinco recortes medidos | este archivo; la 2.5 en `versiones/PARAMETROS_v2.5_2026-12-05.md` |
 
 > **Regla del dueño (2026-11-24), textual:** «Cambia esas limitantes y define nuevos parámetros; podría ser que los
 > parámetros sean flexibles; con este cambio de parámetros considera cambios en todo lo demás si es necesario, incluso
@@ -48,7 +49,7 @@ No son parámetros de rendimiento: son condiciones para existir.
 | Fijo | Por qué |
 |---|---|
 | Tin y Tan, sus rasgos y sus voces | Son lo que se reconoce; a ellos se suscribe la gente |
-| La firma del lápiz bumerán en todos los videos: al terminar Tan lanza el lápiz y al empezar el lápiz vuelve (`FIRMA_LAPIZ_BUMERAN.md`) | Pedido del dueño (2026-11-24); es lo que hace reconocible al canal de un video a otro |
+| La firma del lápiz bumerán en todos los videos: al terminar Tan lanza el lápiz y al empezar el lápiz vuelve (`FIRMA_LAPIZ_BUMERAN.md`). **En los Shorts recortados de un largo va «dentro de la acción»** (sección 4.4 de ese archivo; dueño, 2026-12-05): el lápiz ya está en el aire en el primer fotograma y sale en el último, sin toma añadida. Largo y Shorts originales: completa | Pedido del dueño (2026-11-24); es lo que hace reconocible al canal de un video a otro |
 | Subtítulos en español dentro del video, con la voz en inglés | Pedido del dueño (2026-11-24) |
 | Cada dato con fuente y fecha; se dice qué se afirma y qué no | Es la promesa del canal y lo que evita ser engañoso |
 | Personas reales: solo hechos públicos verificables; sin vida privada en detalle, sin burla, sin su cara ni su voz, sin frases puestas en su boca | Daño a terceros y políticas de YouTube |
@@ -120,7 +121,7 @@ cambia. Lo decide el equipo con datos; se anota en la bitácora del final.
 | 2026-11-26 | Pedir la suscripción | «Una vez, al final, con voz» → una vez, con voz, antes del final (a prueba; sí del dueño: «Sí, anótalos a prueba») | Lectura de Studio del 2026-11-26 (Keter): ninguna suscripción con todo el público nuevo, y a los últimos segundos llega menos de la mitad de quienes miran. Es el único cambio grande que se mide en el video donde se estrene |
 | 2026-11-26 | Título (métrica) | «Se quedó a mirar; tráfico de búsqueda» → solo se quedó a mirar (a prueba; sí del dueño) | Misma lectura: casi todo el tráfico llega del feed de Shorts; la búsqueda es marginal y sus términos no guardan relación con los videos |
 | 2026-11-26 | Short 3 (nota) | Sin cambio de parámetro | Segunda y tercera lectura de Keter: sin avisos, público y como Short, pero sin ninguna vista desde el feed de Shorts. No sirve para juzgar el tema, la firma del lápiz bumerán ni los subtítulos en español. Causa sin confirmar |
-
+| 2026-12-05 | Firma del lápiz en recortes | Completa en todo → «dentro de la acción» solo en los Shorts recortados de un largo | El recorte empieza ya en acción y la firma completa le quitaba el primer segundo; sin recorte medido todavía: se revisa a los cinco |
 
 ## 7. Formato de acción (versión 2.0)
 

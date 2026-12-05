@@ -32,7 +32,7 @@
  },
  "elenco": {
   "tan": {
-   "nota": "pregunta; atrapa el lápiz al abrir y lo lanza al cerrar; en vuelo no lleva nada"
+   "nota": "pregunta; atrapa el lápiz al abrir y lo lanza al cerrar; en las fronteras de bloque hace el relevo por el aire (firma_en_recortes); durante las paradas no lleva nada hasta la llamada"
   },
   "tin": {
    "nota": "responde; lleva el lápiz en vuelo y nunca golpea con él"
@@ -518,7 +518,7 @@
     2039
    ],
    "paradas": [],
-   "que_pasa": "los tres en vuelo; Tan mira a cámara y dice la línea 19. Tin le devuelve el lápiz a Tan a la vista.",
+   "que_pasa": "los tres en vuelo; Tan atrapa el lápiz que él mismo lanzó al final de B3, mira a cámara y dice la línea 19; al terminar lo lanza corto y lo vuelve a atrapar al empezar B4 (firma en recortes).",
    "voz": [
     19
    ],
@@ -686,7 +686,8 @@
    "cifra": "voz:6",
    "termina_en": "impacto: Júpiter se vuelve un punto junto al Sol",
    "no_depende_de": "nada anterior",
-   "llamada_final": "video relacionado: el largo"
+   "llamada_final": "video relacionado: el largo",
+   "firma": "apertura completa del largo; sale «dentro de la acción» en f749"
   },
   {
    "codigo": "TIN-EN-S-008",
@@ -709,7 +710,8 @@
    "titulo_candidato": {
     "titulo": "How Far Is Voyager 1 From the Sun?",
     "condicion": "solo si el recorte muestra además la distancia de hoy (tarjeta opcional «voyager_hoy») y el Motor mide la demanda"
-   }
+   },
+   "firma": "dentro de la acción: en el aire en f750 y en f1379"
   },
   {
    "codigo": "TIN-EN-S-009",
@@ -728,7 +730,8 @@
    "cifra": "voz:15",
    "termina_en": "impacto: el rival sale despedido, ya muy pequeño",
    "no_depende_de": "la Nube de Oort: el rival crecido se entiende sin saber por qué creció",
-   "llamada_final": "video relacionado: el largo"
+   "llamada_final": "video relacionado: el largo",
+   "firma": "dentro de la acción: en el aire en f1380 y en f1979"
   },
   {
    "codigo": "TIN-EN-S-010",
@@ -747,7 +750,8 @@
    "cifra": null,
    "termina_en": "el cuadro vuelve al tono plano; corte en movimiento",
    "no_depende_de": "nada: la línea 20 hace la pregunta entera",
-   "llamada_final": "ninguna sobre el plano final; solo el video relacionado"
+   "llamada_final": "ninguna sobre el plano final; solo el video relacionado",
+   "firma": "entra «dentro de la acción» en f2040; cierre completo del largo"
   }
  ],
  "universo": {
@@ -819,5 +823,43 @@
    "cierre": "Tin y Tan planea"
   },
   "regla": "En el espacio actúan sobre el negro, nunca encima del astro (entornos_reales/README.md, regla 0.1)."
+ },
+ "firma_en_recortes": {
+  "regla": "FIRMA_LAPIZ_BUMERAN.md 4.4, variante «dentro de la acción» (dueño, 2026-12-05). No se añade ninguna toma: el largo lleva un relevo del lápiz por el aire en cada frontera que es punto de corte. Fotogramas objetivo; los fija Producción con el Creador.",
+  "fronteras": [
+   {
+    "f": [
+     749,
+     750
+    ],
+    "corta": "fin del recorte 007 / inicio del 008",
+    "gesto": "antes de f749 Tin le pasa el lápiz a Tan a la vista y Tan lo lanza hacia adelante; en f749 y f750 el lápiz está en el aire; Tan lo atrapa y se lo pasa a Tin a la vista"
+   },
+   {
+    "f": [
+     1379,
+     1380
+    ],
+    "corta": "fin del 008 / inicio del 009",
+    "gesto": "igual; el lanzamiento va después de que Tin termina de trazar la Nube de Oort y antes del primer toque del combo"
+   },
+   {
+    "f": [
+     1979,
+     1980
+    ],
+    "corta": "fin del 009 / llamada",
+    "gesto": "Tin le pasa el lápiz a Tan a la vista y Tan lo lanza; en f1979 está en el aire; en la llamada Tan lo atrapa y se lo queda (sustituye al relevo que había en la llamada)"
+   },
+   {
+    "f": [
+     2039,
+     2040
+    ],
+    "corta": "llamada / inicio del 010",
+    "gesto": "Tan lo lanza corto al terminar la llamada; en f2040 está en el aire y Tan lo atrapa. El 010 cierra con el lanzamiento completo del largo"
+   }
+  ],
+  "limites": "el lápiz no golpea a nadie ni pasa por delante de una tarjeta; el relevo no tapa una cifra dicha; en la parada 7 el lápiz ya está en la mano de Tin antes del primer toque de Tan"
  }
 }

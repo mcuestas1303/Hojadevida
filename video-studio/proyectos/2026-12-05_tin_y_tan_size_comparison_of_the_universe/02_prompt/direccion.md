@@ -55,8 +55,8 @@ Canon de `personajes/JUGADAS.md`: Tan abre y coloca; Tin cierra con la mano libr
 aguanta en la 4, crece en la 6) y nunca remata; un solo remate, en la 10. Ocho momentos de golpe; en la 6 no hay.
 Estados al empezar y terminar cada bloque: en la receta. Poses de vuelo y las tres acciones nuevas del rival: hoja del
 Creador (`canales/nostalgia-tin-y-tan/pruebas/2026-12-05_piloto_universo_creador/`). El lápiz: Tan lo atrapa y se lo
-pasa a Tin a la vista (apertura); Tin lo lleva en vuelo y traza con él (parada 6); Tin se lo devuelve a Tan a la vista
-(llamada); Tan lo lanza (cierre).
+pasa a Tin a la vista (apertura); Tin lo lleva en vuelo y traza con él (parada 6); en cada frontera de corte hace el
+relevo por el aire (sección 9); desde la llamada lo lleva Tan, que lo lanza en el cierre.
 
 ## 5. Sonido — disenador-de-sonido
 
@@ -80,15 +80,16 @@ llega desde los recortes, suscriptores por pieza, y retención de cada recorte c
 
 ## 9. Firma del lápiz, portada y control «se entiende solo»
 
-Firma: completa en el largo y en el recorte 1 (apertura) y en el recorte 4 (cierre); en los recortes 2 y 3 depende de
-la solicitud de cambio abierta. Portada: dos renglones, «Size Comparison» / «of the Universe». Control: cada recorte
+Firma: completa en el largo (apertura y cierre). En los recortes va «dentro de la acción» (`FIRMA_LAPIZ_BUMERAN.md`
+4.4; dueño, 2026-12-05): relevo del lápiz por el aire en cada frontera de corte, sin toma añadida (`firma_en_recortes`
+de la receta). Portada: dos renglones, «Size Comparison» / «of the Universe». Control: cada recorte
 se mira sin el resto; lo firma continuidad.
 
 ## 10. Sin resolver (con de quién depende)
 
 | Qué | De quién depende |
 |---|---|
-| Firma del lápiz en los recortes 2 y 3 | El dueño (solicitud en `cambios/`) |
+| Medidas del relevo del lápiz en las fronteras de corte | Creador con Producción; se anotan en `FIRMA_LAPIZ_BUMERAN.md` 4.4 |
 | Parada 10: integrar o producir | Producción, con la medida de contraste |
 | Línea de crédito exacta de cada imagen integrada | Creador, al descargar cada recurso |
 | Publicar y cuándo | El dueño; lo ejecuta el Manager |

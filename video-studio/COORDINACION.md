@@ -1839,3 +1839,13 @@ Queda aprobada la solicitud `cambios/2026-12-05_firma_del_lapiz_en_recortes.md`:
 lápiz ya está en el aire en el primer fotograma y vuelve a salir en el último, sin tomas añadidas; el video largo y
 los Shorts originales siguen con la firma completa. Se revisa a los cinco recortes medidos. El mismo día aprobó el
 costo del piloto del universo («de momento si mientras sistematizamos») y que entren los dos guiños E2 y E3 («Los dos»).
+
+### 2026-12-05 — Generador: firma del lápiz «dentro de la acción» en los recortes, aplicada
+
+Decisión del dueño (en la conversación del Motor): «Como recomendas». Solicitud cerrada
+(`cambios/2026-12-05_firma_del_lapiz_en_recortes.md`). Aplicado en `FIRMA_LAPIZ_BUMERAN.md` 4.4, `PARAMETROS.md` v2.6
+(copia de la 2.5 en `versiones/`) y el paquete del piloto: bloque `firma_en_recortes` de `receta.json` (relevo del
+lápiz por el aire en f749–750, f1379–1380, f1979–1980 y f2039–2040, sin toma añadida) y nota en `prompt.md`. Largo y
+Shorts originales: firma completa, sin cambios. **Para el Creador y Producción:** fijar las medidas del relevo en la
+primera pieza y anotarlas en la sección 4.4. Otros cambios del día en el paquete: poses del Creador por parada
+(`poses.por_parada`) y título del recorte 008 («Voyager 1: Where It Entered Interstellar Space»).
