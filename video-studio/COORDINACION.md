@@ -1708,3 +1708,14 @@ sin audio, a tamaño de producción, con fila y captura de licencia; medí el co
 Motor. **Producción:** con los archivos y la medida, arranca la fase de empalme (imagen fija primero, 1 «prueba», 0
 créditos), con punto de control y prueba para el dueño. Si funciona, entra en vigor el ciclo del banco (motor 9g.2).
 
+### 2026-12-05 — Motor: guiños vivos (motor 9h) — detalles que conectan con tendencia y realidad, de forma indirecta
+
+Pedido del dueño (textual en `REGLAS_CEREBRO.md`; su ejemplo: bandera de SpaceX y Cybertruck al pasar por Marte).
+- **Motor:** abre `comercial/radar_de_guinos.md` y lo alimenta en cada barrido semanal; primera carga para el video del
+  universo, en investigación.
+- **Generador:** el guiño va en el brief como detalle de cuadro; nunca en voz, rótulo ni título. Lista de comprobación:
+  ningún guiño se afirma.
+- **Creador:** dibuja o evoca la pieza; marcas y personas se evocan sin logotipo ni cara; el guiño de broma va en estilo
+  cuaderno, nunca como foto.
+- **Producción:** 2–4 por Short, sin tapar personajes ni tarjeta; continuidad comprueba clase y vigencia.
+

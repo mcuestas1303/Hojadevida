@@ -749,6 +749,45 @@ nueva sigue pidiendo su sí. Cuando pase, el ciclo es:
 No entra en el ciclo sin el sí del dueño: pagar por un banco, abrir una cuenta en un servicio y cualquier fuente que
 no permita uso comercial y modificación.
 
+## 9h. Guiños vivos: el detalle que conecta con lo que está pasando
+
+Decisión del dueño (2026-12-05, textual en `REGLAS_CEREBRO.md`): los videos **cuidan los detalles**, y el equipo
+creativo del Motor tiene que saber conectar detalles con elementos en tendencia, noticias o cosas que generan
+controversia, **de forma indirecta**: son ganchos indirectos, igual que el entorno real. Su ejemplo: al salir del
+planeta y pasar por Marte, una bandera de SpaceX y un Cybertruck, y se sigue saliendo. Pide un cerebro vivo, que se
+esté informando.
+
+**Qué es un guiño.** Un detalle que está en el cuadro y que nadie nombra: no lo dice la voz, no lleva rótulo, no está en
+el título. Quien lo reconoce lo comenta, lo pausa o vuelve a ver; quien no, no pierde nada. Dura lo que tarda en pasar.
+
+**Reglas (todas):**
+1. **Indirecto.** Nunca es el tema ni se explica. Si hace falta explicarlo, no es un guiño.
+2. **Pertinente al lugar.** Vive donde tiene sentido en el recorrido del video (algo de Marte, al pasar por Marte).
+3. **No miente.** El canal da datos con fuente; un guiño no puede hacer creer un hecho falso. Dos clases:
+   **guiño real** (algo que de verdad está o pasó ahí, con su fuente: es el más fuerte, porque además resiste al que lo
+   comprueba) y **guiño de broma** (algo que no está ahí): este va **dibujado en el estilo del cuaderno**, nunca como
+   foto ni empalmado como real, para que se lea como chiste. Ninguno de los dos se afirma con la voz.
+4. **Marcas y personas: se evoca, no se reproduce.** Silueta y rasgo reconocible dibujados por nosotros; sin logotipo
+   oficial, sin sugerir patrocinio ni respaldo, sin caras de personas reales. (Límite propio del estudio, no asesoría
+   legal; pasa por el filtro 5b.)
+5. **Controversia, de lejos.** El guiño señala que algo existe; no toma partido, no se burla de un grupo, no toca
+   tragedias, violencia real, política electoral ni salud. Si la tendencia es de ese tipo, no se usa.
+6. **Con fecha.** Cada guiño lleva vigencia. En un video que se va a ver durante meses, la mayoría son de larga vida;
+   como mucho uno «de la semana» por video.
+7. **Medida.** De 2 a 4 por Short y hasta uno por bloque en el largo; nunca tapan a los personajes ni la tarjeta de dato.
+
+**El radar de guiños (el cerebro vivo).** `comercial/radar_de_guinos.md` es un banco que se alimenta en el barrido
+semanal del Motor (el mismo de la demanda): por cada entrada — el guiño, dónde encaja (lugar o tema), por qué engancha,
+el hecho real que hay detrás con fuente y fecha, clase (real o broma), vigencia, riesgo (marca, persona, controversia)
+y cómo se hace (se produce o se integra, motor 9g). En cada barrido se añaden los nuevos y se dan de baja los vencidos.
+La orden de tanda toma de ahí los guiños de cada video (plantilla, sección 3) y el Generador los escribe como detalle
+de cuadro, no como línea.
+
+**Quién hace qué.** El Motor mantiene el radar y elige. El Creador dibuja o evoca la pieza y vigila marcas. El
+Generador la coloca en el brief sin nombrarla. Producción la pone en el cuadro y continuidad comprueba que no se
+afirma. **Cómo se sabrá si sirve [hipótesis del equipo]:** comentarios que mencionan el detalle, repeticiones en la
+curva de retención y el «visto frente a deslizado», contra videos sin guiños.
+
 ## 10. El mapa: el estudio como grafo
 
 Idea tomada de Graphify (herramienta que convierte una carpeta en un grafo de conocimiento con un informe que se lee
