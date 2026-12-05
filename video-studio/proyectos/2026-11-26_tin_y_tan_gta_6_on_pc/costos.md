@@ -66,3 +66,12 @@ Los `.wav` están en `05_audio/` de esta máquina (y en la cuenta de Higgsfield,
 (`quote:fyfQrZFS4ktHaKc--_2T1A`) y necesita el sí del dueño. Sin ella, Tin responde directamente «Rockstar hasn't announced a PC
 version.», que dice lo mismo: el dato no se pierde, se pierde la respuesta corta del gancho.
 
+## Línea que faltaba (2026-12-05, con el sí del dueño para esa pieza: «Sí, generala»)
+
+| Pieza | Trabajo de Higgsfield (`seed_audio`) | Costo | Estado |
+|---|---|---|---|
+| «Not announced.» (Kevin) | `290c1931-705d-481c-9c15-0d2e1e651732` · `05_audio/voz_tin_kevin_linea1.wav`, 2,28 s | 0,1 créditos | Una generación. La frase va de 0,46 a 1,02 s, 0 diferencias (`07_revision/voz_voz_tin_kevin_linea1.md`); −17,7 LUFS, igual que el resto de la voz de Tin (−17,8). El archivo trae un ruido suelto en 2,18–2,28 s, fuera de la frase: se deja fuera al cortar |
+| **Total de voz del video** | | **2,9 créditos** | |
+
+Ninguna persona ha escuchado el audio. Falta comprobar a oído que la línea suelta empalma con la siguiente (misma voz, otra toma).
+
