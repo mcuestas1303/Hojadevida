@@ -1657,3 +1657,9 @@ Producción llevarlas al motor, y del Generador el paso del método 1.
   «pega/recibe» de la tabla del anexo B. Poses de vuelo y permisos de animación con límite ya están en las fichas
   (commit fb06b3a): Producción puede usar los tres cambios dentro de esos límites.
 
+### 2026-12-05 — Motor: el dueño oyó las voces y está de acuerdo
+
+«Para mi estan bien las voces veamos como funciona y luego se realizan ajustes». Tin `am_fenrir` (1,0) y Tan `af_sarah`
+(0,9) pasan a ser las voces del próximo video, **después** de la revisión técnica de Producción (altavoz de teléfono,
+`revisar_voz.py`, transformación por universo, −14 LUFS). Se mide contra los Shorts 2 a 5 y se ajusta con el dato.
+
