@@ -990,3 +990,16 @@ del dueño. No publicado.
   Sigue en espera su lectura del video de nichos.
 - **No hecho:** vidIQ y NexLev no están conectados (conectarlos necesita el sí del dueño); ninguna regla nueva se ha
   probado con un video.
+
+## 2026-12-04 · Motor: evaluado el «video de nichos» (lectura de Keter)
+
+- **Lectura de Keter:** Drive, «Canal YouTube - Entregas/2026-12-04 Nichos soysebasnajera (Keter)»
+  (https://drive.google.com/drive/folders/1BJBdKXLkpRngeXC6xMIWwDCoel3ZXqZA): `informe.md` y 5 imágenes. Es un carrusel
+  de Instagram del 2026-11-27, no un video.
+- **Evaluación del Motor:** `video-studio/estudios/2026-12-04_subnichos_y_micronichos.md`, sección 9. No pasa la puerta
+  de demanda (es oferta), no sube el criterio de pago (estimaciones de NexLev) y no baja a subnicho. Sirve como lista
+  de rubros a medir en el próximo barrido: estadísticas en gráficas, ingeniería e infraestructura, animales, noticias
+  de IA.
+- **Pendiente, del Manager de redes sociales o del dueño:** mirar si Studio del canal ya muestra el «research feed»
+  anunciado el 2026-09-23. Keter no entra a Studio.
+- **Pendiente, del dueño si le interesa:** la clase de 15 minutos de esa cuenta, donde estaría el método.

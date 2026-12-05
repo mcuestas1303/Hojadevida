@@ -429,5 +429,7 @@ dentro de una sesión; no se ha hecho. Solo se sube el informe; el grafo pesa �
   medición propia.
 - Si el canal ya tiene en Studio el «research feed» que YouTube anunció el 2026-09-23 (solo confirmado por prensa) y qué
   muestra: lo mira Keter.
-- Qué propone el video de nichos que el dueño le envió a Keter: falta su lectura.
+- El método de la fuente de nichos que envió el dueño (carrusel del 2026-11-27): solo trae doce categorías con
+  estimaciones de NexLev; el método está en una clase aparte que no se pidió. Evaluación: sección 9 del estudio de
+  subnichos.
 - Cómo se une esto con lo que el dueño llama «Motor generador de contenido» en su otra conversación.

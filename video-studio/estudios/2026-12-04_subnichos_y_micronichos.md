@@ -138,3 +138,47 @@ tema con la misma forma. Se prueba con las mediciones del canal, no se da por ci
 5. Regla de freno para los saltos de nicho, apoyada en lo que YouTube sí dice: no insistir en lo que no gustó.
 6. Lo que queda por comprobar: si el canal ya tiene el «research feed» en Studio (lo ve Keter) y qué define el video de
    nichos del dueño.
+
+## 9. Evaluación del «video de nichos» que el dueño le envió a Keter
+
+**Qué es:** no es un video, es un carrusel de 7 partes de soysebasnajera en Instagram
+(https://www.instagram.com/p/DgQxiitkRoe/ , publicado el 2026-11-27). Lo leyó Keter el 2026-12-04; su informe y las
+imágenes están en Drive, «Canal YouTube - Entregas/2026-12-04 Nichos soysebasnajera (Keter)». El Motor lo evalúa con el
+informe de Keter, sin haber visto las imágenes.
+
+**Qué trae:** doce «nichos», cada uno con un canal de ejemplo y tres cifras de NexLev: pago por mil en video largo,
+ingresos y vistas de 30 días. Una sola definición: «El nicho pone el precio de cada vista». No define subnicho ni
+micronicho, no da método ni umbrales (los deja para una clase aparte) y no dice la fecha de las capturas.
+
+**Contra el método de la sección 7b del motor:**
+
+| Qué pide el motor | Qué da el carrusel | Veredicto |
+|---|---|---|
+| Demanda medida (puerta P1): Trends y autocompletado, con fecha | Nada. Son canales que ya existen: oferta | No pasa. Ningún nicho de la lista entra como candidato por estar ahí |
+| Tendencia (regla del dueño del 2026-12-04) | Una foto de 30 días sin fecha | No sirve para seguir tendencias |
+| Pago documentado (M) | Estimaciones de NexLev sobre canales ajenos **[proveedor]**; NexLev no dice cómo calcula el pago por mil | No sube M. Las estimaciones de terceros no cuentan como caso documentado |
+| Nivel de detalle | Doce rubros de video largo, sin rostro | Son **categorías**, el nivel más alto; no hay ningún subnicho ni micronicho |
+| Público del canal (E) | Finanzas, inversión, negocios, economía | Encaja mal con el tramo de 13 a 17 que mide el canal; sin dato a favor |
+
+**Una comprobación propia:** en nueve de los doce canales, los ingresos son casi exactamente vistas × pago por mil
+(diferencia de 10 % o menos). No son dos datos: el ingreso se calcula a partir del otro. En los tres restantes no
+cuadra: uno muestra cerca de 2,8 veces lo que daría esa cuenta, otro 1,4 veces y otro poco más de un tercio. La
+herramienta no explica la diferencia (puede ser mezcla de Shorts y video largo). Ninguna de las cifras es una medición.
+
+**Casos que presenta:** una captura de Studio de un canal ajeno de septiembre de 2025, otra sin canal ni periodo y una
+afirmación sin dato. Ninguno trae URL ni forma de comprobarlo: no cuentan.
+
+**Qué sí sirve:**
+
+1. **Coincide en dirección con el estudio de pago del equipo:** finanzas arriba (los dos pagos por mil más altos de la
+   lista son de inversión y finanzas personales) y las estadísticas en gráficas abajo. No agrega evidencia nueva, pero
+   no contradice la tabla.
+2. **La frase vale para video largo, no para Shorts.** El motor ya lo separa: en Shorts el nicho casi no cambia el
+   ingreso y por eso M pesa 15 en Short y 30 en video largo.
+3. **Como lista de dónde barrer.** Cuatro rubros caben en lo que Tin & Tan ya hace (explicar con hechos lo que la gente
+   mira) y pasan por el tramo de 13 a 17: estadísticas en gráficas, ingeniería e infraestructura, animales y noticias
+   de IA. Entran al próximo barrido como temas a medir, igual que cualquier otro: tema corto en Trends, «Rising»,
+   autocompletado y recién entonces puntuación.
+
+**Lo que falta de esa fuente:** la clase de 15 minutos donde estaría el método. No se pidió (había que comentar en la
+publicación, y eso es del dueño).
