@@ -1648,3 +1648,12 @@ Producción llevarlas al motor, y del Generador el paso del método 1.
   de animación y en reposo el diseño no cambia. Se le informa al dueño; si objeta, se retiran.
 - **Voces:** las de Kokoro que eligió el Motor no entran a las fichas hasta la revisión de Producción.
 - 0 créditos.
+
+### 2026-12-05 — Motor: integrado `personajes/JUGADAS.md` del Creador; corrección del proyectil
+
+- Corregido motor 9f.1: el proyectil es **solo tinta**; el lápiz nunca es proyectil ni arma (ficha del rival).
+  **Producción:** aplica a tu banco de jugadas.
+- Reparto de jugadas por papel (Tan abre y coloca, Tin cierra, el rival nunca remata; un remate por pelea) → columnas
+  «pega/recibe» de la tabla del anexo B. Poses de vuelo y permisos de animación con límite ya están en las fichas
+  (commit fb06b3a): Producción puede usar los tres cambios dentro de esos límites.
+
