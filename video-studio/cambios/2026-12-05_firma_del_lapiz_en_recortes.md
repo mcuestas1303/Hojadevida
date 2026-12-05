@@ -22,7 +22,7 @@ el primer segundo). Pegarle la entrada completa de la firma le quita ese primer 
 | Pieza | Firma |
 |---|---|
 | Video largo | Completa, sin cambios: el lápiz regresa al abrir y Tan lo lanza al cerrar |
-| Short recortado | El lápiz **ya está en el aire en el primer fotograma** y **vuelve a salir en el último**, dentro de la acción del bloque (en la pelea el lápiz es el arma). No se añade ninguna toma |
+| Short recortado | El lápiz **ya está en el aire en el primer fotograma** y **vuelve a salir en el último**, dentro de la acción del bloque (el lápiz es herramienta, nunca arma: `personajes/JUGADAS.md`; Tan lo atrapa al empezar y lo lanza al terminar, sin que golpee a nadie). No se añade ninguna toma |
 | Short original (no recortado) | Sin cambios |
 
 ## Qué toca de lo ya definido
@@ -30,6 +30,8 @@ el primer segundo). Pegarle la entrada completa de la firma le quita ese primer 
 - `FIRMA_LAPIZ_BUMERAN.md`: una variante nueva («dentro de la acción»), junto a «con retorno» y «sin retorno».
 - `PARAMETROS.md`: la fila de la firma.
 - Biblia del universo: no contradice que haya un solo lápiz.
+- `personajes/JUGADAS.md`: «usar el lápiz como arma» no está permitido; la variante lo respeta (corregido el 2026-12-05:
+  una versión anterior de esta solicitud decía por error que en la pelea el lápiz era el arma).
 - Nada publicado ni entregado cambia.
 
 ## Costo
