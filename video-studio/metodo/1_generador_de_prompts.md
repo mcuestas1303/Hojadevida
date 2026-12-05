@@ -30,7 +30,7 @@ El Generador no empieza sin estas seis cosas. Si falta una, la pide; no la supon
 | G6 | **Universo:** escribir la conexión que cobra y la que siembra (segundo y zona de pantalla) y anotar la fila en el registro de pistas | Generador, `supervisor-de-continuidad` | Sección del brief; registro (privado) |
 | G7 | **Prompt:** el texto de producción, con elenco, entorno, paleta, tiempos y lo que no debe verse | `director-de-prompts` | `02_prompt/prompt.md` |
 | G8 | **Controles:** `validar_prompt.py`, `revisar_texto.py`, `revisar_titulo.py`, filtro de políticas otra vez sobre el guion final, control «se entiende solo» | `director-de-prompts`, `supervisor-de-continuidad` | 0 errores, firmas |
-| G9 | **Presentar al dueño** el prompt y las fichas (en esta conversación solo se ven prompts y fichas) | Generador | Su sí, o sus ajustes por `cambios/` |
+| G9 | **Informar al dueño** del paquete: qué decidió el equipo y con qué dato o investigación. No se le pide que elija ni que apruebe el paquete (dueño, 2026-12-05: «no debo elegir nada yo; solo intervengo. Quien elige son las estadísticas y las investigaciones»). Él interviene si quiere, por `cambios/` | Generador | Informe en la conversación; sus ajustes, si los hay |
 | G10 | **Archivar y entregar:** `archivar_prompt.py`; aviso en `COORDINACION.md` con la ruta | Generador | Paquete entregado al equipo de producción |
 
 ## 3. El entregable: el paquete de prompt

@@ -206,13 +206,21 @@ especificación («sin cuadrículas», mismo fondo y mismas caras en el empalme)
 dueño; el pago activo del telescopio cae en los segundos 5 a 10 y lo revisa continuidad; la ficha del rival no recoge
 todavía la salida como humo.
 
+## Decisiones cerradas con investigación (el dueño no elige: regla del 2026-12-05)
+
+| Qué | Decisión | Qué la decide | Qué la cambiaría |
+|---|---|---|---|
+| Color del rival en el lado B (collage) | **El fucsia de siempre, `#FF2BD6`, con contorno de tinta `#141B33` de 4 px** | Canon: el rival toma el color de la hoja en que está (biblia, 2.2) y el lado B sigue siendo la hoja Noche, cuyo color fijó el dueño el 2026-11-27; cruzar el portal cambia la técnica, no la hoja. Accesibilidad: el criterio de contraste de elementos gráficos (WCAG 2.1, 1.4.11) pide 3:1 contra el color contiguo, y con el contorno el color contiguo es la tinta (≈ 5:1, cálculo del Generador a repetir con `revisar_color.py`) | Que en la prueba en teléfono el rival no se distinga del papel: entonces pasa el magenta `#C4147F` que propuso fotografía, por solicitud de cambio |
+| Cómo sale el rival | **Como dice su ficha: se borra empezando por la cabeza, y lo último de su trazo sale como humo** hacia el papel sin dibujar; deja resto (el asterisco) | Canon: ficha de `@duda` (versión 2, cerrada el 2026-12-04) y biblia 2.2 («sale por donde entra»; «lo que sale es lo último del trazo»). La identidad de un personaje no se cambia sin una razón medida, y no hay ninguna | Un dato de retención que muestre una caída en ese fotograma |
+| Entrega del paquete | Se entrega a producción sin pedir aprobación | Regla del dueño del 2026-12-05; el método 1, paso G9, pasa a «informar» | — |
+| Declaración de contenido sintético al subir | La que fija el método de metadatos del Manager de redes (quien publica) | La política de YouTube leída por el comercial exime de declarar la animación no realista; el método del Manager ya está aprobado | Un cambio de la política |
+
 ## Decisiones del dueño sobre este video
 
 | Decisión | Textual | Fecha |
 |---|---|---|
 | La firma del lápiz cierra en la variante **«sin retorno»** (`FIRMA_LAPIZ_BUMERAN.md`, 4.2): Tan lanza el lápiz, sale del cuadro y el video no hace bucle. La especificación de la firma no cambia | «Sí, sin retorno» | 2026-12-05 |
 | El otro lado del portal va en el estilo **collage** (catálogo `ESTILOS_DE_DIBUJO.md`), no en plano azul. El plano azul que había elegido el Generador no estaba entre los cinco estilos que le gustan al dueño; pasa a ser la reserva. Donde este brief dice «plano técnico» o «plano azul», léase collage sobre papel claro cuadriculado: se conservan cotas, compás y la hoja que se estira | «Cambia a collage» | 2026-12-05 |
-| La salida del rival como humo **desde los pies** (su ficha dice que se borra empezando por la cabeza) | **Sin respuesta todavía.** El prompt la lleva como propuesta marcada; no se produce así sin su sí | — |
 
 ## Lo que necesita el sí del dueño
 
