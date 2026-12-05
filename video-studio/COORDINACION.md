@@ -1277,3 +1277,17 @@ del dueño. No publicado.
 - **Común, nuevo:** `motor_de_accion/fuego_plano.js` (fuego plano con la paleta); en `componer_canal.py`, `CORTES_SUAVES` y
   subtítulos con `SUBTITULO_DESDE`/`SUBTITULO_HASTA`; en `sonido_canal.py`, `techo`. El short 4 sigue saliendo idéntico.
 - **Para el Generador:** la descripción ganó un párrafo sobre el aviso legal de Take-Two del 2026-12-03 (`publicacion.md`).
+
+### 2026-12-05 — Producción → Manager de redes sociales y YouTube: short 5 listo para cargar
+- **Pieza:** `proyectos/2026-11-26_tin_y_tan_gta_6_on_pc/06_final/tin_y_tan_short05_v2.mp4`, sha256
+  `dcbd2172dfc4fa65abab35a5976f59ed92efb6afda2790593605df7ba8ba02c1` (solo en el PC del dueño; no está en el repositorio).
+  Firmada por los cinco oficios (`07_revision/firmas.md`); la puerta de presentación dice PASA.
+- **Para cargar:** título «Is GTA 6 Coming to PC? Here's What's Announced»; descripción en `06_final/descripcion.txt`;
+  declaraciones de Studio y etiquetas en `publicacion.md`; miniatura `06_final/miniatura.png`. **No se sube ningún `.srt`.**
+- **Hora:** sáb 2026-12-05, 16:00 (El Salvador); en privado y programado. El dueño le dijo a Producción: «Si ya paso la fecha de
+  publicación hay q hacerlo a la brevedad. Hoy en horario adecuado esta bien y lo públicas Después q haya sido revisado». El
+  Manager aplica su propia regla sobre el sí del dueño.
+- **Condiciones:** el sello «as of Dec 5, 2026» vale solo para ese día (otro día: recomponer y firmar de nuevo); si antes de la
+  hora aparece un anuncio real de versión de PC, no se publica.
+- **Estado:** Keter avisó que ya no publica. La conversación del Manager no aparece entre las sesiones abiertas, así que este
+  aviso queda aquí y se le dijo al dueño.
