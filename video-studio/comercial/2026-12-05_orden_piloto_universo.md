@@ -59,7 +59,8 @@ a ver.
 
 ## 4. Apertura y cierre (instrucciones ejecutables)
 - **Apertura:** seis fotogramas con el cuadro lleno del tono del papel (#F3E9D2) **plano**: sin borde, textura, rayas ni
-  margen (no es la Hoja Día; Producción lo confirma al medir). El lápiz entra volando; la portada con el sujeto entra
+  margen (no es la Hoja Día; Producción lo confirma al medir). El lápiz entra volando; **Tan lo atrapa y se lo pasa a Tin a la vista antes del primer
+  gancho** (el lápiz cambia de mano a la vista, nunca de un plano al siguiente); la portada con el sujeto entra
   en el fotograma 7. Gancho hablado en el primer segundo. Ningún guiño en los fotogramas 0 a 7.
 - **Antes del cierre:** la llamada va antes de la parada 10. Tras el remate, **el rival termina de quedarse quieto y
   atrás antes de que empiece la rampa**. La voz dice la frase segura: «That's as far as we can see from Earth.»
@@ -126,4 +127,9 @@ Las tres contestadas el 2026-12-05 (secciones 8 y 9). Queda una sola pregunta ab
   existen (empujar, aguantar, crecer): van en el bloque A, que pasa de 1 a 1,5. El orden B, A, C, D, E no cambia.
 - No mueven el costo: el rival que no se borra, Tin y Tan opacos, los guiños de ≥ 1,5 s, los ocho momentos de golpe.
 - El tono #F3E9D2 plano se mide en el render y entra como cuenta nueva de `control_de_forma.py` (bloque C).
+
+## 11. Creador sobre la v0.2 (2026-12-05)
+Nada choca con canon. `personajes/JUGADAS.md` actualizado por el Creador: la pelea termina en el remate y el rival se
+borra o queda atrás según la orden; el lápiz cambia de mano a la vista (por eso el relevo nuevo en la apertura, sección
+4); el rival estorba en al menos una de cada cuatro paradas; Tin pega con la mano libre.
 
