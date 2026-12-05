@@ -1787,3 +1787,10 @@ E9 y E2; E1 pasa a ilustración del dato; **E3 espera la decisión del dueño**.
 `2026-12-05_hechos_tanda_02.md`, 3.5 bis. **Creador:** lo primero son las poses de vuelo, pero nadie dibuja ni produce
 hasta la orden de arranque del Motor. **Generador:** el «93 billion» del short 6 no tiene página de NASA ni ESA.
 
+### 2026-12-05 — Motor: piloto del universo, ORDEN DE ARRANQUE (v1.0)
+
+El dueño aprobó el costo del piloto (≈ 6 «pruebas», 0 créditos): «de momento si mientras sistematizamos». Los tres
+oficios dieron visto bueno a la v0.2. `comercial/2026-12-05_orden_piloto_universo.md`, sección 12: **Creador** poses de
+vuelo y acciones nuevas del rival → **Generador** paquete del bloque B → **Producción** bloque B; luego A, C, D, E. Cada
+oficio anota consumo por bloque y qué queda reutilizable. Abierto sin frenar: guiño E3 (decide el dueño).
+

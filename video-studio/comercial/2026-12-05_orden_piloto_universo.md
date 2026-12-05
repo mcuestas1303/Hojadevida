@@ -1,9 +1,8 @@
 # Orden de piloto — Tin & Tan · «Size Comparison of the Universe» · 2026-12-05
 
-> **v0.2 — con las respuestas de los tres oficios integradas. Todavía no arranca producción:** falta una decisión del
-> dueño (sección 5, guiño E3) y su visto bueno al costo (sección 8). La emite el Motor (`MOTOR_DE_CONTENIDO.md` 9b, 9e a
-> 9i). Es el segundo peldaño de la escalera de 9e: prueba corta (hecha) → **piloto** → video largo. La tanda 02 sigue en
-> espera.
+> **v1.0 — orden de arranque (2026-12-05).** El dueño aprobó el costo (≈ 6 «pruebas», 0 créditos): «de momento si
+> mientras sistematizamos». Arranca por bloques, en el orden de la sección 12. Queda abierta una sola cosa, que no
+> frena nada: el guiño E3 (sección 5). La emite el Motor (`MOTOR_DE_CONTENIDO.md` 9b, 9e a 9i). La tanda 02 sigue en espera.
 
 ## 1. En qué se basa
 - **Estadísticas del canal (lectura del 2026-12-05; cifras en `estadisticas/datos/`, que no se sube):** hay solo dos
@@ -132,4 +131,15 @@ Las tres contestadas el 2026-12-05 (secciones 8 y 9). Queda una sola pregunta ab
 Nada choca con canon. `personajes/JUGADAS.md` actualizado por el Creador: la pelea termina en el remate y el rival se
 borra o queda atrás según la orden; el lápiz cambia de mano a la vista (por eso el relevo nuevo en la apertura, sección
 4); el rival estorba en al menos una de cada cuatro paradas; Tin pega con la mano libre.
+
+## 12. Arranque por bloques (2026-12-05)
+1. **Creador:** poses de vuelo de Tin, Tan y el rival, y las tres acciones nuevas del rival (empujar, aguantar, crecer)
+   en hoja. Después, el resto de la sección 6.
+2. **Generador:** paquete del bloque B primero (pelea en el espacio, vuelo, combo aéreo, 16:9); luego A, C, D, E.
+3. **Producción:** bloque B con las poses y el paquete; el control automático pasa antes de pedir firmas y firma
+   primero continuidad. Después A, C, D, E. Un solo render completo.
+- **Topes:** ≈ 6 «pruebas» en total; quien vea que va a pasar su parte, para y avisa al Motor antes de seguir. 0
+  créditos, nada que instalar. El piloto terminado se le muestra al dueño; publicar es otra decisión.
+- **Para sistematizar (lo que pidió el dueño al aprobar):** cada oficio anota en `consumo.md` lo gastado por bloque y
+  qué pieza queda reutilizable en el banco (jugadas, poses, fondos, controles), para que el siguiente video cueste menos.
 
