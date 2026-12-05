@@ -717,6 +717,10 @@ el entorno y lleva las licencias; Producción empalma; el Generador lo escribe e
 - **Para que no se note:** contraste medido donde actúan (sobre la Tierra iluminada puede fallar: contorno o lado
   oscuro); la imagen entra por movimiento, no por fundido (destellos); el mismo grano, corrección de color y borrón de
   movimiento sobre las dos capas; sin luz realista fingida sobre los palitos.
+- **En el espacio actúan sobre el negro**, nunca encima del cuerpo iluminado (Creador, cálculo con tonos típicos, a
+  medir al bajar los archivos: sobre negro Tin ≈ 6,7, Tan ≈ 4,3 y el rival ≈ 6,3; sobre océano, nubes o el núcleo de
+  una galaxia alguno cae bajo 3:1). El astro o la galaxia ocupa como mucho medio cuadro; no se les cambia el color a
+  los personajes ni se oscurece el astro. Detalle por recurso en `entornos_reales/README.md`.
 - **Veracidad:** del sistema solar, la Vía Láctea, el Grupo Local y el universo observable vistos desde fuera **no
   existen fotos**; son ilustraciones o simulaciones, y se dice en la descripción (y en pantalla si el filtro lo pide).
 - **Costo estimado:** 1 «prueba» para imagen fija con 2–3 paradas, 1 más para clip; el primer caso no pide suelo real.
