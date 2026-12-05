@@ -59,9 +59,9 @@ python3 sonidos/sonido.py salida/eventos.json salida/sonido.wav
 ## Primer video hecho con el motor: TIN-EN-S-004 (2026-11-26)
 
 ```bash
-python3 ../proyectos/2026-11-26_tin_y_tan_what_is_gta_6/codigo/tiempos.py        # voz real → fotogramas (y guiones/tin_en_s_004.tiempos.json)
+python ../herramientas/linea_de_tiempo.py <proyecto>        # voz real → fotogramas (y guiones/tin_en_s_004.tiempos.json)
 node render.js <carpeta> 1000 c_alto_voltaje tienda_de_videojuegos 1 tin_en_s_004   # ≈ 7 min; SOLO=0,82,... graba solo esos fotogramas (≈ 30 s)
-python3 ../proyectos/2026-11-26_tin_y_tan_what_is_gta_6/codigo/audio.py <carpeta>/eventos.json
+python ../herramientas/sonido_canal.py <proyecto> <carpeta>/eventos.json
 python ../herramientas/componer_canal.py <proyecto> <carpeta>/fotogramas --video   # capa fija del canal; lo propio del video va en <proyecto>/codigo/video.py
 ```
 

@@ -1053,3 +1053,6 @@ del dueño. No publicado.
   declara sus objetos clave en `objetos: [{ nombre, obj, f0, f1 }]`.
 - **Short 5, animática v5:** control en PASA (0 fallos, 12 avisos); informe y hojas en su `07_revision/` (`*_v5*`).
 - **Pendiente:** llevar a `herramientas/` también `audio.py` y `tiempos.py` (se hace al montar el short 5). Detalle: `metodo/4_produccion_en_masa.md`.
+- **Audio y tiempos, también comunes (mismo día):** `herramientas/linea_de_tiempo.py` y `herramientas/sonido_canal.py`. Comprobados contra
+  el short 4 sin tocar su carpeta: misma voz colocada, misma línea de tiempo y mismas pistas de efectos, música y mezcla, byte a byte.
+  Un video nuevo no copia ningún programa: llena `codigo/video.py` (plantilla `plantillas/video_de_accion.py`).
