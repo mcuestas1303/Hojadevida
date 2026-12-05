@@ -1,6 +1,6 @@
 """Lo propio de este video (TIN-EN-S-005) para las herramientas comunes. Único archivo de código que se escribe por video."""
 NOMBRE = "tin_y_tan_short05"
-VERSION = "v1"
+VERSION = "v2"
 FECHA_SELLO = "Dec 5, 2026"           # PROVISIONAL (día del montaje): el día de publicar se relee el hecho y se pone esa fecha
 
 # Paleta B «Noche de tinta» en la capa fija (dirección 3b: dato papel sobre tarjeta opaca, placa cian con letra azul noche)
@@ -31,10 +31,10 @@ def datos(K, L, R, FECHA_SELLO):
     return [
         (K["K1"] + 4, 207, 404, (R(50, ("GTA 6", "subr"), " on PC:"), R(104, ("not announced", "placa")), sello), "no anunciado"),
         (K["K3"] + 4, 299, 404, (R(50, "out on:"), R(74, ("PlayStation 5", "subr")), R(74, ("Xbox Series X|S", "subr"))), "consolas"),
-        (374, 529, 404, m1, "tarjeta 1"),
-        (529, 572, 404, lambda f: m1(f) + m2(f), "tarjeta 2"),
+        (374, 497, 404, m1, "medida 1"),                             # sale antes del golpe 5: en f500–f519 tapaba la cabeza del rival
+        (529, 572, 404, lambda f: m1(f) + m2(f), "medidas"),
         (654, 699, 404, (R(50, "'GTA 6 for PC' files:"), R(92, "not from ", ("Rockstar", "subr"))), "archivos"),
-        (730, 801, 404, (R(92, ("some carry malware", "placa")), R(42, ("Malwarebytes", "subr"), ", Aug 24, 2026"), R(42, ("Huntress", "subr"), ", Sep 9, 2026")), "malware"),
+        (733, 801, 404, (R(92, ("some carry malware", "placa")), R(42, ("Malwarebytes", "subr"), ", Aug 24, 2026"), R(42, ("Huntress", "subr"), ", Sep 9, 2026")), "malware"),
         (K["K6"] + 4, 893, 404, (R(50, ("GTA 6", "subr"), " on PC:"), R(100, ("no official date", "placa")), sello), "sin fecha"),
     ]
 
@@ -58,7 +58,7 @@ LINEAS = [
     ("5", "Tan", "How long last time?", "¿Cuánto tardó la vez pasada?", TAN, [(3.537, 4.980, None)], None),
     ("6", "Tin", "GTA 5 took about a year and a half to reach PC.", "GTA 5 tardó cerca de un año y medio en llegar a PC.", TIN, [(15.975, 18.936, None)], None),
     ("7", "Tan", "Subscribe for facts, checked.", "Suscríbete: aquí los datos van comprobados.", TAN, [(5.711, 7.089, None), (7.341, 7.910, 0.10)], None),
-    ("8", "Tin", "Red Dead Redemption 2: about a year.", "Red Dead Redemption 2: cerca de un año.", TIN, [(19.449, 21.472, None)], None),
+    ("8", "Tin", "Red Dead Redemption 2: about a year.", "Red Dead Redemption 2: cerca de un año.", TIN, [(19.449, 21.472, None)], None),
     ("9", "Tin", "Files that say 'GTA 6 for PC' are not from Rockstar.", "Los archivos que dicen ser “GTA 6 para PC” no son de Rockstar.", TIN,
      [(21.844, 22.739, None), (23.057, 24.837, 0.05), (25.387, 25.919, 0.05), (26.132, 26.896, 0.04)], None),
     ("10", "Tin", "Some carry malware.", "Algunos traen programas maliciosos.", TIN, [(27.872, 29.331, None)], None),
@@ -66,7 +66,9 @@ LINEAS = [
     ("12", "Tin", "No official PC date. As of today.", "No hay fecha oficial para PC. A hoy.", TIN, [(30.239, 31.693, None), (32.343, 33.148, 0.22)], 0.04),
 ]
 QUITADA = ("4", "Tin", "It's on PlayStation 5 and Xbox Series X and S.", (5.882, 9.954))
-SUBTITULO_DESDE = {"9": 600}          # la línea 9 empieza durante la caída del telescopio (P-006): su subtítulo espera a que termine
+SUBTITULO_DESDE = {"9": 600, "10": 728}   # 10: sin subtítulo en la explosión (f695–f727)
+CORTES_SUAVES = (330,)                # el corte del primer plano al plano general saltaba 40,1 de luz (límite 40): un fotograma de mezcla
+SUBTITULO_HASTA = {"9": 695}          # la línea 9 empieza durante la caída del telescopio (P-006): su subtítulo espera a que termine
 
 
 def plan(d, corte, G=RESPIRO):
@@ -125,5 +127,6 @@ def sonido(K, L):
         musica="tic", tic=dict(desde=30, hasta=K["KR"] - 8, vuelve=724, ultimo=869),
         tope_bajo_voz=-30,                                        # ningún efecto tapa un nombre o una cifra dicha
         niveles={"implosion": -28, "cola_explosion": -28},        # la implosión cae sobre «No official PC date»
-        ganancias={"7": 3.0, "11": -2.0},                         # medido: la 7 de Tan salió ≈ 3,5 dB por debajo; la 11, ≈ 2 dB por encima
+        techo=-3.0,                                               # el mp4 medía −0,3 dBTP con −1,6 (revisión de sonido v1, B1)
+        ganancias={"7": 6.0, "11": -2.0},                         # medido: la 7 de Tan salió ≈ 3,5 dB por debajo; la 11, ≈ 2 dB por encima
     )

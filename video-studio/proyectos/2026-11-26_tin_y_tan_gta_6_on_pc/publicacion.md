@@ -114,12 +114,14 @@ una cuarta opción, «…What We Know So Far»: pasa con 1 aviso (M6, «So» en 
 
 ## Descripción (inglés)
 
-La fecha «as of November 27, 2026» es la de la última lectura y se cambia por la de la relectura del 2026-12-04 (primera línea y
-descargo). Primera línea: la respuesta fechada (lo pide la dirección, sección 8). Segunda: qué entrega el video. 3.664 bytes
+La fecha «as of December 5, 2026» es la de la relectura del día de publicar (2026-12-05: página de Rockstar, lista de notas de
+Take-Two y Wikipedia; el resto de las fuentes conserva su fecha de lectura). **Añadido ese día:** el párrafo del aviso legal de
+Take-Two (GitHub, 2026-12-03), que varios medios leyeron como confirmación de una versión de PC; se dice lo que el aviso dice y lo
+que no, sin enlazar nada del port no autorizado. Primera línea: la respuesta fechada (lo pide la dirección, sección 8). Segunda: qué entrega el video. 4.253 bytes
 (el límite de YouTube es 5.000); 3 hashtags.
 
 ```text
-Is GTA 6 coming to PC? Not announced: Rockstar and Take-Two have not announced a PC version, a date or system requirements, as of November 27, 2026.
+Is GTA 6 coming to PC? Not announced: Rockstar and Take-Two have not announced a PC version, a date or system requirements, as of December 5, 2026.
 Tin and Tan check it, add how long the last two Rockstar games took to reach PC, and say why files that claim to be "GTA 6 for PC" are not from Rockstar.
 
 What the video says:
@@ -129,13 +131,17 @@ What the video says:
 - Red Dead Redemption 2 took about a year: October 26, 2018 on consoles, November 5, 2019 on Windows. The count starts from its first Windows release.
 - Files that say "GTA 6 for PC" are not from Rockstar. Security companies have documented fake GTA 6 downloads that carry malware. Don't download them.
 
+New since the video was written:
+- On December 3, 2026, GitHub published a legal notice from Take-Two about an unauthorized PC build, which uses the words "prior to Take-Two's commercial release". Some outlets read that as a sign that a PC version is planned. It is a legal notice, not an announcement: it gives no date, no store page and no system requirements. Rockstar's page still does not mention PC (read December 5, 2026).
+
 Also good to know, not said in the video:
 - GTA 6 is rated M (Mature 17+) by the ESRB: seventeen and over.
 - PlayStation asks for at least 212 GB of free space on PS5. There are no official PC requirements. Steam lists 125 GB of storage for GTA 5 and 150 GB for Red Dead Redemption 2. These measure different things (free space asked on a console, storage asked on PC), so they are not a forecast.
 - Steam shows April 13, 2015 for GTA 5 on PC (573 days) and December 5, 2019 for Red Dead Redemption 2 (405 days). The video uses the dates from Wikipedia and says "about a year" for the second game because of this difference.
 
 Sources, all read on November 27, 2026 unless noted:
-- Platforms and no mention of PC or Windows (Rockstar Games): https://www.rockstargames.com/VI
+- Platforms and no mention of PC or Windows (Rockstar Games, read again December 5, 2026): https://www.rockstargames.com/VI
+- Take-Two legal notice of December 3, 2026 (published by GitHub in its public record of copyright notices; read December 5, 2026)
 - Release on November 19, 2026 (Take-Two, list of press releases; PlayStation): https://www.take2games.com/ir/press-releases and https://www.playstation.com/en-us/games/grand-theft-auto-vi/
 - 212 GB of free space on PS5 (PlayStation): same PlayStation page
 - Release dates of GTA 5 and Red Dead Redemption 2 (Wikipedia): https://en.wikipedia.org/wiki/Grand_Theft_Auto_V and https://en.wikipedia.org/wiki/Red_Dead_Redemption_2
@@ -147,7 +153,7 @@ Sources, all read on November 27, 2026 unless noted:
 
 Subscribe to Tin & Tan. We check the facts.
 
-Tin & Tan is an independent channel. Not affiliated with, endorsed by, or sponsored by Rockstar Games, Take-Two Interactive, Sony Interactive Entertainment (PlayStation) or Microsoft (Xbox). Grand Theft Auto, GTA, Rockstar Games, Take-Two Interactive, PlayStation and Xbox are trademarks of their respective owners and are named only to say what this video is about. No footage, images, music or characters from the game are used. This channel does not link to, host or support unofficial or pirated versions of any game. Rated M (Mature 17+) by the ESRB. Facts as of November 27, 2026.
+Tin & Tan is an independent channel. Not affiliated with, endorsed by, or sponsored by Rockstar Games, Take-Two Interactive, Sony Interactive Entertainment (PlayStation) or Microsoft (Xbox). Grand Theft Auto, GTA, Rockstar Games, Take-Two Interactive, PlayStation and Xbox are trademarks of their respective owners and are named only to say what this video is about. No footage, images, music or characters from the game are used. This channel does not link to, host or support unofficial or pirated versions of any game. Rated M (Mature 17+) by the ESRB. Facts as of December 5, 2026.
 
 #GTA6 #GTA6PC #TinAndTan
 ```

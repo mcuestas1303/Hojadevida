@@ -321,7 +321,7 @@ def main():
     guardar(SAL / "_m.wav", mezcla)
     l, p = medir(SAL / "_m.wav")
     mezcla *= db(-14.0 - l)
-    techo = db(-1.6)
+    techo = db(CFG.get("techo", -1.6))      # el AAC sube el pico real ≈ 1,2 dB: un video nuevo declara techo=-3.0
     if np.abs(mezcla).max() > techo:             # limitador suave solo en los picos (la explosión)
         s = np.abs(mezcla) > techo * 0.8
         mezcla[s] = np.sign(mezcla[s]) * (techo * 0.8 + (techo * 0.2) * np.tanh((np.abs(mezcla[s]) - techo * 0.8) / (techo * 0.2)))

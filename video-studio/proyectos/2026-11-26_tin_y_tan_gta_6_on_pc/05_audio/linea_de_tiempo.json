@@ -174,7 +174,7 @@
    "id": "8",
    "quien": "Tin",
    "texto": "Red Dead Redemption 2: about a year.",
-   "es": "Red Dead Redemption 2: cerca de un año.",
+   "es": "Red Dead Redemption 2: cerca de un año.",
    "f0": 486,
    "f1": 543,
    "dura_f": 57,
@@ -222,7 +222,8 @@
      26.896
     ]
    ],
-   "sub_f0": 600
+   "sub_f0": 600,
+   "sub_f1": 695
   },
   {
    "id": "10",
@@ -241,7 +242,8 @@
      27.872,
      29.331
     ]
-   ]
+   ],
+   "sub_f0": 728
   },
   {
    "id": "11",

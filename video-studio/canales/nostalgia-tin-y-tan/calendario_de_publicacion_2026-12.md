@@ -17,7 +17,7 @@
 | # | Fecha (hora de El Salvador) | Video | Tema | Por qué esa fecha |
 |---|---|---|---|---|
 | H01 | **vie 2026-11-27, 16:00** (adelantado; era mié 2026-12-02) | Short 4 | **What is GTA 6?** (aprobado) | GTA 6 domina las búsquedas y va bajando: cuanto antes. **Adelantado por el dueño el 2026-11-27** («Sí, adelántalo», vía el Manager de redes): se sube en privado y se programa para esa hora. El miércoles 2026-12-02 queda libre como reserva para un tema urgente del radar; H02 y los siguientes no se mueven |
-| H02 | vie 2026-12-04, 16:00 | Short 5 | radar | — |
+| H02 | **sáb 2026-12-05, 16:00** (era vie 2026-12-04) | Short 5 | **Is GTA 6 Coming to PC? Here's What's Announced** | La pieza no estaba firmada el 12-04. Dueño, 2026-12-05: «Si ya pasó la fecha de publicación hay que hacerlo a la brevedad. Hoy en horario adecuado está bien». Los huecos siguientes no se mueven |
 | H03 | dom 2026-12-06, 16:00 | Short 6 | radar | — |
 | H04 | mar 2026-12-08, 16:00 | Short 7 | The Game Awards, previa (propuesto) | La ceremonia es el 12-10; el interés sube esa misma semana |
 | H05 | vie 2026-12-11, 16:00 | Short 8 | The Game Awards, resultado (propuesto) | El pico es del día de la ceremonia a 2 días después |

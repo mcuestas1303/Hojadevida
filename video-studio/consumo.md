@@ -108,4 +108,4 @@ Faltan: revisión del equipo de producción, escucha del audio, ajustes y public
 | Short 4, versión 2 (encuadre: cámaras, techo, acción secundaria, dos renders completos y controles; una bifurcación, tokens sin medir) | sin medir | 0 |
 | Short 5 (GTA 6 on PC): animática v0 a v5 en el motor, cadena de un comando, control ampliado y capa común del canal (tokens sin medir); voz | sin medir | 2,9 (voz de Tin 2,1 y de Tan 0,7; la de Tin salió sin su primera línea, regenerada aparte por 0,1) |
 | Short 5: voz real colocada en la animática v5, render (930 f en 1 212 s), composición en paleta de noche, sonido y video v1; herramientas comunes ampliadas | sin medir | 0 |
-
+| Short 5: v2 (un render de 930 f, composición y sonido) y dos rondas de firma de los cinco oficios | ≈ 1,3 M (agentes: v1 ≈ 0,66 M; v2 ≈ 0,61 M, casi todo relectura del contexto de cada agente) | 0 |

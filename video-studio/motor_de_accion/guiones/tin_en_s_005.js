@@ -12,6 +12,7 @@
 //  3. Plano 2: general desde el lado de Tan (la alternativa que deja fotografía al subjetivo).
 // Las jugadas salen del banco (motor_de_accion/jugadas.js).
 import { banco } from '../jugadas.js';
+import { fuegoPlano } from '../fuego_plano.js';
 export const FICHA = { id: 'tin_en_s_005', entorno: 'patio_tienda_de_computadoras', paleta: 'b_noche_de_tinta', creado: '2026-11-27', estado: 'animática v4' };
 
 export async function guion(m) {
@@ -177,6 +178,10 @@ export async function guion(m) {
   const paquete = caja(0.6, 0.5, 0.55, 0xff2bd6, 0.07); paquete.visible = false; escena.add(paquete);      // v4: en el fucsia del rival, para que no se confunda con las torres caídas
   const telescopio = caja(0.55, 0.14, 0.14, C.utileria, 0.05); telescopio.visible = false; escena.add(telescopio);
   const CAJA_DE = [-1.0, -3.1], CAJA_A = [0.6, -2.8], TEL = E.telescopio;
+  // fuego plano del canal (núcleo y borde de la paleta): el fuego pequeño de las cajas de la derecha y la bola del pico
+  const FU = fuegoPlano(m, 5005);
+  FU.llama(2.8, 0.45, -4.35, f => f < 346 ? 0 : f < 831 ? 1.0 * EASE.back(entre(f, 346, 353)) * (f >= 700 && f < 733 ? 0.6 : 1) : 1.0 * (1 - entre(f, 831, 836)));
+  FU.bola(CAJA_A[0], 0.75, CAJA_A[1], 713, { crece: 10, enfria: 4, de: 0.9, a: 2.3 });
   const CONTACTOS = [];
   function contacto(nombre, quien, parte, donde = 'pecho', tam = 0.6, n = 6, hacia = 0.75) {
     const a = personajes[quien], g = (parte === 'arma' ? a.armaMundo : parte === 'pie' ? a.pieMundo : parte === 'hombro' ? a.pechoMundo : a.manoMundo).clone();
@@ -209,7 +214,8 @@ export async function guion(m) {
     [596, () => { marca('trazo_de_tinta'); paquete.visible = true; }], [612, () => marca('paquete_desliza')],
     [KB, () => { marca('bloqueo_tinta'); const p = J.puntoDeBloqueo(tin.armaMundo.toArray(), tan.manoMundo.toArray()); estrella(V(...p), 0.4); CONTACTOS.push({ nombre: 'bloqueo', quien: 'tin', parte: 'regla sobre la muñeca de Tan', a_cabeza_u: +Math.min(V(...p).distanceTo(tin.cabezaMundo), V(...p).distanceTo(tan.cabezaMundo)).toFixed(3), estrella_px: window.proyecta(...p).map(Math.round) }); window.MEDIDAS.contactos = CONTACTOS; }],
     [KR, () => { marca('toque_regla'); estrella(V(CAJA_A[0], 0.5, CAJA_A[1]), 0.35); }],
-    [702, () => { marca('explosion'); paquete.visible = false; onda(CAJA_A[0], CAJA_A[1], 0.4, 5.5, 0.5); mancha(CAJA_A[0], CAJA_A[1], 1.1, 0.5); polvo(CAJA_A[0], 0.4, CAJA_A[1], 16, 2.6); }],
+    [702, () => { marca('explosion'); paquete.visible = false; onda(CAJA_A[0], CAJA_A[1], 0.4, 5.5, 0.5); mancha(CAJA_A[0], CAJA_A[1], 1.1, 0.5); }],
+    [723, () => polvo(CAJA_A[0], 0.5, CAJA_A[1], 14, 2.6)],                                      // el humo llega cuando el fuego se enfría
     [726, () => marca('cola_explosion')],
     [K6 - 1, () => marca('regla_golpe')], [K6, () => { contacto('golpe 6', 'tin', 'arma', 'cabeza', 0.55, 5); Z.pestana.marca(2); marca('asterisco_tic'); }],
     [814, () => { marca('implosion'); onda(-0.4, -2.9, 3.4, 0.15, 0.5); }], [819, () => onda(-0.4, -2.9, 2.6, 0.15, 0.42, 0.6)], [824, () => onda(-0.4, -2.9, 1.9, 0.15, 0.3, 1.1)],
@@ -225,6 +231,7 @@ export async function guion(m) {
   anima(344, 352, u => { Z.farol.grupo.rotation.z = 0.14 * EASE.back(u); });                                                                    // farol torcido 8°
   let hechoAnim = new Set();
   function cadaCuadro(f) {
+    FU.cuadro(f);
     for (const [i, [f0, f1, fn]] of animados.entries()) { if (f >= f0 && f <= f1) fn(entre(f, f0, f1)); else if (f > f1 && !hechoAnim.has(i)) { fn(1); hechoAnim.add(i); } }
     if (paquete.visible) { const u = EASE.out(entre(f, 612, 641)); paquete.position.set(lerp(CAJA_DE[0], CAJA_A[0], u), 0.23, lerp(CAJA_DE[1], CAJA_A[1], u)); }
     telescopio.visible = f >= 576;

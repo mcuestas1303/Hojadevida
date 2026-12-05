@@ -252,3 +252,20 @@ El control ya no vive en `codigo/` de este proyecto: es `herramientas/control_en
   efecto que empieza bajo la voz queda en −30 dBFS o menos.
 - **Estado:** video v1 armado con audio en `06_final/` (no se sube al repositorio). **Ninguna persona lo ha visto ni oído. No está
   firmado por los cinco oficios y no ha pasado la puerta de presentación.**
+
+## Decisiones del equipo — producción, 2026-12-05 (v2, firmas y publicación)
+
+- **La v1 recibió CORREGIR de los cinco oficios y se rehízo una vez (v2), sin créditos.** Fuego con colores de fuego, plano, en una
+  pieza común (`motor_de_accion/fuego_plano.js`); cuerpo del rival en fucsia como su cabeza (`escena.html`); la tarjeta «574 days»
+  sale en f497 para no tapar la cabeza del rival; techo de la mezcla a −3 dB (pico real del mp4 −1,5 dBTP, −14,4 LUFS) y línea 7 con
+  +6 dB; subtítulo 9 fuera desde f695 y subtítulo 10 desde f728 (sin texto en la explosión); dato de malware en f733.
+- **Un fotograma de mezcla en el corte de f330** (`CORTES_SUAVES`, opción común del compositor). Con el rival en fucsia el salto de
+  luz de ese corte medía 40,1 contra un límite de 40; con la mezcla el mayor salto del video es 29,6. Es una excepción medida a
+  «solo cortes secos».
+- **Se aceptan, sin bloquear:** humo de f732–f744 azul grisáceo de la paleta B (no pardo); «GTA / 6» partido en el subtítulo 9
+  (unido no cabe en dos renglones); 32 fotogramas sin dato entre f497 y f528; audio casi mudo en f197–f287 y f540–f578.
+- **Hechos releídos el día de publicar.** Rockstar sigue sin mencionar PC. Un aviso legal de Take-Two (GitHub, 2026-12-03) habla de
+  una versión de PC no autorizada «prior to Take-Two's commercial release»; hay medios que lo leen como confirmación. No es anuncio
+  ni trae fecha: las frases del video siguen siendo ciertas y la descripción lo cuenta. Si aparece un anuncio real, no se publica.
+- **Estado:** `06_final/tin_y_tan_short05_v2.mp4` (`dcbd2172dfc4`) firmado por los cinco oficios; la puerta de presentación dice
+  PASA. Publicación: sáb 2026-12-05, 16:00, por instrucción del dueño. **Ninguna persona lo ha visto ni oído todavía.**

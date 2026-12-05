@@ -211,7 +211,7 @@ def partir(texto, tam, tope):
     """Uno o dos renglones equilibrados (sin palabra huérfana)."""
     if ancho(texto, tam) <= tope:
         return [texto]
-    pal = texto.split()
+    pal = texto.split(" ")                  # el espacio duro ( ) no se parte: «Redemption 2»
     cortes = [(max(ancho(" ".join(pal[:i]), tam), ancho(" ".join(pal[i:]), tam)), i) for i in range(1, len(pal))]
     _, i = min(cortes)
     return [" ".join(pal[:i]), " ".join(pal[i:])]
@@ -237,7 +237,7 @@ def subtitulos(base, f):
     ls = TL["lineas"]
     for i, l in enumerate(ls):
         sig = ls[i + 1]["f0"] if i + 1 < len(ls) else N
-        a, b = max(l.get("sub_f0", l["f0"]), 30), min(l["f1"] + 4, K["cierre"], sig)      # sale cuando entra el siguiente: nunca dos a la vez
+        a, b = max(l.get("sub_f0", l["f0"]), 30), min(l.get("sub_f1", l["f1"] + 4), K["cierre"], sig)      # sale cuando entra el siguiente: nunca dos a la vez
         if a <= f < b:
             img = panel_subtitulo(l["es"])
             pegar(base, img, (W - img.width) / 2, (BANDA[0] + BANDA[1]) / 2 - img.height / 2)
@@ -306,6 +306,8 @@ def efectos_post(img, f):
 
 def fotograma(carpeta, f, medidas=None):
     img = Image.open(carpeta / f"f_{f:04d}.jpg").convert("RGB")
+    if f in getattr(V, "CORTES_SUAVES", ()) and f > 0:     # corte con un fotograma de mezcla: parte en dos un salto de luz de pantalla completa
+        img = Image.blend(Image.open(carpeta / f"f_{f - 1:04d}.jpg").convert("RGB"), img, 0.5)
     firma = f < 30 or f >= K["cierre"]
     borra = (40, 110, 50)[f - (K["cierre"] - 2)] if K["cierre"] - 2 <= f <= K["cierre"] else 0     # el borrón de 3 f de la firma
     if firma:

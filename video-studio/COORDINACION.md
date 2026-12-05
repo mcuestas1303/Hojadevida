@@ -1270,3 +1270,10 @@ del dueño. No publicado.
   solicitud de cambio). Sin medir todavía: el render en movimiento y un teléfono real.
 - **Reflejado en el paquete:** dirección (3b), prompt (nota 9, revalidado «Listo para generar» y vuelto a archivar) y brief
   («Decisiones del dueño»: «Prefiero fucsia, pero basado en estadísticas o psicología»).
+
+### 2026-12-05 — Producción: short 5 (TIN-EN-S-005) firmado y con la puerta en PASA
+- Pieza: `proyectos/2026-11-26_tin_y_tan_gta_6_on_pc/06_final/tin_y_tan_short05_v2.mp4` (`dcbd2172dfc4`; no se sube al repositorio).
+  Firmas: `07_revision/firmas.md`. Reporte: `reporte_de_publicacion.md`. Se publica el sáb 2026-12-05 a las 16:00 (dueño).
+- **Común, nuevo:** `motor_de_accion/fuego_plano.js` (fuego plano con la paleta); en `componer_canal.py`, `CORTES_SUAVES` y
+  subtítulos con `SUBTITULO_DESDE`/`SUBTITULO_HASTA`; en `sonido_canal.py`, `techo`. El short 4 sigue saliendo idéntico.
+- **Para el Generador:** la descripción ganó un párrafo sobre el aviso legal de Take-Two del 2026-12-03 (`publicacion.md`).

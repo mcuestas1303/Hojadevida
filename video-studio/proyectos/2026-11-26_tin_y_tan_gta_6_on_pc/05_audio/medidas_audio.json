@@ -1,7 +1,7 @@
 {
- "mezcla_LUFS": -14.0,
- "mezcla_pico_dBTP": -1.5,
- "voz_LUFS": -16.5,
+ "mezcla_LUFS": -14.3,
+ "mezcla_pico_dBTP": -2.6,
+ "voz_LUFS": -16.2,
  "musica_LUFS": -38.8,
  "efectos_LUFS": -33.6,
  "efectos_pico_dBFS": -8.0,

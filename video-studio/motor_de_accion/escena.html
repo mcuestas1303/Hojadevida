@@ -138,7 +138,8 @@ class Personaje {
     if (extra && extra.aplasta) { g.translate(CAD[0], CAD[1] + e.bajo * U); g.scale(1 + 0.5 * extra.aplasta, 1 - 0.6 * extra.aplasta); g.translate(-CAD[0], -(CAD[1] + e.bajo * U)); }
     const px = p => [CAD[0] + p[0] * U, CAD[1] + p[1] * U];
     const traza = (pts, alfa) => {
-      g.globalAlpha = alfa; g.strokeStyle = C.linea; g.fillStyle = C.linea; g.lineWidth = pr.g * U; g.lineCap = 'round'; g.lineJoin = 'round';
+      const tinta = this.id === 'duda' ? (C.rival || C.linea) : C.linea;     // el rival va entero en su color (en la hoja Noche, fucsia: cambios/2026-11-27)
+      g.globalAlpha = alfa; g.strokeStyle = tinta; g.fillStyle = tinta; g.lineWidth = pr.g * U; g.lineCap = 'round'; g.lineJoin = 'round';
       g.beginPath(); pts.forEach((p, i) => { const q = px(p); i ? g.lineTo(q[0], q[1]) : g.moveTo(q[0], q[1]); }); g.stroke();
     };
     const parte = (es, alfa) => {

@@ -93,16 +93,29 @@
    ]
   },
   {
-   "dato": "tarjeta 1",
+   "dato": "medida 1",
    "entra": 374,
    "quieto_desde": 379,
-   "sale": 529,
-   "quieto_f": 147,
+   "sale": 497,
+   "quieto_f": 115,
    "caja": [
     100,
     415,
     868,
     629
+   ]
+  },
+  {
+   "dato": "medidas",
+   "entra": 529,
+   "quieto_desde": 534,
+   "sale": 572,
+   "quieto_f": 35,
+   "caja": [
+    100,
+    415,
+    868,
+    854
    ]
   },
   {
@@ -120,10 +133,10 @@
   },
   {
    "dato": "malware",
-   "entra": 730,
-   "quieto_desde": 735,
+   "entra": 733,
+   "quieto_desde": 738,
    "sale": 801,
-   "quieto_f": 63,
+   "quieto_f": 60,
    "caja": [
     100,
     428,
@@ -163,8 +176,8 @@
   ],
   "max_cambios_en_1_s": 2,
   "segundo_del_maximo": 3.33,
-  "mayor_salto_de_luminosidad": 39.8,
-  "segundo_del_mayor_salto": 11.0,
+  "mayor_salto_de_luminosidad": 29.6,
+  "segundo_del_mayor_salto": 9.87,
   "saltos_a_pantalla_completa": [],
   "limites": {
    "umbral": 10.0,

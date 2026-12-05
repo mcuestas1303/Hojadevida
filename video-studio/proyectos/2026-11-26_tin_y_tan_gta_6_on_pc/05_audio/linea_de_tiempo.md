@@ -11,7 +11,7 @@ regeneran). Cada línea al 110 % (`atempo=1.10`), pausas internas cerradas, resp
 | 5 | Tan | 288 | 330 | 9.60 | 42 | How long last time? | ¿Cuánto tardó la vez pasada? |
 | 6 | Tin | 338 | 421 | 11.27 | 83 | GTA 5 took about a year and a half to reach PC. | GTA 5 tardó cerca de un año y medio en llegar a PC. |
 | 7 | Tan | 423 | 481 | 14.10 | 58 | Subscribe for facts, checked. | Suscríbete: aquí los datos van comprobados. |
-| 8 | Tin | 486 | 543 | 16.20 | 57 | Red Dead Redemption 2: about a year. | Red Dead Redemption 2: cerca de un año. |
+| 8 | Tin | 486 | 543 | 16.20 | 57 | Red Dead Redemption 2: about a year. | Red Dead Redemption 2: cerca de un año. |
 | 9 | Tin | 579 | 694 | 19.30 | 115 | Files that say 'GTA 6 for PC' are not from Rockstar. | Los archivos que dicen ser “GTA 6 para PC” no son de Rockstar. |
 | 10 | Tin | 724 | 766 | 24.13 | 42 | Some carry malware. | Algunos traen programas maliciosos. |
 | 11 | Tan | 768 | 807 | 25.60 | 39 | Don't download them. | No los descargues. |
