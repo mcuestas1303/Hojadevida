@@ -126,3 +126,25 @@ esto está en el banco firmado** (`firmas.md` del banco sigue vacío) y ninguna 
   (salto de luz a pantalla completa). Marcas de sonido: `despegue` y `escala_<nombre>` en el fotograma en que cada una se ve.
 - Falta para (c): láminas reales, entorno espacio, poses de vuelo del Creador (`vuela`, `vuela_sube`, `planea`), más de dos
   escalas, que el remate se lea en teléfono, y el reparto de `personajes/JUGADAS.md` (Tan abre, Tin cierra, lápiz en la mano).
+
+## 9. Estado al 2026-12-05 (noche): empalme sobre imágenes reales («producir o integrar», motor 9g)
+
+Prueba: `guiones/prueba_empalme_espacio.js`; firmas: `proyectos/2026-12-05_prueba_empalme_espacio/07_revision/firmas.md`
+(puerta: PASA, vía 1). **Sigue EN PRUEBA**: nada de esto está en el banco firmado.
+
+- `despedidoPorEscalas` acepta paradas con `imagen` (recurso real) además de `pinta` (dibujada). La imagen se suma como luz sobre un
+  telón negro (regla 0.1 de `entornos_reales/README.md`). Campos por parada: `ancla`, `tapar`, `gira`, `niveles` (solo corte de
+  punto negro), `mascara` (radial a negro: sin borde), `entra` [empieza, completa] en veces la base, `sube` (entra desde abajo por
+  movimiento), `adios`, `astro` [cx, cy, r] para el control de cruces. `ritmo` reparte el alejamiento por tramos; `papel` da el
+  borde de tijera al despedido.
+- Objetos de paso (guiños): `{ nombre, imagen, parada, pos, tam, minimo, delante, relleno, gira }`. Entran deslizándose desde fuera
+  del cuadro y `gira` (grados por fotograma) los hace dar vueltas sobre sí (pedido del dueño, 2026-12-05).
+- **Nada entra por corte ni por fundido**: paradas y objetos entran por movimiento o creciendo. La entrada de una parada con `sube`
+  no debe caer en el tramo acelerado del `ritmo`: sube demasiado rápido y el control la frena.
+- **Control automático antes de pedir firmas:** `python herramientas/control_empalme.py <carpeta del render> [f0] [f1]`: bordes de
+  imagen, cruces sobre un astro, tamaño del guiño (0,6 a 1,2 cabezas ≥ 12 fotogramas), contraste ≥ 3:1 y apariciones de golpe
+  (luz nueva aislada ≤ 0,25 % del cuadro entre dos fotogramas). Si no pasa, se corrige sin gastar firma.
+- Lección de costo: las dos veces que continuidad dijo NO fue por cosas que un programa ve (cruce, borde, tamaño, aparición de un
+  fotograma). Con el control completo, la tercera vuelta aprobó a la primera en los cinco oficios (`costos/registro.csv`).
+- Pendiente: sistema solar tenue (límite: no se sube ganancia); tramo casi negro de 0,7 s antes de la galaxia; empalme sobre clip
+  de video (no solo imagen fija); Grupo Local dibujado; `control_de_forma.py` (cuentas de la orden como objetivo, no como puerta).

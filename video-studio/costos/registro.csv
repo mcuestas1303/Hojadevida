@@ -17,3 +17,10 @@ fecha,tanda,video,oficio,fase,tokens,creditos,minutos,pasadas,del_banco,nota
 2026-12-05,,prueba jugadas y escalas,produccion,consecuencia cae y rebota,,0,,1,0,idem; corrio a la primera; solo 13 fotogramas de control; sin firmar
 2026-12-05,,prueba jugadas y escalas,produccion,consecuencia despedido por escalas (2 escalas provisionales),,0,13,5,0,idem; 4 renders completos (176 a 225 s) y 3 parciales; 2 frenos del control de destellos
 2026-12-05,,prueba jugadas y escalas,produccion,firmas de los cinco oficios (2 vueltas),381000,0,6,2,0,medido: 57+73+86+85+80 mil; la primera vuelta (285 mil) dio 2 NO APROBADO
+2026-12-05,,prueba empalme espacio,produccion,empalme sobre 3 imagenes reales fijas (codigo en jugadas2.js y guion),,0,,7,0,tokens de la conversacion principal sin medir; 7 renders completos (263 a 271 s) y 6 parciales; 0 creditos
+2026-12-05,,prueba empalme espacio,produccion,control automatico control_empalme.py (bordes cruces guino contraste apariciones),,0,,3,0,sin medir; el de apariciones de golpe pidio 3 ajustes hasta separar entrar deslizandose de aparecer
+2026-12-05,,prueba empalme espacio,produccion,firmas vuelta 1 (cinco oficios; continuidad NO),264000,0,5,1,0,medido: 39+57+51+58+59 mil; costo de este NO de continuidad: 59 mil propios mas las otras cuatro firmas pagadas sobre un sha que no sirvio (205 mil)
+2026-12-05,,prueba empalme espacio,produccion,firma continuidad detenida a medias por el cambio del dueno (camioneta gira),,0,1,1,0,sin medir: se detuvo antes de terminar; el sha cambio
+2026-12-05,,prueba empalme espacio,produccion,firma continuidad vuelta 2 (NO: dos apariciones de un fotograma),77000,0,2,1,0,medido; costo de este NO: 77 mil; lo habria evitado el control de apariciones que se agrego despues
+2026-12-05,,prueba empalme espacio,produccion,firma continuidad vuelta 3 (APROBADO),33000,0,1,1,0,medido: reanudando al mismo revisor (110 mil acumulado menos 77 mil)
+2026-12-05,,prueba empalme espacio,produccion,firmas de los otros cuatro oficios sobre el sha aprobado,191000,0,1,1,0,medido: 54+50+46+41 mil; todos APROBADO a la primera

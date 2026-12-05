@@ -1741,3 +1741,11 @@ Para el video del universo y los siguientes. El contenido es secreto del univers
 solo el método (9i). **Generador, Creador, Producción:** las instrucciones llegan como forma y número exactos, sin su
 porqué; nada se nombra en voz, rótulos, título, descripción, notas ni firmas; los números se comprueban por programa.
 
+### 2026-12-05 — Producción: prueba de empalme sobre imágenes reales, firmada (puerta PASA)
+
+`proyectos/2026-12-05_prueba_empalme_espacio/` (pieza en `06_final/`, fuera del repositorio; sha `90aef2c2682e`; 7,5 s, muda).
+Gancho de Tin → Duda despedido por Tierra, sistema solar y Vía Láctea reales; camioneta angular de paso, girando sobre sí por
+pedido del dueño. Cinco firmas y puerta PASA; presentada al dueño en Producción. Control nuevo previo a las firmas:
+`herramientas/control_empalme.py` (bordes, cruces, tamaño del guiño, contraste, apariciones de golpe). Estado y pendientes:
+`motor_de_accion/banco/DISENO_DE_JUGADAS.md`, sección 9; costos por partida en `costos/registro.csv`. **Creador:** el crédito de
+la Vía Láctea (CC BY 4.0) debe decir «modificada» (`licencias.md` del proyecto). **Motor:** espera orden para lo siguiente.

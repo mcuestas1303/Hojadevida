@@ -19,6 +19,9 @@ export const ESTADOS = ['guardia', 'agachado', 'extendido', 'en_el_aire', 'tamba
 const FUERZA = { 1: { ant: 4, quieto: 2, pausa: 1, empuje: 0.25, estrella: 0.3 }, 2: { ant: 8, quieto: 6, pausa: 3, empuje: 0.6, estrella: 0.42 }, 3: { ant: 8, quieto: 6, pausa: 4, empuje: 0.8, estrella: 0.55 } };
 export const MEDIDAS2 = { jab: 0.84, gancho: 0.34, retro: 0.2, carril: 0.4 };   // distancias medidas en la prueba del 2026-12-05 (u)
 
+// Carga una imagen para una parada real o un objeto de paso (el guion debe ser async y esperar esto antes de llamar a la consecuencia).
+export const cargarImagen = url => new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => no(new Error('no carga ' + url)); i.src = url; });
+
 export function banco2(m, ids = ['tin', 'tan', 'duda']) {
   const { P, V, pista, marca, estrella, soltar, onda, mancha, grieta, personajes } = m;
   const G = {}, est = {}, lugar = {}, mira = {}, esc = {}, ultimo = {};
@@ -124,34 +127,90 @@ export function banco2(m, ids = ['tin', 'tan', 'duda']) {
     //   escalas: [{ nombre, pinta(g, lado), ancla: [ax, ay] }]  ancla = dónde vive la escala anterior dentro de esta (−0,5…0,5)
     //   razon: cuántas veces más grande es cada escala que la anterior en el dibujo; dura: fotogramas por escala.
     // La cámara sube con él; el lugar queda abajo. Deja a quien recibe «en_el_aire» (sigue alejándose): para volver hace falta otra jugada.
-    despedidoPorEscalas: (j, { escalas, dura = 56, razon = 14, altura = 60 } = {}) => {
+    //   Parada REAL (regla del dueño «producir o integrar», motor 9g): en vez de `pinta` trae `imagen` (ya cargada con cargarImagen), sobre fondo
+    //   negro; se suma como luz (el negro no tapa), entra por movimiento y no por fundido. `tapar`: rectángulos [x, y, ancho, alto] en fracción de
+    //   la imagen que se pintan de negro (rótulos). objetos: [{ imagen, parada, pos: [x, y] en fracción del lienzo de la parada, tam, delante, gira: grados por fotograma (da vueltas sobre sí, como todo lo que flota en el espacio; pedido del dueño 2026-12-05) }]
+    //   = guiños de paso (motor 9h): van pegados a su parada, así que cruzan y se encogen con ella.
+    despedidoPorEscalas: (j, { escalas, dura = 56, razon = 14, altura = 60, base = 11, finalTam = 0.45, sube = 2.6, objetos = [], papel = false, ritmo = null } = {}) => {     // ritmo: [[fracción del tiempo, fracción del alejamiento], …] para detenerse en una parada y acelerar entre dos
       const { THREE, escena, lienzo } = m, q = j.recibe, s = j.s, [x0, , z] = j.desde, L = j.L, S0 = L + 16, FIN = S0 + dura * escalas.length;
-      const xe = x0 + s * 1.3, e0 = esc[q];
-      pos(q, [L, j.desde], [L + 6, [x0 + s * 0.5, 3.2, z], 'out'], [S0, [xe, altura, z], 'in'], [FIN, [xe + s * 0.9, altura + 1.5, z], 'out']);
+      const xe = x0 + s * 1.3, e0 = esc[q], real = escalas.some(e => e.imagen);
+      pos(q, [L, j.desde], [L + 6, [x0 + s * 0.5, 3.2, z], 'out'], [S0, [xe, altura, z], real ? 'io' : 'in'], [FIN, [xe + s * 0.9, altura + 1.5, z], 'out']);
       pose(q, [L + 10, Z2.rVuela, 'out'], [S0 + 10, Z2.rBola, 'io'], [S0 + 34, Z2.rVuela, 'io'], [FIN - 20, Z2.rBola, 'io'], [FIN, Z2.rVuela, 'io']);
       G[q].escala.push([S0, e0], [FIN - 6, e0 * 0.1, 'io'], [FIN, 0.001, 'in']); G[q].visible.push([FIN, false]);   // se aleja hasta ser un punto y se borra: ese es el remate
-      EXTRAS.push({ q, f0: L, f1: FIN, giro: f => -s * 2 * Math.PI * (m.EASE.out(Math.min(1, (f - L) / (S0 - L))) * 0.75 + Math.max(0, f - S0) / 56) }, { q, f0: L, f1: S0, calcos: 3 });
+      EXTRAS.push({ q, f0: L, f1: FIN, giro: f => -s * 2 * Math.PI * (m.EASE.out(Math.min(1, (f - L) / (S0 - L))) * 0.75 + Math.max(0, f - S0) / 56) }, { q, f0: L, f1: real ? L + 8 : S0, calcos: 3 });
       // las láminas: planos detrás del despedido; todas comparten el punto donde quedó el lugar de partida
-      const base = 11, ZL = z - 7, laminas = escalas.map((e, i) => {
-        const tex = new THREE.CanvasTexture(lienzo(1024, 1024, g => e.pinta(g, 1024))); tex.colorSpace = THREE.SRGBColorSpace;
-        const malla = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.MeshBasicMaterial({ map: tex, transparent: true, depthWrite: false })); malla.visible = false; malla.renderOrder = -5 - i; escena.add(malla);
+      const ZL = z - 7, T = 4096, CONTROL = { bordes: [], cruces: [], guinos: [] }, CABEZA = 0.72;      // controles automáticos previos a las firmas (motor, ciclo de abaratar); CABEZA = diámetro de la cabeza de Tin en el mundo
+      const pintaReal = e => (g, L) => {          // la imagen entera dentro del lienzo cuadrado, rótulos tapados y bordes fundidos a negro (sumada como luz, el negro no se ve)
+        const im = e.imagen, f = Math.min(L / im.width, L / im.height), w = im.width * f, h = im.height * f, x = (L - w) / 2, y = (L - h) / 2;
+        g.fillStyle = '#000'; g.fillRect(0, 0, L, L); g.save(); if (e.gira) { g.translate(L / 2, L / 2); g.rotate(e.gira * Math.PI / 180); g.translate(-L / 2, -L / 2); } g.drawImage(im, x, y, w, h); g.restore();
+        for (const [tx, ty, tw, th] of e.tapar || []) g.fillRect(x + tx * w, y + ty * h, tw * w, th * h);
+        if (e.niveles) {                           // recorta el punto negro (ruido de fondo de la imagen) y sube la ganancia: sin esto el recuadro se ve como una losa más clara que el negro
+          const [neg, gan] = e.niveles, d = g.getImageData(0, 0, L, L), px = d.data, n0 = neg * 255;
+          for (let i = 0; i < px.length; i += 4) { const mx = Math.max(px[i], px[i + 1], px[i + 2]); if (mx <= n0) { px[i] = px[i + 1] = px[i + 2] = 0; } else { const f2 = (mx - n0) / mx * gan; px[i] = Math.min(255, px[i] * f2); px[i + 1] = Math.min(255, px[i + 1] * f2); px[i + 2] = Math.min(255, px[i + 2] * f2); } }
+          g.putImageData(d, 0, 0);
+        }
+        g.save(); g.translate(L / 2, L / 2); g.scale(w / 2, h / 2);          // máscara radial a negro: la imagen no tiene borde
+        const gr = g.createRadialGradient(0, 0, e.mascara || 0.6, 0, 0, 1); gr.addColorStop(0, 'rgba(0,0,0,0)'); gr.addColorStop(1, 'rgba(0,0,0,1)'); g.fillStyle = gr; g.fillRect(-3, -3, 6, 6); g.restore();
+        let mxB = 0; for (const [bx, by, bw, bh] of [[x, y, w, 1], [x, y + h - 1, w, 1], [x, y, 1, h], [x + w - 1, y, 1, h]]) { const d = g.getImageData(Math.round(bx), Math.round(by), Math.max(1, Math.round(bw)), Math.max(1, Math.round(bh))).data; for (let i = 0; i < d.length; i += 4) mxB = Math.max(mxB, d[i], d[i + 1], d[i + 2]); }
+        CONTROL.bordes.push({ parada: e.nombre, maximo_en_el_borde: mxB, pasa: mxB <= 4 });
+      };
+      const laminas = escalas.map((e, i) => {
+        const tex = new THREE.CanvasTexture(e.imagen ? lienzo(T, T, pintaReal(e)) : lienzo(1024, 1024, g => e.pinta(g, 1024))); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 8;
+        const malla = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.MeshBasicMaterial({ map: tex, transparent: true, depthWrite: false, blending: e.imagen ? THREE.AdditiveBlending : THREE.NormalBlending })); malla.visible = false; malla.renderOrder = -5 - i; escena.add(malla);
         return { malla, e };
       });
-      const k = Math.log(Math.pow(razon, escalas.length - 1) / 0.45) / (dura * escalas.length), ease = u => u * u * (3 - 2 * u);   // la última escala termina a 0,8 del tamaño base: se queda en pantalla
+      let negro = null;                           // el cielo del entorno no es negro: detrás de las paradas reales va un telón negro que entra durante la subida
+      if (real) { negro = new THREE.Mesh(new THREE.PlaneGeometry(600, 600), new THREE.MeshBasicMaterial({ color: 0x000000, transparent: true, depthWrite: false })); negro.visible = false; negro.renderOrder = -20; negro.position.set(xe, altura, ZL - 2); escena.add(negro); }
+      const pasos = objetos.map(o => {
+        const tex = new THREE.Texture(o.imagen); tex.colorSpace = THREE.SRGBColorSpace; tex.needsUpdate = true;
+        const malla = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.MeshBasicMaterial({ map: tex, transparent: true, depthWrite: false })); malla.visible = false; malla.renderOrder = -2; escena.add(malla);
+        return { malla, o, visto: [] };
+      });
+      if (papel) EXTRAS.push({ q, f0: L + 1, f1: FIN, papel: true });
+      const LOG = Math.log(Math.pow(razon, escalas.length - 1) / finalTam), ease = u => u * u * (3 - 2 * u);
+      const avance = f => { const u = Math.min(1, Math.max(0, (f - S0) / (FIN - S0))); if (!ritmo) return u; const pts = [[0, 0], ...ritmo, [1, 1]]; for (let i = 1; i < pts.length; i++) if (u <= pts[i][0]) return pts[i - 1][1] + (pts[i][1] - pts[i - 1][1]) * (u - pts[i - 1][0]) / (pts[i][0] - pts[i - 1][0] || 1); return 1; };   // la última escala termina a 0,8 del tamaño base: se queda en pantalla
       CADA.push(f => {
-        if (f < L + 6) { for (const l of laminas) l.malla.visible = false; return; }
-        const entra = Math.min(1, Math.max(0, (f - (S0 - 3)) / 18)), zoom = Math.exp(-k * Math.max(0, f - S0));   // fundido de 20 fotogramas: sin salto de luz a pantalla completa
-        const u = Math.min(1, Math.max(0, (f - S0) / (FIN - S0))), piv = [xe - 1.1 + (1.1 + laminas.at(-1).e.ancla[0] * base * 0.45) * ease(u), altura - 3.4 + 2.6 * ease(u)];      // el lugar de partida: abajo, y va subiendo al centro
+        if (papel && !personajes[q]._papel && personajes[q].despues) {          // recorte de papel: borde blanco de tijera alrededor de la figura (regla del Creador para fondos reales)
+          const pj = personajes[q], d0 = pj.despues, tmp = document.createElement('canvas'); tmp.width = pj.cv.width; tmp.height = pj.cv.height; pj._papel = true;
+          pj.despues = function (extra) {
+            if (extra && extra.papel) {
+              const t = tmp.getContext('2d'), g = this.cv.getContext('2d'), r = 5; t.globalCompositeOperation = 'source-over'; t.clearRect(0, 0, tmp.width, tmp.height); t.drawImage(this.cv, 0, 0);
+              t.globalCompositeOperation = 'source-in'; t.fillStyle = '#ffffff'; t.fillRect(0, 0, tmp.width, tmp.height);
+              g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.globalCompositeOperation = 'destination-over'; g.globalAlpha = 1;
+              for (let a = 0; a < 12; a++) g.drawImage(tmp, Math.cos(a * Math.PI / 6) * r, Math.sin(a * Math.PI / 6) * r);
+              g.restore(); this.tex.needsUpdate = true;
+            }
+            return d0.call(this, extra);
+          };
+        }
+        if (negro) { negro.visible = f >= L + 4; negro.material.opacity = Math.min(1, Math.max(0, (f - (L + 4)) / (S0 - L - 8))); }
+        if (f < L + 6) { for (const l of laminas) l.malla.visible = false; for (const o of pasos) o.malla.visible = false; return; }
+        const entra = Math.min(1, Math.max(0, (f - (S0 - 3)) / 18)), zoom = Math.exp(-LOG * avance(f));   // fundido de 20 fotogramas: sin salto de luz a pantalla completa
+        const u = Math.min(1, Math.max(0, (f - S0) / (FIN - S0))), llega = real ? ease(Math.min(1, Math.max(0, (f - (L + 6)) / (S0 - L - 6)))) : 1, piv = [xe - 1.1 + (1.1 + laminas.at(-1).e.ancla[0] * base * finalTam) * ease(u), (f < S0 && real ? pista(G[q].pos, f)[1] : altura) - 3.4 - 10 * (1 - llega) + sube * ease(u)];   // parada real: antes de llegar va siempre por debajo del despedido y entra en cuadro desde abajo      // el lugar de partida: abajo, y va subiendo al centro
         let ax = 0, ay = 0, lado = base * zoom;
         laminas.forEach((l, i) => {
-          if (i) { lado *= razon; ax += l.e.ancla[0] * lado; ay += l.e.ancla[1] * lado; }
-          l.malla.visible = lado > 0.04 && lado < 900; l.malla.scale.set(lado, lado, 1); l.malla.position.set(piv[0] - ax, piv[1] + ay, ZL - i * 0.05); l.malla.visible = l.malla.visible && l.malla.material.opacity > 0.01;
-          l.malla.material.opacity = entra * Math.min(1, lado / 0.5) * (i ? Math.min(1, Math.max(0, (base * 5 - lado) / (base * 2))) : 1);   // la siguiente escala aparece cuando ya cabe en pantalla
+          if (i) lado *= razon;
+          ax += l.e.ancla[0] * lado; ay += l.e.ancla[1] * lado;
+          const [eA, eB] = l.e.entra || [5, 3], baja = l.e.sube ? -l.e.sube * (1 - ease(Math.min(1, Math.max(0, (base * eA - lado) / (base * (eA - eB)))))) : 0;      // sube: la parada entra en cuadro desde abajo, por movimiento, en vez de aclararse
+          l.malla.scale.set(lado, lado, 1); l.malla.position.set(piv[0] - ax, piv[1] + ay + baja, ZL - i * 0.05);
+          l.malla.material.opacity = (l.e.imagen ? 1 : entra) * Math.min(1, lado / (l.e.adios || 0.5)) * (l.e.sube ? 1 : 1) * (i && !l.e.sube ? Math.min(1, Math.max(0, (base * (l.e.entra || [5, 3])[0] - lado) / (base * ((l.e.entra || [5, 3])[0] - (l.e.entra || [5, 3])[1])))) : (i && lado > base * (l.e.entra || [5, 3])[0] ? 0 : 1));   // la siguiente escala aparece cuando ya cabe en pantalla; entra: [empieza, completa] en veces la base
+          l.malla.visible = lado > 0.04 && lado < 900 && l.malla.material.opacity > 0.01; l.lado = lado; l.cx = piv[0] - ax; l.cy = piv[1] + ay + baja;
+          if (l.e.astro && l.malla.visible && l.malla.material.opacity > 0.3 && f >= L + 6 && f < FIN) {          // control (i): el despedido no cruza sobre el cuerpo iluminado
+            const pr = pista(G[q].pos, f), er = pista(G[q].escala, f), d = Math.hypot(pr[0] - (l.cx + l.e.astro[0] * lado), pr[1] + 0.6 * er - (l.cy - l.e.astro[1] * lado)), libre = d - l.e.astro[2] * lado - 1.1 * er;
+            if (libre < 0) CONTROL.cruces.push({ f, parada: l.e.nombre, falta: +(-libre).toFixed(2) });
+          }
         });
+        for (const o of pasos) {
+          const l = laminas[o.o.parada || 0], an = o.o.tam * l.lado, al = an * o.o.imagen.height / o.o.imagen.width;
+          o.malla.scale.set(an, al, 1); o.malla.rotation.z = (o.o.gira || 0) * f * Math.PI / 180; const llegaO = ease(Math.min(1, Math.max(0, (4 - an) / 1.1))), fueraO = (1 - llegaO) * 7 * Math.sign(o.o.pos[0] - 0.5 || 1); o.malla.position.set(l.cx + (o.o.pos[0] - 0.5) * l.lado + fueraO, l.cy - (o.o.pos[1] - 0.5) * l.lado, o.o.delante ? z + 0.4 : ZL + 1);
+          o.malla.material.opacity = Math.min(1, Math.max(0, (an - (o.o.minimo || 0.12)) / 0.25)); o.malla.visible = l.malla.visible && an < 4 && o.malla.material.opacity > 0.02; if (o.malla.visible) o.visto.push([f, +(al * (o.o.relleno || 0.6) / CABEZA).toFixed(2)]);
+        }
+        CONTROL.guinos = pasos.map(o => { const en = o.visto.filter(v => v[1] >= 0.6 && v[1] <= 1.2); return { nombre: o.o.nombre, fotogramas_visibles: o.visto.length, desde: o.visto[0], hasta: o.visto.at(-1), fotogramas_entre_0_6_y_1_2_cabezas: en.length, pasa: en.length >= 12 }; });
+        window.MEDIDAS = window.MEDIDAS || {}; window.MEDIDAS.control_empalme = { ...CONTROL, cruces: CONTROL.cruces.slice(0, 40), n_cruces: CONTROL.cruces.length };
       });
       const xm = (lugar[j.pega][0] + x0) / 2;
-      plano(L + 1, [L + 1, c([xm + s * 0.8, z], 9.6, { az: -6 * s, h: 2.8, ty: 1.3, yP: 1180 })], [L + 6, c([xm + s * 0.9, z], 10.2, { az: -4 * s, h: 4.4, ty: 3.2, yP: 1100 }), 'out'], [S0, c([xe, z], 9.0, { az: 0, h: altura + 0.4, ty: altura, yP: 900 }), 'in'], [FIN, c([xe + s * 0.4, z], 9.0, { az: 0, h: altura + 1.2, ty: altura + 0.8, yP: 900 }), 'out']);
-      const entraEscala = i => i ? Math.round(S0 + Math.log(Math.pow(razon, i) / 5) / k) : S0 - 2;      // fotograma en que la escala i empieza a verse
+      plano(L + 1, [L + 1, c([xm + s * 0.8, z], 9.6, { az: -6 * s, h: 2.8, ty: 1.3, yP: 1180 })], [L + 6, c([xm + s * 0.9, z], 10.2, { az: -4 * s, h: 4.4, ty: 3.2, yP: 1100 }), 'out'], [S0, c([xe, z], 9.0, { az: 0, h: altura + 0.4, ty: altura, yP: 900 }), real ? 'io' : 'in'], [FIN, c([xe + s * 0.4, z], 9.0, { az: 0, h: altura + 1.2, ty: altura + 0.8, yP: 900 }), 'out']);
+      const entraEscala = i => { if (!i) return S0 - 2; const obj = Math.log(Math.pow(razon, i) / (escalas[i].entra || [5, 3])[0]); for (let f = S0; f <= FIN; f++) if (LOG * avance(f) >= obj) return f; return FIN; };      // fotograma en que la escala i empieza a verse
       HECHOS.push([L, () => marca('despegue')], ...escalas.map((e, i) => [entraEscala(i), () => marca('escala_' + (e.nombre || i))]));
       lugar[q] = [xe + s * 0.9, altura + 1.5, z]; est[q] = 'en_el_aire'; ultimo[q] = FIN;
       return { fin: FIN, escalas: escalas.map((e, i) => ({ nombre: e.nombre, f0: entraEscala(i) })) };
@@ -164,7 +223,7 @@ export function banco2(m, ids = ['tin', 'tan', 'duda']) {
     for (const q of ids) { if (!G[q].pos.length) fuera(q); for (const kk of ['pos', 'pose', 'escala']) G[q][kk].sort((a, b) => a[0] - b[0]); pos(q, [N + 1, G[q].pos.at(-1)[1]]); pose(q, [N + 1, G[q].pose.at(-1)[1]]); }
     const cruces = []; for (const q of ids) for (const kk of ['pos', 'pose', 'escala']) { const t = G[q][kk]; for (let i = 1; i < t.length; i++) if (t[i][0] < t[i - 1][0]) cruces.push(`${q}.${kk}: f${t[i - 1][0]} y f${t[i][0]}`); }
     PLANOS.sort((a, b) => a[0] - b[0]); HECHOS.sort((a, b) => a[0] - b[0]);
-    const extra = (id, f) => { let o = null; for (const e of EXTRAS) if (e.q === id && f >= e.f0 && f <= e.f1) { o = o || {}; if (e.calcos) o.calcos = e.calcos; if (e.arco) o.arco = e.arco; if (e.giro) o.giro = e.giro(f); } return o; };
+    const extra = (id, f) => { let o = null; for (const e of EXTRAS) if (e.q === id && f >= e.f0 && f <= e.f1) { o = o || {}; if (e.calcos) o.calcos = e.calcos; if (e.arco) o.arco = e.arco; if (e.giro) o.giro = e.giro(f); if (e.papel) o.papel = true; } return o; };
     const peleaFin = Math.max(...registro.filter(r => r.k).map(r => r.k + 60), 0), k0 = Math.min(...registro.filter(r => r.k).map(r => r.k));
     const sosten = (id, f) => (f >= k0 - 16 && f <= peleaFin) ? Math.floor(f / 2) * 2 : f;
     const camara = (f, cam) => {

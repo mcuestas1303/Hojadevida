@@ -35,3 +35,6 @@ video-studio/proyectos/*/06_final/fotogramas/
 # Tipografías: se instalan en local (Inter, SIL OFL), no van al repositorio
 video-studio/herramientas/fuentes/
 # Modelos de voz del «oído» (≈ 1,3 GB)
+
+# Recursos externos preparados para el motor (salen del banco fuera del repo; no se suben)
+video-studio/motor_de_accion/_externos/
