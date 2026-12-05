@@ -1727,3 +1727,11 @@ sonda con disco dorado al salir del sistema solar (real; Voyager 1 llegó a un d
 9h las precisiones del Generador y la interfaz de «objetos de paso» de Producción. **Creador:** estos tres son los que
 habría que dibujar o evocar. **Generador:** entran en la orden cuando relea las fuentes y pasen el 5b.
 
+### 2026-12-05 — Motor: recursos del espacio bajados y medidos; decisiones
+
+Tabla en la sección 6 del estudio de recursos. **Grupo Local: se produce** (puntos sobre negro en estilo cuaderno) con
+Andrómeda real de inserto; la imagen de Commons no es apta (nombres, escalas, marca de agua). **Producción:** la prueba
+de empalme usa sistema solar (100 % de zonas aptas) y, cuando esté medida, la Tierra; la Vía Láctea a medio cuadro como
+tercera parada si cabe; guiño de ensayo en `personajes/guinos/camioneta_angular.png`. **Creador:** reglas de guiños en
+`personajes/GUINOS.md`; E1 y E2 van dibujados («una sola mano por video»); máximo tres por Short.
+

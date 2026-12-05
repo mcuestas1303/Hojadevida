@@ -70,3 +70,19 @@ Los zooms completos (Venecia, Garching, Hubblecast 79) quedan como **referencia 
 La política propia de images.nasa.gov; que NASA autorice expresamente la modificación (no la prohíbe); si los zooms
 llevan música o narración; el alcance de derechos de WorldWide Telescope y SpaceEngine dentro de ellos; el texto legal
 completo de Pixabay; la frecuencia real de reclamos hoy; y los tamaños reales de los archivos, porque no se bajó nada.
+
+## 6. Después de bajar y medir (Creador, 2026-12-05; detalle en `entornos_reales/README.md` y `fondos.json`)
+
+| Parada | Archivo | Zonas donde los personajes se leen (≥ 3:1) | Decisión del Motor |
+|---|---|---|---|
+| Sistema solar | SVS 4790, 3840×2160, 122 s, sin audio | 100 % | **Apta.** Recortar o tapar el rótulo de fecha de la esquina |
+| Vía Láctea | eso1339g (la versión sin rótulos), 5600×5600 | 36 % (solo bordes) | Apta **a medio cuadro sobre negro** |
+| Grupo Local | Local Group Top View, 14335×6692 | — | **No apta:** ≈ 45 nombres escritos, dos escalas y marca de agua. **Se produce** (galaxias como puntos sobre negro, estilo cuaderno), con Andrómeda real de inserto (regla 9g: si no hay recurso válido, se dibuja) |
+| Andrómeda | heic2501a a 25000×5846 | 12 % | Solo inserto, sin personajes encima |
+| Universo observable | Webb weic2209a, 4537×4630 | 17 % | Campo reducido o personajes en zonas oscuras; lo decide la prueba de empalme |
+| Tierra | SVS 4550, 4K | pendiente (bajando) | — |
+
+**Lo que enseña para el ciclo del banco (9g.2):** el cálculo previo falló en Webb (salió peor al medir) y una ficha puede
+esconder rótulos y marcas de agua: **ningún recurso se da por apto hasta bajarlo y medirlo**. Punto abierto: la regla del
+Creador no deja oscurecer el fondo; con Webb y la Vía Láctea eso obliga a reducirlos. Lo resuelve la primera prueba.
+
