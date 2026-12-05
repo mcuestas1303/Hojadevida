@@ -1069,3 +1069,18 @@ del dueño. No publicado.
   ningún otro, casi todo por «gta 7» (el gancho de «la pregunta siguiente» funcionó en búsqueda). **Pero retiene peor que
   el short 2:** llega al final con cerca de un tercio de la audiencia frente a casi la mitad, y tiene un escalón de
   caída hacia la mitad del video, donde va el pedido de suscripción. Y se repartió mucho menos en EE. UU. que el short 2.
+
+## 2026-12-04 · Creador de personajes: Tin y Tan redibujados en otros estilos (prueba, sin aprobar)
+
+- **Pedido del dueño, textual:** «cambia a Tin y Tan con base a los estilos; es como que si surgieran más de un tipo de
+  sheets; parecerían otros personajes, pero ya sabemos que es Tin y Tan pero con otros estilos». Solicitud:
+  `video-studio/cambios/2026-12-04_tin_y_tan_en_otros_estilos.md`.
+- **Hecho (0 créditos, por código):** `herramientas/palitos_variantes.py` y seis hojas en
+  `canales/nostalgia-tin-y-tan/pruebas/2026-12-04_variantes_de_estilo/` (papel recortado, plastilina, collage, neón,
+  caricatura de bloque, isométrico), con su `informe.md`. Cambia el dibujo; se mantienen rodete y bufanda mostaza (Tan),
+  gorra, lentes y lápiz (Tin) y sus colores.
+- **No cambia nada oficial:** `palitos.py` 1.4 sigue siendo el diseño; ninguna hoja entró a `personajes/*/referencias/`.
+- **Límite:** una sola pose de frente por personaje. Vueltas, expresiones y firma del lápiz se dibujan solo para lo que
+  el dueño elija.
+- **Para Producción, si se aprueba alguna:** bloque e isométrico no caben en el esqueleto de palitos del motor de acción.
+- **Espera del dueño:** cuáles valen y para qué (un estilo por video o tema, o el aspecto del canal).

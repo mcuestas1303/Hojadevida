@@ -1,0 +1,35 @@
+# Solicitud de cambio: Tin y Tan redibujados en otros estilos (2026-12-04)
+
+- **Pidió:** el dueño, en la conversación del Creador de personajes. Textual: «Ok ahorita que ya tenés los otros
+  estilos cambia a Tin y Tan con base a los estilos; es como que si surgieran más de un tipo de sheets; parecerían
+  otros personajes, pero ya sabemos que es Tin y Tan pero con otros estilos».
+- **Estado:** PRUEBA presentada, sin aprobar. Nada de esto es diseño oficial.
+- **Costo:** 0 créditos. Todo es código (`herramientas/palitos_variantes.py`).
+
+## Qué cambia
+
+El dibujo: proporciones, material y trazo. Hasta ahora solo había cambiado la luz sobre el mismo dibujo
+(`cambios` no abierto; prueba en `canales/nostalgia-tin-y-tan/pruebas/2026-12-04_hojas_en_otros_estilos/`).
+
+## Qué no cambia
+
+- El diseño oficial sigue siendo `herramientas/palitos.py` 1.4. No se tocó.
+- Los rasgos que los hacen reconocibles: **Tan**, cabeza verde azulado, rodete, bufanda mostaza con una punta que
+  cuelga, pestañas; **Tin**, cabeza naranja, gorra marrón con visera y botón, lentes redondos, lápiz amarillo.
+- Sus colores (decisión del dueño, 2026-11-26). En neón pasan a luz, pero cada rasgo conserva su tono.
+
+## Qué toca de lo ya definido, si el dueño aprueba alguna variante
+
+| Qué | Efecto | Quién |
+|---|---|---|
+| `personajes/tin/ficha.md` y `personajes/tan/ficha.md` | Añadir la variante en «Variaciones permitidas», con su hoja en `referencias/` y en Drive | Creador de personajes |
+| Hoja completa de la variante (vueltas, expresiones, poses, firma del lápiz bumerán) | Hoy solo hay una pose de frente por personaje | Creador de personajes, 0 créditos |
+| `motor_de_accion/` | El motor mueve palitos con esqueleto. Bloque e isométrico **no** caben en ese esqueleto: piden otro armado | Producción |
+| `PARAMETROS.md` del canal | Decir cuándo se usa cada estilo (¿por tema?, ¿por formato?) | Dueño decide; Generador lo escribe |
+| `manual/14_efectos_y_emocion.md` | Dejó fuera neón y degradados; hay que enmendarlo si se aprueban neón o plastilina | Director creativo |
+| `@duda` | El rival tendría que redibujarse en la misma variante | Creador de personajes |
+
+## Dudas para el dueño
+
+1. ¿Cuáles de las seis variantes valen para seguir?
+2. ¿Para qué las quiere: un estilo por video o por tema, o cambiar el aspecto del canal entero?
