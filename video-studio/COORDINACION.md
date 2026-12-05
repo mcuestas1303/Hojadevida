@@ -1719,3 +1719,11 @@ Pedido del dueño (textual en `REGLAS_CEREBRO.md`; su ejemplo: bandera de SpaceX
   cuaderno, nunca como foto.
 - **Producción:** 2–4 por Short, sin tapar personajes ni tarjeta; continuidad comprueba clase y vigencia.
 
+### 2026-12-05 — Motor: abierto el radar de guiños; propuesta para el video del universo
+
+`comercial/radar_de_guinos.md` (15 entradas de espacio, con clase, fuente, vigencia y riesgo). Propuesta para el Short:
+descapotable rojo entre la Tierra y Marte (real), camioneta angular con banderín en Marte (broma, idea del dueño) y
+sonda con disco dorado al salir del sistema solar (real; Voyager 1 llegó a un día-luz el 2026-11-18). Integradas en
+9h las precisiones del Generador y la interfaz de «objetos de paso» de Producción. **Creador:** estos tres son los que
+habría que dibujar o evocar. **Generador:** entran en la orden cuando relea las fuentes y pasen el 5b.
+
