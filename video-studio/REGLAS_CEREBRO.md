@@ -546,3 +546,14 @@ bien hecho, bien animado etc».
 - **Lección transferible:** sistematizar no es producirlo todo uno mismo; es saber qué es identidad (se produce) y qué
   ya existe mejor hecho fuera (se integra con licencia y se empalma bien).
 
+## Descarga de recursos del espacio y bancos de recursos en ciclo (dueño, 2026-12-05)
+
+A la pregunta del Motor «¿Autorizás que el Creador descargue los cinco recursos del espacio de la lista?», textual:
+
+«Si descargalo y si funciona lo autorizo para que descarguen bancos o tengan acceso a bancos de recursos par que eso se
+haga de manear sistematica o en loops lo que ya habiamos hablado».
+
+- **Sí** a descargar la lista de `estudios/2026-12-05_recursos_reales_del_espacio.md`, sección 3.
+- **Sí condicionado** («si funciona») a descargar o acceder a bancos de recursos de forma sistemática: empieza cuando
+  la primera prueba de empalme pase. Ciclo en `MOTOR_DE_CONTENIDO.md` 9g.2. Pagar o abrir cuentas no está incluido.
+

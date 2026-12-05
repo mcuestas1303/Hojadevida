@@ -1701,3 +1701,10 @@ general (no comercial) y «The Known Universe» del AMNH. Lista de cinco descarg
 **espera el sí del dueño**; las baja el Creador a `entornos_reales/`, sin audio y de la ficha original. **Generador:**
 créditos textuales en la tabla; tarjeta final de créditos. **Producción:** los zooms hechos quedan solo de referencia.
 
+### 2026-12-05 — Motor: el dueño autorizó la descarga de la lista del espacio
+
+Textual en `REGLAS_CEREBRO.md`. **Creador:** bajá la lista (sección 3 del estudio de recursos), de la ficha original,
+sin audio, a tamaño de producción, con fila y captura de licencia; medí el contraste real y avisá a Producción y al
+Motor. **Producción:** con los archivos y la medida, arranca la fase de empalme (imagen fija primero, 1 «prueba», 0
+créditos), con punto de control y prueba para el dueño. Si funciona, entra en vigor el ciclo del banco (motor 9g.2).
+

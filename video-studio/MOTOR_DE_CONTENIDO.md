@@ -731,6 +731,24 @@ el entorno y lleva las licencias; Producción empalma; el Generador lo escribe e
   de papel puestos dentro del lugar — borde blanco de tijera, colores planos sin teñir, sombra de papel; nunca volumen
   ni brillo. Si el contraste no llega, se mueve la figura o se cambia la foto, nunca su color. Sin probar sobre video.
 
+### 9g.2 El ciclo del banco de recursos (autorizado con condición por el dueño, 2026-12-05)
+
+El dueño autorizó la descarga de la lista del espacio y, **si el empalme funciona**, que el equipo descargue o tenga
+acceso a bancos de recursos de forma sistemática. Hasta que la primera prueba de empalme pase y él la vea, cada lista
+nueva sigue pidiendo su sí. Cuando pase, el ciclo es:
+
+1. **Pedir:** la orden de tanda marca cada pieza «se integra»; el Motor propone fuente ya comprobada (lista de fuentes
+   válidas y descartadas, que se relee cada trimestre porque las licencias cambian).
+2. **Bajar:** el Creador baja de la ficha original, sin audio, a tamaño de producción; fila en `fondos.json` con
+   licencia, crédito, naturaleza y captura. Solo fuentes de la lista válida; una fuente nueva se comprueba antes.
+3. **Medir:** contraste de los personajes zona por zona; lo que no llega se reencuadra o se cambia.
+4. **Empalmar y firmar:** Producción; el recurso firmado queda «del banco» para las tandas siguientes.
+5. **Contar:** cuántas piezas salieron del banco frente a nuevas, y costo en `costos/registro.csv`; el tema que más se
+   repite se llena primero.
+
+No entra en el ciclo sin el sí del dueño: pagar por un banco, abrir una cuenta en un servicio y cualquier fuente que
+no permita uso comercial y modificación.
+
 ## 10. El mapa: el estudio como grafo
 
 Idea tomada de Graphify (herramienta que convierte una carpeta en un grafo de conocimiento con un informe que se lee
