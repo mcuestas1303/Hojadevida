@@ -80,6 +80,27 @@ Vive aquí, en `entornos_reales/`, una sola lista para todos los canales:
 - **Los videos no se suben al repositorio:** van al Drive y la fila guarda dónde.
 - Bajar un recurso nuevo necesita el sí del dueño, por lista.
 
+## Fondos del espacio: revisión previa contra la regla 0.1 (2026-12-05)
+
+Lista del Motor: `estudios/2026-12-05_recursos_reales_del_espacio.md`. **No se bajó nada** (espera el sí del dueño), así
+que esto es cálculo con tonos típicos de cada imagen, no medición: al bajar cada una se mide de verdad, zona por zona.
+
+Contraste calculado (hace falta ≥ 3:1): sobre el negro del espacio, Tin ≈ 6,7, Tan ≈ 4,3, el rival en fucsia ≈ 6,3 y el
+borde blanco ≈ 20. Sobre un cuerpo iluminado falla siempre alguno: océano (Tan ≈ 2,4), nubes (Tin ≈ 2,5 y el borde
+blanco desaparece), brazos y núcleo de una galaxia (los tres por debajo de 3).
+
+**Norma que sale de ahí: en el espacio actúan sobre el negro, nunca encima del cuerpo iluminado.** El astro o la galaxia
+ocupa como mucho la mitad del cuadro y ellos van en la otra mitad. No se cambia su color ni se oscurece el astro.
+
+| Parada | Recurso | Veredicto | Condición |
+|---|---|---|---|
+| Tierra | SVS 4550 | Se queda | El globo no llena el cuadro; ellos en el negro. En 9:16, el globo abajo como horizonte y ellos arriba |
+| Sistema solar | SVS 4790 sin etiquetas | Se queda; el más fácil | Que las líneas de órbita no pasen por las cabezas ni se confundan con la línea del rival |
+| Vía Láctea | Ilustración de R. Hurt sin rótulos | Se queda; el de más riesgo | De frente llena el cuadro de azul claro y amarillo: se reduce a media pantalla sobre negro. Si no se consigue la versión sin rótulos, se cambia |
+| Grupo Local | The Local Group Top View | Se queda | Comprobar al bajarla que no traiga nombres escritos; si los trae, tapan y compiten con los subtítulos |
+| Grupo Local (apoyo) | Andrómeda, heic2501a | Se queda solo como inserto | El disco llena la panorámica: va sin personajes encima, o ellos en una esquina negra |
+| Universo observable | Webb, weic2209a | Se queda | Fondo oscuro; evitar las estrellas con picos brillantes detrás de las cabezas |
+
 ## Límites de hoy
 
 - **Imagen fija.** Sobre video de fondo la mezcla es de Producción (cámara que se mueve, que pasen detrás de un objeto).
