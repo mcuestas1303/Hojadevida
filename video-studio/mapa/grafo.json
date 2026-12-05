@@ -412,6 +412,13 @@
    "nombre": "Inventario de sistematización",
    "ruta": "video-studio/costos/sistematizacion.md",
    "estado": "versión 0.1; falta que cada oficio corrija su tabla"
+  },
+  {
+   "id": "est_voz",
+   "tipo": "estudio",
+   "nombre": "Alternativas de voz",
+   "ruta": "video-studio/estudios/2026-12-05_alternativas_de_voz.md",
+   "estado": "leído en la web; falta la prueba a ciegas, que necesita el sí del dueño para instalar"
   }
  ],
  "links": [
@@ -1066,6 +1073,18 @@
   {
    "source": "dueno",
    "target": "sistematizacion",
+   "verbo": "pidió",
+   "certeza": "hecho"
+  },
+  {
+   "source": "est_voz",
+   "target": "sistematizacion",
+   "verbo": "respalda el candidato de voz de",
+   "certeza": "hecho"
+  },
+  {
+   "source": "dueno",
+   "target": "est_voz",
    "verbo": "pidió",
    "certeza": "hecho"
   }

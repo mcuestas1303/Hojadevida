@@ -586,6 +586,11 @@ la calidad que ya te dije que buscamos». La vara es la de siempre: «Estamos pr
 | Q5 | **Una mirada humana por tanda.** Ningún control automático mide si se entiende o si gusta | El dueño o un oficio ve y oye al menos el primer video de cada molde antes de producir el resto |
 | Q6 | **Si la calidad baja, el escalón se deshace.** Se vuelve al paso anterior y se anota por qué | Guardarraíl C5 (rendimiento) y los controles de Q2 |
 
+**Q4 es también política de YouTube** (https://support.google.com/youtube/answer/1311392, leída el 2026-12-05): no
+monetiza el contenido de IA hecho con plantillas genéricas que den impresión de producción en masa, y sí permite una
+serie con los mismos personajes si cada video tiene «a distinct storyline, focus, or concept». Producir por tandas es
+compatible solo mientras cada video tenga su propio hecho, su propia historia y su propia imagen. Se suma al filtro 5b.
+
 En la orden de tanda, la mejora elegida lleva dos metas: la de costo **y** la de calidad que no puede empeorar.
 
 ## 10. El mapa: el estudio como grafo

@@ -115,3 +115,6 @@ el 2027-02-01). En cada cierre de tanda se llena:
    los shorts 4 y 5 se generaron ≈ 6 s de líneas que después se quitaron. Regla que sale de ahí: el tope de palabras
    por línea se cumple en la hoja de video, antes de generar. Una línea del banco tiene que casar en tono y nivel con
    el lote nuevo: se comprueba de oído (condición Q5).
+   **Estudio de (c):** `estudios/2026-12-05_alternativas_de_voz.md`. Hay voces locales con licencia comercial y costo
+   cero por video (Kokoro, Chatterbox, Qwen3-TTS); falta la prueba a ciegas contra la voz actual, que necesita el sí del
+   dueño para instalar. Varias conocidas (XTTS-v2, F5-TTS) no admiten uso comercial.

@@ -1432,3 +1432,16 @@ propone una bitácora por oficio porque `COORDINACION.md` choca al subir — lo 
 - Los datos quedan en `estadisticas/datos/` del árbol «Generador de prompts» (no se suben). Quien necesite la lectura del
   día la toma de ahí; nadie tiene que abrir Studio. Guía: `estadisticas/LEER_STUDIO_SIN_NAVEGADOR.md`.
 - Riesgo: el permiso de Google sigue en modo de prueba y puede vencer a los 7 días; el `.log` lo avisa.
+
+### 2026-12-05 — Motor: estudio de alternativas de voz y aviso de política para la producción por tandas
+
+- **Estudio:** `estudios/2026-12-05_alternativas_de_voz.md` (solo lectura en la web; nada instalado ni probado). Hay
+  voces locales con licencia comercial y costo cero por video (Kokoro, Chatterbox, Qwen3-TTS) y servicios de centavos
+  de dólar por Short. Propuesta: prueba a ciegas con cinco guiones reales contra la voz actual; solo se cambia si la
+  alternativa empata o gana. **Instalar para la prueba necesita el sí del dueño.**
+- **Aviso para los tres oficios (motor 9d, Q4):** YouTube no monetiza contenido de IA hecho con plantillas genéricas
+  que den impresión de producción en masa; permite series con los mismos personajes si cada video tiene historia, foco o
+  concepto propios. El molde es la estructura que no se ve: hecho, gancho, imagen y remate cambian en cada video.
+- **De Producción:** la puerta ya acepta firmas por molde (`63d8619`); el banco está vacío hasta que exista el molde.
+  **Del Generador:** lectura diaria de estadísticas activada con el sí del dueño (nivel 3); líneas fijas en lo común.
+
