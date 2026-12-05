@@ -336,3 +336,13 @@ Qué cambia: la unidad que se elige es el subnicho (la pregunta medida), no el n
 tendencias y no de una lista de nichos del canal; la puntuación anota la dirección de la tendencia y caduca. No cambia la
 identidad de Tin & Tan, la línea editorial, las puertas ni lo infantil. Método: `video-studio/MOTOR_DE_CONTENIDO.md`,
 sección 7b (versión 0.5). El dueño envió a Keter un video sobre nichos para que el Motor lo evalúe: pendiente de su lectura.
+
+## Google Trends se contrasta con YouTube, y el contraste propone títulos (regla del dueño, 2026-12-05)
+
+- Textual: «Necesito que google trends se contraste con las tendencias de youtube» y «ese contraste que proponga los
+  títulos a evaluar».
+- Ningún candidato se entrega solo con Trends: se lee qué videos recientes del subnicho juntaron vistas en YouTube y se
+  dice si coinciden. Por cada candidato propuesto van dos o tres títulos que pasan el filtro de títulos; son propuestas
+  para evaluar, no títulos aprobados.
+- Método: `MOTOR_DE_CONTENIDO.md`, sección 7b. Primera aplicación:
+  `comercial/2026-12-05_contraste_trends_youtube_tanda_02.md`.

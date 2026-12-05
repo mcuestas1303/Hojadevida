@@ -33,7 +33,7 @@
    "tipo": "metodo",
    "nombre": "Motor de contenido",
    "ruta": "video-studio/MOTOR_DE_CONTENIDO.md",
-   "estado": "versión 0.6 (subnicho por tendencia, niveles hasta micronicho, freno de saltos; sección 7b)"
+   "estado": "versión 0.7 (contraste de Trends con YouTube y títulos a evaluar; sección 7b)"
   },
   {
    "id": "m_generador",
@@ -363,6 +363,13 @@
    "nombre": "Barrido de cuatro rubros puntuado (tanda 02)",
    "ruta": "video-studio/comercial/2026-12-05_barrido_cuatro_rubros_tanda_02.md",
    "estado": "tres candidatos llegan al corte si se comprueban los hechos; faltan hechos y clasificación de pago"
+  },
+  {
+   "id": "contraste02",
+   "tipo": "comercial",
+   "nombre": "Contraste Trends–YouTube y títulos a evaluar (tanda 02)",
+   "ruta": "video-studio/comercial/2026-12-05_contraste_trends_youtube_tanda_02.md",
+   "estado": "cinco subnichos propuestos y once títulos a evaluar; faltan hechos; aviso: GTA 6 ya salió"
   }
  ],
  "links": [
@@ -886,6 +893,30 @@
    "source": "dueno",
    "target": "barrido02",
    "verbo": "pidió",
+   "certeza": "hecho"
+  },
+  {
+   "source": "barrido02",
+   "target": "contraste02",
+   "verbo": "se contrastó en",
+   "certeza": "hecho"
+  },
+  {
+   "source": "contraste02",
+   "target": "m_generador",
+   "verbo": "se entrega a",
+   "certeza": "hecho"
+  },
+  {
+   "source": "dueno",
+   "target": "contraste02",
+   "verbo": "pidió",
+   "certeza": "hecho"
+  },
+  {
+   "source": "puntuacion",
+   "target": "contraste02",
+   "verbo": "se aplicó en",
    "certeza": "hecho"
   }
  ]

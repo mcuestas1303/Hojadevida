@@ -1111,6 +1111,20 @@ del dueño. No publicado.
   Game Awards) → neón o synthwave; estrenos de cine → luz teatral o contraluz de la hoja de 24 luces; fechas (Navidad) →
   plastilina. Cada una se decide en su brief con el tema y el nicho.
 
+## 2026-12-05 · Motor: contraste de Trends con YouTube y títulos a evaluar (motor 0.7)
+
+- **Pedido del dueño, textual:** «Necesito que google trends se contraste con las tendencias de youtube» y «ese
+  contraste que proponga los títulos a evaluar». Regla nueva en `REGLAS_CEREBRO.md` y en el motor, sección 7b.
+- **Dónde está:** `video-studio/comercial/2026-12-05_contraste_trends_youtube_tanda_02.md`.
+- **AVISO PARA EL GENERADOR Y EL CALENDARIO:** los resultados de YouTube muestran que **GTA 6 ya salió** (partidas con dos
+  y tres semanas y decenas de millones de vistas). Falta la fuente oficial. «What is GTA 6?» quedó vieja y entre los más
+  vistos no hay nada sobre PC. Conviene revisar las piezas de GTA 6 del calendario de diciembre antes de producir.
+- **Cómo queda la tanda:** se proponen, en este orden, GTA 6 map size, size comparison of the universe, iPhone Duo,
+  GTA 6 animals (como prueba) y How does AI use water. Salen gatos y diques.
+- **Títulos:** once propuestas, todas con 0 errores en `revisar_titulo.py`; no registradas. El título final es de quien
+  arma el paquete.
+- **No hecho:** hechos sin comprobar; contraste solo de EE. UU.; Shorts no separados de video largo.
+
 ## 2026-12-05 · Creador de personajes: cinco estilos con hoja completa; plastilina retirada
 
 - **Decisión del dueño, textual:** «el único que no me gusta es el de plastilina; los demás me gustan».

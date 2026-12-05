@@ -13,7 +13,8 @@
 > la acción, en `motor_de_accion/`. El dueño tiene otra conversación llamada «Motor generador de contenido»: cuando
 > explique lo que falte, se integra aquí.
 >
-> **Estado:** versión 0.6 (2026-12-04: niveles de categoría, nicho, subnicho y micronicho; señales «Rising», «Breakout»,
+> **Estado:** versión 0.7 (2026-12-05: Google Trends se contrasta con YouTube y el contraste propone los títulos a
+> evaluar; sección 7b). Antes: versión 0.6 (2026-12-04: niveles de categoría, nicho, subnicho y micronicho; señales «Rising», «Breakout»,
 > «Trending now» y outlier; freno de los saltos de nicho; sección 7b y `estudios/2026-12-04_subnichos_y_micronichos.md`).
 > Antes: versión 0.5 (2026-12-04: el subnicho manda y el canal puede saltar de nicho siguiendo las tendencias;
 > dirección de la tendencia y caducidad de la puntuación, sección 7b). Antes: versión 0.4 (2026-11-27: añade la puntuación de nicho y subnicho, sección 7b, escrita por la conversación
@@ -334,6 +335,33 @@ Reglas que salen del estudio:
 8. **No cuentan:** el pago por mil estimado de NexLev o vidIQ (no suben M), las cifras de «pérdida de alcance por
    cambiar de nicho» y las listas de «nichos sin competencia». Están en la sección 7 del estudio como «sin comprobar».
 
+**Contraste con YouTube y títulos a evaluar (regla del dueño, 2026-12-05).** Textual: «Necesito que google trends se
+contraste con las tendencias de youtube» y «ese contraste que proponga los títulos a evaluar». Ningún candidato se
+entrega solo con Trends. Primera aplicación: `comercial/2026-12-05_contraste_trends_youtube_tanda_02.md`.
+
+1. **Qué se lee en YouTube.** Su página de tendencias hoy abre vacía y la de listas es solo de música
+   **[observación, 2026-12-05]**. Se lee la búsqueda de YouTube de cada subnicho con el filtro «este mes», ordenada por
+   vistas, por país: los cinco primeros títulos, sus vistas y su edad. Es oferta que respondió, no búsqueda.
+2. **Cómo se cruza** **[hipótesis del equipo]**:
+
+   | Trends | YouTube | Lectura | Qué se hace |
+   |---|---|---|---|
+   | Sube o es estable | Hay videos recientes con muchas vistas | Coinciden | Se propone |
+   | Sube | Nadie lo titula así, pero el tema amplio rinde | Hueco | Se propone como prueba de un Short |
+   | Sube | Pocas vistas, o solo público que no es el del canal | Despegue desde casi nada | Sale de la tabla |
+   | No se mide | Muchas vistas | Se mira en el feed, no se busca | Reserva; se mide el tema corto |
+   | No se mide | Pocas vistas | Nada | No se entrega |
+
+3. **No cambia los pesos.** Mueve el veredicto y se escribe al lado de la puntuación, con las cifras leídas. Si el
+   contraste revela un hecho que cambia el tema (un lanzamiento que ya ocurrió), se vuelve a puntuar H y P.
+4. **Títulos a evaluar.** Por cada candidato que se propone, dos o tres títulos: salen de la frase de búsqueda
+   (autocompletado) y de la forma de los videos que ya rindieron, sin copiarlos. Cada uno pasa
+   `herramientas/revisar_titulo.py` con 0 errores y lleva sus avisos, su frase y en qué se apoya. Son propuestas: el
+   título final lo escribe y lo registra quien arma el paquete (`comercial/titulos.md`). El Motor no los registra en
+   `titulos_usados.json`.
+5. **Lo que el título no puede prometer:** nada que el hecho comprobado no sostenga. Un título con «We Measured It» solo
+   vale si el video mide.
+
 **Desempates y cupos** (del experto en monetización, sección 4 de su estudio; el cupo es propuesta suya, sin medir):
 
 1. Con demanda parecida (una dentro del doble de la otra en el mismo tablero), gana el nicho de mayor nivel de pago.
@@ -353,6 +381,8 @@ fuente y su fecha:
 | D, M, H, P, E | Los puntos y, al lado, el dato que los respalda (lectura, fila del estudio de pago, URL del hecho, renglones del filtro, corte de Studio) |
 | Puntuación en Short y en video largo | Los dos números |
 | Veredicto | Se propone, reserva o no se entrega; y el desempate aplicado |
+| Contraste con YouTube | Los videos más vistos del mes del subnicho, con cifras y fecha, y si coincide con Trends |
+| Títulos a evaluar | Dos o tres por candidato propuesto, con el resultado del filtro de títulos |
 | Qué falta y quién lo consigue | Lecturas que esta sesión no pudo abrir (Trends «Explorar», Studio) y a quién se le piden |
 
 El Motor no redacta el brief ni el prompt: entrega esta tabla y ahí termina. Los datos de Studio se describen en
