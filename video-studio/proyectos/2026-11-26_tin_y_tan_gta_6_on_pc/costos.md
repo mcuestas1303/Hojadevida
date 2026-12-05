@@ -50,3 +50,19 @@ Texto: el de `02_prompt/prompt.md`, sección 7 («Texto para generar cada voz»)
 **Decisión de producción:** las cifras van en letras («GTA six», «PlayStation five», «GTA five», «Red Dead Redemption two»), como en el
 short 4, donde la voz salió con 0 diferencias; las palabras habladas son las mismas del prompt. Recotizado con ese texto: mismo costo
 (Tin 2,1 y Tan 0,7; referencias `quote:e6Vl97J_hkmUuE_xSx0_ew` y `quote:ZxPLL4jHbtkptSz5e4pqvQ`).
+
+## Gasto real de voz (2026-12-05, con el sí del dueño: «Sí, generá la voz»)
+
+| Pieza | Trabajo de Higgsfield (`seed_audio`) | Costo | Estado |
+|---|---|---|---|
+| Voz de Tin (Kevin), 8 líneas pedidas | `20526306-4e57-4b00-aea9-4a7352f6e6e8` · 33,58 s | 2,1 créditos | Una generación. **Salió sin la primera línea («Not announced.»)**; las otras siete, 0 diferencias. Además trae dos silencios largos (2,75–5,75 s y 10–15,75 s), que se cierran al cortar |
+| Voz de Tan (Zelda), 4 líneas | `e3fdca85-ba41-480e-b6bc-c795214ab03b` · 10,50 s | 0,7 créditos | Una generación; 0 diferencias |
+| **Total gastado** | | **2,8 créditos** | Saldo: 859,48 → 856,68 |
+
+Revisión con `revisar_voz.py`: `07_revision/voz_voz_tin_kevin.md` y `voz_voz_tan_zelda.md`. Ninguna persona ha escuchado el audio.
+Los `.wav` están en `05_audio/` de esta máquina (y en la cuenta de Higgsfield, por su número de trabajo); no se subieron al repositorio.
+
+**La línea que falta.** No se regeneró nada. Regenerar solo «Not announced.» está cotizado en **0,1 créditos**
+(`quote:fyfQrZFS4ktHaKc--_2T1A`) y necesita el sí del dueño. Sin ella, Tin responde directamente «Rockstar hasn't announced a PC
+version.», que dice lo mismo: el dato no se pierde, se pierde la respuesta corta del gancho.
+

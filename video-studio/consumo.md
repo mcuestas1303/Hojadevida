@@ -106,3 +106,5 @@ Faltan: revisión del equipo de producción, escucha del audio, ajustes y public
 | Short 3 (regreso de Jensen Huang): prompt de la noticia 390 k; firma del lápiz bumerán 222 k; montaje y tres renders 1,06 M; supervisor en dos vueltas 596 k | ≈ 2,3 M | 3,7 (voz de Tan 1,1 y de Tin 2,6) |
 | Short 4 (What Is GTA 6 / GTA 7): brief, dirección y prompt (agentes) + construcción en el motor de acción, composición, sonido y controles (una bifurcación; tokens sin medir) | sin medir | 3,1 (voz de Tin 2,6 y de Tan 0,5) |
 | Short 4, versión 2 (encuadre: cámaras, techo, acción secundaria, dos renders completos y controles; una bifurcación, tokens sin medir) | sin medir | 0 |
+| Short 5 (GTA 6 on PC): animática v0 a v5 en el motor, cadena de un comando, control ampliado y capa común del canal (tokens sin medir); voz | sin medir | 2,8 (voz de Tin 2,1 y de Tan 0,7; la de Tin salió sin su primera línea) |
+
