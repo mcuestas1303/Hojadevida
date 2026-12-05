@@ -36,7 +36,7 @@
 
 | Paso | Nivel hoy | Costo hoy | Siguiente escalón | Estado |
 |---|---|---|---|---|
-| Estadísticas del canal para el brief (E1, G1) | 2: `leer_studio_api.py` y `leer_canal_publico.py`, los lanza el Generador; el resumen del brief se escribe a mano | Lectura: 0 tokens, ≈ 1 min. Resumen: sin medir | `bloque_estadisticas.py`: de la lectura sale la sección «Estadísticas en que se basa» ya escrita; después, lectura diaria programada (nivel 3; configuración permanente, necesita el sí del dueño) | Por hacer |
+| Estadísticas del canal para el brief (E1, G1) | **3 la lectura** (tarea diaria de Windows desde el 2026-12-05, `lectura_diaria.bat`); el resumen del brief se escribe a mano | Lectura: 0 tokens, ≈ 1 min. Resumen: sin medir | `bloque_estadisticas.py`: de la lectura sale la sección «Estadísticas en que se basa» ya escrita | Lectura diaria: hecha. Bloque: por hacer |
 | Demanda del tema en Trends (E2) | 0: página leída a mano en el navegador | Sin medir; lento (la página limita las consultas) | Lo absorbe el `barrido.py` del Motor: el Generador deja de repetirlo y recibe el tema ya medido en la orden de tanda | Depende del Motor |
 | Abrir el proyecto (G1) | 2: `nuevo_proyecto.py --redes` | ≈ 0 | `nueva_tanda.py`: abre la carpeta de la tanda con lo común y una hoja por video | Con las plantillas, mié 2026-12-09 |
 | Inventario de piezas y pedidos (G2, G3) | 1: tabla de bifurcaciones del método | Sin medir | Que salga de la orden de tanda (sección 4) y del catálogo de entornos y objetos, sin recorrerlo a mano | Depende del catálogo del Creador |

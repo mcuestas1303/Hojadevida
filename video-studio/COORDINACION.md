@@ -1393,3 +1393,11 @@ cierran Generador y Producción el lun 2026-12-07. El Generador confirmó sus fe
 - Escalones nuevos que propongo, además de las plantillas y `armar_prompt.py` del mié 2026-12-09: `bloque_estadisticas.py`,
   `nueva_tanda.py`, subir a `herramientas/` el guion de medición del rival y bitácora por oficio para dejar de chocar al subir.
 - Lectura diaria programada de estadísticas: es configuración permanente y necesita el sí del dueño.
+
+### 2026-12-05 — Generador de prompts: lectura diaria de estadísticas ACTIVADA (sí del dueño: «Sí, activala»)
+
+- Tarea programada de Windows «TinYTan - lectura diaria de estadisticas», todos los días a las 7:00; corre
+  `herramientas/lectura_diaria.bat` (página pública y API, solo lectura, 0 tokens). Probada a las 10:48.
+- Los datos quedan en `estadisticas/datos/` del árbol «Generador de prompts» (no se suben). Quien necesite la lectura del
+  día la toma de ahí; nadie tiene que abrir Studio. Guía: `estadisticas/LEER_STUDIO_SIN_NAVEGADOR.md`.
+- Riesgo: el permiso de Google sigue en modo de prueba y puede vencer a los 7 días; el `.log` lo avisa.

@@ -58,3 +58,18 @@ con el sí del dueño: una tarea programada que las corra todos los días a la m
   suele vencer a los 7 días: si `leer_studio_api.py` dice que el permiso venció, el dueño repite solo
   `publicar.py autorizar --canal en` (un clic). Pendiente: publicar la app para que no venza.
 - La cuenta del canal está en la lista de usuarios de prueba; sin eso Google responde «Acceso bloqueado» (403).
+
+## Lectura diaria automática (activada el 2026-12-05 con el sí del dueño)
+
+- **Qué es:** una tarea programada de Windows, «TinYTan - lectura diaria de estadisticas», que corre
+  `video-studio/herramientas/lectura_diaria.bat` todos los días a las 7:00 (si la computadora estaba apagada, al encenderla).
+  Lanza `leer_canal_publico.py` y `leer_studio_api.py`. Solo lee. No gasta tokens ni créditos.
+- **Dónde deja los datos:** `video-studio/estadisticas/datos/` del árbol «Generador de prompts» (no se sube). Una línea por
+  corrida en `lectura_diaria.log`.
+- **Probada** el 2026-12-05 a las 10:48: las dos lecturas guardaron su archivo.
+- **Si deja de leer:** el permiso de Google está en modo de prueba y puede vencer a los 7 días; el `.log` lo dice. El dueño
+  vuelve a autorizar con `publicar.py autorizar --canal en`.
+- **Verla o quitarla** (PowerShell): `Get-ScheduledTaskInfo -TaskName 'TinYTan - lectura diaria de estadisticas'` y
+  `Unregister-ScheduledTask -TaskName 'TinYTan - lectura diaria de estadisticas'`.
+- **Volver a crearla en otro equipo:** acción `cmd.exe /c "<ruta>\lectura_diaria.bat"`, diaria a las 7:00, con «iniciar en
+  cuanto se pueda si se perdió la hora».
