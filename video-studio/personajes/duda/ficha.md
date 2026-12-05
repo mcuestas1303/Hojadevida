@@ -149,3 +149,5 @@ Borrador del 2026-11-26, antes de la corrección del dueño. Era **solo la madej
 ni piernas, atacaba con un mechón que se estiraba, no llevaba armas y no tenía color propio (tinta `#2B2420`). Vivía en
 `prueba_pelea.py` (función `duda`), en la misma carpeta de la prueba. El dueño no aprobó esa versión ni la prueba de
 pelea. De ella se conservan el concepto, el rizo, los huecos y lo que no representa.
+
+- **Versión de universo (variación permitida, 2026-12-05):** al cruzar un portal sale su versión de ese universo, según `personajes/universos/UNIVERSOS.md`: conserva lo que esa regla lista como «no cambia nunca». El dueño vio los cuatro ejemplos: «Sí, van bien».

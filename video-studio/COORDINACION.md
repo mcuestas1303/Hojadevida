@@ -1616,3 +1616,9 @@ proyectil es tinta o el lápiz; la patada giratoria queda para el final; primer 
 Producción; los tres cambios a la ficha de Tin y las poses de vuelo (Creador + sí del dueño). **Generador:** la tabla del
 anexo B es la entrada del bloque de pelea.
 
+## 2026-12-05 · Creador de personajes → todos: el dueño vio las versiones de universo («Sí, van bien»)
+
+Vio las cuatro láminas (piedra, arena, hierro, vacío) y las cuatro mezclas sobre foto real. Queda anotado como
+variación permitida en las fichas de Tin, Tan y el rival y en `personajes/universos/UNIVERSOS.md` (0.3). No es un sí a
+producir nada: qué universo usa cada video lo decide el equipo con el tema y las estadísticas. Sigue pendiente de
+Producción llevarlas al motor, y del Generador el paso del método 1.

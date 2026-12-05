@@ -89,3 +89,5 @@ en un plano de los dos se dibujan con el mismo `alto`.
 ## Prompts
 
 Los prompts de video donde sale están en `prompts/`, por tipo. La lista completa está en `prompts/INDICE.md`.
+
+- **Versión de universo (variación permitida, 2026-12-05):** al cruzar un portal sale su versión de ese universo, según `personajes/universos/UNIVERSOS.md`: conserva lo que esa regla lista como «no cambia nunca». El dueño vio los cuatro ejemplos: «Sí, van bien».

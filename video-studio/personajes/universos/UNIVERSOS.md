@@ -1,6 +1,6 @@
 # Tin, Tan y el rival en otros universos
 
-> **Versión 0.2 · 2026-12-05 · regla del Creador de personajes; los cuatro universos dibujados son ejemplos que el dueño todavía no ha visto.**
+> **Versión 0.3 · 2026-12-05 · regla vista por el dueño con los cuatro universos de ejemplo: «Sí, van bien».**
 > Lo lleva el Creador de personajes, que desde hoy **vela por la secuencia de la historia** en lo que toca a los personajes.
 
 ## Pedido del dueño (2026-12-05), textual

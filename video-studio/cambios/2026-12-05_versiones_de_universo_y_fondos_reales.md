@@ -5,8 +5,8 @@
   sus caracteristicas pero deberia cambiar algo lo que se me ocurre es que cambie su voz porq bajo la teoria de universos
   en realidad es otro personaje […] Los entornos tambien te dije que quiero que lo mezclemos con la realidad entonces
   busca bancos de fotos y videos que sean gratis».
-- **Estado:** abierta. Regla escrita, cuatro universos de ejemplo dibujados y cuatro fotos reales mezcladas (imagen fija).
-  El dueño aún no ha visto las láminas. **Costo: 0 créditos.**
+- **Estado:** regla y ejemplos vistos por el dueño el 2026-12-05 («Sí, van bien»). Sigue abierta por lo que toca a otros oficios (tabla de abajo). Regla escrita, cuatro universos de ejemplo dibujados y cuatro fotos reales mezcladas (imagen fija).
+  **Costo: 0 créditos.**
 
 ## Qué cambia
 
