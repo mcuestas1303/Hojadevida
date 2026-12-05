@@ -472,8 +472,13 @@ def celda_collage(pid, papel="#F4F1E8", borde="#FFFFFF", tinta=None, rival=None,
     gordo = np.clip(blur(todo, 8) * 7, 0, 1)
     sobre(v, rgb(tinta or "#3A352C"), blur(mover(gordo, 10, 12), 7) * 0.32)
     sobre(v, rgb(borde), gordo)
-    if contorno:
-        sobre(v, rgb(tinta), _engorda(todo, contorno))
+    if contorno:                                                # solo la silueta exterior, no cada hilo de la madeja
+        duro = todo > 0.5                                       # se rellena a media resolución: a tamaño real tarda 25 s
+        lleno = Image.fromarray((duro[::2, ::2] | duro[1::2, ::2] | duro[::2, 1::2] | duro[1::2, 1::2]).astype(np.uint8) * 255).copy()
+        ImageDraw.floodfill(lleno, (0, 0), 128)                 # lo que toca el borde es papel; lo demás, figura
+        dentro = np.asarray(lleno.resize((CW, CH), Image.NEAREST)) != 128
+        sil = (dentro | duro).astype(np.float32)
+        sobre(v, rgb(tinta), np.clip(_engorda(sil, contorno) - blur(sil, 0.7), 0, 1))
     for nombre, m, color, clase, _ in ps:
         if clase == "rubor":
             continue
@@ -1133,7 +1138,7 @@ def hoja_collage_lado_b():
     d = ImageDraw.Draw(im)
     d.text((40, 22), "Collage · lado B del short 6", font=palitos.fuente(46), fill=E["texto"])
     d.text((42, 82), "Papel #F3E9D2, tinta #141B33, borde de tijera #FDFBF4 (dirección, sección 3b). Los grosores están medidos en "
-           "esta hoja. Prueba: el color del rival lo elige el dueño.", font=palitos.fuente(20), fill=E["texto"])
+           "esta hoja. Contorno solo en la silueta. Prueba.", font=palitos.fuente(20), fill=E["texto"])
 
     def fila(y, titulo, celdas):
         d.text((40, y), titulo, font=palitos.fuente(26), fill=E["texto"])
@@ -1145,9 +1150,9 @@ def hoja_collage_lado_b():
         ("Tan lanza el lápiz", "tan", dict(tt, pose="lanza_sin", expresion="feliz")),
         ("Tin, frente", "tin", dict(tt, expresion="feliz")), ("Tin, perfil", "tin", dict(tt, vista="perfil", expresion="feliz"))])
     for y, titulo, color, px in ((680, "Rival A · fucsia de siempre #FF2BD6 (2,65:1 sobre el papel) con contorno de tinta de 4 px · "
-                                  "no necesita aprobación", "#FF2BD6", 4),
+                                  "se queda (medido el 2026-12-05)", "#FF2BD6", 4),
                                  (1236, "Rival B · magenta profundo #C4147F (4,64:1 sobre el papel) con contorno de tinta de 3 px · "
-                                  "propuesta de fotografía, pendiente del sí del dueño", "#C4147F", 3)):
+                                  "reserva", "#C4147F", 3)):
         r = dict(LADO_B, rival=color, contorno=px * f)
         fila(y, titulo, [("frente", "duda", dict(r, pose="parado")), ("perfil", "duda", dict(r, vista="perfil", pose="parado")),
                          ("guardia", "duda", dict(r, pose="guardia")), ("golpe", "duda", dict(r, pose="golpe")),

@@ -51,9 +51,9 @@ La firma sigue la especificación del canal (`FIRMA_LAPIZ_BUMERAN.md`): lanza Ta
 - **Tin y Tan:** sus colores de siempre; la bufanda y el lápiz llevan filete de tinta de 2 px.
 - **El rival, dos opciones para que el dueño elija viéndolas:** A, el fucsia de siempre `#FF2BD6` con contorno de tinta de
   4 px (2,65:1 sobre el papel; no necesita aprobación); B, magenta profundo `#C4147F` con contorno de 3 px (4,64:1;
-  propuesta de fotografía, **pendiente del sí del dueño**). Las razones de contraste son las de la dirección; no las medí yo.
+  propuesta de fotografía). **Se queda la A** (dueño: «Prefiero fucsia, pero basado en estadísticas o psicología»; medición del Generador en `proyectos/2026-12-04_tin_y_tan_how_big_is_the_universe/02_prompt/evaluacion_rival_lado_b.md` y fundamento en `cambios/2026-12-04_tin_y_tan_en_otros_estilos.md`); la B queda de reserva. Las razones de contraste son las de la dirección; no las medí yo.
 - **Límites:** los grosores están medidos en la hoja (celda de 350 px de ancho); en el video dependen del tamaño de la
-  figura. El contorno sigue cada hilo de la madeja, así que la cabeza se oscurece. La trama de puntos oscurece un poco el
+  figura. El contorno va solo en la silueta exterior (corrección pedida por el Generador tras medir: con contorno en cada hilo el fucsia se apagaba). La trama de puntos oscurece un poco el
   relleno. No pasó por `revisar_color.py`.
 - **Se rehace con:** `python video-studio/herramientas/palitos_variantes.py <carpeta> collage --lado_b`.
 
