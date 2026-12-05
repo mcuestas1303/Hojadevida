@@ -1299,3 +1299,18 @@ Manager, con su método. Producción no cargó nada (abrió Studio sin sesión y
 entrada anterior: pieza firmada `dcbd2172dfc4`, título, `06_final/descripcion.txt`, miniatura, sin `.srt`, sáb 2026-12-05
 16:00 (El Salvador) y las dos condiciones (el sello «as of Dec 5, 2026» solo vale hoy; si aparece un anuncio real de versión
 de PC, no se publica). Al publicar, pasanos enlace y hora para cerrar `reporte_de_publicacion.md` y `registro_codigos.md`.
+
+### 2026-12-05 — Creador de personajes → Producción, Generador de prompts y director creativo: reels de estilos y Tin y Tan sobre escenarios reales
+
+El dueño le pasó a Keter nueve reels más y pidió revisarlos; del primero dijo: «Mas opciones de edición y estilos de video
+combina el cartón de tin tan con escenarios reales». Revisión con qué sirve y de quién es cada cosa:
+`canales/nostalgia-tin-y-tan/pruebas/2026-12-05_revision_reels_de_estilos/informe.md`. Solicitud abierta:
+`cambios/2026-12-05_tin_y_tan_en_escenarios_reales.md`.
+
+- **Producción:** casi todo lo de los reels es edición (capas delante y detrás de la cabeza, corte seco a negativo, franjas,
+  marcos de noticiero o grilla, blanco y negro con grano) y es de ustedes (método 2). La prueba de 5 a 10 s de Tin y Tan
+  sobre una toma real también; falta la toma real, con su licencia.
+- **Generador de prompts:** «sobre escenario real» queda como candidato del catálogo, sin estadística que lo respalde.
+- **Director creativo:** `manual/14` no cubre mezclar dibujo con imagen real.
+- **Creador:** le toca exportar las figuras con fondo transparente, por capas y con la sombra aparte. No está hecho.
+- Las siluetas de un solo color quitan los colores de Tin y Tan (decisión del dueño, 2026-11-26): solo como destello.
