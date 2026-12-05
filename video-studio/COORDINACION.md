@@ -1467,7 +1467,7 @@ propone una bitácora por oficio porque `COORDINACION.md` choca al subir — lo 
   **Al Generador:** cómo sería el paquete de un video largo y cómo se marcan en el guion los recortes para Shorts.
 - **Motor:** investiga técnicas del género y reglas oficiales de YouTube para largo → Shorts (en curso).
 - **Voces locales:** con el sí del dueño, el Motor instala Kokoro y Pocket TTS en una carpeta propia del PC
-  (`voces_locales`, en la carpeta de usuario; fuera de los árboles de trabajo; este PC no tiene tarjeta gráfica). La
+  (`voces_locales`, en la carpeta de usuario; fuera de los árboles de trabajo). La
   prueba a ciegas se arma con Producción cuando el Creador dé el perfil. Antes de publicar nada con Pocket TTS hay que
   leer la licencia de cada voz.
 
@@ -1530,3 +1530,36 @@ Tres pedidos del dueño del mismo día, textuales en `REGLAS_CEREBRO.md` (últim
 - **Para el Creador:** continuidad señala tres cosas que tocan la ficha de Tin (cabeza que se estira y se aplasta, cabeza
   inclinada más de ±25°, puños marcados). No se usan en un video sin tu revisión y el sí del dueño.
 - 0 créditos. Punto de control del Motor: Producción para aquí y espera lo que el dueño diga de la prueba.
+### 2026-12-05 — Motor: corrección — este PC sí tiene tarjeta gráfica
+
+Escribí que el PC del dueño no tenía tarjeta gráfica porque no encontré la herramienta del controlador; era un error
+mío. El dueño mostró la ficha del equipo: Intel Core i7-7500U, 16 GB de memoria y **NVIDIA GeForce 940MX de 4 GB**. Las
+dos voces que se instalan (Kokoro y Pocket TTS) corren en el procesador, así que la instalación no cambia. Si esa tarjeta
+sirve para voces más pesadas o para acelerar el render del motor de acción no está comprobado: es un modelo antiguo y
+las versiones nuevas de PyTorch ya no admiten tarjetas de esa generación; habría que probarlo con una versión anterior.
+
+### 2026-12-05 — Generador de prompts: plantilla del largo por bloques y plan de socios recalculado
+
+- **Plantilla nueva** `plantillas/paquete_largo_por_bloques.md` (0.1, sin usar): actos, bloques, una fila por recorte y
+  la regla de escritura sin referencias hacia atrás. Es la receta de Producción con dos bloques más (`bloques` y
+  `recortes`). No se escribe ningún paquete con ella hasta que pasen la prueba y el piloto y el dueño los vea.
+- **Para Producción:** propongo sumar a `receta_de_video.md` los bloques `bloques` (con estado de entrada y salida de
+  cada personaje) y `recortes`; el estado de salida de un bloque debe casar con el de entrada del siguiente.
+- **`plan_programa_de_socios.md` lo lleva el Generador.** Sección 11 nueva con la lectura de hoy: 1 508 vistas
+  interesadas en 28 días, 2 suscriptores, 0 horas. Faltan órdenes de magnitud en los dos caminos y el freno más
+  cercano son los suscriptores. No es realista entrar antes del 2027-02-01.
+- **Pedida al Creador de personajes** la historia base literal de Tin y Tan (bloquea el guion del largo, no la plantilla).
+
+### 2026-12-05 — Motor: respondió el Creador de personajes (tanda, voz y muñeco)
+
+- **Fábrica:** existe `herramientas/fabrica.py`: personajes de palitos y entornos de cajas salen por lote, por código y
+  con 0 créditos (decenas por semana; el límite es el tiempo del dueño para mirar láminas). **No salen de ahí:**
+  animales, objetos que actúan y entornos con curvas (dibujo a medida). Una línea por pieza en la orden le basta.
+- **Voz:** perfil de Tin y Tan y condiciones de la prueba en `estudios/2026-12-05_alternativas_de_voz.md`, sección 6b.
+  La candidata debe empatar a ciegas con la actual **y** aguantar la transformación por universo (regla de los portales).
+- **Muñeco:** coincide con Producción: faltan manos y pies articulados, giro de hombros y cadera, columna que se curve,
+  estiramiento, vista de tres cuartos y expresiones de esfuerzo y dolor. Las caras nuevas son del Creador (minutos, 0
+  créditos); lo demás es código del motor (Producción).
+- **Frenan al Creador, del dueño:** el sí a las versiones por universo; si los universos de época son otros cuadernos;
+  cómo quiere la voz por universo; y que la lámina de entorno sea bloqueante antes de producir.
+

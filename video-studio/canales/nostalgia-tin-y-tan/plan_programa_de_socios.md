@@ -387,6 +387,42 @@ Quién llena: el comercial, con `estadisticas.py` (manual 10 §4–5). Con menos
 
 ---
 
+## 11. Actualización del 2026-12-05: dónde estamos contra el umbral que rige desde el 1-feb-2027
+
+> La hace el Generador de prompts, que lleva este archivo, por aviso del Motor (`MOTOR_DE_CONTENIDO.md`, 9e, punto 7).
+> Los umbrales de la sección 1 no cambiaron; lo nuevo es la lectura propia y el formato por bloques. Es aritmética,
+> no una predicción.
+
+**Lectura** (API oficial, 2026-12-05, datos hasta el 2026-12-02; 28 días): 4 videos públicos, todos Shorts;
+1 508 vistas interesadas; 2 suscriptores (3 ganados, 1 perdido); 0 horas de video largo. Cada Short recibió casi todas
+sus vistas en un solo día.
+
+| Umbral | Pide | Ritmo de hoy, llevado a la misma ventana | Cuánto falta |
+|---|---|---|---|
+| Alto, hasta el 31-ene-2027 | 10 M de vistas calificadas de Shorts en 90 días | ≈ 4 850 | ≈ 2 000 veces el ritmo de hoy |
+| Alto, desde el 1-feb-2027 | 20 M en 90 días | ≈ 4 850 | ≈ 4 100 veces |
+| Alto, por horas (desde feb) | 8 000 h en 365 días | 0 (no hay largo) | Sin base para calcular |
+| Intermedio | 3 M en 90 días o 3 000 h en 12 meses | ≈ 4 850 / 0 | ≈ 620 veces / sin base |
+| Suscriptores | 1 000 (alto) o 500 (intermedio) | 2 | 998 o 498 |
+
+**Lo que dice la cuenta:**
+
+1. **No es realista entrar antes del 1-feb-2027.** Se planea contra 20 M u 8 000 h, y contra el intermedio como
+   primer escalón (El Salvador figura como elegible en la sección 1.2).
+2. **El freno más cercano son los suscriptores,** no las vistas: 2 en dos semanas. El único video que trajo
+   suscriptores fue el short 4 (3). Cada decisión de formato se mide primero en suscriptores por video.
+3. **Con el ritmo de hoy ningún camino se alcanza publicando más de lo mismo:** hace falta un cambio de orden de
+   magnitud, no un 20 % más. Eso respalda probar el formato por bloques; no garantiza que funcione.
+4. **Qué aporta cada pieza del formato nuevo:** los Shorts recortados suman al camino de vistas de Shorts y traen
+   suscriptores; el largo en 16:9 es lo único que suma horas. Las horas vistas en el feed de Shorts no cuentan.
+5. **Cuenta del camino de horas, para tener la escala** (supuestos, no medidas): un largo de 3 min visto al 50 %
+   da 1,5 min por vista; 3 000 h piden ≈ 120 000 vistas de ese largo y 8 000 h, ≈ 320 000. El canal no tiene hoy
+   ninguna fuente de tráfico para un largo (258 vistas de búsqueda y 2 de video relacionado en 28 días).
+6. **Hito de revisión:** con el piloto de 60 a 90 s y el primer largo medidos a 7 días se rehace esta tabla con
+   datos propios y se decide cuál de los dos caminos se empuja.
+
+**Sin comprobar:** qué pasa con un canal que alcanza el umbral actual antes del 1-feb-2027 y se revisa después.
+
 ## Anexo: páginas abiertas hoy (2026-11-23)
 
 | Página | Para qué |

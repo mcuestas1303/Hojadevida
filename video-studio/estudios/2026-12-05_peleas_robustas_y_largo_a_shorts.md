@@ -18,7 +18,9 @@
    https://blog.youtube/news-and-events/new-opportunities-to-earn-and-changes-to-the-youtube-partner-program/ (leído).
    Con las cifras actuales del canal (`estadisticas/datos/`) **no es realista llegar antes de esa fecha**; hay que
    planear contra el umbral nuevo y contra el nivel intermedio (500 suscriptores y 3 millones de vistas de Shorts o
-   3 000 horas; no da reparto de anuncios; falta comprobar si el país del dueño es elegible).
+   3 000 horas; no da reparto de anuncios; El Salvador figura como elegible según `plan_programa_de_socios.md`, sección
+   1.2). La cuenta con la lectura de hoy está en la sección 11 de ese plan (Generador, 2026-12-05): el freno más cercano
+   son los suscriptores, y publicar más de lo mismo no alcanza ningún camino.
 3. **Recortar Shorts del video propio está respaldado:** «You won't be penalized for using your content in a video clip
    or Short» (https://support.google.com/youtube/answer/15824265, leído). El Short puede llevar un enlace al video
    relacionado, visible bajo el nombre del canal (https://support.google.com/youtube/answer/14075157, leído); los
@@ -116,7 +118,6 @@ Las peleas de autor duran de 3 a 8 minutos. Ninguno de estos canales vive de rec
 ## 7. Lo que no se pudo comprobar
 
 - Qué pasa con un canal que alcanza el umbral actual antes del 2027-02-01 y se revisa después.
-- Si el país del dueño es elegible para el nivel de 500 suscriptores.
 - Si este público mira minutos: no hay ningún video largo medido en el canal.
 - Entrevistas de Alan Becker o Terkoiz sobre coreografía; cifras de cuadros de anticipación en fuente seria.
 - Cuánto cuesta el esqueleto nuevo y la biblioteca: Producción lo mide desde el primer día.

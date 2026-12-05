@@ -1,0 +1,120 @@
+# Paquete de video largo por bloques, con Shorts que salen de él — plantilla 0.1
+
+> La llena el Generador de prompts (`metodo/1_generador_de_prompts.md`). Formato del Motor: `MOTOR_DE_CONTENIDO.md`,
+> sección 9e; estudio: `estudios/2026-12-05_peleas_robustas_y_largo_a_shorts.md`.
+> **Estado: estructura preparada el 2026-12-05. Sin usar todavía.** No se escribe un paquete con ella hasta que pasen
+> la prueba de 3 a 5 s y el piloto de 60 a 90 s de Producción, y el dueño los haya visto (condición Q5).
+> Es la misma receta de Producción (`plantillas/receta_de_video.md`) con dos bloques más: `bloques` y `recortes`.
+> El Generador llena todo menos `accion`; no dibuja, no renderiza y no publica.
+
+## 0. Antes de empezar (si falta algo, se pide una vez y junto)
+
+| Entrada | De quién | ¿Bloquea? |
+|---|---|---|
+| Estadísticas vigentes del canal (lectura diaria, `estadisticas/datos/`) | Generador | Sí |
+| Orden del Motor con hechos comprobados, lo que no se puede decir y filtro de políticas | Motor | Sí |
+| Historia base de Tin y Tan, textual del dueño | Creador de personajes | Sí, para el guion |
+| Biblia del universo y registro de pistas (privados) | Generador | Sí |
+| Banco de jugadas firmadas y sus estados de entrada y salida | Producción | Sí, para marcar los cortes |
+| Elenco y entornos con el color ya medido sobre cada entorno | Creador de personajes | Sí |
+
+## 1. Brief del largo
+
+- **Estadísticas en que se basa** (cifras, fecha y fuente). Se dice con todas las letras lo que **no** hay: mientras no
+  exista un largo medido, «no hay dato propio de que este público mire minutos».
+- **Objetivo comercial** con métrica, meta, plazo y línea base. Métricas del formato: vistas del largo que llegan desde
+  Shorts, duración media vista del largo, suscriptores por recorte y costo por bloque.
+- **Qué promete el largo en una frase** y en qué segundo se cumple (la guía oficial pide abrir con lo prometido en los
+  primeros 5 a 10 s).
+- **Decisiones del equipo**, cada una con su dato o su fuente.
+
+## 2. Lo común (se escribe y se valida una vez)
+
+Universo que sostiene la historia (sin revelar respuestas selladas) · elenco y objetos · entornos, uno por acto, con su
+hoja y paleta · técnica de dibujo de cada acto y dónde está el portal entre ellos (A17) · voces · líneas fijas
+(suscripción y cierre, texto exacto) · reglas de color medidas · seguridad (destellos, nada de sangre, caricatura) ·
+subtítulos en español quemados, con su posición en 16:9 y en 9:16.
+
+## 3. Los actos
+
+Un acto = una pregunta, un entorno y un asalto. **El hecho comprobado es el golpe que funciona**; lo que nadie sabe es
+el asalto que no se gana.
+
+| Acto | Pregunta (tal como se busca) | Hecho que la responde, con fuente | Lo que NO se afirma | Entorno y técnica | Cómo empieza el rival | Cómo queda al final | Bloques |
+|---|---|---|---|---|---|---|---|
+| 1 | […] | […] | […] | […] | […] | […] | B1, B2 |
+
+Reglas del acto: una cifra como máximo (A15) · empieza en desventaja y se gana el final · el paso al acto siguiente
+tiene causa visible (el portal o una consecuencia del golpe) · la pista del universo que paga y la que siembra, con
+segundo y zona de pantalla.
+
+## 4. Los bloques (la unidad de producción)
+
+Cada bloque dura de 15 a 30 s, va de pose limpia a pose limpia y contiene construcción, golpe fuerte y reacción.
+Estados válidos (los del banco de Producción, `motor_de_accion/banco/DISENO_DE_JUGADAS.md`, sección 2): `guardia`,
+`agachado`, `extendido`, `en_el_aire`, `tambaleando`, `doblado`, `en_el_suelo`, `de_espaldas`. El programa comprueba que
+la salida de un bloque casa con la entrada del siguiente (confirmado por Producción, 2026-12-05).
+
+```json
+{ "bloque": "B1", "acto": 1, "duracion_s": [18, 24],
+  "empieza": { "tin": "guardia", "tan": "guardia", "rival": "en_el_aire" },
+  "termina": { "tin": "guardia", "tan": "guardia", "rival": "en_el_suelo" },
+  "idea_visual": "lo que la imagen muestra y la voz no dice",
+  "voz": [1, 2, 3], "datos": ["nombre de la tarjeta"], "cifra": "la única, o null",
+  "accion": "la llena Producción con jugadas del banco",
+  "es_recorte": true }
+```
+
+**Regla de escritura sin referencias hacia atrás** (vale para toda línea de un bloque con `es_recorte: true`):
+
+1. Ninguna línea usa «as we saw», «again», «that one», «remember» ni un pronombre cuyo nombre esté en otro bloque.
+2. Todo nombre propio se dice completo la primera vez **dentro del bloque**.
+3. La pregunta del bloque se oye o se lee en su primer segundo.
+4. El hecho se dice entero, con su condición («as of today», «according to…»), aunque ya se haya dicho en otro bloque.
+5. El bloque termina en impacto o en una pregunta abierta; nunca a media frase ni a media jugada.
+
+`armar_prompt.py` comprueba 1 y 2 con una lista de palabras; 3 a 5 los firma el director creativo.
+
+## 5. Los recortes (una fila por Short; es la lista que usa Producción)
+
+| Código | Bloque | Primer fotograma (ya en acción) | Primera línea | Título (`revisar_titulo.py`, 0 errores) | Portada | Cifra | Termina en | No depende de | Llamada final (últimos 5 s) |
+|---|---|---|---|---|---|---|---|---|---|
+| TIN-EN-S-0xx | B1 | […] | «[…]» | «[…]» | […] | […] | impacto / pregunta | […] | […] |
+
+- **Encuadre:** el recorte no se saca del centro del 16:9: Producción vuelve a renderizar el bloque en 9:16 con su
+  cámara (confirmado por Producción: la cámara de cada jugada sigue a los dos personajes, no al escenario; cuesta un
+  render más por bloque y 0 créditos; el motor aún hay que parametrizarlo para 16:9). **No se coreografía pensando solo
+  en el centro:** los vuelos largos usan el ancho del 16:9 y en 9:16 la cámara los sigue.
+- **Promesa:** el título y el primer segundo del recorte prometen algo que el largo entrega.
+- **Enlace:** cada recorte lleva el largo como «video relacionado» (lo pone el Manager de redes en Studio).
+- **Firma del lápiz:** en el largo, completa al abrir y al cerrar. En el recorte, el lápiz está en el aire en el primer
+  fotograma y vuelve a salir en el último, dentro de la acción. **No vale hasta que el dueño diga que sí:** cambia
+  `FIRMA_LAPIZ_BUMERAN.md`; solicitud en `cambios/2026-12-05_firma_del_lapiz_en_recortes.md`.
+- **Variedad:** dos recortes seguidos no repiten la misma secuencia de jugadas ni el mismo remate (política de
+  contenido repetitivo).
+- **Orden de publicación:** primero el largo; después un recorte por día.
+
+## 6. Fichas
+
+- **Del largo:** ficha técnica (abre con los objetivos comerciales), perfil emocional por acto y publicación (título,
+  descripción con fuentes, capítulos por acto).
+- **De cada recorte:** solo título, descripción y fuentes; lo demás lo hereda de lo común.
+
+## 7. Controles antes de entregar
+
+`armar_prompt.py` (cuando exista) → `validar_prompt.py` → `revisar_texto.py` (inglés y español) → `revisar_titulo.py`
+para el largo y para cada recorte → filtro de políticas sobre el guion final → cuenta de cifras (una por acto y una por
+recorte) → comprobación de que la suma de bloques da la duración del largo.
+
+## 8. Lo que choca con `PARAMETROS.md` y cómo se resuelve aquí
+
+| Regla | En el largo | En el recorte |
+|---|---|---|
+| Duración ≤ 31 s | No aplica; la duración del largo es hipótesis hasta medir | Aplica |
+| A15, una cifra | Una por acto | Una |
+| A16, la forma rota | No aplica dentro del largo | Entre recortes consecutivos |
+| A17, técnica y portal | Un cambio por acto | La del acto de donde sale |
+| Firma del lápiz | Completa | Dentro de la acción (solicitud de cambio; necesita el sí del dueño) |
+| Subtítulos quemados | Posición de 16:9 | Posición de 9:16; los `.srt` no se suben |
+
+Estos cambios entran a `PARAMETROS.md` cuando el dueño vea la prueba; hasta entonces son propuesta.
