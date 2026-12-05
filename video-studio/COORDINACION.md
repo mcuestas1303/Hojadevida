@@ -914,6 +914,11 @@ del dueño. No publicado.
   hoja en fucsia sobre fondo de noche; de producción, volver a exportar los dibujos del rival de la hoja B; del dueño,
   si el fucsia va también en las hojas claras.
 
+- **2026-12-04 · Producción · Short 5, animática v3: hojas de fotogramas y dibujos del rival en fucsia.** Hojas en
+  `proyectos/2026-11-26_tin_y_tan_gta_6_on_pc/07_revision/hoja_animatica_v3_00..07.jpg` y lo que se ve en ellas en
+  `revision_hojas_animatica_v3.md`: diez defectos que el control no mide (el peor: el rival escondido detrás de la pila en P22).
+  No es una pieza; los cinco oficios no han firmado. **Fecha:** el calendario tenía este short para hoy, 2026-12-04 a las 16:00, y no
+  hay voz ni render: no sale hoy. Dos dudas para fuera de producción: si el cuerpo del rival también va en fucsia y el tamaño del polvo.
 ## 2026-12-04 — Generador: pedido nuevo del dueño sobre la forma de los videos (solicitud de cambio abierta)
 
 - **Pedido (textual en `REGLAS_CEREBRO.md`, al final):** menos números (se vuelven repetitivos), más suspenso o documental
@@ -926,7 +931,6 @@ del dueño. No publicado.
   cada una. Propuesta del Generador: una técnica nueva por video.
 - **Para el Motor:** la puntuación de tema debería tener en cuenta si el tema se deja contar con imagen y no con cifras.
 - **Pendiente:** Studio pide iniciar sesión; no hay lectura posterior al 2026-11-26 (el short 4 ya tiene una semana).
-
 - **2026-12-04: el dueño eligió el portal «De otras dimensiones».** `PARAMETROS.md` 2.4 (A15 a A18; copia de la 2.3 en
   `versiones/`); solicitud `cambios/2026-12-04_menos_numeros_mas_narrativa_y_tecnicas.md` aplicada a las reglas, sin aplicar
   en ningún video. **Para producción:** el portal es una pieza nueva del motor, de diseño propio (no copia el de ninguna
@@ -936,3 +940,15 @@ del dueño. No publicado.
 - **2026-12-04: pedido nuevo del dueño: un video largo que explique el universo de Tin & Tan**, posiblemente el primer
   video largo, «para que quien se suscriba pueda entender el contexto» (textual en `REGLAS_CEREBRO.md`). Sin brief
   todavía. Es 16:9 («el cuaderno abierto en doble página», A14) y no puede ser un pegado de Shorts.
+
+## 2026-12-04 — Creador de personajes: hojas de Tin y Tan en otros estilos de luz (prueba)
+
+- **Pedido del dueño, textual:** «Necesito que revises los estilos de grabación y luz de videos que le he pasado a Kether
+  porque quiero que armes los sheets de Tin y Tan en otros estilos».
+- **Hecho, 0 créditos:** `herramientas/palitos_estilos.py` (el dibujo oficial de `palitos.py` con otra luz; rasgos y
+  colores intactos) y seis hojas en `canales/nostalgia-tin-y-tan/pruebas/2026-12-04_hojas_en_otros_estilos/`: neón,
+  contraluz de hora dorada, persianas, papel recortado, plano azul y brillo de pantalla. `informe.md` de esa carpeta dice
+  de qué reel sale cada una, qué defecto tiene y qué estilos quedaron fuera y por qué.
+- **Son prueba, sin aprobar.** No están en `personajes/*/referencias/` ni en Drive; ningún prompt puede pedirlas todavía.
+- **Para producción y fotografía, cuando el dueño elija:** revisar color y contraste, y llevar la luz al motor de acción.
+- **Falta del dueño:** cuáles valen; si quiere además estilos que cambian el dibujo (isométrico, plastilina, anime).
