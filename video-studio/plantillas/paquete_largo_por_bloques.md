@@ -129,6 +129,32 @@ vida, «K.O.», «Round 1», «Fight!», contador de combo) de un juego de pelea
 
 **Variedad:** dos bloques seguidos no usan la misma jugada fuerte ni la misma consecuencia.
 
+### 4c. Guiños vivos (motor, 9h)
+
+> Dueño (2026-12-05): «…conectar detalles con elementos tendenciales o de noticias en tendencia o de cosas que generan
+> controversia pero de forma indirecta». Los elige el Motor del radar (`comercial/radar_de_guinos.md`) y vienen en la
+> orden; el Generador decide dónde y cuándo aparecen.
+
+| Guiño | Clase: real (con fuente) / broma (dibujada) | Bloque y fotogramas | Zona de pantalla | Cuánto dura | Vigencia (hasta cuándo se entiende) | Pasó el filtro 5b |
+|---|---|---|---|---|---|---|
+| […] | […] | […] | […] | […] | […] | sí / no |
+
+1. **Es detalle de cuadro.** Nunca en la voz, los subtítulos, los rótulos, las tarjetas, el título, la portada ni la
+   descripción. `armar_prompt.py` comprueba que su nombre no aparezca en ninguno de esos textos.
+2. **Dos clases y ninguna se afirma.** Real: está o pasó ahí, con fuente. Broma: no está ahí; va dibujada en estilo
+   cuaderno, nunca como foto ni con el acabado de un recurso integrado, para que no se lea como hecho.
+3. **Marcas: se evocan, sin logotipo, nombre ni lema.** La forma de un producto reconocible también es marca: se dibuja
+   de fondo y de paso, no es el centro del plano, no recibe golpes ni se muestra fallando, y nadie lo usa ni lo promociona.
+4. **Personas reales: ninguna.** Ni cara, ni silueta, peinado, voz o frase que la identifique. El guiño es un objeto
+   o un lugar, no alguien.
+5. **Nunca junto a una tarjeta de dato ni en el fotograma 0** (que es la portada): un canal que promete datos
+   comprobados no pone una broma donde se leen los hechos. Tampoco contradice un hecho del video ni la lista de lo que
+   no se afirma.
+6. **Cantidad:** 2 a 4 por Short y hasta uno por bloque en el largo, sin tapar personajes, golpes ni tarjeta.
+7. **No entran:** tragedias, muertes, salud, elecciones y partidos, religión, menores, ni nada de la línea editorial.
+   Cada guiño pasa el filtro de políticas (5b) por separado.
+8. **Vigencia:** va en la ficha; si un recorte se publica después de esa fecha, el guiño se quita o se cambia antes.
+
 ## 5. Los recortes (una fila por Short; es la lista que usa Producción)
 
 | Código | Bloque | Primer fotograma (ya en acción) | Primera línea | Título (`revisar_titulo.py`, 0 errores) | Portada | Cifra | Termina en | No depende de | Llamada final (últimos 5 s) |
