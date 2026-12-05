@@ -155,6 +155,27 @@ vida, «K.O.», «Round 1», «Fight!», contador de combo) de un juego de pelea
    Cada guiño pasa el filtro de políticas (5b) por separado.
 8. **Vigencia:** va en la ficha; si un recorte se publica después de esa fecha, el guiño se quita o se cambia antes.
 
+### 4d. Claves de estructura y de número (motor, 9i)
+
+> Llegan en la orden del Motor como **instrucciones exactas de forma y de número, sin su porqué**. El porqué es secreto
+> del universo: no se escribe en el paquete ni en ningún archivo del repositorio.
+
+| Clave | Tipo: estructura / número | Instrucción exacta | Dónde se cumple (bloque y fotogramas) | Cómo se comprueba |
+|---|---|---|---|---|
+| […] | […] | […] | […] | conteo / forma del plano |
+
+1. **Por video:** una clave de estructura y como mucho dos de número.
+2. **El dato manda.** Ninguna cifra, medida ni orden de los hechos se cambia para cumplir una clave. La clave vive solo
+   en lo que el estudio decide libremente: cuántos elementos hay en cuadro, cuántos pasos o golpes, la forma del plano final.
+3. **Nunca se nombra:** ni en voz, subtítulos, rótulos, tarjetas, título, portada, descripción o etiquetas, ni en las
+   notas para los oficios. La lista de palabras que lo vigila vive en la carpeta privada del universo, no en el
+   repositorio; `armar_prompt.py` la lee de ahí si existe.
+4. **Sin nombres sagrados, letras ni diagramas reconocibles** dibujados tal cual.
+5. **El plano que cumple una clave no afirma nada:** no puede leerse como un hecho que el video no sostiene ni
+   contradecir la lista de «lo que no se afirma».
+6. Un número de la clave no es la cifra única (A15) mientras no aparezca escrito ni dicho.
+7. Pasa el filtro de políticas (5b) como cualquier otro elemento.
+
 ## 5. Los recortes (una fila por Short; es la lista que usa Producción)
 
 | Código | Bloque | Primer fotograma (ya en acción) | Primera línea | Título (`revisar_titulo.py`, 0 errores) | Portada | Cifra | Termina en | No depende de | Llamada final (últimos 5 s) |
