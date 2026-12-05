@@ -13,7 +13,8 @@
 > la acción, en `motor_de_accion/`. El dueño tiene otra conversación llamada «Motor generador de contenido»: cuando
 > explique lo que falte, se integra aquí.
 >
-> **Estado:** versión 0.7 (2026-12-05: Google Trends se contrasta con YouTube y el contraste propone los títulos a
+> **Estado:** versión 0.8 (2026-12-05: el Motor dirige la producción por tandas con una orden de tanda; sección 9b).
+> Antes: versión 0.7 (2026-12-05: Google Trends se contrasta con YouTube y el contraste propone los títulos a
 > evaluar; sección 7b). Antes: versión 0.6 (2026-12-04: niveles de categoría, nicho, subnicho y micronicho; señales «Rising», «Breakout»,
 > «Trending now» y outlier; freno de los saltos de nicho; sección 7b y `estudios/2026-12-04_subnichos_y_micronichos.md`).
 > Antes: versión 0.5 (2026-12-04: el subnicho manda y el canal puede saltar de nicho siguiendo las tendencias;
@@ -422,6 +423,57 @@ Cada método tiene su tabla de **bifurcaciones**: qué se hace cuando falta algo
 qué devuelve y si bloquea. Regla común: lo que toca identidad, hechos o reglas del universo bloquea; lo que es
 construcción viaja como pedido.
 
+## 9b. El Motor dirige: la orden de tanda (producción en masa)
+
+> **Origen:** pedido del dueño (2026-12-05): «Esta semana necesito que quede planificado y si es posible implementado lo
+> de la generación de prompts, de personajes, y del equipo audiovisual en masa. Vos solo el director de orquesta y con
+> base a tus investigaciones solicitás a tu equipo desde la construcción de los personajes hasta la producción del video
+> con base a la estrategia que hayas definido del canal […] está saliendo muy caro producir videos y es muy lento».
+> Versión 0.1. Lo medido se dice; lo demás es **[hipótesis del equipo]** y se revisa a los 5 videos.
+
+**Qué cambia.** Hasta aquí el Motor entregaba temas puntuados y cada video recorría la cadena solo. Desde hoy el Motor
+**pide por tanda**: un solo documento, la *orden de tanda*, para el Creador de personajes, el Generador de prompts, el
+Equipo de producción audiovisual y el Manager de redes. El Motor sigue sin escribir prompts, dibujar, producir ni
+publicar («cada conversación, su oficio»): investiga, pide, pone topes, mide y decide la tanda siguiente.
+
+**Por qué por tanda (medido en el short 5, método 4):** los créditos no son el costo (≈ 3 por Short, la voz). Lo caro es
+el guion de coordenadas a mano (304 líneas, 11 pasadas de animática), las firmas de cinco oficios sobre cada versión
+(≈ 1,3 M de tokens) y los cambios tardíos. En el paquete de prompt, el Generador estima que del 60 al 70 % del texto se
+repite de un video a otro (sin medir). Una tanda comparte todo eso.
+
+| Paso | Quién | Qué hace | Sale |
+|---|---|---|---|
+| T1 | Motor | Barrido, contraste con YouTube y puntuación (7b); elige de 3 a 5 temas que compartan forma y entorno | Candidatos |
+| T2 | Motor | **Comprueba los hechos** de cada tema y corrige la puntuación con H real. Tema sin hoja de hechos no entra | Hojas de hechos |
+| T3 | Motor | Escribe la **orden de tanda** (`plantillas/orden_de_tanda.md`): videos, lo común, elenco y objetos, fechas, topes y decisiones que le tocan al dueño | `comercial/<fecha>_orden_de_tanda_NN.md` |
+| T4 | Creador de personajes | Entrega **de una vez** el elenco y los objetos de la tanda, con colores cerrados y contraste medido sobre el entorno | Elenco de tanda |
+| T5 | Generador de prompts | **Paquete de tanda:** lo común se escribe y se valida una vez; cada video aporta una hoja corta; un programa los funde y el resultado pasa el validador de siempre | Paquete de tanda |
+| T6 | Producción audiovisual | Arma cada video con la receta y el banco de escenas, por lote (método 4, S3 y S4): un entorno, voces cotizadas juntas | Piezas firmadas |
+| T7 | Manager de redes | Publica (solo él) y pasa las lecturas de Studio a 48 h y 7 días | Mediciones |
+| T8 | Motor | Cierra la tanda: costo por video y rendimiento; aplica el freno de 7b y ajusta la orden siguiente | Orden NN+1 |
+
+**Reglas de la orden de tanda.**
+
+1. **Una sola pregunta de vuelta.** Lo que falte en la orden se le pide al Motor una vez y junto, no video por video.
+   Los campos que cada oficio necesita están en la plantilla; salieron de sus respuestas del 2026-12-05.
+2. **Nada empieza con algo abierto.** Elenco, colores y entorno se cierran antes de la animática.
+3. **Lo común se decide una vez:** dos formas alternadas, un entorno, una paleta, una técnica de llegada. Como mucho
+   una escena nueva por video y una técnica nueva por tanda; lo nuevo entra al banco solo si pasó en un video real.
+4. **Una cifra por video (A15):** la hoja de hechos propone cuál; el Generador decide.
+5. **Se prefieren hechos que no caduquen en la semana.** Un video con sello de fecha obliga a publicar ese día y rompe el lote.
+6. **Topes a la vista:** créditos, tokens y tiempo por tanda y por video. Quien vaya a pasar uno, para y avisa al Motor.
+   Cada oficio anota tiempo y tokens por fase en `consumo.md`.
+7. **Una variable por tanda.** La orden dice qué prueba la tanda; lo demás se deja igual para poder leer el resultado.
+8. **Lo que no cambia:** gastar créditos, instalar, rehacer una pieza y publicar necesitan el sí del dueño; la puerta
+   de presentación rige mientras él no decida otra cosa sobre las firmas.
+
+**Metas (hipótesis, se revisan a los 5 videos):** una tanda de 3 a 5 Shorts por semana (hoy: 1 a 2 videos); ≤ 2 pasadas
+de animática por video (hoy: 11); ≤ 0,5 M de tokens de producción por video si las firmas son por molde (hoy ≈ 1,3 M
+solo en firmas); cada hoja de video al 10–15 % del costo de un paquete actual; créditos ≈ 3 por video.
+
+**Primera aplicación:** `comercial/2026-12-05_orden_de_tanda_02.md`, con los hechos en
+`comercial/2026-12-05_hechos_tanda_02.md`.
+
 ## 10. El mapa: el estudio como grafo
 
 Idea tomada de Graphify (herramienta que convierte una carpeta en un grafo de conocimiento con un informe que se lee
@@ -449,7 +501,9 @@ dentro de una sesión; no se ha hecho. Solo se sube el informe; el grafo pesa �
 
 ## 11. Lo que no sé todavía
 
-
+- **Producción por tandas (9b):** todas las metas de costo y de ritmo son hipótesis del equipo; no hay ninguna tanda
+  medida. Falta la respuesta del Creador de personajes y tres decisiones del dueño (firmas por molde, cuánto varía cada
+  video, mirar el short 5). Tampoco sé si un lote con la misma forma rinde igual que videos distintos: es lo que prueba la tanda 02.
 - Si las conexiones entre videos convierten en regresos y suscriptores: no hay ningún video conectado publicado.
 - Cuánto del método sirve para una marca comercial con productos reales (logotipos, precios, promesas de venta): el caso
   de Tin & Tan no tiene nada de eso.

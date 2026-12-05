@@ -1316,3 +1316,24 @@ combina el cartón de tin tan con escenarios reales». Revisión con qué sirve 
   `herramientas/palitos_variantes.py <carpeta> --recortes` (papel y collage). Uso y límites:
   `canales/nostalgia-tin-y-tan/pruebas/2026-12-05_recortes_para_escenarios_reales/informe.md`. Sin probar sobre una toma real.
 - Las siluetas de un solo color quitan los colores de Tin y Tan (decisión del dueño, 2026-11-26): solo como destello.
+
+## 2026-12-05 · Motor: hechos de la tanda 02 comprobados y primera orden de tanda (motor 0.8)
+
+- **Pedido del dueño:** «Comprueba los hechos de los cinco temas propuestos» y dejar planificada esta semana la
+  producción en masa con el Motor como director (textual en `REGLAS_CEREBRO.md`).
+- **Hechos:** `comercial/2026-12-05_hechos_tanda_02.md`. Puntuación de Short con H real: iPhone Duo 72, universe size
+  comparison 75, AI water 70, GTA 6 map 68 (prueba), GTA 6 animals 68 (prueba). **GTA 6 salió el 2026-11-19 (PS5 y Xbox
+  Series X|S), fuente oficial.** No hay cifra oficial del mapa en km²: se usan los tiempos de cruce de Kotaku. Salen dos
+  títulos («We Measured It», «We Counted») y entra «iPhone Duo vs Galaxy Z Fold8: Which Is Bigger?».
+- **Orden de tanda 02 (v0.1, planificación):** `comercial/2026-12-05_orden_de_tanda_02.md`. Método: motor, sección 9b.
+  Plantilla: `plantillas/orden_de_tanda.md`.
+- **Respondieron Producción y el Generador** (sus cifras y campos están en la orden y en la plantilla). **El Creador de
+  personajes no había respondido**: la sección 4 de la orden es propuesta del Motor y espera su respuesta.
+- **Para Producción:** pasar al Generador el formato de la receta (S3) el lun 2026-12-07; molde con el short 6 para el
+  vie 2026-12-11. **Para el Generador:** `comun_de_tanda.md`, `hoja_de_video.md` y `armar_prompt.py` para el mié
+  2026-12-09; paquete de tanda el vie 2026-12-11. **Para el Creador:** responder a) a e) y entregar el elenco el mié
+  2026-12-09. **Para el Manager de redes:** lecturas de Studio (7 días del short 4, 48 h del short 5) antes del paquete.
+  Las fechas son propuesta: cada oficio las confirma o las corrige.
+- **Decide el dueño:** firmas por molde; dos formas alternadas y una técnica de llegada por tanda (A16 y A17); que una
+  persona vea y oiga el short 5 antes de sacar el molde. Nadie gasta créditos ni produce por esta orden hasta entonces.
+

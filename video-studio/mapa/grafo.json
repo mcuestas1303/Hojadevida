@@ -33,7 +33,7 @@
    "tipo": "metodo",
    "nombre": "Motor de contenido",
    "ruta": "video-studio/MOTOR_DE_CONTENIDO.md",
-   "estado": "versión 0.7 (contraste de Trends con YouTube y títulos a evaluar; sección 7b)"
+   "estado": "versión 0.8 (el Motor dirige por tandas con una orden de tanda; sección 9b)"
   },
   {
    "id": "m_generador",
@@ -355,21 +355,42 @@
    "tipo": "estudio",
    "nombre": "Subnichos y micronichos",
    "ruta": "video-studio/estudios/2026-12-04_subnichos_y_micronichos.md",
-   "estado": "falta la lectura de Keter del video de nichos"
+   "estado": "versión con secciones 9 y 10 (evaluación de tres listas de nichos)"
   },
   {
    "id": "barrido02",
    "tipo": "comercial",
    "nombre": "Barrido de cuatro rubros puntuado (tanda 02)",
    "ruta": "video-studio/comercial/2026-12-05_barrido_cuatro_rubros_tanda_02.md",
-   "estado": "tres candidatos llegan al corte si se comprueban los hechos; faltan hechos y clasificación de pago"
+   "estado": "hechos comprobados el 2026-12-05; puntuación corregida en Hechos de la tanda 02"
   },
   {
    "id": "contraste02",
    "tipo": "comercial",
    "nombre": "Contraste Trends–YouTube y títulos a evaluar (tanda 02)",
    "ruta": "video-studio/comercial/2026-12-05_contraste_trends_youtube_tanda_02.md",
-   "estado": "cinco subnichos propuestos y once títulos a evaluar; faltan hechos; aviso: GTA 6 ya salió"
+   "estado": "cinco subnichos y títulos corregidos tras comprobar hechos; GTA 6 salió el 2026-11-19"
+  },
+  {
+   "id": "hechos02",
+   "tipo": "comercial",
+   "nombre": "Hechos comprobados de la tanda 02",
+   "ruta": "video-studio/comercial/2026-12-05_hechos_tanda_02.md",
+   "estado": "cinco temas con hoja de hechos; tres pasan el corte y dos entran como prueba"
+  },
+  {
+   "id": "orden02",
+   "tipo": "comercial",
+   "nombre": "Orden de tanda 02",
+   "ruta": "video-studio/comercial/2026-12-05_orden_de_tanda_02.md",
+   "estado": "versión 0.1, en planificación; falta la respuesta del Creador y tres decisiones del dueño"
+  },
+  {
+   "id": "pl_orden",
+   "tipo": "plantilla",
+   "nombre": "Orden de tanda",
+   "ruta": "video-studio/plantillas/orden_de_tanda.md",
+   "estado": "versión 0.1, con los campos que pidieron Producción y el Generador"
   }
  ],
  "links": [
@@ -917,6 +938,54 @@
    "source": "puntuacion",
    "target": "contraste02",
    "verbo": "se aplicó en",
+   "certeza": "hecho"
+  },
+  {
+   "source": "contraste02",
+   "target": "hechos02",
+   "verbo": "se comprobó en",
+   "certeza": "hecho"
+  },
+  {
+   "source": "hechos02",
+   "target": "orden02",
+   "verbo": "es el anexo de",
+   "certeza": "hecho"
+  },
+  {
+   "source": "pl_orden",
+   "target": "orden02",
+   "verbo": "se llenó en",
+   "certeza": "hecho"
+  },
+  {
+   "source": "motor",
+   "target": "pl_orden",
+   "verbo": "emite",
+   "certeza": "hecho"
+  },
+  {
+   "source": "dueno",
+   "target": "orden02",
+   "verbo": "pidió",
+   "certeza": "hecho"
+  },
+  {
+   "source": "orden02",
+   "target": "m_generador",
+   "verbo": "pide el paquete de tanda a",
+   "certeza": "hecho"
+  },
+  {
+   "source": "orden02",
+   "target": "m_produccion",
+   "verbo": "pide las piezas por lote a",
+   "certeza": "hecho"
+  },
+  {
+   "source": "orden02",
+   "target": "m_personajes",
+   "verbo": "pide el elenco a",
    "certeza": "hecho"
   }
  ]

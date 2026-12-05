@@ -384,3 +384,17 @@ Qué significa para todas las conversaciones: cargar, programar y publicar en Yo
 y no le ofrece al dueño hacerlo «si inicia sesión». Lo mismo vale para el Generador y para Keter.
 
 Corrige a Producción, que el 2026-12-05 le ofreció al dueño cargar el short 5 desde su navegador y llegó a abrir Studio.
+
+## El Motor dirige la producción por tandas (regla del dueño, 2026-12-05)
+
+- Textual: «Esta semana necesito que quede planificado y si es posible implementado lo de la generación de prompts, de
+  personajes, y del equipo audiovisual en masa. Vos solo el director de orquesta y con base a tus investigaciones
+  solicitás a tu equipo desde la construcción de los personajes hasta la producción del video con base a la estrategia
+  que hayas definido del canal. Así que comunicate con ellos para que eso quede definido; está saliendo muy caro
+  producir videos y es muy lento».
+- **Qué significa:** el Motor de contenido pide el trabajo por tanda (3 a 5 videos) con una *orden de tanda*: temas con
+  hechos comprobados, lo común de la tanda, elenco, fechas, topes de costo y medida. No escribe prompts, no dibuja, no
+  produce ni publica. Método: `MOTOR_DE_CONTENIDO.md`, sección 9b; plantilla: `plantillas/orden_de_tanda.md`.
+- **Lección transferible:** cuando producir sale caro y lento, primero se mide dónde se va el costo (aquí: trabajo a
+  mano y revisiones repetidas, no créditos) y después se agrupa: lo que se repite se decide y se revisa una vez por lote.
+
