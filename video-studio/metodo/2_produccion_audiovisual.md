@@ -37,7 +37,7 @@ corregirlo.**
 ## 0c. Producción en masa
 
 Cada vuelta de animática se corre con `herramientas/cadena_animatica.py`, no a mano. La firma del lápiz bumerán, la portada, los subtítulos quemados y la
-tarjeta de datos los pone `herramientas/componer_canal.py`; el control es `herramientas/control_encuadre.py`. **Nada de eso se copia a
+tarjeta de datos los pone `herramientas/componer_canal.py`; el control es `herramientas/control_encuadre.py`. La voz se corta y se coloca con `herramientas/linea_de_tiempo.py` y los efectos, la percusión y la mezcla salen de `herramientas/sonido_canal.py`. **Nada de eso se copia a
 la carpeta del video:** el video solo trae `codigo/video.py` (plantilla `plantillas/video_de_accion.py`). El plan para producir por tandas y con
 piezas ya aprobadas está en `metodo/4_produccion_en_masa.md`.
 
