@@ -991,6 +991,19 @@ del dueño. No publicado.
 - **No hecho:** vidIQ y NexLev no están conectados (conectarlos necesita el sí del dueño); ninguna regla nueva se ha
   probado con un video.
 
+## 2026-12-04 — Generador: lectores automáticos de estadísticas (pedido del dueño)
+
+- **Pedido, textual:** «la idea es que creés sistemas para que podás hacer todo esto de forma automática, no que dependás
+  de mí». Leer Studio con navegador falló tres veces (sesión caducada en la app; página en blanco en Chrome).
+- **Hecho:** `herramientas/leer_canal_publico.py` (funciona hoy, sin sesión: suscriptores y vistas públicas por Short, con
+  serie diaria en CSV) y `herramientas/leer_studio_api.py` (API oficial de Analytics, solo lectura; escrita y sin probar
+  con datos). Guía: `estadisticas/LEER_STUDIO_SIN_NAVEGADOR.md`.
+- **Falta, y solo lo puede hacer el dueño, una vez:** el cliente de Google Cloud (`client_secret.json`) y autorizar con
+  `publicar.py autorizar --canal en`. La carpeta de credenciales del publicador está vacía: el publicador automático
+  tampoco funciona hasta entonces. **Para el Manager de redes y Keter:** ese mismo paso les sirve a ustedes.
+- **Lectura de hoy** (pública y captura de Studio del dueño, en `estadisticas/datos/`, no se sube): 2 suscriptores; short 4
+  con 1.287 vistas a una semana; short 2, 1.518; short 1, 534; short 3, 2; el short 5 no está público.
+
 ## 2026-12-04 · Motor: evaluado el «video de nichos» (lectura de Keter)
 
 - **Lectura de Keter:** Drive, «Canal YouTube - Entregas/2026-12-04 Nichos soysebasnajera (Keter)»
