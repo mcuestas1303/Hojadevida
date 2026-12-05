@@ -147,4 +147,8 @@ Prueba: `guiones/prueba_empalme_espacio.js`; firmas: `proyectos/2026-12-05_prueb
 - Lección de costo: las dos veces que continuidad dijo NO fue por cosas que un programa ve (cruce, borde, tamaño, aparición de un
   fotograma). Con el control completo, la tercera vuelta aprobó a la primera en los cinco oficios (`costos/registro.csv`).
 - Pendiente: sistema solar tenue (límite: no se sube ganancia); tramo casi negro de 0,7 s antes de la galaxia; empalme sobre clip
-  de video (no solo imagen fija); Grupo Local dibujado; `control_de_forma.py` (cuentas de la orden como objetivo, no como puerta).
+  de video (no solo imagen fija); Grupo Local dibujado.
+- **Control de forma** (motor 9i, claves de estructura y de número): `python herramientas/control_de_forma.py <carpeta del render>
+  <forma.json>` compara las cuentas de la orden (fotogramas, golpes, jugadas, paradas, objetos, planos, marcas y fotogramas entre
+  dos marcas) con lo que midió el motor y reporta esperado, obtenido y diferencia. Es informe, no puerta: si una cuenta obliga a
+  estirar o cortar la acción, manda la acción y se avisa al Motor. Solo cuenta lo declarado al motor, no lo que trae una foto.

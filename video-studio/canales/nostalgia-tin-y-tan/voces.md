@@ -48,3 +48,32 @@ El dueño pidió hacer la prueba de sonido con Tin y Tan y eligió él mismo la 
 - Los cortes entre líneas se hicieron por las pausas detectadas, sin escuchar el audio: conviene comprobar al oído que ninguna línea quedó cortada.
 - Por probar más adelante (cuesta créditos, necesita autorización): el modelo tiene un ajuste propio de velocidad del habla (`speech_rate`) y otro de intensidad de la expresión; podrían dar más energía que acelerar en edición.
 - Las voces de Windows, Kokoro y Gemini no se probaron: el dueño eligió directamente entre las de Higgsfield.
+
+## Revisión técnica de las voces locales (Producción, 2026-12-05)
+
+Orden del Motor. Voces: Tin = Kokoro `am_fenrir` a 1,0; Tan = `af_sarah` a 0,9; suplente de Tan `af_heart` a 0,9. Sin `atempo`.
+Diálogo de prueba de 6 líneas (43 palabras), generado en local, 0 créditos. **Veredicto: apta con ajuste.** Nadie la ha
+oído todavía con oído humano: esto mide, no escucha (naturalidad, acento y simpatía los decide el dueño).
+
+| Prueba | Resultado |
+|---|---|
+| Palabras (`revisar_voz.py`) | 43 de 43, 0 diferencias, en las ocho variantes (normal, teléfono, universo −1 y −2 semitonos; con Sarah y con Heart) |
+| Altavoz de teléfono (sin nada por debajo de 450 Hz ni por encima de 6,5 kHz) | Se entiende igual. Pierde ≈ 4,4 LU: un tercio de la energía de las dos voces está por debajo de 300 Hz. Tin pierde un poco más que Tan |
+| Transformación por universo (−1 y −2 semitonos, 6 % más lenta, filtro de radio 300–3400 Hz) | Se entiende igual; se hace con `rubberband` de ffmpeg, sin regenerar |
+| −14 LUFS | Con una sola pasada de `loudnorm` queda en −15,3 a −15,9 (el techo de pico lo frena). Con compresor suave y limitador antes: −14,1 LUFS, pico −2,0 dB, palabras intactas |
+| Artefactos | `am_fenrir` y `af_sarah`: sin recortes, sin continua, sin chasquidos (Sarah: 3 muestras fuertes en dos eses). `af_heart`: eses y tes muy duras (120 saltos de muestra > 0,5; tres ráfagas en «universe», «So» y «tiny») |
+| Separación entre las dos | Mediana de tono: Tin 137 Hz, Sarah 198 Hz (6,4 semitonos en este diálogo; el Motor midió 4,6 en texto largo), Heart 210 Hz (7,3). Pero Tin sube mucho cuando se emociona (su 10 % más agudo llega a 197 Hz, la mediana de Sarah): 25 a 31 % de los tramos caen del lado del otro. El timbre casi no las separa con Sarah (+75 Hz de centroide) y sí con Heart (+327 Hz) |
+| Velocidad | Sin pausas entre frases salen a ≈ 213 palabras por minuto las dos. Confirmado: sin `atempo`. Si se quiere el objetivo del estudio de voz (182 y 172), hay que bajar la velocidad de Kokoro, no subirla |
+| Volumen entre líneas | Normalizadas por pico quedan disparejas: hasta 2,9 dB entre líneas de la misma voz, y Tan ≈ 2 dB por encima de Tin |
+
+**Ajustes para que quede apta (todos gratis, en edición):**
+
+1. Cada línea se nivela por sonoridad (LUFS), no por pico, antes de armar el diálogo; Tin y Tan a ± 1 LU.
+2. La mezcla final lleva compresor suave + limitador antes de `loudnorm`; se comprueba que mida −14 ± 0,5 LUFS.
+3. `af_sarah` se queda como voz de Tan. `af_heart` solo entraría con un filtro de eses (de-esser); separa mejor por timbre,
+   pero suena más dura en lo que más castiga un teléfono.
+4. La separación Tin/Tan no se puede dar por buena con números: el dueño debe oírlas juntas en el teléfono. Si las confunde,
+   primero se baja la expresividad de Tin en las líneas altas o se transforma a Tin −1 semitono; después se prueba Heart con de-esser.
+
+Límites: no se midieron formantes ni naturalidad; el «teléfono» es un filtro, no un teléfono real.
+

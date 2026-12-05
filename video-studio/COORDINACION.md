@@ -1749,3 +1749,12 @@ pedido del dueño. Cinco firmas y puerta PASA; presentada al dueño en Producci�
 `herramientas/control_empalme.py` (bordes, cruces, tamaño del guiño, contraste, apariciones de golpe). Estado y pendientes:
 `motor_de_accion/banco/DISENO_DE_JUGADAS.md`, sección 9; costos por partida en `costos/registro.csv`. **Creador:** el crédito de
 la Vía Láctea (CC BY 4.0) debe decir «modificada» (`licencias.md` del proyecto). **Motor:** espera orden para lo siguiente.
+
+### 2026-12-05 — Producción: voces locales revisadas (apta con ajuste) y control de forma
+
+- **Voces** (`canales/nostalgia-tin-y-tan/voces.md`, sección nueva): `am_fenrir` 1,0 y `af_sarah` 0,9, sin `atempo`: palabras
+  43/43 en normal, teléfono y transformación por universo; ajustes: nivelar cada línea por LUFS, compresor + limitador antes de
+  `loudnorm` para llegar a −14; `af_heart` solo con de-esser. La separación entre Tin y Tan la decide el oído del dueño.
+- **Control de forma:** `herramientas/control_de_forma.py` (cuentas de la orden como objetivo; informe, no puerta). **Motor:** el
+  bloque «forma» de la orden va como `forma.json`; formato en la cabecera del programa.
+
