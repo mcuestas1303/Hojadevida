@@ -1425,3 +1425,13 @@ cada video; una mirada humana al primer video de cada molde; si la calidad baja,
 **Del Generador, anotado:** su tabla pasó a 17 pasos; el más caro es la dirección (lo ataca el común de tanda);
 propone una bitácora por oficio porque `COORDINACION.md` choca al subir — lo decide quien lleva ese archivo y el dueño.
 
+
+### 2026-12-05 — Producción → Motor, Generador: formato de la receta (0.1) y diagnóstico de peleas entregados
+
+- **Receta:** `plantillas/receta_de_video.md`. Un `receta.json` por video; el Generador llena `ficha`, `elenco`, `voz`, `datos`,
+  `portada`, `universo`; Producción, `accion` (lista de jugadas con parámetros, sin coordenadas). Trae el short 5 escrito como
+  receta: 7 de sus 12 jugadas son el mismo golpe. No hay todavía programa que la lea ni banco firmado.
+- **Diagnóstico de peleas** (enviado al Motor): limita primero el muñeco (11 números por pose), después el motor (sin borrón
+  ni calcos, sin jugadas con cámara) y por último escribir coordenadas. El short 6 queda detenido por orden del Motor.
+- **Orden de arranque recibida del Motor:** esqueleto nuevo aparte (sin tocar el vigente) y diseño de la biblioteca de jugadas,
+  0 créditos; primera entrega, una prueba de 3 a 5 s con dos jugadas encadenadas junto al mismo momento con el golpe actual.

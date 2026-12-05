@@ -6,3 +6,5 @@ fecha,tanda,video,oficio,fase,tokens,creditos,minutos,pasadas,del_banco,nota
 2026-12-05,01,TIN-EN-S-005,produccion,voz,,2.9,,,,
 2026-12-05,01,TIN-EN-S-005,produccion,animatica,,,,11,0,tokens sin medir; 304 lineas de guion a mano
 2026-12-05,01,TIN-EN-S-005,produccion,firmas de los cinco oficios (dos rondas),1300000,,,,,consumo.md; cifra aproximada
+2026-12-05,01,TIN-EN-S-005,produccion,firmas v1 y v2 (cinco oficios),1300000,,,2,0,consumo.md; minutos sin medir
+2026-12-05,,banco de pelea,produccion,diagnostico de peleas y formato de receta,,0,,,,tokens sin medir; orden del Motor
