@@ -615,6 +615,59 @@ En la orden de tanda, la mejora elegida lleva dos metas: la de costo **y** la de
    de vistas de Shorts, más 1 000 suscriptores) y contra el nivel intermedio; lo hace quien lleva
    `plan_programa_de_socios.md`, con el aviso del Motor.
 
+## 9f. La pelea explica: el golpe es el vehículo del dato
+
+Decisión del dueño (2026-12-05, textual en `REGLAS_CEREBRO.md`): la pelea es un gran atractivo del canal y no puede ser
+un adorno ni repetirse. **La pelea se integra a la explicación:** cada golpe hace avanzar el tema.
+
+- **Regla del golpe con consecuencia.** Todo golpe fuerte produce una consecuencia que *es* el dato del video. Ejemplo del
+  dueño, para «qué tan grande es el universo»: Tin le da a Duda un gancho ascendente y Duda sale despedido; se aleja del
+  planeta, del sistema solar, de la galaxia… mientras Tin y Tan vuelan detrás explicando cada escala. El golpe es la
+  cámara que recorre la comparación.
+- **Tabla que el Motor entrega con cada tema** (entra en la orden de tanda, por video): `dato o paso de la explicación →
+  jugada que lo provoca → qué se ve como consecuencia → qué dice la voz encima`. Si un dato no tiene jugada, o una jugada
+  no tiene dato, se quita o se cambia. La voz sigue diciendo la pregunta y el hecho con su fuente; lo que cambia es que
+  el hecho llega empujado por la pelea.
+- **Jugadas de género.** Se usan los arquetipos de los juegos de pelea famosos (gancho ascendente que levanta, proyectil,
+  patada giratoria, agarre y lanzamiento, combo en el aire, rebote contra la pared, remate): son lenguaje común del
+  género. **No se copia** el nombre de la jugada, el grito, el efecto de sonido, la pose exacta, la interfaz (barras de
+  vida, rótulos de «K.O.») ni los personajes de ningún juego: eso tiene dueño y además cae en el filtro 5b.
+- **Cada tema, otra pelea.** Como la consecuencia depende del dato, la pelea toma un tinte distinto en cada video: en
+  tamaños, el golpe aleja o agranda; en comparaciones, el golpe pone a los dos objetos lado a lado; en cuentas, cada
+  golpe suma uno. Esto es también la condición Q4 (lo que ve el espectador cambia en cada video): el esqueleto y las
+  jugadas salen del banco, la consecuencia no.
+- **Quién hace qué.** El Motor entrega la tabla dato→jugada. Producción construye la jugada en su biblioteca
+  (`banco/DISENO_DE_JUGADAS.md`) con parámetros, para que la siguiente vez salga del banco. El Generador escribe el
+  bloque con la tabla. El Creador revisa que la jugada no rompa la ficha de Tin, Tan y Duda (quién pega, quién recibe,
+  qué puede hacer cada uno).
+- **Hipótesis del equipo, a medir:** que la pelea integrada sube la retención frente a la pelea de adorno. Se compara
+  contra los Shorts ya publicados cuando haya lectura de Studio.
+
+### 9f.1 Cómo entra en la producción en masa (acordado con Producción, 2026-12-05)
+
+- **Jugada y consecuencia son dos piezas.** La jugada termina cuando el que recibe queda en un estado (`en_el_aire`,
+  `en_el_suelo`…); ahí toma el control la **consecuencia**, que mueve al que recibe, la cámara y los objetos del tema, y
+  devuelve en qué estado deja a cada uno para que la siguiente jugada encadene. La jugada sale del banco; la
+  consecuencia se elige por tema.
+- **Tipos de consecuencia:** `despedido_por_escalas` (el rival se aleja y el fondo cambia de escala), `lado_a_lado` (el
+  golpe deja dos objetos juntos), `contador` (cada golpe sube una cifra o una barra de **dato**, nunca de vida),
+  `rompe_y_revela` (el golpe rompe algo y aparece el dato), `transforma` (el objeto cambia de estado). Las escenas
+  «comparar A contra B» y «un objeto se transforma» de la tanda 02 pasan a ser consecuencias.
+- **La tabla del Motor** (anexo B de `plantillas/orden_de_tanda.md`), una fila por dato: n · dato (texto de la tarjeta y
+  fuente) · voz (línea, quién, texto, subtítulo) · jugada · pega · recibe · altura · fuerza 1–3 · con (objeto) ·
+  consecuencia · parámetros de la consecuencia · objetos del tema · ancla (qué línea dispara el contacto) · estado final
+  de Tin, Tan y el rival. El programa de Producción comprueba que los estados encadenan, que la duración cabe en el
+  bloque y que **dos filas seguidas no repiten jugada + consecuencia**.
+- **Se construye por tanda lo que la tanda usa**, no la docena de jugadas antes. Costo estimado por Producción en
+  «pruebas» (1 prueba = lo que costó la prueba del 5 dic; se vuelve número cuando anote tokens en `costos/registro.csv`):
+  gancho con parámetros 0,3 · rebote contra pared 0,3 · remate 0,2 · proyectil 0,5 (será tinta o el lápiz, que ya son
+  del canal) · combo aéreo 0,6 · agarre 0,7 · patada giratoria 1,0 con riesgo de que no convenza (el muñeco es de
+  perfil): **se deja para el final**. Todo a 0 créditos.
+- **Primer caso, tamaños del universo:** falta el entorno «espacio» con láminas que se encogen (1,5–2), poses de vuelo de
+  Tin y Tan (0,4; tocan la ficha → Creador) y cámara que sigue al rival hacia el fondo (0,2): 2,5–3 pruebas. Deja en el
+  banco `despedido_por_escalas`, que sirve a cualquier tema de tamaños. Orden real de paradas: planeta → sistema solar →
+  Vía Láctea → Grupo Local → universo observable («galaxia» y «Vía Láctea» son la misma parada).
+
 ## 10. El mapa: el estudio como grafo
 
 Idea tomada de Graphify (herramienta que convierte una carpeta en un grafo de conocimiento con un informe que se lee

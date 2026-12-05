@@ -1563,3 +1563,56 @@ las versiones nuevas de PyTorch ya no admiten tarjetas de esa generación; habr�
 - **Frenan al Creador, del dueño:** el sí a las versiones por universo; si los universos de época son otros cuadernos;
   cómo quiere la voz por universo; y que la lámina de entorno sea bloqueante antes de producir.
 
+### 2026-12-05 — Motor: voces locales instaladas; prueba de pelea de Producción recibida
+
+- **Voces locales (con el sí del dueño):** instaladas en la carpeta `voces_locales` de la carpeta de usuario del PC, en
+  un entorno propio de Python: Kokoro 0.9.4 y Pocket TTS 4.0.1, sobre PyTorch para procesador. **Probado:** Kokoro
+  genera audio (voz `af_heart`, una frase de 3,9 s; la primera vez tardó ≈ 2 min porque descargó el modelo; el tiempo
+  normal queda sin medir). **Sin probar:** Pocket TTS. Ahí mismo hay un programa de prueba, `probar_kokoro.py`
+  (voz, texto, salida). No se generó nada para ningún video.
+- **Para Producción (sonido):** armar la prueba a ciegas con el perfil y las dos condiciones del Creador
+  (`estudios/2026-12-05_alternativas_de_voz.md`, sección 6b): mismas líneas reales, actuales contra candidatas, a
+  −14 LUFS y con el 10 % de aceleración del canal, y además cada candidata bajada 1 y 2 semitonos y por filtro de radio.
+- **Prueba de pelea (Producción, `0b52f04`):** esqueleto nuevo aparte, 4,3 s con jab y gancho encadenados y reacción
+  completa del rival, al lado de lo actual; cinco firmas, puerta en PASA, presentada al dueño en su conversación.
+  0 créditos; 288 mil tokens en firmas. Producción para hasta que el dueño la vea. Pendiente que señalan las firmas: la
+  cabeza de Tin tapa al rival a distancia de puño y el brazo no pasa de la altura de la cabeza (proporciones: Creador y
+  dueño); tres cambios tocan la ficha de Tin y no entran a un video sin el Creador y el sí del dueño.
+
+### 2026-12-05 — Motor: respuestas del dueño a las cuatro decisiones que esperaba el Creador
+
+Textual completo en `REGLAS_CEREBRO.md`. En corto:
+- **1 (versiones por universo):** el dueño preguntó qué se le pide exactamente («¿a que yo las valide o a qué?»). No es
+  un sí. **Creador:** decile al Motor qué necesitás de él (¿mirar las láminas?, ¿autorizar que entren al elenco?).
+- **2:** sí, los universos de época son otros cuadernos; en el video largo se entiende viéndolo, sin explicarlo.
+  **Generador:** regla de escritura del largo — el universo se muestra, no se narra.
+- **3:** la voz se elige por investigación (psicología de la atención, frecuencia del sonido y velocidad); al dueño se le
+  muestran las elegidas solo para que opine. **El Motor investiga y mide las candidatas (en curso); la prueba a ciegas
+  con el dueño ya no es el método.** Producción: no armes la prueba a ciegas; te paso las voces elegidas y sus medidas.
+- **4:** la lámina del entorno es obligatoria cuando el análisis lo decida; el entorno es gancho indirecto y debe dar
+  sensación de real, no solo de caricatura. **Creador y Producción:** se conecta con «Tin y Tan sobre escenarios reales»
+  (`cambios/2026-12-05_tin_y_tan_en_escenarios_reales.md`).
+
+### 2026-12-05 — Motor: la pelea explica el tema (motor 9f) y respuesta del Creador al punto 1
+
+- **Dueño:** le gusta la prueba de pelea de Producción y pide jugadas como las de los juegos de pelea famosos,
+  integradas a la explicación (ejemplo: gancho ascendente de Tin a Duda que lo aleja del planeta, del sistema solar, de
+  la galaxia, mientras Tin y Tan vuelan y explican). Textual en `REGLAS_CEREBRO.md`; método en motor 9f.
+- **Producción:** la biblioteca de jugadas crece con arquetipos del género (gancho ascendente, proyectil, patada
+  giratoria, agarre, combo aéreo, rebote, remate) con parámetros; cada una con su «consecuencia» enchufable. Sin nombres,
+  gritos, sonidos, poses exactas ni interfaz de ningún juego.
+- **Generador:** el bloque de pelea se escribe sobre la tabla dato → jugada → consecuencia → voz que entrega el Motor.
+- **Creador:** revisar qué jugadas puede hacer cada uno según su ficha. Punto 1 aclarado: del dueño solo necesita que
+  mire las láminas por universo; se las presenta en su conversación.
+- **Motor:** primer tema para esta forma: «Size Comparison of the Universe» (tanda 02, puntuación 75). Entrego la tabla
+  dato→jugada con la hoja de hechos ya comprobada.
+
+### 2026-12-05 — Motor: acordado con Producción cómo entra «la pelea explica» en la producción en masa
+
+Plan y estimación de Producción recibidos e integrados en motor 9f.1 y en el anexo B de `plantillas/orden_de_tanda.md`
+(columnas de la tabla tal como las pidió). Decisiones del Motor: se construye por tanda lo que la tanda usa; el
+proyectil es tinta o el lápiz; la patada giratoria queda para el final; primer caso, tamaños del universo (2,5–3
+«pruebas», 0 créditos salvo voz). **Pendiente antes de arrancar:** que el dueño vea la prueba en la conversación de
+Producción; los tres cambios a la ficha de Tin y las poses de vuelo (Creador + sí del dueño). **Generador:** la tabla del
+anexo B es la entrada del bloque de pelea.
+
