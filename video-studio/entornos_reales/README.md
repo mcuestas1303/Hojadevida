@@ -112,10 +112,10 @@ zonas de la cuadrícula donde Tin, Tan y el rival dan ≥ 3:1 contra la media y 
 |---|---|---|---|---|
 | Sistema solar, SVS 4790 oblicua sin etiquetas | 3840 × 2160, 30 c/s, 122 s, sin pista de audio | 100 % | 6,8 / 4,3 / 6,4 | Apto. Trae un rótulo de fecha abajo a la izquierda: se recorta o se tapa |
 | Vía Láctea, eso1339g (sin rótulos) | 5600 × 5600 | 36 % (solo bordes y esquinas) | 2,7 / 1,7 / 2,5 | Apto solo reducida a medio cuadro sobre negro, con ellos fuera del disco |
-| Grupo Local, Top View | 14335 × 6692 | 94 % | 6,7 / 4,2 / 6,3 | **No apto tal cual:** trae nombres en inglés, dos escalas y una marca de agua. Espera decisión del Motor |
+| Grupo Local, Top View | 14335 × 6692 | 94 % | 6,7 / 4,2 / 6,3 | **No apta:** trae nombres en inglés, dos escalas y una marca de agua. Decisión del Motor: el Grupo Local se dibuja (galaxias como puntos sobre negro, estilo cuaderno) con Andrómeda real de inserto. La fila queda para no volver a bajarla |
 | Andrómeda, heic2501a a 25 000 px | 25000 × 5846 | 12 % | 2,7 / 1,7 / 2,5 | Solo inserto, sin personajes encima |
 | Campo profundo de Webb, weic2209a | 4537 × 4630 | 17 % | 4,6 / 2,9 / 4,3 | **Peor que lo calculado:** hay tantas galaxias y estrellas brillantes que Tan no llega. Ellos en las zonas oscuras (abajo a la derecha) o el campo reducido |
-| Tierra, SVS 4550 | 4K | por medir | por medir | La descarga (511 MB) no había terminado al escribir esto |
+| Tierra, SVS 4550 | 3840 × 2160, 30 c/s, 121 s, sin pista de audio | 50 %: los dos cuartos laterales | 2,6 / 1,6 / 2,4 (sobre el globo fallan los tres) | Apta con ellos a los lados, en el negro. El globo ocupa la mitad central del cuadro: en 9:16 hay que recortar y ponerlo abajo |
 
 Punto abierto para la prueba de empalme: la regla 0.1 no deja oscurecer el fondo. Con Webb y con la Vía Láctea eso
 obliga a reducir la imagen. Si Producción ve que reducir mata el efecto, se discute permitir bajar la exposición del fondo.

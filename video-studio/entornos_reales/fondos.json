@@ -214,7 +214,8 @@
      "########"
     ]
    },
-   "uso": "NO APTA TAL CUAL: trae nombres en inglés, dos escalas y una marca de agua. Espera decisión del Motor"
+   "uso": "NO APTA, no volver a bajarla: trae nombres en inglés, dos escalas y una marca de agua. Decisión del Motor (2026-12-05): el Grupo Local se dibuja en estilo cuaderno, con Andrómeda real de inserto",
+   "apta": false
   },
   {
    "id": "andromeda_heic2501a",
@@ -295,6 +296,47 @@
     ]
    },
    "uso": "Tan no llega a 3:1 de media: los personajes van en las zonas más oscuras o el campo se reduce"
+  },
+  {
+   "id": "tierra_blue_marble_svs4550",
+   "archivo": "fotos/tierra_svs4550_blue_marble_2160p30.jpg",
+   "universo": "espacio",
+   "tipo": "video",
+   "tema": [
+    "Tierra",
+    "planeta",
+    "espacio"
+   ],
+   "titulo": "NPP Blue Marble (SVS 4550)",
+   "autor": "NASA's Scientific Visualization Studio",
+   "licencia": "Dominio público (NASA SVS); sin insignias ni nada que sugiera aval de NASA",
+   "fuente": "https://svs.gsfc.nasa.gov/4550",
+   "bajada": "2026-12-05",
+   "naturaleza": "visualización con datos reales de satélite",
+   "original": "PC del dueño, fuera del repositorio: Proyectos Claude/Banco de recursos externos/espacio/tierra_svs4550_blue_marble_2160p30.mp4",
+   "tamano_original": "3840 × 2160 px",
+   "peso_original_mb": 511,
+   "captura_licencia": "PC del dueño, fuera del repositorio: Proyectos Claude/Banco de recursos externos/espacio/licencias_2026-12-05/svs_4550.html, svs_ayuda_uso.html",
+   "contraste": {
+    "zonas": "8x4",
+    "zonas_que_pasan_pct": 50,
+    "medio": {
+     "tin": 2.6,
+     "tan": 1.6,
+     "rival": 2.4,
+     "borde": 7.7
+    },
+    "mapa": [
+     "##....##",
+     "##....##",
+     "##....##",
+     "##....##"
+    ]
+   },
+   "uso": "El globo ocupa la mitad central del cuadro: los personajes van en los cuartos laterales, sobre el negro. En 9:16 se recorta y el globo va abajo",
+   "duracion_s": 121.0,
+   "video": "h264,3840,2160,30/1",
+   "audio": "sin pista de audio"
   }
  ]
 }
