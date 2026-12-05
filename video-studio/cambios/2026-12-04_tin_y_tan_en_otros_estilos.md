@@ -70,3 +70,44 @@ no se tocó: sus hojas en otros estilos esperan el sí del dueño.
 Fotografía cerró la paleta del lado B y pidió hojas con esos valores (dirección del short 6, sección 3b, C.8). Hecha
 `hoja_collage_lado_b.png`, 0 créditos. **Duda para el dueño:** color del rival sobre papel claro, ¿el fucsia de siempre
 `#FF2BD6` con contorno de tinta, o el magenta profundo `#C4147F` que propone fotografía? Si no responde, se produce con el fucsia.
+
+## Decisión del dueño: el rival sigue en fucsia sobre papel claro (2026-12-05)
+
+Textual: «Prefiero fucsia, pero basado en estadísticas o psicología».
+
+**Queda:** `#FF2BD6` con contorno de tinta `#141B33` de 4 px (opción A de `hoja_collage_lado_b.png`). El magenta
+`#C4147F` no se usa.
+
+**Estadísticas:** no hay ninguna que compare un color con otro. El rival no ha salido en dos colores en videos
+publicados y Studio no mide por color. Por eso va como hipótesis con su medición, no como hecho.
+
+**Medido el 2026-12-05 con `revisar_color.py --contraste`:**
+
+| Par | Fucsia `#FF2BD6` | Magenta `#C4147F` |
+|---|---|---|
+| Relleno sobre el papel `#F3E9D2` | 2,6:1 (no pasa solo) | 4,6:1 |
+| Contorno de tinta sobre el relleno | 5,3:1 | 3,0:1 |
+| Contorno de tinta sobre el papel | 14,1:1 | 14,1:1 |
+| Contra la cabeza de Tan `#2F7F7A` | 1,5:1 | 1,2:1 |
+| Tono · saturación · brillo | 312° · 0,83 · 1,00 | 324° · 0,90 · 0,77 |
+
+**Psicología (del manual del estudio, con sus fuentes):**
+
+1. **Reconocimiento:** el mismo color en todas las piezas hace que se reconozca antes de leer (`manual/13`, tabla de
+   objetivos, «recordación»). El rival fue fucsia en el short 5 y en el lado A de este; si cambia de color al cruzar el
+   portal, puede leerse como otro personaje.
+2. **Efecto de aislamiento** (von Restorff; `manual/14`, R33): lo que se distingue se recuerda más. Sobre papel crema y
+   tinta, el fucsia a brillo pleno es lo único encendido del cuadro; el magenta es más oscuro y se acerca a la tinta.
+3. **Saturación y brillo altos dan energía** (`manual/13`, sección 3): encaja con un rival que pelea.
+4. **Fluidez de procesamiento** (`manual/14`, R27): lo que se ve claro se procesa mejor. El relleno fucsia no llega solo
+   (2,6:1), pero el borde sí: la tinta separa 14,1:1 del papel y 5,3:1 del relleno. En el magenta el contorno casi se
+   funde con el relleno (3,0:1) y la madeja pierde sus hilos.
+5. **Aviso** (`manual/13`, sección 1; Elliot y Maier, 2014): el significado del color depende del contexto; esto es una
+   hipótesis, no una ley.
+
+**Riesgo que queda** (lo advirtió fotografía): sobre papel claro el fucsia deja de verse «neón» y puede vibrar contra la
+trama de puntos. Se mira en la primera hoja de fotogramas del lado B; si el rival se pierde, se engrosa el contorno, no
+se cambia el color.
+
+**Cómo se mide:** retención en el tramo en que entra el rival y comentarios que lo nombren, short 6 contra short 5. Un
+solo video no aísla el color; es un indicio. Revisión con la regla de cada 5 videos (`PARAMETROS.md`).

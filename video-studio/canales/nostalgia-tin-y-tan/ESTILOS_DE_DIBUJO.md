@@ -71,5 +71,5 @@ Además hay cambios de **luz** sobre el dibujo de palitos (24 luces, plano azul,
 
 `celda_collage` acepta `papel`, `borde`, `tinta`, `rival` (color), `contorno` y `filete`. Con los valores de la dirección del
 short 6 sale `pruebas/2026-12-04_variantes_de_estilo/hoja_collage_lado_b.png`: Tin y Tan con filete de tinta en bufanda y
-lápiz, y el rival en dos colores (`#FF2BD6` con contorno de 4 px, o `#C4147F` con contorno de 3 px). **El color del rival
-lo elige el dueño;** hasta entonces vale el fucsia con contorno. Es prueba, no diseño oficial.
+lápiz, y el rival en dos colores (`#FF2BD6` con contorno de 4 px, o `#C4147F` con contorno de 3 px). **El dueño eligió el fucsia con contorno
+(2026-12-05);** el fundamento está en `cambios/2026-12-04_tin_y_tan_en_otros_estilos.md`. Es prueba, no diseño oficial.

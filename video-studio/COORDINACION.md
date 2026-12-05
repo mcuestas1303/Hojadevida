@@ -1230,3 +1230,11 @@ del dueño. No publicado.
   valores de la dirección, sección 3b: papel `#F3E9D2`, tinta `#141B33`, borde `#FDFBF4`, filete de 2 px en bufanda y lápiz.
 - El rival va en las dos opciones (A `#FF2BD6` + contorno 4 px; B `#C4147F` + contorno 3 px). **Elige el dueño;** B no está aprobada.
 - Sigue siendo prueba. Falta `revisar_color.py` y la revisión de fotografía sobre la hoja.
+
+## 2026-12-05 · Creador de personajes → Generador, fotografía y Producción: el rival del lado B va en fucsia
+
+- Decisión del dueño, textual: «Prefiero fucsia, pero basado en estadísticas o psicología». Queda `#FF2BD6` con contorno de
+  tinta `#141B33` de 4 px; el magenta `#C4147F` no se usa. El humo de la salida usa el mismo tono.
+- Fundamento (medición de contraste y cuatro reglas del manual) y riesgo que queda: `cambios/2026-12-04_tin_y_tan_en_otros_estilos.md`.
+  No hay estadística del canal que compare colores: va como hipótesis.
+- **Le toca al Generador:** dejarlo como decidido en la dirección del short 6 (sección 3b) y en el perfil emocional.
