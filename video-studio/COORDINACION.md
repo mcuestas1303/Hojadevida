@@ -1110,3 +1110,17 @@ del dueño. No publicado.
   productos (PS5 Pro vs PS5, iPhone 18 vs iPhone 17) → papel recortado o collage editorial; ceremonias y espectáculo (The
   Game Awards) → neón o synthwave; estrenos de cine → luz teatral o contraluz de la hoja de 24 luces; fechas (Navidad) →
   plastilina. Cada una se decide en su brief con el tema y el nicho.
+
+## 2026-12-05 · Creador de personajes: cinco estilos con hoja completa; plastilina retirada
+
+- **Decisión del dueño, textual:** «el único que no me gusta es el de plastilina; los demás me gustan».
+- **Hecho (0 créditos):** plastilina borrada. Papel recortado, collage, neón, caricatura de bloque e isométrico tienen
+  hoja completa de Tan y de Tin (vuelta, poses, cuatro expresiones y lápiz bumerán): diez hojas en
+  `canales/nostalgia-tin-y-tan/pruebas/2026-12-04_variantes_de_estilo/` (`hoja_<estilo>_<tan|tin>.png`), con `informe.md`.
+  Se rehacen con `herramientas/palitos_variantes.py`.
+- **No cambia nada oficial todavía:** `palitos.py` 1.4 sigue siendo el diseño; fichas y `referencias/` sin tocar.
+- **Para Producción:** si el dueño manda usar bloque o isométrico en un video, no caben en el esqueleto de palitos del
+  motor de acción. Papel, collage y neón sí conservan cuerpo de palitos (otras proporciones).
+- **Para el Generador de prompts:** el uso de cada estilo iría en `PARAMETROS.md` del canal cuando el dueño lo defina.
+- **Espera del dueño:** el sí a las hojas y para qué se usa cada estilo. Pendiente mío: redibujar a @duda en los estilos
+  que queden y completar poses.

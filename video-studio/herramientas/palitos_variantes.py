@@ -3,13 +3,17 @@
 
 Pedido del dueño (2026-12-04): «cambia a Tin y Tan con base a los estilos; es como que si surgieran más de un tipo de
 sheets; parecerían otros personajes, pero ya sabemos que es Tin y Tan pero con otros estilos».
+Decisión del dueño (2026-12-05): «el único que no me gusta es el de plastilina; los demás me gustan». Plastilina se
+retiró; quedan papel, collage, neón, bloque e isométrico, cada uno con su hoja completa.
 
 A diferencia de `palitos_estilos.py` (mismo dibujo, otra luz), aquí **cambia el dibujo**: proporciones, material y
 trazo. Lo que no cambia es lo que los hace reconocibles:
     Tan: cabeza redonda verde azulado, rodete arriba, bufanda mostaza con una punta que cuelga, pestañas.
     Tin: cabeza naranja, gorra marrón con visera y botón, lentes redondos, lápiz amarillo en la mano.
 
-Uso:  python palitos_variantes.py <carpeta> [papel plastilina collage neon bloque isometrico]
+Uso:  python palitos_variantes.py <carpeta> [papel collage neon bloque isometrico]
+Por cada estilo escribe: variante_<estilo>.png (los dos juntos), hoja_<estilo>_tan.png y hoja_<estilo>_tin.png
+(vuelta, poses, expresiones y el lápiz bumerán).
 Requiere Pillow y numpy.
 """
 import math
@@ -22,10 +26,12 @@ from PIL import Image, ImageDraw, ImageFilter
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import palitos  # noqa: E402
 
-W, H, CW, CH, SUELO = 1920, 1080, 760, 1000, 930
+W, H, CW, CH, SUELO = 1920, 1080, 760, 1000, 930                # la hoja y la celda de un personaje
 C = {"tinta": "#2B2420", "verde": "#2F7F7A", "verde_osc": "#23615D", "naranja": "#E07A2E", "marron": "#7A4B2A",
      "marron_claro": "#9C6A44", "mostaza": "#E8B33B", "mostaza_osc": "#C9932A", "amarillo": "#F2C230",
      "blanco": "#FFF8EC", "rubor": "#E9967A", "crema": "#F3E9D2", "tomate": "#C8553D"}
+EXPRESIONES = ("feliz", "curiosidad", "sorpresa", "duda")
+PROPIA = {"tan": "curiosidad", "tin": "feliz"}                  # la expresión de cada uno cuando no se pide otra
 
 
 def rgb(h):
@@ -36,18 +42,6 @@ def rgb(h):
 def blur(a, r):
     im = Image.fromarray((np.clip(a, 0, 1) * 255).astype(np.uint8))
     return np.asarray(im.filter(ImageFilter.GaussianBlur(r)), dtype=np.float32) / 255
-
-
-def blurf(a, r):
-    """Desenfoque en coma flotante (tres pasadas de caja): sin los escalones de 8 bits, para sacar volumen."""
-    n = max(1, int(round(r)))
-    for eje in (0, 1):
-        for _ in range(3):
-            c = np.cumsum(np.pad(a, [(n + 1, n) if e == eje else (0, 0) for e in (0, 1)], mode="edge"), axis=eje,
-                          dtype=np.float64)
-            a = ((np.take(c, range(2 * n + 1, c.shape[eje]), axis=eje) - np.take(c, range(0, c.shape[eje] - 2 * n - 1), axis=eje))
-                 / (2 * n + 1)).astype(np.float32)
-    return a
 
 
 def mover(a, dx, dy):
@@ -62,6 +56,81 @@ def sumar(img, color, f):
     img[:] = np.clip(img + rgb(color) * f[..., None], 0, 1)
 
 
+def arco_pts(cx, cy, rx, ry, a0, a1, n=14):
+    return [(cx + rx * math.cos(math.radians(a0 + (a1 - a0) * k / n)), cy + ry * math.sin(math.radians(a0 + (a1 - a0) * k / n)))
+            for k in range(n + 1)]
+
+
+# ------------------------------------------------------------------------------------------------ la cara
+def cara_prims(pid, expresion, vista="frente"):
+    """La cara como lista de figuras en unidades de radio de cabeza (x a la derecha, y hacia abajo, origen en el centro):
+    ("d", x, y, rx, ry, tono) es un disco y ("l", puntos, grosor, tono) una línea. La usan todos los estilos."""
+    t, out = 0.06, []
+
+    def d(x, y, rx, ry, tono="tinta"):
+        out.append(("d", x, y, rx, ry, tono))
+
+    def ln(pts, w=t, tono="tinta"):
+        out.append(("l", pts, w, tono))
+
+    boca = {"feliz": "sonrisa", "curiosidad": "ladeada", "sorpresa": "o", "duda": "chica"}[expresion]
+    e = 1.18 if expresion == "sorpresa" else 1.0
+    if vista == "perfil":
+        if pid == "tan":
+            sube = {"feliz": 0.02, "curiosidad": 0.07, "sorpresa": 0.13, "duda": -0.03}[expresion]
+            d(0.50, 0.02, 0.135 * e, 0.15 * e)
+            d(0.46, -0.03, 0.045, 0.045, "blanco")
+            ln([(0.62, -0.05), (0.77, -0.13)])
+            ln([(0.33, -0.34 - sube), (0.67, -0.36 - sube)])
+            bx, by = 0.66, 0.45
+        else:
+            if expresion == "feliz":
+                d(0.30, 0.46, 0.17, 0.10, "rubor")
+            ln(arco_pts(0.52, 0.12, 0.27, 0.27, 0, 360, 24), 0.07)
+            d(0.54, 0.12, 0.085 * e, 0.085 * e)
+            ln([(0.38, 0.04), (0.45, -0.04)], 0.04, "blanco")
+            ln([(0.26, 0.08), (-0.55, 0.0)])
+            bx, by = 0.60, 0.50
+        if boca == "sonrisa":
+            ln(arco_pts(bx, by - 0.06, 0.17, 0.13, 20, 150), t * 1.2)
+        elif boca == "ladeada":
+            ln([(bx - 0.15, by), (bx + 0.15, by + 0.05)])
+        elif boca == "o":
+            d(bx + 0.05, by + 0.03, 0.08, 0.11)
+        else:
+            ln([(bx - 0.05, by + 0.02), (bx + 0.15, by)])
+        return out
+    if pid == "tan":
+        sube = {"feliz": (0.02, 0.02), "curiosidad": (0.0, 0.07), "sorpresa": (0.13, 0.13), "duda": (-0.04, 0.10)}[expresion]
+        for i, lado in enumerate((-1, 1)):
+            ex, ey = lado * 0.40, 0.02
+            d(ex, ey, 0.135 * e, 0.15 * e)
+            d(ex - 0.04, ey - 0.05, 0.045, 0.045, "blanco")
+            ln([(ex + lado * 0.12, ey - 0.07), (ex + lado * 0.27, ey - 0.15)])                  # pestaña
+            cae = 0.05 if (expresion == "duda" and lado < 0) else 0.0
+            ln([(ex - 0.17, ey - 0.34 - sube[i]), (ex + 0.17, ey - 0.34 - sube[i] + cae)])      # ceja
+    else:
+        mx, my = {"feliz": (0, 0), "curiosidad": (0.06, 0), "sorpresa": (0, 0), "duda": (-0.05, -0.05)}[expresion]
+        for lado in (-1, 1):
+            ex, ey = lado * 0.37, 0.12
+            if expresion == "feliz":
+                d(ex + lado * 0.30, ey + 0.30, 0.17, 0.10, "rubor")
+            ln(arco_pts(ex, ey, 0.27, 0.27, 0, 360, 24), 0.07)
+            d(ex + mx, ey + my, 0.085 * e, 0.085 * e)
+            ln([(ex - 0.14, ey - 0.08), (ex - 0.07, ey - 0.16)], 0.04, "blanco")
+        ln([(-0.10, 0.12), (0.10, 0.12)])                                                       # puente
+    if boca == "sonrisa":
+        ln(arco_pts(0, 0.38, 0.26, 0.20, 25, 155), t * 1.2)
+    elif boca == "ladeada":
+        ln([(-0.14, 0.42), (0.20, 0.50)])
+    elif boca == "o":
+        d(0, 0.52, 0.10, 0.13)
+    else:
+        ln([(0.02, 0.49), (0.24, 0.46)])
+    return out
+
+
+# ------------------------------------------------------------------------- estilos por piezas (papel, collage, neón)
 class Mascara:
     """Una pieza del personaje como máscara suave (se dibuja al doble y se reduce)."""
 
@@ -77,13 +146,9 @@ class Mascara:
             self.d.ellipse([x - w / 2, y - w / 2, x + w / 2, y + w / 2], fill=255)
         return self
 
-    def elipse(self, cx, cy, rx, ry=None, borde=None):
+    def elipse(self, cx, cy, rx, ry=None):
         ry = rx if ry is None else ry
-        caja = [(cx - rx) * 2, (cy - ry) * 2, (cx + rx) * 2, (cy + ry) * 2]
-        if borde:
-            self.d.ellipse(caja, outline=255, width=max(2, int(borde * 2)))
-        else:
-            self.d.ellipse(caja, fill=255)
+        self.d.ellipse([(cx - rx) * 2, (cy - ry) * 2, (cx + rx) * 2, (cy + ry) * 2], fill=255)
         return self
 
     def poligono(self, pts):
@@ -94,247 +159,198 @@ class Mascara:
         self.d.chord([(cx - r) * 2, (cy - r) * 2, (cx + r) * 2, (cy + r) * 2], a0, a1, fill=255)
         return self
 
-    def arco(self, cx, cy, rx, ry, a0, a1, ancho):
-        self.d.arc([(cx - rx) * 2, (cy - ry) * 2, (cx + rx) * 2, (cy + ry) * 2], a0, a1, fill=255,
-                   width=max(2, int(ancho * 2)))
-        return self
-
     def np(self):
         return np.asarray(self.im.resize((CW, CH), Image.LANCZOS), dtype=np.float32) / 255
 
 
-def partes(pid, pr):
-    """Las piezas de Tin o Tan, de atrás hacia adelante: (nombre, máscara, color, clase, grosor en px)."""
-    R, g, cx = pr["R"], pr["grosor"] * pr["R"], CW / 2
+PR = {"papel": dict(R=118, pierna=1.45, torso=1.25, cuello=0.05, brazo=0.82, grosor=0.34, abre=0.36, torso_g=1.5,
+                    cuerpo="#4A3A30"),
+      "collage": dict(R=150, pierna=1.25, torso=0.95, cuello=0.0, brazo=0.78, grosor=0.20, abre=0.32, torso_g=1.2,
+                      cuerpo="#4B4B4B"),
+      "neon": dict(R=92, pierna=2.35, torso=2.0, cuello=0.12, brazo=1.15, grosor=0.10, abre=0.42)}
+
+# brazos: (codo, mano) del brazo del gesto y del otro, en largos de brazo desde el hombro; x hacia afuera, y hacia abajo
+_BAJO = ((0.28, 0.80), (0.40, 1.60))
+_ALTO = ((1.00, -0.15), (1.55, -0.85))
+BRAZOS = {"firme": (_BAJO, _BAJO), "asombro": (_ALTO, _ALTO), "lanza": (((0.95, -0.20), (1.55, -0.90)), ((0.45, 0.70), (0.95, 1.20))),
+          "mira": (_ALTO, _BAJO),
+          "gesto": {"tan": (((0.78, 0.50), (1.20, -0.30)), ((0.28, 0.78), (0.42, 1.56))),
+                    "tin": (((0.62, 0.56), (1.40, 0.42)), ((0.62, 0.62), (1.44, 0.80)))}}
+
+
+def esqueleto(pr):
+    R, cx = pr["R"], CW / 2
     cadera = (cx, SUELO - pr["pierna"] * R)
     cuello = (cx, cadera[1] - pr["torso"] * R)
-    cab = (cx, cuello[1] - pr["cuello"] * R - R * 0.92)
-    hombro = (cx, cuello[1] + 0.16 * R)
-    A = pr["brazo"] * R
+    return dict(R=R, cx=cx, g=pr["grosor"] * R, A=pr["brazo"] * R, cadera=cadera, cuello=cuello,
+                cab=(cx, cuello[1] - pr["cuello"] * R - R * 0.92), hombro=(cx, cuello[1] + 0.16 * R))
+
+
+def partes(pid, pr, vista="frente", pose="gesto", expresion=None):
+    """Las piezas de Tin o Tan, de atrás hacia adelante: (nombre, máscara, color, clase, grosor en px)."""
+    e = esqueleto(pr)
+    R, g, cx, A, cadera, cuello, cab, hombro = (e[k] for k in ("R", "g", "cx", "A", "cadera", "cuello", "cab", "hombro"))
+    perfil, espalda = vista == "perfil", vista == "espalda"
+    if perfil or espalda:
+        pose = "firme"
     s = -1 if pid == "tan" else 1                              # el brazo del gesto: Tan a la izquierda, Tin a la derecha
-    if pid == "tan":
-        codo_g = (hombro[0] - 0.78 * A, hombro[1] + 0.50 * A)
-        mano_g = (codo_g[0] - 0.42 * A, codo_g[1] - 0.80 * A)
-        codo_o = (hombro[0] + 0.28 * A, hombro[1] + 0.78 * A)
-        mano_o = (codo_o[0] + 0.14 * A, codo_o[1] + 0.78 * A)
+    lapiz = "mano" if (pid == "tin" and pose != "mira") else ("vuelo" if pose == "lanza" else None)
+    if perfil:
+        bg, bo, sg, so = ((0.10, 0.85), (0.22, 1.68)), ((-0.12, 0.85), (-0.05, 1.68)), 1, 1
     else:
-        codo_g = (hombro[0] + 0.62 * A, hombro[1] + 0.56 * A)
-        mano_g = (codo_g[0] + 0.78 * A, codo_g[1] - 0.14 * A)
-        codo_o = (hombro[0] - 0.62 * A, hombro[1] + 0.62 * A)
-        mano_o = (codo_o[0] - 0.82 * A, codo_o[1] + 0.18 * A)
-    ab = pr["abre"] * R
-    out = []
+        bg, bo = BRAZOS[pose][pid] if isinstance(BRAZOS[pose], dict) else BRAZOS[pose]
+        sg, so = s, -s
+    codo_g, mano_g = [(hombro[0] + sg * o[0] * A, hombro[1] + o[1] * A) for o in bg]
+    codo_o, mano_o = [(hombro[0] + so * o[0] * A, hombro[1] + o[1] * A) for o in bo]
+    ab = pr["abre"] * R * (0.55 if perfil else 1)
+    out, cuerpo = [], pr.get("cuerpo", "tinta")
 
     def p(nombre, m, color, clase="cuerpo", grosor=g):
         out.append((nombre, m.np(), color, clase, grosor))
 
-    cuerpo = pr.get("cuerpo", "tinta")
     for lado in (-1, 1):
         pie = (cx + lado * ab, SUELO - g * 0.4)
+        punta = 1 if perfil else lado
         p("pierna", Mascara().linea([cadera, pie], g), cuerpo)
-        p("zapato", Mascara().elipse(pie[0] + lado * g * 0.5, SUELO - g * 0.45, g * 1.15, g * 0.6), cuerpo)
+        p("zapato", Mascara().elipse(pie[0] + punta * g * 0.5, SUELO - g * 0.45, g * 1.15, g * 0.6), cuerpo)
     p("torso", Mascara().linea([cadera, cuello], g * pr.get("torso_g", 1.0)), cuerpo, grosor=g * pr.get("torso_g", 1.0))
     p("brazo", Mascara().linea([hombro, codo_o, mano_o], g), cuerpo)
     p("mano", Mascara().elipse(*mano_o, g * 0.78), cuerpo)
     if pid == "tan":
-        x0, y0 = cx + 0.18 * R, cuello[1] - 0.02 * R
-        p("punta de bufanda", Mascara().poligono([(x0, y0), (x0 + 0.46 * R, y0 + 0.04 * R), (x0 + 0.60 * R, y0 + 1.05 * R),
-                                                  (x0 + 0.20 * R, y0 + 1.12 * R)]), "mostaza_osc", "accesorio", 0.3 * R)
-        p("rodete", Mascara().elipse(cab[0], cab[1] - 1.22 * R, 0.44 * R), "verde_osc", "cabeza", 0.44 * R)
+        x0, y0 = (cx - 0.62 * R if perfil else cx - 0.23 * R if espalda else cx + 0.18 * R), cuello[1] - 0.02 * R
+        punta_b = Mascara().poligono([(x0, y0), (x0 + 0.46 * R, y0 + 0.04 * R), (x0 + 0.60 * R, y0 + 1.05 * R),
+                                      (x0 + 0.20 * R, y0 + 1.12 * R)])
+        if not espalda:
+            p("punta de bufanda", punta_b, "mostaza_osc", "accesorio", 0.3 * R)
+        p("rodete", Mascara().elipse(cab[0] - (0.45 * R if perfil else 0), cab[1] - (1.12 if perfil else 1.22) * R, 0.44 * R),
+          "verde_osc", "cabeza", 0.44 * R)
         p("cabeza", Mascara().elipse(*cab, R), "verde", "cabeza", R)
         p("bufanda", Mascara().elipse(cx, cuello[1] - 0.04 * R, 0.66 * R, 0.23 * R), "mostaza", "accesorio", 0.24 * R)
+        if espalda:
+            p("punta de bufanda", punta_b, "mostaza_osc", "accesorio", 0.3 * R)
     else:
         p("cabeza", Mascara().elipse(*cab, R), "naranja", "cabeza", R)
         p("gorra", Mascara().gajo(cab[0], cab[1] - 0.02 * R, 1.05 * R, 196, 344), "marron", "accesorio", 0.5 * R)
-        p("visera", Mascara().elipse(cab[0] + 0.10 * R, cab[1] - 0.31 * R, 1.16 * R, 0.13 * R), "marron_claro", "accesorio",
-          0.13 * R)
+        if perfil:
+            p("visera", Mascara().elipse(cab[0] + 0.70 * R, cab[1] - 0.31 * R, 0.78 * R, 0.13 * R), "marron_claro", "accesorio", 0.13 * R)
+        elif not espalda:
+            p("visera", Mascara().elipse(cab[0] + 0.10 * R, cab[1] - 0.31 * R, 1.16 * R, 0.13 * R), "marron_claro", "accesorio", 0.13 * R)
         p("botón", Mascara().elipse(cab[0], cab[1] - 1.07 * R, 0.09 * R), "marron", "accesorio", 0.09 * R)
-        ang = math.radians(-38)
-        fin = (mano_g[0] + math.cos(ang) * 1.05 * R, mano_g[1] + math.sin(ang) * 1.05 * R)
-        ini = (mano_g[0] - math.cos(ang) * 0.25 * R, mano_g[1] - math.sin(ang) * 0.25 * R)
+    if lapiz == "mano":
+        ang = math.radians({"gesto": -38, "firme": -72}.get(pose, -62))
+        fin = (mano_g[0] + sg * math.cos(ang) * 1.05 * R, mano_g[1] + math.sin(ang) * 1.05 * R)
+        ini = (mano_g[0] - sg * math.cos(ang) * 0.25 * R, mano_g[1] - math.sin(ang) * 0.25 * R)
         p("lápiz", Mascara().linea([ini, fin], max(g * 0.55, 0.11 * R)), "amarillo", "accesorio", 0.1 * R)
         p("goma", Mascara().elipse(*ini, max(g * 0.30, 0.065 * R)), "tomate", "accesorio", 0.06 * R)
     p("brazo", Mascara().linea([hombro, codo_g, mano_g], g), cuerpo)
     p("mano", Mascara().elipse(*mano_g, g * 0.78), cuerpo)
-    # --- la cara: todo lo oscuro en una pieza, los brillos en otra
-    osc, cla, rub = Mascara(), Mascara(), Mascara()
+    if lapiz == "vuelo":                                       # la firma: el lápiz bumerán recién lanzado
+        c = (mano_g[0] + sg * 0.2 * R, mano_g[1] - 1.5 * R)
+        ang = math.radians(-25)
+        dx, dy = sg * math.cos(ang) * 0.65 * R, math.sin(ang) * 0.65 * R
+        est = Mascara()
+        for r in (1.0, 1.28):
+            est.linea(arco_pts(c[0], c[1], r * R, r * R, 62, 118, 8), max(0.035 * R, 3))
+        p("estela", est, "tinta", "estela", 0.04 * R)
+        p("lápiz", Mascara().linea([(c[0] - dx, c[1] - dy), (c[0] + dx, c[1] + dy)], max(g * 0.55, 0.11 * R)), "amarillo",
+          "accesorio", 0.1 * R)
+        p("goma", Mascara().elipse(c[0] - dx, c[1] - dy, max(g * 0.30, 0.065 * R)), "tomate", "accesorio", 0.06 * R)
+    if espalda:
+        return [(n, np.fliplr(m), col, cl, gr) for n, m, col, cl, gr in out]
+    capas = {"tinta": Mascara(), "blanco": Mascara(), "rubor": Mascara()}
+    for pm in cara_prims(pid, expresion or PROPIA[pid], vista):
+        if pm[0] == "d":
+            capas[pm[5]].elipse(cab[0] + pm[1] * R, cab[1] + pm[2] * R, pm[3] * R, pm[4] * R)
+        else:
+            capas[pm[3]].linea([(cab[0] + x * R, cab[1] + y * R) for x, y in pm[1]], max(pm[2] * R, 3))
     t = max(0.055 * R, 3)
-    if pid == "tan":
-        for lado in (-1, 1):
-            ex, ey = cab[0] + lado * 0.40 * R, cab[1] + 0.02 * R
-            osc.elipse(ex, ey, 0.135 * R, 0.15 * R)
-            cla.elipse(ex - 0.04 * R, ey - 0.05 * R, 0.045 * R)
-            osc.linea([(ex + lado * 0.12 * R, ey - 0.07 * R), (ex + lado * 0.27 * R, ey - 0.15 * R)], t)   # pestaña
-            osc.linea([(ex - 0.17 * R, ey - 0.34 * R - (0.05 * R if lado > 0 else 0)),
-                       (ex + 0.17 * R, ey - 0.34 * R - (0.05 * R if lado > 0 else 0))], t)                 # ceja
-        osc.linea([(cab[0] - 0.14 * R, cab[1] + 0.42 * R), (cab[0] + 0.20 * R, cab[1] + 0.50 * R)], t)
-    else:
-        for lado in (-1, 1):
-            ex, ey = cab[0] + lado * 0.37 * R, cab[1] + 0.12 * R
-            osc.elipse(ex, ey, 0.27 * R, borde=t * 1.1)
-            osc.elipse(ex, ey, 0.085 * R)
-            cla.linea([(ex - 0.14 * R, ey - 0.08 * R), (ex - 0.07 * R, ey - 0.16 * R)], t * 0.7)
-            rub.elipse(ex + lado * 0.30 * R, ey + 0.30 * R, 0.17 * R, 0.10 * R)
-        osc.linea([(cab[0] - 0.10 * R, cab[1] + 0.12 * R), (cab[0] + 0.10 * R, cab[1] + 0.12 * R)], t)      # puente
-        osc.arco(cab[0], cab[1] + 0.38 * R, 0.26 * R, 0.20 * R, 25, 155, t * 1.2)                           # sonrisa
-    out.append(("rubor", rub.np(), "rubor", "rubor", t))
-    out.append(("cara", osc.np(), "tinta", "cara", t))
-    out.append(("brillos", cla.np(), "blanco", "brillo", t))
+    out.append(("rubor", capas["rubor"].np(), "rubor", "rubor", t))
+    out.append(("cara", capas["tinta"].np(), "tinta", "cara", t))
+    out.append(("brillos", capas["blanco"].np(), "blanco", "brillo", t))
     return out
 
 
-def lienzo(arriba, abajo=None):
-    t = np.linspace(0, 1, H, dtype=np.float32)[:, None, None]
-    return np.broadcast_to(rgb(arriba) * (1 - t) + rgb(abajo or arriba) * t, (H, W, 3)).copy()
+PLANAS = ("cara", "brillo", "rubor", "estela")
 
 
-XS = {"tan": 190, "tin": 970}                                   # dónde se pega el lienzo de cada personaje
-
-
-def vista(img, pid):
-    return img[H - CH - 30:H - 30, XS[pid]:XS[pid] + CW]
-
-
-def cerrar(img, nombre, nota, texto, ident=True):
-    im = Image.fromarray((np.clip(img, 0, 1) * 255).astype(np.uint8))
-    d = ImageDraw.Draw(im)
-    d.text((70, 44), f"Tin & Tan · {nombre}", font=palitos.fuente(58), fill=texto)
-    d.text((72, 118), nota, font=palitos.fuente(26), fill=texto)
-    if ident:
-        d.text((72, 1036), "Prueba del 2026-12-04, sin aprobar. Otro dibujo; mismos rasgos: rodete y bufanda mostaza (Tan), "
-               "gorra, lentes y lápiz (Tin), y sus colores.", font=palitos.fuente(21), fill=texto)
-    return im
-
-
-# ------------------------------------------------------------------------------------------- estilos por piezas
-def papel():
+def celda_papel(pid, **kw):
     """Papel recortado: cada pieza es un recorte de cartulina, sin línea, con su sombra sobre la de atrás."""
-    rng = np.random.default_rng(3)
-    grano = blur(rng.random((H, W), dtype=np.float32), 1.3)
-    img = lienzo("#EADFC6") * (0.95 + 0.10 * grano[..., None])
-    pr = dict(R=118, pierna=1.45, torso=1.25, cuello=0.05, brazo=0.82, grosor=0.34, abre=0.36, torso_g=1.5,
-              cuerpo="#4A3A30")
-    for pid in ("tan", "tin"):
-        v = vista(img, pid)
-        g2 = vista(grano[..., None] * np.ones(3, dtype=np.float32), pid)[..., 0]
-        for nombre, m, color, clase, _ in partes(pid, pr):
-            if clase in ("cara", "brillo", "rubor"):
-                sobre(v, rgb(color), m * (0.75 if clase == "rubor" else 1))
-                continue
-            sobre(v, rgb("#5A4630"), blur(mover(m, 7, 9), 6) * 0.42)
-            sobre(v, rgb(color) * (0.93 + 0.14 * g2[..., None]), m)
-            sumar(v, "#FFFFFF", np.clip(m - mover(m, 2, 2), 0, 1) * 0.16)              # canto del papel
-    return cerrar(img, "papel recortado", "Recortes de cartulina sin línea, por capas, cada una con su sombra. Cuerpo ancho y corto.",
-                  C["tinta"])
+    grano = blur(np.random.default_rng(3).random((CH, CW), dtype=np.float32), 1.3)
+    v = np.ones((CH, CW, 3), dtype=np.float32) * rgb("#EADFC6") * (0.95 + 0.10 * grano[..., None])
+    for nombre, m, color, clase, _ in partes(pid, PR["papel"], **kw):
+        if clase in PLANAS:
+            sobre(v, rgb(color), m * (0.75 if clase == "rubor" else 1))
+            continue
+        sobre(v, rgb("#5A4630"), blur(mover(m, 7, 9), 6) * 0.42)
+        sobre(v, rgb(color) * (0.93 + 0.14 * grano[..., None]), m)
+        sumar(v, "#FFFFFF", np.clip(m - mover(m, 2, 2), 0, 1) * 0.16)                  # canto del papel
+    return v
 
 
-def plastilina():
-    """Plastilina: piezas con volumen, redondas y gruesas, con brillo y sombra de mesa."""
-    img = lienzo("#CFE3EE", "#A9C9DA")
-    img[SUELO + 20:] = rgb("#E9E2D4") * np.linspace(1.0, 0.86, H - SUELO - 20, dtype=np.float32)[:, None, None]
-    pr = dict(R=138, pierna=0.95, torso=0.95, cuello=0.0, brazo=0.72, grosor=0.46, abre=0.42, torso_g=1.7,
-              cuerpo="#5B4636")
-    for pid in ("tan", "tin"):
-        v = vista(img, pid)
-        ps = partes(pid, pr)
-        todo = np.clip(sum(m for _, m, _, cl, _ in ps if cl not in ("cara", "brillo", "rubor")), 0, 1)
-        piso = np.zeros_like(todo)
-        piso[SUELO - (H - CH - 30) - 12:SUELO - (H - CH - 30) + 30] = 1
-        sombra = blur(np.clip(blur(mover(todo, 40, 0), 30) * 3, 0, 1) * piso, 9)
-        sobre(v, rgb("#4A4238"), sombra * 0.45)
-        for nombre, m, color, clase, grosor in ps:
-            if clase == "rubor":
-                sobre(v, rgb(color), blur(m, 3) * 0.7)
-                continue
-            if clase == "cara":
-                sobre(v, rgb("#1A1512"), m)
-                continue
-            if clase == "brillo":
-                sobre(v, rgb("#FFFFFF"), m)
-                continue
-            r = max(grosor * 0.55, 4)
-            h = blurf(m, r * 0.6)
-            gy, gx = np.gradient(h)
-            k = r * 2.4
-            luz = 0.80 + 0.55 * np.clip((-gx * -0.6 + -gy * -0.8) * k, -1, 1) + 0.10 * (h - 0.5)
-            brillo = np.clip((-gx * -0.6 + -gy * -0.8) * k - 0.62, 0, 1) ** 2 * 1.6
-            sobre(v, rgb("#3A3026"), blur(mover(m, 5, 7), 5) * 0.30)                      # sombra sobre la pieza de atrás
-            sobre(v, np.clip(rgb(color) * luz[..., None] + brillo[..., None] * 0.55, 0, 1), m)
-    return cerrar(img, "plastilina", "Piezas con volumen, gruesas y redondas, con brillo. Cabeza grande, cuerpo corto (proporción de muñeco).",
-                  C["tinta"])
-
-
-def collage():
-    """Collage de recortes: cada pieza con borde blanco de tijera y trama de puntos; cuerpo en gris de foto, color solo en lo propio."""
-    img = lienzo("#F4F1E8")
-    yy, xx = np.mgrid[0:H, 0:W]
-    img *= 1 - (((xx % 38 == 0) | (yy % 38 == 0)).astype(np.float32) * 0.10)[..., None]
-    for (x0, y0, x1, y1), col in (((150, 250, 760, 700), "#F2C230"), ((1010, 330, 1640, 760), "#2F7F7A")):
-        img[y0:y1, x0:x1] = rgb(col) * (1.0 if col == "#F2C230" else 0.0) + (rgb("#C8553D") if col != "#F2C230" else 0)
-    pr = dict(R=150, pierna=1.25, torso=0.95, cuello=0.0, brazo=0.78, grosor=0.20, abre=0.32, torso_g=1.2,
-              cuerpo="#4B4B4B")
+def celda_collage(pid, **kw):
+    """Collage: recorte con borde blanco de tijera y trama de puntos; cuerpo en gris de foto, color solo en lo propio."""
+    v = np.ones((CH, CW, 3), dtype=np.float32) * rgb("#F4F1E8")
     cy, cx = np.mgrid[0:CH, 0:CW].astype(np.float32)
-    puntos = ((np.sin(cx * 0.55 + cy * 0.55) * np.sin(cx * 0.55 - cy * 0.55)) > 0.25).astype(np.float32)
-    puntos = blur(puntos, 0.8)
-    for pid in ("tan", "tin"):
-        v = vista(img, pid)
-        ps = partes(pid, pr)
-        todo = np.clip(sum(m for _, m, _, cl, _ in ps if cl not in ("cara", "brillo", "rubor")), 0, 1)
-        gordo = np.clip(blur(todo, 8) * 7, 0, 1)
-        sobre(v, rgb("#3A352C"), blur(mover(gordo, 10, 12), 7) * 0.32)
-        sobre(v, rgb("#FFFFFF"), gordo)
-        for nombre, m, color, clase, _ in ps:
-            if clase in ("cara", "brillo"):
-                sobre(v, rgb(color), m)
-            elif clase == "rubor":
-                continue
-            else:
-                base = rgb(color)
-                sobre(v, base * (1 - 0.30 * puntos[..., None]), m)
-    return cerrar(img, "collage", "Recortes con borde blanco de tijera y trama de puntos sobre papel cuadriculado. Cabeza muy grande, cuerpo fino.",
-                  C["tinta"])
+    v *= 1 - (((cx % 38 == 0) | (cy % 38 == 0)).astype(np.float32) * 0.10)[..., None]
+    puntos = blur(((np.sin(cx * 0.55 + cy * 0.55) * np.sin(cx * 0.55 - cy * 0.55)) > 0.25).astype(np.float32), 0.8)
+    ps = partes(pid, PR["collage"], **kw)
+    todo = np.clip(sum(m for _, m, _, cl, _ in ps if cl not in PLANAS), 0, 1)
+    gordo = np.clip(blur(todo, 8) * 7, 0, 1)
+    sobre(v, rgb("#3A352C"), blur(mover(gordo, 10, 12), 7) * 0.32)
+    sobre(v, rgb("#FFFFFF"), gordo)
+    for nombre, m, color, clase, _ in ps:
+        if clase == "rubor":
+            continue
+        if clase in PLANAS:
+            sobre(v, rgb(color), m)
+        else:
+            sobre(v, rgb(color) * (1 - 0.30 * puntos[..., None]), m)
+    return v
 
 
-def neon():
+def celda_neon(pid, **kw):
     """Neón: solo el tubo. Sin relleno; cada pieza es su contorno encendido, del color que la identifica."""
-    img = lienzo("#0A0718", "#160B2A")
-    yy, xx = np.mgrid[0:H, 0:W]
+    yy, xx = np.mgrid[0:CH, 0:CW]
+    t = np.linspace(0, 1, CH, dtype=np.float32)[:, None, None]
+    v = np.broadcast_to(rgb("#0A0718") * (1 - t) + rgb("#160B2A") * t, (CH, CW, 3)).copy()
     ladr = (((yy % 46) < 2) | (((xx + (yy // 46) * 46) % 92) < 2)).astype(np.float32) * (yy < SUELO)
-    img += rgb("#3A2A66") * ladr[..., None] * 0.25
-    img[SUELO + 6:] = rgb("#0D0920")
-    pr = dict(R=92, pierna=2.35, torso=2.0, cuello=0.12, brazo=1.15, grosor=0.10, abre=0.42)
-    tono = {"tan": {"cuerpo": "#7CFFF0", "cabeza": "#3FE8D8"}, "tin": {"cuerpo": "#FFD08A", "cabeza": "#FF8A2E"}}
-    for pid in ("tan", "tin"):
-        v = vista(img, pid)
-        for nombre, m, color, clase, grosor in partes(pid, pr):
-            if clase == "brillo" or clase == "rubor":
-                continue
-            if clase in ("cabeza", "accesorio") and grosor > 12:
-                tubo = np.clip(m - (blur(m, 4) > 0.93), 0, 1)                             # solo el contorno
-                tubo = np.clip(blur(tubo, 1.2) * 1.6, 0, 1)
-            else:
-                tubo = m
-            col = {"cuerpo": tono[pid]["cuerpo"], "cabeza": tono[pid]["cabeza"], "cara": "#FFFFFF"}.get(clase)
-            if clase == "accesorio":
-                col = {"mostaza": "#FFD23F", "mostaza_osc": "#FFD23F", "marron": "#FFB060", "marron_claro": "#FFB060",
-                       "amarillo": "#FFF04A", "tomate": "#FF5A5A"}[color]
-            if nombre == "rodete":
-                col = tono[pid]["cabeza"]
-            sumar(v, col, blur(tubo, 16) * 0.85)
-            sumar(v, col, blur(tubo, 5) * 0.8)
-            sumar(v, "#FFFFFF", tubo * 0.85)
-            sumar(v, col, tubo * 0.5)
-        refl = blur(np.clip(sum(m for _, m, _, _, _ in partes(pid, pr)), 0, 1), 40)
-        sumar(v, tono[pid]["cabeza"], mover(refl, 0, 60) * (np.mgrid[0:CH, 0:CW][0] > SUELO - (H - CH - 30)) * 0.5)
-    return cerrar(img, "neón", "Solo el tubo encendido, sin relleno. Figura alta y muy delgada; cada rasgo en su color.", "#F3E9D2")
+    v += rgb("#3A2A66") * ladr[..., None] * 0.25
+    v[SUELO + 6:] = rgb("#0D0920")
+    tono = {"tan": {"cuerpo": "#7CFFF0", "cabeza": "#3FE8D8"}, "tin": {"cuerpo": "#FFD08A", "cabeza": "#FF8A2E"}}[pid]
+    acc = {"mostaza": "#FFD23F", "mostaza_osc": "#FFD23F", "marron": "#FFB060", "marron_claro": "#FFB060",
+           "amarillo": "#FFF04A", "tomate": "#FF5A5A"}
+    ps = partes(pid, PR["neon"], **kw)
+    for nombre, m, color, clase, grosor in ps:
+        if clase in ("brillo", "rubor"):
+            continue
+        tubo = m
+        if clase in ("cabeza", "accesorio") and grosor > 12:
+            tubo = np.clip(blur(np.clip(m - (blur(m, 4) > 0.93), 0, 1), 1.2) * 1.6, 0, 1)   # solo el contorno
+        col = {"cuerpo": tono["cuerpo"], "cabeza": tono["cabeza"], "cara": "#FFFFFF", "estela": "#FFFFFF"}.get(clase)
+        if clase == "accesorio":
+            col = acc[color]
+        sumar(v, col, blur(tubo, 16) * 0.85)
+        sumar(v, col, blur(tubo, 5) * 0.8)
+        sumar(v, "#FFFFFF", tubo * 0.85)
+        sumar(v, col, tubo * 0.5)
+    refl = blur(np.clip(sum(m for _, m, _, _, _ in ps), 0, 1), 40)
+    sumar(v, tono["cabeza"], mover(refl, 0, 60) * (yy > SUELO) * 0.5)
+    return v
 
 
-# ------------------------------------------------------------------------------------- estilos con otra geometría
+def caja_cabeza_piezas(estilo):
+    e = esqueleto(PR[estilo])
+    m = 1.85 * e["R"]
+    return (e["cx"] - m, e["cab"][1] - 0.2 * e["R"] - m, e["cx"] + m, e["cab"][1] - 0.2 * e["R"] + m)
+
+
+# ---------------------------------------------------------------------- estilos con otra geometría (bloque, isométrico)
 class Tabla:
     """Dibujo directo, al doble de tamaño y reducido."""
 
-    def __init__(self, fondo):
-        self.im = Image.new("RGB", (W * 2, H * 2), fondo)
+    def __init__(self, fondo, w=CW, h=CH):
+        self.w, self.h = w, h
+        self.im = Image.new("RGB", (w * 2, h * 2), fondo)
         self.d = ImageDraw.Draw(self.im)
 
     def pts(self, pts):
@@ -359,126 +375,311 @@ class Tabla:
         if borde:
             self.linea(list(pts) + [pts[0]], borde, ancho)
 
-    def arco(self, cx, cy, rx, ry, a0, a1, color, ancho):
-        self.d.arc([(cx - rx) * 2, (cy - ry) * 2, (cx + rx) * 2, (cy + ry) * 2], a0, a1, fill=C.get(color, color), width=int(ancho * 2))
+    def cara(self, prims, cx, cy, u):
+        for pm in prims:
+            if pm[0] == "d":
+                self.elipse(cx + pm[1] * u, cy + pm[2] * u, pm[3] * u, pm[4] * u, pm[5])
+            else:
+                self.linea([(cx + x * u, cy + y * u) for x, y in pm[1]], pm[3], max(pm[2] * u, 4))
+
+    def lapiz(self, p0, p1, T="tinta"):
+        self.linea([p0, p1], "amarillo", 22)
+        self.linea([p0, p1], T, 4)
+        self.elipse(p0[0], p0[1], 13, 13, "tomate", T, 4)
 
     def np(self):
-        return np.asarray(self.im.resize((W, H), Image.LANCZOS), dtype=np.float32) / 255
+        return np.asarray(self.im.resize((self.w, self.h), Image.LANCZOS), dtype=np.float32) / 255
 
 
-def bloque():
+def celda_bloque(pid, vista="frente", pose="gesto", expresion=None):
     """Caricatura de bloque: la cabeza y el cuerpo son una sola pieza cuadrada con patas cortas y contorno grueso."""
     t = Tabla("#F6EEDB")
-    t.linea([(120, SUELO + 4), (1800, SUELO + 4)], "#D9CBA8", 6)
-    T, g = "tinta", 13
-    for pid, cx in (("tan", 600), ("tin", 1320)):
-        x0, x1, y1 = cx - 190, cx + 190, SUELO - 105
-        y0 = y1 - 330
-        t.elipse(cx, SUELO + 8, 210, 16, "#E4D7B8")
-        for lado in (-1, 1):                                                       # patas
-            px = cx + lado * 95
-            t.linea([(px, y1 - 10), (px, SUELO - 14)], T, g)
-            t.elipse(px + lado * 14, SUELO - 12, 30, 15, T)
-        if pid == "tan":
-            t.linea([(x0 + 8, y0 + 200), (x0 - 70, y0 + 235), (x0 - 105, y0 + 120)], T, g)   # brazo que pregunta
-            t.elipse(x0 - 105, y0 + 120, 15, 15, T)
-            t.linea([(x1 - 8, y0 + 210), (x1 + 60, y0 + 290)], T, g)
-            t.elipse(x1 + 60, y0 + 290, 15, 15, T)
-            t.elipse(cx, y0 - 34, 62, 62, "verde_osc", T, g)                                 # rodete
-            t.caja(x0, y0, x1, y1, 46, "verde", T, g)
-            t.poligono([(cx + 70, y1 - 78), (cx + 150, y1 - 74), (cx + 172, y1 + 62), (cx + 100, y1 + 70)], "mostaza_osc", T, g * 0.8)
-            t.caja(x0 - 16, y1 - 96, x1 + 16, y1 - 38, 26, "mostaza", T, g)                  # bufanda
-            for lado in (-1, 1):
-                ex, ey = cx + lado * 82, y0 + 150
-                t.elipse(ex, ey, 24, 27, T)
-                t.elipse(ex - 8, ey - 9, 8, 8, "blanco")
-                t.linea([(ex + lado * 22, ey - 12), (ex + lado * 46, ey - 26)], T, 8)
-                t.linea([(ex - 30, ey - 62 - (10 if lado > 0 else 0)), (ex + 30, ey - 62 - (10 if lado > 0 else 0))], T, 9)
-            t.linea([(cx - 24, y0 + 214), (cx + 34, y0 + 226)], T, 9)
+    T, g, cx = "tinta", 13, CW / 2
+    perfil, espalda = vista == "perfil", vista == "espalda"
+    if perfil or espalda:
+        pose = "firme"
+    m = 130 if perfil else 190
+    x0, x1, y1 = cx - m, cx + m, SUELO - 105
+    y0 = y1 - 330
+    t.linea([(40, SUELO + 4), (CW - 40, SUELO + 4)], "#D9CBA8", 6)
+    t.elipse(cx, SUELO + 8, m + 20, 16, "#E4D7B8")
+    for lado in (-1, 1):                                                       # patas
+        px = cx + lado * (45 if perfil else 95)
+        t.linea([(px, y1 - 10), (px, SUELO - 14)], T, g)
+        t.elipse(px + (1 if perfil else lado) * 14, SUELO - 12, 30, 15, T)
+
+    def brazo(pts):
+        t.linea(pts, T, g)
+        t.elipse(pts[-1][0], pts[-1][1], 15, 15, T)
+
+    bajo_i, bajo_d = [(x0 + 8, y0 + 205), (x0 - 45, y0 + 300)], [(x1 - 8, y0 + 205), (x1 + 45, y0 + 300)]
+    alto_i = [(x0 + 8, y0 + 200), (x0 - 70, y0 + 150), (x0 - 95, y0 + 40)]
+    alto_d = [(x1 - 8, y0 + 200), (x1 + 70, y0 + 150), (x1 + 95, y0 + 40)]
+    lap = None                                                                 # el lápiz: (goma, punta)
+    if perfil:
+        izq = der = None
+    elif pose == "firme":
+        izq, der = bajo_i, bajo_d
+        lap = ((x1 + 40, y0 + 310), (x1 + 92, y0 + 212)) if pid == "tin" else None
+    elif pose == "asombro":
+        izq, der = alto_i, alto_d
+        lap = ((x1 + 88, y0 + 54), (x1 + 150, y0 - 44)) if pid == "tin" else None
+    elif pose == "lanza":
+        izq, der = alto_i, bajo_d
+    elif pose == "mira":
+        izq, der = bajo_i, alto_d
+    elif pid == "tan":
+        izq, der = [(x0 + 8, y0 + 200), (x0 - 70, y0 + 235), (x0 - 105, y0 + 120)], [(x1 - 8, y0 + 210), (x1 + 60, y0 + 290)]
+    else:
+        izq, der = [(x0 + 8, y0 + 215), (x0 - 80, y0 + 262)], [(x1 - 8, y0 + 210), (x1 + 66, y0 + 232)]
+        lap = ((x1 + 50, y0 + 246), (x1 + 150, y0 + 168))
+    if espalda and lap:
+        lap = tuple((2 * cx - x, y) for x, y in lap)
+    if izq:
+        brazo(izq)
+        if lap:
+            t.lapiz(*lap)
+        brazo(der)
+    if pid == "tan":
+        t.elipse(cx - (50 if perfil else 0), y0 - 34, 62, 62, "verde_osc", T, g)        # rodete
+        t.caja(x0, y0, x1, y1, 46, "verde", T, g)
+        px = cx - 150 if perfil else cx - 45 if espalda else cx + 70
+        punta = [(px, y1 - 52), (px + 80, y1 - 48), (px + 96, y1 + 66), (px + 26, y1 + 74)]
+        if not espalda:
+            t.poligono(punta, "mostaza_osc", T, g * 0.8)
+        t.caja(x0 - 16, y1 - 70, x1 + 16, y1 - 12, 26, "mostaza", T, g)                 # bufanda
+        if espalda:
+            t.poligono(punta, "mostaza_osc", T, g * 0.8)
+    else:
+        t.caja(x0, y0, x1, y1, 46, "naranja", T, g)
+        t.caja(x0 - 8, y0 - 46, x1 + 8, y0 + 70, 50, "marron", T, g)                    # gorra
+        if perfil:
+            t.caja(cx, y0 + 44, x1 + 110, y0 + 82, 18, "marron_claro", T, g)
+        elif not espalda:
+            t.caja(x0 - 8, y0 + 44, x1 + 86, y0 + 82, 18, "marron_claro", T, g)         # visera
+        t.elipse(cx, y0 - 50, 13, 13, "marron", T, 6)
+    if not espalda:
+        sube = 18 if pid == "tan" else 0
+        t.cara(cara_prims(pid, expresion or PROPIA[pid], vista), cx - (28 if perfil and pid == "tin" else 0),
+               y0 + (150 if perfil else 146) - sube, 150 if perfil else 200)
+    if perfil:                                                                  # el brazo de adelante, sobre el bloque
+        if pid == "tin":
+            t.lapiz((cx + 10, y0 + 312), (cx + 78, y0 + 226))
+        brazo([(cx - 10, y0 + 222), (cx + 15, y0 + 305)])
+    if pose == "lanza":                                                         # el lápiz bumerán recién lanzado
+        c = (x0 - 70, y0 - 110)
+        for r in (95, 122):
+            t.linea(arco_pts(c[0], c[1], r, r, 60, 116, 8), T, 6)
+        t.lapiz((c[0] + 62, c[1] + 30), (c[0] - 62, c[1] - 30))
+    return t.np()
+
+
+ISO_U, ISO_O, ISO_C = 105, (CW / 2, 700), (0.47, 0.55)
+
+
+def iso_p(a, b, c):
+    return (ISO_O[0] + (a - b) * 0.866 * ISO_U, ISO_O[1] + (a + b) * 0.5 * ISO_U - c * ISO_U)
+
+
+def modelo_iso(pid, pose):
+    """Las cajas del personaje mirando hacia +x: [x, y, z, ancho x, ancho y, alto, color, marca]."""
+    B, cu = [], "#4A3A30"
+
+    def b(*a, marca=""):
+        B.append(list(a) + [marca])
+
+    b(0.30, 0.18, 0.0, 0.34, 0.30, 1.15, cu)                                   # piernas
+    b(0.30, 0.62, 0.0, 0.34, 0.30, 1.15, cu)
+    b(0.22, 0.14, 1.15, 0.50, 0.82, 1.25, cu)                                  # torso
+
+    def bajo(y):
+        b(0.30, y, 1.25, 0.34, 0.26, 1.10, cu)
+
+    def alto(adelante):                                                        # brazo abierto con el antebrazo arriba
+        if adelante:
+            b(0.30, 0.96, 2.00, 0.28, 0.85, 0.28, cu)
+            b(0.30, 1.56, 2.28, 0.28, 0.25, 0.85, cu)
         else:
-            t.linea([(x0 + 8, y0 + 215), (x0 - 80, y0 + 262)], T, g)
-            t.elipse(x0 - 80, y0 + 262, 15, 15, T)
-            t.linea([(x1 - 8, y0 + 210), (x1 + 66, y0 + 232)], T, g)                          # brazo del lápiz
-            t.linea([(x1 + 50, y0 + 246), (x1 + 150, y0 + 168)], "amarillo", 22)
-            t.linea([(x1 + 50, y0 + 246), (x1 + 150, y0 + 168)], T, 4)
-            t.elipse(x1 + 46, y0 + 249, 13, 13, "tomate", T, 4)
-            t.elipse(x1 + 66, y0 + 232, 15, 15, T)
-            t.caja(x0, y0, x1, y1, 46, "naranja", T, g)
-            t.caja(x0 - 8, y0 - 46, x1 + 8, y0 + 70, 50, "marron", T, g)                      # gorra
-            t.caja(x0 - 8, y0 + 44, x1 + 86, y0 + 82, 18, "marron_claro", T, g)               # visera
-            t.elipse(cx, y0 - 50, 13, 13, "marron", T, 6)
-            for lado in (-1, 1):
-                ex, ey = cx + lado * 80, y0 + 170
-                t.elipse(ex + lado * 62, ey + 62, 34, 20, "rubor")
-                t.elipse(ex, ey, 54, 54, None, T, 11)
-                t.elipse(ex, ey, 17, 17, T)
-                t.linea([(ex - 30, ey - 16), (ex - 16, ey - 32)], "blanco", 7)
-            t.linea([(cx - 26, y0 + 170), (cx + 26, y0 + 170)], T, 10)
-            t.arco(cx, y0 + 236, 50, 38, 25, 155, T, 11)
-    return cerrar(t.np(), "caricatura de bloque", "Cabeza y cuerpo en una sola pieza cuadrada, patas cortas y contorno grueso (como el «Cartoon Explainer» del reel).",
-                  C["tinta"])
+            b(0.30, -0.71, 2.00, 0.28, 0.85, 0.28, cu)
+            b(0.30, -0.71, 2.28, 0.28, 0.25, 0.85, cu)
+
+    if pose in ("firme", "mira"):
+        bajo(-0.12), bajo(0.96)
+        if pid == "tin" and pose == "firme":
+            b(0.64, 1.00, 0.93, 0.16, 0.16, 0.12, "tomate")
+            b(0.64, 1.00, 1.05, 0.16, 0.16, 1.10, "amarillo")
+    elif pose == "asombro":
+        alto(False), alto(True)
+        if pid == "tin":
+            b(0.36, 1.60, 3.13, 0.16, 0.16, 1.00, "amarillo")
+    elif pose == "lanza":
+        bajo(-0.12), alto(True)
+        b(-0.22, 1.60, 3.80, 0.12, 0.16, 0.16, "tomate")                       # el lápiz bumerán, en el aire
+        b(-0.10, 1.60, 3.80, 1.15, 0.16, 0.16, "amarillo")
+    elif pid == "tan":
+        bajo(-0.12), alto(True)
+    else:
+        bajo(-0.12)
+        b(0.30, 0.96, 1.95, 0.28, 0.95, 0.28, cu)                              # brazo extendido hacia el lado
+        b(0.36, 1.74, 1.83, 0.16, 0.16, 0.12, "tomate")
+        b(0.36, 1.74, 2.23, 0.16, 0.16, 1.05, "amarillo")                      # lápiz en alto
+    if pid == "tan":
+        b(0.74, 0.72, 1.20, 0.10, 0.32, 1.15, "mostaza_osc")                   # punta de la bufanda
+        b(-0.36, -0.44, 2.40, 1.66, 1.98, 0.24, "mostaza")                     # bufanda
+        b(-0.26, -0.34, 2.64, 1.46, 1.78, 1.46, "verde", marca="cabeza")
+        b(0.16, 0.20, 4.10, 0.62, 0.70, 0.52, "verde_osc")                     # rodete
+    else:
+        b(-0.26, -0.34, 2.40, 1.46, 1.78, 1.46, "naranja", marca="cabeza")
+        b(-0.30, -0.38, 3.86, 1.54, 1.86, 0.44, "marron")                      # gorra
+        b(1.24, -0.38, 3.86, 0.50, 1.86, 0.10, "marron_claro")                 # visera
+        b(0.36, 0.40, 4.30, 0.22, 0.26, 0.12, "marron")                        # botón
+    return B
 
 
-def isometrico():
-    """Isométrico: Tin y Tan armados con cajas vistas desde arriba, en tres tonos por cara y sin línea."""
+def orden_iso(B):
+    """De atrás hacia adelante: una caja va antes que otra si queda debajo, detrás en x o detrás en y."""
+    def antes(a, b):
+        e = 1e-6
+        if a[2] + a[5] <= b[2] + e:
+            return True
+        if b[2] + b[5] <= a[2] + e:
+            return False
+        if a[0] + a[3] <= b[0] + e:
+            return True
+        if b[0] + b[3] <= a[0] + e:
+            return False
+        return a[1] + a[4] <= b[1] + e
+
+    def marco(c):                                                               # su rectángulo en pantalla
+        ps = [iso_p(c[0] + i * c[3], c[1] + j * c[4], c[2] + k * c[5]) for i in (0, 1) for j in (0, 1) for k in (0, 1)]
+        return min(q[0] for q in ps), min(q[1] for q in ps), max(q[0] for q in ps), max(q[1] for q in ps)
+
+    def se_pisan(a, b):
+        ma, mb = marco(a), marco(b)
+        return ma[0] < mb[2] and mb[0] < ma[2] and ma[1] < mb[3] and mb[1] < ma[3]
+
+    resto, out = list(B), []
+    while resto:
+        i = next((i for i, a in enumerate(resto)
+                  if not any(se_pisan(o, a) and antes(o, a) for j, o in enumerate(resto) if j != i)), 0)
+        out.append(resto.pop(i))
+    return out
+
+
+def celda_isometrico(pid, vista="frente", pose="gesto", expresion=None):
+    """Isométrico: armados con cajas vistas desde arriba, en tres tonos por cara y sin línea."""
     t = Tabla("#EFE7D2")
-    U = 118
+    giro = {"frente": 0, "perfil": 1, "espalda": 2}[vista]
+    if giro:
+        pose = "firme"
 
     def tono(col, f):
         return tuple(int(min(255, v * 255 * f)) for v in rgb(col))
 
-    def caja(o, x, y, z, dx, dy, dz, col):
-        def P(a, b, c):
-            return (o[0] + (a - b) * 0.866 * U, o[1] + (a + b) * 0.5 * U - c * U)
+    cxm, cym = ISO_C
+    t.poligono([iso_p(cxm - 1.4, cym - 1.4, 0), iso_p(cxm + 1.4, cym - 1.4, 0), iso_p(cxm + 1.4, cym + 1.4, 0),
+                iso_p(cxm - 1.4, cym + 1.4, 0)], "#E2D6B8")                                           # su losa
+    t.poligono([iso_p(cxm - 0.5, cym - 0.3, 0), iso_p(cxm + 1.0, cym - 0.3, 0), iso_p(cxm + 1.0, cym + 1.1, 0),
+                iso_p(cxm - 0.5, cym + 1.1, 0)], "#CDBF9C")                                           # sombra
+    B = modelo_iso(pid, pose)
+    for bx in B:
+        x, y, dx, dy = bx[0], bx[1], bx[3], bx[4]
+        if giro == 1:
+            bx[0], bx[1], bx[3], bx[4] = cxm - (y + dy - cym), cym + (x - cxm), dy, dx
+        elif giro == 2:
+            bx[0], bx[1] = 2 * cxm - x - dx, 2 * cym - y - dy
+    for x, y, z, dx, dy, dz, col, marca in orden_iso(B):
+        P = iso_p
         t.poligono([P(x, y, z + dz), P(x + dx, y, z + dz), P(x + dx, y + dy, z + dz), P(x, y + dy, z + dz)], tono(col, 1.16))
         t.poligono([P(x + dx, y, z), P(x + dx, y + dy, z), P(x + dx, y + dy, z + dz), P(x + dx, y, z + dz)], tono(col, 1.0))
         t.poligono([P(x, y + dy, z), P(x + dx, y + dy, z), P(x + dx, y + dy, z + dz), P(x, y + dy, z + dz)], tono(col, 0.74))
-        return P
-
-    for pid, o in (("tan", (590, 760)), ("tin", (1330, 760))):
-        def P(a, b, c):
-            return (o[0] + (a - b) * 0.866 * U, o[1] + (a + b) * 0.5 * U - c * U)
-        t.poligono([P(-0.9, -0.9, 0), P(1.9, -0.9, 0), P(1.9, 1.9, 0), P(-0.9, 1.9, 0)], "#E2D6B8")           # su losa
-        t.poligono([P(-0.1, 0.5, 0), P(1.5, 0.5, 0), P(1.5, 1.7, 0), P(-0.1, 1.7, 0)], "#CDBF9C")            # sombra
-        cuerpo = "#4A3A30"
-        caja(o, 0.30, 0.05, 1.25, 0.34, 0.26, 1.10, cuerpo)                       # brazo de atrás
-        caja(o, 0.30, 0.18, 0.0, 0.34, 0.30, 1.15, cuerpo)                        # piernas
-        caja(o, 0.30, 0.62, 0.0, 0.34, 0.30, 1.15, cuerpo)
-        caja(o, 0.22, 0.14, 1.15, 0.50, 0.82, 1.25, cuerpo)                       # torso
-        if pid == "tan":
-            caja(o, 0.30, 0.96, 1.25, 0.34, 0.26, 1.10, cuerpo)                   # brazo de adelante
-            caja(o, 0.74, 0.72, 1.20, 0.10, 0.32, 1.15, "mostaza_osc")            # punta de la bufanda
-            caja(o, -0.36, -0.44, 2.40, 1.66, 1.98, 0.24, "mostaza")              # bufanda
-            caja(o, -0.26, -0.34, 2.64, 1.46, 1.78, 1.46, "verde")                # cabeza
-            caja(o, 0.16, 0.20, 4.10, 0.62, 0.70, 0.52, "verde_osc")              # rodete
-            cara = lambda a, b: P(1.20, -0.34 + a * 1.78, 2.64 + b * 1.46)        # noqa: E731
-            for a in (0.30, 0.72):
-                t.poligono([cara(a - 0.07, 0.50), cara(a + 0.07, 0.50), cara(a + 0.07, 0.70), cara(a - 0.07, 0.70)], "tinta")
-                la = 1 if a > 0.5 else -1                                          # la pestaña sale hacia afuera
-                t.linea([cara(a + la * 0.07, 0.68), cara(a + la * 0.13, 0.74)], "tinta", 5)
-                t.poligono([cara(a - 0.05, 0.62), cara(a - 0.01, 0.62), cara(a - 0.01, 0.68), cara(a - 0.05, 0.68)], "blanco")
-                t.linea([cara(a - 0.10, 0.90 + (0.04 if a > 0.5 else 0)), cara(a + 0.10, 0.90 + (0.04 if a > 0.5 else 0))], "tinta", 6)
-            t.linea([cara(0.42, 0.26), cara(0.62, 0.22)], "tinta", 6)
-        else:
-            caja(o, -0.26, -0.34, 2.46, 1.46, 1.78, 1.46, "naranja")              # cabeza
-            caja(o, -0.30, -0.38, 3.92, 1.54, 1.86, 0.44, "marron")               # gorra
-            caja(o, 1.24, -0.38, 3.92, 0.50, 1.86, 0.10, "marron_claro")          # visera
-            caja(o, 0.36, 0.40, 4.36, 0.22, 0.26, 0.12, "marron")                 # botón
-            cara = lambda a, b: P(1.20, -0.34 + a * 1.78, 2.46 + b * 1.46)        # noqa: E731
-            for a in (0.30, 0.72):
-                aro = [cara(a + 0.15 * math.cos(k / 20 * 2 * math.pi), 0.58 + 0.19 * math.sin(k / 20 * 2 * math.pi)) for k in range(21)]
-                t.linea(aro, "tinta", 6)
-                t.poligono([cara(a - 0.04, 0.53), cara(a + 0.04, 0.53), cara(a + 0.04, 0.63), cara(a - 0.04, 0.63)], "tinta")
-            t.linea([cara(0.45, 0.58), cara(0.57, 0.58)], "tinta", 6)
-            t.linea([cara(0.36, 0.26), cara(0.50, 0.20), cara(0.66, 0.26)], "tinta", 6)
-            caja(o, 0.30, 0.96, 1.95, 0.28, 0.95, 0.28, cuerpo)                   # brazo extendido hacia el lado
-            caja(o, 0.36, 1.74, 1.83, 0.16, 0.16, 0.12, "tomate")                 # goma
-            caja(o, 0.36, 1.74, 1.95, 0.16, 0.16, 1.25, "amarillo")               # lápiz en alto
-    return cerrar(t.np(), "isométrico", "Armados con cajas vistas desde arriba, tres tonos por cara y sin línea. Cabeza cúbica.", C["tinta"])
+        if marca == "cabeza" and giro < 2:                                      # la cara, sobre la cara de la caja que se ve
+            def fa(u, v):
+                a, bb = 0.5 + 0.52 * u, 0.55 - 0.62 * v
+                return P(x + dx, y + dy - a * dy, z + bb * dz) if giro == 0 else P(x + a * dx, y + dy, z + bb * dz)
+            for pm in cara_prims(pid, expresion or PROPIA[pid]):
+                if pm[5 if pm[0] == "d" else 3] == "rubor":
+                    continue
+                if pm[0] == "d":
+                    t.poligono([fa(pm[1] + pm[3] * math.cos(k / 9 * math.pi), pm[2] + pm[4] * math.sin(k / 9 * math.pi))
+                                for k in range(18)], pm[5])
+                else:
+                    t.linea([fa(u, v) for u, v in pm[1]], pm[3], max(pm[2] * 95, 4))
+    return t.np()
 
 
-VARIANTES = {"papel": papel, "plastilina": plastilina, "collage": collage, "neon": neon, "bloque": bloque,
-             "isometrico": isometrico}
+def caja_cabeza_iso():
+    x, y = iso_p(ISO_C[0], ISO_C[1], 3.2)
+    return (x - 270, y - 270, x + 270, y + 270)
+
+
+# ---------------------------------------------------------------------------------------------------- las hojas
+ESTILOS = {
+    "papel": dict(nombre="papel recortado", celda=celda_papel, fondo="#EADFC6", texto=C["tinta"], marco="#CDBE9C",
+                  cabeza=lambda: caja_cabeza_piezas("papel"),
+                  nota="Recortes de cartulina sin línea, por capas, cada una con su sombra. Cuerpo ancho y corto."),
+    "collage": dict(nombre="collage", celda=celda_collage, fondo="#F4F1E8", texto=C["tinta"], marco="#D6D0BE",
+                    cabeza=lambda: caja_cabeza_piezas("collage"),
+                    nota="Recortes con borde blanco de tijera y trama de puntos sobre papel cuadriculado. Cabeza muy grande, cuerpo fino."),
+    "neon": dict(nombre="neón", celda=celda_neon, fondo="#0A0718", texto="#F3E9D2", marco="#3A2A66",
+                 cabeza=lambda: caja_cabeza_piezas("neon"),
+                 nota="Solo el tubo encendido, sin relleno. Figura alta y muy delgada; cada rasgo en su color."),
+    "bloque": dict(nombre="caricatura de bloque", celda=celda_bloque, fondo="#F6EEDB", texto=C["tinta"], marco="#D9CBA8",
+                   cabeza=lambda: (CW / 2 - 290, SUELO - 105 - 330 + 120 - 290, CW / 2 + 290, SUELO - 105 - 330 + 120 + 290),
+                   nota="Cabeza y cuerpo en una sola pieza cuadrada, patas cortas y contorno grueso."),
+    "isometrico": dict(nombre="isométrico", celda=celda_isometrico, fondo="#EFE7D2", texto=C["tinta"], marco="#D2C6A4",
+                       cabeza=caja_cabeza_iso,
+                       nota="Armados con cajas vistas desde arriba, tres tonos por cara y sin línea. Cabeza cúbica."),
+}
+NOMBRE = {"tan": "Tan", "tin": "Tin"}
+
+
+def _img(a):
+    return Image.fromarray((np.clip(a, 0, 1) * 255).astype(np.uint8))
+
+
+def duo(estilo):
+    """Los dos juntos, cada uno con su gesto."""
+    E = ESTILOS[estilo]
+    im = Image.new("RGB", (W, H), E["fondo"])
+    d = ImageDraw.Draw(im)
+    for pid, x in (("tan", 270), ("tin", 980)):
+        im.paste(_img(E["celda"](pid)).resize((669, 880), Image.LANCZOS), (x, 170))
+        d.rectangle([x, 170, x + 669, 170 + 880], outline=E["marco"], width=3)
+    d.text((70, 36), f"Tin & Tan · {E['nombre']}", font=palitos.fuente(54), fill=E["texto"])
+    d.text((72, 106), E["nota"], font=palitos.fuente(24), fill=E["texto"])
+    return im
+
+
+def hoja(estilo, pid):
+    """Hoja completa de un personaje en un estilo: vuelta, poses, expresiones y el lápiz bumerán."""
+    E = ESTILOS[estilo]
+    im = Image.new("RGB", (W, H), E["fondo"])
+    d = ImageDraw.Draw(im)
+    d.text((40, 22), f"{NOMBRE[pid]} · {E['nombre']}", font=palitos.fuente(46), fill=E["texto"])
+    d.text((42, 82), E["nota"] + "  Hoja del 2026-12-05; el diseño oficial sigue siendo palitos.py.", font=palitos.fuente(20),
+           fill=E["texto"])
+    lados = ("frente", "tres cuartos al otro lado", "espalda") if estilo == "isometrico" else ("frente", "perfil", "espalda")
+    fila1 = [(lados[0], dict(vista="frente", pose="firme")), (lados[1], dict(vista="perfil")), (lados[2], dict(vista="espalda")),
+             ("pregunta" if pid == "tan" else "explica", dict(pose="gesto")), ("asombro", dict(pose="asombro", expresion="sorpresa"))]
+    x = 40
+    for rotulo, kw in fila1:                                                    # celdas de 350 × 460
+        im.paste(_img(E["celda"](pid, **kw)).resize((350, 460), Image.LANCZOS), (x, 124))
+        d.rectangle([x, 124, x + 350, 124 + 460], outline=E["marco"], width=3)
+        d.text((x + 4, 590), rotulo, font=palitos.fuente(22), fill=E["texto"])
+        x += 350 + 22
+    x, caja = 40, tuple(int(v) for v in E["cabeza"]())
+    for exp in EXPRESIONES:                                                     # cabezas de 372 × 372
+        im.paste(_img(E["celda"](pid, pose="firme", expresion=exp)).crop(caja).resize((372, 372), Image.LANCZOS), (x, 640))
+        d.rectangle([x, 640, x + 372, 640 + 372], outline=E["marco"], width=3)
+        d.text((x + 4, 1018), exp, font=palitos.fuente(22), fill=E["texto"])
+        x += 372 + 22
+    rotulo, kw = (("lanza el lápiz bumerán", dict(pose="lanza", expresion="feliz")) if pid == "tan"
+                  else ("sin lápiz: mira el vuelo", dict(pose="mira", expresion="sorpresa")))
+    im.paste(_img(E["celda"](pid, **kw)).resize((283, 372), Image.LANCZOS), (x, 640))
+    d.rectangle([x, 640, x + 283, 640 + 372], outline=E["marco"], width=3)
+    d.text((x + 4, 1018), rotulo, font=palitos.fuente(22), fill=E["texto"])
+    return im
 
 
 def main():
@@ -486,10 +687,11 @@ def main():
         sys.exit(__doc__)
     carpeta = Path(sys.argv[1])
     carpeta.mkdir(parents=True, exist_ok=True)
-    for nombre in (sys.argv[2:] or VARIANTES):
-        ruta = carpeta / f"variante_{nombre}.png"
-        VARIANTES[nombre]().save(ruta)
-        print(ruta)
+    for estilo in (sys.argv[2:] or ESTILOS):
+        salidas = [(f"variante_{estilo}.png", duo(estilo))] + [(f"hoja_{estilo}_{pid}.png", hoja(estilo, pid)) for pid in ("tan", "tin")]
+        for nombre, im in salidas:
+            im.save(carpeta / nombre)
+            print(carpeta / nombre)
 
 
 if __name__ == "__main__":
