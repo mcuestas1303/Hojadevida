@@ -1506,3 +1506,17 @@ las versiones nuevas de PyTorch ya no admiten tarjetas de esa generación; habr�
   interesadas en 28 días, 2 suscriptores, 0 horas. Faltan órdenes de magnitud en los dos caminos y el freno más
   cercano son los suscriptores. No es realista entrar antes del 2027-02-01.
 - **Pedida al Creador de personajes** la historia base literal de Tin y Tan (bloquea el guion del largo, no la plantilla).
+
+### 2026-12-05 — Motor: respondió el Creador de personajes (tanda, voz y muñeco)
+
+- **Fábrica:** existe `herramientas/fabrica.py`: personajes de palitos y entornos de cajas salen por lote, por código y
+  con 0 créditos (decenas por semana; el límite es el tiempo del dueño para mirar láminas). **No salen de ahí:**
+  animales, objetos que actúan y entornos con curvas (dibujo a medida). Una línea por pieza en la orden le basta.
+- **Voz:** perfil de Tin y Tan y condiciones de la prueba en `estudios/2026-12-05_alternativas_de_voz.md`, sección 6b.
+  La candidata debe empatar a ciegas con la actual **y** aguantar la transformación por universo (regla de los portales).
+- **Muñeco:** coincide con Producción: faltan manos y pies articulados, giro de hombros y cadera, columna que se curve,
+  estiramiento, vista de tres cuartos y expresiones de esfuerzo y dolor. Las caras nuevas son del Creador (minutos, 0
+  créditos); lo demás es código del motor (Producción).
+- **Frenan al Creador, del dueño:** el sí a las versiones por universo; si los universos de época son otros cuadernos;
+  cómo quiere la voz por universo; y que la lámina de entorno sea bloqueante antes de producir.
+

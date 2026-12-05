@@ -86,6 +86,26 @@ cualquiera de ellos es del dueño.
    servicio de pago de centavos por video, que necesita cuenta y el sí del dueño.
 4. **Necesita el sí del dueño:** instalar Kokoro y una segunda voz en el PC para la prueba (0 créditos, 0 dólares).
 
+## 6b. Perfil de voz y condiciones de la prueba (Creador de personajes, 2026-12-05)
+
+El dueño pidió revisar la voz con el Creador «porque debemos adecuarlo a la historia base de tin y tan».
+
+| Personaje | Perfil de origen | No debe sonar a |
+|---|---|---|
+| Tin | Hombre joven, timbre medio y brillante, rápido, entusiasta: el que se lanza primero | Ardilla o niño, robot, locutor de anuncio, acento imitado de un pueblo real, voz de una persona real |
+| Tan | Mujer joven, timbre medio, clara, con ironía: la que comprueba | Lo mismo |
+| El rival | No tiene voz ni boca, en ningún universo | — |
+
+- **Regla de los portales** (`personajes/universos/UNIVERSOS.md`): al cruzar es otro Tin y otra Tan, y lo primero que
+  cambia es la voz. La voz de cada universo se haría a 0 créditos transformando la de origen.
+- **Por eso la candidata tiene que pasar dos pruebas, no una:** (1) empatar o ganar a ciegas a las voces actuales
+  (Kevin y Zelda, aceleradas un 10 %); (2) **aguantar la transformación**: bajarla 1 o 2 semitonos, frenarla o pasarla
+  por un filtro de radio sin que se rompa.
+- **Candidatas de Kokoro que encajan con el perfil** (a elegir de oído, no por la nota publicada): para Tan, `af_heart`
+  y `af_bella`; para Tin, `am_puck`, `am_michael` y `am_fenrir` (las masculinas son el punto débil de Kokoro: si
+  ninguna sirve para Tin, la prueba se repite con Pocket TTS o con una voz de pago solo para él).
+- El Creador no recomienda generar una voz nueva por universo: costaría créditos y firma.
+
 ## 7. Lo que no se pudo comprobar
 
 Calidad real de cada voz frente a la actual; rendimiento en la GTX 1070 Ti; la tabla de TTS Arena; los precios de Azure
