@@ -76,7 +76,7 @@ Fotografía cerró la paleta del lado B y pidió hojas con esos valores (direcci
 Textual: «Prefiero fucsia, pero basado en estadísticas o psicología».
 
 **Queda:** `#FF2BD6` con contorno de tinta `#141B33` de 4 px (opción A de `hoja_collage_lado_b.png`). El magenta
-`#C4147F` no se usa.
+`#C4147F` queda de reserva: entra solo por solicitud de cambio si el render o la prueba en teléfono dan menos de 3:1.
 
 **Estadísticas:** no hay ninguna que compare un color con otro. El rival no ha salido en dos colores en videos
 publicados y Studio no mide por color. Por eso va como hipótesis con su medición, no como hecho.
@@ -106,8 +106,11 @@ publicados y Studio no mide por color. Por eso va como hipótesis con su medici�
    hipótesis, no una ley.
 
 **Riesgo que queda** (lo advirtió fotografía): sobre papel claro el fucsia deja de verse «neón» y puede vibrar contra la
-trama de puntos. Se mira en la primera hoja de fotogramas del lado B; si el rival se pierde, se engrosa el contorno, no
-se cambia el color.
+trama de puntos. Se mira en la primera hoja de fotogramas del lado B; si el rival se pierde, primero se engrosa el
+contorno; el magenta de reserva entra solo si aun así da menos de 3:1.
+
+**Medición del Generador sobre la hoja corregida** (contorno solo en la silueta; `evaluacion_rival_lado_b.md` del short 6,
+secciones 6 y 7): cabeza 3,55:1 contra el papel, cuerpo 4,41:1 y 3,17:1 a 90 px de alto, que es el punto más justo.
 
 **Cómo se mide:** retención en el tramo en que entra el rival y comentarios que lo nombren, short 6 contra short 5. Un
 solo video no aísla el color; es un indicio. Revisión con la regla de cada 5 videos (`PARAMETROS.md`).
