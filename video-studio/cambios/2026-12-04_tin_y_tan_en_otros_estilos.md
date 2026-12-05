@@ -64,3 +64,9 @@ El dueño, textual: «Sí, complétalos». Se añadieron a los cinco estilos las
 rival; y, a pedido del Generador para el short 6, las poses de acción en los estilos de palitos (papel, collage, neón).
 Detalle y límites: `canales/nostalgia-tin-y-tan/pruebas/2026-12-04_variantes_de_estilo/informe.md`. La ficha de `@duda`
 no se tocó: sus hojas en otros estilos esperan el sí del dueño.
+
+## Collage del lado B del short 6 (2026-12-05)
+
+Fotografía cerró la paleta del lado B y pidió hojas con esos valores (dirección del short 6, sección 3b, C.8). Hecha
+`hoja_collage_lado_b.png`, 0 créditos. **Duda para el dueño:** color del rival sobre papel claro, ¿el fucsia de siempre
+`#FF2BD6` con contorno de tinta, o el magenta profundo `#C4147F` que propone fotografía? Si no responde, se produce con el fucsia.

@@ -450,20 +450,37 @@ def celda_papel(pid, **kw):
     return v
 
 
-def celda_collage(pid, **kw):
-    """Collage: recorte con borde blanco de tijera y trama de puntos; cuerpo en gris de foto, color solo en lo propio."""
-    v = np.ones((CH, CW, 3), dtype=np.float32) * rgb("#F4F1E8")
+def _engorda(m, px):
+    """Máscara ensanchada `px` píxeles (para contornos y filetes)."""
+    k = max(int(round(px)), 1) * 2 + 1
+    im = Image.fromarray((np.clip(m, 0, 1) * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(k))
+    return blur(np.asarray(im, dtype=np.float32) / 255, 0.7)
+
+
+def celda_collage(pid, papel="#F4F1E8", borde="#FFFFFF", tinta=None, rival=None, contorno=0, filete=0, **kw):
+    """Collage: recorte con borde blanco de tijera y trama de puntos; cuerpo en gris de foto, color solo en lo propio.
+
+    Para el lado B del short 6 (dirección, sección 3b): `papel`, `borde` y `tinta` de esa paleta, `rival` con su color y
+    `contorno` de tinta alrededor de su silueta, y `filete` de tinta en la bufanda y el lápiz. Medidas en píxeles de celda.
+    """
+    v = np.ones((CH, CW, 3), dtype=np.float32) * rgb(papel)
     cy, cx = np.mgrid[0:CH, 0:CW].astype(np.float32)
     v *= 1 - (((cx % 38 == 0) | (cy % 38 == 0)).astype(np.float32) * 0.10)[..., None]
     puntos = blur(((np.sin(cx * 0.55 + cy * 0.55) * np.sin(cx * 0.55 - cy * 0.55)) > 0.25).astype(np.float32), 0.8)
-    ps = partes(pid, PR["collage"], **kw)
+    ps = partes(pid, dict(PR["collage"], rival=rival) if rival else PR["collage"], **kw)
     todo = np.clip(sum(m for _, m, _, cl, _ in ps if cl not in PLANAS), 0, 1)
     gordo = np.clip(blur(todo, 8) * 7, 0, 1)
-    sobre(v, rgb("#3A352C"), blur(mover(gordo, 10, 12), 7) * 0.32)
-    sobre(v, rgb("#FFFFFF"), gordo)
+    sobre(v, rgb(tinta or "#3A352C"), blur(mover(gordo, 10, 12), 7) * 0.32)
+    sobre(v, rgb(borde), gordo)
+    if contorno:
+        sobre(v, rgb(tinta), _engorda(todo, contorno))
     for nombre, m, color, clase, _ in ps:
         if clase == "rubor":
             continue
+        if tinta and color == "tinta":
+            color = tinta
+        if filete and ("bufanda" in nombre or "lapiz" in nombre or "lápiz" in nombre):
+            sobre(v, rgb(tinta), _engorda(m, filete))
         if clase in PLANAS:
             sobre(v, rgb(color), m)
         else:
@@ -1105,6 +1122,39 @@ def hoja_duda(estilo):
     return im
 
 
+LADO_B = dict(papel="#F3E9D2", borde="#FDFBF4", tinta="#141B33")
+
+
+def hoja_collage_lado_b():
+    """Collage con los valores del lado B del short 6 y el rival en sus dos colores, para que el dueño elija viéndolos."""
+    E = dict(ESTILOS["collage"], fondo=LADO_B["papel"], texto=LADO_B["tinta"], marco="#CFC3A6")
+    f = 760 / 350                                                # de píxeles de hoja a píxeles de celda
+    im = Image.new("RGB", (W, 1790), E["fondo"])
+    d = ImageDraw.Draw(im)
+    d.text((40, 22), "Collage · lado B del short 6", font=palitos.fuente(46), fill=E["texto"])
+    d.text((42, 82), "Papel #F3E9D2, tinta #141B33, borde de tijera #FDFBF4 (dirección, sección 3b). Los grosores están medidos en "
+           "esta hoja. Prueba: el color del rival lo elige el dueño.", font=palitos.fuente(20), fill=E["texto"])
+
+    def fila(y, titulo, celdas):
+        d.text((40, y), titulo, font=palitos.fuente(26), fill=E["texto"])
+        _fila(im, d, E, y + 40, 350, 460, celdas)
+
+    tt = dict(LADO_B, filete=2 * f)
+    fila(124, "Tin y Tan · bufanda y lápiz con filete de tinta de 2 px", [
+        ("Tan, frente", "tan", dict(tt, expresion="feliz")), ("Tan, perfil", "tan", dict(tt, vista="perfil", expresion="feliz")),
+        ("Tan lanza el lápiz", "tan", dict(tt, pose="lanza_sin", expresion="feliz")),
+        ("Tin, frente", "tin", dict(tt, expresion="feliz")), ("Tin, perfil", "tin", dict(tt, vista="perfil", expresion="feliz"))])
+    for y, titulo, color, px in ((680, "Rival A · fucsia de siempre #FF2BD6 (2,65:1 sobre el papel) con contorno de tinta de 4 px · "
+                                  "no necesita aprobación", "#FF2BD6", 4),
+                                 (1236, "Rival B · magenta profundo #C4147F (4,64:1 sobre el papel) con contorno de tinta de 3 px · "
+                                  "propuesta de fotografía, pendiente del sí del dueño", "#C4147F", 3)):
+        r = dict(LADO_B, rival=color, contorno=px * f)
+        fila(y, titulo, [("frente", "duda", dict(r, pose="parado")), ("perfil", "duda", dict(r, vista="perfil", pose="parado")),
+                         ("guardia", "duda", dict(r, pose="guardia")), ("golpe", "duda", dict(r, pose="golpe")),
+                         ("patada", "duda", dict(r, pose="patada"))])
+    return im
+
+
 def main():
     if len(sys.argv) < 2:
         sys.exit(__doc__)
@@ -1116,7 +1166,8 @@ def main():
                    + [(f"hoja_{estilo}_{pid}_poses.png", lambda pid=pid: hoja_poses(estilo, pid)) for pid in ("tan", "tin")]
                    + [(f"hoja_{estilo}_duda.png", lambda: hoja_duda(estilo))]
                    + ([(f"hoja_{estilo}_{pid}_accion.png", lambda pid=pid: hoja_accion(estilo, pid)) for pid in ("tan", "tin")]
-                      if estilo in PR else []))
+                      if estilo in PR else [])
+                   + ([("hoja_collage_lado_b.png", hoja_collage_lado_b)] if estilo == "collage" else []))
         solo = [a[2:] for a in sys.argv if a.startswith("--")]                 # --poses, --duda: solo esas hojas
         for nombre, hace in salidas:
             if solo and not any(k in nombre for k in solo):

@@ -1223,3 +1223,10 @@ del dueño. No publicado.
   (f264–f292); en collage los planos 13 a 24 quedan frontales (11.m); el alejamiento final sigue algo por encima del
   límite de velocidad del manual 14; cuatro puntos del perfil emocional quedan «a revisar por el director creativo».
 - **Lectura después de publicar:** con `herramientas/leer_studio_api.py`; metas en `publicacion.md`.
+
+## 2026-12-05 · Creador de personajes → Generador y fotografía: hoja de collage del lado B (short 6)
+
+- Hecha `canales/nostalgia-tin-y-tan/pruebas/2026-12-04_variantes_de_estilo/hoja_collage_lado_b.png` (0 créditos) con los
+  valores de la dirección, sección 3b: papel `#F3E9D2`, tinta `#141B33`, borde `#FDFBF4`, filete de 2 px en bufanda y lápiz.
+- El rival va en las dos opciones (A `#FF2BD6` + contorno 4 px; B `#C4147F` + contorno 3 px). **Elige el dueño;** B no está aprobada.
+- Sigue siendo prueba. Falta `revisar_color.py` y la revisión de fotografía sobre la hoja.

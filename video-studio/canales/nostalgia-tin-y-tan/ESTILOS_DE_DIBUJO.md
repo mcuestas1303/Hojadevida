@@ -66,3 +66,10 @@ Además hay cambios de **luz** sobre el dibujo de palitos (24 luces, plano azul,
 - Enmendar `manual/14_efectos_y_emocion.md` (neón y degradados): director creativo.
 - Ninguno de los cinco se ha probado en un video publicado: no hay ninguna medida de cómo rinden.
 - El sí del dueño a las hojas del rival en cada estilo (su ficha solo aprueba la hoja v2 de palitos).
+
+## Collage con otra paleta: lado B del short 6 (2026-12-05)
+
+`celda_collage` acepta `papel`, `borde`, `tinta`, `rival` (color), `contorno` y `filete`. Con los valores de la dirección del
+short 6 sale `pruebas/2026-12-04_variantes_de_estilo/hoja_collage_lado_b.png`: Tin y Tan con filete de tinta en bufanda y
+lápiz, y el rival en dos colores (`#FF2BD6` con contorno de 4 px, o `#C4147F` con contorno de 3 px). **El color del rival
+lo elige el dueño;** hasta entonces vale el fucsia con contorno. Es prueba, no diseño oficial.

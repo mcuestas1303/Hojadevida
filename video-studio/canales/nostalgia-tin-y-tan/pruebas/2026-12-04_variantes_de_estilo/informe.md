@@ -43,6 +43,20 @@ La firma sigue la especificación del canal (`FIRMA_LAPIZ_BUMERAN.md`): lanza Ta
 - **El Generador pidió para el short 6** (collage al otro lado del portal, decisión del dueño: «Cambia a collage»): la
   hoja del rival en collage y las poses de acción de Tin y de Tan. Hechas; valen también para papel y neón.
 
+## Tercera tanda: collage con los valores del lado B del short 6 (2026-12-05)
+
+- **Pidió:** el director de fotografía, por el Generador (`proyectos/2026-12-04_tin_y_tan_how_big_is_the_universe/02_prompt/direccion.md`,
+  sección 3b, C.8).
+- **Archivo:** `hoja_collage_lado_b.png`. Papel `#F3E9D2`, tinta `#141B33`, borde de tijera `#FDFBF4`.
+- **Tin y Tan:** sus colores de siempre; la bufanda y el lápiz llevan filete de tinta de 2 px.
+- **El rival, dos opciones para que el dueño elija viéndolas:** A, el fucsia de siempre `#FF2BD6` con contorno de tinta de
+  4 px (2,65:1 sobre el papel; no necesita aprobación); B, magenta profundo `#C4147F` con contorno de 3 px (4,64:1;
+  propuesta de fotografía, **pendiente del sí del dueño**). Las razones de contraste son las de la dirección; no las medí yo.
+- **Límites:** los grosores están medidos en la hoja (celda de 350 px de ancho); en el video dependen del tamaño de la
+  figura. El contorno sigue cada hilo de la madeja, así que la cabeza se oscurece. La trama de puntos oscurece un poco el
+  relleno. No pasó por `revisar_color.py`.
+- **Se rehace con:** `python video-studio/herramientas/palitos_variantes.py <carpeta> collage --lado_b`.
+
 ## Límites
 
 - **Isométrico no tiene perfil:** la vuelta es frente, tres cuartos al otro lado y espalda. Sus caras son las que menos
