@@ -512,8 +512,8 @@ comparación con el short 5 (línea base) y las tres partidas más caras. `consu
    suya: armar por lote con molde y firmas por molde.)
 2. **Toda mejora nace con meta en número y fecha de revisión.** Si en dos tandas no la cumple, se retira.
 3. **Se ataca la partida más cara que se pueda medir.** Lo «sin medir» se mide primero: es la primera tarea, no una excusa.
-4. **Lo que se abarata nunca es** la comprobación de hechos, el filtro de políticas, la seguridad, la línea editorial ni
-   el sí del dueño.
+4. **Lo que se abarata nunca es** la calidad de la pieza (controles de `manual/12`), la comprobación de hechos, el filtro
+   de políticas, la seguridad, la línea editorial ni el sí del dueño. Condiciones de calidad: sección 9d, Q1 a Q6.
 5. **Medidas que se siguen de tanda en tanda:** tokens por video, créditos por video, minutos por video, pasadas de
    animática, porcentaje del video que sale del banco, videos por semana y costo por cada mil vistas a 7 días.
 6. **El cierre se le presenta al dueño** como decisión tomada y su razón, con el costo antes y después.
@@ -572,6 +572,21 @@ el tablero de costo contra objetivo; y la lista ordenada de candidatos.
    del Generador es la receta de Producción. Cada vez que alguien reescribe lo que otro ya escribió, hay un candidato.
 4. **El Motor también se sistematiza:** su barrido, su puntuación y su orden están en el mismo inventario.
 5. **Barato no es el objetivo; es el medio.** La medida que manda es el avance hacia el umbral por unidad de costo.
+
+**La calidad no se negocia (dueño, 2026-12-05):** «Sistematizar y loopear deben ser diseñados de manera que no se pierda
+la calidad que ya te dije que buscamos». La vara es la de siempre: «Estamos produciendo en alta calidad, no amateur»
+(`manual/12_controles_de_calidad.md`). Por eso cada escalón de sistematización se diseña con estas condiciones:
+
+| # | Condición | Cómo se comprueba |
+|---|---|---|
+| Q1 | **Igual o mejor que a mano.** Un paso sistematizado tiene que dar el mismo resultado que el paso manual, o uno mejor | Prueba en un video real contra la versión a mano (fotograma a fotograma, o comparación a ciegas cuando es voz o imagen) |
+| Q2 | **Los controles de calidad no se quitan: se suben de vuelta.** Texto, cifras, voz, imagen, color, entrega y marca siguen pasando sus controles bloqueantes; sistematizar un control es hacerlo automático, nunca saltarlo | La pieza pasa los mismos controles que antes del cambio |
+| Q3 | **Lo que entra al banco entra firmado.** Una escena, un objeto, una línea de voz o un bloque de texto solo se reutiliza si pasó la puerta en un video real | Firma de los oficios sobre la pieza de origen |
+| Q4 | **El molde no puede oler a molde.** Lo que se repite es la estructura que el espectador no ve; lo que ve (hecho, gancho, imagen, remate) cambia en cada video | Dos formas alternadas y una técnica por tanda; revisión de la tanda completa vista seguida, no solo pieza por pieza |
+| Q5 | **Una mirada humana por tanda.** Ningún control automático mide si se entiende o si gusta | El dueño o un oficio ve y oye al menos el primer video de cada molde antes de producir el resto |
+| Q6 | **Si la calidad baja, el escalón se deshace.** Se vuelve al paso anterior y se anota por qué | Guardarraíl C5 (rendimiento) y los controles de Q2 |
+
+En la orden de tanda, la mejora elegida lleva dos metas: la de costo **y** la de calidad que no puede empeorar.
 
 ## 10. El mapa: el estudio como grafo
 

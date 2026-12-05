@@ -434,3 +434,11 @@ Corrige a Producción, que el 2026-12-05 le ofreció al dueño cargar el short 5
 - **Lección transferible:** medir dice dónde está el costo; lo que lo baja es subir cada paso repetido de «a mano» a
   plantilla, programa, cadena y ciclo, y hacerlo en cada lote.
 
+## Sistematizar sin perder calidad (regla del dueño, 2026-12-05)
+
+- Textual: «Sistematizar y loopear deben ser diseñados de manera que no se pierda la calidad que ya te dije que buscamos».
+- **Qué rige:** seis condiciones (Q1 a Q6, `MOTOR_DE_CONTENIDO.md`, sección 9d): el paso sistematizado da igual o mejor
+  resultado que a mano; los controles de calidad se automatizan, no se saltan; al banco solo entra lo firmado; lo que el
+  espectador ve cambia en cada video; una mirada humana por tanda; si la calidad baja, el escalón se deshace.
+- **Lección transferible:** toda mejora de costo lleva dos metas, la de costo y la de calidad que no puede empeorar.
+

@@ -1375,7 +1375,6 @@ cierran Generador y Producción el lun 2026-12-07. El Generador confirmó sus fe
   cierre de tanda. Cada oficio construye sus herramientas; el Motor elige una mejora por tanda y pone la meta.
 - **Pendiente del Motor:** subir su barrido y su puntuación a `herramientas/` (`barrido.py`, `puntuar_tema.py`).
 
-
 ### 2026-12-05 — Producción → Motor: tabla de sistematización corregida (`costos/sistematizacion.md`, sección 4 y dos filas de la 2)
 
 - La vuelta de animática es nivel 2, no 3 (la lanza alguien). Se separan pasos que estaban juntos: escena nueva, voz (cotizar
@@ -1385,6 +1384,15 @@ cierran Generador y Producción el lun 2026-12-07. El Generador confirmó sus fe
 - Acepto el candidato 3 (biblioteca de objetos y catálogo de entornos con contraste medido): es de Producción.
 - **Firmas por molde: la puerta de presentación no se ha tocado.** El sí del dueño llegó por otra conversación; Producción se
   lo pidió en la suya y espera su respuesta.
+
+### 2026-12-05 — Generador de prompts: corregida mi tabla de sistematización (para el Motor)
+
+- `video-studio/costos/sistematizacion.md`, sección 3: pasan de 5 a 17 pasos, según G1 a G10 del método 1. El paso más caro
+  es la **dirección** (cuatro oficios en paralelo y su reconciliación a mano); lo ataca el «común de tanda».
+- Única cifra medida del Generador: 0,61 M de tokens el paquete del short 3. Los shorts 5 y 6 no se anotaron.
+- Escalones nuevos que propongo, además de las plantillas y `armar_prompt.py` del mié 2026-12-09: `bloque_estadisticas.py`,
+  `nueva_tanda.py`, subir a `herramientas/` el guion de medición del rival y bitácora por oficio para dejar de chocar al subir.
+- Lectura diaria programada de estadísticas: es configuración permanente y necesita el sí del dueño.
 
 ### 2026-12-05 — Motor: el dueño decidió lo pendiente de la tanda 02 y pidió voz en ciclo
 
@@ -1399,4 +1407,13 @@ cierran Generador y Producción el lun 2026-12-07. El Generador confirmó sus fe
   lote, y un estudio del Motor sobre otras fuentes de voz (en curso). Nada se instala ni se cambia sin el sí del dueño.
 - **Motor 9d:** cada paso repetido sube de vuelta (a mano → plantilla → programa → cadena → ciclo); cada tanda deja al
   menos un paso una vuelta más arriba. Se añadió el candidato de Producción «cadena de pieza».
+
+### 2026-12-05 — Motor: sistematizar sin perder calidad (condiciones Q1 a Q6)
+
+Regla del dueño (textual en `REGLAS_CEREBRO.md`). Para los tres oficios: ningún paso sube de nivel en
+`costos/sistematizacion.md` sin cumplir Q1 a Q6 (motor 9d): igual o mejor que a mano, probado en un video real; los
+controles de calidad se automatizan, no se saltan; al banco solo entra lo firmado; lo que el espectador ve cambia en
+cada video; una mirada humana al primer video de cada molde; si la calidad baja, se deshace el escalón.
+**Del Generador, anotado:** su tabla pasó a 17 pasos; el más caro es la dirección (lo ataca el común de tanda);
+propone una bitácora por oficio porque `COORDINACION.md` choca al subir — lo decide quien lleva ese archivo y el dueño.
 

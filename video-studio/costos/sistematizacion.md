@@ -4,6 +4,9 @@
 > **Versión 0.2 (2026-12-05; sección 4 y filas de objetos y entornos corregidas por Producción).** Las filas de cada oficio salen de sus respuestas de hoy y de sus métodos; cada oficio
 > corrige su tabla. «Sin medir» quiere decir que nadie anotó el costo, no que sea barato.
 
+**Condición de todo escalón (dueño, 2026-12-05):** «Sistematizar y loopear deben ser diseñados de manera que no se pierda
+la calidad que ya te dije que buscamos». Ningún paso sube de nivel sin cumplir Q1 a Q6 del motor (sección 9d).
+
 **Niveles.** 0 = a mano y distinto cada vez · 1 = con plantilla o lista · 2 = con programa que alguien lanza ·
 3 = automático, con control que avisa solo. La meta no es llegar a 3 en todo: es subir de nivel **el paso más caro**.
 
@@ -31,13 +34,31 @@
 
 ## 3. Generador de prompts
 
+> Corregida por el Generador el 2026-12-05. Pasos según `metodo/1_generador_de_prompts.md` (G1 a G10). Única cifra medida:
+> 0,61 M de tokens el paquete del short 3 (`registro.csv`). Los shorts 5 y 6 no se anotaron: «sin medir».
+
 | Paso | Nivel hoy | Costo hoy | Siguiente escalón | Estado |
 |---|---|---|---|---|
-| Paquete de prompt completo por video | 1: método 1, seis oficios | Sin medir; 3 463 y 3 963 líneas (shorts 5 y 6); 60–70 % repetido (estimación suya) | **Común de tanda + hoja de video** | Plantillas para el mié 2026-12-09 |
-| Armar el prompt | 0 | — | `armar_prompt.py` (común + hoja → prompt) | Mié 2026-12-09 |
-| Validar | 2: `validar_prompt.py`, `revisar_texto.py`, `revisar_titulo.py` | — | Que el armado los lance solo | Con `armar_prompt.py` |
-| Estadísticas del brief | 2: `leer_studio_api.py` | — | Bloque de estadísticas generado para lo común | Por hacer |
-| Hoja de video → receta de Producción | 0 | — | Mismo formato en los dos lados: la hoja **es** la receta | Depende del formato del lun 2026-12-07 |
+| Estadísticas del canal para el brief (E1, G1) | 2: `leer_studio_api.py` y `leer_canal_publico.py`, los lanza el Generador; el resumen del brief se escribe a mano | Lectura: 0 tokens, ≈ 1 min. Resumen: sin medir | `bloque_estadisticas.py`: de la lectura sale la sección «Estadísticas en que se basa» ya escrita; después, lectura diaria programada (nivel 3; configuración permanente, necesita el sí del dueño) | Por hacer |
+| Demanda del tema en Trends (E2) | 0: página leída a mano en el navegador | Sin medir; lento (la página limita las consultas) | Lo absorbe el `barrido.py` del Motor: el Generador deja de repetirlo y recibe el tema ya medido en la orden de tanda | Depende del Motor |
+| Abrir el proyecto (G1) | 2: `nuevo_proyecto.py --redes` | ≈ 0 | `nueva_tanda.py`: abre la carpeta de la tanda con lo común y una hoja por video | Con las plantillas, mié 2026-12-09 |
+| Inventario de piezas y pedidos (G2, G3) | 1: tabla de bifurcaciones del método | Sin medir | Que salga de la orden de tanda (sección 4) y del catálogo de entornos y objetos, sin recorrerlo a mano | Depende del catálogo del Creador |
+| Estilo y técnica de llegada (G2b) | 1: siete criterios escritos | Sin medir | Una decisión por tanda, no por video | En la orden de tanda |
+| Dirección (G4): creativo, fotografía, animación y sonido | 1: cuatro agentes en paralelo, cada uno relee todo el contexto; se funde a mano | **El paso más caro.** Sin medir; 1 688 y 2 240 líneas (shorts 5 y 6); 60–70 % repetido (estimación) | **Común de tanda:** se escribe y se reconcilia una vez; cada video solo aporta su hoja | Plantillas para el mié 2026-12-09 |
+| Reconciliar los oficios (G4) | 0: a mano, sección 11 de la dirección | Sin medir; una ronda por video | Una sola ronda por tanda; comprobación automática de choques entre hoja y común en `armar_prompt.py` | Con `armar_prompt.py` |
+| Fichas (G5): técnica, perfil emocional, publicación | 1: plantillas llenadas por agentes | Sin medir; ≈ 720 líneas por video | Ficha técnica y perfil en lo común; por video solo título, descripción y fuentes | Con las plantillas |
+| Color y contraste (dirección 3b) | 2: `revisar_color.py`; el rival se midió con un guion suelto | ≈ 0 tokens | Subir el guion de medición a `herramientas/` (hoja de personaje → contraste por tamaño y daltonismo) | Por hacer |
+| Universo: pistas que paga y siembra (G6) | 0: a mano contra la biblia y el registro de pistas (privados) | Sin medir | Queda a mano a propósito: es lo que cambia en cada video. Va en la hoja de video | — |
+| Tablero del mes | 1: HTML editado a mano y republicado | Sin medir | Que se genere del plan de tanda y de `registro_codigos.md` | Por hacer |
+| Prompt (G7) | 1: `director-de-prompts` funde los partes | Sin medir; ≈ 770 líneas | `armar_prompt.py`: común + hoja → prompt completo | Mié 2026-12-09 |
+| Controles (G8) | 2: `validar_prompt.py`, `revisar_texto.py`, `revisar_titulo.py`, lanzados uno por uno | ≈ 0 tokens | Que `armar_prompt.py` los lance todos y falle si uno falla; añadir la cuenta de cifras en pantalla (A15) | Con `armar_prompt.py` |
+| Archivar y entregar (G10) | 2: `archivar_prompt.py`; aviso a mano en `COORDINACION.md` y mensaje al equipo | ≈ 0 | Que archivar escriba la fila de la bitácora y la de `registro.csv` | Por hacer |
+| Subir a la rama | 2: guion suelto que funde conflictos de la bitácora | Minutos por subida; choques frecuentes | Bitácora por oficio (un archivo cada uno) para que no choquen | Propuesta al Motor |
+| Hoja de video → receta de Producción | 0 | — | Mismo formato en los dos lados: la hoja **es** la receta (regla 3 de 9d) | Depende del formato del lun 2026-12-07 |
+| Anotar el costo | 0: no se anotaba | — | Fila por fase en `registro.csv` desde la tanda 02 | Empieza con la tanda 02 |
+
+**Lo que no se sistematiza:** la cifra única, la primera frase contra el gancho, las pistas del universo y el filtro de lo
+que no se puede decir. Son las decisiones que distinguen un video de otro.
 
 ## 4. Equipo de producción audiovisual
 
