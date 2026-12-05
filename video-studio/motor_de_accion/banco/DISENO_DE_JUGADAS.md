@@ -103,3 +103,26 @@ Orden: 4, 6, 5, 9, 8 (con eso ya hay intercambio de ida y vuelta), después 11, 
 - **Calcos y arco** se ven en imagen fija; si se leen en movimiento solo lo dice quien vea el video.
 - Las dos jugadas de la prueba están escritas con posiciones fijas en `guiones/prueba_pelea_v2.js`: todavía no son funciones
   con parámetros. Pasarlas a parámetros es el paso siguiente si el dueño dice que se sigue por aquí.
+
+## 8. Estado al 2026-12-05 (tarde): jugadas como funciones y consecuencia separada
+
+Orden del Motor, fases (a) y (b). Código: `motor_de_accion/jugadas2.js` (`banco2`); prueba: `guiones/prueba_jugadas_escalas.js`;
+firmas: `proyectos/2026-12-05_prueba_jugadas_escalas/07_revision/firmas.md` (puerta: PASA, vía 1). **Sigue EN PRUEBA: nada de
+esto está en el banco firmado** (`firmas.md` del banco sigue vacío) y ninguna pieza lo ha usado en un video.
+
+| Pieza | Qué recibe | Estados (entra → deja) | Estado |
+|---|---|---|---|
+| `jab` | pega, recibe, k, fuerza 1–3, tras | guardia, extendido / guardia, tambaleando, doblado → extendido / doblado | Función; en la prueba firmada |
+| `ganchoAscendente` | pega, recibe, k, fuerza, tras | extendido, agachado, guardia / doblado, guardia, tambaleando → guardia / en_el_aire | Función; en la prueba firmada |
+| `consecuencia('caeYRebota')` | la jugada, alcance, altura | en_el_aire → en_el_suelo | Corre; 13 fotogramas vistos; sin firmar |
+| `consecuencia('despedidoPorEscalas')` | la jugada, escalas [{nombre, pinta, ancla}], dura, razon, altura | en_el_aire → en_el_aire (se borra) | En la prueba firmada, con 2 láminas provisionales |
+
+- La jugada devuelve quién quedó en el aire, desde dónde y hacia qué lado; la consecuencia solo lee eso. Cambiar de consecuencia
+  no toca la jugada (probado: misma pelea con `?variante=rebote`).
+- El lado sale de las posiciones (quien pega mira al que recibe); el fotograma de contacto se calcula solo si viene `tras`.
+- Si los estados no casan o dos claves se cruzan, queda en `MEDIDAS.avisos` / `MEDIDAS.claves_cruzadas` y en la consola.
+- Cada escala es una lámina; todas comparten el punto donde quedó el lugar de partida y se encogen en exponencial, así cada una
+  termina siendo un punto de la siguiente. La escala entra con fundido de 18 fotogramas: sin eso el control de destellos frena
+  (salto de luz a pantalla completa). Marcas de sonido: `despegue` y `escala_<nombre>` en el fotograma en que cada una se ve.
+- Falta para (c): láminas reales, entorno espacio, poses de vuelo del Creador (`vuela`, `vuela_sube`, `planea`), más de dos
+  escalas, que el remate se lea en teléfono, y el reparto de `personajes/JUGADAS.md` (Tan abre, Tin cierra, lápiz en la mano).

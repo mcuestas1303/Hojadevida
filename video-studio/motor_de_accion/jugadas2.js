@@ -1,0 +1,185 @@
+// Banco de jugadas 2 (2026-12-05). EN PRUEBA: ninguna jugada de aquí ha pasado la puerta en un video real.
+// Orden del Motor de contenido: jab, gancho ascendente y caída con rebote como funciones con parámetros y estados, y la
+// «consecuencia» separada de la jugada (lo que el golpe provoca cambia con el tema; la jugada sale del banco).
+// Diseño: banco/DISENO_DE_JUGADAS.md. Esqueleto: esqueleto2.js. Regla del banco: arquetipo sí, obra no (ningún nombre, grito,
+// sonido, pose ni interfaz de un juego de pelea).
+//
+// Uso en un guion:
+//   const B = banco2(m);
+//   B.coloca('tin', { x: -3, z: -0.6, mira: 1 });  B.coloca('duda', { x: -1.6, z: -1, mira: -1, escala: 1.3, cara: 'duda' });
+//   const j1 = B.jab({ pega: 'tin', recibe: 'duda', k: 34 });
+//   const j2 = B.ganchoAscendente({ pega: 'tin', recibe: 'duda', tras: j1 });        // sale de la recuperación del jab
+//   B.consecuencia('caeYRebota', j2);            // o 'despedidoPorEscalas', { escalas: [...] }
+//   return B.cerrar(N);                           // lo que escena.html espera de un guion
+// Coordenadas: x a lo ancho, z el carril, y la altura. Fotogramas a 30 f/s; los contactos caen en fotograma par (a doses).
+import { pose2 } from './esqueleto2.js';
+
+export const ESTADOS = ['guardia', 'agachado', 'extendido', 'en_el_aire', 'tambaleando', 'doblado', 'en_el_suelo', 'de_espaldas'];
+// Tiempos por fuerza (banco/DISENO_DE_JUGADAS.md, sección 3): anticipación, pausa quieta, pausa de impacto, retroceso del que recibe
+const FUERZA = { 1: { ant: 4, quieto: 2, pausa: 1, empuje: 0.25, estrella: 0.3 }, 2: { ant: 8, quieto: 6, pausa: 3, empuje: 0.6, estrella: 0.42 }, 3: { ant: 8, quieto: 6, pausa: 4, empuje: 0.8, estrella: 0.55 } };
+export const MEDIDAS2 = { jab: 0.84, gancho: 0.34, retro: 0.2, carril: 0.4 };   // distancias medidas en la prueba del 2026-12-05 (u)
+
+export function banco2(m, ids = ['tin', 'tan', 'duda']) {
+  const { P, V, pista, marca, estrella, soltar, onda, mancha, grieta, personajes } = m;
+  const G = {}, est = {}, lugar = {}, mira = {}, esc = {}, ultimo = {};
+  for (const id of ids) { G[id] = { pos: [], pose: [], mira: [], cara: [], escala: [], visible: [] }; ultimo[id] = -1; }
+  const HECHOS = [], PLANOS = [], EXTRAS = [], CADA = [], registro = [], avisos = [];
+  let fin = 0;
+  const c = (t, D, o = {}) => ({ ty: 0, h: 3.2, az: 0, yP: 1420, fov: 46, t, D, ...o });
+  const plano = (f0, ...claves) => PLANOS.push([f0, claves]);
+  const pos = (q, ...ks) => G[q].pos.push(...ks), pose = (q, ...ks) => G[q].pose.push(...ks);
+  const exige = (jugada, q, validos) => { if (!validos.includes(est[q])) avisos.push(`${jugada}: ${q} está «${est[q]}» y la jugada pide ${validos.join(' o ')}`); };
+  const par = f => f + (f % 2);
+
+  // ------------------------------------------------------------ poses (esqueleto 2). Las del rival valen para cualquiera que reciba.
+  const Z2 = {
+    guardia: pose2(P.guardia, { cad: 12, hom: -12 }),
+    jabCarga: pose2({ t: -14, aF: [30, 138], aB: [34, 146], lF: [34, 10], lB: [-36, -18], c: -8 }, { col: 14, hom: -56, cad: 16, est: 0.94 }),
+    jabArrastre: pose2({ t: 14, aF: [92, 168], aB: [20, 138], lF: [40, 4], lB: [-42, -18], c: 2 }, { col: -2, hom: 26, cad: -8 }),      // el codo va delante; la mano llega después
+    jab: pose2({ t: 20, aF: [88, 90], aB: [18, 138], lF: [42, 2], lB: [-44, -20], c: 4 }, { col: -8, hom: 46, cad: -16, lar: { aF: 1.28 } }),
+    ganchoCarga: pose2({ t: 28, aF: [22, 98], aB: [-34, 58], lF: [50, -22], lB: [-30, -78], c: 10 }, { col: 26, hom: -52, cad: 32, est: 0.9 }),
+    ganchoArrastre: pose2({ t: 16, aF: [28, 110], aB: [40, 150], lF: [34, -8], lB: [-24, -40], c: 2 }, { col: 6, hom: 0, cad: 4 }),
+    gancho: pose2({ t: 6, aF: [34, 124], aB: [118, 142], lF: [14, 8], lB: [-18, -12], c: -16 }, { col: -24, hom: 56, cad: -30, est: 1.16, lar: { aB: 1.22 }, pie: { lF: 48, lB: 55 } }),
+    aterriza: pose2(P.agachado, { col: 18, apl: 0.35 }),
+    rVientre: pose2({ t: 22, aF: [52, 22], aB: [44, 12], lF: [22, -10], lB: [-26, -32], c: 22 }, { col: 56, est: 0.94, mano: { aF: 'abierta', aB: 'abierta' } }),
+    rDoblado: pose2({ t: 36, aF: [24, 102], aB: [14, 96], lF: [30, -4], lB: [-16, -24], c: 14 }, { col: 52 }),
+    rMenton: pose2({ t: 2, aF: [-42, -18], aB: [-72, -48], lF: [24, 40], lB: [4, 30], c: -36 }, { col: -22, est: 1.1, mano: { aF: 'abierta', aB: 'abierta' }, pie: { lF: 40, lB: 40 } }),
+    rVuela: pose2(P.vuela, { col: -26, mano: { aF: 'abierta', aB: 'abierta' } }),
+    rBola: pose2(P.recogido, { col: 46 }),
+    rCaido: pose2(P.caido, { col: -8 }),
+    rRebote: pose2(P.caido, { col: 30, lF: [60, 110], lB: [70, 40] }),
+  };
+  Z2.jabSosten = pose2(Z2.jab, { lar: { aF: 1.0 } }); Z2.ganchoSosten = pose2(Z2.gancho, { est: 1.06, lar: { aB: 1.0 } });
+
+  // ------------------------------------------------------------ colocar a un personaje
+  const coloca = (q, { x, z, y = 0, mira: mi = 1, escala = 1, cara = 'concentrado', estado = 'guardia', visible = true }) => {
+    lugar[q] = [x, y, z]; mira[q] = mi; esc[q] = escala; est[q] = estado;
+    pos(q, [0, [x, y, z]]); pose(q, [0, Z2.guardia]); G[q].mira.push([0, mi]); G[q].cara.push([0, cara]); G[q].escala.push([0, escala]); G[q].visible.push([0, visible]);
+  };
+  const fuera = q => { pos(q, [0, [0, -80, 0]]); pose(q, [0, pose2(P.quieto)]); G[q].mira.push([0, 1]); G[q].cara.push([0, 'curiosidad']); G[q].escala.push([0, 1]); G[q].visible.push([0, false]); est[q] = 'fuera'; };
+  const quieto = (q, f) => { pos(q, [f, [...lugar[q]]]); };          // sostiene el lugar hasta f
+  const medio = (a, b) => (lugar[a][0] + lugar[b][0]) / 2;
+  // temblor del que recibe durante la pausa de impacto: alterna lados y baja la amplitud a la mitad cada dos fotogramas
+  const temblor = (q, k, n, x, y, z, amp = 0.07) => { for (let i = 1; i <= n; i++) pos(q, [k + i, [x + (i % 2 ? amp : -amp) * Math.pow(0.5, Math.floor((i - 1) / 2)), y, z], 'salto']); };
+
+  // ------------------------------------------------------------ JAB: golpe recto al cuerpo. Entra: guardia | extendido. Deja: quien pega «extendido», quien recibe «doblado».
+  const jab = ({ pega, recibe, k, fuerza = 2, tras = null }) => {
+    const F = FUERZA[fuerza], s = Math.sign(lugar[recibe][0] - lugar[pega][0]) || 1;
+    exige('jab', pega, ['guardia', 'extendido']); exige('jab', recibe, ['guardia', 'tambaleando', 'doblado']);
+    k = par(k ?? ((tras ? tras.fin : ultimo[pega]) + F.ant + F.quieto + 2));
+    const a = k - F.ant - F.quieto - 2, [xp, , zp] = lugar[pega], [xr, , zr] = lugar[recibe], xc = xr - s * MEDIDAS2.jab;
+    quieto(pega, a); pos(pega, [a + F.ant, [xp - s * MEDIDAS2.retro, 0, zp], 'out'], [k - 3, [xp - s * MEDIDAS2.retro, 0, zp]], [k - 2, [xp + s * 0.1, 0, zp], 'salto'], [k, [xc, 0, zp], 'salto'], [k + F.pausa, [xc, 0, zp]]);
+    pose(pega, [a, G[pega].pose.at(-1)[1]], [a + F.ant, Z2.jabCarga, 'out'], [k - 4, Z2.jabCarga], [k - 2, Z2.jabArrastre, 'salto'], [k, Z2.jab, 'salto'], [k + 2, Z2.jabSosten, 'salto'], [k + F.pausa + 1, Z2.jabSosten]);
+    const x1 = xr + s * 0.22, x2 = xr + s * F.empuje;
+    quieto(recibe, k - 1); pos(recibe, [k, [x1, 0, zr], 'salto']); temblor(recibe, k, F.pausa, x1, 0, zr); pos(recibe, [k + F.pausa + 1, [x1, 0, zr], 'salto'], [k + F.pausa + 8, [x2, 0, zr], 'out']);
+    pose(recibe, [k - 2, G[recibe].pose.at(-1)[1]], [k, Z2.rVientre, 'salto'], [k + F.pausa + 1, Z2.rVientre], [k + F.pausa + 9, Z2.rDoblado, 'out']);
+    EXTRAS.push({ q: pega, f0: k, f1: k + 1, arco: ['aF'] });
+    HECHOS.push([k - 1, () => marca('golpe')], [k, () => { const p = personajes[pega].manoMundo.clone(); p.x += s * 0.12; estrella(p, F.estrella); soltar('gota', p, V(s * 2.4, 1.8, 0), 1.6, 4); }]);
+    const mx = (xc + x1) / 2;
+    if (!PLANOS.length) plano(0, [0, c([medio(pega, recibe) - s * 0.25, zr], 7.6, { az: -8 * s })], [k - 1, c([medio(pega, recibe) - s * 0.15, zr], 7.3, { az: -8 * s })]);
+    if (fuerza > 1) plano(k, [k, c([mx + s * 0.1, zr], 5.4, { az: 10 * s, h: 2.3, ty: 0.9, yP: 1200 })]);          // corte en el impacto: más cerca y más bajo
+    plano(k + F.pausa + 1, [k + F.pausa + 1, c([mx + s * 0.25, zr], 6.2, { az: 7 * s })], [k + F.pausa + 14, c([mx + s * 0.3, zr], 5.8, { az: 7 * s })]);
+    lugar[pega] = [xc, 0, zp]; lugar[recibe] = [x2, 0, zr]; est[pega] = 'extendido'; est[recibe] = 'doblado'; ultimo[pega] = k + F.pausa + 1; ultimo[recibe] = k + F.pausa + 9;
+    const r = { jugada: 'jab', pega, recibe, k, s, fuerza, fin: k + F.pausa + 1, finRecibe: k + F.pausa + 9 }; registro.push(r); fin = Math.max(fin, r.finRecibe); return r;
+  };
+
+  // ------------------------------------------------------------ GANCHO ASCENDENTE: sube desde abajo y levanta. Entra: extendido | agachado | guardia (pega), doblado | guardia (recibe).
+  // Si viene de «extendido», su carga ES la recuperación del golpe anterior. Deja a quien recibe «en_el_aire» en L: de ahí en adelante manda la consecuencia.
+  const ganchoAscendente = ({ pega, recibe, k, fuerza = 3, tras = null }) => {
+    const F = FUERZA[fuerza], s = Math.sign(lugar[recibe][0] - lugar[pega][0]) || 1;
+    exige('gancho ascendente', pega, ['extendido', 'agachado', 'guardia']); exige('gancho ascendente', recibe, ['doblado', 'guardia', 'tambaleando']);
+    const desde = Math.max(tras ? tras.fin : 0, ultimo[pega]);
+    k = par(k ?? (desde + F.ant + F.quieto));
+    const [xp, , zp] = lugar[pega], [xr, , zr] = lugar[recibe], xa = xp + s * 0.2, xk = xa + s * 0.3, AT = k + 18, L = k + 2;
+    quieto(pega, desde); pos(pega, [k - F.quieto, [xa, 0, zp], 'io'], [k - 3, [xa, 0, zp]], [k - 2, [xa + s * 0.1, 0.05, zp], 'salto'], [k, [xk, 0.26, zp], 'salto'], [k + 2, [xk, 0.26, zp]], [k + 8, [xk + s * 0.08, 0.6, zp], 'out'], [AT, [xk + s * 0.14, 0, zp], 'in']);
+    pose(pega, [desde, G[pega].pose.at(-1)[1]], [k - F.quieto, Z2.ganchoCarga, 'io'], [k - 4, Z2.ganchoCarga], [k - 2, Z2.ganchoArrastre, 'salto'], [k, Z2.gancho, 'salto'], [k + 2, Z2.ganchoSosten, 'salto'], [k + 10, Z2.ganchoSosten], [AT, Z2.aterriza, 'in'], [AT + 4, Z2.aterriza], [AT + 14, Z2.guardia, 'out']);
+    G[pega].cara.push([k + 2, 'eureka']);
+    quieto(recibe, Math.max(ultimo[recibe], k - 1)); temblor(recibe, k - 1, 2, xr, 0, zr, 0.05);
+    pose(recibe, [k - 2, G[recibe].pose.at(-1)[1]], [k, Z2.rMenton, 'salto'], [L + 2, Z2.rMenton]);
+    EXTRAS.push({ q: pega, f0: k, f1: k + 1, arco: ['aB'] }, { q: pega, f0: k + 3, f1: k + 8, calcos: 2 });
+    HECHOS.push([k - 1, () => marca('golpe_grave')], [k, () => { const p = personajes[pega].manoAtrasMundo.clone(); p.x += s * 0.2; p.y += 0.12; estrella(p, F.estrella); soltar('gota', p, V(s * 1.6, 4.2, 0), 2.2, 8); onda(personajes[pega].caderaMundo.x, zr, 0.2, 1.3, 0.3); }]);
+    plano(k, [k, c([(xk + xr) / 2 + s * 0.3, zr], 5.7, { az: -12 * s, h: 1.9, ty: 1.4, yP: 1160 })]);           // corte en el impacto, desde abajo
+    lugar[pega] = [xk + s * 0.14, 0, zp]; est[pega] = 'guardia'; est[recibe] = 'en_el_aire'; ultimo[pega] = AT + 14; ultimo[recibe] = L + 2;
+    const r = { jugada: 'gancho_ascendente', pega, recibe, k, s, fuerza, L, fin: AT + 14, desde: [xr + s * 0.06, 0.1, zr], zr }; registro.push(r); fin = Math.max(fin, r.fin); return r;
+  };
+
+  // ------------------------------------------------------------ CONSECUENCIAS: lo que el golpe provoca. Reciben el resultado de la jugada (quién quedó en el aire, desde dónde, hacia qué lado).
+  const CONSECUENCIAS = {
+    // Cae, rebota y derrapa; el suelo queda marcado. Deja a quien recibe «en_el_suelo».
+    caeYRebota: (j, { alcance = 2.2, altura = 2.5 } = {}) => {
+      const q = j.recibe, s = j.s, [x0, , z] = j.desde, L = j.L, AP = L + 14, CA = L + 36, RB = CA + 7, R2 = CA + 14, FD = R2 + 12, X = d => x0 + s * d * alcance / 2.2;
+      pos(q, [L, j.desde], [L + 4, [X(0.6), altura * 0.6, z], 'out'], [AP, [X(1.15), altura, z], 'out'], [AP + 10, [X(1.5), altura * 0.97, z], 'lin'], [CA, [X(2.2), 0, z], 'in'], [RB, [X(2.55), 0.42, z], 'out'], [R2, [X(2.8), 0, z], 'in'], [FD, [X(3.0), 0, z], 'out']);
+      pose(q, [L + 10, Z2.rVuela, 'out'], [AP + 2, Z2.rBola, 'io'], [AP + 12, Z2.rVuela, 'io'], [CA - 2, Z2.rVuela], [CA, pose2(Z2.rCaido, { apl: 0.7 }), 'salto'], [CA + 2, Z2.rRebote, 'salto'], [RB, Z2.rRebote], [R2, pose2(Z2.rCaido, { apl: 0.4 }), 'in'], [R2 + 4, Z2.rCaido, 'out']);
+      EXTRAS.push({ q, f0: L, f1: CA - 1, giro: f => -s * 2 * Math.PI * m.EASE.io((f - L) / (CA - L)) }, { q, f0: L, f1: AP, calcos: 3 }, { q, f0: CA - 8, f1: CA - 1, calcos: 2 });
+      HECHOS.push([CA - 1, () => marca('caida')], [CA, () => { const x = X(2.2) + s * 0.7; onda(x, z, 0.3, 1.9, 0.36); grieta(x, z, 0.75, 9); mancha(x, z, 0.5, 0.4); soltar('polvoC', V(x, 0.12, z + 0.3), V(0, 1.2, 0), 2.4, 6); }],
+        [R2, () => { const x = X(2.8) + s * 0.7; mancha(x, z, 0.3, 0.3); soltar('polvoC', V(x, 0.1, z + 0.3), V(s * 0.9, 0.8, 0), 1.6, 3); }]);
+      const xm = (lugar[j.pega][0] + x0) / 2;
+      plano(L + 1, [L + 1, c([xm + s * 1.2, z], 9.6, { az: -6 * s, h: 2.8, ty: 1.3, yP: 1180 })], [AP + 6, c([xm + s * 2.2, z], 10.4, { az: -4 * s, h: 3.0, ty: 1.4, yP: 1180 }), 'out'], [CA - 1, c([xm + s * 2.9, z], 10.0, { az: -2 * s, h: 2.8, ty: 1.0, yP: 1220 }), 'io']);
+      plano(CA, [CA, c([X(2.2) + s * 1.0, z], 8.4, { az: 8 * s, h: 1.6, ty: 0.6, yP: 1320 })], [FD, c([X(3.0) + s * 0.9, z], 8.0, { az: 6 * s, h: 1.6, ty: 0.6, yP: 1320 }), 'out']);
+      lugar[q] = [X(3.0), 0, z]; est[q] = 'en_el_suelo'; ultimo[q] = FD;
+      return { fin: FD + 8 };
+    },
+
+    // Despedido por escalas: el golpe lo saca del lugar y cada escala se encoge hasta ser un punto de la siguiente.
+    //   escalas: [{ nombre, pinta(g, lado), ancla: [ax, ay] }]  ancla = dónde vive la escala anterior dentro de esta (−0,5…0,5)
+    //   razon: cuántas veces más grande es cada escala que la anterior en el dibujo; dura: fotogramas por escala.
+    // La cámara sube con él; el lugar queda abajo. Deja a quien recibe «en_el_aire» (sigue alejándose): para volver hace falta otra jugada.
+    despedidoPorEscalas: (j, { escalas, dura = 56, razon = 14, altura = 60 } = {}) => {
+      const { THREE, escena, lienzo } = m, q = j.recibe, s = j.s, [x0, , z] = j.desde, L = j.L, S0 = L + 16, FIN = S0 + dura * escalas.length;
+      const xe = x0 + s * 1.3, e0 = esc[q];
+      pos(q, [L, j.desde], [L + 6, [x0 + s * 0.5, 3.2, z], 'out'], [S0, [xe, altura, z], 'in'], [FIN, [xe + s * 0.9, altura + 1.5, z], 'out']);
+      pose(q, [L + 10, Z2.rVuela, 'out'], [S0 + 10, Z2.rBola, 'io'], [S0 + 34, Z2.rVuela, 'io'], [FIN - 20, Z2.rBola, 'io'], [FIN, Z2.rVuela, 'io']);
+      G[q].escala.push([S0, e0], [FIN - 6, e0 * 0.1, 'io'], [FIN, 0.001, 'in']); G[q].visible.push([FIN, false]);   // se aleja hasta ser un punto y se borra: ese es el remate
+      EXTRAS.push({ q, f0: L, f1: FIN, giro: f => -s * 2 * Math.PI * (m.EASE.out(Math.min(1, (f - L) / (S0 - L))) * 0.75 + Math.max(0, f - S0) / 56) }, { q, f0: L, f1: S0, calcos: 3 });
+      // las láminas: planos detrás del despedido; todas comparten el punto donde quedó el lugar de partida
+      const base = 11, ZL = z - 7, laminas = escalas.map((e, i) => {
+        const tex = new THREE.CanvasTexture(lienzo(1024, 1024, g => e.pinta(g, 1024))); tex.colorSpace = THREE.SRGBColorSpace;
+        const malla = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.MeshBasicMaterial({ map: tex, transparent: true, depthWrite: false })); malla.visible = false; malla.renderOrder = -5 - i; escena.add(malla);
+        return { malla, e };
+      });
+      const k = Math.log(Math.pow(razon, escalas.length - 1) / 0.45) / (dura * escalas.length), ease = u => u * u * (3 - 2 * u);   // la última escala termina a 0,8 del tamaño base: se queda en pantalla
+      CADA.push(f => {
+        if (f < L + 6) { for (const l of laminas) l.malla.visible = false; return; }
+        const entra = Math.min(1, Math.max(0, (f - (S0 - 3)) / 18)), zoom = Math.exp(-k * Math.max(0, f - S0));   // fundido de 20 fotogramas: sin salto de luz a pantalla completa
+        const u = Math.min(1, Math.max(0, (f - S0) / (FIN - S0))), piv = [xe - 1.1 + (1.1 + laminas.at(-1).e.ancla[0] * base * 0.45) * ease(u), altura - 3.4 + 2.6 * ease(u)];      // el lugar de partida: abajo, y va subiendo al centro
+        let ax = 0, ay = 0, lado = base * zoom;
+        laminas.forEach((l, i) => {
+          if (i) { lado *= razon; ax += l.e.ancla[0] * lado; ay += l.e.ancla[1] * lado; }
+          l.malla.visible = lado > 0.04 && lado < 900; l.malla.scale.set(lado, lado, 1); l.malla.position.set(piv[0] - ax, piv[1] + ay, ZL - i * 0.05); l.malla.visible = l.malla.visible && l.malla.material.opacity > 0.01;
+          l.malla.material.opacity = entra * Math.min(1, lado / 0.5) * (i ? Math.min(1, Math.max(0, (base * 5 - lado) / (base * 2))) : 1);   // la siguiente escala aparece cuando ya cabe en pantalla
+        });
+      });
+      const xm = (lugar[j.pega][0] + x0) / 2;
+      plano(L + 1, [L + 1, c([xm + s * 0.8, z], 9.6, { az: -6 * s, h: 2.8, ty: 1.3, yP: 1180 })], [L + 6, c([xm + s * 0.9, z], 10.2, { az: -4 * s, h: 4.4, ty: 3.2, yP: 1100 }), 'out'], [S0, c([xe, z], 9.0, { az: 0, h: altura + 0.4, ty: altura, yP: 900 }), 'in'], [FIN, c([xe + s * 0.4, z], 9.0, { az: 0, h: altura + 1.2, ty: altura + 0.8, yP: 900 }), 'out']);
+      const entraEscala = i => i ? Math.round(S0 + Math.log(Math.pow(razon, i) / 5) / k) : S0 - 2;      // fotograma en que la escala i empieza a verse
+      HECHOS.push([L, () => marca('despegue')], ...escalas.map((e, i) => [entraEscala(i), () => marca('escala_' + (e.nombre || i))]));
+      lugar[q] = [xe + s * 0.9, altura + 1.5, z]; est[q] = 'en_el_aire'; ultimo[q] = FIN;
+      return { fin: FIN, escalas: escalas.map((e, i) => ({ nombre: e.nombre, f0: entraEscala(i) })) };
+    },
+  };
+  const consecuencia = (tipo, j, params) => { const r = CONSECUENCIAS[tipo](j, params); r.tipo = tipo; r.de = j.jugada; registro.push({ consecuencia: tipo, ...r }); fin = Math.max(fin, r.fin); return r; };
+
+  // ------------------------------------------------------------ cierre: arma lo que escena.html espera de un guion
+  const cerrar = (N = fin + 12, caras = []) => {
+    for (const q of ids) { if (!G[q].pos.length) fuera(q); for (const kk of ['pos', 'pose', 'escala']) G[q][kk].sort((a, b) => a[0] - b[0]); pos(q, [N + 1, G[q].pos.at(-1)[1]]); pose(q, [N + 1, G[q].pose.at(-1)[1]]); }
+    const cruces = []; for (const q of ids) for (const kk of ['pos', 'pose', 'escala']) { const t = G[q][kk]; for (let i = 1; i < t.length; i++) if (t[i][0] < t[i - 1][0]) cruces.push(`${q}.${kk}: f${t[i - 1][0]} y f${t[i][0]}`); }
+    PLANOS.sort((a, b) => a[0] - b[0]); HECHOS.sort((a, b) => a[0] - b[0]);
+    const extra = (id, f) => { let o = null; for (const e of EXTRAS) if (e.q === id && f >= e.f0 && f <= e.f1) { o = o || {}; if (e.calcos) o.calcos = e.calcos; if (e.arco) o.arco = e.arco; if (e.giro) o.giro = e.giro(f); } return o; };
+    const peleaFin = Math.max(...registro.filter(r => r.k).map(r => r.k + 60), 0), k0 = Math.min(...registro.filter(r => r.k).map(r => r.k));
+    const sosten = (id, f) => (f >= k0 - 16 && f <= peleaFin) ? Math.floor(f / 2) * 2 : f;
+    const camara = (f, cam) => {
+      let p = PLANOS[0]; for (const w of PLANOS) if (f >= w[0]) p = w;
+      const v = pista(p[1], f), a = v.az * Math.PI / 180, foco = (m.H / 2) / Math.tan(v.fov * Math.PI / 360);
+      if (Math.abs(cam.fov - v.fov) > 1e-6) { cam.fov = v.fov; cam.updateProjectionMatrix(); }
+      const baja = Math.atan2(v.h - v.ty, v.D) - Math.atan((v.yP - m.H / 2) / foco);
+      cam.position.set(v.t[0] + Math.sin(a) * v.D, v.h, v.t[1] + Math.cos(a) * v.D); cam.lookAt(v.t[0], v.h - v.D * Math.tan(baja), v.t[1]);
+    };
+    window.MEDIDAS = window.MEDIDAS || {}; Object.assign(window.MEDIDAS, { planos: PLANOS.map((p, i) => ({ f0: p[0], nombre: 'P' + (i + 1) })), jugadas: registro.map(r => ({ ...r, giro: undefined })), avisos, claves_cruzadas: cruces });
+    if (avisos.length) console.error('ENCADENADO: ' + avisos.join(' | '));
+    if (cruces.length) console.error('CLAVES CRUZADAS: ' + cruces.join(' | '));
+    const todas = ['duda_0', 'duda_1', 'duda_2', 'duda_3', 'tin_concentrado', 'tin_eureka', 'tan_curiosidad', 'tin_curiosidad', ...caras];
+    return { porFotogramas: true, esqueleto2: true, FIN: N, velocidad: () => 1, reloj: () => 1, G, CAM: null, camara, HECHOS, caras: [...new Set(todas)], extra, sosten, cadaCuadro: (S, dS, f) => { for (const fn of CADA) fn(f); }, encara: true, pistas: true, respira: false };
+  };
+
+  return { G, Z2, coloca, fuera, jab, ganchoAscendente, consecuencia, cerrar, plano, c, estados: est, lugar, registro, avisos, MEDIDAS2 };
+}

@@ -1648,3 +1648,11 @@ Producción llevarlas al motor, y del Generador el paso del método 1.
   de animación y en reposo el diseño no cambia. Se le informa al dueño; si objeta, se retiran.
 - **Voces:** las de Kokoro que eligió el Motor no entran a las fichas hasta la revisión de Producción.
 - 0 créditos.
+
+### 2026-12-05 · Producción → Motor, Generador y Creador · Punto de control de jugadas (a)+(b)
+
+- **Hecho, 0 créditos:** `jab` y `ganchoAscendente` como funciones con parámetros y estados, y la consecuencia separada
+  (`caeYRebota`, `despedidoPorEscalas`) en `motor_de_accion/jugadas2.js`. Estado y tabla: `motor_de_accion/banco/DISENO_DE_JUGADAS.md`, sección 8.
+- **Prueba firmada:** `proyectos/2026-12-05_prueba_jugadas_escalas/06_final/prueba_jugadas_escalas.mp4` (6,2 s, muda, sha `007dfa30cb2b`;
+  no está en el repositorio). Puerta: PASA. La primera versión no pasó (animación y edición); la segunda sí. Defectos anotados en `07_revision/firmas.md`.
+- **Parado aquí** hasta la mirada del dueño y la orden del Motor para (c). Voces locales (am_fenrir, af_sarah): la revisión técnica de Producción queda para después de este punto.
