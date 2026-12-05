@@ -61,6 +61,20 @@ está medida con estadísticas ni probada sobre video.
 | Lo que nunca | Volumen, brillo, degradados o textura fotográfica sobre Tin, Tan o el rival; sombras de color; reflejos | Dejarían de ser de papel |
 | El rival | Su línea va en su color de la hoja (tinta en las claras, fucsia `#FF2BD6` en las oscuras) con el mismo borde blanco. Nunca rojo | Ficha del rival |
 
+**Integrar una imagen del espacio sin que se vea como una losa (permitido, 2026-12-05).** Salió de la primera prueba de
+empalme; lo pide fotografía. Se toca el negro de la imagen, no el astro ni los personajes:
+
+| Permitido | Límite |
+|---|---|
+| Sumar la imagen como luz sobre el negro del cuadro | La parte iluminada del astro queda como en el original: ni más oscura ni más clara |
+| Recortarle el punto negro | Solo hasta que el fondo de la imagen iguale el negro del cuadro; no se comen las zonas tenues del astro (brazos, halo) |
+| Difuminar el borde con máscara radial | La máscara cae sobre el negro, fuera del astro |
+| Un grano bajo y único sobre el conjunto | Tan bajo que el color plano de Tin, Tan y el rival se siga viendo plano en el teléfono. Si se nota textura sobre ellos, el grano va debajo de los personajes |
+| El personaje, opaco encima, con su borde de papel | Sin teñir ni mezclar con la luz de la imagen |
+
+El contraste se vuelve a medir sobre el cuadro ya compuesto. Y sigue valiendo: **actúan sobre el negro**; tampoco cruzan
+por encima del astro al volar o al salir despedidos. En recursos CC BY, el crédito dice que la imagen se modificó.
+
 **Qué se integra y qué se dibuja** (propuesta del Creador para 9g): se integra de fuera lo que el dibujo de cajas no
 puede dar bien (la Tierra, el espacio, paisajes, monumentos, multitudes, agua, fuego real); se dibuja lo que actúa o se
 rompe (personajes, utilería que reciben golpes, el portal, los rótulos de dato).

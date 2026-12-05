@@ -53,6 +53,9 @@ Los dos ejemplos del dueño:
 |---|---|---|
 | Camioneta angular (de broma) | `personajes/guinos/camioneta_angular.png` (1024 × 512, transparente, con borde de tijera); prueba a 86 px de ancho sobre claro y oscuro en `camioneta_angular_prueba_tamano.jpg` | Ensayo de mecanismo para la prueba de empalme. No es pieza de video. Se lee más como coche en cuña que como camioneta: falta la caja trasera |
 
+Primera prueba de empalme (Producción, 2026-12-05): la camioneta salió a 0,25 cabezas y no cumplía el tamaño; se corrige
+al rango de la tabla. El tamaño se mide contra la cabeza de Tin en ese mismo plano, no contra el ancho del cuadro.
+
 ## 4. Control
 
 - El guiño entra en la definición del plano, con su clase (de broma o real) y, si es real, su fuente.
