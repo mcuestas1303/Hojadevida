@@ -88,6 +88,32 @@ la salida de un bloque casa con la entrada del siguiente (confirmado por Producc
 
 `armar_prompt.py` comprueba 1, 2 y 6 con una lista de palabras; 3 a 5 los firma el director creativo.
 
+### 4b. La pelea explica: tabla de dato y jugada (motor, 9f)
+
+> Dueño (2026-12-05): «…como integramos la pelea a la explicación y así la pelea va tomando un tinte distinto cada vez
+> y no es repetitiva». La tabla la entrega el Motor por video; el Generador escribe el bloque sobre ella. Vale igual
+> para la hoja de video de una tanda.
+
+| # | Dato o paso (con fuente y fecha) | Jugada que lo provoca (arquetipo y fuerza 1 a 3) | Quién pega y quién recibe | Consecuencia que se ve | Voz encima (línea n.º) | Tarjeta | Estado en que queda cada uno | ¿Es la cifra única? |
+|---|---|---|---|---|---|---|---|---|
+| 1 | […] | […] | […] | […] | […] | […] | […] | no |
+
+Reglas, las tres comprobables por `armar_prompt.py`:
+
+1. **Ningún dato sin jugada y ninguna jugada fuerte (fuerza 3) sin dato.** Las de fuerza 1 y 2 pueden ser
+   construcción (bloqueos, esquives, golpes débiles antes del fuerte).
+2. **La consecuencia es la explicación:** lo que el golpe hace en pantalla (alejar, romper, abrir, medir, comparar) es
+   lo que el dato dice. Si se quita la voz, la imagen sola debe dejar entender el paso.
+3. **El hecho lo sigue diciendo la voz, entero y con su condición;** llega empujado por el golpe. El universo no se narra.
+
+**Jugadas: se nombra el arquetipo, nunca la obra.** Arquetipos: gancho ascendente, proyectil, patada giratoria, agarre,
+lanzamiento, barrido, combo aéreo, rebote, remate. No entran en la voz, los rótulos, el título, la descripción ni las
+notas para Producción: el nombre de una técnica, un grito, un sonido, una pose, un personaje o una interfaz (barras de
+vida, «K.O.», «Round 1», «Fight!», contador de combo) de un juego de pelea ajeno. Va en la lista de palabras de
+`armar_prompt.py` y en el filtro de políticas (5b). Diseño propio: riesgo «parecerse a universos de terceros».
+
+**Variedad:** dos bloques seguidos no usan la misma jugada fuerte ni la misma consecuencia.
+
 ## 5. Los recortes (una fila por Short; es la lista que usa Producción)
 
 | Código | Bloque | Primer fotograma (ya en acción) | Primera línea | Título (`revisar_titulo.py`, 0 errores) | Portada | Cifra | Termina en | No depende de | Llamada final (últimos 5 s) |
