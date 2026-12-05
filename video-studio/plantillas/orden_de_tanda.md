@@ -83,13 +83,14 @@ una pieza y publicar siguen necesitando el sí del dueño.
 
 ## Anexo B. La pelea explica: tabla dato → jugada → consecuencia (motor 9f)
 
-Una tabla por video, una fila por dato. Ningún dato sin jugada, ninguna jugada fuerte sin dato, y dos filas seguidas no
+Una tabla por video, una fila por dato. Ningún dato sin jugada, ninguna jugada de fuerza 3 sin dato (las de fuerza 1
+y 2 pueden ser construcción), como mucho una jugada nueva por video, y dos filas seguidas no
 repiten jugada + consecuencia. Las jugadas se nombran por su arquetipo del banco de Producción; nunca con el nombre, el
 grito, el sonido, la pose ni la interfaz de un juego.
 
 ### Video 1 — […]
 
-| n | Dato (tarjeta y fuente) | Voz (línea · quién · texto · subtítulo) | Jugada | Pega | Recibe | Altura | Fuerza 1–3 | Con (objeto) | Consecuencia | Parámetros de la consecuencia | Objetos del tema | Ancla (línea que dispara el contacto) | Estado final (Tin · Tan · rival) |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | […] | […] | […] | […] | […] | […] | […] | […] | despedido_por_escalas / lado_a_lado / contador / rompe_y_revela / transforma | […] | […] | […] | […] |
+| n | Dato (tarjeta, fuente, URL, fecha y condición) | No se puede decir · frase segura | ¿Cifra única? | ¿Jugada en banco o nueva? | Voz (línea · quién · texto · subtítulo) | Jugada | Pega | Recibe | Altura | Fuerza 1–3 | Con (objeto) | Consecuencia | Parámetros de la consecuencia | Objetos del tema | Ancla (línea que dispara el contacto) | Estado final (Tin · Tan · rival) |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | […] | […] | sí / no | banco / nueva | […] | […] | […] | […] | […] | […] | […] | despedido_por_escalas / lado_a_lado / contador / rompe_y_revela / transforma | […] | […] | […] | […] |
 

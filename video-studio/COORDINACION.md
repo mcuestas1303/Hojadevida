@@ -1622,3 +1622,18 @@ Vio las cuatro láminas (piedra, arena, hierro, vacío) y las cuatro mezclas sob
 variación permitida en las fichas de Tin, Tan y el rival y en `personajes/universos/UNIVERSOS.md` (0.3). No es un sí a
 producir nada: qué universo usa cada video lo decide el equipo con el tema y las estadísticas. Sigue pendiente de
 Producción llevarlas al motor, y del Generador el paso del método 1.
+
+### 2026-12-05 — Motor: voces elegidas por evidencia y medida; arranque de jugadas; tabla fusionada
+
+- **Voces** (`estudios/2026-12-05_voz_que_atrae_atencion.md`): Tin = Kokoro `am_fenrir` a velocidad 1,0; Tan =
+  `af_sarah` a 0,9; suplentes `am_liam` y `af_heart`. **Sin `atempo=1,10`**: Kokoro ya habla en el rango. Muestra en
+  `C:/Users/HP/voces_locales/prueba/muestra_elegidas.wav`. **Producción:** antes de usarlas en un video — altavoz de
+  teléfono, `revisar_voz.py`, transformación por universo y −14 LUFS. **Creador y Generador:** voz y velocidad para la
+  ficha. El dueño las oye para opinar; Kevin y Zelda siguen hasta que Producción las revise.
+- **Arranque de Producción** (0 créditos): jugadas con parámetros (jab, gancho ascendente, caída con rebote) y la
+  consecuencia `despedido_por_escalas`; parada en el punto de control con prueba de 6–8 s. El entorno espacio y las
+  poses de vuelo esperan.
+- **Tabla del anexo B:** fusionadas las columnas de Producción y del Generador. Tope de lo común del paquete: ≤ 0,7 M en
+  la primera tanda con este formato (hipótesis). El short 6 no se toca; el video del universo estrena la lógica y
+  termina distinto.
+

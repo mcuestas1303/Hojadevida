@@ -418,7 +418,7 @@
    "tipo": "estudio",
    "nombre": "Alternativas de voz",
    "ruta": "video-studio/estudios/2026-12-05_alternativas_de_voz.md",
-   "estado": "leído en la web; falta la prueba a ciegas, que necesita el sí del dueño para instalar"
+   "estado": "Kokoro y Pocket TTS instalados; la prueba a ciegas se cambió por elección con evidencia y medida"
   },
   {
    "id": "est_peleas",
@@ -426,6 +426,13 @@
    "nombre": "Peleas robustas y largo a Shorts",
    "ruta": "video-studio/estudios/2026-12-05_peleas_robustas_y_largo_a_shorts.md",
    "estado": "falta la prueba de 3 a 5 s de Producción; el umbral del Programa de socios se duplica el 2027-02-01"
+  },
+  {
+   "id": "est_voz_atencion",
+   "tipo": "estudio",
+   "nombre": "Voz que atrae atención",
+   "ruta": "video-studio/estudios/2026-12-05_voz_que_atrae_atencion.md",
+   "estado": "voces elegidas por medida (Tin am_fenrir, Tan af_sarah); falta la revisión de Producción y la opinión del dueño"
   }
  ],
  "links": [
@@ -1111,6 +1118,18 @@
    "source": "est_peleas",
    "target": "orden02",
    "verbo": "puso en espera a",
+   "certeza": "hecho"
+  },
+  {
+   "source": "est_voz_atencion",
+   "target": "est_voz",
+   "verbo": "elige entre las alternativas de",
+   "certeza": "hecho"
+  },
+  {
+   "source": "dueno",
+   "target": "est_voz_atencion",
+   "verbo": "pidió",
    "certeza": "hecho"
   }
  ]

@@ -1,6 +1,6 @@
 # Mapa del estudio
 
-> Generado por `herramientas/mapa.py` desde `mapa/grafo.json` · actualizado: 2026-12-05 · 60 nodos, 114 relaciones.
+> Generado por `herramientas/mapa.py` desde `mapa/grafo.json` · actualizado: 2026-12-05 · 61 nodos, 116 relaciones.
 > **Léelo antes de buscar en archivos.** Para cambiarlo se edita `grafo.json` y se vuelve a generar.
 
 ## 1. Nodos centrales (los más conectados)
@@ -8,9 +8,9 @@
 | Nodo | Tipo | Relaciones | Dónde está | Estado |
 |---|---|---|---|---|
 | Motor de contenido | metodo | 17 | `video-studio/MOTOR_DE_CONTENIDO.md` | versión 1.1 (tandas 9b; ciclos 9c; sistematización 9d; formato por bloques de pelea 9e) |
+| El dueño | persona | 12 | — | decide ideas, línea editorial, créditos, instalar, rehacer y publicar |
 | Método del Generador de prompts | metodo | 12 | `video-studio/metodo/1_generador_de_prompts.md` | versión 0.1 |
 | Universo de Tin & Tan (biblia, registro de pistas, plan de tanda, decisiones) | universo | 12 | `Drive «Canal YouTube - Entregas» (privado)` | versión 0.1, aprobado en lo principal |
-| El dueño | persona | 11 | — | decide ideas, línea editorial, créditos, instalar, rehacer y publicar |
 | Puntuación de nicho y subnicho | metodo | 11 | `video-studio/MOTOR_DE_CONTENIDO.md sección 7b` | pesos, escalas, cortes y freno de saltos son hipótesis; dos aplicaciones |
 | Orden de tanda 02 | comercial | 8 | `video-studio/comercial/2026-12-05_orden_de_tanda_02.md` | en espera (no cancelada): primero peleas robustas y formato por bloques |
 | Parámetros de Tin & Tan | canal | 7 | `video-studio/canales/nostalgia-tin-y-tan/PARAMETROS.md` | versión 2.3 |
@@ -40,8 +40,8 @@
 | Registro de costos por fase | sembrado con lo medido de los shorts 2 a 5; casi todo sin medir | alimenta Cierre de tanda; alimenta Inventario de sistematización |
 | Cierre de tanda | versión 0.1, sin usar | ajustará la siguiente a Orden de tanda 02 |
 | Inventario de sistematización | versión 0.1; falta que cada oficio corrija su tabla | vigila el sistema de Método del Generador de prompts; vigila el sistema de Método de producción audiovisual; vigila el sistema de Método del Creador de personajes |
-| Alternativas de voz | leído en la web; falta la prueba a ciegas, que necesita el sí del dueño para instalar | respalda el candidato de voz de Inventario de sistematización |
 | Peleas robustas y largo a Shorts | falta la prueba de 3 a 5 s de Producción; el umbral del Programa de socios se duplica el 2027-02-01 | fundamenta la sección 9e de Motor de contenido; puso en espera a Orden de tanda 02 |
+| Voz que atrae atención | voces elegidas por medida (Tin am_fenrir, Tan af_sarah); falta la revisión de Producción y la opinión del dueño | elige entre las alternativas de Alternativas de voz |
 
 ## 4. Por tipo
 
@@ -51,7 +51,7 @@
 - **conversacion:** Generador de prompts; Equipo de producción audiovisual; Creador de personajes; Keter (PC del dueño); Motor generador de contenido
 - **dato:** Lectura de Studio del 2026-11-26 (`video-studio/estadisticas/datos/ (no se sube)`); Datos de búsqueda del short 4 (Trends, autocompletado) (`video-studio/estadisticas/datos/ (no se sube)`); Autocompletado de YouTube en EE. UU., Filipinas e India (2026-11-26) (`video-studio/comercial/2026-11-27_puntuacion_de_nichos_tanda_01.md sección 5`); Registro de costos por fase (`video-studio/costos/registro.csv`)
 - **entorno:** Ciudad de cartón (`video-studio/motor_de_accion/entornos/ciudad_de_carton.js`)
-- **estudio:** Acción de palitos y políticas de YouTube (`video-studio/estudios/2026-11-26_accion_stickman_y_tin_y_tan.md`); Referencias de pelea medidas cuadro a cuadro (`video-studio/estudios/2026-11-26_referencias_de_pelea_estudio_de_keter.md`); Color por estadísticas y psicología (`video-studio/estudios/2026-11-26_color_por_estadisticas_y_psicologia.md`); Investigación del universo conectado (`video-studio/estudios/2026-11-26_universo_conectado_investigacion.md`); Alternativas de producción (`video-studio/estudios/2026-11-26_formato_de_accion_alternativas.md`); Subnichos y micronichos (`video-studio/estudios/2026-12-04_subnichos_y_micronichos.md`); Alternativas de voz (`video-studio/estudios/2026-12-05_alternativas_de_voz.md`); Peleas robustas y largo a Shorts (`video-studio/estudios/2026-12-05_peleas_robustas_y_largo_a_shorts.md`)
+- **estudio:** Acción de palitos y políticas de YouTube (`video-studio/estudios/2026-11-26_accion_stickman_y_tin_y_tan.md`); Referencias de pelea medidas cuadro a cuadro (`video-studio/estudios/2026-11-26_referencias_de_pelea_estudio_de_keter.md`); Color por estadísticas y psicología (`video-studio/estudios/2026-11-26_color_por_estadisticas_y_psicologia.md`); Investigación del universo conectado (`video-studio/estudios/2026-11-26_universo_conectado_investigacion.md`); Alternativas de producción (`video-studio/estudios/2026-11-26_formato_de_accion_alternativas.md`); Subnichos y micronichos (`video-studio/estudios/2026-12-04_subnichos_y_micronichos.md`); Alternativas de voz (`video-studio/estudios/2026-12-05_alternativas_de_voz.md`); Peleas robustas y largo a Shorts (`video-studio/estudios/2026-12-05_peleas_robustas_y_largo_a_shorts.md`); Voz que atrae atención (`video-studio/estudios/2026-12-05_voz_que_atrae_atencion.md`)
 - **herramienta:** Motor de acción (escena 3D por código) (`video-studio/motor_de_accion/`); Graphify (mapa estructural) (`video-studio/graphify-out/GRAPH_REPORT.md`)
 - **metodo:** Motor de contenido (`video-studio/MOTOR_DE_CONTENIDO.md`); Método del Generador de prompts (`video-studio/metodo/1_generador_de_prompts.md`); Método de producción audiovisual (`video-studio/metodo/2_produccion_audiovisual.md`); Método del Creador de personajes (`video-studio/metodo/3_creador_de_personajes.md`); Puntuación de nicho y subnicho (`video-studio/MOTOR_DE_CONTENIDO.md sección 7b`); Inventario de sistematización (`video-studio/costos/sistematizacion.md`)
 - **paleta:** A · Papel con fondo frío (hoja Día) (`video-studio/motor_de_accion/paletas/a_papel_con_fondo_frio.json`); B · Noche de tinta (hoja Noche) (`video-studio/motor_de_accion/paletas/b_noche_de_tinta.json`); C · Alto voltaje (hoja Voltaje) (`video-studio/motor_de_accion/paletas/c_alto_voltaje.json`)
