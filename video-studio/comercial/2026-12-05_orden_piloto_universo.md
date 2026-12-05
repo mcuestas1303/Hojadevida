@@ -1,8 +1,7 @@
 # Orden de piloto — Tin & Tan · «Size Comparison of the Universe» · 2026-12-05
 
 > **v1.0 — orden de arranque (2026-12-05).** El dueño aprobó el costo (≈ 6 «pruebas», 0 créditos): «de momento si
-> mientras sistematizamos». Arranca por bloques, en el orden de la sección 12. Queda abierta una sola cosa, que no
-> frena nada: el guiño E3 (sección 5). La emite el Motor (`MOTOR_DE_CONTENIDO.md` 9b, 9e a 9i). La tanda 02 sigue en espera.
+> mientras sistematizamos». Arranca por bloques, en el orden de la sección 12. Nada queda abierto: el guiño E3 entra (sección 5). La emite el Motor (`MOTOR_DE_CONTENIDO.md` 9b, 9e a 9i). La tanda 02 sigue en espera.
 
 ## 1. En qué se basa
 - **Estadísticas del canal (lectura del 2026-12-05; cifras en `estadisticas/datos/`, que no se sube):** hay solo dos
@@ -79,7 +78,7 @@ a ver.
 |---|---|---|---|
 | E9 telescopio dorado de espejo hexagonal, lejos | real | al dejar la Tierra (fin de la parada 1) | fuente por releer antes de la v1.0 |
 | E2 descapotable rojo con maniquí | real | paso 1 → 2, de fondo y de paso (su órbita llega más allá de la de Marte; no está «en Marte») | fuente leída |
-| E3 camioneta angular y banderín, a lápiz | broma | **en espera de la decisión del dueño.** Aviso del Generador: E2 y E3 seguidos evocan a las empresas de una misma persona real, y juntos dejan de ser un detalle para volverse un comentario sobre alguien. Si entra, va en el paso 1 → 2, no en la parada 5 (a esa escala la órbita de Marte mide ≈ 1 % del cuadro) | pieza de ensayo ya dibujada |
+| E3 camioneta angular y banderín genérico, a lápiz | broma | **Entra (decisión del dueño, 2026-12-05: «Los dos»).** Al pasar Marte, en el paso 1 → 2, en un plano distinto y posterior al de E2; dibujada en estilo cuaderno, nunca foto, sin marca ni logotipo, de fondo y de paso | pieza de ensayo ya dibujada; el Generador había avisado que E2 y E3 seguidos evocan a una misma persona real: el dueño lo sabe y decide que van los dos. Ninguna persona real aparece ni se nombra |
 
 La sonda con disco dorado (E1) ya no cuenta como guiño: la voz la nombra en la parada 5.
 
@@ -92,7 +91,7 @@ La sonda con disco dorado (E1) ya no cuenta como guiño: la voz la nombra en la 
 | Motor | Releer la fuente de E9; filtro 5b de cada guiño; orden v1.0 y arranque por bloques cuando el dueño decida lo de la sección 5 y el costo |
 
 ## 7. Estado de las preguntas
-Las tres contestadas el 2026-12-05 (secciones 8 y 9). Queda una sola pregunta abierta, y es del dueño: E3.
+Las tres contestadas el 2026-12-05 (secciones 8 y 9). E3 decidido por el dueño: entra.
 
 ## 8. Respuesta de Producción (2026-12-05) y decisiones del Motor
 - **Duración:** diez paradas caben en 82–88 s; la voz fija ≈ 6–7 s por parada. **Decisión:** se funden jugadas, no
