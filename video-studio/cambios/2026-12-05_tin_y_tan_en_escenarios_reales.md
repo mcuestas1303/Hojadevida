@@ -2,7 +2,7 @@
 
 - **Pidió:** el dueño, por Instagram a Keter, al reenviar el reel de sam.john.creates `Df2LedmCsjm`. Textual: «Mas
   opciones de edición y estilos de video combina el cartón de tin tan con escenarios reales».
-- **Estado:** abierta. Nada dibujado ni generado. Revisión de la referencia:
+- **Estado:** abierta. Las figuras sin fondo ya salen (ver abajo); falta la toma real y la prueba de mezcla. Revisión de la referencia:
   `canales/nostalgia-tin-y-tan/pruebas/2026-12-05_revision_reels_de_estilos/informe.md`.
 - **Costo:** 0 créditos si se compone por código sobre una foto o un clip real. Con un generador de video, se cotiza antes.
 
@@ -32,3 +32,10 @@ los subtítulos quemados.
 1. «Cartón»: se leyó como la caricatura de Tin y Tan. Si el dueño quiso decir figuras de cartón recortado, la figura
    lleva borde de recorte (ya existe: collage y papel recortado).
 2. No hay estadística del canal que diga que esto retiene más. Entra como hipótesis, con su métrica y revisión cada 5 videos.
+
+## Figuras sin fondo, por capas y con sombra aparte (2026-12-05)
+
+El dueño, textual: «Sí, prepáralas». Hecho en `herramientas/palitos_variantes.py --recortes` (papel y collage, 21 poses por
+estilo, 0 créditos). Qué escribe, cómo se usa y sus límites:
+`canales/nostalgia-tin-y-tan/pruebas/2026-12-05_recortes_para_escenarios_reales/informe.md`. Revisado solo sobre fondos
+lisos; sobre una toma real no se ha probado.

@@ -16,6 +16,8 @@ Por cada estilo escribe: variante_<estilo>.png (los dos juntos); hoja_<estilo>_t
 (vuelta, poses, expresiones y el lápiz bumerán); hoja_<estilo>_<tan|tin>_poses.png (saluda, señala, piensa, encoge,
 celebra, camina), hoja_<estilo>_duda.png (el rival) y, en papel, collage y neón, hoja_<estilo>_<tan|tin>_accion.png.
 Con --poses, --duda o --accion escribe solo esas hojas.
+Con --recortes [papel collage] [--sol=35] [--largo=0.7] escribe las figuras sin fondo, por capas y con la sombra del
+piso aparte, para ponerlas sobre una foto o un clip real (ver `sombra_piso`).
 Requiere Pillow y numpy.
 """
 import math
@@ -1160,11 +1162,167 @@ def hoja_collage_lado_b():
     return im
 
 
+# ---- Recortes para poner sobre una foto o un clip real (solicitud cambios/2026-12-05_tin_y_tan_en_escenarios_reales.md) ----
+LW, LH = 1800, 1300                                              # lienzo de cada recorte; la celda va centrada arriba
+OX = (LW - CW) // 2                                              # el pie queda en (LW / 2, SUELO)
+_DE_CABEZA = ("punta de bufanda", "rodete", "cabeza", "bufanda", "gorra", "visera", "botón")
+ORDEN_CAPAS = ("borde", "cuerpo", "cabeza", "brazo", "lapiz", "impacto")      # de atrás hacia adelante
+POSES_RECORTE = {
+    "tan": [("frente", dict(pose="firme")), ("gesto", {}), ("saluda", dict(pose="saluda", expresion="feliz")),
+            ("senala", dict(pose="senala", expresion="feliz")), ("perfil", dict(vista="perfil")),
+            ("camina", dict(vista="perfil", pose="camina", expresion="feliz")), ("corre", dict(vista="perfil", pose="corre")),
+            ("espalda", dict(vista="espalda")), ("lanza", dict(pose="lanza", expresion="feliz"))],
+    "duda": [("frente", dict(pose="parado")), ("perfil", dict(vista="perfil", pose="parado")), ("guardia", dict(pose="guardia"))],
+}
+POSES_RECORTE["tin"] = POSES_RECORTE["tan"][:-1] + [("mira", dict(pose="mira", expresion="sorpresa"))]
+
+
+def _capa_de(ps, pid):
+    """A qué capa va cada pieza: cuerpo (lo de atrás), cabeza (con cara y accesorios), brazo de adelante y lápiz en vuelo."""
+    if pid == "duda":
+        return ["impacto" if n == "impacto" else "cabeza" if n in ("madeja", "rizo") else "cuerpo" for n, *_ in ps]
+    out, cabeza, vuelo = [], False, False
+    for n, _, _, clase, _ in ps:
+        if n in _DE_CABEZA or clase in ("cara", "brillo", "rubor"):
+            cabeza = True
+            out.append("cabeza")
+        elif clase == "estela" or vuelo:
+            vuelo = True
+            out.append("lapiz")
+        else:
+            out.append("brazo" if cabeza else "cuerpo")
+    return out
+
+
+def recorte(pid, estilo="papel", rival=None, **kw):
+    """La figura sin fondo, por capas: lista de (nombre, imagen RGBA de LW × LH), de atrás hacia adelante.
+
+    Solo papel y collage (los estilos de recorte). En papel, la sombra de cada pieza cae solo sobre la figura, nunca sobre
+    el fondo. En collage, el borde blanco de tijera es la capa «borde», de toda la figura junta.
+    """
+    pr = dict(PR[estilo], rival=rival) if rival else PR[estilo]
+    ps = partes(pid, pr, **kw)
+    de = _capa_de(ps, pid)
+    grano = blur(np.random.default_rng(3).random((CH, CW), dtype=np.float32), 1.3)
+    cy, cx = np.mgrid[0:CH, 0:CW].astype(np.float32)
+    puntos = blur(((np.sin(cx * 0.55 + cy * 0.55) * np.sin(cx * 0.55 - cy * 0.55)) > 0.25).astype(np.float32), 0.8)
+    crudas, bajo = [], np.zeros((CH, CW), dtype=np.float32)
+    if estilo == "collage":
+        todo = np.clip(sum(m for _, m, _, cl, _ in ps if cl not in PLANAS), 0, 1)
+        bajo = np.clip(blur(todo, 8) * 7, 0, 1)
+        crudas.append(("borde", np.ones((CH, CW, 3), dtype=np.float32) * bajo[..., None], bajo))
+    for capa in ORDEN_CAPAS[1:]:
+        P, a = np.zeros((CH, CW, 3), dtype=np.float32), np.zeros((CH, CW), dtype=np.float32)      # color premultiplicado
+
+        def encima(color, s):
+            P[:] = color * s[..., None] + P * (1 - s[..., None])
+            a[:] = s + a * (1 - s)
+
+        for (nombre, m, color, clase, _), c in zip(ps, de):
+            if c != capa or (estilo == "collage" and clase == "rubor"):
+                continue
+            if clase in PLANAS:
+                encima(rgb(color), m * (0.75 if clase == "rubor" else 1))
+            elif estilo == "papel":
+                encima(rgb("#5A4630"), blur(mover(m, 7, 9), 6) * 0.42 * np.maximum(a, bajo))
+                encima(rgb(color) * (0.93 + 0.14 * grano[..., None]), m)
+                P[:] = np.minimum(P + (np.clip(m - mover(m, 2, 2), 0, 1) * 0.16)[..., None], a[..., None])
+            else:
+                encima(rgb(color) * (1 - 0.30 * puntos[..., None]), m)
+        if a.max() > 0:
+            crudas.append((capa, P, a))
+            bajo = np.maximum(bajo, a)
+    capas = []
+    for nombre, P, a in crudas:
+        px = np.zeros((LH, LW, 4), dtype=np.float32)
+        px[:CH, OX:OX + CW, :3] = P / np.maximum(a, 1e-4)[..., None]
+        px[:CH, OX:OX + CW, 3] = a
+        capas.append((nombre, Image.fromarray((np.clip(px, 0, 1) * 255).astype(np.uint8), "RGBA")))
+    return capas
+
+
+def junta(capas, sin=()):
+    im = Image.new("RGBA", (LW, LH), (0, 0, 0, 0))
+    for nombre, capa in capas:
+        if nombre not in sin:
+            im = Image.alpha_composite(im, capa)
+    return im
+
+
+def sombra_piso(figura, sol=35.0, largo=0.7, aplaste=0.45, fuerza=0.5, difusa=3.0):
+    """La sombra de la figura tendida en el piso, en capa aparte (RGBA negro).
+
+    `sol`: hacia dónde cae la sombra, en grados: 0 a la derecha, 90 hacia la cámara, 180 a la izquierda, -90 hacia el fondo.
+    `largo`: largo de la sombra en alturas de la figura (sol alto ≈ 0,3; sol bajo ≈ 1,5). `aplaste`: cuánto se acorta por
+    la perspectiva del piso. `difusa`: radio del borde (sol duro ≈ 3; nublado ≈ 14).
+    """
+    sx, sy = largo * math.cos(math.radians(sol)), -largo * math.sin(math.radians(sol)) * aplaste
+    if abs(sy) < 0.05:                                          # de costado puro: se le da un mínimo para poder tenderla
+        sy = -0.05 if sy <= 0 else 0.05
+    alfa = figura.getchannel("A").transform((LW, LH), Image.AFFINE, (1, sx / sy, -sx / sy * SUELO, 0, 1 / sy, SUELO * (1 - 1 / sy)),
+                                            resample=Image.BILINEAR).filter(ImageFilter.GaussianBlur(difusa))
+    im = Image.new("RGBA", (LW, LH), (0, 0, 0, 0))
+    im.putalpha(alfa.point(lambda v: int(v * fuerza)))
+    return im
+
+
+def hoja_recortes(estilo, sol, largo):
+    """Comprobación: los recortes con su sombra sobre un fondo claro y otro oscuro, para ver bordes y halos."""
+    filas = [(pid, n, kw) for pid in ("tan", "tin", "duda") for n, kw in POSES_RECORTE[pid]]
+    w, h, cols = 450, 325, 7
+    im = Image.new("RGB", (cols * w, -(-len(filas) // cols) * h * 2), "#000000")
+    d = ImageDraw.Draw(im)
+    for i, (pid, n, kw) in enumerate(filas):
+        capas = recorte(pid, estilo, **kw)
+        fig = junta(capas)
+        sombra = sombra_piso(junta(capas, sin=("lapiz", "impacto")), sol, largo)
+        for k, (suelo, cielo) in enumerate((("#C9B48A", "#BFD8E6"), ("#1E2A24", "#0E1420"))):
+            x, y = (i % cols) * w, (i // cols) * h * 2 + k * h
+            fondo = Image.new("RGBA", (LW, LH), cielo)
+            ImageDraw.Draw(fondo).rectangle([0, SUELO - 190, LW, LH], fill=suelo)
+            fondo = Image.alpha_composite(Image.alpha_composite(fondo, sombra), fig)
+            im.paste(fondo.convert("RGB").resize((w, h), Image.LANCZOS), (x, y))
+            d.text((x + 8, y + 6), f"{pid} · {n}", font=palitos.fuente(18), fill="#000000" if k == 0 else "#FFFFFF")
+    return im
+
+
+def exporta_recortes(carpeta, estilos, sol=35.0, largo=0.7):
+    """Escribe <carpeta>/<estilo>/<personaje>_<pose>/ con figura.png, sombra.png y capa_N_<nombre>.png, y recortes.json."""
+    import json
+    for estilo in estilos:
+        if estilo not in ("papel", "collage"):
+            print(f"{estilo}: sin recortes (solo papel y collage)")
+            continue
+        for pid, poses in POSES_RECORTE.items():
+            for nombre, kw in poses:
+                dest = carpeta / estilo / f"{pid}_{nombre}"
+                dest.mkdir(parents=True, exist_ok=True)
+                capas = recorte(pid, estilo, **kw)
+                junta(capas).save(dest / "figura.png")
+                sombra_piso(junta(capas, sin=("lapiz", "impacto")), sol, largo).save(dest / "sombra.png")
+                for i, (n, capa) in enumerate(capas, 1):
+                    capa.save(dest / f"capa_{i}_{n}.png")
+                print(dest)
+        (carpeta / estilo / "recortes.json").write_text(json.dumps({
+            "lienzo": [LW, LH], "pie": [LW // 2, SUELO], "sombra": {"sol": sol, "largo": largo},
+            "orden": "sombra.png debajo; después capa_1, capa_2… (figura.png es todas las capas juntas)",
+            "escala": "el rival va al 78 %: en escena mide ≈ 1,25 veces a Tin y Tan",
+            "poses": {pid: [n for n, _ in poses] for pid, poses in POSES_RECORTE.items()}}, ensure_ascii=False, indent=1),
+            encoding="utf-8")
+        hoja_recortes(estilo, sol, largo).save(carpeta / f"hoja_recortes_{estilo}.jpg", quality=88)
+        print(carpeta / f"hoja_recortes_{estilo}.jpg")
+
+
 def main():
     if len(sys.argv) < 2:
         sys.exit(__doc__)
     carpeta = Path(sys.argv[1])
     carpeta.mkdir(parents=True, exist_ok=True)
+    if "--recortes" in sys.argv:
+        num = {a.split("=")[0]: float(a.split("=")[1]) for a in sys.argv if a.startswith(("--sol=", "--largo="))}
+        exporta_recortes(carpeta, [a for a in sys.argv[2:] if not a.startswith("--")] or ["papel", "collage"],
+                         num.get("--sol", 35.0), num.get("--largo", 0.7))
+        return
     for estilo in ([a for a in sys.argv[2:] if not a.startswith("--")] or ESTILOS):
         salidas = ([(f"variante_{estilo}.png", lambda: duo(estilo))]
                    + [(f"hoja_{estilo}_{pid}.png", lambda pid=pid: hoja(estilo, pid)) for pid in ("tan", "tin")]

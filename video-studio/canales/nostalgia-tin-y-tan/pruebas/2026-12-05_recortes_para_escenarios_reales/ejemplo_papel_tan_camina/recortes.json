@@ -1,0 +1,45 @@
+{
+ "lienzo": [
+  1800,
+  1300
+ ],
+ "pie": [
+  900,
+  930
+ ],
+ "sombra": {
+  "sol": 35.0,
+  "largo": 0.7
+ },
+ "orden": "sombra.png debajo; después capa_1, capa_2… (figura.png es todas las capas juntas)",
+ "escala": "el rival va al 78 %: en escena mide ≈ 1,25 veces a Tin y Tan",
+ "poses": {
+  "tan": [
+   "frente",
+   "gesto",
+   "saluda",
+   "senala",
+   "perfil",
+   "camina",
+   "corre",
+   "espalda",
+   "lanza"
+  ],
+  "duda": [
+   "frente",
+   "perfil",
+   "guardia"
+  ],
+  "tin": [
+   "frente",
+   "gesto",
+   "saluda",
+   "senala",
+   "perfil",
+   "camina",
+   "corre",
+   "espalda",
+   "mira"
+  ]
+ }
+}

@@ -1312,5 +1312,7 @@ combina el cartón de tin tan con escenarios reales». Revisión con qué sirve 
   sobre una toma real también; falta la toma real, con su licencia.
 - **Generador de prompts:** «sobre escenario real» queda como candidato del catálogo, sin estadística que lo respalde.
 - **Director creativo:** `manual/14` no cubre mezclar dibujo con imagen real.
-- **Creador:** le toca exportar las figuras con fondo transparente, por capas y con la sombra aparte. No está hecho.
+- **Creador:** las figuras con fondo transparente, por capas y con la sombra aparte ya salen con
+  `herramientas/palitos_variantes.py <carpeta> --recortes` (papel y collage). Uso y límites:
+  `canales/nostalgia-tin-y-tan/pruebas/2026-12-05_recortes_para_escenarios_reales/informe.md`. Sin probar sobre una toma real.
 - Las siluetas de un solo color quitan los colores de Tin y Tan (decisión del dueño, 2026-11-26): solo como destello.
