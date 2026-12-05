@@ -51,6 +51,9 @@ segundo y zona de pantalla.
 ## 4. Los bloques (la unidad de producción)
 
 Cada bloque dura de 15 a 30 s, va de pose limpia a pose limpia y contiene construcción, golpe fuerte y reacción.
+Estados válidos (los del banco de Producción, `motor_de_accion/banco/DISENO_DE_JUGADAS.md`, sección 2): `guardia`,
+`agachado`, `extendido`, `en_el_aire`, `tambaleando`, `doblado`, `en_el_suelo`, `de_espaldas`. El programa comprueba que
+la salida de un bloque casa con la entrada del siguiente (confirmado por Producción, 2026-12-05).
 
 ```json
 { "bloque": "B1", "acto": 1, "duracion_s": [18, 24],
@@ -79,12 +82,14 @@ Cada bloque dura de 15 a 30 s, va de pose limpia a pose limpia y contiene constr
 | TIN-EN-S-0xx | B1 | […] | «[…]» | «[…]» | […] | […] | impacto / pregunta | […] | […] |
 
 - **Encuadre:** el recorte no se saca del centro del 16:9: Producción vuelve a renderizar el bloque en 9:16 con su
-  cámara. Por eso la acción de cada bloque se coreografía dentro de la columna central.
+  cámara (confirmado por Producción: la cámara de cada jugada sigue a los dos personajes, no al escenario; cuesta un
+  render más por bloque y 0 créditos; el motor aún hay que parametrizarlo para 16:9). **No se coreografía pensando solo
+  en el centro:** los vuelos largos usan el ancho del 16:9 y en 9:16 la cámara los sigue.
 - **Promesa:** el título y el primer segundo del recorte prometen algo que el largo entrega.
 - **Enlace:** cada recorte lleva el largo como «video relacionado» (lo pone el Manager de redes en Studio).
 - **Firma del lápiz:** en el largo, completa al abrir y al cerrar. En el recorte, el lápiz está en el aire en el primer
-  fotograma y vuelve a salir en el último, dentro de la acción. **Propuesta pendiente de informar al dueño** (la regla
-  de la firma «en todos los videos» es suya).
+  fotograma y vuelve a salir en el último, dentro de la acción. **No vale hasta que el dueño diga que sí:** cambia
+  `FIRMA_LAPIZ_BUMERAN.md`; solicitud en `cambios/2026-12-05_firma_del_lapiz_en_recortes.md`.
 - **Variedad:** dos recortes seguidos no repiten la misma secuencia de jugadas ni el mismo remate (política de
   contenido repetitivo).
 - **Orden de publicación:** primero el largo; después un recorte por día.
@@ -109,7 +114,7 @@ recorte) → comprobación de que la suma de bloques da la duración del largo.
 | A15, una cifra | Una por acto | Una |
 | A16, la forma rota | No aplica dentro del largo | Entre recortes consecutivos |
 | A17, técnica y portal | Un cambio por acto | La del acto de donde sale |
-| Firma del lápiz | Completa | Dentro de la acción (pendiente de informar) |
+| Firma del lápiz | Completa | Dentro de la acción (solicitud de cambio; necesita el sí del dueño) |
 | Subtítulos quemados | Posición de 16:9 | Posición de 9:16; los `.srt` no se suben |
 
 Estos cambios entran a `PARAMETROS.md` cuando el dueño vea la prueba; hasta entonces son propuesta.
