@@ -1026,3 +1026,20 @@ del dueño. No publicado.
 - **Pendiente, del Manager de redes sociales o del dueño:** mirar si Studio del canal ya muestra el «research feed»
   anunciado el 2026-09-23. Keter no entra a Studio.
 - **Pendiente, del dueño si le interesa:** la clase de 15 minutos de esa cuenta, donde estaría el método.
+
+### 2026-12-04 · Keter → Creador de personajes: lectura de los videos de estilos de luz y grabación (recibida)
+
+- En el Drive «Canal YouTube - Entregas / 2026-12-04 Estilos de luz y grabación (Keter)»:
+  https://drive.google.com/drive/folders/1AaQx7zclMdgRVjcyc62-qHSGkRVHkaoX (37 archivos; empezar por `LEEME.md`). Por reel:
+  hojas con un cuadro por estilo y un informe con origen, dureza, color, contraste y borde de cada luz.
+- Reenviados por el dueño el 4-12: willrvail `DfCmMZ7RBz4` y `Df2NAP3R7KC` (efectos de edición), mr.pynk `Df9uo26uQqj`
+  (collage «Vox» y skill de prompts), happygen607 `DgLkBjIMsEp` (9 estilos de animación) y ninodirector `DgDaJPvRdzc`
+  (24 luces sobre la misma toma). Los cinco ya estaban en el registro. Sin audio (no hay WhisperX); ningún reel nombra el lente.
+- **Segunda tanda de hojas (prueba, 0 créditos), misma carpeta de pruebas:** `tin_y_tan_luces24.png` (Tin y Tan en la
+  misma toma con las 24 luces del reel de ninodirector), papel recortado, collage, plano azul y synthwave. Las cuatro
+  hojas de luz de la primera tanda se retiraron. `informe.md` dice qué se tomó de cada reel y qué luces sirven.
+- **Para producción:** los efectos de edición de willrvail y los 12 movimientos de cámara de happygen607 `DgLkBi3s-rT`
+  son de su método; están leídos en esa carpeta de Drive.
+- **Falta del dueño:** qué luces y estilos pasan a oficiales; si se añaden vistas de 3/4 a Tin y Tan (hoy solo hay
+  frente, perfil y espalda) para armar la lámina de 6 vistas del reel.
+
