@@ -1794,3 +1794,8 @@ oficios dieron visto bueno a la v0.2. `comercial/2026-12-05_orden_piloto_univers
 vuelo y acciones nuevas del rival → **Generador** paquete del bloque B → **Producción** bloque B; luego A, C, D, E. Cada
 oficio anota consumo por bloque y qué queda reutilizable. Abierto sin frenar: guiño E3 (decide el dueño).
 
+### 2026-12-05 — Motor: piloto del universo, el guiño E3 entra (decisión del dueño)
+
+El dueño, informado del aviso del Generador, decidió: «Los dos». E2 (real) entre la Tierra y Marte y E3 (broma, a
+lápiz, sin marca) al pasar Marte, en planos distintos, ≥ 1,5 s cada uno, de fondo. Orden actualizada, sección 5.
+
