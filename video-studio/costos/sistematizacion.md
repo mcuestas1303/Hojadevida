@@ -1,7 +1,7 @@
 # Inventario de sistematización — qué se hace a mano, qué ya es sistema y qué sigue
 
 > Lo lleva el Motor de contenido (`MOTOR_DE_CONTENIDO.md`, sección 9d). Se revisa en cada cierre de tanda.
-> **Versión 0.1 (2026-12-05).** Las filas de cada oficio salen de sus respuestas de hoy y de sus métodos; cada oficio
+> **Versión 0.2 (2026-12-05; sección 4 y filas de objetos y entornos corregidas por Producción).** Las filas de cada oficio salen de sus respuestas de hoy y de sus métodos; cada oficio
 > corrige su tabla. «Sin medir» quiere decir que nadie anotó el costo, no que sea barato.
 
 **Niveles.** 0 = a mano y distinto cada vez · 1 = con plantilla o lista · 2 = con programa que alguien lanza ·
@@ -25,8 +25,8 @@
 |---|---|---|---|---|
 | Personaje de palitos y variantes | 2: `palitos.py`, `palitos_variantes.py` (recortes por capas) | Sin medir | Pedido de lote: una fila por pieza en la orden de tanda | Espera su respuesta |
 | Personaje nuevo con concepto (rival) | 1: método 3, vueltas con el dueño | Sin medir (dos vueltas el rival) | Colores cerrados y medidos antes de la animática | Regla ya en la orden |
-| Objetos de cartón | 0–2: los dibuja Producción en el motor, uno por video | Sin medir | **Biblioteca de objetos** con parámetros (forma, proporción, color medido) | Por hacer |
-| Entornos | 2: tres en `motor_de_accion/entornos/` | Sin medir | Un entorno por tanda; catálogo con su paleta y contraste ya medidos | Por hacer |
+| Objetos de cartón | 0: Producción los dibuja en el motor, a medida para cada video (telescopio, torre de PC, caja registradora) | Sin medir | **Biblioteca de objetos** con parámetros (forma, proporción, color medido); el Creador da forma, proporciones y colores, Producción dibuja | Por hacer (Producción) |
+| Entornos | 0–2: se escriben a mano, uno por video; una vez escritos se reutilizan (los de `motor_de_accion/entornos/`) | Sin medir | Un entorno por tanda; catálogo con paleta y contraste ya medidos contra Tin, Tan, el rival y los objetos | Por hacer (Producción) |
 | Contraste de color | 2: `revisar_color.py` | — | Que corra solo al registrar una pieza nueva | Por hacer |
 
 ## 3. Generador de prompts
@@ -43,11 +43,17 @@
 
 | Paso | Nivel hoy | Costo hoy | Siguiente escalón | Estado |
 |---|---|---|---|---|
-| Guion de coordenadas | 0: 304 líneas a mano | 11 pasadas (short 5); tokens sin medir | **S3: molde por receta** y banco de escenas | Con el short 6 |
-| Vuelta de animática | 3: `cadena_animatica.py` + `control_encuadre.py` | ≈ 1 min por vuelta | Control de color y de «se entiende» | Límite conocido |
-| Capa fija del canal, sonido, tiempos | 2–3: `componer_canal.py`, `sonido_canal.py`, `linea_de_tiempo.py` | 0 créditos | — | Hecho |
-| Voz | 1: una cotización y un sí por video | ≈ 3 créditos | **S4:** voces de la tanda cotizadas y generadas juntas, un solo sí | Por hacer |
-| Firmas | 1: cinco oficios por pieza | ≈ 1,3 M de tokens | **Firmas por molde** (aprobadas por el dueño el 2026-12-05) | Producción adapta la puerta |
+| Guion de coordenadas (acción, cámara, planos) | 0: a mano (short 5: 304 líneas, ≈ 25 planos) | 11 pasadas de animática (short 5); tokens y minutos sin medir. **Es el paso más caro** | **S3: molde por receta** (≈ 40 líneas → guion) y banco de escenas con parámetros y cámara ya medida | Por hacer; se construye con el short 6 |
+| Escena nueva (las que el banco no tiene) | 0 | Sin medir | Escribirla con parámetros desde el inicio; entra al banco cuando pasa en un video real. Tanda 02: «comparar A contra B» y «un objeto se transforma» | Por hacer |
+| Vuelta de animática y control | 2: `cadena_animatica.py` (la lanza alguien) con `control_encuadre.py` | ≈ 1 min por vuelta sin hojas; ≈ 1,5 s por fotograma con hojas | Control de color sobre el fotograma (contraste de cada personaje y objeto contra el fondo). Si una acción «se entiende» no se puede medir: queda una vuelta de hojas | Hecho; el control no ve color |
+| Voz: cotizar y generar | 1: una cotización y un sí por video | ≈ 3 créditos por video (short 5: 2,9) | **S4:** voces de la tanda cotizadas y generadas juntas, un solo sí | Por hacer |
+| Voz: colocarla en la animática | 2: `linea_de_tiempo.py` | 0 créditos; short 5: entró sin mover un fotograma clave | Aviso automático cuando una línea no cabe, con el orden de recorte de la hoja | Hecho; aviso por hacer |
+| Capa fija del canal (firma, portada, subtítulos, tarjeta, impactos) | 2: `componer_canal.py` | 0 créditos; render ≈ 25 min por pieza (estimado, sin medir) | — | Hecho; el short 4 sale igual byte a byte |
+| Sonido y mezcla | 2: `sonido_canal.py` (banco de 48 efectos, −14 LUFS) | 0 créditos | Elegir efectos desde la receta, no a mano en `video.py` | Hecho; elección a mano |
+| Controles de la pieza (destellos, sonoridad, texto) | 2: programas sueltos, lanzados uno por uno | Sin medir | Una sola «cadena de pieza» como la de la animática: render, sonido, unión, controles y puerta en un comando | Por hacer |
+| Cambio tardío de forma o color | 0 | Short 5: el rival pasó a fucsia con la animática cerrada → falló el control de destellos y hubo que recomponer | Colores y elenco cerrados en la orden de tanda antes de la animática | Regla ya en la orden |
+| Firmas | 1: cinco oficios leen cada pieza completa | ≈ 1,3 M de tokens en dos rondas (short 5); una v1 rechazada duplica el gasto | **Firmas por molde y por escena nueva**; lo ya firmado lo vigila el control. Límite: el control no ve color ni si se entiende | La puerta **no se ha tocado**: Producción espera que el dueño lo confirme en su conversación |
+| Entrega y publicación | 1: reporte por plantilla y entrega escrita en `COORDINACION.md`; publica solo el Manager de redes (regla del 2026-12-05) | Sin medir | Reporte de publicación generado desde `video.py` y la hoja de video | Por hacer |
 | Medida de costo | 1: `consumo.md` en prosa | — | Fila por fase en `costos/registro.csv` (S5) | Desde el short 6 |
 
 ## 5. Tablero: costo contra objetivo

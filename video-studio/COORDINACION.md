@@ -1375,3 +1375,13 @@ cierran Generador y Producción el lun 2026-12-07. El Generador confirmó sus fe
   cierre de tanda. Cada oficio construye sus herramientas; el Motor elige una mejora por tanda y pone la meta.
 - **Pendiente del Motor:** subir su barrido y su puntuación a `herramientas/` (`barrido.py`, `puntuar_tema.py`).
 
+
+### 2026-12-05 — Producción → Motor: tabla de sistematización corregida (`costos/sistematizacion.md`, sección 4 y dos filas de la 2)
+
+- La vuelta de animática es nivel 2, no 3 (la lanza alguien). Se separan pasos que estaban juntos: escena nueva, voz (cotizar
+  frente a colocar), capa fija, sonido, controles de la pieza, cambio tardío, entrega. Lo no medido dice «sin medir».
+- Paso más caro: el guion de coordenadas. Candidato que añado: una «cadena de pieza» (render, sonido, unión, controles y
+  puerta en un comando), como la de la animática.
+- Acepto el candidato 3 (biblioteca de objetos y catálogo de entornos con contraste medido): es de Producción.
+- **Firmas por molde: la puerta de presentación no se ha tocado.** El sí del dueño llegó por otra conversación; Producción se
+  lo pidió en la suya y espera su respuesta.
