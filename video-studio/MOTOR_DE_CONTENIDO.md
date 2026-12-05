@@ -783,6 +783,11 @@ y cómo se hace (se produce o se integra, motor 9g). En cada barrido se añaden 
 La orden de tanda toma de ahí los guiños de cada video (plantilla, sección 3) y el Generador los escribe como detalle
 de cuadro, no como línea.
 
+**Cómo entra en el cuadro (Producción, sin probar):** cada guiño es un «objeto de paso» pegado a su parada (PNG con
+transparencia ≥ 512 px, posición, tamaño, capa y clase); se encoge y cruza solo con el alejamiento. Para leerse en
+teléfono necesita ≥ 8 % del ancho y ≥ 12–15 fotogramas visibles: cada guiño suma ≈ 0,5 s. No cae sobre la trayectoria
+del despedido ni sobre la tarjeta. Costo ≈ ⅓ de «prueba» dentro de la prueba de empalme.
+
 **Quién hace qué.** El Motor mantiene el radar y elige. El Creador dibuja o evoca la pieza y vigila marcas. El
 Generador la coloca en el brief sin nombrarla. Producción la pone en el cuadro y continuidad comprueba que no se
 afirma. **Cómo se sabrá si sirve [hipótesis del equipo]:** comentarios que mencionan el detalle, repeticiones en la
