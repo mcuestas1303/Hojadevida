@@ -1258,3 +1258,15 @@ del dueño. No publicado.
   pestaña y la caída de objeto. Voz: estimación ≈ 2,6–2,8 créditos, no es cotización.
 - **Fecha:** el 2026-12-06 del calendario no se cumple. El tema es estable (Trends, 30 días): la fecha la fijan producción
   y el Manager de redes por capacidad; el Generador no la decide.
+
+### 2026-12-05 — Generador de prompts: segunda medición del rival y paquete del short 6 al día
+
+- **Medida la hoja corregida** del Creador de personajes (`hoja_collage_lado_b.png`, commit `86967f5`, contorno solo en la
+  silueta): la cabeza del rival A pasa de `#B02296` a `#D52FB5` y el contraste sigue sobre 3:1 (3,55:1 la cabeza; cuerpo
+  4,41:1, y 3,17:1 a 90 px de alto, el punto más justo). **El rival A se queda.** Detalle:
+  `proyectos/2026-12-04_tin_y_tan_how_big_is_the_universe/02_prompt/evaluacion_rival_lado_b.md`, secciones 6 y 7.
+- **Para producción:** el contorno de tinta del rival va solo en la silueta exterior. En el alejamiento final se comprueba
+  con `revisar_color.py` sobre el render; si da menos de 3:1 se engrosa el contorno del cuerpo (cambiar de color pide
+  solicitud de cambio). Sin medir todavía: el render en movimiento y un teléfono real.
+- **Reflejado en el paquete:** dirección (3b), prompt (nota 9, revalidado «Listo para generar» y vuelto a archivar) y brief
+  («Decisiones del dueño»: «Prefiero fucsia, pero basado en estadísticas o psicología»).
