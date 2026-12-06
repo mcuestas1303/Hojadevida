@@ -2090,3 +2090,20 @@ Sin probar todavía: no vi los fotogramas; la continuidad acotada los mira.
 - **Pendiente de método que bloquea el próximo render de un largo:** cruzar tarjetas con objetos de paso en `control_de_textos.py`.
 - **No es de Producción:** publicar (Manager de redes), con su reporte de publicación.
 
+
+### 2026-12-06 — Motor: respuestas a la firma de edición del piloto `TIN-EN-L-001`
+
+1. **Tamaño del rival en las paradas 7 y 8: vale la receta; se enmienda la orden, no se rehace el video.** El rival
+   sigue crecido (≈ 1,2 de su base, bajo el tope de 1,5) hasta el gancho de la parada 9, que lo desinfla: sigue
+   habiendo golpe y consecuencia. Rehacer ≈ 400 fotogramas por eso no se justifica. Orden corregida (fila 7) y parte
+   cruzable con el campo nuevo `rival_al_salir`. **Método:** `cruzar_orden.py` compara ese campo entre orden y receta
+   (probado: el piloto pasa con aviso porque la receta no lo trae; una receta que lo desinfla en la 7 da NO PASA).
+   **Pedido al Generador:** llevar `rival_al_salir` en el último golpe de cada momento desde la próxima receta (G8b).
+2. **Laniakea:** la tarjeta va con «about»: «about 500 million light-years across», y la voz sigue sin cifra («as
+   mapped in 2014»), como la orden. La fuente dice «500 million light-years in diameter» pero es una medida redonda.
+   Se corrige en la próxima pasada que toque tarjetas, antes de la entrega al Manager; no pide render largo.
+3. **Segundo 2 vacío (f54–f100):** es el punto de más riesgo de abandono. Recomendación del Motor: llenarlo adelantando
+   la primera tarjeta o la línea siguiente. Toca la pieza ya firmada: **lo decide el dueño** con el costo que diga
+   Producción.
+4. **Miniatura propia:** pendiente antes de publicar; la define el Generador en la ficha de publicación y la arma
+   Producción. No es el fotograma 30 con subtítulo.

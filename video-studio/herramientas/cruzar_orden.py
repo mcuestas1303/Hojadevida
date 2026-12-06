@@ -9,7 +9,8 @@ Tres cruces:
   1. ORDEN <-> REPARTO   (lo corre el Motor antes de emitir la orden)
      cada jugada la hace quien puede hacerla; un solo remate; el lápiz nunca golpea; el rival estorba lo suficiente.
   2. ORDEN <-> RECETA    (lo corre el Generador antes de entregar y Producción al recibir)
-     en cada momento de la orden pegan los mismos que en los golpes de la receta (receta.json -> accion.golpes).
+     en cada momento de la orden pegan los mismos que en los golpes de la receta (receta.json -> accion.golpes),
+     y el rival sale de cada momento con el tamaño que fija la orden («rival_al_salir», si la orden lo trae).
   3. ORDEN <-> FORMA     (lo corre Producción antes del render)
      cada puerta de forma de la orden tiene su cuenta con «puerta»: true en forma.json, con el mismo color.
 
@@ -100,6 +101,18 @@ def cruce_receta(orden, receta, fallos, avisos):
                      f"{sorted(pide) or 'nadie'} y la receta pone a {sorted(da) or 'nadie'} "
                      f"(falta: {falta}; sobra: {sobra})")
             (avisos if del_texto else fallos).append(linea + (" [leído del texto]" if del_texto else ""))
+    # tamaño del rival al salir de cada momento (crecido | de_su_tamano | pequeno), si la orden lo fija
+    for m in orden["momentos"]:
+        pide = m.get("rival_al_salir")
+        suyos = [g for g in golpes if g.get("parada") in m["paradas"]]
+        if not pide or not suyos:
+            continue
+        da = suyos[-1].get("rival_al_salir")
+        donde = f"momento {m['momento']} (paradas {m['paradas']}): la orden deja al rival «{pide}»"
+        if da is None:
+            avisos.append(donde + " y el último golpe de la receta no trae «rival_al_salir»: sin comprobar")
+        elif da != pide:
+            fallos.append(donde + f" y la receta lo deja «{da}»")
     paradas = {p for m in orden["momentos"] for p in m["paradas"]}
     for g in golpes:
         if g.get("parada") not in paradas:

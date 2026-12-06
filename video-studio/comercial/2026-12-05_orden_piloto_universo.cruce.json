@@ -16,13 +16,13 @@
       {"jugada": "agarre", "pega": "tan", "recibe": "rival", "fuerza": 2, "con": "manos; aparta, no estrella"}]},
     {"momento": 4, "paradas": [5], "jugadas": [
       {"jugada": "gancho_ascendente", "pega": "tin", "recibe": "rival", "fuerza": 3, "con": "mano libre"}]},
-    {"momento": 5, "paradas": [6], "jugadas": [
+    {"momento": 5, "paradas": [6], "rival_al_salir": "crecido", "jugadas": [
       {"jugada": "trazo_con_lapiz", "pega": "tin", "recibe": "nadie", "fuerza": 0, "con": "lapiz, sobre el aire"},
       {"jugada": "crecer", "pega": "rival", "recibe": "nadie", "fuerza": 0, "con": "nadie responde"}]},
-    {"momento": 6, "paradas": [7], "jugadas": [
+    {"momento": 6, "paradas": [7], "rival_al_salir": "crecido", "jugadas": [
       {"jugada": "combo_en_el_aire", "pega": "tan", "recibe": "rival", "fuerza": 1, "con": "mano; dos toques"},
       {"jugada": "combo_en_el_aire", "pega": "tin", "recibe": "rival", "fuerza": 3, "con": "mano libre; cierra"}]},
-    {"momento": 7, "paradas": [8, 9], "jugadas": [
+    {"momento": 7, "paradas": [8, 9], "rival_al_salir": "de_su_tamano", "jugadas": [
       {"jugada": "jab_de_colocacion", "pega": "tan", "recibe": "rival", "fuerza": 1, "con": "mano"},
       {"jugada": "gancho_ascendente", "pega": "tin", "recibe": "rival", "fuerza": 3, "con": "mano libre"}]},
     {"momento": 8, "paradas": [10], "jugadas": [

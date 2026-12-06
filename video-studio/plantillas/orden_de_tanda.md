@@ -113,3 +113,8 @@ Por cada video, junto a la orden va un archivo `[orden].cruce.json` con lo que u
   cuenta en `forma.json`.
 - Una frase de la orden que no esté en este archivo como puerta o como objetivo no la comprueba nadie: o se escribe
   aquí, o se dice a qué control o a qué revisor le toca.
+
+**Añadido al Anexo C (2026-12-06):** cuando el rival cambia de tamaño, cada momento de la parte cruzable lleva
+`"rival_al_salir"`: `crecido`, `de_su_tamano` o `pequeno`, y el último golpe de ese momento en `receta.json` lleva el
+mismo campo. `cruzar_orden.py` da NO PASA si difieren y aviso si la receta no lo trae. Nació del piloto: la orden
+devolvía al rival a su tamaño en la parada 7 y la receta en la 9, y se vio en la firma de edición, con el video armado.
