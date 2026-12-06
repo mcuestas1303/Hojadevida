@@ -18,6 +18,9 @@ lo que mide `motor_de_accion/jugadas2.js` sobre la silueta dibujada de cada pers
      recibe (a menos de 0,35 radios de cabeza) el puño se ve fuera de la cabeza de quien pega (en el gancho, a 2 radios o más del centro) y las cabezas no se tocan, para que no se lea
      cabezazo (segundo «no» de continuidad: gancho al aire);
   9. la mano del lápiz de Tin no queda sobre su propia cara (más de 1,15 radios del centro de la cabeza), fuera de un golpe o de un relevo.
+ 11. nadie se ensaña (regla del Motor tras el «no» del bloque A): quien estorba (empuje) no lleva estrella y sus manos caen sobre el cuerpo, no sobre la
+     cabeza; y nadie recibe un golpe de fuerza 2 o 3 fuera de guardia, salvo dentro de un combo (golpe anterior a 30 fotogramas o menos). En los toques de
+     fuerza 1 también se exige aire entre las dos cabezas (comprobación 8).
  10. lo real y lo dibujado no se cambian sin gesto (regla del piloto, orden del Motor, sección 13): el primer fotograma en que se ve una lámina de
      un tipo (real o dibujado) que no estaba en el fotograma anterior cae dentro de un gesto declarado por el guion (`B.gesto(q, f0, f1)`), y
      ninguna lámina aparece ya grande: entra con menos de 0,15 del ancho del cuadro o desde fuera del cuadro (por movimiento, no por corte).
@@ -111,12 +114,25 @@ def main():
     con = [c for c in oc.get('contactos', []) if dentro(c['f'])]; fuertes = [j for j in jug if j.get('fuerza', 0) >= 2 and dentro(j['k'])]
     malos = [f"{j['jugada']} de {j['pega']} en f{j['k']}: sin medir" for j in fuertes if not any(c['f'] == j['k'] and c['pega'] == j['pega'] for c in con)]
     for c in con:
-        tope = TOPE_CONTACTO * c['radio']
-        if c['dist'] > tope or c['dist_estrella'] > tope: malos.append(f"{c['jugada']} de {c['pega']} en f{c['f']}: puño a {c['dist']} px y estrella a {c['dist_estrella']} px de {c['recibe']} (tope {tope:.0f})")
-        if c['puno_a_cabeza'] < (2.0 if c['jugada'] == 'gancho_ascendente' else 1.15) * c['radio']: malos.append(f"{c['jugada']} de {c['pega']} en f{c['f']}: el puño queda sobre su propia cabeza o pegado a ella ({c['puno_a_cabeza']} px, radio {c['radio']})")
-        if c.get('entre_cabezas', 99) < 0.5 * c['radio']: malos.append(f"{c['jugada']} de {c['pega']} en f{c['f']}: las cabezas se tocan (hueco de {c['entre_cabezas']} px): se lee cabezazo")
-    bien = ('todos (' + ', '.join(f"f{c['f']}: puño a {c['dist']} px, estrella a {c['dist_estrella']} px" for c in con) + ')') if con else 'no hay ninguno en el tramo'
-    linea(not malos, 'golpes de fuerza 2 y 3 que conectan: ' + (bien if not malos else '; '.join(malos)))
+        tope = TOPE_CONTACTO * c['radio']; fuerte = c['fuerza'] >= 2; toque = c['jugada'] in ('empuja', 'coloca')
+        if c.get('entre_cabezas', 99) < 0.5 * c['radio'] and not fuerte: malos.append(f"{c['jugada']} de {c['pega']} en f{c['f']}: las cabezas se tocan (hueco de {c['entre_cabezas']} px)")
+        if not (fuerte or toque): continue
+        if c['dist'] > tope or (c.get('estrella', True) and c['dist_estrella'] > tope): malos.append(f"{c['jugada']} de {c['pega']} en f{c['f']}: puño a {c['dist']} px y estrella a {c['dist_estrella']} px de {c['recibe']} (tope {tope:.0f})")
+        if fuerte and c['puno_a_cabeza'] < (2.0 if c['jugada'] == 'gancho_ascendente' else 1.15) * c['radio']: malos.append(f"{c['jugada']} de {c['pega']} en f{c['f']}: el puño queda sobre su propia cabeza o pegado a ella ({c['puno_a_cabeza']} px, radio {c['radio']})")
+        if fuerte and c.get('entre_cabezas', 99) < 0.5 * c['radio']: malos.append(f"{c['jugada']} de {c['pega']} en f{c['f']}: las cabezas se tocan (hueco de {c['entre_cabezas']} px): se lee cabezazo")
+    bien = ('todos (' + ', '.join(f"f{c['f']} {c['jugada']}: mano a {c['dist']} px" for c in con if c['fuerza'] >= 2 or c['jugada'] in ('empuja', 'coloca')) + ')') if con else 'no hay ninguno en el tramo'
+    linea(not malos, 'golpes y toques que conectan, con aire entre las cabezas: ' + (bien if not malos else '; '.join(malos)))
+
+    # 11. nadie se ensaña (regla del Motor, 2026-12-05): quien estorba lo hace con el cuerpo, y nadie recibe un golpe fuerte sin haber vuelto a guardia
+    malos = []
+    for c in con:
+        if c.get('estorba'):
+            if c.get('estrella', True): malos.append(f"empuje de {c['pega']} en f{c['f']}: lleva estrella de golpe")
+            if c['mano_a_cabeza_recibe'] < 1.15 * c['radio_recibe']: malos.append(f"empuje de {c['pega']} en f{c['f']}: la mano cae sobre la cabeza de {c['recibe']} ({c['mano_a_cabeza_recibe']} px del centro, radio {c['radio_recibe']})")
+        if c['fuerza'] >= 2 and c.get('estado_recibe') not in ('', 'guardia', None):
+            antes = [j['k'] for j in jug if j['recibe'] == c['recibe'] and j['k'] < c['f']]
+            if not antes or c['f'] - max(antes) > 30: malos.append(f"{c['jugada']} de {c['pega']} en f{c['f']}: {c['recibe']} lo recibe «{c['estado_recibe']}», sin haber vuelto a guardia (el golpe anterior fue hace {c['f'] - max(antes) if antes else '—'} fotogramas)")
+    linea(not malos, 'nadie se ensaña (quien estorba no golpea; golpe fuerte solo a quien está en guardia o dentro de un combo): ' + ('se cumple' if not malos else '; '.join(malos)))
 
     # 9. la mano del lápiz fuera de la cara
     sobre = []

@@ -209,3 +209,25 @@ Pendiente anotado (decisión del Motor, no se toca ahora): la llegada a la Vía 
   bloqueó): vuelo de Tin y Tan aún rígido, rival quieto al llegar, el evento se marca un fotograma antes del impacto visible, las
   paradas del viaje sin marca visual en su fotograma, la estrella tapa el puño, y exportar en rango tv (`yuv420p`).
 
+
+### 10.2 Bloque A (2026-12-05): estorbar sin golpear, láminas con gesto y estela de vuelo
+
+- **Qué falló a la primera:** el empuje del rival se leía golpe a la cara (estrella sobre la cara de Tan) y el toque de Tan dejaba al
+  rival doblado y quieto hasta el gancho (se leía paliza). Regla del Motor: el rival estorba con el cuerpo, nunca con golpe a la cara,
+  y nadie recibe un golpe fuerte sin haber vuelto a guardia.
+- **`toque({ pega, recibe, k, modo, corre })`:** `empuja` = dos manos abiertas al pecho, sin estrella ni gota; `coloca` = toque de
+  fuerza 1 con estrella chica en la punta de la mano. El que recibe resbala `corre` y vuelve a guardia en k+17 (`finRecibe`).
+  Distancias medidas en seco: `MEDIDAS2.empuja` y `MEDIDAS2.coloca`.
+- **Comprobación 8 ampliada** a toques (mano o estrella a 0,35 radios o menos; aire entre cabezas ≥ 0,5 radios siempre).
+  **Comprobación 11, «nadie se ensaña»:** quien estorba no lleva estrella y sus manos quedan a 1,15 radios o más del centro de la
+  cabeza del otro; un golpe de fuerza 2 o 3 solo cae sobre quien está en guardia, salvo combo (golpe previo a 30 fotogramas o menos).
+- **Láminas:** `lamina({ nombre, imagen, tipo, pos, tam, … })`; una imagen real lleva corte de negros y máscara radial (aditiva).
+  **Comprobación 10:** real ↔ dibujado solo dentro de un `gesto(q, f0, f1)` declarado, y ninguna lámina aparece grande si no entra
+  desde fuera del cuadro.
+- **Otras piezas nuevas:** `crece(q, f0, pasos)`, `quedaEnElAire` (consecuencia: el golpeado sube y queda flotando), `espacio()`
+  (fondo negro con borde de papel para todos) y `estela(q, f0, f1, v)`: una bocanada plana cada 3 fotogramas desde los pies, sin
+  gravedad, 0,5–0,95 s de vida (`cambios/2026-12-05_estela_de_vuelo.md`). `despedidoPorEscalas` la pone sola a quienes siguen.
+- **Resultado:** continuidad aprobó a la segunda (`e8f8c02366ea`). Pendiente para el piloto (no bloqueó): 15–20 px más de aire en el
+  empuje, estrella del toque suelta dos fotogramas, rival ≈ 2,8 s en la misma guardia antes del gancho, Tin agachado delante de las
+  piernas del rival, Tierra dibujada tangente a la cabeza del rival, estela de Tin en fila pareja (variar la distancia) y la de Tan en
+  racimo pegado a los pies al flotar (bocanadas más chicas y espaciadas), Tierra final de ≈ 5 px.

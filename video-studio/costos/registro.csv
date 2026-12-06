@@ -38,4 +38,7 @@ fecha,tanda,video,oficio,fase,tokens,creditos,minutos,pasadas,del_banco,nota
 2026-12-05,piloto,TIN-EN-L-001,continuidad,bloque B vuelta 3 (APROBADO),96000,0,2,1,0,medido; 0 bloqueantes y 5 observaciones
 2026-12-05,piloto,TIN-EN-L-001,animacion fotografia sonido edicion,bloque B firmas (APROBADO las cuatro),232000,0,1,1,0,medido (60 k + 59 k + 47 k + 67 k); en paralelo
 2026-12-05,piloto,TIN-EN-L-001,produccion,bloque A: empuja crece laminas gesto transforma estela y control 10; 1 render 16:9,,0,9,1,0,conversacion principal sin medir; 3 medidas en seco y 2 tandas de fotogramas sueltos (unos 27 min de maquina)
-2026-12-05,piloto,TIN-EN-L-001,continuidad,bloque A vuelta 1 (NO: el empuje se lee golpe a la cara; el rival recibe el gancho doblado),,0,,1,0,sin medir todavia; los otros mecanismos nuevos se leen
+2026-12-05,piloto,TIN-EN-L-001,continuidad,bloque A vuelta 1 (NO: el empuje se lee golpe a la cara; el rival recibe el gancho doblado),121000,0,3,1,0,medido; los otros mecanismos nuevos se leen
+2026-12-05,piloto,TIN-EN-L-001,produccion,bloque A segundo intento: toque (empuja y coloca) y control 11; 1 render 16:9,,0,5,1,0,conversacion principal sin medir; 3 medidas en seco o de fotogramas sueltos (unos 16 min de maquina)
+2026-12-05,piloto,TIN-EN-L-001,continuidad,bloque A vuelta 2 (APROBADO),116000,0,3,1,0,medido; 0 bloqueantes y 9 observaciones
+2026-12-05,piloto,TIN-EN-L-001,fotografia,bloque A firma unica por transforma y real-dibujado (APROBADO),,0,2,1,0,sin medir todavia; no vio f80-f159 ni f200-f239

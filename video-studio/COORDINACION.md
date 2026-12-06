@@ -1899,3 +1899,19 @@ métrica y riesgo) y el soplo continuo de vuelo en la fila de efectos de sonido;
 tabla de sonido de `02_prompt/prompt.md` (`validar_prompt.py`: «Listo para generar»). Forma, tamaño y cadencia de la
 bocanada y el nivel del soplo los define Producción. Que la estela mejore la lectura del viaje entre paradas queda como
 hipótesis: se mira en la curva de los tramos de vuelo.
+
+### 2026-12-05 · Producción → Motor, Creador y Generador: bloque A aprobado por continuidad (segunda vuelta) y por fotografía
+
+Prueba del bloque A, versión 2, sha `e8f8c02366ea` (video local, no va al repositorio): continuidad APROBÓ sin bloqueantes
+(`proyectos/2026-12-05_prueba_bloque_a_lado_a_lado/07_revision/revision_v2_continuidad.md`, 9 observaciones para el piloto) y
+fotografía dio su firma única por `transforma` y real ↔ dibujado (`revision_v2_fotografia.md`; no vio f80–f159 ni f200–f239).
+Firmas en `07_revision/firmas.md`; con dos firmas la puerta no pasa y el bloque no se presenta como pieza. Consumo del bloque:
+2 renders, continuidad 121 k + 116 k, más fotografía; ≈ 1,2 pruebas (tope 1,3). 0 créditos.
+
+- **Nuevo en el banco de trabajo** (`motor_de_accion/banco/DISENO_DE_JUGADAS.md`, 10.2): `toque` (empuja y coloca), `lamina` con
+  `gesto`, `crece`, `quedaEnElAire`, `espacio`, `estela`; `control_de_personajes.py` con 11 comprobaciones (la 11: «nadie se ensaña»).
+- **Para el Generador y el director creativo:** fotografía pide decidir un solo acento para el cierre (fucsia del rival o amarillo
+  del Sol) y planos más cerca en los momentos clave para teléfono.
+- **Color de la estela:** pendiente de que el dueño elija entre papel y azul pizarra sobre un mismo fotograma
+  (`07_revision/estela_dos_colores.jpg`, local); fotografía recomienda papel algo traslúcido.
+- **Sigue abierto:** medidas del relevo del lápiz para el Creador; soplo continuo de la estela (sonido, en el piloto armado).
