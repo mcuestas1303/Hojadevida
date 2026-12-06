@@ -311,11 +311,12 @@
   "laniakea": {
    "renglones": [
     "Laniakea",
-    "500 million light-years in diameter",
+    "about 500 million light-years across",
     "as mapped in 2014"
    ],
    "fuente": "University of Hawaiʻi, 2014-09-03",
-   "parada": 9
+   "parada": 9,
+   "nota": "Con «about» por decisión del Motor (2026-12-06): la fuente dice «500 million light-years in diameter», pero es una medida redonda. La voz sigue sin cifra. El video v1 ya firmado lleva la frase anterior: se cambia en la próxima pasada que toque tarjetas, antes de la entrega al Manager."
   },
   "observable": {
    "renglones": [
@@ -823,7 +824,8 @@
      "tan",
      "tin"
     ],
-    "jugada": "combo: jab y jab de Tan que el rival aguanta; gancho de Tin"
+    "jugada": "combo: jab y jab de Tan que el rival aguanta; gancho de Tin",
+    "rival_al_salir": "crecido"
    },
    {
     "parada": 8,
@@ -836,13 +838,15 @@
     "parada": 9,
     "f": 1940,
     "pega": "tin",
-    "jugada": "gancho ascendente (Tin); el rival se desinfla por pasos"
+    "jugada": "gancho ascendente (Tin); el rival se desinfla por pasos",
+    "rival_al_salir": "de_su_tamano"
    },
    {
     "parada": 10,
     "f": 2200,
     "pega": "tin",
-    "jugada": "remate: gancho con corte en el impacto; el rival queda atrás, pequeño"
+    "jugada": "remate: gancho con corte en el impacto; el rival queda atrás, pequeño",
+    "rival_al_salir": "pequeno"
    }
   ],
   "cierre": {
@@ -884,7 +888,7 @@
    }
   ],
   "nota": "El piloto lleva la firma completa de apertura y de cierre (bloque C). En las cuatro fronteras los tres están en el aire y el cuadro empalma sin salto (fotogramas sueltos revisados); el relevo del lápiz por el aire de FIRMA_LAPIZ_BUMERAN.md 4.4 se construye cuando se saquen los recortes.",
-  "golpes_regla": "Cada golpe lleva «pega» (tin, tan, rival o lista). El Generador escribe parada, pega y jugada desde la orden; Producción añade el fotograma medido. Antes de entregar: herramientas/cruzar_orden.py <orden>.cruce.json --receta <receta.json> en PASA."
+  "golpes_regla": "Cada golpe lleva «pega» (tin, tan, rival o lista). El Generador escribe parada, pega y jugada desde la orden; Producción añade el fotograma medido. Antes de entregar: herramientas/cruzar_orden.py <orden>.cruce.json --receta <receta.json> en PASA. Cuando el rival cambia de tamaño, el último golpe de cada momento lleva «rival_al_salir» (crecido, de_su_tamano o pequeno), igual que la parte cruzable de la orden. En el piloto: sigue crecido al salir de la parada 7 y de la 8, el gancho de la 9 lo desinfla y el remate de la 10 lo deja pequeño (orden enmendada por el Motor el 2026-12-06; vale la receta)."
  },
  "sonido": "LO LLENA PRODUCCIÓN. Pedido del guion: silencio de voz desde el final de la línea 22 hasta el corte. Soplo continuo y bajo mientras Tin o Tan vuelan (ver estela_de_vuelo).",
  "real_y_dibujado": {
@@ -1013,5 +1017,31 @@
   ],
   "sonido": "Soplo continuo y bajo durante el vuelo; sigue a la estela, por debajo de la voz, sin tapar las cifras dichas (líneas 6, 10 y 15); se apaga con la rampa final.",
   "forma_tamano_cadencia": "LO DEFINE PRODUCCIÓN"
+ },
+ "miniatura": {
+  "que_es": "Miniatura propia del largo. No es un fotograma del video: el fotograma 30 lleva subtítulo quemado y no sirve.",
+  "formato": "1280×720, 16:9, menos de 2 MB (manual/12, entrega). La arma Producción con capas que ya existen; 0 créditos, sin render del video.",
+  "texto": [
+   "Size Comparison",
+   "of the Universe"
+  ],
+  "texto_regla": "El mismo de la portada del video, letra por letra; mayúsculas de título, nunca todo en mayúsculas ni signos repetidos. Ningún subtítulo, tarjeta de dato, cifra, fuente ni fecha.",
+  "imagen": "El contraste de la parada 3: el borde del Sol llenando un lado del cuadro y la Tierra como una canica junto a él, a la escala de la tarjeta (≈ 109). Tin y Tan volando hacia ellos con su estela; el rival en fucsia por delante, entero y ubicable.",
+  "composicion": [
+   "Texto en la mitad izquierda, dos renglones, legible con la miniatura al 25 %",
+   "Caras y texto fuera de la esquina inferior derecha (ahí va la marca de duración)",
+   "Tin y Tan con sus colores de siempre, opacos; el fucsia solo en el rival",
+   "Sin blanco puro; fondo de espacio del propio video"
+  ],
+  "no_lleva": [
+   "subtítulo en español",
+   "guiños (telescopio, descapotable, camioneta, sonda)",
+   "personas reales, marcas, logotipos, banderas",
+   "nada que el video no muestre"
+  ],
+  "creditos": "Si entra una de las cinco imágenes reales, su crédito ya está en la descripción; no se escribe sobre la miniatura.",
+  "por_que": "El título y la miniatura fijan la expectativa y el video debe cumplirla en los primeros segundos (comercial/titulos.md, Y8 y regla 5): la miniatura muestra la comparación que el título promete y repite la portada de f7. No hay ningún largo medido en el canal: es hipótesis.",
+  "se_mide_con": "Porcentaje de clics de las impresiones del largo a 7 y 28 días; es la línea de base. Si queda bajo, lo primero que se prueba es quitar el texto y dejar solo el contraste de tamaños.",
+  "controles": "revisar_texto.py sobre el texto; legibilidad al 25 %; nada tapado ni cortado (manual/12)."
  }
 }

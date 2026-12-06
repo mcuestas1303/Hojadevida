@@ -24,7 +24,16 @@
 
 - **Título:** Size Comparison of the Universe
 - **Título (ficha):** frase buscada «size comparison of the universe» completa y al inicio; 31 caracteres; `revisar_titulo.py --formato largo`, 0 errores, 2026-12-05.
-- **Portada:** dos renglones, «Size Comparison» / «of the Universe»; la Tierra pequeña junto al Sol y los tres personajes en vuelo. La compone Producción.
+- **Portada (dentro del video, f7):** dos renglones, «Size Comparison» / «of the Universe».
+- **Miniatura propia (definida el 2026-12-06; la arma Producción, 0 créditos, sin render del video):** especificación completa en `receta.json`, bloque `miniatura`.
+  - **No es un fotograma del video:** el fotograma 30 lleva subtítulo quemado y no sirve.
+  - **Formato:** 1280×720, menos de 2 MB.
+  - **Texto:** «Size Comparison» / «of the Universe», el mismo de la portada, letra por letra. Sin subtítulo, tarjeta, cifra, fuente ni fecha; nunca todo en mayúsculas.
+  - **Imagen:** el contraste de la parada 3: el borde del Sol llenando un lado y la Tierra como una canica junto a él; Tin y Tan volando hacia ellos con su estela y el rival en fucsia por delante.
+  - **Composición:** texto en la mitad izquierda, legible al 25 %; nada importante en la esquina inferior derecha (marca de duración); sin blanco puro; sin guiños.
+  - **Por qué:** título y miniatura fijan la expectativa y los primeros segundos la cumplen (`comercial/titulos.md`, Y8 y regla 5). No hay ningún largo medido en el canal: es hipótesis.
+  - **Se mide con:** porcentaje de clics de las impresiones a 7 y 28 días (línea de base). Si queda bajo, primero se prueba sin texto.
+  - **Controles antes de entregar al Manager:** `revisar_texto.py`, legibilidad al 25 %, nada tapado ni cortado (`manual/12`).
 
 **Descripción:**
 
@@ -39,7 +48,7 @@ Heliopause: Voyager 1 crossed it about 19 billion km from the Sun (NASA)
 Oort Cloud: predicted, never observed (NASA)
 Milky Way: more than 100,000 light-years across (NASA)
 Local Group: nearly 10 million light-years (NASA Goddard)
-Laniakea: 500 million light-years in diameter, as mapped in 2014 (University of Hawaii)
+Laniakea: about 500 million light-years across, as mapped in 2014 (University of Hawaii)
 Observable universe: more than 90 billion light-years across (NASA)
 
 Sizes on screen are not to scale between stops. The Milky Way image is an illustration.

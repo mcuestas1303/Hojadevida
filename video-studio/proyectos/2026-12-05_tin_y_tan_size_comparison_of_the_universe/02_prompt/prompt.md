@@ -347,7 +347,7 @@ Ocho momentos de golpe en total; en la parada 6 no hay ninguno. Dos filas seguid
 | Oort Cloud / predicted · never observed | con la línea 11 | fin de la parada 6 | la fija Producción | 4 |
 | Milky Way / more than 100,000 light-years across / illustration | con la línea 15 | fin de la parada 7 | la fija Producción | 4 |
 | Local Group / nearly 10 million light-years | con la línea 17 | fin de la parada 8 | la fija Producción | 4 |
-| Laniakea / 500 million light-years in diameter / as mapped in 2014 | con la línea 18 | fin de la parada 9 | la fija Producción | 4 |
+| Laniakea / about 500 million light-years across / as mapped in 2014 | con la línea 18 | fin de la parada 9 | la fija Producción | 4 |
 | Observable universe / more than 90 billion light-years across / NASA says about 92 | con la línea 21 | antes de la línea 22 | la fija Producción | 4 |
 
 ## 13. Sonido

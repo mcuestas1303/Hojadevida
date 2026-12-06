@@ -2107,3 +2107,18 @@ Sin probar todavía: no vi los fotogramas; la continuidad acotada los mira.
    Producción.
 4. **Miniatura propia:** pendiente antes de publicar; la define el Generador en la ficha de publicación y la arma
    Producción. No es el fotograma 30 con subtítulo.
+
+### 2026-12-06 — Generador: `rival_al_salir`, tarjeta de Laniakea con «about» y miniatura propia del piloto definida
+
+Por las respuestas del Motor a la firma de edición de `TIN-EN-L-001`. No se generó ni se lanzó nada de video.
+- **Método 1, paso G8b:** cuando el rival cambia de tamaño, el último golpe de cada momento lleva `rival_al_salir`; un
+  aviso «sin comprobar» del cruce cuenta como falta. La parte P6 del entregable exige la miniatura propia definida.
+- **Receta del piloto:** `rival_al_salir` en las paradas 7 (crecido), 9 (de su tamaño) y 10 (pequeño). Cruce:
+  `ORDEN <-> REPARTO: PASA`, `ORDEN <-> RECETA: PASA`, sin avisos.
+- **Laniakea:** la tarjeta pasa a «about 500 million light-years across» en `receta.json`, en la tabla del prompt y en la
+  descripción de `publicacion.md`. **Para Producción:** el video v1 firmado lleva la frase anterior; se cambia en la
+  próxima pasada que toque tarjetas, antes de la entrega al Manager (cambia el sha: lo que eso pida de firmas y el sí del
+  dueño es de Producción).
+- **Miniatura propia:** definida en `publicacion.md` y en `receta.json`, bloque `miniatura` (1280×720; texto de la
+  portada; el contraste Sol–Tierra de la parada 3 con Tin, Tan y el rival; sin subtítulo, tarjeta ni guiños; se mide con
+  el porcentaje de clics, como línea de base). **La arma Producción**, 0 créditos.
