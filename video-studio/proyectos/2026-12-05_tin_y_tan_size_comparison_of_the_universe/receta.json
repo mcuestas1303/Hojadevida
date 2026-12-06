@@ -235,6 +235,7 @@
   }
  ],
  "datos": {
+  "nota_aproximacion": "Diferencia intencional (hoja de hechos 3.5 bis): cada tarjeta lleva la frase segura de su fuente. Júpiter va sin «≈» ni «about» porque NASA lo da tal cual («11 times wider than Earth»). El Sol va aproximado («≈» en la tarjeta, «about» en la voz) porque otra página de NASA redondea distinto. No se igualan.",
   "tierra": {
    "renglones": [
     "Earth",
@@ -796,7 +797,8 @@
    {
     "parada": 4,
     "f": 878,
-    "jugada": "agarre y suelta (Tin, mano libre)"
+    "jugada": "agarre y suelta (Tan)",
+    "nota": "Corregido el 2026-12-06: es de Tan (orden del Motor, fila 4, y personajes/JUGADAS.md: Tin lleva el lápiz y no agarra). El rival aguanta el primer agarre y Tan lo aparta al segundo; solo aparta, no estrella. El bloque ya renderizado con Tin solo se rehace si el dueño aprueba un render nuevo."
    },
    {
     "parada": 5,
@@ -877,7 +879,7 @@
     "paso": "4 → 5",
     "de": "estrella gigante dibujada",
     "a": "sistema solar real con heliopausa (SVS 4790)",
-    "gesto": "Tin suelta al rival a través de la lámina de la estrella: la lámina se aparta a la vista y detrás queda el fondo real"
+    "gesto": "Tan suelta al rival a través de la lámina de la estrella: la lámina se aparta a la vista y detrás queda el fondo real"
    },
    {
     "paso": "7 → 8",

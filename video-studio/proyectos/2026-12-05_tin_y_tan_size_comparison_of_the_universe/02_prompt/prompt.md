@@ -148,7 +148,7 @@ Cada toma es una parada o un tramo. «Voz» remite al número de línea de la re
 - **Escenario:** espacio_estelar
 - **Encuadre:** plano general; el Sol como punto junto al disco de la estrella
 - **Cámara:** alejamiento corto y fija
-- **Acción:** agarre y suelta: el rival aguanta el primer agarre; Tin lo suelta hacia afuera con la mano libre. Tarjeta «estrella» con su fuente y su fecha. Primer cuadro del recorte 2: los tres en vuelo, el rival por delante, el Sol ya en cuadro.
+- **Acción:** agarre y suelta: el rival aguanta el primer agarre; Tan lo aparta al segundo y lo suelta hacia afuera (la jugada es de Tan: Tin lleva el lápiz). Tarjeta «estrella» con su fuente y su fecha. Primer cuadro del recorte 2: los tres en vuelo, el rival por delante, el Sol ya en cuadro.
 - **Audio:** Tan, línea 7: "Is any star bigger?" · Tin, línea 8: "One giant star is far wider than the Sun."
 - **Referencia:** —
 
@@ -160,7 +160,7 @@ Cada toma es una parada o un tramo. «Voz» remite al número de línea de la re
 - **Escenario:** espacio_estelar
 - **Encuadre:** plano general sobre el sistema solar con la burbuja
 - **Cámara:** travelling hacia afuera
-- **Acción:** paso de lo dibujado a lo real, a la vista: la lámina de la estrella se aparta al soltar Tin al rival a través de ella y detrás queda el sistema solar real. Gancho ascendente con salto de Tin (mano libre): el rival cruza la línea que no se ve; a su lado pasa la sonda con disco dorado. Tarjeta «heliopausa» alineada con la cifra dicha.
+- **Acción:** paso de lo dibujado a lo real, a la vista: la lámina de la estrella se aparta al soltar Tan al rival a través de ella y detrás queda el sistema solar real. Gancho ascendente con salto de Tin (mano libre): el rival cruza la línea que no se ve; a su lado pasa la sonda con disco dorado. Tarjeta «heliopausa» alineada con la cifra dicha.
 - **Audio:** Tan, línea 9: "How far is the heliopause?" · Tin, línea 10: "Voyager 1 crossed it about 19 billion kilometers from the Sun."
 - **Referencia:** —
 
@@ -340,7 +340,7 @@ Ocho momentos de golpe en total; en la parada 6 no hay ninguno. Dos filas seguid
 |---|---|---|---|---|
 | Size Comparison / of the Universe | 0,2 | 2,5 | centro, 50 y 40 | 9 |
 | Earth / 12,756 km wide | con la línea 2 | fin de la parada 1 | la fija Producción, lejos del guiño E9 | 4 |
-| Jupiter / 11 times wider than Earth | con la línea 4 | fin de la parada 2 | la fija Producción | 4 |
+| Jupiter / 11 times wider than Earth (sin «≈» a propósito: frase literal de su fuente) | con la línea 4 | fin de la parada 2 | la fija Producción | 4 |
 | The Sun / ≈ 109 times wider than Earth | con la línea 6 | fin de la parada 3 | la fija Producción | 4 |
 | WOH G64 / roughly 2,000 times the size of our Sun / ESO, Nov 21, 2024 | con la línea 8 | fin de la parada 4 | la fija Producción | 4 |
 | Heliopause / ≈ 19 billion km from the Sun / where Voyager 1 crossed | con la línea 10 | fin de la parada 5 | la fija Producción | 4 |

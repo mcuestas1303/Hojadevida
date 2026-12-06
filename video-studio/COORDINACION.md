@@ -1964,3 +1964,12 @@ ni salto; el sujeto entra opaco sobre el papel y el fondo funde por detrás; pla
   no se repite sin hablar con el dueño.
 - Producción prepara, sin lanzarla, la opción de una sola firma combinada (animación + fotografía + edición) y su costo.
 - **Pendiente del dueño:** si se pasa el tope para las firmas restantes.
+
+### 2026-12-06 — Generador: receta del piloto, parada 4 corregida a Tan y nota de las tarjetas
+
+Por la revisión de continuidad (aviso del Motor): en `receta.json` de `TIN-EN-L-001` la jugada de la parada 4 («agarre y
+suelta») estaba a nombre de Tin; es de **Tan** (orden, fila 4, y `personajes/JUGADAS.md`). Corregido en la receta
+(jugada y gesto del paso 4 → 5) y en las tomas del prompt (`validar_prompt.py`: «Listo para generar»). El error fue del
+Generador. El bloque ya renderizado solo se rehace si el dueño aprueba un render nuevo. Además, `datos.nota_aproximacion`:
+la tarjeta de Júpiter va sin «≈» y la del Sol va aproximada a propósito; cada una es la frase segura de su fuente (hoja
+de hechos 3.5 bis) y no se igualan.
