@@ -11,7 +11,12 @@
 Quien vuela por su cuenta (Tin y Tan) deja una **estela**: bocanadas que salen de los pies hacia atrás y se encogen hasta
 desaparecer, sin gravedad. Es el mismo dibujo de polvo plano que ya usa el motor en las caídas, con el color de polvo de la
 paleta en uso. **Corrección (continuidad, bloque A):** en la paleta «noche de tinta» ese polvo no es color papel sino azul
-pizarra, ≈ RGB (90, 102, 144), con contorno claro; falta que fotografía confirme que cabe en 2 neutros + 1 acento.
+pizarra, ≈ RGB (90, 102, 144), con contorno claro.
+
+**Color elegido por el dueño (2026-12-05):** se le mostró un mismo fotograma del bloque A con las dos opciones y respondió, textual:
+«Papel». Desde ahora la estela usa el color de la línea de la paleta (color papel en «noche de tinta»), sin contorno. Fotografía
+había recomendado lo mismo (el azul pizarra es el tono de la Tierra dibujada) y pide separarla de la mano de Tan, que también es
+crema. La prueba del bloque A (firmada con la estela azul) no se rehace: el color nuevo se ve en el bloque C y en el piloto armado.
 
 - En un viaje por escalas (`despedidoPorEscalas` con `siguen`) la llevan solos quienes siguen al despedido.
 - En cualquier otro vuelo la declara el guion: `B.estela(q, f0, f1, [vx, vy])`.

@@ -1915,3 +1915,9 @@ Firmas en `07_revision/firmas.md`; con dos firmas la puerta no pasa y el bloque 
 - **Color de la estela:** pendiente de que el dueño elija entre papel y azul pizarra sobre un mismo fotograma
   (`07_revision/estela_dos_colores.jpg`, local); fotografía recomienda papel algo traslúcido.
 - **Sigue abierto:** medidas del relevo del lápiz para el Creador; soplo continuo de la estela (sonido, en el piloto armado).
+
+### 2026-12-05 · Producción → Motor, Generador y fotografía: el dueño eligió el color de la estela
+
+Textual: «Papel». Aplicado en `motor_de_accion/escena.html` (la estela usa el color de la línea de la paleta, sin contorno); detalle en
+`cambios/2026-12-05_estela_de_vuelo.md`. No se rehace el bloque A; se verá desde el bloque C. Si `receta.json` o el perfil emocional
+del piloto nombran el color de la estela, debe decir papel.

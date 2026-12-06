@@ -317,7 +317,7 @@ const TIPOS = {
   humoC:  { tex: disco(C.humo), plano: true, tam: [0.35, 1.05], vida: [0.7, 1.2], g: 0.9, freno: 1.7 },
   polvoC: { tex: disco(C.polvo, 0.09), plano: true, tam: [0.25, 0.9], vida: [0.45, 0.85], g: 0.4, freno: 2.6 },
   chispaC: { tex: disco(C.fuego_nucleo, 0.2), plano: true, tam: [0.16, 0.06], vida: [0.25, 0.5], g: -9, freno: 0.4 },
-  estela: { tex: disco(C.polvo, 0.09), plano: true, tam: [0.56, 0.08], vida: [0.5, 0.95], g: 0, freno: 1.6 },      // bocanadas que deja quien vuela (pedido del dueño, 2026-12-05): salen de los pies y se encogen; sin gravedad
+  estela: { tex: disco(C.linea, 0), plano: true, tam: [0.56, 0.08], vida: [0.5, 0.95], g: 0, freno: 1.6 },      // bocanadas que deja quien vuela (pedido del dueño, 2026-12-05): salen de los pies y se encogen; sin gravedad. Color de la línea de la paleta (papel en «noche de tinta»): lo eligió el dueño el 2026-12-05
   gota:   { tex: disco(C.linea, 0), plano: true, tam: [0.15, 0.07], vida: [0.45, 0.8], g: -12, freno: 0.2 },
 };
 function soltar(tipo, pos, vel, dispersion = 1, n = 1, hacia = null) {
