@@ -1,5 +1,5 @@
 {
-  "_que_es": "Transcripcion del Motor de personajes/JUGADAS.md v0.1 (Creador, 2026-12-05) para que un programa la cruce. Manda JUGADAS.md: si difieren, este archivo esta mal. El Creador lo adopta o lo corrige.",
+  "_que_es": "Transcripcion del Motor de personajes/JUGADAS.md para que un programa la cruce. Adoptado por el Creador el 2026-12-06 contra JUGADAS.md v0.2. Manda JUGADAS.md: si difieren, este archivo esta mal. Quien cambie JUGADAS.md cambia este archivo en el mismo commit.",
   "valores": "si | condicional | no | sin_regla. 'condicional' pide una nota escrita en la orden que diga por que vale.",
   "jugadas": {
     "gancho_ascendente": {"tin": "si", "tan": "condicional", "rival": "no", "condicion": "Tan solo si Tin no esta en el plano"},
@@ -7,16 +7,18 @@
     "proyectil_de_tinta": {"tin": "si", "tan": "condicional", "rival": "condicional", "condicion": "Tan si Tin le pasa el trazo; el rival, un cabo corto de su linea. El lapiz nunca es el proyectil"},
     "agarre": {"tin": "no", "tan": "si", "rival": "condicional", "condicion": "Tin lleva el lapiz; el rival solo aparta: agarra y suelta, no estrella"},
     "empujon": {"tin": "si", "tan": "si", "rival": "si"},
+    "barrida": {"tin": "si", "tan": "si", "rival": "si"},
     "combo_en_el_aire": {"tin": "si", "tan": "si", "rival": "no", "condicion": "Tan da los primeros, Tin el ultimo"},
     "rebote_contra_la_pared": {"tin": "si", "tan": "si", "rival": "no", "condicion": "lo provoca Tan, remata Tin"},
     "crecer": {"tin": "no", "tan": "no", "rival": "si"},
     "patada_giratoria": {"tin": "condicional", "tan": "condicional", "rival": "no", "condicion": "al final de la lista: riesgo de Produccion"},
-    "jab_de_colocacion": {"tin": "sin_regla", "tan": "si", "rival": "no", "condicion": "Tan abre y coloca; para Tin la tabla no dice nada"},
-    "trazo_con_lapiz": {"tin": "si", "tan": "sin_regla", "rival": "no", "condicion": "no es golpe: Tin dibuja; el lapiz nunca toca al rival"}
+    "jab_de_colocacion": {"tin": "condicional", "tan": "si", "rival": "no", "condicion": "Tan abre y coloca. Tin solo si Tan no esta en el plano, y con la mano libre (la que no lleva el lapiz)"},
+    "trazo_con_lapiz": {"tin": "si", "tan": "no", "rival": "no", "condicion": "no es golpe: dibuja Tin; el lapiz nunca toca al rival. Tan solo lo atrapa, lo pasa y lo lanza en la firma: no dibuja con el"}
   },
   "reglas": {
     "remates_maximo": 1,
     "el_lapiz_nunca_golpea": true,
+    "tin_pega_con_la_mano_libre": true,
     "rival_estorba_al_menos_una_de_cada_n_paradas": 4,
     "rival_crecido_maximo": 1.5
   }

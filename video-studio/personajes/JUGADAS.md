@@ -1,6 +1,6 @@
 # Qué jugada de pelea puede hacer cada uno
 
-> **Versión 0.1 · 2026-12-05 · Creador de personajes.** Pedido del Motor por la regla del dueño «la pelea se integra a
+> **Versión 0.2 · 2026-12-06 · Creador de personajes.** Pedido del Motor por la regla del dueño «la pelea se integra a
 > la explicación» (`MOTOR_DE_CONTENIDO.md`, 9f; textual en `REGLAS_CEREBRO.md`). Sale de las fichas de Tin, Tan y el
 > rival: no añade rasgos, reparte las jugadas según lo que cada uno ya es. El Creador revisa con esta tabla cada fila
 > «jugada · pega · recibe» de la orden de tanda. **Hipótesis del equipo; ninguna estadística la respalda todavía.**
@@ -21,7 +21,12 @@
 | Combo en el aire | Sí, da el último golpe | Sí, da los primeros | Recibe | Tin y Tan pelean juntos, nunca entre sí |
 | Rebote contra la pared | Remata al rebote | **Lo provoca** | Recibe; crecido, el rebote rompe utilería | Abre Tan, cierra Tin |
 | Crecer (solo el rival) | — | — | **Sí:** crecido aguanta un golpe sin moverse | Crece mientras nadie responde |
+| Jab de colocación | Solo si Tan no está en el plano, y con la mano libre | **Sí, es la suya** | No | Colocar es de Tan; Tin lo hace cuando está solo, igual que Tan da el gancho cuando falta Tin |
+| Trazo con el lápiz (no es golpe) | **Sí:** dibuja | **No:** lo atrapa, lo pasa y lo lanza en la firma, pero no dibuja con él | No | El lápiz es de Tin. Lo que Tan lanza es tinta que Tin ya dibujó (fila «Proyectil») |
 | Patada giratoria | Al final de la lista (el muñeco es de perfil) | Igual | No | Riesgo de Producción |
+
+**Para programas:** esta tabla está transcrita en `comercial/reparto_de_jugadas.json`, que usa
+`herramientas/cruzar_orden.py`. Manda esta tabla; quien la cambie cambia el archivo en el mismo commit.
 
 ## El rival también juega, y el lápiz cambia de mano a la vista (2026-12-05)
 
