@@ -111,14 +111,20 @@ export async function guion(m) {
   G.tin.pos.push([a + 6, [...TINP]], [a + 32, TIN7, 'io']); G.tin.pose.push([a + 6, Z2.planea], [a + 14, Z2.vuela, 'io'], [a + 16, Z2.vuela], [a + 32, Z2.vuelaSube, 'io'], [a + 44, Z2.guardia, 'io']); lugar.tin = [...TIN7]; B.estados.tin = 'guardia'; ultimo.tin = a + 44; B.estela('tin', a + 6, a + 30, [0, 0]);
   const p7 = golpeTin(a + 58, [1.0, Y + 3.4], [0.9, Y + 1.3]);          // queda bajo la tarjeta y fuera de la galaxia
   lugar.tin = [lugar.tin[0] - 0.9, lugar.tin[1], lugar.tin[2]];
-  mece('tan', a + 18, 1668, 0.2); ir('tin', p7.j.fin + 8, TINH, 18); mece('duda', p7.q.fin + 2, 1880, 0.22);
+  mece('tan', a + 18, 1668, 0.2); ir('tin', p7.j.fin + 8, TINH, 18); mece('duda', p7.q.fin + 2, 1794, 0.22);
   // ================================================================ B3 · PARADA 8 (~f1670–f1840): Tan sostiene la lámina del Grupo Local, Tin traza; Andrómeda real, dentro de la lámina
   ir('tan', 1670, [-2.4, Y + 1.5, -0.5], 20, 'planea');          // Tan no cruza: hace el gesto desde su lado y la lámina sale hacia el centro
   G.tan.pose.push([1692, Z2.guardia], [1698, Z2.saca, 'io'], [1704, Z2.saca], [1710, Z2.colocaLamina, 'out'], [1786, Z2.colocaLamina], [1794, Z2.guardia, 'io']); ultimo.tan = 1794; B.gesto('tan', 1692, 1794);
   G.tin.pose.push([1734, Z2.guardia], [1742, Z2.colocaLamina, 'io'], [1776, Z2.colocaLamina], [1786, Z2.guardia, 'io']); ultimo.tin = 1786;
   // ================================================================ B3 · PARADA 9 (~f1840–f1979): las dos galaxias son un trazo dentro de Laniakea; un solo gancho
-  ir('tan', 1798, TANH, 18, 'planea'); mece('tan', 1818, 2260, 0.2);
-  baja(1884, RG3, 30); ir('tin', 1900, TIN7, 20);
+  // la orden (momento 7): Tan frena al rival y lo coloca antes del gancho de Tin. Tin le deja el sitio, el rival baja y Tan lo toca
+  ir('tin', 1790, [-4.4, Y - 1.0, -1.2], 20); baja(1796, RG3, 24);
+  ir('tan', 1798, [-1.9, Y, -0.5], 20);
+  const j8 = B.toque({ pega: 'tan', recibe: 'duda', k: 1842, modo: 'coloca', corre: 1.0, dist: 1.05 });
+  aT = j8.fin + 3;
+  G.tan.pos.push([aT, [...lugar.tan]], [aT + 10, [lugar.tan[0] - 0.7, Y + 1.5, -0.5], 'io'], [aT + 26, TANH, 'io']); G.tan.pose.push([aT, Z2.jabSosten], [aT + 12, Z2.planea, 'io']); lugar.tan = [...TANH]; ultimo.tan = aT + 24; B.estela('tan', aT + 4, aT + 24, [0, 0]);
+  mece('tan', aT + 26, 2260, 0.2);
+  ir('tin', 1900, TIN7, 20);
   const p9 = golpeTin(1940, [0.8, Y + 4.4], [1.9, Y + 3.5], 40);
   lugar.tin = [lugar.tin[0] - 0.9, lugar.tin[1], lugar.tin[2]];
   const cr2 = B.crece('duda', p9.q.fin + 4, [1.0, 0.86, 0.72]);          // el rival se desinfla: sale ya muy pequeño

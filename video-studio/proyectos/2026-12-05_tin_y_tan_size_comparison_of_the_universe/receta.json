@@ -827,10 +827,10 @@
    },
    {
     "parada": 8,
-    "f": null,
+    "f": 1842,
     "pega": "tan",
     "jugada": "toque coloca (Tan): frena al rival y lo coloca entre la Vía Láctea y Andrómeda",
-    "nota": "Añadido por el Generador el 2026-12-06 al cruzar con la orden (fila 8) y con el prompt (toma 11), que lo piden. No estaba en esta lista ni tiene fotograma medido: Producción confirma si está en el render y pone el fotograma."
+    "nota": "Añadido por el Generador el 2026-12-06 al cruzar con la orden (fila 8) y con el prompt (toma 11), que lo piden. No estaba en esta lista ni tiene fotograma medido: Producción (2026-12-06): no estaba en el guion; se añadió en f1842 antes del render nuevo (Tin le deja el sitio, el rival baja en f1796 y Tan lo toca)."
    },
    {
     "parada": 9,

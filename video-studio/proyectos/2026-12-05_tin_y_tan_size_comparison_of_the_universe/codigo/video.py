@@ -24,7 +24,7 @@ def portada(R):
 
 
 # Golpes y momentos del guion del motor (fotograma de contacto), leídos de eventos.json de la medida en seco
-GOLPES = dict(toque1=128, gancho1=224, empuja=522, coloca2=622, gancho3=692, agarre=878, gancho5=1160, jab1=1476, jab2=1486, gancho7=1548,
+GOLPES = dict(toque1=128, gancho1=224, empuja=522, coloca2=622, gancho3=692, agarre=878, gancho5=1160, jab1=1476, jab2=1486, gancho7=1548, toque8=1842,
               gancho9=1940, remate=2200)
 CIERRE = dict(relevo=2300, rampa=2310, plano=2485, N=2517)
 

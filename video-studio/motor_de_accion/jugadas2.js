@@ -108,11 +108,11 @@ export function banco2(m, ids = ['tin', 'tan', 'duda']) {
   // ------------------------------------------------------------ TOQUE sin daño (bloque A del piloto; regla del Motor: el rival estorba con el cuerpo, nunca con golpe a la cara).
   //   modo 'empuja': dos manos abiertas al pecho, sin estrella ni gotas; quien recibe cede `corre` y aguanta.
   //   modo 'coloca': un toque de fuerza 1 con estrella chica en la punta de la mano; quien recibe se desliza `corre` y vuelve a guardia (no se dobla).
-  const toque = ({ pega, recibe, k, modo = 'coloca', corre = 0.9 }) => {
+  const toque = ({ pega, recibe, k, modo = 'coloca', corre = 0.9, dist = null }) => {          // dist: distancia propia cuando el rival está crecido (la de MEDIDAS2 es para el rival normal)
     const emp = modo === 'empuja', F = FUERZA[1], s = Math.sign(lugar[recibe][0] - lugar[pega][0]) || 1, estadoR = est[recibe];
     exige('toque', pega, ['guardia', 'extendido']); exige('toque', recibe, ['guardia']);
     k = par(k ?? (ultimo[pega] + F.ant + F.quieto + 2));
-    const a = k - F.ant - F.quieto - 2, [xp, yp, zp] = lugar[pega], [xr, yr, zr] = lugar[recibe], xc = xr - s * (emp ? MEDIDAS2.empuja : MEDIDAS2.coloca) * (emp ? 1 : 1), atras = [xp - s * MEDIDAS2.retro, yp, zp], x2 = xr + s * corre;
+    const a = k - F.ant - F.quieto - 2, [xp, yp, zp] = lugar[pega], [xr, yr, zr] = lugar[recibe], xc = xr - s * (dist ?? (emp ? MEDIDAS2.empuja : MEDIDAS2.coloca)), atras = [xp - s * MEDIDAS2.retro, yp, zp], x2 = xr + s * corre;
     quieto(pega, a); pos(pega, [a + F.ant, atras, 'out'], [k - 4, atras], [k, [xc, yp, zp], emp ? 'out' : 'salto'], [k + 6, [xc, yp, zp]]);
     if (emp) pose(pega, [a, G[pega].pose.at(-1)[1]], [a + F.ant, Z2.empujaCarga, 'out'], [k - 4, Z2.empujaCarga], [k, Z2.empuja, 'out'], [k + 6, Z2.empuja]);
     else pose(pega, [a, G[pega].pose.at(-1)[1]], [a + F.ant, Z2.jabCarga, 'out'], [k - 4, Z2.jabCarga], [k - 2, Z2.jabArrastre, 'salto'], [k, Z2.jab, 'salto'], [k + 2, Z2.jabSosten, 'salto'], [k + 6, Z2.jabSosten]);

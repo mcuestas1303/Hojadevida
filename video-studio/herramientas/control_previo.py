@@ -31,6 +31,18 @@ def main():
     r = subprocess.run([sys.executable, str(aqui / 'probar_controles.py')], capture_output=True, text=True, encoding='utf-8', errors='replace')
     pasa = r.returncode == 0; ok = ok and pasa; res['controles_contra_casos_fallidos'] = {'pasa': pasa, 'fallas': [l for l in r.stdout.splitlines() if l.startswith('NO ')]}
     print(('PASA    ' if pasa else 'NO PASA ') + 'los controles siguen viendo los casos fallidos guardados'); [print('   ' + l) for l in res['controles_contra_casos_fallidos']['fallas']]
+    # 0a. la pieza contra la orden del Motor: quién hace cada jugada y las cuentas (herramientas/cruzar_orden.py, del Motor)
+    rec = pdir / 'receta.json'
+    if rec.exists() and (aqui / 'cruzar_orden.py').exists():
+        texto = rec.read_text(encoding='utf-8'); orden = None
+        for c in sorted((aqui.parent / 'comercial').glob('*.cruce.json')):          # la orden cuyo código nombra la receta
+            if (json.load(open(c, encoding='utf-8')).get('codigo') or 'sin-codigo') in texto: orden = c
+        if orden:
+            orden_args = [sys.executable, str(aqui / 'cruzar_orden.py'), str(orden), '--receta', str(rec)] + (['--forma', str(pdir / 'forma.json')] if (pdir / 'forma.json').exists() else [])
+            r = subprocess.run(orden_args, capture_output=True, text=True, encoding='utf-8', errors='replace')
+            pasa = r.returncode == 0; ok = ok and pasa; res['orden'] = {'pasa': pasa, 'fallas': [l.strip() for l in r.stdout.splitlines() if 'NO PASA ·' in l]}
+            print(('PASA    ' if pasa else 'NO PASA ') + 'la receta y las cuentas coinciden con la orden del Motor'); [print('   ' + l[:400]) for l in res['orden']['fallas']]
+        else: print('AVISO   no hay orden cruzable (comercial/*.cruce.json) para este proyecto: se le pide al Motor')
     # 0b. observaciones abiertas de firmas anteriores: las marcadas «bloquea» frenan (antes quedaban en un informe y se olvidaban)
     pen = pdir / '07_revision' / 'pendientes.md'
     if pen.exists():
