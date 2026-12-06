@@ -14,10 +14,10 @@ la calidad que ya te dije que buscamos». Ningún paso sube de nivel sin cumplir
 
 | Paso | Nivel hoy | Costo hoy | Siguiente escalón | Estado |
 |---|---|---|---|---|
-| Barrido de autocompletado y tendencias | 0–2: programas sueltos fuera del repositorio | Sin medir | Subir los programas a `herramientas/` como un solo `barrido.py` con salida fija | Pendiente del Motor |
+| Barrido de autocompletado y tendencias | 0–2: programas sueltos fuera del repositorio | Sin medir | Subir los programas a `herramientas/` como un solo `barrido.py` con salida fija | **Hecho 2026-12-06:** `herramientas/barrido.py` + `comercial/semillas_barrido.json` (Trends «Explorar» sigue a mano) |
 | Lectura de Trends (página, a mano) | 0 | Sin medir | Guion de lectura fijo; conector o clave de API cuando el dueño los tenga | Depende del dueño |
-| Contraste con YouTube | 2: programa suelto | Sin medir | Dentro de `barrido.py` | Pendiente del Motor |
-| Puntuación (7b) | 1: tabla a mano | Sin medir | `puntuar_tema.py`: entra D, M, H, P, E y sale el número (hoy hubo un error de cuenta: 70 por 68) | Pendiente del Motor |
+| Contraste con YouTube | 2: programa suelto | Sin medir | Dentro de `barrido.py` | **Hecho 2026-12-06:** `herramientas/barrido.py` + `comercial/semillas_barrido.json` (Trends «Explorar» sigue a mano) |
+| Puntuación (7b) | 1: tabla a mano | Sin medir | `puntuar_tema.py`: entra D, M, H, P, E y sale el número (hoy hubo un error de cuenta: 70 por 68) | **Hecho 2026-12-06:** `herramientas/puntuar_tema.py` (CSV de candidatos → tabla con hoy/techo, puertas y caducidad) |
 | Comprobación de hechos | 1: tres investigaciones en paralelo con formato fijo | ≈ 0,34 M de tokens los cinco temas (medido hoy) | Reutilizar hojas de hechos entre videos del mismo tema | Hecho una vez |
 | Orden de tanda | 1: plantilla | Sin medir | Que los títulos pasen `revisar_titulo.py` en lote | Hecho una vez |
 | Cierre de tanda | 2: `costo_tanda.py` + plantilla | — | Añadir vistas y suscriptores para sacar costo por resultado | Sin usar todavía |
