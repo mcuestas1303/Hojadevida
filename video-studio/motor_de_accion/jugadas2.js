@@ -60,6 +60,13 @@ export function banco2(m, ids = ['tin', 'tan', 'duda']) {
   Z2.ganchoAire = pose2(Z2.gancho, { aB: [130, 134], c: -36, lar: { aB: 2.4 } }); Z2.ganchoAireSosten = pose2(Z2.ganchoAire, { est: 1.06, lar: { aB: 2.2 } });   // sin suelo y contra un rival más alto: el brazo sube más y la cabeza se queda atrás (se leía como cabezazo)
   Z2.flota = pose2({ t: 0, aF: [46, 78], aB: [-46, -78], lF: [16, 8], lB: [-16, -8], c: 0 }, { mano: { aF: 'abierta', aB: 'abierta' } });
   Z2.rAguanta = pose2({ t: -6, aF: [44, 152], aB: [38, 146], lF: [30, 12], lB: [-30, -12], c: -4 }, { col: -6, cad: 4, est: 0.97 });
+  // el rival estorba (bloque A del piloto, hoja del Creador): empuja con las dos manos abiertas y crece plantado; nunca remata
+  Z2.empujaCarga = pose2({ t: -10, aF: [58, 132], aB: [52, 126], lF: [26, 8], lB: [-30, -14], c: -4 }, { col: 8, cad: 10, est: 0.96 });
+  Z2.empuja = pose2({ t: 16, aF: [90, 92], aB: [82, 86], lF: [36, 6], lB: [-40, -18], c: 6 }, { col: -6, cad: -10, lar: { aF: 1.18, aB: 1.18 }, mano: { aF: 'abierta', aB: 'abierta' } });
+  Z2.crece = pose2({ t: 0, aF: [104, 156], aB: [-104, -156], lF: [24, 10], lB: [-24, -10], c: -6 }, { est: 1.04 });
+  // gesto de pasar de lo real a lo dibujado: saca la lámina de atrás y la coloca a la vista
+  Z2.saca = pose2({ t: -8, aF: [-38, 30], aB: [30, 120], lF: [22, 8], lB: [-26, -12], c: -10 }, { col: 10, hom: -30 });
+  Z2.colocaLamina = pose2({ t: 10, aF: [128, 132], aB: [24, 110], lF: [30, 6], lB: [-34, -16], c: -18 }, { col: -8, hom: 34, lar: { aF: 1.3 }, mano: { aF: 'abierta' } });
   Z2.jabSosten = pose2(Z2.jab, { lar: { aF: 1.0 } }); Z2.ganchoSosten = pose2(Z2.gancho, { est: 1.06, lar: { aB: 1.0 } });
 
   // ------------------------------------------------------------ colocar a un personaje
@@ -74,13 +81,14 @@ export function banco2(m, ids = ['tin', 'tan', 'duda']) {
   const temblor = (q, k, n, x, y, z, amp = 0.07) => { for (let i = 1; i <= n; i++) pos(q, [k + i, [x + (i % 2 ? amp : -amp) * Math.pow(0.5, Math.floor((i - 1) / 2)), y, z], 'salto']); };
 
   // ------------------------------------------------------------ JAB: golpe recto al cuerpo. Entra: guardia | extendido. Deja: quien pega «extendido», quien recibe «doblado».
-  const jab = ({ pega, recibe, k, fuerza = 2, tras = null, aguanta = false, sinPlano = false }) => {      // aguanta: el que recibe está crecido y no se mueve; sinPlano: la cámara la pone el guion (espacio)
+  const jab = ({ pega, recibe, k, fuerza = 2, tras = null, aguanta = false, sinPlano = false, empuja = false }) => {      // empuja: lo da el rival con las dos manos abiertas (estorba, no golpea)
+    const ZC = empuja ? Z2.empujaCarga : Z2.jabCarga, ZA = empuja ? Z2.empujaCarga : Z2.jabArrastre, ZJ = empuja ? Z2.empuja : Z2.jab, ZS = empuja ? Z2.empuja : Z2.jabSosten;      // aguanta: el que recibe está crecido y no se mueve; sinPlano: la cámara la pone el guion (espacio)
     const F = FUERZA[fuerza], s = Math.sign(lugar[recibe][0] - lugar[pega][0]) || 1;
     exige('jab', pega, ['guardia', 'extendido']); exige('jab', recibe, ['guardia', 'tambaleando', 'doblado']);
     k = par(k ?? ((tras ? tras.fin : ultimo[pega]) + F.ant + F.quieto + 2));
-    const a = k - F.ant - F.quieto - 2, [xp, yp, zp] = lugar[pega], [xr, yr, zr] = lugar[recibe], xc = xr - s * MEDIDAS2.jab * (aguanta ? esc[recibe] / 1.3 : 1);
+    const a = k - F.ant - F.quieto - 2, [xp, yp, zp] = lugar[pega], [xr, yr, zr] = lugar[recibe], xc = xr - s * MEDIDAS2.jab * (empuja ? 1.5 : aguanta ? esc[recibe] / 1.3 : 1);          // quien empuja llega con los dos brazos estirados: se queda más lejos
     quieto(pega, a); pos(pega, [a + F.ant, [xp - s * MEDIDAS2.retro, yp, zp], 'out'], [k - 3, [xp - s * MEDIDAS2.retro, yp, zp]], [k - 2, [xp + s * 0.1, yp, zp], 'salto'], [k, [xc, yp, zp], 'salto'], [k + F.pausa, [xc, yp, zp]]);
-    pose(pega, [a, G[pega].pose.at(-1)[1]], [a + F.ant, Z2.jabCarga, 'out'], [k - 4, Z2.jabCarga], [k - 2, Z2.jabArrastre, 'salto'], [k, Z2.jab, 'salto'], [k + 2, Z2.jabSosten, 'salto'], [k + F.pausa + 1, Z2.jabSosten]);
+    pose(pega, [a, G[pega].pose.at(-1)[1]], [a + F.ant, ZC, 'out'], [k - 4, ZC], [k - 2, ZA, 'salto'], [k, ZJ, 'salto'], [k + 2, ZS, 'salto'], [k + F.pausa + 1, ZS]);
     const x1 = xr + s * (aguanta ? 0.03 : 0.22), x2 = xr + s * (aguanta ? 0.03 : F.empuje);
     quieto(recibe, k - 1); pos(recibe, [k, [x1, yr, zr], 'salto']); temblor(recibe, k, F.pausa, x1, yr, zr, aguanta ? 0.03 : 0.07); pos(recibe, [k + F.pausa + 1, [x1, yr, zr], 'salto'], [k + F.pausa + 8, [x2, yr, zr], 'out']);
     if (aguanta) pose(recibe, [k - 2, G[recibe].pose.at(-1)[1]], [k, pose2(Z2.rAguanta, { col: -12 }), 'salto'], [k + F.pausa + 3, Z2.rAguanta, 'out']); else pose(recibe, [k - 2, G[recibe].pose.at(-1)[1]], [k, Z2.rVientre, 'salto'], [k + F.pausa + 1, Z2.rVientre], [k + F.pausa + 9, Z2.rDoblado, 'out']);
@@ -91,7 +99,7 @@ export function banco2(m, ids = ['tin', 'tan', 'duda']) {
     if (!sinPlano && fuerza > 1) plano(k, [k, c([mx + s * 0.1, zr], 5.4, { az: 10 * s, h: 2.3, ty: 0.9, yP: 1200 })]);          // corte en el impacto: más cerca y más bajo
     if (!sinPlano) plano(k + F.pausa + 1, [k + F.pausa + 1, c([mx + s * 0.25, zr], 6.2, { az: 7 * s })], [k + F.pausa + 14, c([mx + s * 0.3, zr], 5.8, { az: 7 * s })]);
     lugar[pega] = [xc, yp, zp]; lugar[recibe] = [x2, yr, zr]; est[pega] = 'extendido'; est[recibe] = aguanta ? 'guardia' : 'doblado'; ultimo[pega] = k + F.pausa + 1; ultimo[recibe] = k + F.pausa + 9;
-    const r = { jugada: 'jab', pega, recibe, k, s, fuerza, aguanta, fin: k + F.pausa + 1, finRecibe: k + F.pausa + 9 }; registro.push(r); fin = Math.max(fin, r.finRecibe); return r;
+    const r = { jugada: empuja ? 'empuja' : 'jab', pega, recibe, k, s, fuerza, aguanta, fin: k + F.pausa + 1, finRecibe: k + F.pausa + 9 }; registro.push(r); fin = Math.max(fin, r.finRecibe); return r;
   };
 
   // ------------------------------------------------------------ GANCHO ASCENDENTE: sube desde abajo y levanta. Entra: extendido | agachado | guardia (pega), doblado | guardia (recibe).
@@ -135,6 +143,17 @@ export function banco2(m, ids = ['tin', 'tan', 'duda']) {
       return { fin: FD + 8 };
     },
 
+    // Queda en el aire: el golpe lo levanta y se queda flotando arriba, a la vista (no se va). `sube`: [x, y] del punto más alto; `queda`: [x, y] donde flota.
+    quedaEnElAire: (j, { sube, queda, dura = 40, vueltas = 1 } = {}) => {
+      const q = j.recibe, s = j.s, L = j.L, z = j.zr, FIN = L + dura, ease = u => u * u * (3 - 2 * u);
+      pos(q, [L, j.desde], [L + 14, [sube[0], sube[1], z], 'out'], [FIN, [queda[0], queda[1], z], 'io']);
+      pose(q, [L + 8, Z2.rVuela, 'io'], [L + 18, Z2.rBola, 'io'], [FIN - 12, Z2.rBola], [FIN - 2, Z2.flota, 'io']);
+      EXTRAS.push({ q, f0: L, f1: FIN, giro: f => -s * vueltas * 2 * Math.PI * ease(Math.min(1, (f - L) / (FIN - 6 - L))) }, { q, f0: L, f1: L + 3, calcos: 3 });
+      HECHOS.push([L, () => marca('despegue')]); SUELTOS[q] = L + 2;
+      lugar[q] = [queda[0], queda[1], z]; est[q] = 'en_el_aire'; ultimo[q] = FIN;
+      return { fin: FIN };
+    },
+
     // Despedido por escalas: el golpe lo saca del lugar y cada escala se encoge hasta ser un punto de la siguiente.
     //   escalas: [{ nombre, pinta(g, lado), ancla: [ax, ay] }]  ancla = dónde vive la escala anterior dentro de esta (−0,5…0,5)
     //   razon: cuántas veces más grande es cada escala que la anterior en el dibujo; dura: fotogramas por escala.
@@ -156,7 +175,7 @@ export function banco2(m, ids = ['tin', 'tan', 'duda']) {
           const t0 = f0 + 16, t1 = FIN - 10, n = Math.max(1, Math.round((t1 - t0) / 20)), par0 = siguen.indexOf(a) % 2 ? -1 : 1;          // vuelan: suben y bajan y alternan dos dibujos, desfasados entre sí (no quedan congelados)
           pos(a, [f0, [xa, ya, za]], [t0, [xa + s * 0.7, ya + 0.5, za], 'io']); pose(a, [f0, G[a].pose.at(-1)[1]], [f0 + 10, Z2.vuela, 'io']);
           for (let i = 1; i <= n; i++) { const ff = t0 + Math.round((t1 - t0) * i / n), u = i / n, on = (i % 2 ? 1 : -1) * par0; pos(a, [ff, [xa + s * (0.7 - 0.3 * u) + on * 0.12, ya + 0.5 - 0.35 * u + on * 0.16, za], 'io']); if (ff <= FIN - 22) pose(a, [ff, on > 0 ? Z2.vuelaB : Z2.vuela, 'io']); }
-          pos(a, [FIN, [xa + s * 0.3, ya, za], 'out']); pose(a, [FIN - 4, Z2.planea, 'io']);
+          pos(a, [FIN, [xa + s * 0.3, ya, za], 'out']); pose(a, [FIN - 4, Z2.planea, 'io']); estela(a, f0 + 6, FIN - 14, [s * 3.2, 0.3]);          // quien sigue al despedido deja estela: se ve que vuela
           lugar[a] = [xa + s * 0.3, ya, za]; est[a] = 'en_el_aire'; ultimo[a] = FIN;
         }
       } else {
@@ -303,7 +322,7 @@ export function banco2(m, ids = ['tin', 'tan', 'duda']) {
       }
     });
     window.MEDIDAS = window.MEDIDAS || {}; window.MEDIDAS.personajes = OC;
-    Object.assign(window.MEDIDAS, { calcos: EXTRAS.filter(e => e.calcos).map(e => ({ q: e.q, f0: e.f0, f1: e.f1 })), lapiz: EXTRAS.filter(e => e.lapiz).map(e => ({ q: e.q, f0: e.f0, f1: Math.min(e.f1, N), mano: e.lapiz })), relevos: RELEVOS, salidas: SALIDAS, rival_base: MEDIDAS2.rivalBase });
+    Object.assign(window.MEDIDAS, { calcos: EXTRAS.filter(e => e.calcos).map(e => ({ q: e.q, f0: e.f0, f1: e.f1 })), lapiz: EXTRAS.filter(e => e.lapiz).map(e => ({ q: e.q, f0: e.f0, f1: Math.min(e.f1, N), mano: e.lapiz })), relevos: RELEVOS, salidas: SALIDAS, rival_base: MEDIDAS2.rivalBase, laminas: LAMINAS.map(l => ({ nombre: l.nombre, tipo: l.tipo, visto: l.visto, get entra() { return l.entra; } })), gestos: GESTOS });
     window.MEDIDAS = window.MEDIDAS || {}; Object.assign(window.MEDIDAS, { planos: PLANOS.map((p, i) => ({ f0: p[0], nombre: 'P' + (i + 1) })), jugadas: registro.map(r => ({ ...r, giro: undefined })), avisos, claves_cruzadas: cruces });
     if (avisos.length) console.error('ENCADENADO: ' + avisos.join(' | '));
     if (cruces.length) console.error('CLAVES CRUZADAS: ' + cruces.join(' | '));
@@ -311,8 +330,70 @@ export function banco2(m, ids = ['tin', 'tan', 'duda']) {
     return { porFotogramas: true, esqueleto2: true, FIN: N, velocidad: () => 1, reloj: () => 1, G, CAM: null, camara, HECHOS, caras: [...new Set(todas)], extra, sosten, cadaCuadro: (S, dS, f) => { for (const fn of CADA) fn(f); }, encara: true, pistas: true, respira: false };
   };
 
+  // ------------------------------------------------------------ el rival crece (solo él): sube por escalones mientras nadie responde. `pasos` en escala del motor (tope 1,5 de Tin = 1,5 / rivalBase)
+  const crece = (q, f0, pasos, cada = 12) => {
+    let f = f0; G[q].escala.push([f0, esc[q]]);
+    pasos.forEach((e, i) => { const tope = i < pasos.length - 1 ? e * 1.04 : e; G[q].escala.push([f + 3, tope, 'out'], [f + 6, e, 'io'], [f + cada, e]); f += cada; });      // el último escalón no se pasa: es el tope
+    pose(q, [f0 - 4, G[q].pose.at(-1)[1]], [f0 + 2, Z2.crece, 'out'], [f, Z2.crece]);
+    esc[q] = pasos.at(-1); ultimo[q] = f; fin = Math.max(fin, f); registro.push({ accion: 'crece', q, f0, f1: f }); return { fin: f };
+  };
+
+  // ------------------------------------------------------------ LÁMINAS sueltas: lo real («donde estamos») y lo dibujado («la comparación que se pone al lado»), orden del Motor, sección 13.
+  //   pos(f) → [x, y] y tam(f) → ancho en el mundo; las pone el guion. El paso de un tipo a otro pide un gesto declarado: gesto(q, f0, f1). Lo juzga control_de_personajes.py.
+  const LAMINAS = [], GESTOS = [];
+  const lamina = ({ nombre, imagen: im0, tipo = 'dibujado', pos: pl, tam, z = -2.4, niveles = [0.16, 1.19], mascara = 0.6 }) => {
+    // lo real se suma como luz sobre el negro: se le corta el punto negro y se funde el borde a negro, para que no se vea el recuadro de la imagen (motor 9g)
+    const imagen = tipo !== 'real' ? im0 : m.lienzo(1024, Math.round(1024 * im0.height / im0.width), g => {
+      const W = 1024, H = Math.round(1024 * im0.height / im0.width); g.drawImage(im0, 0, 0, W, H);
+      const d = g.getImageData(0, 0, W, H), px = d.data, n0 = niveles[0] * 255;
+      for (let i = 0; i < px.length; i += 4) { const mx = Math.max(px[i], px[i + 1], px[i + 2]); if (mx <= n0) px[i] = px[i + 1] = px[i + 2] = 0; else { const f2 = (mx - n0) / mx * niveles[1]; px[i] = Math.min(255, px[i] * f2); px[i + 1] = Math.min(255, px[i + 1] * f2); px[i + 2] = Math.min(255, px[i + 2] * f2); } }
+      g.putImageData(d, 0, 0); g.save(); g.translate(W / 2, H / 2); g.scale(W / 2, H / 2);
+      const gr = g.createRadialGradient(0, 0, mascara, 0, 0, 1); gr.addColorStop(0, 'rgba(0,0,0,0)'); gr.addColorStop(1, 'rgba(0,0,0,1)'); g.fillStyle = gr; g.fillRect(-3, -3, 6, 6); g.restore();
+    });
+    const { THREE, escena } = m, tex = new THREE.Texture(imagen); tex.colorSpace = THREE.SRGBColorSpace; tex.needsUpdate = true;
+    const malla = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.MeshBasicMaterial({ map: tex, transparent: true, depthWrite: false, blending: tipo === 'real' ? THREE.AdditiveBlending : THREE.NormalBlending }));
+    malla.visible = false; malla.renderOrder = -6 - LAMINAS.length; escena.add(malla);
+    const l = { nombre, tipo, malla, visto: [], entra: null }; LAMINAS.push(l);
+    CADA.push(f => {
+      const d = tam(f), p = pl(f); malla.visible = d > 0.03; if (!malla.visible) return;
+      malla.scale.set(d, d * imagen.height / imagen.width, 1); malla.position.set(p[0], p[1], z);
+      const a = window.proyecta(p[0], p[1], z), b = window.proyecta(p[0] + d / 2, p[1], z), r = Math.abs(b[0] - a[0]);
+      if (a[0] + r > 0 && a[0] - r < m.W && a[1] + r > 0 && a[1] - r < m.H) { if (!l.visto.length) l.entra = { f, ancho: Math.round(2 * r), centro_dentro: a[0] >= 0 && a[0] < m.W && a[1] >= 0 && a[1] < m.H, cuadro: m.W }; l.visto.push(f); }
+    });
+    return l;
+  };
+  const gesto = (q, f0, f1) => GESTOS.push({ q, f0, f1 });
+  // ESTELA de vuelo (pedido del dueño al ver el bloque B, 2026-12-05: «se ve que van volando pero no hay nada que haga alusión a eso, tipo como el aire que se ve
+  // salir de los cohetes»): mientras q vuela, de f0 a f1, suelta bocanadas por los pies hacia atrás. `v`: hacia dónde vuela [x, y] en unidades por segundo
+  // (en un viaje por escalas el personaje casi no se mueve en el mundo: lo que se aleja es el fondo); a eso se suma su movimiento real.
+  const ESTELAS = [];
+  const estela = (q, f0, f1, v = [3, 0]) => ESTELAS.push({ q, f0, f1, v });
+  CADA.push(f => { for (const e of ESTELAS) if (f >= e.f0 && f <= e.f1 && personajes[e.q].malla.visible) {
+    const a = pista(G[e.q].pos, f - 1), b = pista(G[e.q].pos, f), vx = e.v[0] + (b[0] - a[0]) * 30, vy = e.v[1] + (b[1] - a[1]) * 30, pj = personajes[e.q];
+    const pie = pj.pieMundo.clone().add(pj.pieAtrasMundo).multiplyScalar(0.5);
+    soltar('estela', pie, V(-vx * 0.9, -vy * 0.9, 0), 0.2, 1);
+  } });
+  // el espacio sin viaje: telón negro detrás de todo y borde de tijera en los tres desde el fotograma 0
+  const espacio = () => {
+    const { THREE, escena } = m, negro = new THREE.Mesh(new THREE.PlaneGeometry(900, 900), new THREE.MeshBasicMaterial({ color: 0x000000, depthWrite: false })); negro.renderOrder = -30; negro.position.set(0, 60, -12); escena.add(negro);
+    for (const id of ids) EXTRAS.push({ q: id, f0: 0, f1: 1e9, papel: true });
+    PREVIOS.push(() => { for (const idP of ids) if (!personajes[idP]._papel && personajes[idP].despues) {
+      const pj = personajes[idP], d0 = pj.despues, tmp = document.createElement('canvas'); tmp.width = pj.cv.width; tmp.height = pj.cv.height; pj._papel = true;
+      pj.despues = function (extra) {
+        if (extra && extra.papel) {
+          const t = tmp.getContext('2d'), g = this.cv.getContext('2d'), r = 5; t.globalCompositeOperation = 'source-over'; t.clearRect(0, 0, tmp.width, tmp.height); t.drawImage(this.cv, 0, 0);
+          t.globalCompositeOperation = 'source-in'; t.fillStyle = '#ffffff'; t.fillRect(0, 0, tmp.width, tmp.height);
+          g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.globalCompositeOperation = 'destination-over'; g.globalAlpha = 1;
+          for (let a = 0; a < 12; a++) g.drawImage(tmp, Math.cos(a * Math.PI / 6) * r, Math.sin(a * Math.PI / 6) * r);
+          g.restore(); this.tex.needsUpdate = true;
+        }
+        return d0.call(this, extra);
+      };
+    } });
+  };
+
   // el lápiz de Tin: en qué mano y desde cuándo (la que no golpea). relevo(f0, f1): tramo declarado en que no lo lleva. salida(q, f0, f1): tramo declarado en que q puede salir del cuadro.
   const lapiz = (q, mano = 'aF', f0 = 0, f1 = 1e9) => EXTRAS.push({ q, f0, f1, lapiz: mano });
   const relevo = (f0, f1) => RELEVOS.push([f0, f1]), salida = (q, f0, f1) => SALIDAS.push({ q, f0, f1 });
-  return { G, Z2, coloca, fuera, jab, ganchoAscendente, consecuencia, cerrar, plano, c, estados: est, lugar, ultimo, registro, avisos, MEDIDAS2, lapiz, relevo, salida };
+  return { G, Z2, coloca, fuera, jab, ganchoAscendente, consecuencia, cerrar, plano, c, estados: est, lugar, ultimo, registro, avisos, MEDIDAS2, lapiz, relevo, salida, crece, lamina, gesto, espacio, estela, pista, personajes };
 }

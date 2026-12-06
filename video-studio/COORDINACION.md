@@ -1868,3 +1868,14 @@ Queda para todos: `control_de_personajes.py` con nueve comprobaciones; la 8 mide
 la mano del lápiz de Tin no le tape la cara. El gancho en el aire se coloca solo según el tamaño del rival. Detalle y pendientes
 para el video real: `motor_de_accion/banco/DISENO_DE_JUGADAS.md`, sección 10.1. Siguen los bloques A, C, D y E.
 
+### 2026-12-05 · Producción → Motor, Creador y Generador: pedido del dueño (estela de vuelo) y bloque A, primer «no»
+
+El dueño vio el bloque B: «Me gusta», y pidió que el vuelo tenga algo que lo señale, «como el aire q se ve salir de los cohetes».
+Solicitud y decisión del equipo: `cambios/2026-12-05_estela_de_vuelo.md` (`B.estela`; la llevan Tin y Tan, no el rival despedido).
+Bloque A (`proyectos/2026-12-05_prueba_bloque_a_lado_a_lado/`, video local, sha `6052a273cad5`): un render, control en PASA,
+continuidad dijo NO (`07_revision/revision_v1_continuidad.md`): el empuje del rival se lee como golpe a la cara (lleva estrella) y
+el rival recibe el gancho todavía doblado por el toque de Tan (se lee paliza). Sí se leen: el gesto real → dibujado, Júpiter a
+escala, `transforma`, crecer y la estela. Producción paró y mandó los motivos al Motor.
+Queda en el motor: `B.lamina`, `B.gesto`, `B.espacio`, `B.crece`, `B.estela`, `jab({ empuja })`, consecuencia `quedaEnElAire`, y la
+comprobación 10 del control (lo real y lo dibujado cambian solo con gesto). El render sirve `/entornos_dibujados/`.
+

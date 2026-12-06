@@ -18,6 +18,9 @@ lo que mide `motor_de_accion/jugadas2.js` sobre la silueta dibujada de cada pers
      recibe (a menos de 0,35 radios de cabeza) el puño se ve fuera de la cabeza de quien pega (en el gancho, a 2 radios o más del centro) y las cabezas no se tocan, para que no se lea
      cabezazo (segundo «no» de continuidad: gancho al aire);
   9. la mano del lápiz de Tin no queda sobre su propia cara (más de 1,15 radios del centro de la cabeza), fuera de un golpe o de un relevo.
+ 10. lo real y lo dibujado no se cambian sin gesto (regla del piloto, orden del Motor, sección 13): el primer fotograma en que se ve una lámina de
+     un tipo (real o dibujado) que no estaba en el fotograma anterior cae dentro de un gesto declarado por el guion (`B.gesto(q, f0, f1)`), y
+     ninguna lámina aparece ya grande: entra con menos de 0,15 del ancho del cuadro o desde fuera del cuadro (por movimiento, no por corte).
 Sale con 0 si todo pasa y con 1 si algo falla. No reemplaza a los oficios: no ve lectura, intención ni gusto.
 """
 import json, math, pathlib, sys
@@ -125,6 +128,22 @@ def main():
         h = d['m'] if act[-1]['mano'] == 'aF' else d['mb']
         if math.hypot(h[0] - d['c'][0], h[1] - d['c'][1]) <= 1.15 * d['r']: sobre.append(p['f'])
     linea(not sobre, 'mano del lápiz de Tin fuera de su cara: ' + ('siempre' if not sobre else 'encima en ' + tramos(sobre)))
+
+    # 10. real <-> dibujado solo con gesto
+    lams, gestos = med.get('laminas', []), med.get('gestos', [])
+    if lams:
+        tipos = lambda f: {l['tipo'] for l in lams if f in l['_v']}
+        for l in lams: l['_v'] = set(l['visto'])
+        malos = []
+        for f in range(max(f0, 1), f1 + 1):
+            nuevos = tipos(f) - tipos(f - 1)
+            for tp in nuevos:
+                if not any(g['f0'] <= f <= g['f1'] for g in gestos): malos.append(f'aparece lo {tp} en f{f} sin gesto declarado')
+        for l in lams:
+            e = l.get('entra')
+            if not e or e['f'] == 0 or not dentro(e['f']): continue
+            if e['ancho'] > 0.15 * e['cuadro'] and e['centro_dentro']: malos.append(f"«{l['nombre']}» aparece de golpe en f{e['f']} con {e['ancho']} px de ancho")
+        linea(not malos, 'lo real y lo dibujado cambian solo con gesto: ' + (f"sí ({len(lams)} láminas, {len(gestos)} gestos)" if not malos else '; '.join(malos)))
 
     print('CONTROL DE PERSONAJES: ' + ('PASA' if ok else 'NO PASA'))
     sys.exit(0 if ok else 1)
