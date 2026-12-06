@@ -14,11 +14,15 @@ lo que mide `motor_de_accion/jugadas2.js` sobre la silueta dibujada de cada pers
   5. Tin lleva el lápiz en todo fotograma en que se le ve, salvo en un relevo declarado (`B.relevo(f0, f1)`);
   6. a Tin y a Tan se les ve al menos una mano: fuera de su propia cabeza y separada de sus piernas;
   7. ninguna cabeza salta más de 1,2 radios de un fotograma al siguiente fuera de un golpe (de k-6, la anticipación, a k+3) o de un despegue.
+  8. todo golpe de fuerza 2 o 3 conecta: en el fotograma de contacto el puño que pega y su estrella quedan sobre la silueta dibujada del que
+     recibe (a menos de 0,35 radios de cabeza) el puño se ve fuera de la cabeza de quien pega (en el gancho, a 2 radios o más del centro) y las cabezas no se tocan, para que no se lea
+     cabezazo (segundo «no» de continuidad: gancho al aire);
+  9. la mano del lápiz de Tin no queda sobre su propia cara (más de 1,15 radios del centro de la cabeza), fuera de un golpe o de un relevo.
 Sale con 0 si todo pasa y con 1 si algo falla. No reemplaza a los oficios: no ve lectura, intención ni gusto.
 """
 import json, math, pathlib, sys
 
-TOPE_RIVAL, MAX_CALCOS, MIN_CELDAS = 1.5, 4, 2
+TOPE_RIVAL, MAX_CALCOS, MIN_CELDAS, TOPE_CONTACTO = 1.5, 4, 2, 0.35
 
 
 def tramos(fs):
@@ -99,6 +103,28 @@ def main():
             d = math.hypot(b[q]['c'][0] - a[q]['c'][0], b[q]['c'][1] - a[q]['c'][1])
             if d > 1.2 * b[q]['r'] and not libre(b['f'], q): malos.setdefault(q, []).append(b['f'])
     linea(not malos, 'saltos de cabeza de un fotograma fuera de un golpe: ' + ('ninguno' if not malos else '; '.join(f'{q} en {tramos(v)}' for q, v in malos.items())))
+
+    # 8. golpe conecta
+    con = [c for c in oc.get('contactos', []) if dentro(c['f'])]; fuertes = [j for j in jug if j.get('fuerza', 0) >= 2 and dentro(j['k'])]
+    malos = [f"{j['jugada']} de {j['pega']} en f{j['k']}: sin medir" for j in fuertes if not any(c['f'] == j['k'] and c['pega'] == j['pega'] for c in con)]
+    for c in con:
+        tope = TOPE_CONTACTO * c['radio']
+        if c['dist'] > tope or c['dist_estrella'] > tope: malos.append(f"{c['jugada']} de {c['pega']} en f{c['f']}: puño a {c['dist']} px y estrella a {c['dist_estrella']} px de {c['recibe']} (tope {tope:.0f})")
+        if c['puno_a_cabeza'] < (2.0 if c['jugada'] == 'gancho_ascendente' else 1.15) * c['radio']: malos.append(f"{c['jugada']} de {c['pega']} en f{c['f']}: el puño queda sobre su propia cabeza o pegado a ella ({c['puno_a_cabeza']} px, radio {c['radio']})")
+        if c.get('entre_cabezas', 99) < 0.5 * c['radio']: malos.append(f"{c['jugada']} de {c['pega']} en f{c['f']}: las cabezas se tocan (hueco de {c['entre_cabezas']} px): se lee cabezazo")
+    bien = ('todos (' + ', '.join(f"f{c['f']}: puño a {c['dist']} px, estrella a {c['dist_estrella']} px" for c in con) + ')') if con else 'no hay ninguno en el tramo'
+    linea(not malos, 'golpes de fuerza 2 y 3 que conectan: ' + (bien if not malos else '; '.join(malos)))
+
+    # 9. la mano del lápiz fuera de la cara
+    sobre = []
+    for p in pistas:
+        d = p.get('tin')
+        if not dentro(p['f']) or not d or not d.get('v'): continue
+        act = [l for l in lap if l['f0'] <= p['f'] <= l['f1']]
+        if not act or any(a <= p['f'] <= b for a, b in rel) or any('tin' in (j['pega'], j['recibe']) and j['k'] - 6 <= p['f'] <= j['k'] + 3 for j in jug): continue
+        h = d['m'] if act[-1]['mano'] == 'aF' else d['mb']
+        if math.hypot(h[0] - d['c'][0], h[1] - d['c'][1]) <= 1.15 * d['r']: sobre.append(p['f'])
+    linea(not sobre, 'mano del lápiz de Tin fuera de su cara: ' + ('siempre' if not sobre else 'encima en ' + tramos(sobre)))
 
     print('CONTROL DE PERSONAJES: ' + ('PASA' if ok else 'NO PASA'))
     sys.exit(0 if ok else 1)

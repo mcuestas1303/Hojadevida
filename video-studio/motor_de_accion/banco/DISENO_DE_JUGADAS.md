@@ -187,3 +187,25 @@ declarado; al menos una mano de Tin y de Tan a la vista; ninguna cabeza salta m�
 (k−6 a k+3) o de un despegue. Va junto a `control_empalme.py`, antes de pedir firmas. No ve lectura ni intención.
 
 Pendiente anotado (decisión del Motor, no se toca ahora): la llegada a la Vía Láctea se lee débil (termina en ≈ 10 % del ancho).
+
+### 10.1 Tercer intento (2026-12-05): el golpe conecta y lo mide un programa
+
+- **Qué falló:** tras bajar al rival a su tope y alejar a Tin para el relevo, el gancho quedó a ≈ 130 px del rival; la estrella salía
+  junto a la cara de Tin. Ningún control lo veía.
+- **Control (para toda jugada de fuerza 2 o 3, no solo este gancho):** en el fotograma de contacto `jugadas2.js` mide del puño que
+  pega y de su estrella a la silueta dibujada del que recibe, del puño a la cabeza de quien pega y el hueco entre las dos cabezas
+  (`MEDIDAS.personajes.contactos`). `control_de_personajes.py`, comprobación 8: puño y estrella a 0,35 radios de cabeza o menos; puño
+  fuera de la cabeza de quien pega (en el gancho, a 2 radios o más: si no, el brazo se esconde detrás de la cabeza); cabezas
+  separadas por medio radio o más (si se tocan, se lee cabezazo). Un golpe fuerte sin medida también es «no pasa».
+- **Gancho en el aire:** `ganchoAscendente` coloca solo a quien pega: `MEDIDAS2.ganchoAire` guarda dónde queda el puño respecto al
+  cuerpo (`mano`) y dónde queda el mentón del que recibe por unidad de escala (`menton`). Vale para un rival de cualquier tamaño.
+  La pose `ganchoAire` lleva el brazo de atrás a ≈ 45° hacia adelante y arriba, y largo (2,4): con la cabeza grande de los palitos un
+  brazo corto o vertical no se ve. Si se cambia la pose, se vuelve a medir `mano` en seco. La versión con suelo no cambió.
+- **Comprobación 9:** la mano del lápiz de Tin no queda sobre su cara fuera de un golpe o un relevo. En `vuela`, `vuelaB` y
+  `vuelaSube` la mano del lápiz va abajo; la que sube es la libre.
+- **Despedido que llega:** vuela a unos desde el despegue (`SUELTOS`); el sostén a doses queda para la pelea.
+- **Tras el gancho** quien pegó queda bajo el rival: el guion lo retira antes del viaje (`lugar.tin`), o se monta sobre el despedido.
+- **Resultado:** continuidad aprobó a la tercera y firmaron los otros cuatro; puerta PASA. Pendiente para el video real (no
+  bloqueó): vuelo de Tin y Tan aún rígido, rival quieto al llegar, el evento se marca un fotograma antes del impacto visible, las
+  paradas del viaje sin marca visual en su fotograma, la estrella tapa el puño, y exportar en rango tv (`yuv420p`).
+

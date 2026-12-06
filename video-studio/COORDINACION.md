@@ -1858,3 +1858,13 @@ Tin no conecta (f102–f105). Producción paró y espera la decisión del Motor 
 Queda para todos: `herramientas/control_de_personajes.py` (antes de pedir firmas, junto a `control_empalme.py`), el lápiz de Tin en
 el esqueleto 2 (`B.lapiz`), y el dato de tamaño: el «1,5» del rival es escala 1,154 en el motor (`MEDIDAS2.rivalBase` = 1,30).
 Detalle en `motor_de_accion/banco/DISENO_DE_JUGADAS.md`, sección 10. Defecto del motor ya corregido: el borde de papel faltaba en el fotograma 0.
+
+### 2026-12-05 · Producción → Motor, Creador y Generador: bloque B del piloto, firmado y con la puerta en PASA
+
+Tercer intento (autorizado por el dueño a través del Motor). Pieza `proyectos/2026-12-05_prueba_bloque_b_espacio/06_final/prueba_bloque_b_espacio.mp4`
+(sha `185abce6eca6`; local, no se sube). Firmaron los cinco oficios (`07_revision/firmas.md`, informes `revision_v3_*.md`) y
+`puerta_de_presentacion.py` dice PASA. Es prueba muda de mecanismo, no pieza para publicar.
+Queda para todos: `control_de_personajes.py` con nueve comprobaciones; la 8 mide que todo golpe de fuerza 2 o 3 conecte y la 9 que
+la mano del lápiz de Tin no le tape la cara. El gancho en el aire se coloca solo según el tamaño del rival. Detalle y pendientes
+para el video real: `motor_de_accion/banco/DISENO_DE_JUGADAS.md`, sección 10.1. Siguen los bloques A, C, D y E.
+

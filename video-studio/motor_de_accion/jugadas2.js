@@ -17,7 +17,7 @@ import { pose2 } from './esqueleto2.js';
 export const ESTADOS = ['guardia', 'agachado', 'extendido', 'en_el_aire', 'tambaleando', 'doblado', 'en_el_suelo', 'de_espaldas'];
 // Tiempos por fuerza (banco/DISENO_DE_JUGADAS.md, sección 3): anticipación, pausa quieta, pausa de impacto, retroceso del que recibe
 const FUERZA = { 1: { ant: 4, quieto: 2, pausa: 1, empuje: 0.25, estrella: 0.3 }, 2: { ant: 8, quieto: 6, pausa: 3, empuje: 0.6, estrella: 0.42 }, 3: { ant: 8, quieto: 6, pausa: 4, empuje: 0.8, estrella: 0.55 } };
-export const MEDIDAS2 = { jab: 0.84, gancho: 0.34, retro: 0.2, carril: 0.4, rivalBase: 1.30 };   // rivalBase: a escala 1 el rival de pie con rizo mide 1,30 veces a Tin de pie (guiones/calibra_tamano.js, 341 px contra 262). El «1,5» de la hoja del Creador es escala 1,15; el «1,25 de siempre», 0,96.   // distancias medidas en la prueba del 2026-12-05 (u)
+export const MEDIDAS2 = { jab: 0.84, gancho: 0.34, retro: 0.2, carril: 0.4, rivalBase: 1.30, ganchoAire: { mano: [0.946, 1.913], menton: [-0.12, 1.355], temblor: 0.05 } };   // rivalBase: a escala 1 el rival de pie con rizo mide 1,30 veces a Tin de pie (guiones/calibra_tamano.js, 341 px contra 262). El «1,5» de la hoja del Creador es escala 1,15; el «1,25 de siempre», 0,96.   // distancias medidas en la prueba del 2026-12-05 (u)
 
 // Carga una imagen para una parada real o un objeto de paso (el guion debe ser async y esperar esto antes de llamar a la consecuencia).
 export const cargarImagen = url => new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => no(new Error('no carga ' + url)); i.src = url; });
@@ -53,11 +53,11 @@ export function banco2(m, ids = ['tin', 'tan', 'duda']) {
     rRebote: pose2(P.caido, { col: 30, lF: [60, 110], lB: [70, 40] }),
   };
   // vuelo y espacio (piloto del universo, hoja del Creador 2026-12-05): intención de la hoja, escritas para este esqueleto
-  Z2.vuela = pose2({ t: 74, aF: [66, 84], aB: [50, 68], lF: [-84, -88], lB: [-74, -82], c: -44 }, { col: -10, mano: { aB: 'abierta' } });          // los brazos van por debajo de la cabeza, no sobre la cara (continuidad, 2026-12-05)
-  Z2.vuelaB = pose2({ t: 70, aF: [58, 92], aB: [56, 58], lF: [-76, -98], lB: [-84, -70], c: -38 }, { col: -14, mano: { aB: 'abierta' } });         // segundo dibujo del vuelo: alterna con `vuela` para que el viaje no quede congelado
-  Z2.vuelaSube = pose2({ t: 22, aF: [150, 166], aB: [20, 60], lF: [-8, -40], lB: [-26, -70], c: -14 }, { col: -8, est: 1.05 });
+  Z2.vuela = pose2({ t: 74, aF: [26, 60], aB: [50, 68], lF: [-84, -88], lB: [-74, -82], c: -44 }, { col: -10, mano: { aB: 'abierta' } });          // los brazos van por debajo de la cabeza, no sobre la cara (continuidad, 2026-12-05)
+  Z2.vuelaB = pose2({ t: 70, aF: [20, 68], aB: [56, 58], lF: [-76, -98], lB: [-84, -70], c: -38 }, { col: -14, mano: { aB: 'abierta' } });         // segundo dibujo del vuelo: alterna con `vuela` para que el viaje no quede congelado
+  Z2.vuelaSube = pose2({ t: 22, aF: [24, 62], aB: [150, 166], lF: [-8, -40], lB: [-26, -70], c: -14 }, { col: -8, est: 1.05 });
   Z2.planea = pose2({ t: 46, aF: [16, 58], aB: [-10, 36], lF: [-52, -66], lB: [-40, -58], c: -30 }, { col: -6 });          // brazos a la vista bajo el torso
-  Z2.ganchoAire = pose2(Z2.gancho, { aB: [132, 148], c: -28, lar: { aB: 1.36 } }); Z2.ganchoAireSosten = pose2(Z2.ganchoAire, { est: 1.06, lar: { aB: 1.12 } });   // sin suelo y contra un rival más alto: el brazo sube más y la cabeza se queda atrás (se leía como cabezazo)
+  Z2.ganchoAire = pose2(Z2.gancho, { aB: [130, 134], c: -36, lar: { aB: 2.4 } }); Z2.ganchoAireSosten = pose2(Z2.ganchoAire, { est: 1.06, lar: { aB: 2.2 } });   // sin suelo y contra un rival más alto: el brazo sube más y la cabeza se queda atrás (se leía como cabezazo)
   Z2.flota = pose2({ t: 0, aF: [46, 78], aB: [-46, -78], lF: [16, 8], lB: [-16, -8], c: 0 }, { mano: { aF: 'abierta', aB: 'abierta' } });
   Z2.rAguanta = pose2({ t: -6, aF: [44, 152], aB: [38, 146], lF: [30, 12], lB: [-30, -12], c: -4 }, { col: -6, cad: 4, est: 0.97 });
   Z2.jabSosten = pose2(Z2.jab, { lar: { aF: 1.0 } }); Z2.ganchoSosten = pose2(Z2.gancho, { est: 1.06, lar: { aB: 1.0 } });
@@ -101,7 +101,10 @@ export function banco2(m, ids = ['tin', 'tan', 'duda']) {
     exige('gancho ascendente', pega, ['extendido', 'agachado', 'guardia']); exige('gancho ascendente', recibe, ['doblado', 'guardia', 'tambaleando']);
     const desde = Math.max(tras ? tras.fin : 0, ultimo[pega], G[pega].pos.length ? G[pega].pos.at(-1)[0] : 0);          // nunca antes de la última clave ya escrita (el guion pudo moverlo a mano)
     k = par(k ?? (desde + F.ant + F.quieto));
-    const [xp, yp, zp] = lugar[pega], [xr, yr, zr] = lugar[recibe], xa = xp + s * 0.2, xk = xa + s * 0.3, AT = k + 18, L = k + 2, aire = yp > 1;      // aire: sin suelo, no aterriza ni levanta polvo
+    const [xp0, yp0, zp] = lugar[pega], [xr, yr, zr] = lugar[recibe], GA = MEDIDAS2.ganchoAire, enAire = yp0 > 1;
+    // en el aire el rival puede ser más alto: quien pega se coloca para que el puño de atrás llegue al mentón (medidas tomadas en seco; lo comprueba «golpe conecta» del control de personajes)
+    const xp = enAire ? xr + GA.temblor + s * GA.menton[0] * esc[recibe] - s * GA.mano[0] - s * 0.5 : xp0, yp = enAire ? yr + GA.menton[1] * esc[recibe] - GA.mano[1] - 0.26 : yp0;
+    const xa = xp + s * 0.2, xk = xa + s * 0.3, AT = k + 18, L = k + 2, aire = lugar[pega][1] > 1;      // aire: sin suelo, no aterriza ni levanta polvo
     quieto(pega, desde); pos(pega, [k - F.quieto, [xa, yp, zp], 'io'], [k - 3, [xa, yp, zp]], [k - 2, [xa + s * 0.1, yp + 0.05, zp], 'salto'], [k, [xk, yp + 0.26, zp], 'salto'], [k + 2, [xk, yp + 0.26, zp]], [k + 8, [xk + s * 0.08, yp + 0.6, zp], 'out'], [AT, [xk + s * 0.14, yp + (aire ? 0.3 : 0), zp], aire ? 'io' : 'in']);
     pose(pega, [desde, G[pega].pose.at(-1)[1]], [k - F.quieto, Z2.ganchoCarga, 'io'], [k - 4, Z2.ganchoCarga], [k - 2, Z2.ganchoArrastre, 'salto'], [k, aire ? Z2.ganchoAire : Z2.gancho, 'salto'], [k + 2, aire ? Z2.ganchoAireSosten : Z2.ganchoSosten, 'salto'], [k + 10, aire ? Z2.ganchoAireSosten : Z2.ganchoSosten], ...(aire ? [[AT + 6, Z2.vuelaSube, 'io']] : [[AT, Z2.aterriza, 'in'], [AT + 4, Z2.aterriza], [AT + 14, Z2.guardia, 'out']]));
     G[pega].cara.push([k + 2, 'eureka']);
@@ -115,6 +118,7 @@ export function banco2(m, ids = ['tin', 'tan', 'duda']) {
   };
 
   // ------------------------------------------------------------ CONSECUENCIAS: lo que el golpe provoca. Reciben el resultado de la jugada (quién quedó en el aire, desde dónde, hacia qué lado).
+  const SUELTOS = {};          // desde qué fotograma un despedido deja el sostén a doses
   const CONSECUENCIAS = {
     // Cae, rebota y derrapa; el suelo queda marcado. Deja a quien recibe «en_el_suelo».
     caeYRebota: (j, { alcance = 2.2, altura = 2.5 } = {}) => {
@@ -146,7 +150,7 @@ export function banco2(m, ids = ['tin', 'tan', 'duda']) {
       const xe = x0 + s * 1.3, e0 = esc[q], real = escalas.some(e => e.imagen), ease = u => u * u * (3 - 2 * u);
       if (llega) {
         pos(q, [L, j.desde], [S0 + 10, [x0 + s * vuelo[0][0], altura + vuelo[0][1], z], 'out'], [FIN - 12, [x0 + s * vuelo[1][0], altura + vuelo[1][1], z], 'io'], [FIN, [x0 + s * vuelo[2][0], altura + vuelo[2][1], z], 'out']);
-        pose(q, [L + 8, Z2.rVuela, 'out'], [S0 + 14, Z2.rBola, 'io'], [FIN - 30, Z2.rBola], [FIN - 8, Z2.flota, 'io']);
+        pose(q, [L + 8, Z2.rVuela, 'io'], [S0 + 14, Z2.rBola, 'io'], [FIN - 30, Z2.rBola], [FIN - 8, Z2.flota, 'io']); SUELTOS[q] = L + 2;
         for (const a of siguen) {          // vuelan detrás y llegan con él
           const [xa, ya, za] = lugar[a], f0 = Math.max(L + 10, ultimo[a] + 1);
           const t0 = f0 + 16, t1 = FIN - 10, n = Math.max(1, Math.round((t1 - t0) / 20)), par0 = siguen.indexOf(a) % 2 ? -1 : 1;          // vuelan: suben y bajan y alternan dos dibujos, desfasados entre sí (no quedan congelados)
@@ -262,7 +266,7 @@ export function banco2(m, ids = ['tin', 'tan', 'duda']) {
     PLANOS.sort((a, b) => a[0] - b[0]); HECHOS.sort((a, b) => a[0] - b[0]);
     const extra = (id, f) => { for (const fn of PREVIOS) fn(); let o = null; for (const e of EXTRAS) if (e.q === id && f >= e.f0 && f <= e.f1) { o = o || {}; if (e.calcos) o.calcos = e.calcos; if (e.arco) o.arco = e.arco; if (e.giro) o.giro = e.giro(f); if (e.papel) o.papel = true; if (e.lapiz) o.lapiz = e.lapiz; } return o; };
     const peleaFin = Math.max(...registro.filter(r => r.k).map(r => r.k + 60), 0), k0 = Math.min(...registro.filter(r => r.k).map(r => r.k));
-    const sosten = (id, f) => (f >= k0 - 16 && f <= peleaFin) ? Math.floor(f / 2) * 2 : f;
+    const sosten = (id, f) => (f >= k0 - 16 && f <= peleaFin && !(SUELTOS[id] !== undefined && f >= SUELTOS[id])) ? Math.floor(f / 2) * 2 : f;
     const camara = (f, cam) => {
       let p = PLANOS[0]; for (const w of PLANOS) if (f >= w[0]) p = w;
       const v = pista(p[1], f), a = v.az * Math.PI / 180, foco = (m.H / 2) / Math.tan(v.fov * Math.PI / 360);
@@ -272,23 +276,31 @@ export function banco2(m, ids = ['tin', 'tan', 'duda']) {
     };
     // CONTROL DE PERSONAJES (motor, ciclo de abaratar 2026-12-05): la silueta dibujada de cada uno (con su giro), llevada a pantalla en celdas de 20 px.
     // Mide quién se sale del cuadro, quién se monta sobre quién y cuánto mide cada uno; lo juzga herramientas/control_de_personajes.py antes de las firmas.
-    const OC = { celda: 20, fuera: [], solape: [], alto: [] }, chico = document.createElement('canvas'); chico.width = chico.height = 64;
+    const OC = { celda: 20, fuera: [], solape: [], alto: [], contactos: [] }, chico = document.createElement('canvas'); chico.width = chico.height = 64;
     const gch = chico.getContext('2d', { willReadFrequently: true }), vv = new m.THREE.Vector3();
     CADA.push(f => {
-      const nx = Math.ceil(m.W / OC.celda), mapas = {}, altos = { f }; m.camara.updateMatrixWorld();
+      const nx = Math.ceil(m.W / OC.celda), mapas = {}, altos = { f }, puntos = {}, mide = registro.some(r => r.k === f && r.fuerza >= 2); m.camara.updateMatrixWorld();
       for (const q of ids) {
         const pj = personajes[q]; if (!pj.malla.visible || !pj.cv) continue;
         gch.clearRect(0, 0, 64, 64); gch.drawImage(pj.cv, 0, 0, 64, 64); const d = gch.getImageData(0, 0, 64, 64).data; pj.malla.updateMatrixWorld();
-        const set = new Set(); let fu = 0, n = 0, y0 = 1e9, y1 = -1e9, x0 = 1e9, x1 = -1e9;
+        const set = new Set(), pts = mide ? (puntos[q] = []) : null; let fu = 0, n = 0, y0 = 1e9, y1 = -1e9, x0 = 1e9, x1 = -1e9;
         for (let jj = 0; jj < 64; jj++) for (let ii = 0; ii < 64; ii++) if (d[(jj * 64 + ii) * 4 + 3] > 40) {
           n++; vv.set((ii + 0.5) / 64 - 0.5, 0.5 - (jj + 0.5) / 64, 0).applyMatrix4(pj.malla.matrixWorld).project(m.camara);
-          const x = (vv.x + 1) / 2 * m.W, y = (1 - vv.y) / 2 * m.H; y0 = Math.min(y0, y); y1 = Math.max(y1, y); x0 = Math.min(x0, x); x1 = Math.max(x1, x);
+          const x = (vv.x + 1) / 2 * m.W, y = (1 - vv.y) / 2 * m.H; y0 = Math.min(y0, y); y1 = Math.max(y1, y); x0 = Math.min(x0, x); x1 = Math.max(x1, x); if (pts) pts.push([x, y]);
           if (x < 0 || y < 0 || x >= m.W || y >= m.H) fu++; else set.add(Math.floor(y / OC.celda) * nx + Math.floor(x / OC.celda));
         }
         mapas[q] = set; altos[q] = [Math.round(x1 - x0), Math.round(y1 - y0)]; if (fu) OC.fuera.push({ f, quien: q, celdas: fu, de: n });
       }
       const qs = Object.keys(mapas); for (let a = 0; a < qs.length; a++) for (let b = a + 1; b < qs.length; b++) { let n = 0; for (const v of mapas[qs[a]]) if (mapas[qs[b]].has(v)) n++; if (n) OC.solape.push({ f, a: qs[a], b: qs[b], celdas: n }); }
       OC.alto.push(altos);
+      for (const r of registro) if (r.k === f && r.fuerza >= 2 && puntos[r.recibe]) {          // GOLPE CONECTA: del puño que pega (y de su estrella) a la silueta dibujada del que recibe, en el fotograma de contacto
+        const pj = personajes[r.pega], rc = personajes[r.recibe], gancho = r.jugada === 'gancho_ascendente', mano = (gancho ? pj.manoAtrasMundo : pj.manoMundo).clone();
+        const pm = window.proyecta(mano.x, mano.y, mano.z), pe = window.proyecta(mano.x + r.s * (gancho ? 0.2 : 0.12), mano.y + (gancho ? 0.12 : 0), mano.z), cab = window.proyecta(pj.cabezaMundo.x, pj.cabezaMundo.y, pj.cabezaMundo.z), tope = window.proyecta(pj.cabezaMundo.x, pj.cabezaMundo.y + pj.radioCabeza, pj.cabezaMundo.z);
+        let d = 1e9, de = 1e9; for (const [x, y] of puntos[r.recibe]) { d = Math.min(d, Math.hypot(x - pm[0], y - pm[1])); de = Math.min(de, Math.hypot(x - pe[0], y - pe[1])); }
+        const R = n => +n.toFixed(3);
+        OC.contactos.push({ f, jugada: r.jugada, pega: r.pega, recibe: r.recibe, fuerza: r.fuerza, puno: pm.map(Math.round), dist: Math.round(d), dist_estrella: Math.round(de), radio: Math.round(cab[1] - tope[1]), puno_a_cabeza: Math.round(Math.hypot(pm[0] - cab[0], pm[1] - cab[1])), entre_cabezas: (() => { const c2 = window.proyecta(rc.cabezaMundo.x, rc.cabezaMundo.y, rc.cabezaMundo.z), t2 = window.proyecta(rc.cabezaMundo.x, rc.cabezaMundo.y + rc.radioCabeza, rc.cabezaMundo.z); return Math.round(Math.hypot(c2[0] - cab[0], c2[1] - cab[1]) - (c2[1] - t2[1]) - (cab[1] - tope[1])); })(),
+          mundo: { puno: [R(mano.x), R(mano.y)], pega: G[r.pega] && [R(pj.caderaMundo.x), R(pj.caderaMundo.y)], cabeza_recibe: [R(rc.cabezaMundo.x), R(rc.cabezaMundo.y)], radio_recibe: R(rc.radioCabeza), cadera_recibe: [R(rc.caderaMundo.x), R(rc.caderaMundo.y)] } });
+      }
     });
     window.MEDIDAS = window.MEDIDAS || {}; window.MEDIDAS.personajes = OC;
     Object.assign(window.MEDIDAS, { calcos: EXTRAS.filter(e => e.calcos).map(e => ({ q: e.q, f0: e.f0, f1: e.f1 })), lapiz: EXTRAS.filter(e => e.lapiz).map(e => ({ q: e.q, f0: e.f0, f1: Math.min(e.f1, N), mano: e.lapiz })), relevos: RELEVOS, salidas: SALIDAS, rival_base: MEDIDAS2.rivalBase });

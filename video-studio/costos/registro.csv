@@ -33,4 +33,7 @@ fecha,tanda,video,oficio,fase,tokens,creditos,minutos,pasadas,del_banco,nota
 2026-12-05,piloto,TIN-EN-L-001,generador,perfil emocional (agente director creativo),114000,0,3,1,0,medido; una pasada
 2026-12-05,piloto,TIN-EN-L-001,produccion,bloque B: 7 renders 16:9 y control_de_personajes.py,,0,58,7,0,conversacion principal sin medir; 0 creditos; controles y jugadas sin suelo reutilizables
 2026-12-05,piloto,TIN-EN-L-001,continuidad,bloque B vuelta 1 (NO: seis motivos),234000,0,6,1,0,medido; cinco de los seis motivos ya son control automatico
-2026-12-05,piloto,TIN-EN-L-001,continuidad,bloque B vuelta 2 (NO: el gancho de Tin no conecta),,0,,1,0,sin medir (agente reanudado); los seis motivos anteriores resueltos
+2026-12-05,piloto,TIN-EN-L-001,continuidad,bloque B vuelta 2 (NO: el gancho de Tin no conecta),80000,0,,1,0,aproximado (agente reanudado); los seis motivos anteriores resueltos
+2026-12-05,piloto,TIN-EN-L-001,produccion,bloque B tercer intento: golpe conecta en el control y 1 render 16:9,,0,9,1,0,conversacion principal sin medir; 5 medidas en seco y 2 tandas de fotogramas sueltos (unos 25 min de maquina); tope 2.6 pruebas
+2026-12-05,piloto,TIN-EN-L-001,continuidad,bloque B vuelta 3 (APROBADO),96000,0,2,1,0,medido; 0 bloqueantes y 5 observaciones
+2026-12-05,piloto,TIN-EN-L-001,animacion fotografia sonido edicion,bloque B firmas (APROBADO las cuatro),232000,0,1,1,0,medido (60 k + 59 k + 47 k + 67 k); en paralelo

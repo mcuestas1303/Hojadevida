@@ -3,6 +3,7 @@
 // (FORMATO=16x9). Orden del Motor, sección 12; poses según la hoja del Creador. Las imágenes vienen de `_externos/` (no van al repo).
 // v2 tras el «no» de continuidad: rival al tope real (1,5 de Tin = escala 1,5 / rivalBase), lápiz de Tin en la mano que no golpea,
 // relevo sin cruces (Tan sale por arriba, Tin entra por abajo), encuadre que alcanza al despedido y vuelo vivo.
+// v3 tras el segundo «no»: el gancho de Tin conecta (el motor lo coloca bajo el mentón; lo mide «golpe conecta»), la mano del lápiz fuera de la cara.
 import { banco2, cargarImagen, MEDIDAS2 } from '../jugadas2.js';
 
 export const FICHA = { id: 'prueba_bloque_b_espacio', entorno: 'patio_tienda_de_computadoras', paleta: 'b_noche_de_tinta', creado: '2026-12-05', estado: 'prueba' };
@@ -21,11 +22,12 @@ export async function guion(m) {
   // combo en el aire: Tan coloca dos toques (el rival crecido aguanta), sale por arriba, y Tin entra por abajo y cierra con la mano libre
   const j1 = B.jab({ pega: 'tan', recibe: 'duda', k: 30, fuerza: 1, aguanta: true, sinPlano: true });
   const j2 = B.jab({ pega: 'tan', recibe: 'duda', fuerza: 1, tras: j1, aguanta: true, sinPlano: true });
-  const a = j2.fin + 2, TAN = [-2.7, Y + 2.7, -0.5], TIN = [-2.0, Y - 0.35, -1.2];
+  const a = j2.fin + 2, TAN = [-2.7, Y + 2.7, -0.5], TIN = [-1.5, Y - 0.45, -1.2];
   G.tan.pos.push([a, [...lugar.tan]], [a + 16, TAN, 'io']); G.tan.pose.push([a, Z2.jabSosten], [a + 12, Z2.planea, 'io']); lugar.tan = TAN;
   G.tin.pos.push([a + 6, [-5.6, Y + 0.6, -1.2]], [a + 32, TIN, 'io']); G.tin.pose.push([a + 6, Z2.planea], [a + 14, Z2.vuela, 'io'], [a + 16, Z2.vuela], [a + 32, Z2.vuelaSube, 'io'], [a + 44, Z2.guardia, 'io']); lugar.tin = TIN;
   B.estados.tin = 'guardia';
   const j3 = B.ganchoAscendente({ pega: 'tin', recibe: 'duda', k: a + 58, sinPlano: true });
+  lugar.tin = [lugar.tin[0] - 0.9, lugar.tin[1], lugar.tin[2]];          // tras el gancho Tin quedó bajo el rival: retrocede con el golpe y lo sigue desde atrás, sin montarse
   const escalas = [
     { nombre: 'tierra', imagen: tierra, ancla: [0, 0], astro: [0, 0, 0.235] },
     { nombre: 'sistema_solar', imagen: sistema, ancla: [0.003, -0.091], tapar: [[0.068, 0.882, 0.068, 0.036]], niveles: [0.16, 1.19], mascara: 0.55, adios: 4 },
