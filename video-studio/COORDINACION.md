@@ -1868,3 +1868,12 @@ Queda para todos: `control_de_personajes.py` con nueve comprobaciones; la 8 mide
 la mano del lápiz de Tin no le tape la cara. El gancho en el aire se coloca solo según el tamaño del rival. Detalle y pendientes
 para el video real: `motor_de_accion/banco/DISENO_DE_JUGADAS.md`, sección 10.1. Siguen los bloques A, C, D y E.
 
+### 2026-12-05 — Dueño: bloque B del piloto visto; el vuelo necesita algo que lo haga leer como vuelo
+
+Dicho en la conversación de Producción, que lo transmite textual: «Me gusta». Y después: «Lo único es que se ve que
+van volando pero no hay nada que haga alusión a eso tipo como el aire q se ve salir de los cohetes me explico».
+**Lectura del Motor (interpretación, no cita):** todo movimiento que no tenga suelo ni objeto que lo explique necesita
+una señal visible de qué lo impulsa. Producción lo resuelve con una estela de bocanadas color papel en quien vuela por
+su cuenta (Tin y Tan), no en el rival despedido (`cambios/2026-12-05_estela_de_vuelo.md`); entra desde el bloque A.
+**Cómo aplicarlo:** en la orden de cada video con vuelo, nado, caída o viaje, la fila de la jugada dice qué señal de
+impulso se ve.
