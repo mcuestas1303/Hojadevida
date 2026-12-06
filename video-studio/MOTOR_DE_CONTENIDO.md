@@ -482,6 +482,26 @@ solo en firmas); cada hoja de video al 10–15 % del costo de un paquete actual;
 **Primera aplicación:** `comercial/2026-12-05_orden_de_tanda_02.md`, con los hechos en
 `comercial/2026-12-05_hechos_tanda_02.md`.
 
+### 9b.1 La orden se cruza con un programa (2026-12-06)
+
+> **Regla del dueño (2026-12-06, dicha a Producción y relatada por ella), textual:** «lo que no quiero es q soluciones
+> solo temas del video sino de una sola vez quien del equipo esta provocando ese porblema por aplicar cierto método
+> por ende hay q corregir el método y si no existe crear el sistema o loop».
+
+**Qué falló en el método del Motor (piloto TIN-EN-L-001):** la orden decía quién hace cada jugada y cómo abre y cierra
+la pieza **solo en prosa**. La receta le dio a Tin un agarre que la orden y `personajes/JUGADAS.md` dan a Tan, y el
+cierre en tono plano era una frase que ningún control medía. Los dos fallos llegaron al video renderizado.
+
+**Corrección:** toda orden lleva su parte cruzable (`plantillas/orden_de_tanda.md`, anexo C) y pasa
+`herramientas/cruzar_orden.py` en tres momentos: al emitir (Motor), al entregar la receta (Generador) y antes del
+render (Producción). En la orden, cada exigencia de forma es **puerta** u **objetivo**, con esa palabra; «controles
+antes de firmas» deja de ser una frase: es el PASA de `control_previo.py` de Producción.
+
+**Probado el 2026-12-06:** con la receta anterior el cruce señala el agarre de Tin; sobre el piloto actual dice NO PASA
+por dos cosas reales: los golpes de la receta no traen quién pega como campo, y `forma.json` mide el tono `#F3E8D2`
+donde la orden dice `#F3E9D2`. **Lo que no cubre:** que la jugada se vea bien, la altura del golpe y lo que solo se
+juzga mirando; eso sigue siendo de los controles de imagen y de las revisiones.
+
 ## 9c. Abaratar sin parar: los ciclos de medida y mejora
 
 > **Origen:** el dueño (2026-12-05), al aprobar las firmas por molde: «Sí apruebo, e incorpora un método para seguir

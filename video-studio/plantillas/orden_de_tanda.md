@@ -97,3 +97,19 @@ grito, el sonido, la pose ni la interfaz de un juego.
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | […] | […] | sí / no | banco / nueva | […] | […] | […] | […] | […] | […] | […] | despedido_por_escalas / lado_a_lado / contador / rompe_y_revela / transforma | […] | […] | […] | […] |
 
+
+## Anexo C. La parte cruzable de la orden (obligatoria desde el 2026-12-06)
+
+Por cada video, junto a la orden va un archivo `[orden].cruce.json` con lo que un programa puede comprobar: los
+**momentos de golpe** (jugada por su arquetipo, quién pega, quién recibe, fuerza, con qué) y la **forma** separada en
+**puertas** (si no se cumplen, la pieza no pasa: tono plano de apertura y de cierre, nadie cortado al final) y
+**objetivos** (se persiguen y no bloquean). Modelo: `comercial/2026-12-05_orden_piloto_universo.cruce.json`.
+
+- **El Motor no emite la orden** sin `herramientas/cruzar_orden.py [orden].cruce.json` en PASA (orden ↔ reparto de
+  jugadas, `comercial/reparto_de_jugadas.json`).
+- **El Generador no entrega la receta** sin el mismo programa con `--receta` en PASA. Cada golpe de la receta lleva el
+  campo `pega`.
+- **Producción no lanza el render** sin el mismo programa con `--forma` en PASA: cada puerta de la orden tiene su
+  cuenta en `forma.json`.
+- Una frase de la orden que no esté en este archivo como puerta o como objetivo no la comprueba nadie: o se escribe
+  aquí, o se dice a qué control o a qué revisor le toca.

@@ -2006,3 +2006,18 @@ de hechos 3.5 bis) y no se igualan.
   o donde lo decidamos para q vayas construyendo el plan y definiendo elementos de arquitectura».
 - **Borrador:** `PLAN_SISTEMA_PROPIO.md`. Nada construido ni decidido. Cada oficio corrige la fila de sus piezas
   (sección 3) cuando cierre lo que tiene entre manos; no es urgente y no frena el piloto.
+
+### 2026-12-06 · Motor · corrección de método: la orden se cruza con un programa
+
+- **Por qué:** pedido del dueño de corregir el método de quien provoca cada fallo (textual en `MOTOR_DE_CONTENIDO.md`
+  9b.1). Lo del Motor: la orden decía en prosa quién hace cada jugada y cómo cierra la pieza.
+- **Hecho:** `herramientas/cruzar_orden.py`; `comercial/reparto_de_jugadas.json` (transcripción de `JUGADAS.md`; manda
+  `JUGADAS.md`); `comercial/2026-12-05_orden_piloto_universo.cruce.json`; anexo C de `plantillas/orden_de_tanda.md`.
+- **Resultado sobre el piloto:** orden ↔ reparto PASA. Orden ↔ receta NO PASA: los 10 golpes de `accion.golpes` no
+  traen el campo `pega` (y, leído del texto, no aparece el toque de Tan de la parada 8). Orden ↔ forma NO PASA:
+  `forma.json` mide `#F3E8D2`; la orden, la receta y las herramientas dicen `#F3E9D2`.
+- **Pedido al Generador:** campo `pega` en cada golpe de la receta y correr el cruce antes de entregar (método 1).
+- **Pedido a Producción:** aclarar el tono de `forma.json` (errata o medida del render) y sumar el cruce con `--forma`
+  y `--receta` a `control_previo.py`. No frena el render en curso: la tolerancia de 6 cubre la diferencia.
+- **Pedido al Creador:** adoptar o corregir `comercial/reparto_de_jugadas.json`; dos celdas quedaron «sin regla»
+  (jab de colocación de Tin; trazo con lápiz de Tan).

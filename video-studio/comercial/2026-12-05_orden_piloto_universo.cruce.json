@@ -1,0 +1,42 @@
+{
+  "_que_es": "Parte cruzable de la orden del piloto TIN-EN-L-001 (comercial/2026-12-05_orden_piloto_universo.md, secciones 3 y 4). La orden en Markdown explica; este archivo es lo que comprueba herramientas/cruzar_orden.py. Si difieren, se corrigen los dos a la vez.",
+  "codigo": "TIN-EN-L-001",
+  "orden": "comercial/2026-12-05_orden_piloto_universo.md",
+  "paradas": 10,
+  "momentos": [
+    {"momento": 1, "paradas": [1], "jugadas": [
+      {"jugada": "jab_de_colocacion", "pega": "tan", "recibe": "rival", "fuerza": 1, "con": "mano"},
+      {"jugada": "gancho_ascendente", "pega": "tin", "recibe": "rival", "fuerza": 3, "con": "mano libre"}]},
+    {"momento": 2, "paradas": [2, 3], "jugadas": [
+      {"jugada": "empujon", "pega": "rival", "recibe": "tan", "fuerza": 1, "con": "manos abiertas al cuerpo"},
+      {"jugada": "jab_de_colocacion", "pega": "tan", "recibe": "rival", "fuerza": 1, "con": "mano"},
+      {"jugada": "gancho_ascendente", "pega": "tin", "recibe": "rival", "fuerza": 3, "con": "mano libre"}]},
+    {"momento": 3, "paradas": [4], "jugadas": [
+      {"jugada": "crecer", "pega": "rival", "recibe": "nadie", "fuerza": 0, "con": "aguanta el primer toque"},
+      {"jugada": "agarre", "pega": "tan", "recibe": "rival", "fuerza": 2, "con": "manos; aparta, no estrella"}]},
+    {"momento": 4, "paradas": [5], "jugadas": [
+      {"jugada": "gancho_ascendente", "pega": "tin", "recibe": "rival", "fuerza": 3, "con": "mano libre"}]},
+    {"momento": 5, "paradas": [6], "jugadas": [
+      {"jugada": "trazo_con_lapiz", "pega": "tin", "recibe": "nadie", "fuerza": 0, "con": "lapiz, sobre el aire"},
+      {"jugada": "crecer", "pega": "rival", "recibe": "nadie", "fuerza": 0, "con": "nadie responde"}]},
+    {"momento": 6, "paradas": [7], "jugadas": [
+      {"jugada": "combo_en_el_aire", "pega": "tan", "recibe": "rival", "fuerza": 1, "con": "mano; dos toques"},
+      {"jugada": "combo_en_el_aire", "pega": "tin", "recibe": "rival", "fuerza": 3, "con": "mano libre; cierra"}]},
+    {"momento": 7, "paradas": [8, 9], "jugadas": [
+      {"jugada": "jab_de_colocacion", "pega": "tan", "recibe": "rival", "fuerza": 1, "con": "mano"},
+      {"jugada": "gancho_ascendente", "pega": "tin", "recibe": "rival", "fuerza": 3, "con": "mano libre"}]},
+    {"momento": 8, "paradas": [10], "jugadas": [
+      {"jugada": "remate", "pega": "tin", "recibe": "rival", "fuerza": 3, "con": "mano libre"}]}
+  ],
+  "forma": {
+    "puertas": [
+      {"que": "color_plano", "donde": "apertura", "fotogramas": [0, 5], "esperado": "#F3E9D2", "puntos_fuera": 0},
+      {"que": "color_plano", "donde": "cierre", "fotogramas": "ultimo tramo, hasta el ultimo fotograma", "esperado": "#F3E9D2", "puntos_fuera": 0},
+      {"que": "nadie_cortado_al_final", "donde": "cierre", "regla": "quien sale termina 100 % fuera y no vuelve a entrar"}
+    ],
+    "objetivos": [
+      {"que": "plano_final_fotogramas", "valor": 207, "nota": "objetivo, no puerta: no limita la accion"},
+      {"que": "duracion_s", "valor": [80, 88]}
+    ]
+  }
+}
