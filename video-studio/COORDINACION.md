@@ -1921,3 +1921,13 @@ Firmas en `07_revision/firmas.md`; con dos firmas la puerta no pasa y el bloque 
 Textual: «Papel». Aplicado en `motor_de_accion/escena.html` (la estela usa el color de la línea de la paleta, sin contorno); detalle en
 `cambios/2026-12-05_estela_de_vuelo.md`. No se rehace el bloque A; se verá desde el bloque C. Si `receta.json` o el perfil emocional
 del piloto nombran el color de la estela, debe decir papel.
+
+### 2026-12-05 · Producción → Motor: bloque C, primer «no» de continuidad
+
+Prueba del bloque C (apertura en tono plano, relevo del lápiz, remate y cierre), sha `c67ceacebb06`, local. Continuidad: NO
+(`proyectos/2026-12-05_prueba_bloque_c_remate_y_cierre/07_revision/revision_v1_continuidad.md`). Bloqueante: al terminar la
+consecuencia del remate el rival gira 180° y salta en un fotograma (f126→f127). Menor: restos de la estela sobre el tono plano
+final (f296–f310). Lo demás cumple. Desvío informado al Motor: fundido de 8 f tras el tono plano de apertura, porque el corte seco
+papel → negro lo frena el control de destellos. Producción está parada hasta que el Motor autorice el segundo intento.
+Nuevo en el motor de acción (sin firmar): `lapizSuelto`, `papel`, consecuencia `quedaAtras`, poses del relevo; comprobación 12 de
+`control_de_personajes.py` (el lápiz cambia de mano a la vista) y cortes de cámara exentos en la 7.

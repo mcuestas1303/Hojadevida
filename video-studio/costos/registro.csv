@@ -42,3 +42,5 @@ fecha,tanda,video,oficio,fase,tokens,creditos,minutos,pasadas,del_banco,nota
 2026-12-05,piloto,TIN-EN-L-001,produccion,bloque A segundo intento: toque (empuja y coloca) y control 11; 1 render 16:9,,0,5,1,0,conversacion principal sin medir; 3 medidas en seco o de fotogramas sueltos (unos 16 min de maquina)
 2026-12-05,piloto,TIN-EN-L-001,continuidad,bloque A vuelta 2 (APROBADO),116000,0,3,1,0,medido; 0 bloqueantes y 9 observaciones
 2026-12-05,piloto,TIN-EN-L-001,fotografia,bloque A firma unica por transforma y real-dibujado (APROBADO),63000,0,1,1,0,medido; no vio f80-f159 ni f200-f239
+2026-12-05,piloto,TIN-EN-L-001,produccion,bloque C: lapiz suelto papel plano remate quedaAtras y control 12; 1 render 16:9 (8 fotogramas rehechos por destellos),,0,10,1,0,conversacion principal sin medir; 5 medidas de fotogramas sueltos (unos 28 min de maquina)
+2026-12-05,piloto,TIN-EN-L-001,continuidad,bloque C vuelta 1 (NO: el rival gira y salta al quedar en reposo; restos de estela sobre el tono plano final),,0,,1,0,sin medir todavia; apertura relevo remate y cierre cumplen

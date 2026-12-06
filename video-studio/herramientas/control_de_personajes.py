@@ -100,7 +100,8 @@ def main():
     linea(not malos, 'manos a la vista (Tin y Tan): ' + ('siempre' if not malos else '; '.join(f'{q} sin mano visible en {tramos(v)}' for q, v in malos.items())))
 
     # 7. saltos de un fotograma
-    libre = lambda f, q: any(q in (j['pega'], j['recibe']) and j['k'] - 6 <= f <= j['k'] + 3 for j in jug) or any(q == j['recibe'] and 'L' in j and j['L'] - 1 <= f <= j['L'] + 14 for j in jug)
+    cortes = {p['f0'] for p in med.get('planos', [])}          # un corte de cámara mueve a todos en pantalla: no es un salto
+    libre = lambda f, q: f in cortes or any(q in (j['pega'], j['recibe']) and j['k'] - 6 <= f <= j['k'] + 3 for j in jug) or any(q == j['recibe'] and 'L' in j and j['L'] - 1 <= f <= j['L'] + 14 for j in jug)
     malos = {}
     for a, b in zip(pistas, pistas[1:]):
         if not dentro(b['f']) or not dentro(a['f']): continue
@@ -160,6 +161,19 @@ def main():
             if not e or e['f'] == 0 or not dentro(e['f']): continue
             if e['ancho'] > 0.15 * e['cuadro'] and e['centro_dentro']: malos.append(f"«{l['nombre']}» aparece de golpe en f{e['f']} con {e['ancho']} px de ancho")
         linea(not malos, 'lo real y lo dibujado cambian solo con gesto: ' + (f"sí ({len(lams)} láminas, {len(gestos)} gestos)" if not malos else '; '.join(malos)))
+
+    # 12. el lápiz cambia de mano a la vista: siempre está en una mano o en el aire dentro del cuadro; el salto de mano a mano mide 1,5 radios o menos
+    sueltos = med.get('lapiz_suelto', [])
+    if sueltos:
+        manos = med.get('lapiz', []); cub = lambda f: any(l['f0'] <= f <= l['f1'] for l in manos) or any(t['f0'] <= f <= t['f1'] for t in sueltos)
+        ini = min([l['f0'] for l in manos] + [t['f0'] for t in sueltos]); perdido = [t['f1'] for t in sueltos if t.get('sale')]; fin_l = min(perdido) if perdido else f1
+        malos = []
+        huecos = [f for f in range(max(f0, ini), min(f1, fin_l) + 1) if not cub(f)]
+        if huecos: malos.append('no está en ninguna mano ni en el aire en ' + tramos(huecos))
+        for t in sueltos:
+            if t['salto'] and not t.get('sale') and t['radios'] > 1.5: malos.append(f"salto de f{t['f0']}: {t['radios']} radios (tope 1,5)")
+            if not t.get('sale') and t['fuera']: malos.append('vuela fuera del cuadro en ' + tramos(t['fuera']))
+        linea(not malos, 'el lápiz cambia de mano a la vista: ' + (f"sí ({sum(1 for t in sueltos if t['salto'] and not t.get('sale'))} saltos de mano a mano, el mayor de {max([t['radios'] for t in sueltos if t['salto'] and not t.get('sale')] or [0])} radios)" if not malos else '; '.join(malos)))
 
     print('CONTROL DE PERSONAJES: ' + ('PASA' if ok else 'NO PASA'))
     sys.exit(0 if ok else 1)

@@ -67,6 +67,9 @@ export function banco2(m, ids = ['tin', 'tan', 'duda']) {
   // gesto de pasar de lo real a lo dibujado: saca la lámina de atrás y la coloca a la vista
   Z2.saca = pose2({ t: -8, aF: [-38, 30], aB: [30, 120], lF: [22, 8], lB: [-26, -12], c: -10 }, { col: 10, hom: -30 });
   Z2.colocaLamina = pose2({ t: 10, aF: [128, 132], aB: [24, 110], lF: [30, 6], lB: [-34, -16], c: -18 }, { col: -8, hom: 34, lar: { aF: 1.3 }, mano: { aF: 'abierta' } });
+  // relevo del lápiz en vuelo (FIRMA_LAPIZ_BUMERAN, medidas de partida del Creador): la mano del lápiz es `aF` (la que no golpea en el gancho; la escena la dibuja detrás); el brazo va largo y por fuera de la cabeza
+  Z2.pasaLapiz = pose2(Z2.guardia, { aF: [92, 88], lar: { aF: 1.5 } }); Z2.recibeAtras = pose2(Z2.guardia, { aF: [-88, -92], lar: { aF: 1.5 } });
+  Z2.atrapaLapiz = pose2(Z2.guardia, { aF: [120, 126], lar: { aF: 1.5 } }); Z2.lanzaCarga = pose2(Z2.guardia, { aF: [-52, -30], lar: { aF: 1.4 } }); Z2.lanzaLapiz = pose2(Z2.guardia, { aF: [128, 136], lar: { aF: 1.6 } });
   Z2.jabSosten = pose2(Z2.jab, { lar: { aF: 1.0 } }); Z2.ganchoSosten = pose2(Z2.gancho, { est: 1.06, lar: { aB: 1.0 } });
 
   // ------------------------------------------------------------ colocar a un personaje
@@ -162,6 +165,17 @@ export function banco2(m, ids = ['tin', 'tan', 'duda']) {
     },
 
     // Queda en el aire: el golpe lo levanta y se queda flotando arriba, a la vista (no se va). `sube`: [x, y] del punto más alto; `queda`: [x, y] donde flota.
+    // REMATE del largo (orden del piloto, parada 10): el rival no se borra; sale despedido, se achica y queda quieto y atrás, dentro de lo dibujado
+    quedaAtras: (j, { a, escala = 0.12, dura = 46, vueltas = 1.5 } = {}) => {
+      const q = j.recibe, s = j.s, L = j.L, FIN = L + dura, ease = u => u * u * (3 - 2 * u);
+      pos(q, [L, j.desde], [FIN, a, 'out']);
+      pose(q, [L + 8, Z2.rVuela, 'io'], [L + 18, Z2.rBola, 'io'], [FIN - 10, Z2.rBola], [FIN, Z2.flota, 'io']);
+      G[q].escala.push([L, esc[q]], [FIN, escala, 'out']);
+      EXTRAS.push({ q, f0: L, f1: FIN, giro: f => -s * vueltas * 2 * Math.PI * ease(Math.min(1, (f - L) / (FIN - 4 - L))) }, { q, f0: L, f1: L + 3, calcos: 3 });
+      HECHOS.push([L, () => marca('remate')]); SUELTOS[q] = L + 2;
+      lugar[q] = a; est[q] = 'atras'; esc[q] = escala; ultimo[q] = FIN; registro.push({ accion: 'quedaAtras', q, f0: L, f1: FIN });
+      return { fin: FIN };
+    },
     quedaEnElAire: (j, { sube, queda, dura = 40, vueltas = 1 } = {}) => {
       const q = j.recibe, s = j.s, L = j.L, z = j.zr, FIN = L + dura, ease = u => u * u * (3 - 2 * u);
       pos(q, [L, j.desde], [L + 14, [sube[0], sube[1], z], 'out'], [FIN, [queda[0], queda[1], z], 'io']);
@@ -413,6 +427,45 @@ export function banco2(m, ids = ['tin', 'tan', 'duda']) {
 
   // el lápiz de Tin: en qué mano y desde cuándo (la que no golpea). relevo(f0, f1): tramo declarado en que no lo lleva. salida(q, f0, f1): tramo declarado en que q puede salir del cuadro.
   const lapiz = (q, mano = 'aF', f0 = 0, f1 = 1e9) => EXTRAS.push({ q, f0, f1, lapiz: mano });
+  // LÁPIZ SUELTO: el mismo lápiz, en el aire, para que cambie de mano a la vista. Cada tramo: { f0, f1, de, a, arco, vueltas, tam: [a, b], sale }.
+  // `de` y `a`: 'tin' o 'tan' (su mano del lápiz en ese fotograma) o { ancla, r: [dx, dy] } (punto medido desde esa mano, en radios de cabeza, hacia donde mira).
+  // Con `bez: [p1, p2]` (dos puntos más, igual medidos) el tramo es una curva; si no, un salto corto con `arco` (en radios). `sale`: puede irse del cuadro.
+  const LAPIZ = [], RC = 0.36; let lapizMalla = null;
+  const lapizSuelto = tr => {
+    const { THREE, escena, C } = m;
+    if (!lapizMalla) {
+      const U = 56, L = 0.95 * U, W = 96, H = 24, cv = m.lienzo(W, H, g => { g.translate(W * 0.4, H / 2); g.lineCap = 'butt';
+        g.strokeStyle = C.linea; g.lineWidth = 0.26 * U; g.beginPath(); g.moveTo(-0.5 * L, 0); g.lineTo(0.62 * L, 0); g.stroke();
+        g.strokeStyle = '#E8B33B'; g.lineWidth = 0.16 * U; g.beginPath(); g.moveTo(-0.42 * L, 0); g.lineTo(0.5 * L, 0); g.stroke();
+        g.strokeStyle = '#D9583B'; g.beginPath(); g.moveTo(-0.5 * L + 3, 0); g.lineTo(-0.36 * L, 0); g.stroke();
+        g.fillStyle = C.linea; g.beginPath(); g.moveTo(0.5 * L, -0.13 * U); g.lineTo(0.78 * L, 0); g.lineTo(0.5 * L, 0.13 * U); g.closePath(); g.fill(); });
+      const tex = new THREE.CanvasTexture(cv); tex.colorSpace = THREE.SRGBColorSpace;
+      lapizMalla = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.MeshBasicMaterial({ map: tex, transparent: true, depthWrite: false, depthTest: false })); lapizMalla.renderOrder = 8; lapizMalla.visible = false; escena.add(lapizMalla);
+      const ANCHO = W / U * RC;
+      const punto = d => { if (typeof d === 'string') { const h = personajes[d].manoMundo; return [h.x, h.y]; } const h = personajes[d.ancla].manoMundo, s = mira[d.ancla] || 1; return [h.x + s * d.r[0] * RC, h.y + d.r[1] * RC]; };
+      (window.MEDIDAS = window.MEDIDAS || {}).lapiz_suelto = [];
+      CADA.push(f => { const t = LAPIZ.find(x => f >= x.f0 && f <= x.f1); lapizMalla.visible = !!t; if (!t) return;
+        const u = (f - t.f0) / Math.max(1, t.f1 - t.f0), a = punto(t.de), b = punto(t.a), v = 1 - u; let x, y;
+        if (t.bez) { const p1 = punto(t.bez[0]), p2 = punto(t.bez[1]); x = v * v * v * a[0] + 3 * v * v * u * p1[0] + 3 * v * u * u * p2[0] + u * u * u * b[0]; y = v * v * v * a[1] + 3 * v * v * u * p1[1] + 3 * v * u * u * p2[1] + u * u * u * b[1]; }
+        else { x = a[0] + (b[0] - a[0]) * u; y = a[1] + (b[1] - a[1]) * u + (t.arco || 0) * RC * Math.sin(Math.PI * u); }
+        const k = (t.tam ? t.tam[0] + (t.tam[1] - t.tam[0]) * u : 1) * ANCHO, z = t.z === undefined ? -0.3 : t.z;
+        lapizMalla.position.set(x, y, z); lapizMalla.scale.set(k, k * H / W, 1); lapizMalla.rotation.z = (t.ang === undefined ? 0.9 : t.ang) + (t.vueltas || 0) * 2 * Math.PI * u;
+        const px = window.proyecta(x, y, z), dentro = px[0] >= 0 && px[0] < m.W && px[1] >= 0 && px[1] < m.H;
+        if (f === t.f0) t.med = { f0: t.f0, f1: t.f1, salto: !t.bez, sale: !!t.sale, radios: +(Math.hypot(b[0] - a[0], b[1] - a[1]) / RC).toFixed(2), fuera: [] }, window.MEDIDAS.lapiz_suelto.push(t.med);
+        if (t.med && !dentro) t.med.fuera.push(f);
+      });
+    }
+    LAPIZ.push(tr); return tr;
+  };
+  // PAPEL: el tono plano del canal llenando el cuadro (apertura y cierre de un largo; orden del piloto, sección 4). op(f) de 0 a 1.
+  // Sin `z` va pegado a la cámara y tapa todo (apertura). Con `z` es un telón en el mundo: tapa lo que queda detrás y deja delante a quien esté más cerca (cierre: Tin y Tan no se disuelven).
+  const papel = ({ color = '#F3E9D2', op, z = null }) => {
+    const { THREE, escena, camara } = m, malla = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.MeshBasicMaterial({ color, transparent: true, depthWrite: false, depthTest: z !== null, toneMapped: false, fog: false }));
+    if (z === null) { malla.scale.set(60, 60, 1); malla.position.set(0, 0, -2); malla.renderOrder = 50; camara.add(malla); if (!camara.parent) escena.add(camara); }
+    else { malla.scale.set(900, 900, 1); malla.position.set(0, 60, z); escena.add(malla); }
+    malla.visible = false; CADA.push(f => { const o = Math.min(1, Math.max(0, op(f))); malla.visible = o > 0.001; malla.material.opacity = o; });
+    return malla;
+  };
   const relevo = (f0, f1) => RELEVOS.push([f0, f1]), salida = (q, f0, f1) => SALIDAS.push({ q, f0, f1 });
-  return { G, Z2, coloca, fuera, jab, toque, ganchoAscendente, consecuencia, cerrar, plano, c, estados: est, lugar, ultimo, registro, avisos, MEDIDAS2, lapiz, relevo, salida, crece, lamina, gesto, espacio, estela, pista, personajes };
+  return { G, Z2, coloca, fuera, jab, toque, ganchoAscendente, consecuencia, cerrar, plano, c, estados: est, lugar, ultimo, registro, avisos, MEDIDAS2, lapiz, relevo, salida, crece, lamina, gesto, espacio, estela, lapizSuelto, papel, pista, personajes };
 }
