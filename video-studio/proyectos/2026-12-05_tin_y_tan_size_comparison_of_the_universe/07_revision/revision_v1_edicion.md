@@ -48,3 +48,12 @@ Video compuesto completo cada 12 fotogramas. **Todas las tarjetas y todos los su
 
 - Si cada subtítulo aparece y se va a tiempo con la voz (no puedo reproducir video ni oír): solo comprobé que en los fotogramas mirados está el subtítulo de la línea que toca.
 - Sonido, mezcla, recortes verticales, descripción y etiquetas.
+
+## Vuelta 2 (9c3a2371982e) — APROBADO
+
+Pieza `9c3a2371982e` (sha comprobado con `sha256sum`). Único cambio de imagen: la tarjeta `heliopausa` entra en f1076 (`git diff` de `codigo/video.py`: una cifra). Comparé 30 fotogramas compuestos nuevos contra los de la primera vuelta (f30 a f2280): 27 idénticos; solo difieren f1044, f1056 y f1068, que es donde antes estaba la tarjeta. Miré además f30, f702, f1074, f1080, f1950 y f2400 y la hoja f1026–f1158.
+- **La tarjeta ya no tapa la sonda.** De f1032 a f1074 la sonda cruza entera, sin tarjeta. En f1080 la tarjeta ya está puesta y la sonda queda a su derecha, completa, con aire entre el borde y la antena (≈ 180 px a tamaño real): se lee bien, no bloquea. Después se aleja hacia la derecha.
+- **Duración:** f1076–f1150, 74 f (≈ 2,5 s; ≈ 71 f quieta) para tres renglones cortos: suficiente, y más que las de Júpiter y el Sol.
+- **Sigue sobre la cifra dicha:** la línea 10 va de f1030 a f1150 y la cifra cae en su segunda mitad; la tarjeta termina con la línea. El subtítulo cubre toda la línea desde f1032.
+- El resto del texto no cambió (mismos fotogramas). Siguen abiertas, sin bloquear, las observaciones E1 a E7; la de f1950 (pies del rival bajo «Laniakea») se ve igual.
+- No cubre: la sincronía fina con la voz ni la línea 11 rehecha (sonido).

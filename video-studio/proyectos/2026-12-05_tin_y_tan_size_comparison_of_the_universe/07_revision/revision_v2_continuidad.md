@@ -50,3 +50,24 @@ El motivo del NO anterior (Tin cortado en el cierre) está resuelto y ninguno de
 | Las demás | Sin cambio respecto de la v1 o no evaluadas |
 
 **Veredicto general: APROBADO.**
+
+## Vuelta 3 (9c3a2371982e)
+
+2026-12-06 · Pieza recompuesta sin render nuevo · sha256 (12) `9c3a2371982e`, comprobado con `sha256sum`. Cambios declarados: la
+tarjeta «Heliopause» entra en f1076 en vez de f1034 (una cifra en `codigo/video.py`, vista con `git diff`) y la línea 11 de
+voz rehecha (no es de mi oficio; no la evalué). Mirado: la hoja f1026–f1158 (cada 6) y ocho fotogramas compuestos de otros
+tramos (f12, f222, f882, f1242, f1842, f2202, f2406, f2514).
+
+- **Tarjeta y sonda: bien.** La sonda cruza de izquierda a derecha por arriba y ya pasó la esquina cuando entra la tarjeta
+  (primera vez visible en f1080; sale entre f1146 y f1152): en f1080 queda negro entre el borde de la tarjeta y la sonda, y
+  no se tocan en ningún fotograma de la hoja. La tarjeta no tapa a Tin, a Tan ni al rival. Nada salta en el tramo.
+- **Texto leído en la imagen:** «Heliopause / ≈ 19 billion km from the Sun / where Voyager 1 crossed» y «La Voyager 1 la
+  cruzó a unos 19 000 millones de kilómetros del Sol.», sin errores; la misma cifra en tarjeta y subtítulo.
+- **Resto: es lo aprobado.** Los fotogramas sin tarjeta ni subtítulo (f222, f1842, f2202, f2406, f2514) coinciden con el
+  render revisado (0 a 77 píxeles de diferencia a 960×540, ruido de compresión); f12, f882 y f1242 solo difieren por su
+  tarjeta y su subtítulo, leídos sin errores. El último fotograma sigue en el tono plano.
+- **No cubierto:** la voz nueva; el control previo repetido con el control de voz (estaba corriendo; me apoyo en el de la
+  carpeta, en pasa para la imagen, que no cambió); las tarjetas y subtítulos que no caen en los fotogramas listados.
+- medible: que ninguna tarjeta se superponga a un objeto de paso ni a un personaje mientras está en pantalla.
+
+**Veredicto de la vuelta 3: APROBADO.**

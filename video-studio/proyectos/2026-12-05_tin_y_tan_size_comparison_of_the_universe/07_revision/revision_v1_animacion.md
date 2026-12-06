@@ -42,3 +42,7 @@ Video compuesto completo, un fotograma cada 12 (f0–f2508, 11 hojas), y a detal
 - El movimiento real entre fotogramas (no puedo reproducir video): aceleración, mecido, si el plano cerrado de 3 fotogramas del remate se siente como golpe o como parpadeo.
 - Sonido, texto, color medido, miniatura y recortes verticales.
 - No comprobé que `p_full2` sea el render exacto que entró en la pieza; las hojas compuestas sí salen de la pieza.
+
+## Vuelta 2 (9c3a2371982e) — APROBADO
+
+Pieza `9c3a2371982e` (sha comprobado con `sha256sum`). Único cambio de imagen: la tarjeta `heliopausa` entra en f1076 (`git diff` de `codigo/video.py`: una cifra). Comparé 30 fotogramas compuestos nuevos contra los de la primera vuelta (f30 a f2280): 27 idénticos; solo difieren f1044, f1056 y f1068, que es donde antes estaba la tarjeta. Miré además f30, f702, f1074, f1080, f1950 y f2400 y la hoja f1026–f1158. Los fotogramas del motor son los mismos: la actuación no cambió y vale todo lo dicho arriba, con sus observaciones y sus límites. La línea 11 de voz rehecha no toca la imagen (no la oí; es de sonido).

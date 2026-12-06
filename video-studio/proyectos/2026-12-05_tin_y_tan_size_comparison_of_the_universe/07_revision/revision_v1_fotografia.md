@@ -38,3 +38,7 @@ Video compuesto completo cada 12 fotogramas; apertura f0–f30 y cola f2300–f2
 - `revisar_color.py` no se corrió: `--help` falla en esta consola por la codificación (cp1252). La paleta está mirada a ojo.
 - El movimiento real: velocidad de la hoja, del alejamiento y de la rampa (no puedo reproducir video).
 - Sonido, texto, miniatura y recortes verticales.
+
+## Vuelta 2 (9c3a2371982e) — APROBADO
+
+Pieza `9c3a2371982e` (sha comprobado con `sha256sum`). Único cambio de imagen: la tarjeta `heliopausa` entra en f1076 (`git diff` de `codigo/video.py`: una cifra). Comparé 30 fotogramas compuestos nuevos contra los de la primera vuelta (f30 a f2280): 27 idénticos; solo difieren f1044, f1056 y f1068, que es donde antes estaba la tarjeta. Miré además f30, f702, f1074, f1080, f1950 y f2400 y la hoja f1026–f1158. Encuadre, luz, color, cortes y rampa son los mismos; la sonda ahora cruza completa sobre negro en f1032–f1074. Vale todo lo dicho arriba, con sus observaciones y sus límites (`revisar_color.py` sigue sin correr).

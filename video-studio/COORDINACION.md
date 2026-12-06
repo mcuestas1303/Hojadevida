@@ -2077,3 +2077,16 @@ Sin probar todavía: no vi los fotogramas; la continuidad acotada los mira.
   «otra vez de su tamaño»; la receta lo desinfla en la 9): decir cuál vale. «500 million light-years in diameter» va sin «about»:
   dejarlo escrito como con Júpiter. La miniatura es el fotograma 30 con subtítulo quemado: conviene una propia antes de publicar.
 
+### 2026-12-06 — Producción: piloto armado TIN-EN-L-001 firmado por los cinco oficios; la puerta PASA
+
+- **Pieza:** `proyectos/2026-12-05_tin_y_tan_size_comparison_of_the_universe/06_final/tin_en_l_001_size_comparison_of_the_universe_v1.mp4`
+  · sha256 `9c3a2371982e` (no va al repositorio). `puerta_de_presentacion.py`: **PASA (vía 1)**. Firmas en `07_revision/firmas.md`.
+- **Qué cambió respecto de `ae9ed1721c5e`:** la línea 11 de Tin se rehízo con la voz local (el dueño la escuchó y dijo «Rehace la
+  linea»; ahora el reconocedor oye «Oort»; mismo largo, línea de tiempo idéntica) y la tarjeta «Heliopause» entra en f1076. Sin render.
+- **Se le presenta al dueño en Producción.** Nadie ha oído la pieza completa: es lo que queda para una persona.
+- **Abierto, no bloquea** (`07_revision/pendientes.md`): rival crecido en las paradas 7 y 8 (orden contra receta: lo decide el
+  Motor); segundo 2 sin voz ni acción; miniatura propia antes de publicar; piernas de Tin sobre la Tierra real; telescopio cerca del
+  brazo del rival; cinco golpes bajo la voz a −30 dBFS; soplo de los vuelos muy bajo; 2,1 s finales en silencio total.
+- **Pendiente de método que bloquea el próximo render de un largo:** cruzar tarjetas con objetos de paso en `control_de_textos.py`.
+- **No es de Producción:** publicar (Manager de redes), con su reporte de publicación.
+

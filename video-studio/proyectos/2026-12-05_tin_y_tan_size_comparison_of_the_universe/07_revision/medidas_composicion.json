@@ -72,10 +72,10 @@
   },
   {
    "dato": "heliopausa",
-   "entra": 1034,
-   "quieto_desde": 1039,
+   "entra": 1076,
+   "quieto_desde": 1081,
    "sale": 1150,
-   "quieto_f": 108,
+   "quieto_f": 66,
    "caja": [
     100,
     80,

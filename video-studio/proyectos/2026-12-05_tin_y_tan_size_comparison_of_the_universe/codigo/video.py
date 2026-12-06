@@ -35,7 +35,7 @@ TARJETAS = [
     ("jupiter", 596, 656, lambda R: (R(T, ("Jupiter", "subr")), R(C, "11 times wider than Earth"))),
     ("sol", 694, 749, lambda R: (R(T, ("The Sun", "subr")), R(C, ("≈ 109 times wider than Earth", "placa")))),
     ("estrella", 832, 902, lambda R: (R(T, ("WOH G64", "subr")), R(C, "roughly 2,000 times the size of our Sun"), R(M, "ESO, Nov 21, 2024"))),
-    ("heliopausa", 1034, 1150, lambda R: (R(T, ("Heliopause", "subr")), R(C, ("≈ 19 billion km from the Sun", "placa")), R(M, "where Voyager 1 crossed"))),
+    ("heliopausa", 1076, 1150, lambda R: (R(T, ("Heliopause", "subr")), R(C, ("≈ 19 billion km from the Sun", "placa")), R(M, "where Voyager 1 crossed"))),
     ("oort", 1204, 1370, lambda R: (R(T, ("Oort Cloud", "subr")), R(C, "predicted · never observed"))),
     ("via_lactea", 1580, 1676, lambda R: (R(T, ("Milky Way", "subr")), R(C, ("more than 100,000 light-years across", "placa")), R(M, "illustration"))),
     ("grupo_local", 1744, 1840, lambda R: (R(T, ("Local Group", "subr")), R(C, "nearly 10 million light-years"))),
