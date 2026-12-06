@@ -271,7 +271,7 @@ dicha. Detalle: `firma_en_recortes` de la receta. El largo conserva su firma com
 
 - **Voz:** Kokoro, local, 0 créditos. Tin `am_fenrir` a 1,0 (13 líneas) y Tan `af_sarah` a 0,9 (9 líneas); 22 líneas, 129 palabras. Las eligió el equipo con la revisión técnica de Producción.
 - **Música:** la decide y la hace Producción por código; ninguna música ajena.
-- **Efectos:** de Producción. Pedido del guion: silencio de voz desde el final de la línea 22 hasta el corte; ningún efecto tapa una cifra dicha (líneas 6, 10 y 15).
+- **Efectos:** de Producción. Pedido del guion: silencio de voz desde el final de la línea 22 hasta el corte; ningún efecto tapa una cifra dicha (líneas 6, 10 y 15). Estela de vuelo: bocanadas color papel en los pies de Tin y de Tan mientras vuelan por su cuenta, desde el despegue de la parada 1; el rival no la lleva; con un soplo continuo y bajo (`receta.json`, `estela_de_vuelo`).
 
 ## 8. Montaje
 
@@ -355,6 +355,7 @@ Ocho momentos de golpe en total; en la parada 6 no hay ninguno. Dos filas seguid
 | Golpe o efecto | Segundo | A qué corte va atado | Origen y licencia |
 |---|---|---|---|
 | Ocho momentos de golpe | los fija Producción con la voz real | paradas 1, 3, 4, 5, 7, 9 y 10 (la 7 lleva tres toques) | por código, propio |
+| Soplo continuo de vuelo | mientras Tin o Tan vuelan; lo fija Producción | tramos de vuelo entre paradas; se apaga en la rampa final | por código, propio |
 | Silencio de voz | desde el final de la línea 22 | toma 15 | — |
 
 - **Música:** de Producción, por código
