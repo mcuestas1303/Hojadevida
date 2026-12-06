@@ -764,7 +764,105 @@
   ],
   "nota": "No se narra. Las pistas con su código van en el registro privado, no aquí."
  },
- "accion": "LA LLENA PRODUCCIÓN con jugadas del banco sobre la sección 3 de la orden. Ocho momentos de golpe: 1 (jab de Tan + gancho de Tin), 2–3 (un solo gancho), 4 (agarre y suelta), 5 (gancho con salto), 7 (combo en el aire: Tan, Tan, Tin), 8–9 (un solo gancho), 10 (remate). En la 6 no hay golpe.",
+ "accion": {
+  "guion": "motor_de_accion/guiones/tin_en_l_001.js (2517 f, un solo escenario; láminas para lo real y lo dibujado)",
+  "llenado_por": "Producción, 2026-12-05; fotogramas medidos en seco con control_de_personajes.py",
+  "golpes": [
+   {
+    "parada": 1,
+    "f": 128,
+    "jugada": "toque coloca (Tan)"
+   },
+   {
+    "parada": 1,
+    "f": 224,
+    "jugada": "gancho ascendente (Tin)"
+   },
+   {
+    "parada": 2,
+    "f": 522,
+    "jugada": "empuja (rival estorba)"
+   },
+   {
+    "parada": 3,
+    "f": 622,
+    "jugada": "toque coloca (Tan)"
+   },
+   {
+    "parada": 3,
+    "f": 692,
+    "jugada": "gancho ascendente (Tin)"
+   },
+   {
+    "parada": 4,
+    "f": 878,
+    "jugada": "agarre y suelta (Tin, mano libre)"
+   },
+   {
+    "parada": 5,
+    "f": 1160,
+    "jugada": "gancho ascendente (Tin)"
+   },
+   {
+    "parada": 7,
+    "f": [
+     1476,
+     1486,
+     1548
+    ],
+    "jugada": "combo: jab y jab de Tan que el rival aguanta; gancho de Tin"
+   },
+   {
+    "parada": 9,
+    "f": 1940,
+    "jugada": "gancho ascendente (Tin); el rival se desinfla por pasos"
+   },
+   {
+    "parada": 10,
+    "f": 2200,
+    "jugada": "remate: gancho con corte en el impacto; el rival queda atrás, pequeño"
+   }
+  ],
+  "cierre": {
+   "relevo_del_lapiz": 2300,
+   "rampa_al_tono_plano": [
+    2310,
+    2485
+   ],
+   "corte": 2517
+  },
+  "fronteras_de_corte": [
+   {
+    "f": [
+     749,
+     750
+    ],
+    "relevo_del_lapiz": "pendiente (orden del Motor, 2026-12-05): marcado, no construido"
+   },
+   {
+    "f": [
+     1379,
+     1380
+    ],
+    "relevo_del_lapiz": "pendiente: marcado, no construido"
+   },
+   {
+    "f": [
+     1979,
+     1980
+    ],
+    "relevo_del_lapiz": "pendiente: marcado, no construido"
+   },
+   {
+    "f": [
+     2039,
+     2040
+    ],
+    "relevo_del_lapiz": "pendiente: marcado, no construido"
+   }
+  ],
+  "nota": "El piloto lleva la firma completa de apertura y de cierre (bloque C). En las cuatro fronteras los tres están en el aire y el cuadro empalma sin salto (fotogramas sueltos revisados); el relevo del lápiz por el aire de FIRMA_LAPIZ_BUMERAN.md 4.4 se construye cuando se saquen los recortes."
+ },
  "sonido": "LO LLENA PRODUCCIÓN. Pedido del guion: silencio de voz desde el final de la línea 22 hasta el corte. Soplo continuo y bajo mientras Tin o Tan vuelan (ver estela_de_vuelo).",
  "real_y_dibujado": {
   "regla": "Lo real es «donde estamos»: fondo integrado, sin personajes encima. Lo dibujado es «la comparación que se pone al lado». El paso de uno a otro es siempre un gesto a la vista, nunca un corte seco. La voz nunca dice «this is» sobre lo dibujado. Orden, sección 13.",

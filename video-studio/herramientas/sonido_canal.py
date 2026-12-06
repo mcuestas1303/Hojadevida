@@ -155,6 +155,11 @@ SONIDOS = {  # nombre: (función, pico en dBFS)
     "papel_rasga": (lambda: ruido(0.2, 2000, 9000) * (0.6 + 0.4 * np.sin(2 * np.pi * 40 * t_(0.2))) * (t_(0.2) / 0.2) ** 0.7, -26),
     "caida_objeto": (lambda: suma(0.35 * silbido(1800, 600, 11 / FPS), retraso(golpe(260, 0.08), 11 / FPS), retraso(0.4 * golpe(300, 0.06), 18 / FPS)), -22),
     "paquete_desliza": (lambda: ruido(28 / FPS, 200, 1800) * np.sin(np.pi * t_(28 / FPS) / (28 / FPS)), -30),
+    # añadidos con el piloto del universo (jugadas del banco 2 en el espacio: toque, agarre, despegue y remate)
+    "empuje": (lambda: suma(golpe(140, 0.10), 0.4 * ruido(0.08, 300, 2000) * env(0.08, 0.002, 4)), -18),
+    "despegue": (lambda: silbido(400, 2600, 0.30), -22),
+    "remate": (lambda: suma(golpe(95, 0.30), golpe(190, 0.12)), -11),
+    "caida": (lambda: silbido(2600, 500, 0.22), -24),
     "grieta_abre": (lambda: ruido(1.2, 40, 220) * np.sin(np.pi * t_(1.2) / 1.2), -34),
 }
 
@@ -205,12 +210,16 @@ def pista_efectos(eventos):
         if tope is not None and any(l["f0"] - 2 <= e["cuadro"] <= l["f1"] for l in TL["lineas"]):
             pico = min(pico, tope)
         poner(p, fn(), e["cuadro"], pico); usados.append((e["cuadro"], e["nombre"], pico))
-    for f, n in ((0, "firma_whoosh_regreso"), (10, "firma_atrapada"), (N - 17, "firma_chasquido"), (N - 15, "firma_whoosh_ida")):
+    for f, n in CFG.get("firma", ((0, "firma_whoosh_regreso"), (10, "firma_atrapada"), (N - 17, "firma_chasquido"), (N - 15, "firma_whoosh_ida"))):      # un video con la firma en el motor declara sus fotogramas
         fn, pico = SONIDOS[n]; poner(p, fn(), f, pico); usados.append((f, n, pico))
     # ambientes largos del video (crepitar, zumbido…): (desde, hasta, nivel en dBFS)
     for a, b, nivel in CFG.get("ambientes", ()):
         d = (b - a) / FPS
         poner(p, chispas(d, int(d * 28)) + 0.4 * ruido(d, 100, 700), a, nivel)
+    # soplos: el aire de quien vuela (estela), continuo y bajo: (desde, hasta, nivel en dBFS); entra y sale en rampa
+    for a, b, nivel in CFG.get("soplos", ()):
+        d = (b - a) / FPS; t = t_(d); x = ruido(d, 180, 1400) * (0.8 + 0.2 * np.sin(2 * np.pi * 0.7 * t)) * np.minimum(1, np.minimum(t, d - t) / 0.25)
+        poner(p, x, a, nivel)
     g = puerta()
     # el contacto (K−1 / K) no se calla: la puerta termina en K−1
     return p * g, sorted(usados)

@@ -54,7 +54,7 @@ export function instalar({ THREE, escena, personajes, U, LIENZO, CAD, C, IMG }) 
       }
       if (pose.apl) { const cy0 = CAD[1] + e.bajo * U; g.translate(CAD[0], cy0); g.scale(1 + 0.45 * pose.apl, 1 - 0.55 * pose.apl); g.translate(-CAD[0], -cy0); }
       const px = q => [CAD[0] + q[0] * U, CAD[1] + q[1] * U];
-      const pluma = (alfa, grosor = pr.g) => { g.globalAlpha = alfa; g.strokeStyle = tinta; g.fillStyle = tinta; g.lineWidth = grosor * U; g.lineCap = 'round'; g.lineJoin = 'round'; };
+      const pluma = (alfa, grosor = pr.g) => { g.globalAlpha = alfa; g.strokeStyle = tinta; g.fillStyle = tinta; g.lineWidth = grosor * U * ((extra && extra.grueso) || 1); g.lineCap = 'round'; g.lineJoin = 'round'; };
       const traza = (pts, alfa) => { pluma(alfa); g.beginPath(); pts.forEach((q, i) => { const w = px(q); i ? g.lineTo(w[0], w[1]) : g.moveTo(w[0], w[1]); }); g.stroke(); };
       const columna = (es, alfa) => {                              // el torso, en curva: pasa por el punto medio
         pluma(alfa); const a = px(es.cadera), m = px(es.medio), b = px(es.cuello), k = [2 * m[0] - (a[0] + b[0]) / 2, 2 * m[1] - (a[1] + b[1]) / 2];
