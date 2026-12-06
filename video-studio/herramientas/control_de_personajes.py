@@ -66,7 +66,7 @@ def main():
     linea(not malos, 'cortados por el borde del cuadro: ' + ('ninguno' if not malos else '; '.join(f'{q} en {tramos(v)}' for q, v in malos.items())))
 
     # 2. montados uno sobre otro fuera de un golpe
-    golpe = lambda f, a, b: any({a, b} == {j['pega'], j['recibe']} and j['k'] - 10 <= f <= j['k'] + 16 for j in jug)
+    golpe = lambda f, a, b: any({a, b} == {j['pega'], j['recibe']} and j['k'] - 10 <= f <= (j.get('L', j['k']) + 8 if j.get('jugada') == 'agarre' else j['k'] + 16) for j in jug)          # el agarre sostiene hasta soltar (L): se tocan mientras dura
     malos = {}
     for e in oc['solape']:
         if dentro(e['f']) and e['celdas'] >= MIN_CELDAS and not golpe(e['f'], e['a'], e['b']):
@@ -185,7 +185,47 @@ def main():
         for t in sueltos:
             if t['salto'] and not t.get('sale') and t['radios'] > 1.5: malos.append(f"salto de f{t['f0']}: {t['radios']} radios (tope 1,5)")
             if not t.get('sale') and t['fuera']: malos.append('vuela fuera del cuadro en ' + tramos(t['fuera']))
+            if t.get('rival'): malos.append('pasa sobre la cabeza del rival en ' + tramos(t['rival']))
         linea(not malos, 'el lápiz cambia de mano a la vista: ' + (f"sí ({sum(1 for t in sueltos if t['salto'] and not t.get('sale'))} saltos de mano a mano, el mayor de {max([t['radios'] for t in sueltos if t['salto'] and not t.get('sale')] or [0])} radios)" if not malos else '; '.join(malos)))
+
+    # 14. quien tiene salida declarada hasta el final termina 100 % fuera del cuadro y no vuelve a entrar (piloto del universo, 2026-12-06:
+    #     Tin quedó cortado 120 fotogramas porque la cámara, al alejarse, lo volvió a alcanzar, y la salida declarada lo eximía del punto 1)
+    malos = []
+    for s in sal:
+        if s['f1'] < f1 or not dentro(min(max(s['f0'], f0), f1)): continue
+        e = {x['f']: x for x in oc['fuera'] if x['quien'] == s['q'] and x['f'] >= s['f0']}
+        tot = [f for f, x in e.items() if x['celdas'] >= x['de']]
+        if not tot: malos.append(f"{s['q']} nunca termina de salir (salida declarada desde f{s['f0']})"); continue
+        F = min(tot); mal = [f for f in range(F, f1 + 1) if f not in e or e[f]['celdas'] < e[f]['de']]
+        if mal: malos.append(f"{s['q']} sale en f{F} y vuelve a verse en {tramos(mal)}")
+    if sal: linea(not malos, 'quien sale termina fuera del cuadro y no vuelve: ' + ('se cumple' if not malos else '; '.join(malos)))
+
+    # 15. los objetos de paso entran y salen por el borde (nunca nacen ni se apagan dentro del cuadro) y nada cruza a más de 30 px por fotograma
+    #     (más rápido se lee como aparición: lo medía solo el control de imagen, después del render largo)
+    if lams:
+        malos = []; esc_px = (lams[0].get('entra') or {}).get('cuadro', 1920) / 1920
+        for l in lams:
+            e, s, v = l.get('entra'), l.get('sale'), l.get('vmax') or [0, 0]
+            if l['tipo'] == 'objeto' and e and 'nace' in e:
+                if e['f'] > 0 and dentro(e['f']) and e['nace']: malos.append(f"«{l['nombre']}» nace dentro del cuadro en f{e['f']}")
+                if l.get('apaga') is not None and l['apaga'] < f1 and dentro(l['apaga']): malos.append(f"«{l['nombre']}» se apaga dentro del cuadro en f{l['apaga']}")
+            # lo que avanza más de 31 px por fotograma deja luz nueva y aislada: se tolera hasta 0,15 % del cuadro (el control de imagen corta en 0,25 %)
+            cortes = {p['f0'] for p in med.get('planos', [])}
+            for vv, fv, an in l.get('rapidos', []):
+                if fv in cortes or not dentro(fv): continue          # en un corte de cámara todo cambia de sitio: no es una aparición
+                area = max(0, vv - 31 * esc_px) * an / (1920 * 1080 * esc_px * esc_px)
+                if area > 0.0015: malos.append(f"«{l['nombre']}» cruza a {vv} px por fotograma en f{fv} ({area * 100:.2f} % del cuadro de luz nueva; tope 0,15 %)"); break
+        linea(not malos, 'objetos de paso entran y salen por el borde, sin cruzar de golpe: ' + ('sí' if not malos else '; '.join(malos)))
+
+        # 16. el rival no queda sobre una lámina de su mismo tono (contraste 3:1 entre su fucsia y el color medio de la lámina), más de 3 fotogramas
+        lum = lambda c: sum(k * ((x / 255 / 12.92) if x / 255 <= 0.03928 else ((x / 255 + 0.055) / 1.055) ** 2.4) for k, x in zip((0.2126, 0.7152, 0.0722), c))
+        FUCSIA = (236, 64, 200); malos = []
+        for l in lams:
+            c, sobre = l.get('color'), [f for f in l.get('sobre', []) if dentro(f)]
+            if not c or len(sobre) <= 3: continue
+            a_, b_ = sorted((lum(FUCSIA), lum(c)), reverse=True); cr = (a_ + 0.05) / (b_ + 0.05)
+            if cr < 3: malos.append(f"sobre «{l['nombre']}» en {tramos(sobre)} (contraste {cr:.2f}:1)")
+        linea(not malos, 'el rival no se pierde sobre una lámina de su tono: ' + ('se cumple' if not malos else '; '.join(malos)))
 
     print('CONTROL DE PERSONAJES: ' + ('PASA' if ok else 'NO PASA'))
     sys.exit(0 if ok else 1)

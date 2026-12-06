@@ -14,7 +14,7 @@ const srv = http.createServer((q, r) => {
 });
 (async () => {
   await new Promise(ok => srv.listen(0, '127.0.0.1', ok));
-  const url = `http://127.0.0.1:${srv.address().port}/escena.html?paleta=${paleta}&entorno=${entorno}&guion=${guion}${apaisado ? '&formato=16x9' : ''}`;
+  const url = `http://127.0.0.1:${srv.address().port}/escena.html?paleta=${paleta}&entorno=${entorno}&guion=${guion}${apaisado ? '&formato=16x9' : ''}${process.env.SECO === '1' && process.env.SECO_LENTO !== '1' ? '&seco=1' : ''}`;
   fs.mkdirSync(path.join(salida, 'fotogramas'), { recursive: true });
   const b = await chromium.launch({ channel: process.env.NAVEGADOR || undefined, args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
   const p = await b.newPage({ viewport: apaisado ? { width: 1920, height: 1080 } : { width: 1080, height: 1920 } });

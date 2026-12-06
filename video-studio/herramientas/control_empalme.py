@@ -51,6 +51,13 @@ def apariciones(carpeta, f0, f1, tope=0.0025, paso=14, margen=2, salto=1):
     fs = sorted(glob.glob(str(carpeta / 'fotogramas' / 'f_*.jpg')))
     crece = lambda m, n: np.asarray(Image.fromarray((m * 255).astype('uint8')).filter(ImageFilter.MaxFilter(n))) > 0
     antes, malos, peor = None, [], (0.0, None)
+    exentos = set()
+    try:
+        import json as _j
+        for c in _j.load(open(carpeta / 'eventos.json', encoding='utf-8'))['medidas']['personajes']['contactos']:
+            exentos.update(range(c['f'], c['f'] + 3))
+    except Exception:
+        pass
     for i, f in enumerate(fs):
         if i < f0 or (f1 is not None and i > f1):
             continue
@@ -64,7 +71,7 @@ def apariciones(carpeta, f0, f1, tope=0.0025, paso=14, margen=2, salto=1):
             fr = float(nuevo.sum()) / nuevo.size
             if fr > peor[0]:
                 peor = (fr, i)
-            if fr > tope:
+            if fr > tope and i not in exentos:          # la estrella de un golpe nace en el contacto: es un efecto, no una aparición
                 malos.append((i, round(fr * 100, 2)))
         if (i - f0) % salto == 0:
             antes = (luz, rival)

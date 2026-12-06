@@ -1,0 +1,43 @@
+#!/usr/bin/env python3
+"""Control previo: UNA sola orden que corre todos los controles automáticos de una pieza del motor de acción (0 créditos).
+
+Uso: python herramientas/control_previo.py <proyecto> <carpeta del render>
+
+Regla (dueño, 2026-12-06: «identifiques qué es lo que está causando esos problemas y sistematices los procesos»):
+  1. Medida en seco (`SECO=1 node render.js …`, ≈ 3 min para 84 s de video): este control debe decir LISTO PARA EL RENDER.
+     Sin eso no se lanza el render largo.
+  2. Render largo: este control, sobre la misma carpeta ya con fotogramas, debe decir LISTO PARA FIRMAS.
+     Sin eso no se pide ninguna firma ni se compone la pieza para presentarla.
+Corre, en orden: control_de_personajes (geometría: 16 puntos), control_de_textos (tarjetas y subtítulos contra personajes) y,
+si la carpeta tiene todos los fotogramas, control_empalme --laminas (imagen: contraste y apariciones) y control_de_forma
+(tono plano de apertura y cierre, con el `forma.json` del proyecto). Deja el resultado en <carpeta>/control_previo.json.
+Todo fallo que una firma o el dueño encuentren y que un programa pueda ver se agrega aquí antes de corregir la pieza.
+"""
+import json, pathlib, subprocess, sys
+
+def main():
+    if len(sys.argv) < 3: sys.exit(__doc__)
+    aqui = pathlib.Path(__file__).resolve().parent; proyecto, carpeta = sys.argv[1], pathlib.Path(sys.argv[2])
+    pdir = aqui.parent / 'proyectos' / proyecto
+    cuadros = json.load(open(carpeta / 'eventos.json', encoding='utf-8'))['cuadros']
+    con_imagen = len(list((carpeta / 'fotogramas').glob('f_*.jpg'))) >= cuadros
+    pasos = [('personajes', [aqui / 'control_de_personajes.py', carpeta])]
+    if (pdir / 'codigo' / 'video.py').exists(): pasos.append(('textos', [aqui / 'control_de_textos.py', proyecto, carpeta]))
+    if con_imagen:
+        pasos.append(('empalme', [aqui / 'control_empalme.py', carpeta, '--laminas']))
+        if (pdir / 'forma.json').exists(): pasos.append(('forma', [aqui / 'control_de_forma.py', carpeta, pdir / 'forma.json']))
+    res, ok = {}, True
+    for nombre, orden in pasos:
+        r = subprocess.run([sys.executable, *map(str, orden)], capture_output=True, text=True, encoding='utf-8', errors='replace')
+        malas = [l for l in r.stdout.splitlines() if l.startswith('NO PASA')]
+        pasa = r.returncode == 0 and not malas; ok = ok and pasa; res[nombre] = {'pasa': pasa, 'fallas': malas}
+        print(('PASA    ' if pasa else 'NO PASA ') + nombre)
+        for l in malas: print('   ' + l[:600])
+        if r.returncode != 0 and not malas: print('   ' + (r.stderr or r.stdout).strip()[-600:])
+    faltan = [] if con_imagen else ['empalme', 'forma']
+    estado = ('LISTO PARA FIRMAS' if con_imagen else 'LISTO PARA EL RENDER (faltan los controles de imagen: ' + ', '.join(faltan) + ')') if ok else 'NO PASA: se corrige y se vuelve a medir en seco'
+    json.dump({'proyecto': proyecto, 'cuadros': cuadros, 'con_imagen': con_imagen, 'pasa': ok, 'controles': res}, open(carpeta / 'control_previo.json', 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
+    print('CONTROL PREVIO: ' + estado); sys.exit(0 if ok else 1)
+
+if __name__ == '__main__':
+    main()

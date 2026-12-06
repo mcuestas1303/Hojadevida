@@ -25,7 +25,7 @@ export async function guion(m) {
   const L = (capa, nombre, imagen, claves, o = {}) => { if (imagen) LAM.push({ capa, nombre, imagen, claves, o }); return claves; };
   const RG = [0.3, Y, -1.0], RG3 = [0.6, Y, -1.0], RA = [1.3, Y + 3.3, -1.0], TINH = [-1.3, Y - 1.1, -1.2], TANH = [-3.2, Y + 1.3, -0.5];
   const baja = (f, a = RG, d = 30) => { G.duda.pos.push([f, [...lugar.duda]], [f + d, a, 'io']); G.duda.pose.push([f, Z2.flota], [f + d, Z2.guardia, 'io']); lugar.duda = [...a]; B.estados.duda = 'guardia'; ultimo.duda = f + d; };
-  const ir = (q, f, a, d = 26, vuelo = null, fin = 'guardia') => { vuelo = vuelo || (d <= 20 ? 'planea' : 'vuelaB'); const ti = Math.min(10, Math.round(d * 0.4)), to = Math.min(12, Math.round(d * 0.45)); G[q].pos.push([f, [...lugar[q]]], [f + d, a, 'io']); G[q].pose.push([f, G[q].pose.at(-1)[1]], [f + ti, Z2[vuelo], 'io'], [f + d - to, Z2[vuelo]], [f + d, Z2[fin], 'io']); lugar[q] = [...a]; B.estados[q] = 'guardia'; ultimo[q] = f + d; B.estela(q, f, f + d - 3, [0, 0]); };
+  const ir = (q, f, a, d = 26, vuelo = null, fin = 'guardia', est = true) => { vuelo = vuelo || (d <= 20 ? 'planea' : 'vuelaB'); const ti = Math.min(10, Math.round(d * 0.4)), to = Math.min(12, Math.round(d * 0.45)); G[q].pos.push([f, [...lugar[q]]], [f + d, a, 'io']); G[q].pose.push([f, G[q].pose.at(-1)[1]], [f + ti, Z2[vuelo], 'io'], [f + d - to, Z2[vuelo]], [f + d, Z2[fin], 'io']); lugar[q] = [...a]; B.estados[q] = 'guardia'; ultimo[q] = f + d; if (est) B.estela(q, f, f + d - 3, [0, 0]); };
   const mece = (q, f0, f1, amp = 0.2) => { const b = lugar[q]; for (let f = f0 + 18, i = 1; f < f1 - 10; f += 18, i++) G[q].pos.push([f, [b[0] + (i % 2 ? 0.08 : -0.05), b[1] + (i % 2 ? amp : -amp * 0.2), b[2]], 'io']); G[q].pos.push([f1, [...b], 'io']); if (q !== 'duda') B.estela(q, f0, f1, [0.5, 1.5]); };
   const cam = (x, D, dy = 0) => B.c([x, -1.0], D, { h: Y + 2.4 + dy, ty: Y + 2.3 + dy, yP: 960, az: 0 });
   const golpeTin = (k, sube = [0.2, Y + 4.0], queda = RA, dura = 44) => { ultimo.tin = Math.max(ultimo.tin, k - 16); const j = B.ganchoAscendente({ pega: 'tin', recibe: 'duda', k, sinPlano: true }); const q = B.consecuencia('quedaEnElAire', j, { sube, queda: [queda[0], queda[1]], dura }); G.tin.pose.push([j.fin + 4, Z2.guardia, 'io']); return { j, q }; };
@@ -37,8 +37,8 @@ export async function guion(m) {
   B.coloca('tin', { x: TIN0[0], y: TIN0[1], z: TIN0[2], mira: 1 });
   B.papel({ op: f => f < 6 ? 1 : 0 });
   B.papel({ z: -1.9, op: f => f < 6 ? 0 : f < 15 ? 1 - (f - 6) / 8 : f < C0 ? 0 : (f - C0) / (C1 - C0) });          // apertura: el fondo funde por detrás del sujeto; cierre: una sola rampa
-  const S = { ancla: 'tan', r: [2.58, 0.81] };
-  B.lapizSuelto({ f0: 6, f1: 16, de: S, bez: [{ ancla: 'tan', r: [2.72, 0.18] }, { ancla: 'tan', r: [0.70, -0.75] }], a: 'tan', tam: [1.7, 1.0], vueltas: -1 });
+  const S = { ancla: 'tan', r: [2.6, 5.4] };          // el lápiz llega y se va por encima del rival, sin tocarlo (firma 4.4)
+  B.lapizSuelto({ f0: 6, f1: 16, de: S, bez: [{ ancla: 'tan', r: [2.0, 5.6] }, { ancla: 'tan', r: [0.5, 2.6] }], a: 'tan', tam: [1.7, 1.0], vueltas: -1 });
   G.tan.pose[0][1] = Z2.atrapaLapiz; G.tan.pose.push([15, Z2.atrapaLapiz], [18, Z2.guardia, 'out'], [21, Z2.recibeAtras, 'io'], [26, Z2.recibeAtras], [32, Z2.guardia, 'io']);
   G.tin.pose.push([17, Z2.guardia], [21, Z2.pasaLapiz, 'io'], [26, Z2.pasaLapiz], [32, Z2.guardia, 'io']);
   B.lapiz('tan', 'aF', 17, 21); B.lapizSuelto({ f0: 22, f1: 25, de: 'tan', a: 'tin', arco: 0.5, vueltas: 0.5 });
@@ -54,19 +54,19 @@ export async function guion(m) {
   G.tin.pos.push([a, [...lugar.tin]], [a + 40, TIN1, 'io']); G.tin.pose.push([a, Z2.guardia], [a + 16, Z2.vuela, 'io'], [a + 28, Z2.vuela], [a + 40, Z2.vuelaSube, 'io'], [a + 50, Z2.guardia, 'io']); lugar.tin = [...TIN1]; ultimo.tin = a + 50; B.estados.tin = 'guardia'; B.estela('tin', a + 4, a + 38, [0, 0]);
   const p1 = golpeTin(224, [3.0, Y + 4.2], [3.6, Y + 2.6]);
   lugar.tin = [lugar.tin[0] - 0.9, lugar.tin[1], lugar.tin[2]];
-  L(1, 'telescopio', telescopio, [[195, 5.4, Y + 6.9, 1.0], [262, 4.9, Y + 4.4, 1.0], [278, 4.6, Y - 2.8, 1.0], [279, 4.6, Y - 3, 0]], { tipo: 'objeto' });
+  L(1, 'telescopio', telescopio, [[188, 5.4, Y + 9.4, 1.0], [262, 4.9, Y + 4.4, 1.0], [292, 4.6, Y - 4.9, 1.0], [293, 4.6, Y - 4.9, 0]], { tipo: 'objeto' });
   // ---------------------------------------------------------------- TRAMO 1 → 2 (f270–f497): vuelo; pasan el descapotable y, con Marte, la camioneta
   const FT = [-1.6, Y + 0.2, -1.2], FN = [-3.4, Y + 1.8, -0.5];
   ir('tin', 276, FT, 30, 'vuela', 'vuela'); ir('tan', 276, FN, 30, 'vuela', 'vuela');
   B.estela('tin', 306, 456, [3, 0]); B.estela('tan', 306, 482, [3, 0]);
   G.duda.pos.push([p1.q.fin + 2, [...lugar.duda]], [314, [3.9, Y + 1.8, -1.0], 'io']); lugar.duda = [3.9, Y + 1.8, -1.0]; mece('duda', 314, 464, 0.25);
   mece('tin', 306, 456, 0.14); mece('tan', 306, 482, 0.16);
-  L(1, 'descapotable', coche, [[285, -7.6, Y - 1.0, 1.3], [344, 9.6, Y - 0.7, 1.3], [345, 9.6, Y - 0.7, 0]], { tipo: 'objeto' });
+  L(1, 'descapotable', coche, [[278, -11.2, Y - 1.0, 1.3], [356, 13.2, Y - 0.7, 1.3], [357, 13.2, Y - 0.7, 0]], { tipo: 'objeto' });
   if (marte) {
-    const MK = [[376, 9.6, Y - 1.9, 2.4], [402, -3.2, Y - 2.1, 2.4], [452, -3.8, Y - 2.1, 2.4], [472, -9.8, Y - 2.2, 2.4], [473, -9.8, Y - 2.2, 0]];          // Marte pasa por debajo de la línea de vuelo y sale antes de que Tin baje: su óxido queda cerca del naranja de Tin (aviso del Creador)
+    const MK = [[352, 13.4, Y - 1.9, 2.4], [408, -3.2, Y - 2.1, 2.4], [438, -3.8, Y - 2.1, 2.4], [470, -11.8, Y - 2.2, 2.4], [471, -11.8, Y - 2.2, 0]];          // Marte pasa por debajo de la línea de vuelo y sale antes de que Tin baje: su óxido queda cerca del naranja de Tin (aviso del Creador)
     L(1, 'camioneta', camioneta, MK.map(c => [c[0], c[1], c[2] + 1.36, c[3] ? 0.75 : 0]), { tipo: 'objeto' }); L(2, 'marte', marte, MK, { tipo: 'objeto' });
   }
-  baja(466, [0.9, Y, -1.0], 30); const TINW = [-4.4, Y - 1.0, -1.2]; ir('tin', 458, TINW, 30, 'vuela', 'planea'); ir('tan', 484, [-1.2, Y, -0.5], 28, 'vuela');          // Tin baja primero; Tan cruza después, por arriba
+  baja(466, [0.9, Y, -1.0], 30); const TINW = [-4.4, Y - 1.0, -1.2]; ir('tin', 458, TINW, 30, 'vuela', 'planea', false); ir('tan', 484, [-1.2, Y, -0.5], 28, 'vuela');          // Tin frena hacia atrás sin estela (le pasaba por delante de la cara);          // Tin baja primero; Tan cruza después, por arriba
   // ================================================================ B1 · PARADAS 2 y 3 (f498–f749): el rival empuja; Tan coloca la Tierra dibujada, entra Júpiter; gancho y entra el Sol
   const e1 = B.toque({ pega: 'duda', recibe: 'tan', k: 522, modo: 'empuja', corre: 0.4 });
   G.duda.pos.push([e1.fin + 3, [...lugar.duda]], [e1.fin + 13, [...RG], 'io']); G.duda.pose.push([e1.fin + 3, Z2.empuja], [e1.fin + 11, Z2.guardia, 'io']); lugar.duda = [...RG]; ultimo.duda = e1.fin + 13; B.estados.duda = 'guardia';
@@ -79,16 +79,19 @@ export async function guion(m) {
   a = j2.finRecibe + 2; ir('tin', a + 8, TINH, 28, 'vuela');
   const p3 = golpeTin(a + 50);
   const t0 = p3.j.L + 4, t1 = t0 + 40, PX = [2.5, Y + 2.2], TP = [-0.6, LINEA], JP = [5.2, LINEA], s0 = g0 + 28, s1 = g0 + 38, e0 = 790, e1f = 830;          // e0–e1f: entra la estrella (parada 4)
-  mece('tan', aT + 26, 1380, 0.2); ir('tin', p3.j.fin + 8, TINH, 18);
+  mece('tan', aT + 26, 838, 0.2); ir('tin', p3.j.fin + 8, TINH, 18);
   // ================================================================ B2 · PARADA 4 (f750–~f950): el Sol es un punto junto a la estrella; Tin agarra al rival y lo suelta a través de la lámina
   baja(756, RG, 30);
-  ir('tin', 846, [-1.7, Y, -1.2], 18);
-  const ag = B.agarra({ pega: 'tin', recibe: 'duda', k: 878, lanza: [4.4, Y + 2.2], queda: [2.9, Y + 3.6] });
-  B.gesto('tin', 878, 962);
-  ir('tin', ag.fin + 2, TINH, 18);
+  const TINL = [-4.7, Y - 1.2, -1.2];
+  ir('tin', 816, TINL, 20);          // Tin le deja el sitio a Tan
+  ir('tan', 846, [-1.7, Y, -0.5], 18);
+  const ag = B.agarra({ pega: 'tan', recibe: 'duda', k: 878, lanza: [0.6, Y + 3.8], queda: [2.9, Y + 3.6], dist: 1.22 });
+  B.gesto('tan', 878, 962);
+  ir('tan', ag.fin + 2, TANH, 20); mece('tan', ag.fin + 24, 1380, 0.2);
+  ir('tin', ag.fin + 26, TINH, 18);
   // ================================================================ B2 · PARADA 5 (~f950–f1180): fondo real con la heliopausa; la sonda cruza; gancho
   baja(952, RG, 32);
-  L(1, 'sonda', sonda, [[1000, -7.8, Y + 4.8, 1.1], [1166, 9.8, Y + 5.1, 1.1], [1167, 9.8, Y + 5.1, 0]], { tipo: 'objeto' });
+  L(1, 'sonda', sonda, [[996, -10.6, Y + 4.8, 1.1], [1170, 12.6, Y + 5.1, 1.1], [1171, 12.6, Y + 5.1, 0]], { tipo: 'objeto' });
   const p5 = golpeTin(1160);
   ir('tin', p5.j.fin + 8, TINH, 16);
   // ================================================================ B2 · PARADA 6 (~f1180–f1379): Tin traza la Nube de Oort a puntos; el rival crece; no hay golpe
@@ -137,9 +140,9 @@ export async function guion(m) {
   B.lapizSuelto({ f0: R + 17, f1: R + 24, de: 'tan', bez: [{ ancla: 'tan', r: [0.16, 0.75] }, { ancla: 'tan', r: [2.41, 1.60] }], a: S, tam: [1.0, 1.7], vueltas: 1 });
   B.lapizSuelto({ f0: R + 25, f1: R + 40, de: S, a: { ancla: 'tan', r: [24, 12] }, tam: [1.7, 2.4], vueltas: 2, sale: true });
   B.relevo(0, 25); B.relevo(R + 4, 1e9);
-  for (const [id, de, al, v] of [['tan', TAN2, [TAN2[0] + 12.5, Y + 3.4, -0.5], V0], ['tin', TIN2, [TIN2[0] + 12.8, Y + 0.9, -1.2], V0 + 6]]) {          // Tan sale primero y más alto; Tin detrás y más abajo
-    G[id].pos.push([v, de], [v + 8, [de[0] + 0.5, de[1] + 0.1, de[2]], 'in'], [v + 56, al]); G[id].pose.push([v, Z2.guardia], [v + 8, id === 'tin' ? Z2.vuelaB : Z2.planea, 'io']); lugar[id] = al; ultimo[id] = v + 56;
-    B.estela(id, v, Math.min(v + 56, C1 - 31), [0, 0]); B.salida(id, v + 20, 1e9);
+  for (const [id, de, al, v] of [['tan', TAN2, [TAN2[0] + 21, Y + 3.4, -0.5], V0], ['tin', TIN2, [TIN2[0] + 22, Y + 0.9, -1.2], V0 + 6]]) {          // Tan sale primero y más alto; Tin detrás y más abajo
+    G[id].pos.push([v, de], [v + 8, [de[0] + 0.5, de[1] + 0.1, de[2]], 'in'], [v + 100, al]); G[id].pose.push([v, Z2.guardia], [v + 8, id === 'tin' ? Z2.vuelaB : Z2.planea, 'io']); lugar[id] = al; ultimo[id] = v + 100;          // la cámara se aleja hasta el final: salen más lejos que el borde del último fotograma
+    B.estela(id, v, Math.min(v + 100, C1 - 31), [0, 0]); B.salida(id, v + 20, 1e9);
   }
   // ================================================================ LÁMINAS (lo dibujado y lo real), de arriba hacia el fondo
   const mano = () => { const p = B.personajes.tan.manoMundo; return [p.x, p.y + 0.16]; }; let suelta = null;
@@ -148,13 +151,13 @@ export async function guion(m) {
     pos: f => { if (f <= s0) { suelta = mano(); return suelta; } if (f < t0) { const u = u01(f, s0, s1), h = suelta || TP; return [mez(h[0], TP[0], u), mez(h[1], TP[1], u)]; } const c = kf(tierraK, f); return [c[1], c[2]]; },
     tam: f => f < g0 + 8 ? 0 : f < t0 ? mez(0.14, T0, u01(f, g0 + 8, g0 + 20)) : kf(tierraK, f)[3] });
   L(3, 'andromeda_real', andromedaR, [[1746, 5.7, Y + 3.3, 0.2], [1766, 5.7, Y + 3.3, 2.6], [1846, 5.7, Y + 3.3, 2.6], [1858, 5.7, Y + 3.3, 0]], { tipo: 'real', z: -2.3, mascara: 0.75 });
-  L(4, 'jupiter', jupiter, [[jEntra, 14.6, LINEA, J0], [jEntra + 32, JP[0], JP[1], J0], [t0, JP[0], JP[1], J0], [t1, PX[0], PX[1], J0 / RAZON], [e0, PX[0], PX[1], J0 / RAZON], [e0 + 12, PX[0], PX[1], 0]]);
+  L(4, 'jupiter', jupiter, [[jEntra - 8, 14.0, LINEA, J0], [jEntra + 32, JP[0], JP[1], J0], [t0, JP[0], JP[1], J0], [t1, PX[0], PX[1], J0 / RAZON], [e0, PX[0], PX[1], J0 / RAZON], [e0 + 12, PX[0], PX[1], 0]]);
   L(4, 'sol', solSuave, [[t0 + 4, 15.2, Y + 2.3, J0], [t1 + 6, 5.9, Y + 2.3, J0], [e0, 5.9, Y + 2.3, J0], [e1f, 2.3, Y + 2.4, J0 / 7], [898, 2.3, Y + 2.4, J0 / 7], [908, 2.3, Y + 2.4, 0]]);
-  L(5, 'estrella', estrella, [[e0, 15.8, Y + 2.7, 6.6], [e1f, 5.7, Y + 2.7, 6.6], [900, 5.7, Y + 2.7, 6.6], [934, 16.6, Y + 3.2, 6.6], [935, 16.6, Y + 3.2, 0]]);
+  L(5, 'estrella', estrella, [[e0, 14.6, Y + 2.7, 6.6], [e1f, 5.7, Y + 2.7, 6.6], [900, 5.7, Y + 2.7, 6.6], [950, 16.6, Y + 3.2, 6.6], [951, 16.6, Y + 3.2, 0]]);
   L(5, 'nube_de_oort', oort, [[1196, 2.4, Y + 2.6, 0.3], [1250, 2.4, Y + 2.6, 9.5], [1396, 2.4, Y + 2.6, 9.5], [1432, 2.4, Y + 2.6, 0.4], [1440, 2.4, Y + 2.6, 0]]);
   L(5, 'grupo_local', grupo, [[1702, -1.6, Y + 2.9, 0.3], [1728, 4.4, Y + 2.8, 6.5], [1846, 4.4, Y + 2.8, 6.5], [1886, 2.8, Y + 2.8, 0.5], [1898, 2.8, Y + 2.8, 0]]);
-  L(6, 'laniakea', laniakea, [[1850, 17.2, Y + 2.8, 8.6], [1890, 3.6, Y + 2.8, 8.6], [2058, 3.6, Y + 2.8, 8.6], [2106, ATRAS[0], ATRAS[1], 2.4]]);
-  L(9, 'sistema_solar_real', sistemaR, [[902, 4.4, Y + 2.3, 0.3], [950, 5.0, Y + 2.4, 12], [1196, 5.0, Y + 2.4, 12], [1250, 2.4, Y + 2.6, 0.6], [1262, 2.4, Y + 2.6, 0]], { tipo: 'real', z: -4, mascara: 0.55 });
+  L(6, 'laniakea', laniakea, [[1834, 15.6, Y + 2.8, 8.6], [1890, 3.6, Y + 2.8, 8.6], [2058, 3.6, Y + 2.8, 8.6], [2106, ATRAS[0], ATRAS[1], 2.4]]);
+  L(9, 'sistema_solar_real', sistemaR, [[902, 1.2, Y + 4.4, 0.3], [950, 5.0, Y + 2.4, 12], [1196, 5.0, Y + 2.4, 12], [1250, 2.4, Y + 2.6, 0.6], [1262, 2.4, Y + 2.6, 0]], { tipo: 'real', z: -4, mascara: 0.55 });
   L(9, 'via_lactea_real', galaxiaR, [[1400, 3.2, Y + 3.0, 0.3], [1442, 5.6, Y + 3.0, 7.5], [1702, 5.6, Y + 3.0, 7.5], [1738, 3.2, Y + 2.7, 0.3], [1746, 3.2, Y + 2.7, 0]], { tipo: 'real', z: -4, mascara: 0.7 });
   L(9, 'webb_real', webbR, [[2062, 3.6, Y + 2.8, 0.3], [2110, 5.2, Y + 3.2, 8.5]], { tipo: 'real', z: -4, mascara: 0.6 });
   for (const l of LAM.sort((x, y) => x.capa - y.capa)) B.lamina({ nombre: l.nombre, imagen: l.imagen, tipo: l.o.tipo || 'dibujado', z: l.o.z ?? -2.4, mascara: l.o.mascara ?? 0.6, pos: f => { const c = kf(l.claves, f) || l.claves[0]; return [c[1], c[2]]; }, tam: f => { const c = kf(l.claves, f); return c ? c[3] : 0; } });

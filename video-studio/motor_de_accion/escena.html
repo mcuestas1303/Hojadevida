@@ -399,6 +399,7 @@ let cuadroN = 0;
 const marca = nombre => EVENTOS.push({ nombre, cuadro: cuadroN });
 const V = (x, y, z) => new THREE.Vector3(x, y, z);
 window.MEDIDAS = {};
+const SECO_URL = new URLSearchParams(location.search).get('seco') === '1'; window.SECO = SECO_URL;      // medida en seco: se salta la pintura que no cambia ninguna medida (borde de papel)
 window.proyecta = (x, y, z) => { camara.updateMatrixWorld(); camara.updateProjectionMatrix(); const v = new THREE.Vector3(x, y, z).project(camara); return [(v.x + 1) / 2 * W, (1 - v.y) / 2 * H]; };
 const { guion } = await import(`./guiones/${GUION}.js`);
 const GU = await guion({ THREE, P, V, C, EASE, clamp, ra, pista, escalon, mezcla, marca, grieta, quemadura, mancha, trazoSuelo, garabatoResto, onda, soltar, estrella, focos, romperCajones, empujarTrozos, trozos, estado, entorno: ENT, personajes: { tin, tan, duda }, escena, caja, camara, lienzo, disco, W, H, FPS, CICLOS, estrellas });
@@ -477,6 +478,7 @@ function actualizar(dS) {
   camara.lookAt(cm[0], cm[1], cm[2]);
 }
 window.cuadro = (pintar = true) => {
+  window.SECO = SECO_URL || !pintar;          // el fotograma que no se graba tampoco pinta el borde de papel (muestras con SOLO o DESDE: minutos en vez de una hora)
   if (GU.porFotogramas) {                                  // S = número de fotograma; el reloj de la escena solo frena la física
     S = cuadroN; const v = GU.reloj ? GU.reloj(S) : 1; actualizar(v / FPS); if (pintar) renderer.render(escena, camara); cuadroN++;
     return { S, fin: cuadroN >= FIN, cuadro: cuadroN, velocidad: v };

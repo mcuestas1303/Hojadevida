@@ -610,3 +610,12 @@ una señal visible de qué lo impulsa. Producción lo resuelve con una estela de
 su cuenta (Tin y Tan), no en el rival despedido (`cambios/2026-12-05_estela_de_vuelo.md`); entra desde el bloque A.
 **Cómo aplicarlo:** en la orden de cada video con vuelo, nado, caída o viaje, la fila de la jugada dice qué señal de
 impulso se ve.
+
+## 2026-12-06 · Hallar la causa y sistematizar: ciclo de medida y control previo (dueño, en Producción)
+
+Textual: «necesito que identifiques que es lo que esta causando esos problemas y sistematices los procesos o hagas los loops para
+q eso no este pasando llevas mas de 1/2 dia intentando trabajar en eso».
+**Lectura de Producción (interpretación, no cita):** cuando algo se repite, primero se busca qué lo causa y se convierte en proceso
+o en programa; no se sigue corrigiendo a mano. La causa aquí: medidas de 48 min, controles sueltos y con huecos, y firmas pedidas
+antes de que pasaran todos los controles.
+**Cómo aplicarlo:** método 2, sección 0d; `herramientas/control_previo.py`. Detalle: `cambios/2026-12-06_ciclo_de_medida_y_control_previo.md`.

@@ -128,8 +128,8 @@ export function banco2(m, ids = ['tin', 'tan', 'duda']) {
   // Si viene de «extendido», su carga ES la recuperación del golpe anterior. Deja a quien recibe «en_el_aire» en L: de ahí en adelante manda la consecuencia.
   // AGARRE Y SUELTA (orden del piloto, parada 4): quien agarra apoya la mano libre (aB, abierta) en el pecho del otro, lo sostiene y lo suelta hacia `lanza`;
   // el otro da una vuelta entera y queda flotando en `queda`. Sin estrella: no es un golpe. La mano del lápiz (aF) no toca a nadie.
-  const agarra = ({ pega, recibe, k, lanza, queda, sosten = 18, dura = 44 }) => {
-    const s = Math.sign(lugar[recibe][0] - lugar[pega][0]) || 1, estadoR = est[recibe], [xp, yp, zp] = lugar[pega], [xr, yr, zr] = lugar[recibe], xc = xr - s * MEDIDAS2.agarra, a = k - 12, S0 = k + sosten, FIN = S0 + dura, ease = u => u * u * (3 - 2 * u);
+  const agarra = ({ pega, recibe, k, lanza, queda, sosten = 18, dura = 44, dist = MEDIDAS2.agarra }) => {          // dist: a cuánto se para quien agarra (Tan tiene el brazo más corto que Tin)
+    const s = Math.sign(lugar[recibe][0] - lugar[pega][0]) || 1, estadoR = est[recibe], [xp, yp, zp] = lugar[pega], [xr, yr, zr] = lugar[recibe], xc = xr - s * dist, a = k - 12, S0 = k + sosten, FIN = S0 + dura, ease = u => u * u * (3 - 2 * u);
     exige('agarra', recibe, ['guardia']);
     quieto(pega, a); pos(pega, [k, [xc, yp, zp], 'io'], [S0 + 6, [xc, yp, zp]]);
     pose(pega, [a, G[pega].pose.at(-1)[1]], [k, Z2.agarraUna, 'out'], [S0, Z2.agarraUna], [S0 + 5, Z2.sueltaUna, 'out'], [S0 + 12, Z2.sueltaUna], [S0 + 22, Z2.guardia, 'io']);
@@ -269,7 +269,7 @@ export function banco2(m, ids = ['tin', 'tan', 'duda']) {
         if (papel) for (const idP of conPapel) if (!personajes[idP]._papel && personajes[idP].despues) {          // recorte de papel: borde blanco de tijera alrededor de la figura (regla del Creador para fondos reales)
           const pj = personajes[idP], d0 = pj.despues, tmp = document.createElement('canvas'); tmp.width = pj.cv.width; tmp.height = pj.cv.height; pj._papel = true;
           pj.despues = function (extra) {
-            if (extra && extra.papel) {
+            if (extra && extra.papel && !window.SECO) {          // en seco no se pinta: el control ensancha la silueta al medir
               const t = tmp.getContext('2d'), g = this.cv.getContext('2d'), r = 5; t.globalCompositeOperation = 'source-over'; t.clearRect(0, 0, tmp.width, tmp.height); t.drawImage(this.cv, 0, 0);
               t.globalCompositeOperation = 'source-in'; t.fillStyle = '#ffffff'; t.fillRect(0, 0, tmp.width, tmp.height);
               g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.globalCompositeOperation = 'destination-over'; g.globalAlpha = 1;
@@ -350,7 +350,8 @@ export function banco2(m, ids = ['tin', 'tan', 'duda']) {
       const nx = Math.ceil(m.W / OC.celda), mapas = {}, altos = { f }, puntos = {}, mide = registro.some(r => r.k === f); m.camara.updateMatrixWorld();
       for (const q of ids) {
         const pj = personajes[q]; if (!pj.malla.visible || !pj.cv) continue;
-        gch.clearRect(0, 0, 64, 64); gch.drawImage(pj.cv, 0, 0, 64, 64); const d = gch.getImageData(0, 0, 64, 64).data; pj.malla.updateMatrixWorld();
+        gch.clearRect(0, 0, 64, 64); gch.drawImage(pj.cv, 0, 0, 64, 64); if (window.SECO && pj._papel) for (let a = 0; a < 8; a++) gch.drawImage(pj.cv, Math.cos(a * Math.PI / 4) * 0.4, Math.sin(a * Math.PI / 4) * 0.4, 64, 64);          // en seco el borde de papel (5 px de 1024) no se pinta: se ensancha aquí
+        const d = gch.getImageData(0, 0, 64, 64).data; pj.malla.updateMatrixWorld();
         const set = new Set(), pts = mide ? (puntos[q] = []) : null; let fu = 0, n = 0, y0 = 1e9, y1 = -1e9, x0 = 1e9, x1 = -1e9;
         for (let jj = 0; jj < 64; jj++) for (let ii = 0; ii < 64; ii++) if (d[(jj * 64 + ii) * 4 + 3] > 40) {
           n++; vv.set((ii + 0.5) / 64 - 0.5, 0.5 - (jj + 0.5) / 64, 0).applyMatrix4(pj.malla.matrixWorld).project(m.camara);
@@ -372,7 +373,7 @@ export function banco2(m, ids = ['tin', 'tan', 'duda']) {
       }
     });
     window.MEDIDAS = window.MEDIDAS || {}; window.MEDIDAS.personajes = OC;
-    Object.assign(window.MEDIDAS, { calcos: EXTRAS.filter(e => e.calcos).map(e => ({ q: e.q, f0: e.f0, f1: e.f1 })), lapiz: EXTRAS.filter(e => e.lapiz).map(e => ({ q: e.q, f0: e.f0, f1: Math.min(e.f1, N), mano: e.lapiz })), relevos: RELEVOS, salidas: SALIDAS, rival_base: MEDIDAS2.rivalBase, laminas: LAMINAS.map(l => ({ nombre: l.nombre, tipo: l.tipo, visto: l.visto, get entra() { return l.entra; } })), gestos: GESTOS });
+    Object.assign(window.MEDIDAS, { calcos: EXTRAS.filter(e => e.calcos).map(e => ({ q: e.q, f0: e.f0, f1: e.f1 })), lapiz: EXTRAS.filter(e => e.lapiz).map(e => ({ q: e.q, f0: e.f0, f1: Math.min(e.f1, N), mano: e.lapiz })), relevos: RELEVOS, salidas: SALIDAS, rival_base: MEDIDAS2.rivalBase, laminas: LAMINAS.map(l => ({ nombre: l.nombre, tipo: l.tipo, visto: l.visto, sobre: l.sobre, color: l.color, get entra() { return l.entra; }, get sale() { return l.sale; }, get vmax() { return l.vmax; }, rapidos: l.rapidos, get apaga() { return l.apaga ?? null; } })), gestos: GESTOS });
     window.MEDIDAS = window.MEDIDAS || {}; Object.assign(window.MEDIDAS, { planos: PLANOS.map((p, i) => ({ f0: p[0], nombre: 'P' + (i + 1) })), jugadas: registro.map(r => ({ ...r, giro: undefined })), avisos, claves_cruzadas: cruces });
     if (avisos.length) console.error('ENCADENADO: ' + avisos.join(' | '));
     if (cruces.length) console.error('CLAVES CRUZADAS: ' + cruces.join(' | '));
@@ -403,12 +404,18 @@ export function banco2(m, ids = ['tin', 'tan', 'duda']) {
     const { THREE, escena } = m, tex = new THREE.Texture(imagen); tex.colorSpace = THREE.SRGBColorSpace; tex.needsUpdate = true;
     const malla = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.MeshBasicMaterial({ map: tex, transparent: true, depthWrite: false, blending: tipo === 'real' ? THREE.AdditiveBlending : THREE.NormalBlending }));
     malla.visible = false; malla.renderOrder = -6 - LAMINAS.length; escena.add(malla);
-    const l = { nombre, tipo, malla, visto: [], entra: null }; LAMINAS.push(l);
+    const l = { nombre, tipo, malla, visto: [], entra: null, sale: null, vmax: [0, 0], rapidos: [], sobre: [], color: null }; LAMINAS.push(l);
+    try { const cc = document.createElement('canvas'); cc.width = cc.height = 32; const gc = cc.getContext('2d', { willReadFrequently: true }); gc.drawImage(imagen, 0, 0, 32, 32); const dd = gc.getImageData(8, 8, 16, 16).data; let s = [0, 0, 0], nn = 0; for (let i = 0; i < dd.length; i += 4) { const al = dd[i + 3] / 255; s[0] += dd[i] * al; s[1] += dd[i + 1] * al; s[2] += dd[i + 2] * al; nn++; } if (nn) l.color = s.map(v => Math.round(v / nn)); } catch (e) {}      // color medio del centro: el control cruza con él el fucsia del rival
+    let _pa = null, _pa0 = false;          // _pa0: ya existía (encendida) antes de asomar al cuadro
     CADA.push(f => {
-      const d = tam(f), p = pl(f); malla.visible = d > 0.03; if (!malla.visible) return;
+      const d = tam(f), p = pl(f); malla.visible = d > 0.03; if (!malla.visible) { if (_pa && _pa[2] === f - 1 && _pa[3]) l.apaga = f - 1; _pa = null; return; }          // se apagó estando a la vista
       malla.scale.set(d, d * imagen.height / imagen.width, 1); malla.position.set(p[0], p[1], z);
       const a = window.proyecta(p[0], p[1], z), b = window.proyecta(p[0] + d / 2, p[1], z), r = Math.abs(b[0] - a[0]);
-      if (a[0] + r > 0 && a[0] - r < m.W && a[1] + r > 0 && a[1] - r < m.H) { if (!l.visto.length) l.entra = { f, ancho: Math.round(2 * r), centro_dentro: a[0] >= 0 && a[0] < m.W && a[1] >= 0 && a[1] < m.H, cuadro: m.W }; l.visto.push(f); }
+      const margen = +(Math.max(-a[0], a[0] - m.W, -a[1], a[1] - m.H) / Math.max(r, 1)).toFixed(2);      // cuánto queda el centro fuera del cuadro, en radios (negativo: dentro)
+      if (a[0] + r > 0 && a[0] - r < m.W && a[1] + r > 0 && a[1] - r < m.H) { if (!l.visto.length) l.entra = { f, ancho: Math.round(2 * r), centro_dentro: a[0] >= 0 && a[0] < m.W && a[1] >= 0 && a[1] < m.H, cuadro: m.W, margen, nace: !_pa0 }; l.visto.push(f); l.sale = { f, margen, ancho: Math.round(2 * r) };
+        if (_pa && _pa[2] === f - 1) { const v = Math.hypot(a[0] - _pa[0], a[1] - _pa[1]); if (v > l.vmax[0]) l.vmax = [Math.round(v), f]; if (v > 31 * m.W / 1920) l.rapidos.push([Math.round(v), f, Math.round(2 * r)]); }
+        const rv = personajes.duda; if (rv && rv.malla.visible && rv.cabezaMundo) { const c = window.proyecta(rv.cabezaMundo.x, rv.cabezaMundo.y, rv.cabezaMundo.z); if (Math.hypot(c[0] - a[0], c[1] - a[1]) < 0.85 * r && z > -3.5) l.sobre.push(f); } }
+      _pa = [a[0], a[1], f, a[0] + r > 0 && a[0] - r < m.W && a[1] + r > 0 && a[1] - r < m.H]; _pa0 = true;
     });
     return l;
   };
@@ -430,7 +437,7 @@ export function banco2(m, ids = ['tin', 'tan', 'duda']) {
     PREVIOS.push(() => { for (const idP of ids) if (!personajes[idP]._papel && personajes[idP].despues) {
       const pj = personajes[idP], d0 = pj.despues, tmp = document.createElement('canvas'); tmp.width = pj.cv.width; tmp.height = pj.cv.height; pj._papel = true;
       pj.despues = function (extra) {
-        if (extra && extra.papel) {
+        if (extra && extra.papel && !window.SECO) {          // en seco no se pinta: el control ensancha la silueta al medir
           const t = tmp.getContext('2d'), g = this.cv.getContext('2d'), r = 5; t.globalCompositeOperation = 'source-over'; t.clearRect(0, 0, tmp.width, tmp.height); t.drawImage(this.cv, 0, 0);
           t.globalCompositeOperation = 'source-in'; t.fillStyle = '#ffffff'; t.fillRect(0, 0, tmp.width, tmp.height);
           g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.globalCompositeOperation = 'destination-over'; g.globalAlpha = 1;
@@ -472,7 +479,8 @@ export function banco2(m, ids = ['tin', 'tan', 'duda']) {
         const k = (t.tam ? t.tam[0] + (t.tam[1] - t.tam[0]) * u : 1) * ANCHO, z = t.z === undefined ? -0.3 : t.z;
         lapizMalla.position.set(x, y, z); lapizMalla.scale.set(k, k * H / W, 1); lapizMalla.rotation.z = (t.ang === undefined ? 0.9 : t.ang) + (t.vueltas || 0) * 2 * Math.PI * u;
         const px = window.proyecta(x, y, z), dentro = px[0] >= 0 && px[0] < m.W && px[1] >= 0 && px[1] < m.H;
-        if (f === t.f0) t.med = { f0: t.f0, f1: t.f1, salto: !t.bez, sale: !!t.sale, radios: +(Math.hypot(b[0] - a[0], b[1] - a[1]) / RC).toFixed(2), fuera: [] }, window.MEDIDAS.lapiz_suelto.push(t.med);
+        if (f === t.f0) t.med = { f0: t.f0, f1: t.f1, salto: !t.bez, sale: !!t.sale, radios: +(Math.hypot(b[0] - a[0], b[1] - a[1]) / RC).toFixed(2), fuera: [], rival: [] }, window.MEDIDAS.lapiz_suelto.push(t.med);
+        { const rv = personajes.duda; if (rv && rv.malla.visible && rv.cabezaMundo && Math.hypot(x - rv.cabezaMundo.x, y - rv.cabezaMundo.y) < 1.25 * rv.radioCabeza + 0.45 * k) t.med.rival.push(f); }          // firma 4.4: el lápiz no atraviesa al rival ni lo toca
         if (t.med && !dentro) t.med.fuera.push(f);
       });
     }

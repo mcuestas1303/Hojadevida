@@ -34,6 +34,20 @@ al render (sección 3) y el banco de movimientos. Al cerrar cada versión se le 
 de ahí: **todo defecto que un revisor encuentre a ojo y se pueda medir se convierte en prueba del control antes de
 corregirlo.**
 
+## 0d. Ciclo de medida: nada va al render largo ni a firmas sin el control previo (dueño, 2026-12-06)
+
+El dueño pidió hallar la causa de las vueltas del piloto y sistematizar (`cambios/2026-12-06_ciclo_de_medida_y_control_previo.md`).
+
+1. **Medir en seco:** `SECO=1 node render.js <carpeta> …` (≈ 3–4 min para 84 s de video; no pinta lo que no cambia la medida).
+2. **Un solo control:** `python herramientas/control_previo.py <proyecto> <carpeta>`. Se corrige y se repite hasta que diga
+   **LISTO PARA EL RENDER**. Sin eso no se lanza el render largo.
+3. **Mirar antes de renderizar:** `SOLO=f1,f2,… node render.js …` con los fotogramas de lo tocado (minutos) y leer la hoja.
+4. **Un render largo.** El mismo control, ya con fotogramas, debe decir **LISTO PARA FIRMAS** (suma contraste, apariciones y el
+   tono plano del `forma.json` del proyecto). Sin eso no se compone para presentar ni se pide firma.
+5. **El ciclo se cierra solo:** todo fallo que encuentre una firma o el dueño y que un programa pueda ver se vuelve primero una
+   comprobación de `control_previo.py`, se prueba que dice NO PASA sobre la pieza fallida y recién entonces se corrige la pieza.
+6. Todo proyecto del motor de acción lleva su `forma.json` (como mínimo, el tono plano de apertura y de cierre con `"puerta": true`).
+
 ## 0c. Producción en masa
 
 Cada vuelta de animática se corre con `herramientas/cadena_animatica.py`, no a mano. La firma del lápiz bumerán, la portada, los subtítulos quemados y la
