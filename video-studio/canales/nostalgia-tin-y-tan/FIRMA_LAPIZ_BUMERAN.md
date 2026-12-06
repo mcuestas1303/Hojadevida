@@ -347,6 +347,22 @@ Producción las ajusta con el primer render a la vista y aquí se anota lo que q
 - **Trayectoria:** las dos Bézier de 2.3, medidas desde la mano de Tan (H) en radios de cabeza, porque en vuelo no hay
   pies ni suelo. Ida: H → (0,16; 0,75 arriba) → (2,41; 1,60 arriba) → S = (2,58; 0,81 arriba). Vuelta: S → (2,72; 0,18
   arriba) → (0,70; 0,75 abajo) → H. Velocidades, giro y escala, los de 2.3 sin cambios.
+- **Punto S en la primera pieza (cambio de Producción, 2026-12-05/06; el Creador lo revisó y no rompe la firma):** en
+  `TIN-EN-L-001` S pasó de (2,58; 0,81 arriba) a **(2,6; 5,4 arriba)**, para que el lápiz entre y salga por encima del
+  rival sin atravesarlo. Vuelta: S → (2,0; 5,6 arriba) → (0,5; 2,6 arriba) → H, 10 f, de 1,7 a 1,0. Ida: H → (0,16; 0,75
+  arriba) → (2,41; 1,60 arriba) → S, 8 f, de 1,0 a 1,7, y 16 f más hasta salir del cuadro. Guion:
+  `motor_de_accion/guiones/tin_en_l_001.js`.
+  - **Por qué vale:** el lápiz es herramienta y no toca a nadie, y eso pesa más que la forma del lazo. El lazo bajo de
+    2.3 existe para el empalme de bucle y para el pasillo entre las dos cabezas en el suelo; el recorte no lleva bucle
+    (tabla de arriba) y en vuelo el estorbo es el rival. Se conserva lo que hace reconocible la firma: un solo lápiz que
+    gira, crece hacia la cámara, pasa por delante, lo atrapa y lo lanza Tan, con los mismos tiempos.
+  - **Lo que cambia y hay que saber:** el lápiz ya no «vuelve por abajo»: llega desde arriba. En S la ida sube casi
+    vertical y la vuelta sale hacia Tan: no hay continuidad de dirección, así que **con este S no se puede empalmar en
+    bucle**. Vale solo para la variante «dentro de la acción»; la firma completa sigue con 2.3.
+  - **Condiciones:** S dentro del cuadro en el primero y el último fotograma de cada recorte (en 9:16 también, que es
+    donde se corta); el mismo S en todas las fronteras de bloque de una pieza, para que los recortes se parezcan entre
+    sí; si en un bloque no hay rival en el camino, puede usarse el S bajo de partida.
+  - **Sin medir:** no vi el render; la lectura en teléfono del lápiz arriba del cuadro la da la revisión de la pieza.
 - **El salto de mano a mano** mide como mucho 1,5 radios: en esos fotogramas Tin y Tan vuelan a menos de 3 radios uno
   del otro, Tan delante. El lápiz pasa por delante de ellos, nunca por detrás.
 - **Poses** (`herramientas/palitos_variantes.py`, `ACCION`): `pasa_lapiz` (Tin), `atrapa_vuelo`, `lanza_vuelo_atras` y
