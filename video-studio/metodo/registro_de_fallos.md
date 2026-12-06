@@ -85,8 +85,30 @@ Cada patrón dice qué se vio, por qué pasó, quién lo encontró y **qué lo i
 - **Visto:** la sección 6 de `direccion.md` describía la v2 cuando ya existía la v4.
 - **Lo impide:** al cerrar una versión se actualiza la dirección en el mismo commit que el guion.
 
+### P10 · El método existía en papel y nadie lo ejecutaba (piloto TIN-EN-L-001, 2026-12-06)
+
+La regla «todo defecto medible se vuelve prueba antes de corregirlo» y la lista de la sección 3 ya estaban escritas, y aun así el
+piloto llegó a firma con seis fallos que un programa ve. Una lista que hay que acordarse de leer no es un método: es un deseo.
+El dueño pidió, textual: «de una sola vez quien del equipo esta provocando ese porblema por aplicar cierto método por ende hay q
+corregir el método y si no existe crear el sistema o loop».
+
+| Fallo del piloto | Quién lo provocó | Método que lo permitió | Qué se corrigió en el método (no en el video) |
+|---|---|---|---|
+| Tin cortado 120 f en el cierre | **Animación** (lo hace la conversación de Producción al escribir el guion de acción) | La salida se calculaba contra el borde del momento; la cámara seguía alejándose. `B.salida` eximía del control en vez de exigir | Comprobación 14: quien sale termina 100 % fuera y no vuelve. Regla de animación: toda salida se calcula contra la cámara del **último** fotograma |
+| Cinco objetos nacen o se apagan dentro del cuadro; cruzan a más de 31 px/f | **Animación** al colocarlos; **Producción** al tocar el control | Para pasar un bloque anterior Producción añadió al control la exención «objeto de paso». **El medido aflojó su propia vara** y nadie lo revisó | Comprobación 15. `probar_controles.py` + `casos_fallidos/`: nadie toca un control sin que los casos guardados sigan fallando |
+| Rival fucsia sobre la estrella roja (1,13:1) | **Fotografía** no ve el guion antes del render; **animación** eligió la trayectoria | El contraste solo se medía en imagen, después del render largo | Comprobación 16, en seco. Fotografía firma la paleta de cada lámina contra el fucsia al recibir el paquete |
+| Agarre hecho por Tin; la orden decía Tan | **Generador** (receta contradice la orden y `personajes/JUGADAS.md`); **jefe de producción** no cruzó al recibir | El control de entrada miraba que el paquete estuviera completo, no que sus piezas dijeran lo mismo | Método 2, sección 1: cruce receta ↔ orden ↔ JUGADAS antes de escribir el guion. Aviso al Generador para su método 1 |
+| Tarjeta sobre el rival; lápiz sobre su cabeza (pendiente desde el bloque C) | **Edición** (tiempos de tarjeta); **Producción** (no cerró la observación) | Las observaciones de una firma quedaban en un informe que nadie volvía a abrir | `07_revision/pendientes.md` por proyecto: `control_previo.py` las lista y frena con las que bloquean |
+| Se pidió la firma con un control todavía corriendo | **Jefe de producción / coordinación** | «Controles antes de firmas» era una frase, no una condición | `control_previo.json` con LISTO PARA FIRMAS es requisito; continuidad no revisa sin él |
+| Medidas en seco de 48 min (medio día en cinco) | **Producción** como autora de la herramienta | Nadie medía cuánto tarda el ciclo; el borde de papel se pintaba aunque no se grabara | El render anota sus segundos; el control avisa si la medida en seco pasa de 0,25 s por fotograma |
+
+**Regla que sale de P10:** una regla nueva del método solo cuenta cuando hay un programa que la hace cumplir o un requisito que
+bloquea el paso siguiente. Si no se puede programar, se escribe quién firma que la cumplió y dónde.
+
 ## 3. Lista de comprobación antes de renderizar (sale de los patrones)
 
+0. **Desde el 2026-12-06 esta lista la ejecuta un programa:** `python herramientas/control_previo.py <proyecto> <carpeta>` (método 2,
+   sección 0d). Lo de abajo queda como lo que ese programa comprueba o lo que todavía se mira a ojo (puntos 2 y 3).
 1. Pasada en seco y control entero en PASA, leído completo, no solo la primera línea (P1, P2).
 2. Hoja de 16 fotogramas sueltos de los puntos de riesgo, mirada a ojo: cada contacto K, K − 1 y K + 4; cada caída; cada
    corte de plano; el primero y el último fotograma de cada plano (P3, P4, P5). ≈ 80 s.
@@ -173,3 +195,4 @@ en la misma tanda.
 | 2026-12-05 | S-005, voz real | La voz real salió ≈ 1 s más larga en el tramo central y dos líneas no cabían antes de su golpe. Resuelto sin tocar la animación ni regenerar: orden de recorte de la dirección (línea 4 fuera de la voz) y cada línea termina antes de la pausa del golpe siguiente | `linea_de_tiempo.py` (afirmaciones de `plan()`) | A6 | Estimar la voz con ≈ 15 % de margen por línea al escribir la animática |
 | 2026-12-05 | S-005, video v1 | Presenté a firma una v1 con el fuego en colores de polvo y el cuerpo del rival en crema: las hojas las había mirado yo y no lo vi; lo encontraron fotografía, animación y continuidad. Costó un render entero más (≈ 30 min) | Firmas de los oficios | A9b | Antes del render definitivo, comparar en una hoja los colores de cada personaje y efecto contra la paleta (fuego, rival), no solo el encuadre |
 | 2026-12-05 | S-005, video v2 | Al unir «GTA 6 para PC» con espacios duros el subtítulo dejó de caber en dos renglones y la composición se detuvo; y el corte de f330 pasó de 39,8 a 40,1 de salto de luz al cambiar el color del rival | Compositor (aserción) y control de destellos | A7 | Un cambio de color se vuelve a medir en destellos; el espacio duro solo donde el renglón lo aguanta |
+| 2026-12-06 | L-001, piloto armado v1 | Continuidad dijo NO (cierre) y el control de empalme, que terminó después de la firma, sumó tres fallos; el dueño pidió hallar quién y qué método los provoca. Seis causas de método, no de video (P10) | Continuidad (174 k) y control de imagen tardío | A9b | Control previo único, caso fallido guardado, pendientes por proyecto, medida en seco de 3,5 min |

@@ -27,6 +27,20 @@ def main():
         pasos.append(('empalme', [aqui / 'control_empalme.py', carpeta, '--laminas']))
         if (pdir / 'forma.json').exists(): pasos.append(('forma', [aqui / 'control_de_forma.py', carpeta, pdir / 'forma.json']))
     res, ok = {}, True
+    # 0. los controles mismos: cada caso fallido guardado debe seguir dando NO PASA (nadie afloja un control sin que se note)
+    r = subprocess.run([sys.executable, str(aqui / 'probar_controles.py')], capture_output=True, text=True, encoding='utf-8', errors='replace')
+    pasa = r.returncode == 0; ok = ok and pasa; res['controles_contra_casos_fallidos'] = {'pasa': pasa, 'fallas': [l for l in r.stdout.splitlines() if l.startswith('NO ')]}
+    print(('PASA    ' if pasa else 'NO PASA ') + 'los controles siguen viendo los casos fallidos guardados'); [print('   ' + l) for l in res['controles_contra_casos_fallidos']['fallas']]
+    # 0b. observaciones abiertas de firmas anteriores: las marcadas «bloquea» frenan (antes quedaban en un informe y se olvidaban)
+    pen = pdir / '07_revision' / 'pendientes.md'
+    if pen.exists():
+        abiertas = [l.strip() for l in pen.read_text(encoding='utf-8').splitlines() if l.strip().startswith('- [ ]')]
+        bloq = [l for l in abiertas if 'bloquea' in l.lower()]; ok = ok and not bloq; res['pendientes'] = {'pasa': not bloq, 'abiertas': abiertas}
+        print(('PASA    ' if not bloq else 'NO PASA ') + f'observaciones abiertas: {len(abiertas)} ({len(bloq)} bloquean)'); [print('   ' + l[:300]) for l in abiertas]
+    # 0c. costo del ciclo: una medida en seco lenta es la primera causa de las vueltas largas
+    ev = json.load(open(carpeta / 'eventos.json', encoding='utf-8'))
+    if ev.get('seco') and ev.get('segundos') and ev['segundos'] / max(1, cuadros) > 0.25:
+        print(f"AVISO   la medida en seco tardó {ev['segundos']} s ({ev['segundos'] / cuadros:.2f} s por fotograma; meta 0,1). Algo pinta de más: se arregla antes de seguir midiendo.")
     for nombre, orden in pasos:
         r = subprocess.run([sys.executable, *map(str, orden)], capture_output=True, text=True, encoding='utf-8', errors='replace')
         malas = [l for l in r.stdout.splitlines() if l.startswith('NO PASA')]

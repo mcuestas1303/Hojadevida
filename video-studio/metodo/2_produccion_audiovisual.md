@@ -48,6 +48,21 @@ El dueño pidió hallar la causa de las vueltas del piloto y sistematizar (`camb
    comprobación de `control_previo.py`, se prueba que dice NO PASA sobre la pieza fallida y recién entonces se corrige la pieza.
 6. Todo proyecto del motor de acción lleva su `forma.json` (como mínimo, el tono plano de apertura y de cierre con `"puerta": true`).
 
+### Quién responde de cada paso del ciclo (dueño, 2026-12-06: «quién del equipo está provocando ese problema»)
+
+| Paso | Responde | Qué lo hace cumplir |
+|---|---|---|
+| El guion de acción (entradas, salidas, trayectorias, cámara) | animación (la conversación de Producción cuando lo escribe) | `control_de_personajes.py`, comprobaciones 1 a 16 |
+| Colores de láminas y personajes entre sí | fotografía | comprobación 16 en seco; contraste en imagen |
+| Tarjetas, subtítulos y tiempos | edición | `control_de_textos.py` |
+| Que el paquete no se contradiga | jefe de producción | control de entrada (sección 1) |
+| Que nadie afloje un control | quien lo toca | `probar_controles.py` contra `herramientas/casos_fallidos/` |
+| Que las observaciones de una firma no se pierdan | quien recibe la firma | `07_revision/pendientes.md`, leído por `control_previo.py` |
+| Que no se pida firma antes de tiempo | jefe de producción | `control_previo.json` con LISTO PARA FIRMAS; continuidad lo exige |
+| Que el ciclo no se vuelva lento | quien toca el motor | segundos del render en `eventos.json`; aviso del control previo |
+
+Análisis completo de por qué falló cada uno: `metodo/registro_de_fallos.md`, patrón P10.
+
 ## 0c. Producción en masa
 
 Cada vuelta de animática se corre con `herramientas/cadena_animatica.py`, no a mano. La firma del lápiz bumerán, la portada, los subtítulos quemados y la
@@ -78,6 +93,7 @@ falta (regla «ninguna prueba a medias»).
 | Control de entrada | Quién |
 |---|---|
 | El paquete está completo y el prompt pasó `validar_prompt.py` | `jefe-de-produccion` |
+| **Las piezas del paquete dicen lo mismo:** cada jugada de la receta coincide con la orden del Motor y con `personajes/JUGADAS.md` (quién la hace, con qué mano). Si difieren, se pregunta al Motor antes de escribir el guion (2026-12-06: la receta daba el agarre a Tin y la orden a Tan) | `jefe-de-produccion` |
 | Todo personaje del elenco está en `personajes/REGISTRO.md` con hoja aprobada | `supervisor-de-continuidad` |
 | La lista de piezas dice de dónde sale cada una | `jefe-de-produccion` |
 | Los pedidos que bloquean están cerrados | `jefe-de-produccion` |

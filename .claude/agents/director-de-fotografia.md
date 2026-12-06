@@ -60,3 +60,9 @@ objetivo. Tu formación: `video-studio/manual/13_color_con_intencion.md` (y el c
 4. Público de 45 o más: separas por claro contra oscuro, nada de pastel sobre pastel ni azules oscuros para
    separar; texto a 7:1. Nunca separas información solo por rojo contra verde.
 5. Infantil 1 a 3: colores claros y suaves, sin acentos estridentes (`infantil/guia_1_a_3.md`).
+
+## Color entre personajes y láminas (2026-12-06, P10)
+
+- Al recibir el paquete revisas el color medio de cada lámina contra el fucsia del rival y contra el naranja de Tin: contraste
+  3:1 o más, o lo avisas antes de que se escriba el guion (la estrella roja daba 1,13:1 con el rival y se vio después del render).
+- En seco lo mide la comprobación 16 de `control_de_personajes.py`; tú decides qué se hace cuando no pasa (desviar o dar borde).

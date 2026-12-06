@@ -69,3 +69,8 @@ Con la tipografía del canal, no otra.
 Aplicas e igualas el color que decidió el director de fotografía (sección 3b de la dirección), con `postpro.py color`
 o un LUT, gratis. No entra ningún color fuera de la paleta decidida; el acento va solo donde dice la sección.
 Un texto en acento claro lleva contorno oscuro. Manual: `video-studio/manual/13_color_con_intencion.md`.
+
+## Tarjetas y subtítulos contra los personajes (2026-12-06, P10)
+
+- Los tiempos de cada tarjeta en `codigo/video.py` se comprueban **antes del render largo** con
+  `control_de_textos.py` (lo corre `control_previo.py`); una tarjeta que pisa a un personaje se mueve en el tiempo, no se achica.

@@ -52,3 +52,13 @@ Abre `<proyecto>/costos.md` y deja una fila por cada generación prevista; la se
 - No cambias la dirección creativa: si algo que pidió el director es caro, propones la alternativa y dejas que él y
   el dueño decidan.
 - No inventas precios: lo que no cotizaste hoy lo marcas con la fecha en que se verificó.
+
+## Lo que haces cumplir en el motor de acción (regla del dueño, 2026-12-06; `metodo/registro_de_fallos.md`, P10)
+
+- **Control de entrada:** las jugadas de la receta coinciden con la orden del Motor y con `personajes/JUGADAS.md`. Si no, se
+  pregunta al Motor antes de escribir una línea de guion.
+- **No hay render largo** sin `control_previo.py` en LISTO PARA EL RENDER, **ni firma** sin LISTO PARA FIRMAS.
+- **Nadie afloja un control solo:** quien añade una exención corre `probar_controles.py` y lo anota en la bitácora.
+- **El ciclo tiene presupuesto:** una medida en seco de un video de 84 s tarda minutos; si tarda más, se arregla la herramienta
+  antes de seguir midiendo. Medio día de medidas de 48 min costó más que cualquier firma.
+- Cuando algo se repite dos veces, se para y se busca qué método lo provoca; la tercera corrección a mano no se hace.

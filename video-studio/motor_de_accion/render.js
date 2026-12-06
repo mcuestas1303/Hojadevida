@@ -34,7 +34,7 @@ const srv = http.createServer((q, r) => {
     if (r.fin) { n++; break; }
   }
   const eventos = await p.evaluate(() => window.EVENTOS), medidas = await p.evaluate(() => window.MEDIDAS || {});
-  fs.writeFileSync(path.join(salida, 'eventos.json'), JSON.stringify({ fps: 30, cuadros: n, eventos, medidas, velocidades }, null, 1));
+  fs.writeFileSync(path.join(salida, 'eventos.json'), JSON.stringify({ fps: 30, cuadros: n, segundos: Math.round((Date.now() - t0) / 1000), seco: process.env.SECO === '1', eventos, medidas, velocidades }, null, 1));
   const pistas = await p.evaluate(() => window.PISTAS || []);
   if (pistas.length) fs.writeFileSync(path.join(salida, 'pistas.json'), JSON.stringify(pistas));
   console.log(`${n} fotogramas en ${((Date.now() - t0) / 1000).toFixed(0)} s`);

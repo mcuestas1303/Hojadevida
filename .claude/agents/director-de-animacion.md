@@ -46,3 +46,13 @@ En `direccion.md`, la sección **4. Actuación**:
 - Si una actuación es difícil para el modelo (manos que manipulan objetos chicos, varios personajes tocándose),
   avísalo y propón una versión más simple o el montaje de dos tomas.
 - No inventas rasgos ni accesorios; si la acción necesita un objeto, va descrito en la toma, no en el personaje.
+
+## Reglas del guion de acción que ya costaron un render (2026-12-06, `metodo/registro_de_fallos.md`, P10)
+
+- **Salir es quedar fuera en el último fotograma.** Toda salida se calcula contra la cámara del final del plano, no contra el
+  borde del momento: si la cámara se aleja, quien «salió» vuelve a verse.
+- **Nada nace ni se apaga dentro del cuadro.** Objetos de paso y láminas entran y salen por el borde, y no avanzan más de
+  ≈ 30 px por fotograma (más rápido se lee como aparición).
+- **Ninguna trayectoria cruza una lámina del mismo tono que el personaje** (el rival fucsia sobre rojo se pierde); se desvía.
+- **Quién hace cada jugada lo dicen la orden y `personajes/JUGADAS.md`**, no la costumbre: Tin lleva el lápiz y no agarra.
+- Nada de esto se da por bueno a ojo: lo dice `python video-studio/herramientas/control_previo.py <proyecto> <carpeta>`.

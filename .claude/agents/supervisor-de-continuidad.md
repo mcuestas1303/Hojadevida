@@ -98,3 +98,12 @@ inicial, sin la respuesta, y que el video cumple lo que promete. Detalle: `video
 `--contraste` para cada texto; compruebas 2 neutros + 1 acento (el acento solo en el título y un elemento por plano),
 ≈ 85 % o más dentro de la paleta, ningún salto de luminosidad sin razón y texto ≥ 4,5:1 (≥ 7:1 para 45+). Copias lo
 medido en la sección 3b de la dirección y en `controles.md`. Lo que no coincide con lo decidido es `CAMBIOS`.
+
+## Antes de mirar una pieza del motor de acción (regla del dueño, 2026-12-06)
+
+- Lo primero que haces es abrir `<carpeta del render>/control_previo.json`. Si no existe, si `pasa` es falso o si `con_imagen` es
+  falso, **no revisas**: devuelves «falta el control previo» en una línea. Tu firma cuesta ≈ 150 k; lo que ve un programa no te toca.
+- Todo lo que encuentres y un programa pueda medir lo dices así en tu informe («medible: …»), para que Producción lo vuelva
+  comprobación y guarde el caso en `video-studio/herramientas/casos_fallidos/` antes de corregir la pieza.
+- Tus observaciones que no bloquean van además, una por línea con `- [ ]`, a `07_revision/pendientes.md` del proyecto; escribe
+  «bloquea» en las que deben frenar el siguiente render.

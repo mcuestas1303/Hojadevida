@@ -1,0 +1,13 @@
+{
+ "control": "control_de_personajes.py",
+ "pieza": "TIN-EN-L-001 v1 (sha e6a01b517571), guion del commit 91ff715 medido en seco con el motor del 2026-12-06",
+ "debe_fallar": [
+  "tin nunca termina de salir",
+  "«telescopio» nace dentro del cuadro",
+  "«marte» nace dentro del cuadro",
+  "sobre «estrella»",
+  "pasa sobre la cabeza del rival"
+ ],
+ "quien_lo_encontro": "continuidad (cierre, lápiz) y control_empalme después de la firma (objetos, contraste)",
+ "costo": "174 k de firma y 80 min de render"
+}
