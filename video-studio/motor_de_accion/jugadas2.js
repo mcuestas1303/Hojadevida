@@ -166,8 +166,9 @@ export function banco2(m, ids = ['tin', 'tan', 'duda']) {
 
     // Queda en el aire: el golpe lo levanta y se queda flotando arriba, a la vista (no se va). `sube`: [x, y] del punto más alto; `queda`: [x, y] donde flota.
     // REMATE del largo (orden del piloto, parada 10): el rival no se borra; sale despedido, se achica y queda quieto y atrás, dentro de lo dibujado
-    quedaAtras: (j, { a, escala = 0.12, dura = 46, vueltas = 1.5 } = {}) => {
+    quedaAtras: (j, { a, escala = 0.26, dura = 46, vueltas = 2 } = {}) => {          // vueltas enteras: termina derecho, igual que el reposo (si no, salta al acabar el giro)
       const q = j.recibe, s = j.s, L = j.L, FIN = L + dura, ease = u => u * u * (3 - 2 * u);
+      if (vueltas % 1) avisos.push(`quedaAtras: ${vueltas} vueltas no es entero; ${q} saltará al terminar el giro`);
       pos(q, [L, j.desde], [FIN, a, 'out']);
       pose(q, [L + 8, Z2.rVuela, 'io'], [L + 18, Z2.rBola, 'io'], [FIN - 10, Z2.rBola], [FIN, Z2.flota, 'io']);
       G[q].escala.push([L, esc[q]], [FIN, escala, 'out']);

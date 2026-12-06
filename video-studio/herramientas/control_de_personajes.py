@@ -162,6 +162,18 @@ def main():
             if e['ancho'] > 0.15 * e['cuadro'] and e['centro_dentro']: malos.append(f"«{l['nombre']}» aparece de golpe en f{e['f']} con {e['ancho']} px de ancho")
         linea(not malos, 'lo real y lo dibujado cambian solo con gesto: ' + (f"sí ({len(lams)} láminas, {len(gestos)} gestos)" if not malos else '; '.join(malos)))
 
+    # 13. nadie se da vuelta de golpe: fuera de un golpe, el cuerpo (de la cadera a la cabeza) no gira más de 60° de un fotograma al siguiente (giro del dibujo, `g` en pistas.json)
+    #     (visto en el bloque C: al terminar una consecuencia el rival quedaba cabeza abajo y aparecía de pie en el fotograma siguiente)
+    malos = {}
+    for a, b in zip(pistas, pistas[1:]):
+        if not dentro(b['f']) or not dentro(a['f']) or b['f'] in cortes: continue
+        for q in ('tin', 'tan', 'duda'):
+            da, db = a.get(q, {}), b.get(q, {})
+            if not (da.get('v') and db.get('v')) or 'g' not in da or 'g' not in db: continue
+            g = abs((math.degrees(db['g'] - da['g']) + 180) % 360 - 180)          # g: giro del dibujo que anota el motor en cada fotograma
+            if g > 60 and not any(q in (j['pega'], j['recibe']) and j['k'] - 6 <= b['f'] <= j['k'] + 3 for j in jug): malos.setdefault(q, []).append(b['f'])
+    linea(not malos, 'nadie se da vuelta de golpe: ' + ('se cumple' if not malos else '; '.join(f'{q} gira más de 60° en {tramos(v)}' for q, v in malos.items())))
+
     # 12. el lápiz cambia de mano a la vista: siempre está en una mano o en el aire dentro del cuadro; el salto de mano a mano mide 1,5 radios o menos
     sueltos = med.get('lapiz_suelto', [])
     if sueltos:

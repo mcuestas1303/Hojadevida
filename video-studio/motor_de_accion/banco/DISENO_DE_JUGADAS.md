@@ -231,3 +231,24 @@ Pendiente anotado (decisión del Motor, no se toca ahora): la llegada a la Vía 
   empuje, estrella del toque suelta dos fotogramas, rival ≈ 2,8 s en la misma guardia antes del gancho, Tin agachado delante de las
   piernas del rival, Tierra dibujada tangente a la cabeza del rival, estela de Tin en fila pareja (variar la distancia) y la de Tan en
   racimo pegado a los pies al flotar (bocanadas más chicas y espaciadas), Tierra final de ≈ 5 px.
+
+### 10.3 Bloque C (2026-12-05): tono plano, lápiz que cambia de mano a la vista, remate y cierre
+
+- **`papel({ color, op, z })`:** el tono plano del canal. Sin `z` va pegado a la cámara y tapa todo (apertura, f0–f5). Con `z` es un
+  telón en el mundo: tapa lo que queda detrás y deja delante a quien esté más cerca. Así el sujeto entra opaco sobre el papel y es el
+  fondo el que funde a negro por detrás (8 f), y en el cierre Tin y Tan no se disuelven. **Un corte seco de papel a negro no pasa el
+  control de destellos** (salto de pantalla completa de 209).
+- **`lapizSuelto(tramo)`:** el mismo lápiz en el aire. Los extremos se anclan a la mano del lápiz (`aF`) de quien lo tiene o a un punto
+  medido desde ella en radios de cabeza; salto corto con `arco` o curva con `bez`. Medidas que quedaron (parten de las del Creador):
+  vuelta 10 f, atrapa 2, pase 8 (estira 3, salto 4, asienta 1); salida: pase 8, impulso 4, lanza 4, ida 8 y 16 más hasta perderse.
+  Tin y Tan a 1,95 unidades, Tan delante; salto de mano a mano ≈ 1,0 radios. La mano del lápiz es `aF`; el gancho pega con `aB`.
+- **Comprobación 12:** el lápiz siempre está en una mano o en el aire dentro del cuadro; salto de mano a mano ≤ 1,5 radios.
+- **`quedaAtras`** (remate del largo): el rival sale despedido, se achica y queda quieto y atrás. Vueltas enteras, o salta al terminar
+  el giro (fue el «no» de la primera vuelta). Escala de reposo 0,26 ≈ 50 px de alto en 1920×1080 (pedido del Motor: 44–56).
+- **Comprobación 13:** nadie gira más de 60° de un fotograma al siguiente fuera de un golpe (`g` en `pistas.json`). Los cortes de
+  cámara quedan exentos en la 7 y la 13.
+- **`control_de_forma.py`, `color_plano` con `"puntos": 0`:** mira a tamaño completo que no quede ningún resto sobre el plano.
+  La estela deja de soltar bocanadas 31 f antes de que el cuadro llegue al tono plano.
+- **Pendiente para el piloto (no bloqueó):** trazo del rival en reposo fino (≈ 2 px; engrosar antes que agrandar), cuerpos crema casi
+  invisibles sobre el papel en f6–f8, el lápiz llega desde el lado del rival, relevo de salida chico para teléfono, lápiz amarillo
+  sobre el Sol amarillo, eco de impacto que duplica a Tin, Tan ≈ 3 s en la misma pose.

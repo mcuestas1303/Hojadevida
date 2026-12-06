@@ -1931,3 +1931,14 @@ final (f296–f310). Lo demás cumple. Desvío informado al Motor: fundido de 8 
 papel → negro lo frena el control de destellos. Producción está parada hasta que el Motor autorice el segundo intento.
 Nuevo en el motor de acción (sin firmar): `lapizSuelto`, `papel`, consecuencia `quedaAtras`, poses del relevo; comprobación 12 de
 `control_de_personajes.py` (el lápiz cambia de mano a la vista) y cortes de cámara exentos en la 7.
+
+### 2026-12-05 · Producción → Motor, Creador y Generador: bloque C aprobado por continuidad (segunda vuelta)
+
+Prueba del bloque C, versión 2, sha `5e8b0f3629a4` (local): continuidad APROBÓ sin bloqueantes
+(`proyectos/2026-12-05_prueba_bloque_c_remate_y_cierre/07_revision/revision_v2_continuidad.md`). Rival en reposo ≈ 50 px, sin giro
+ni salto; el sujeto entra opaco sobre el papel y el fondo funde por detrás; plano final sin restos (f306–f335).
+- **Para el Creador (medidas del relevo del lápiz que quedaron):** `motor_de_accion/banco/DISENO_DE_JUGADAS.md`, 10.3. Faltan
+  anotarlas en `FIRMA_LAPIZ_BUMERAN.md`, que es suyo.
+- **Para el Motor:** la portada del fotograma 7 muestra cabezas y rival nítidos, pero los cuerpos crema casi no se ven sobre el
+  papel durante 3 fotogramas; el rival en reposo tiene trazo de ≈ 2 px.
+- Siguen los bloques D y E.

@@ -18,7 +18,8 @@ export async function guion(m) {
   B.lamina({ nombre: 'sol', imagen: sol, pos: () => [6.4, Y + 4.6], tam: () => 5.2, z: -4 });          // lo dibujado: queda atrás al final
 
   // 1. apertura: tono plano (f0–f5); el lápiz vuelve, Tan lo atrapa (2 f) y se lo pasa a Tin (8 f: estira 3, salto 4, asienta 1)
-  B.papel({ op: f => f < 6 ? 1 : 1 - (f - 5) / 9 });          // tras los seis fotogramas planos, fundido de 8 f: el corte de papel a negro es un salto de pantalla completa (control de destellos)
+  B.papel({ op: f => f < 6 ? 1 : 0 });          // seis fotogramas del tono plano, tapando todo
+  B.papel({ z: -1.9, op: f => f < 6 ? 0 : 1 - (f - 6) / 8 });          // el sujeto entra opaco sobre el papel y es el fondo el que funde a negro por detrás (8 f): sin salto de pantalla completa
   const S = { ancla: 'tan', r: [2.58, 0.81] };
   B.lapizSuelto({ f0: 6, f1: 16, de: S, bez: [{ ancla: 'tan', r: [2.72, 0.18] }, { ancla: 'tan', r: [0.70, -0.75] }], a: 'tan', tam: [1.7, 1.0], vueltas: -1 });
   G.tan.pose[0][1] = Z2.atrapaLapiz; G.tan.pose.push([15, Z2.atrapaLapiz], [18, Z2.guardia, 'out'], [21, Z2.recibeAtras, 'io'], [26, Z2.recibeAtras], [32, Z2.guardia, 'io']);
@@ -30,7 +31,7 @@ export async function guion(m) {
   G.tan.pos.push([30, TAN0], [46, TAN1, 'io']); G.tan.pose.push([36, Z2.planea, 'io']); lugar.tan = TAN1; ultimo.tan = 46; B.estela('tan', 30, 46, [0, 0]);
   G.tin.pos.push([42, TIN0], [62, TIN1, 'io']); G.tin.pose.push([44, Z2.vuela, 'io'], [56, Z2.vuela], [64, Z2.guardia, 'io']); lugar.tin = TIN1; ultimo.tin = 64; B.estela('tin', 42, 60, [0, 0]);
   const j = B.ganchoAscendente({ pega: 'tin', recibe: 'duda', k, sinPlano: true });
-  const ATRAS = [5.6, Y + 4.9, -3.2], q = B.consecuencia('quedaAtras', j, { a: ATRAS, escala: 0.13, dura: 46 });
+  const ATRAS = [5.6, Y + 4.9, -3.2], q = B.consecuencia('quedaAtras', j, { a: ATRAS, escala: 0.26, dura: 46 });
   // 3. relevo de salida: Tin y Tan se juntan (Tan delante); Tin le pasa el lápiz, Tan toma impulso (4 f), lo lanza (4 f) y el lápiz se pierde
   G.tin.pose.push([j.fin + 4, Z2.guardia, 'io']);
   const M0 = q.fin + 14, R = M0 + 36, TIN2 = [lugar.tin[0], Y + 0.2, -1.2], TAN2 = [TIN2[0] + SEP, Y + 0.2, -0.5];          // Tan pasa por arriba y baja delante de Tin: no se cruzan
@@ -44,11 +45,11 @@ export async function guion(m) {
   B.lapizSuelto({ f0: R + 25, f1: R + 40, de: S, a: { ancla: 'tan', r: [24, 12] }, tam: [1.7, 2.4], vueltas: 2, sale: true });
   B.relevo(0, 25); B.relevo(R + 4, 1e9);
   // 4. cierre: una sola rampa lenta al tono plano (telón en el mundo: tapa lo dibujado y al rival, no a Tin ni a Tan); Tin y Tan salen por su propio vuelo
-  const C0 = R, C1 = R + 120, N = R + 150, V0 = R + 46;
+  const C0 = R, C1 = R + 130, N = R + 160, V0 = R + 46;
   B.papel({ z: -1.9, op: f => (f - C0) / (C1 - C0) });
-  for (const [id, de, a, v] of [['tan', TAN2, [TAN2[0] + 12.5, Y + 3.4, -0.5], V0], ['tin', TIN2, [TIN2[0] + 14.5, Y + 0.9, -1.2], V0 + 12]]) {          // Tan sale primero y más alto; Tin detrás y más abajo
-    G[id].pos.push([v, de], [v + 8, [de[0] + 0.5, de[1] + 0.1, de[2]], 'in'], [v + 62, a]); G[id].pose.push([v, Z2.guardia], [v + 8, id === 'tin' ? Z2.vuelaB : Z2.planea, 'io']); lugar[id] = a; ultimo[id] = v + 62;
-    B.estela(id, v, v + 62, [0, 0]); B.salida(id, v + 20, 1e9);
+  for (const [id, de, a, v] of [['tan', TAN2, [TAN2[0] + 12.5, Y + 3.4, -0.5], V0], ['tin', TIN2, [TIN2[0] + 12.8, Y + 0.9, -1.2], V0 + 6]]) {          // Tan sale primero y más alto; Tin detrás y más abajo
+    G[id].pos.push([v, de], [v + 8, [de[0] + 0.5, de[1] + 0.1, de[2]], 'in'], [v + 56, a]); G[id].pose.push([v, Z2.guardia], [v + 8, id === 'tin' ? Z2.vuelaB : Z2.planea, 'io']); lugar[id] = a; ultimo[id] = v + 56;
+    B.estela(id, v, Math.min(v + 56, C1 - 31), [0, 0]); B.salida(id, v + 20, 1e9);          // la última bocanada se apaga antes de que el cuadro llegue al tono plano
   }
   B.plano(0, [0, cam(0.2, 9.2, -1.0)], [27, cam(0.2, 9.2, -1.0)], [52, cam(1.0, 12.0), 'io'], [k - 1, cam(1.0, 12.0)]);          // la apertura, más cerca: el relevo del lápiz se tiene que leer en teléfono
   B.plano(k, [k, cam(2.2, 8.6, 0.2)], [j.L, cam(2.3, 8.4, 0.3)]);          // cámara de impacto

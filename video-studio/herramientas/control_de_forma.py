@@ -19,7 +19,7 @@ la acción: se avisa al Motor con este informe. Sale con 1 solo con `--estricto`
       { "que": "planos", "esperado": 5 },
       { "que": "eventos", "nombre": "golpe", "esperado": 2 },   // marcas con ese nombre
       { "que": "entre", "de": "contacto#2", "a": "escala_via_lactea", "esperado": 110, "tolerancia": 6 }   // fotogramas entre dos marcas; #n = la enésima
-      { "que": "color_plano", "fotogramas": [0, 5], "esperado": "#F3E9D2", "tolerancia": 6 }   // cuadro lleno de un solo color, sin textura
+      { "que": "color_plano", "fotogramas": [0, 5], "esperado": "#F3E9D2", "tolerancia": 6 }   // cuadro lleno de un solo color, sin textura; con "puntos": 0 se mira además a tamaño completo que no quede ningún resto chico
   ] }
 `color_plano` lee los fotogramas grabados (hace falta la carpeta del render, no solo eventos.json): da la mayor distancia de
 canal entre cualquier punto del cuadro y el color pedido (0 a 255) en ese tramo; cumple si no pasa de la tolerancia.
@@ -48,6 +48,9 @@ def color_plano(c, carpeta):
         if not ruta.exists(): return None
         a = np.asarray(Image.open(ruta).convert('RGB').resize((192, 192))).astype(int)   # reducido: no cuenta el grano de un punto
         d = int(np.abs(a - obj).max()); peor = d if peor is None else max(peor, d)
+        if 'puntos' in c:          # a tamaño completo: ningún resto chico sobre el plano (el reducido los diluye). Cuenta los puntos que se apartan más de 12
+            n = int((np.abs(np.asarray(Image.open(ruta).convert('RGB')).astype(int) - obj).max(axis=2) > 12).sum())
+            if n > c['puntos']: peor = max(peor, 255)
     return peor
 
 
