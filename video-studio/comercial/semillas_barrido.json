@@ -1,0 +1,13 @@
+{
+  "_que_es": "Semillas del barrido semanal del Motor (herramientas/barrido.py). Se editan aqui; el programa no las inventa.",
+  "paises": ["US", "PH", "IN"],
+  "paises_youtube": ["US"],
+  "autocompletado": {
+    "graficas": ["comparison ", "size comparison ", "richest ", "most populated ", "how many people ", "biggest ", "probability comparison", "countries by "],
+    "ingenieria": ["how are ", "how do they build ", "how does a ", "megaprojects ", "tallest ", "longest ", "why is the bridge", "how was the "],
+    "animales": ["why do cats ", "why do dogs ", "deadliest ", "fastest animal", "what animal ", "biggest animal", "how do animals ", "which animal "],
+    "ia": ["ai news", "what is agi", "is ai going to ", "chatgpt vs", "gemini vs", "what is the best ai ", "new ai ", "how does ai "],
+    "espacio": ["how big is ", "size comparison universe", "how far is ", "what is the biggest star", "how big is the sun compared to "]
+  },
+  "youtube": ["size comparison universe", "how big is the universe", "biggest star in the universe"]
+}

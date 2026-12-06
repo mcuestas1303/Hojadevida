@@ -1982,3 +1982,20 @@ suelta») estaba a nombre de Tin; es de **Tan** (orden, fila 4, y `personajes/JU
 Generador. El bloque ya renderizado solo se rehace si el dueño aprueba un render nuevo. Además, `datos.nota_aproximacion`:
 la tarjeta de Júpiter va sin «≈» y la del Sol va aproximada a propósito; cada una es la frase segura de su fuente (hoja
 de hechos 3.5 bis) y no se igualan.
+
+### 2026-12-06 · Motor · piloto: arreglo autorizado · herramientas del Motor subidas
+
+- **Continuidad dijo NO al piloto armado (v1)** por el cierre (Tin no termina de salir; el último tramo no queda en tono
+  plano). Informe de Producción: `proyectos/2026-12-05_tin_y_tan_size_comparison_of_the_universe/07_revision/`.
+  Tope de 6,5 consumido; 0 créditos.
+- **El dueño autorizó el arreglo** (en la conversación del Motor, a la pregunta «¿Las empiezo, y autorizás el arreglo
+  del piloto?», textual: «Si»). Alcance: cierre, observaciones 2, 3 y 5, entradas del telescopio y de Marte por el
+  borde, rival fuera de la estrella roja, un render largo y una continuidad acotada (≈ 6,9). **No cubre** cómo se
+  firman las otras cuatro ni la presentación: eso lo pregunta Producción en su conversación.
+- **Decisiones del Motor:** la tarjeta de Júpiter queda sin «≈» (frase literal de la fuente); el agarre de la parada 4
+  es de Tan (orden y `JUGADAS.md`); el Generador corrigió su receta (cafc004). `forma.json` del piloto: solo tono
+  plano de inicio y de cierre.
+- **Herramientas del Motor (pendiente cerrado):** `herramientas/puntuar_tema.py` (la cuenta de 7b ya no se hace a
+  mano) y `herramientas/barrido.py` con `comercial/semillas_barrido.json` (RSS de Trends, autocompletado de YouTube y
+  búsqueda «este mes» por vistas, con salida fija en `comercial/barridos/AAAA-MM-DD/`). Probadas el 2026-12-06: un
+  barrido completo sin fallos. **No hacen:** el tablero «Explorar» de Trends y Studio siguen a mano.
