@@ -1,0 +1,170 @@
+{
+ "firma": {
+  "pasa": true,
+  "despejes_px": null,
+  "nota": "la firma la dibuja el motor"
+ },
+ "portada": {
+  "R": 88.06509945750452,
+  "x_tan": 460.79999999999995,
+  "x_tin": 1440.0,
+  "suelo": 1651.0,
+  "texto": [
+   100,
+   400,
+   760,
+   700
+  ]
+ },
+ "fecha_sello": "Dec 5, 2026",
+ "datos": [
+  {
+   "dato": "tierra",
+   "entra": 102,
+   "quieto_desde": 107,
+   "sale": 192,
+   "quieto_f": 82,
+   "caja": [
+    100,
+    80,
+    399,
+    208
+   ]
+  },
+  {
+   "dato": "jupiter",
+   "entra": 596,
+   "quieto_desde": 601,
+   "sale": 656,
+   "quieto_f": 52,
+   "caja": [
+    100,
+    80,
+    580,
+    208
+   ]
+  },
+  {
+   "dato": "sol",
+   "entra": 694,
+   "quieto_desde": 699,
+   "sale": 749,
+   "quieto_f": 47,
+   "caja": [
+    100,
+    80,
+    656,
+    208
+   ]
+  },
+  {
+   "dato": "estrella",
+   "entra": 832,
+   "quieto_desde": 837,
+   "sale": 902,
+   "quieto_f": 62,
+   "caja": [
+    100,
+    80,
+    863,
+    259
+   ]
+  },
+  {
+   "dato": "heliopausa",
+   "entra": 1034,
+   "quieto_desde": 1039,
+   "sale": 1150,
+   "quieto_f": 108,
+   "caja": [
+    100,
+    80,
+    637,
+    259
+   ]
+  },
+  {
+   "dato": "oort",
+   "entra": 1204,
+   "quieto_desde": 1209,
+   "sale": 1370,
+   "quieto_f": 158,
+   "caja": [
+    100,
+    80,
+    618,
+    208
+   ]
+  },
+  {
+   "dato": "via_lactea",
+   "entra": 1580,
+   "quieto_desde": 1585,
+   "sale": 1676,
+   "quieto_f": 88,
+   "caja": [
+    100,
+    80,
+    828,
+    259
+   ]
+  },
+  {
+   "dato": "grupo_local",
+   "entra": 1744,
+   "quieto_desde": 1749,
+   "sale": 1840,
+   "quieto_f": 88,
+   "caja": [
+    100,
+    80,
+    628,
+    208
+   ]
+  },
+  {
+   "dato": "laniakea",
+   "entra": 1892,
+   "quieto_desde": 1897,
+   "sale": 1970,
+   "quieto_f": 70,
+   "caja": [
+    100,
+    80,
+    763,
+    259
+   ]
+  },
+  {
+   "dato": "observable",
+   "entra": 2116,
+   "quieto_desde": 2121,
+   "sale": 2192,
+   "quieto_f": 68,
+   "caja": [
+    100,
+    80,
+    843,
+    259
+   ]
+  }
+ ],
+ "destellos": {
+  "fotogramas": 2517,
+  "cambios_bruscos": 1,
+  "fotogramas_con_cambio": [
+   7
+  ],
+  "max_cambios_en_1_s": 1,
+  "segundo_del_maximo": 0.23,
+  "mayor_salto_de_luminosidad": 34.9,
+  "segundo_del_mayor_salto": 0.27,
+  "saltos_a_pantalla_completa": [],
+  "limites": {
+   "umbral": 10.0,
+   "max_por_segundo": 3,
+   "salto_max": 40.0
+  },
+  "pasa": true
+ }
+}

@@ -1965,6 +1965,14 @@ ni salto; el sujeto entra opaco sobre el papel y el fondo funde por detrás; pla
 - Producción prepara, sin lanzarla, la opción de una sola firma combinada (animación + fotografía + edición) y su costo.
 - **Pendiente del dueño:** si se pasa el tope para las firmas restantes.
 
+### 2026-12-06 · Producción → Motor y Generador: piloto TIN-EN-L-001 armado; continuidad dice NO
+
+- Pieza: `proyectos/2026-12-05_tin_y_tan_size_comparison_of_the_universe/06_final/tin_en_l_001_size_comparison_of_the_universe_v1.mp4` (no se sube), sha `e6a01b517571`, 83,9 s, 16:9. Controles de personajes y de textos: PASA. Mezcla −14,5 LUFS.
+- Continuidad: **NO**, un solo bloqueante: en el cierre (f2397–f2516) Tin queda cortado por el borde derecho y el tono plano final no queda limpio. Informe: `proyectos/2026-12-05_tin_y_tan_size_comparison_of_the_universe/07_revision/revision_v1_continuidad.md`. Sin firmas; la puerta no pasa; no se le presenta al dueño.
+- Producción se detiene: el render largo no se repite hasta que el Motor hable con el dueño. Consumo ≈ 6,5 pruebas (tope 6,5), 0 créditos.
+- **Para el Generador:** la tarjeta de Júpiter va sin «≈» y la del Sol lo lleva (observación 4). **Para el Motor:** el agarre de la parada 4 lo hace Tin según la receta y Tan según la orden y `personajes/JUGADAS.md` (observación 5): falta escribir cuál manda.
+- Pendiente de herramienta: que `control_de_personajes.py` exija que quien sale termine fuera del cuadro, y un `forma.json` del piloto para medir el tono plano final.
+
 ### 2026-12-06 — Generador: receta del piloto, parada 4 corregida a Tan y nota de las tarjetas
 
 Por la revisión de continuidad (aviso del Motor): en `receta.json` de `TIN-EN-L-001` la jugada de la parada 4 («agarre y
