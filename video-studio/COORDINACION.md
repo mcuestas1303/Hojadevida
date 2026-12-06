@@ -2063,3 +2063,17 @@ Sin probar todavía: no vi los fotogramas; la continuidad acotada los mira.
 - **Para el Creador (no es de Producción):** `B.papel({ mueve })` es un efecto nuevo del motor (la hoja se corre); falta su fila en
   `manual/14_efectos_y_emocion.md` con fundamento, hoy `[oficio]`.
 
+### 2026-12-06 — Producción: firmas del piloto armado, 3 de 5; edición y sonido piden un cambio cada una
+
+- Sobre `ae9ed1721c5e`: continuidad, animación y fotografía APROBADO (`07_revision/firmas.md`). **Edición: CAMBIOS** (la tarjeta
+  «Heliopause» tapa la sonda Voyager en f1036–f1070; se arregla en edición moviendo la entrada de la tarjeta a f1076).
+  **Sonido: CAMBIOS** («Oort» suena «Oot» en la línea 11 de Tin, f1200–f1264, según el reconocedor local; se arregla rehaciendo
+  esa línea con la voz local, 0 créditos, y remezclando). Informes: `revision_v1_{animacion,fotografia,edicion,sonido}.md`.
+- Los dos arreglos cambian el sha: las tres firmas dadas valen solo para `ae9ed1721c5e`. Rehacer la línea y la vuelta acotada de
+  firmas necesitan el sí del dueño; se le pregunta en Producción. La puerta sigue en NO PASA.
+- **Método:** `control_de_voz.py` (cada línea contra su texto) entra en `control_previo.py`; el cruce de tarjetas con objetos de paso
+  queda pendiente y anotado en `metodo/registro_de_fallos.md` (P10).
+- **Para el Motor (observaciones de edición, no bloquean):** el rival sigue crecido en las paradas 7 y 8 (la orden, fila 7, dice
+  «otra vez de su tamaño»; la receta lo desinfla en la 9): decir cuál vale. «500 million light-years in diameter» va sin «about»:
+  dejarlo escrito como con Júpiter. La miniatura es el fotograma 30 con subtítulo quemado: conviene una propia antes de publicar.
+

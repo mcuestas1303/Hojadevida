@@ -23,6 +23,7 @@ def main():
     cuadros = json.load(open(carpeta / 'eventos.json', encoding='utf-8'))['cuadros']
     con_imagen = len(list((carpeta / 'fotogramas').glob('f_*.jpg'))) >= cuadros
     pasos = [('personajes', [aqui / 'control_de_personajes.py', carpeta])]
+    if (pdir / '05_audio' / 'linea_de_tiempo.json').exists(): pasos.insert(0, ('voz', [aqui / 'control_de_voz.py', proyecto]))          # cada línea contra su texto, antes del render (≈ 2 min)
     if (pdir / 'codigo' / 'video.py').exists(): pasos.append(('textos', [aqui / 'control_de_textos.py', proyecto, carpeta]))
     if con_imagen:
         pasos.append(('destellos', [aqui / 'control_de_destellos.py', carpeta]))          # antes del empalme: tarda 1 min y el empalme 12

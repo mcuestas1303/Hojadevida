@@ -17,3 +17,22 @@ Las lee `herramientas/control_previo.py`. Una por línea; «bloquea» frena el s
 - [ ] Telescopio pegado al brazo del rival ≈ f242–f266; la orden lo pide «lejos». Medible: distancia mínima entre objeto de paso y personaje (continuidad v2, observación A; menor).
 - [ ] Cierre ≈ f2327–f2330: el lápiz lanzado pasa cerca del rival diminuto sin tocarlo. Medible: distancia mínima lápiz–rival (continuidad v2, observación B; menor).
 - [ ] Texto de tarjetas y subtítulos de la pieza ae9ed1721c5e: continuidad v2 no lo releyó a tamaño completo (la lectura letra por letra es de la v1, sobre la composición anterior); queda por confirmar que el texto no cambió.
+- [ ] **bloquea** · Tarjeta «Heliopause» tapa la mitad superior de la sonda Voyager en f1036–f1070 (edición v1). Arreglo en edición: la tarjeta entra en f1076; se recompone y cambia el sha. Medible: caja de cada tarjeta contra objetos de paso e ilustraciones del dato.
+- [x] 2026-12-06 · Texto de tarjetas y subtítulos de la pieza ae9ed1721c5e: edición v1 lo leyó letra por letra a 960 px (10 tarjetas, portada y 22 subtítulos): sin errores.
+- [ ] El rival sigue crecido en las paradas 7 y 8 (330–338 px de alto en f1340–f1930; base 275): la orden (fila 7) dice «otra vez de su tamaño», el prompt «ya muy pequeño» y la receta lo desinfla en la 9. El Motor decide cuál vale y corrige los otros (animación v1, A1). Medible: alto del rival por parada.
+- [ ] f54–f100: 1,5 s sin voz, texto ni acción justo después del gancho (animación v1, A2; edición v1, E2). Medible: píxeles que cambian por ventana de 30 f en los primeros 5 s.
+- [ ] Poses de espera repetidas (Tin y el rival iguales en f972–f1150; Tan siempre en el mismo planeo): falta una segunda pose de espera por personaje (animación v1, A3).
+- [ ] Piernas de Tin sobre la Tierra real f194–f226: medido a mano, mediana 3,35:1 a 4,27:1 y 28–44 % del contorno bajo 3:1; se lee por el contorno. Falta que lo mida la herramienta sobre imagen real (fotografía v1, F3).
+- [ ] La dirección 3b declara un solo acento (fucsia) y las tarjetas llevan cian de la paleta B: escribirlo en 3b (fotografía v1, F1).
+- [ ] Fondo real del sistema solar casi negro en f948–f1210: puede no verse en un celular. Medible: luminancia media de cada fondo integrado (fotografía v1, F2).
+- [ ] Miniatura: es el fotograma 30 con el subtítulo en español quemado y el título chico; decidir una miniatura propia antes de publicar (edición v1, E1).
+- [ ] f1950: los pies del rival despedido bajo el borde de la tarjeta «Laniakea» (edición v1, E3; menor).
+- [ ] Tarjeta «The Sun» entra en f694 y el Sol en ≈ f716 (edición v1, E4; menor).
+- [ ] `revisar_texto.py codigo/video.py --idioma en` lee 0 textos: no revisa las tarjetas (edición v1, E5).
+- [ ] «500 million light-years in diameter» sin «about» ni «≈»: que el Motor lo deje escrito, como con Júpiter (edición v1, E6).
+- [ ] `revisar_color.py --help` falla en la consola de Windows por codificación (cp1252); el color de la pieza no quedó medido con la herramienta (fotografía v1).
+- [ ] bloquea · Sonido v1: «Oort» (línea 11, f1200–f1264) se oye «Oot» en la voz sola y en la mezcla (Whisper local). Rehacer solo esa línea con Kokoro (0 créditos, escritura fonética «ort» para la síntesis) y remezclar, o que una persona escuche `05_audio/voz_11_tin.wav` y confirme (sonido, revision_v1_sonido.md).
+- [ ] Sonido v1: cinco golpes dentro de una línea de voz (f521, f691, f877, f1939 y sus despegues) quedan a −30 dBFS, 17 dB bajo los demás; puede no sentirse el contacto. Decide una escucha (sonido, observación 1).
+- [ ] Sonido v1: el soplo de los vuelos (f290–f510, f2346–f2454) está a ≈ −49 dBFS, ≈ 20 dB bajo la música; puede no oírse. Decide una escucha (sonido, observación 2).
+- [ ] Sonido v1: cierre con cero digital de f2454 a f2517 (2,1 s); se mide en la curva f2310–f2517 (sonido, observación 5).
+- [ ] Sonido v1: firma del lápiz al cierre, whoosh f2318; comprobar contra la imagen en qué fotograma sale el lápiz de la mano de Tan (sonido, observación 4).
