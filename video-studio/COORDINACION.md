@@ -1999,3 +1999,10 @@ de hechos 3.5 bis) y no se igualan.
   mano) y `herramientas/barrido.py` con `comercial/semillas_barrido.json` (RSS de Trends, autocompletado de YouTube y
   búsqueda «este mes» por vistas, con salida fija en `comercial/barridos/AAAA-MM-DD/`). Probadas el 2026-12-06: un
   barrido completo sin fallos. **No hacen:** el tablero «Explorar» de Trends y Studio siguen a mano.
+
+### 2026-12-06 · Motor · plan del sistema propio (fuera de Claude), v0.1
+
+- **Pedido del dueño (textual):** «Luego q dejemos todo afinado lo vamos a pasar a un sistema fuera de claude a una web
+  o donde lo decidamos para q vayas construyendo el plan y definiendo elementos de arquitectura».
+- **Borrador:** `PLAN_SISTEMA_PROPIO.md`. Nada construido ni decidido. Cada oficio corrige la fila de sus piezas
+  (sección 3) cuando cierre lo que tiene entre manos; no es urgente y no frena el piloto.
