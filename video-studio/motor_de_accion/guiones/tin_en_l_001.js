@@ -36,7 +36,8 @@ export async function guion(m) {
   B.coloca('tan', { x: TAN0[0], y: TAN0[1], z: TAN0[2], mira: 1 });
   B.coloca('tin', { x: TIN0[0], y: TIN0[1], z: TIN0[2], mira: 1 });
   B.papel({ op: f => f < 6 ? 1 : 0 });
-  B.papel({ z: -1.9, op: f => f < 6 ? 0 : f < 15 ? 1 - (f - 6) / 8 : f < C0 ? 0 : (f - C0) / (C1 - C0) });          // apertura: el fondo funde por detrás del sujeto; cierre: una sola rampa
+  B.papel({ z: -1.9, op: f => f >= 6 && f < 18 ? 1 : 0, mueve: f => [0, -444.6 - 9.4 * (f - 6) / 11] });          // apertura: la hoja se corre hacia abajo por detrás del sujeto (pasar la hoja). Un fundido dejaba al rival sin contraste o, si era corto, daba un salto de luz
+  B.papel({ z: -1.9, op: f => f < C0 ? 0 : (f - C0) / (C1 - C0) });          // apertura: el fondo funde por detrás del sujeto; cierre: una sola rampa
   const S = { ancla: 'tan', r: [2.6, 5.4] };          // el lápiz llega y se va por encima del rival, sin tocarlo (firma 4.4)
   B.lapizSuelto({ f0: 6, f1: 16, de: S, bez: [{ ancla: 'tan', r: [2.0, 5.6] }, { ancla: 'tan', r: [0.5, 2.6] }], a: 'tan', tam: [1.7, 1.0], vueltas: -1 });
   G.tan.pose[0][1] = Z2.atrapaLapiz; G.tan.pose.push([15, Z2.atrapaLapiz], [18, Z2.guardia, 'out'], [21, Z2.recibeAtras, 'io'], [26, Z2.recibeAtras], [32, Z2.guardia, 'io']);

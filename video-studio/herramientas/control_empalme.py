@@ -28,9 +28,46 @@ def lum(c):
     return 0.2126 * c[..., 0] + 0.7152 * c[..., 1] + 0.0722 * c[..., 2]
 
 
+def cubierto(carpeta):
+    """Fotogramas en que un telón de papel a medio fundir tapa al rival, que está DETRÁS de él: ahí el rival no pierde contraste,
+    se va con el mundo. Vale solo dentro del último plano de cámara (el cierre de un largo). Misma regla que el punto 17 del control de personajes. Sale de la medida, no de la imagen."""
+    try:
+        import json as _j
+        ev = _j.load(open(carpeta / 'eventos.json', encoding='utf-8'))['medidas']; pistas = _j.load(open(carpeta / 'pistas.json', encoding='utf-8'))
+        rec = [j['recibe'] for j in ev.get('jugadas', []) if 'k' in j]; rival = max(set(rec), key=rec.count)
+        cierre = max([p['f0'] for p in ev.get('planos', [])] or [0])          # solo dentro del último plano (el cierre de la orden): en cualquier otra parte un telón que tapa al rival es un fallo (Motor, 2026-12-06)
+        return {f for tel in ev.get('papel', []) for f, o in tel['medios'] if f >= cierre and f < len(pistas) and (pistas[f].get(rival) or {}).get('v') and pistas[f][rival]['pos'][2] < tel['z']}
+    except Exception:
+        return set()
+
+
 def contraste(carpeta, f0, f1, paso=4):
-    peor = (99.0, None)
+    """Devuelve (peor contraste, dónde y tramos, tramos de más de 3 fotogramas seguidos por debajo de 3:1). La tolerancia de 3
+    fotogramas es la misma de los puntos 16 y 17 del control de personajes: un destello de un golpe no es un rival perdido."""
+    peor, bajos = _contraste(carpeta, f0, f1, paso)
+    largos = []
+    if paso > 1:
+        vistos = set()
+        for f in bajos:
+            if f in vistos: continue
+            _, cerca = _contraste(carpeta, max(0, f - 8), f + 9, 1); tramo = [x for x in cerca if abs(x - f) <= 8]
+            # el tramo seguido que contiene a f
+            run = [f]
+            while run[0] - 1 in tramo: run.insert(0, run[0] - 1)
+            while run[-1] + 1 in tramo: run.append(run[-1] + 1)
+            vistos.update(run)
+            if len(run) > 3: largos.append(f'f{run[0]}–f{run[-1]}')
+    else:
+        largos = [f'f{x}' for x in bajos]
+    texto = (peor[1] or 'sin rival') + (f"; por debajo de 3:1 en {len(bajos)} muestras ({', '.join(map(str, bajos[:12]))}{'…' if len(bajos) > 12 else ''})" if bajos else '') + (f"; tramos de más de 3 fotogramas: {', '.join(largos)}" if largos else '')
+    return peor[0], texto, largos
+
+
+def _contraste(carpeta, f0, f1, paso=4):
+    peor, bajos, tapado = (99.0, None), [], cubierto(carpeta)
     for f in sorted(glob.glob(str(carpeta / 'fotogramas' / 'f_*.jpg')))[f0:f1:paso]:
+        if int(pathlib.Path(f).stem.split('_')[1]) in tapado:
+            continue
         a = np.asarray(Image.open(f).convert('RGB')).astype(int)
         m = (a[..., 0] > 215) & (a[..., 1] < 110) & (a[..., 2] > 170)
         if m.sum() < 40:
@@ -38,12 +75,15 @@ def contraste(carpeta, f0, f1, paso=4):
         ys, xs = np.where(m)
         y0, y1, x0, x1 = max(0, ys.min() - 40), min(a.shape[0], ys.max() + 40), max(0, xs.min() - 40), min(a.shape[1], xs.max() + 40)
         caja, mc = a[y0:y1, x0:x1], m[y0:y1, x0:x1]
-        fondo = caja[~mc & ~(caja.min(axis=2) > 200)]
+        borde = np.asarray(Image.fromarray((mc * 255).astype('uint8')).filter(ImageFilter.MaxFilter(7))) > 0          # el filo suavizado del rival (mezcla de su fucsia con el fondo) no es fondo: sobre el papel daba 1,9:1 falso
+        fondo = caja[~borde & ~(caja.min(axis=2) > 200)]
         lf, lr = (lum(fondo).mean() if len(fondo) else 0.0), lum(caja[mc]).mean()
         cr = (max(lr, lf) + 0.05) / (min(lr, lf) + 0.05)
+        if cr < 3:
+            bajos.append(int(pathlib.Path(f).stem.split('_')[1]))          # todos, no solo el peor: de a uno costaba un control de 12 min por fallo
         if cr < peor[0]:
             peor = (round(float(cr), 2), pathlib.Path(f).name)
-    return peor
+    return peor, bajos
 
 
 def apariciones(carpeta, f0, f1, tope=0.0025, paso=14, margen=2, salto=1):
@@ -56,6 +96,7 @@ def apariciones(carpeta, f0, f1, tope=0.0025, paso=14, margen=2, salto=1):
         import json as _j
         for c in _j.load(open(carpeta / 'eventos.json', encoding='utf-8'))['medidas']['personajes']['contactos']:
             exentos.update(range(c['f'], c['f'] + 3))
+        exentos.update(p['f0'] for p in _j.load(open(carpeta / 'eventos.json', encoding='utf-8'))['medidas'].get('planos', []))      # un corte de cámara cambia todo el cuadro: no es una aparición (misma regla que el punto 15 del control de personajes)
     except Exception:
         pass
     for i, f in enumerate(fs):
@@ -96,8 +137,8 @@ def main():
     print(f"{'PASA' if sin else 'NO PASA'} · cruces sobre un astro: {c['n_cruces']}" + ('' if sin else f" (primeros: {c['cruces'][:5]})"))
     for g in c['guinos']:
         ok &= g['pasa']; print(f"{'PASA' if g['pasa'] else 'NO PASA'} · guiño «{g['nombre']}»: {g['fotogramas_entre_0_6_y_1_2_cabezas']} fotogramas entre 0,6 y 1,2 cabezas (mínimo 12); visible {g['fotogramas_visibles']}")
-    cr, donde = contraste(carpeta, f0, f1)
-    pasa = cr >= 3; ok &= pasa
+    cr, donde, largos = contraste(carpeta, f0, f1)
+    pasa = not largos; ok &= pasa          # falla un tramo de más de 3 fotogramas seguidos por debajo de 3:1
     print(f"{'PASA' if pasa else 'NO PASA'} · contraste mínimo rival/fondo cercano: {cr}:1 en {donde} (mínimo 3:1)")
     malos, peor = apariciones(carpeta, f0, f1)
     ok &= not malos

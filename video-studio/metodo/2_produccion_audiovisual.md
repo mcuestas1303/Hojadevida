@@ -42,18 +42,21 @@ El dueño pidió hallar la causa de las vueltas del piloto y sistematizar (`camb
 2. **Un solo control:** `python herramientas/control_previo.py <proyecto> <carpeta>`. Se corrige y se repite hasta que diga
    **LISTO PARA EL RENDER**. Sin eso no se lanza el render largo.
 3. **Mirar antes de renderizar:** `SOLO=f1,f2,… node render.js …` con los fotogramas de lo tocado (minutos) y leer la hoja.
-4. **Un render largo.** El mismo control, ya con fotogramas, debe decir **LISTO PARA FIRMAS** (suma contraste, apariciones y el
+4. **Un render largo.** El mismo control, ya con fotogramas, debe decir **LISTO PARA FIRMAS** (suma destellos, contraste, apariciones y el
    tono plano del `forma.json` del proyecto). Sin eso no se compone para presentar ni se pide firma.
 5. **El ciclo se cierra solo:** todo fallo que encuentre una firma o el dueño y que un programa pueda ver se vuelve primero una
    comprobación de `control_previo.py`, se prueba que dice NO PASA sobre la pieza fallida y recién entonces se corrige la pieza.
+5b. **Un fallo que solo ve la imagen se baja a la medida en seco** (2026-12-06: el fundido de apertura costó 81 min antes de verse). Si
+   el arreglo toca pocos fotogramas y los vecinos salen idénticos al render (se compara byte a byte la diferencia), se rehacen solo
+   esos con `SOLO=`; no se lanza otro render largo. `<proyecto>` es el **nombre** de la carpeta, sin ruta: el control se detiene si no existe.
 6. Todo proyecto del motor de acción lleva su `forma.json` (como mínimo, el tono plano de apertura y de cierre con `"puerta": true`).
 
 ### Quién responde de cada paso del ciclo (dueño, 2026-12-06: «quién del equipo está provocando ese problema»)
 
 | Paso | Responde | Qué lo hace cumplir |
 |---|---|---|
-| El guion de acción (entradas, salidas, trayectorias, cámara) | animación (la conversación de Producción cuando lo escribe) | `control_de_personajes.py`, comprobaciones 1 a 16 |
-| Colores de láminas y personajes entre sí | fotografía | comprobación 16 en seco; contraste en imagen |
+| El guion de acción (entradas, salidas, trayectorias, cámara) | animación (la conversación de Producción cuando lo escribe) | `control_de_personajes.py`, comprobaciones 1 a 17 |
+| Colores de láminas y personajes entre sí | fotografía | comprobaciones 16 (láminas) y 17 (telón de papel a medio fundir) en seco; contraste en imagen |
 | Tarjetas, subtítulos y tiempos | edición | `control_de_textos.py` |
 | Que el paquete no se contradiga | jefe de producción | control de entrada (sección 1) |
 | Que nadie afloje un control | quien lo toca | `probar_controles.py` contra `herramientas/casos_fallidos/` |

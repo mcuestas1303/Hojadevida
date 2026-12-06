@@ -374,7 +374,7 @@ export function banco2(m, ids = ['tin', 'tan', 'duda']) {
     });
     window.MEDIDAS = window.MEDIDAS || {}; window.MEDIDAS.personajes = OC;
     Object.assign(window.MEDIDAS, { calcos: EXTRAS.filter(e => e.calcos).map(e => ({ q: e.q, f0: e.f0, f1: e.f1 })), lapiz: EXTRAS.filter(e => e.lapiz).map(e => ({ q: e.q, f0: e.f0, f1: Math.min(e.f1, N), mano: e.lapiz })), relevos: RELEVOS, salidas: SALIDAS, rival_base: MEDIDAS2.rivalBase, laminas: LAMINAS.map(l => ({ nombre: l.nombre, tipo: l.tipo, visto: l.visto, sobre: l.sobre, color: l.color, get entra() { return l.entra; }, get sale() { return l.sale; }, get vmax() { return l.vmax; }, rapidos: l.rapidos, get apaga() { return l.apaga ?? null; } })), gestos: GESTOS });
-    window.MEDIDAS = window.MEDIDAS || {}; Object.assign(window.MEDIDAS, { planos: PLANOS.map((p, i) => ({ f0: p[0], nombre: 'P' + (i + 1) })), jugadas: registro.map(r => ({ ...r, giro: undefined })), avisos, claves_cruzadas: cruces });
+    window.MEDIDAS = window.MEDIDAS || {}; Object.assign(window.MEDIDAS, { papel: PAPELES.map(op => { const medios = []; for (let f = 0; f <= N; f++) { const o = Math.min(1, Math.max(0, op(f))); if (o > 0.001 && o < 0.999) medios.push([f, +o.toFixed(3)]); } return { color: op._color, z: op._z, medios }; }), planos: PLANOS.map((p, i) => ({ f0: p[0], nombre: 'P' + (i + 1) })), jugadas: registro.map(r => ({ ...r, giro: undefined })), avisos, claves_cruzadas: cruces });
     if (avisos.length) console.error('ENCADENADO: ' + avisos.join(' | '));
     if (cruces.length) console.error('CLAVES CRUZADAS: ' + cruces.join(' | '));
     const todas = ['duda_0', 'duda_1', 'duda_2', 'duda_3', 'tin_concentrado', 'tin_eureka', 'tan_curiosidad', 'tin_curiosidad', ...caras];
@@ -488,12 +488,12 @@ export function banco2(m, ids = ['tin', 'tan', 'duda']) {
   };
   // PAPEL: el tono plano del canal llenando el cuadro (apertura y cierre de un largo; orden del piloto, sección 4). op(f) de 0 a 1.
   // Sin `z` va pegado a la cámara y tapa todo (apertura). Con `z` es un telón en el mundo: tapa lo que queda detrás y deja delante a quien esté más cerca (cierre: Tin y Tan no se disuelven).
-  const papel = ({ color = '#F3E9D2', op, z = null }) => {
+  const papel = ({ color = '#F3E9D2', op, z = null, mueve = null }) => {          // mueve(f) → [dx, dy]: la hoja se corre en vez de fundirse (pasar la hoja)
     const { THREE, escena, camara } = m, malla = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.MeshBasicMaterial({ color, transparent: true, depthWrite: false, depthTest: z !== null, toneMapped: false, fog: false }));
     if (z === null) { malla.scale.set(60, 60, 1); malla.position.set(0, 0, -2); malla.renderOrder = 50; camara.add(malla); if (!camara.parent) escena.add(camara); }
     else { malla.scale.set(900, 900, 1); malla.position.set(0, 60, z); escena.add(malla); }
-    if (z !== null) PAPELES.push(op);          // telón del mundo: los personajes quedan delante y piden línea de tinta
-    malla.visible = false; CADA.push(f => { const o = Math.min(1, Math.max(0, op(f))); malla.visible = o > 0.001; malla.material.opacity = o; });
+    if (z !== null) { op._color = color; op._z = z; PAPELES.push(op); }          // telón del mundo: los personajes quedan delante y piden línea de tinta
+    malla.visible = false; CADA.push(f => { const o = Math.min(1, Math.max(0, op(f))); malla.visible = o > 0.001; malla.material.opacity = o; if (mueve && z !== null) { const [dx, dy] = mueve(f); malla.position.set(dx, 60 + dy, z); } });
     return malla;
   };
   const relevo = (f0, f1) => RELEVOS.push([f0, f1]), salida = (q, f0, f1) => SALIDAS.push({ q, f0, f1 });

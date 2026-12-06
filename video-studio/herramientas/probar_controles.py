@@ -23,7 +23,47 @@ def main():
         for texto in esp['debe_fallar']:
             visto = any(texto in l for l in malas); ok = ok and visto
             print(('SIGUE VIENDO · ' if visto else 'NO LO VE · ') + f"{caso.parent.name}: {texto}")
-    print(f"PRUEBA DE CONTROLES: {'PASA' if ok else 'NO PASA'} ({n} casos)"); sys.exit(0 if ok else 1)
+    t_ok, t_n = tolerancias(aqui); ok = ok and t_ok
+    print(f"PRUEBA DE CONTROLES: {'PASA' if ok else 'NO PASA'} ({n} casos fallidos, {t_n} casos de tolerancia)"); sys.exit(0 if ok else 1)
+
+
+def tolerancias(aqui):
+    """Cada tolerancia del control de imagen tiene un caso que DEBE pasar y uno que DEBE fallar (Motor, 2026-12-06: «aflojaste tres
+    controles sobre tu propia pieza»). Los fotogramas se dibujan aquí mismo: nada binario en el repositorio."""
+    from PIL import Image, ImageDraw
+    sys.path.insert(0, str(aqui)); import control_empalme as ce
+    FUCSIA, GRIS, W, H = (236, 64, 200), (150, 144, 130), 640, 360
+
+    def caso(tmp, fondos, luz=None, planos=(0,), papel=(), z_rival=-1.0):
+        """fondos: color de fondo por fotograma; luz: fotograma desde el que aparece una mancha clara lejos del rival."""
+        c = pathlib.Path(tmp); (c / 'fotogramas').mkdir()
+        for f, col in enumerate(fondos):
+            im = Image.new('RGB', (W, H), col); d = ImageDraw.Draw(im); d.ellipse((140, 140, 220, 220), fill=FUCSIA)
+            if luz is not None and f >= luz: d.ellipse((430, 120, 520, 210), fill=(240, 240, 240))
+            im.save(c / 'fotogramas' / f'f_{f:04d}.jpg', quality=95, subsampling=0)
+        ev = {'medidas': {'personajes': {'contactos': []}, 'planos': [{'f0': x} for x in planos], 'jugadas': [{'k': 1, 'pega': 'tin', 'recibe': 'duda'}],
+                          'papel': [{'color': '#F3E9D2', 'z': -1.9, 'medios': [[f, 0.5] for f in papel]}]}}
+        (c / 'eventos.json').write_text(json.dumps(ev), encoding='utf-8')
+        (c / 'pistas.json').write_text(json.dumps([{'f': f, 'duda': {'v': 1, 'pos': [0, 60, z_rival]}} for f in range(len(fondos))]), encoding='utf-8')
+        return c
+
+    N = (0, 0, 0); ok, n = True, 0
+    pruebas = [
+        ('contraste: 3 fotogramas seguidos bajo 3:1 se toleran', True, dict(fondos=[N] * 8 + [GRIS] * 3 + [N] * 9), 'contraste'),
+        ('contraste: 4 fotogramas seguidos bajo 3:1 fallan', False, dict(fondos=[N] * 8 + [GRIS] * 4 + [N] * 8), 'contraste'),
+        ('apariciones: luz nueva en un corte de cámara se exime', True, dict(fondos=[N] * 12, luz=6, planos=(0, 6)), 'apariciones'),
+        ('apariciones: la misma luz nueva sin corte falla', False, dict(fondos=[N] * 12, luz=6), 'apariciones'),
+        ('telón: rival tapado detrás del telón, dentro del plano de cierre, no cuenta', True, dict(fondos=[N] * 4 + [GRIS] * 12, planos=(0, 2), papel=range(4, 16), z_rival=-2.3), 'contraste'),
+        ('telón: el mismo rival tapado fuera del plano de cierre falla', False, dict(fondos=[N] * 4 + [GRIS] * 8 + [N] * 8, planos=(0, 14), papel=range(4, 12), z_rival=-2.3), 'contraste'),
+        ('telón: rival DELANTE del telón a medio fundir falla aunque sea el cierre', False, dict(fondos=[N] * 4 + [GRIS] * 12, planos=(0, 2), papel=range(4, 16), z_rival=-1.0), 'contraste'),
+    ]
+    for nombre, debe_pasar, k, que in pruebas:
+        with tempfile.TemporaryDirectory() as tmp:
+            c = caso(tmp, **k)
+            pasa = (not ce.contraste(c, 0, None)[2]) if que == 'contraste' else (not ce.apariciones(c, 0, None)[0])
+        bien = pasa == debe_pasar; ok = ok and bien; n += 1
+        print(('TOLERANCIA BIEN · ' if bien else 'TOLERANCIA ROTA · ') + nombre + ('' if bien else f" (dio {'PASA' if pasa else 'NO PASA'})"))
+    return ok, n
 
 if __name__ == '__main__':
     main()

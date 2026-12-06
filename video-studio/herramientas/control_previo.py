@@ -19,11 +19,13 @@ def main():
     if len(sys.argv) < 3: sys.exit(__doc__)
     aqui = pathlib.Path(__file__).resolve().parent; proyecto, carpeta = sys.argv[1], pathlib.Path(sys.argv[2])
     pdir = aqui.parent / 'proyectos' / proyecto
+    if not pdir.is_dir(): sys.exit(f'CONTROL PREVIO: no existe el proyecto «{proyecto}» en proyectos/ (se pasa el nombre de la carpeta, sin ruta). Sin proyecto no se cruzan la orden, los textos ni la forma.')
     cuadros = json.load(open(carpeta / 'eventos.json', encoding='utf-8'))['cuadros']
     con_imagen = len(list((carpeta / 'fotogramas').glob('f_*.jpg'))) >= cuadros
     pasos = [('personajes', [aqui / 'control_de_personajes.py', carpeta])]
     if (pdir / 'codigo' / 'video.py').exists(): pasos.append(('textos', [aqui / 'control_de_textos.py', proyecto, carpeta]))
     if con_imagen:
+        pasos.append(('destellos', [aqui / 'control_de_destellos.py', carpeta]))          # antes del empalme: tarda 1 min y el empalme 12
         pasos.append(('empalme', [aqui / 'control_empalme.py', carpeta, '--laminas']))
         if (pdir / 'forma.json').exists(): pasos.append(('forma', [aqui / 'control_de_forma.py', carpeta, pdir / 'forma.json']))
     res, ok = {}, True

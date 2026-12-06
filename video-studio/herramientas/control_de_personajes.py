@@ -227,6 +227,28 @@ def main():
             if cr < 3: malos.append(f"sobre «{l['nombre']}» en {tramos(sobre)} (contraste {cr:.2f}:1)")
         linea(not malos, 'el rival no se pierde sobre una lámina de su tono: ' + ('se cumple' if not malos else '; '.join(malos)))
 
+    # 17. el telón de papel a medio fundir deja al rival sin contraste (su fucsia contra un gris): con el rival en cuadro, a lo sumo 3
+    #     fotogramas seguidos por debajo de 3:1, contando solo al rival que está delante del telón (piloto del universo, 2026-12-06: el fundido de apertura duraba 8 y lo vio recién el
+    #     control de imagen, después de 81 minutos de render)
+    if med.get('papel'):
+        lum = lambda c: sum(k * ((x / 255 / 12.92) if x / 255 <= 0.03928 else ((x / 255 + 0.055) / 1.055) ** 2.4) for k, x in zip((0.2126, 0.7152, 0.0722), c))
+        FUCSIA = (236, 64, 200); rec = [j['recibe'] for j in jug]; rivales = {max(set(rec), key=rec.count)} if rec else set(); malos = []          # el rival: quien más golpes recibe
+        for tel in med['papel']:
+            h = tel['color'].lstrip('#'); col = [int(h[i:i + 2], 16) for i in (0, 2, 4)]; bajos = []
+            for f, o in tel['medios']:
+                if not dentro(f): continue
+                delante = [q for q in rivales if (pistas[f].get(q) or {}).get('v') and pistas[f][q]['pos'][2] > tel.get('z', -1e9)]      # el telón tapa a quien queda detrás: ese no pierde contraste, se cubre
+                if not delante: continue
+                a_, b_ = sorted((lum(FUCSIA), lum([c * o for c in col])), reverse=True)
+                if (a_ + 0.05) / (b_ + 0.05) < 3: bajos.append(f)
+            tramo, largos = [], []
+            for f in bajos + [None]:
+                if tramo and f == tramo[-1] + 1: tramo.append(f); continue
+                if len(tramo) > 3: largos.append(f'f{tramo[0]}–f{tramo[-1]}')
+                tramo = [f] if f is not None else []
+            if largos: malos.append('telón a medio fundir con el rival en cuadro en ' + ', '.join(largos))
+        linea(not malos, 'el fundido del papel no deja al rival sin contraste más de 3 fotogramas: ' + ('se cumple' if not malos else '; '.join(malos)))
+
     print('CONTROL DE PERSONAJES: ' + ('PASA' if ok else 'NO PASA'))
     sys.exit(0 if ok else 1)
 

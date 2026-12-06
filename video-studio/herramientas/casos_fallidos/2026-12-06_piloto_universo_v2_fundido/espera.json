@@ -1,0 +1,9 @@
+{
+ "control": "control_de_personajes.py",
+ "pieza": "TIN-EN-L-001, apertura (60 fotogramas en seco) del guion del commit 63da02b: fundido del papel de 8 fotogramas con el rival en cuadro",
+ "debe_fallar": [
+  "telón a medio fundir con el rival en cuadro"
+ ],
+ "quien_lo_encontro": "control_empalme, después del render largo (contraste 1.35:1 en f8)",
+ "costo": "81 min de render antes de verlo; 0 tokens de firma"
+}
