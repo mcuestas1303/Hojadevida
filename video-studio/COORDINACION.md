@@ -2021,3 +2021,13 @@ de hechos 3.5 bis) y no se igualan.
   y `--receta` a `control_previo.py`. No frena el render en curso: la tolerancia de 6 cubre la diferencia.
 - **Pedido al Creador:** adoptar o corregir `comercial/reparto_de_jugadas.json`; dos celdas quedaron «sin regla»
   (jab de colocación de Tin; trazo con lápiz de Tan).
+
+### 2026-12-06 — Generador: cruce receta ↔ orden ↔ jugadas, paso fijo del método 1; piloto en PASA
+
+Por la regla del dueño de corregir el método de quien provoca el fallo (aviso del Motor): `metodo/1_generador_de_prompts.md`
+lleva el paso **G8b** (cada golpe de `accion.golpes` con su campo `pega`; `herramientas/cruzar_orden.py` en PASA antes de
+entregar) y la sección 2b con qué falló y por qué; `plantillas/paquete_largo_por_bloques.md`, sección 7, lo suma a los
+controles. En el piloto `TIN-EN-L-001`: `pega` en los diez golpes y un golpe añadido en la **parada 8** (toque de Tan
+que frena y coloca al rival; lo pedían la orden, fila 8, y el prompt, toma 11; mi receta decía «rival flota» y la lista
+de golpes no lo traía). Va sin fotograma: **Producción confirma si está en el render**. Cruce: `ORDEN <-> REPARTO: PASA`,
+`ORDEN <-> RECETA: PASA`. Con la receta anterior el cruce señala los dos fallos (paradas 4 y 8). No se lanzó nada de video.

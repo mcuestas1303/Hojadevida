@@ -31,7 +31,21 @@ El Generador no empieza sin estas seis cosas. Si falta una, la pide; no la supon
 | G7 | **Prompt:** el texto de producción, con elenco, entorno, paleta, tiempos y lo que no debe verse | `director-de-prompts` | `02_prompt/prompt.md` |
 | G8 | **Controles:** `validar_prompt.py`, `revisar_texto.py`, `revisar_titulo.py`, filtro de políticas otra vez sobre el guion final, control «se entiende solo» | `director-de-prompts`, `supervisor-de-continuidad` | 0 errores, firmas |
 | G9 | **Informar al dueño** del paquete: qué decidió el equipo y con qué dato o investigación. No se le pide que elija ni que apruebe el paquete (dueño, 2026-12-05: «no debo elegir nada yo; solo intervengo. Quien elige son las estadísticas y las investigaciones»). Él interviene si quiere, por `cambios/` | Generador | Informe en la conversación; sus ajustes, si los hay |
+| G8b | **Cruce con la orden (paso fijo desde el 2026-12-06; no se entrega sin él):** en `receta.json`, cada golpe de `accion.golpes` lleva `parada`, `pega` (`tin`, `tan`, `rival`, o lista si son varios) y `jugada`, escritos desde la orden; el fotograma lo añade Producción. Se corre `python video-studio/herramientas/cruzar_orden.py <orden>.cruce.json --receta <receta.json>` y debe decir PASA. Si la orden no trae su `.cruce.json`, se le pide al Motor y el paquete no sale. Si el cruce falla, manda la orden: se corrige la receta y el prompt, o se le devuelve al Motor con el porqué; nunca se entrega con el reparto cambiado | Generador | `ORDEN <-> RECETA: PASA`, anotado en `COORDINACION.md` con la entrega |
 | G10 | **Archivar y entregar:** `archivar_prompt.py`; aviso en `COORDINACION.md` con la ruta | Generador | Paquete entregado al equipo de producción |
+
+### 2b. Por qué existe el paso G8b (fallo del Generador, piloto TIN-EN-L-001)
+
+> **Regla del dueño (2026-12-06, dicha a Producción y transmitida por el Motor), textual:** «lo que no quiero es q
+> soluciones solo temas del video sino de una sola vez quien del equipo esta provocando ese porblema por aplicar cierto
+> método por ende hay q corregir el método y si no existe crear el sistema o loop».
+
+**Qué falló:** la receta del piloto dio a Tin el «agarre y suelta» de la parada 4, que la orden (fila 4) y
+`personajes/JUGADAS.md` dan a Tan, y dejó la parada 8 como «rival flota» cuando la orden y el propio prompt pedían el
+toque de Tan. **Por qué pasó:** el reparto se copió a mano de la orden a la receta y quién pega iba solo dentro del
+texto de la jugada; `validar_prompt.py` no mira el reparto y ningún control comparaba receta, orden y jugadas. Llegó al
+video renderizado y lo encontró continuidad. **Corrección:** el campo `pega` por golpe y el cruce por programa (G8b). El
+mismo cruce lo corre el Motor al emitir la orden y Producción antes del render (`MOTOR_DE_CONTENIDO.md`, 9b.1).
 
 ## 3. El entregable: el paquete de prompt
 

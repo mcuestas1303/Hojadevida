@@ -208,7 +208,8 @@ vida, «K.O.», «Round 1», «Fight!», contador de combo) de un juego de pelea
 
 `armar_prompt.py` (cuando exista) → `validar_prompt.py` → `revisar_texto.py` (inglés y español) → `revisar_titulo.py`
 para el largo y para cada recorte → filtro de políticas sobre el guion final → cuenta de cifras (una por acto y una por
-recorte) → comprobación de que la suma de bloques da la duración del largo.
+recorte) → comprobación de que la suma de bloques da la duración del largo → **cruce con la orden** (método 1, paso G8b):
+cada golpe de `accion.golpes` con su campo `pega` y `cruzar_orden.py <orden>.cruce.json --receta <receta.json>` en PASA.
 
 ## 8. Lo que choca con `PARAMETROS.md` y cómo se resuelve aquí
 

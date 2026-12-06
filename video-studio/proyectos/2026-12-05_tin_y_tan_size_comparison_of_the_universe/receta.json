@@ -772,37 +772,44 @@
    {
     "parada": 1,
     "f": 128,
+    "pega": "tan",
     "jugada": "toque coloca (Tan)"
    },
    {
     "parada": 1,
     "f": 224,
+    "pega": "tin",
     "jugada": "gancho ascendente (Tin)"
    },
    {
     "parada": 2,
     "f": 522,
+    "pega": "rival",
     "jugada": "empuja (rival estorba)"
    },
    {
     "parada": 3,
     "f": 622,
+    "pega": "tan",
     "jugada": "toque coloca (Tan)"
    },
    {
     "parada": 3,
     "f": 692,
+    "pega": "tin",
     "jugada": "gancho ascendente (Tin)"
    },
    {
     "parada": 4,
     "f": 878,
+    "pega": "tan",
     "jugada": "agarre y suelta (Tan)",
     "nota": "Corregido el 2026-12-06: es de Tan (orden del Motor, fila 4, y personajes/JUGADAS.md: Tin lleva el lápiz y no agarra). El rival aguanta el primer agarre y Tan lo aparta al segundo; solo aparta, no estrella. El bloque ya renderizado con Tin solo se rehace si el dueño aprueba un render nuevo."
    },
    {
     "parada": 5,
     "f": 1160,
+    "pega": "tin",
     "jugada": "gancho ascendente (Tin)"
    },
    {
@@ -812,16 +819,29 @@
      1486,
      1548
     ],
+    "pega": [
+     "tan",
+     "tin"
+    ],
     "jugada": "combo: jab y jab de Tan que el rival aguanta; gancho de Tin"
+   },
+   {
+    "parada": 8,
+    "f": null,
+    "pega": "tan",
+    "jugada": "toque coloca (Tan): frena al rival y lo coloca entre la Vía Láctea y Andrómeda",
+    "nota": "Añadido por el Generador el 2026-12-06 al cruzar con la orden (fila 8) y con el prompt (toma 11), que lo piden. No estaba en esta lista ni tiene fotograma medido: Producción confirma si está en el render y pone el fotograma."
    },
    {
     "parada": 9,
     "f": 1940,
+    "pega": "tin",
     "jugada": "gancho ascendente (Tin); el rival se desinfla por pasos"
    },
    {
     "parada": 10,
     "f": 2200,
+    "pega": "tin",
     "jugada": "remate: gancho con corte en el impacto; el rival queda atrás, pequeño"
    }
   ],
@@ -863,7 +883,8 @@
     "relevo_del_lapiz": "pendiente: marcado, no construido"
    }
   ],
-  "nota": "El piloto lleva la firma completa de apertura y de cierre (bloque C). En las cuatro fronteras los tres están en el aire y el cuadro empalma sin salto (fotogramas sueltos revisados); el relevo del lápiz por el aire de FIRMA_LAPIZ_BUMERAN.md 4.4 se construye cuando se saquen los recortes."
+  "nota": "El piloto lleva la firma completa de apertura y de cierre (bloque C). En las cuatro fronteras los tres están en el aire y el cuadro empalma sin salto (fotogramas sueltos revisados); el relevo del lápiz por el aire de FIRMA_LAPIZ_BUMERAN.md 4.4 se construye cuando se saquen los recortes.",
+  "golpes_regla": "Cada golpe lleva «pega» (tin, tan, rival o lista). El Generador escribe parada, pega y jugada desde la orden; Producción añade el fotograma medido. Antes de entregar: herramientas/cruzar_orden.py <orden>.cruce.json --receta <receta.json> en PASA."
  },
  "sonido": "LO LLENA PRODUCCIÓN. Pedido del guion: silencio de voz desde el final de la línea 22 hasta el corte. Soplo continuo y bajo mientras Tin o Tan vuelan (ver estela_de_vuelo).",
  "real_y_dibujado": {
@@ -917,7 +938,7 @@
    "5": "rival recibe → despedido",
    "6": "rival flota y crece 1,25 → 1,375 → 1,5; Tin y Tan planea",
    "7": "rival aguanta, aguanta, recibe → despedido",
-   "8": "rival flota",
+   "8": "rival flota; Tan lo frena y lo coloca (toque, fuerza 1): rival recibe y queda colocado, no sale despedido",
    "9": "rival recibe → despedido",
    "10": "rival recibe; después del remate nadie lo toca",
    "cierre": "Tin y Tan planea"
