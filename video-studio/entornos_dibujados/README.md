@@ -7,7 +7,7 @@
 
 | Archivo | Qué es | Tamaño | Nota |
 |---|---|---|---|
-| `tierra.png`, `jupiter.png`, `sol.png`, `estrella_gigante.png` | Discos planos con línea de lápiz y borde de tijera | 1024 × 1024; el disco mide 956 px | Diámetros reales y razones en `escalas.json`. Se componen «lado a lado» en el motor |
+| `tierra.png`, `marte.png`, `jupiter.png`, `sol.png`, `estrella_gigante.png` | Discos planos con línea de lápiz y borde de tijera | 1024 × 1024; el disco mide 956 px | Diámetros reales y razones en `escalas.json`. Se componen «lado a lado» en el motor |
 | `nube_de_oort.png` | Cáscara de 1 500 puntos alrededor de un sol diminuto | 2048 × 2048 | En crema, para el negro. De puntos porque nunca se ha observado. Sin borde |
 | `grupo_local.png` | Dos espirales grandes, una menor y unas cuarenta enanas como puntos | 3840 × 2160 | Esquema; **no está a escala** ni cada punto es una galaxia con nombre. Sustituye a la imagen de Commons, que no era apta |
 | `laniakea.png` | Corrientes que bajan hacia un valle, límite a rayas y nuestra galaxia marcada en las afueras | 3840 × 2160 | Evoca lo que describe la fuente (Tully, Courtois, Hoffman y Pomarède, *Nature* 513, 2014); no copia su figura. Es una ilustración, no un mapa |

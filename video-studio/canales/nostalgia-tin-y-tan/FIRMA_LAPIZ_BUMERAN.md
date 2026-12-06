@@ -331,6 +331,17 @@ Producción las ajusta con el primer render a la vista y aquí se anota lo que q
 | | Tan lo atrapa | 2 | Golpe corto y asiento, sin el retroceso largo de la firma completa |
 | | Tan se lo pasa a Tin | 8 | El mismo salto corto, al revés. Solo si en ese bloque lo lleva Tin |
 
+**Medidas que quedaron en la primera pieza** (Producción, bloque C de `TIN-EN-L-001`, 2026-12-05; detalle en
+`motor_de_accion/banco/DISENO_DE_JUGADAS.md`, 10.3). Los tiempos de la tabla se confirmaron sin cambios y se añadió esto:
+
+- El pase de 8 f se reparte en estira 3, salto 4 y asienta 1.
+- Tras la ida de 8 f el lápiz sigue 16 f más hasta perderse del cuadro.
+- Tin y Tan vuelan a 1,95 unidades uno del otro, Tan delante; el salto de mano a mano mide ≈ 1,0 radios (tope 1,5).
+- La mano del lápiz es la de delante (`aF`); el gancho pega con la otra (`aB`).
+- Control automático (comprobación 12): el lápiz está siempre en una mano o en el aire dentro del cuadro.
+- Pendiente que anotó Producción y no bloqueó: el relevo de salida se ve chico en el teléfono, el lápiz llega desde el
+  lado del rival y el lápiz amarillo se pierde sobre el Sol amarillo.
+
 - **El corte cae en S**, el punto de empalme de la sección 2.3: el lápiz en el aire, a mitad del vuelo. Por eso el
   recorte abre con el lápiz volviendo y cierra con el lápiz saliendo.
 - **Trayectoria:** las dos Bézier de 2.3, medidas desde la mano de Tan (H) en radios de cabeza, porque en vuelo no hay

@@ -18,6 +18,7 @@ S = 3                                                            # se dibuja al 
 TINTA, PAPEL, GRIS, CREMA = (43, 36, 32, 255), (217, 214, 207, 255), (120, 118, 114, 255), (243, 233, 210, 255)
 MOSTAZA, ROJO, AMARILLO, TOMATE = (201, 160, 62, 255), (176, 84, 66, 255), (242, 194, 48, 255), (200, 85, 61, 255)
 AZUL, VERDE, BEIGE, MARRON = (94, 134, 168, 255), (122, 154, 120, 255), (222, 200, 160, 255), (156, 106, 68, 255)
+OXIDO, OXIDO_OSCURO = (186, 112, 84, 255), (142, 82, 62, 255)
 RAIZ = Path(__file__).resolve().parent.parent
 
 
@@ -171,6 +172,15 @@ def tierra(ruta):
     return _disco(ruta, AZUL, det)
 
 
+def marte(ruta):
+    def det(h, c, r):
+        for pts in ([(-.6, -.15), (-.2, -.3), (.1, -.12), (-.1, .12), (-.5, .1)], [(.2, .15), (.62, .05), (.55, .4), (.25, .42)],
+                    [(-.35, .45), (.0, .38), (.05, .62), (-.3, .68)]):
+            h.relleno([(c + x * r, c + y * r) for x, y in pts], OXIDO_OSCURO)
+        h.relleno([(c - .42 * r, c - r), (c + .42 * r, c - r), (c + .34 * r, c - .8 * r), (c - .3 * r, c - .78 * r)], (240, 238, 232, 255))
+    return _disco(ruta, OXIDO, det)
+
+
 def jupiter(ruta):
     def det(h, c, r):
         for y, alto, col in ((-.62, .16, MARRON), (-.28, .12, (196, 150, 104, 255)), (.08, .2, MARRON), (.5, .14, (196, 150, 104, 255))):
@@ -270,6 +280,9 @@ ESCALAS = {
     "nota": "Diámetros para componer «lado a lado». En pantalla la razón entre paradas no pasa de 6 a 8 (motor 9g.1): "
             "la cifra real la dicen la voz y la tarjeta. Cada disco mide 956 px de diámetro dentro de un PNG de 1024.",
     "tierra": {"archivo": "tierra.png", "diametro_km": 12756, "fuente": "NASA NSSDCA"},
+    "marte": {"archivo": "marte.png", "diametro_km": 6792, "tierras_a_lo_ancho": 0.53,
+              "fuente": "NASA NSSDCA, Mars Fact Sheet, radio ecuatorial 3396.2 km (×2 ≈ 6 792 km), https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html (página actualizada el 2025-05-19; leída por el Creador, 2026-12-05)",
+              "uso": "pequeño y de paso, como referencia del guiño E3; no es parada ni lleva tarjeta"},
     "jupiter": {"archivo": "jupiter.png", "diametro_km": 142984, "tierras_a_lo_ancho": 11.2, "fuente": "NASA NSSDCA"},
     "sol": {"archivo": "sol.png", "diametro_km": 1392000, "tierras_a_lo_ancho": 109, "fuente": "NASA Space Place, «about 109 times wider than Earth», https://spaceplace.nasa.gov/sun-compare/en/ (releído por el Motor, 2026-12-05)"},
     "estrella_gigante": {"archivo": "estrella_gigante.png", "soles_a_lo_ancho": 2000,
@@ -297,7 +310,7 @@ def main():
     piezas = [(n, f(c / n)) for c, n, f in (
         (g, "camioneta_angular.png", camioneta), (g, "banderin.png", banderin), (g, "descapotable_maniqui.png", descapotable),
         (g, "telescopio_hexagonal.png", telescopio), (g, "sonda_disco.png", sonda),
-        (e, "tierra.png", tierra), (e, "jupiter.png", jupiter), (e, "sol.png", sol), (e, "estrella_gigante.png", estrella),
+        (e, "tierra.png", tierra), (e, "marte.png", marte), (e, "jupiter.png", jupiter), (e, "sol.png", sol), (e, "estrella_gigante.png", estrella),
         (e, "nube_de_oort.png", nube_de_oort), (e, "grupo_local.png", grupo_local), (e, "laniakea.png", laniakea))]
     (e / "escalas.json").write_text(json.dumps(ESCALAS, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     contacto(e / "hoja_de_revision.jpg", piezas)

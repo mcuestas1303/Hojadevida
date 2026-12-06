@@ -50,7 +50,7 @@ Los dos ejemplos del dueño:
 ## 3b. Guiños dibujados
 
 Todos salen de `herramientas/cuaderno_espacio.py` (una sola mano: trazo de lápiz con temblor, relleno plano y borde de
-tijera; 15 s y 0 créditos los doce dibujos). PNG con transparencia en `personajes/guinos/`.
+tijera; 15 s y 0 créditos los trece dibujos). PNG con transparencia en `personajes/guinos/`.
 
 | Guiño | Clase | Archivo | Cómo evoca | Lo que no lleva |
 |---|---|---|---|---|

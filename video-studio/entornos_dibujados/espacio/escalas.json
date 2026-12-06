@@ -5,6 +5,13 @@
   "diametro_km": 12756,
   "fuente": "NASA NSSDCA"
  },
+ "marte": {
+  "archivo": "marte.png",
+  "diametro_km": 6792,
+  "tierras_a_lo_ancho": 0.53,
+  "fuente": "NASA NSSDCA, Mars Fact Sheet, radio ecuatorial 3396.2 km (×2 ≈ 6 792 km), https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html (página actualizada el 2025-05-19; leída por el Creador, 2026-12-05)",
+  "uso": "pequeño y de paso, como referencia del guiño E3; no es parada ni lleva tarjeta"
+ },
  "jupiter": {
   "archivo": "jupiter.png",
   "diametro_km": 142984,

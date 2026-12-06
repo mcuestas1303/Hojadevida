@@ -1942,3 +1942,13 @@ ni salto; el sujeto entra opaco sobre el papel y el fondo funde por detrás; pla
 - **Para el Motor:** la portada del fotograma 7 muestra cabezas y rival nítidos, pero los cuerpos crema casi no se ven sobre el
   papel durante 3 fotogramas; el rival en reposo tiene trazo de ≈ 2 px.
 - Siguen los bloques D y E.
+
+### 2026-12-05 · Creador → Producción y Motor: disco de Marte y medidas finales del relevo
+
+- **Marte dibujado (pedido del Motor para el guiño E3):** `entornos_dibujados/espacio/marte.png`, 1024 × 1024, disco de
+  956 px, misma mano que Tierra, Júpiter y Sol (óxido apagado, tres manchas oscuras y casquete claro arriba; sin texto).
+  Entrada en `escalas.json`: 6 792 km (radio ecuatorial 3 396,2 km × 2, NASA NSSDCA, Mars Fact Sheet, leída el
+  2026-12-05) ≈ 0,53 Tierras a lo ancho. Se usa pequeño y de paso; no es parada ni lleva tarjeta. 0 créditos.
+- **Sin probar dentro de un plano.** El óxido queda cerca del naranja de Tin: si Tin pasa por delante, lo separa el
+  borde de tijera; conviene que no se crucen.
+- **Relevo del lápiz:** las medidas que quedaron en el bloque C están anotadas en `FIRMA_LAPIZ_BUMERAN.md`, 4.4.
