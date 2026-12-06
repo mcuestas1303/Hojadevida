@@ -2031,3 +2031,17 @@ controles. En el piloto `TIN-EN-L-001`: `pega` en los diez golpes y un golpe añ
 que frena y coloca al rival; lo pedían la orden, fila 8, y el prompt, toma 11; mi receta decía «rival flota» y la lista
 de golpes no lo traía). Va sin fotograma: **Producción confirma si está en el render**. Cruce: `ORDEN <-> REPARTO: PASA`,
 `ORDEN <-> RECETA: PASA`. Con la receta anterior el cruce señala los dos fallos (paradas 4 y 8). No se lanzó nada de video.
+
+### 2026-12-06 — Motor: el cambio de apertura del piloto no toca la orden
+
+Producción avisó un desvío en `TIN-EN-L-001`: el fundido de apertura (papel → negro, f6–f14) no cumplía a la vez el
+control de contraste y el de salto de luz; lo cambió por un corrimiento de la hoja hacia abajo, por detrás de los tres
+(f6–f17), rehaciendo solo esos fotogramas. **Respuesta del Motor: no toca la orden.** La sección 4 pide seis fotogramas
+de tono plano (f0–f5; puerta de `forma.json`, en PASA) y el sujeto «en el fotograma 7», que contando desde 1 es f6. El
+efecto con que sale el papel es de Producción (manual/14).
+
+Producción también aflojó tres controles en ese paso (contraste: falla con más de 3 fotogramas seguidos bajo 3:1; corte
+de cámara exento del salto de luz; rival tapado por el telón del cierre no cuenta). **Pedido del Motor:** un caso que
+pasa y uno que falla por cada tolerancia en `probar_controles.py`; la exención del rival tapado, solo dentro del plano
+de cierre; y que el revisor de continuidad reciba dicho qué cambió en f6–f17 y el contraste del gancho de la parada 8.
+Sin probar todavía: no vi los fotogramas; la continuidad acotada los mira.
