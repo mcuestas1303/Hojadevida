@@ -157,8 +157,8 @@
   ],
   "max_cambios_en_1_s": 1,
   "segundo_del_maximo": 0.23,
-  "mayor_salto_de_luminosidad": 34.9,
-  "segundo_del_mayor_salto": 0.27,
+  "mayor_salto_de_luminosidad": 29.8,
+  "segundo_del_mayor_salto": 0.23,
   "saltos_a_pantalla_completa": [],
   "limites": {
    "umbral": 10.0,

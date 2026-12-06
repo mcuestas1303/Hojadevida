@@ -3,7 +3,7 @@
  "mezcla_pico_dBTP": -1.8,
  "voz_LUFS": -16.0,
  "musica_LUFS": -30.0,
- "efectos_LUFS": -35.2,
+ "efectos_LUFS": -34.6,
  "efectos_pico_dBFS": -11.3,
  "silencio_total_f": [
   2194,
@@ -95,6 +95,11 @@
    "f": 1550,
    "sonido": "despegue",
    "pico_dBFS": -22
+  },
+  {
+   "f": 1841,
+   "sonido": "golpe",
+   "pico_dBFS": -13
   },
   {
    "f": 1939,

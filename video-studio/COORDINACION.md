@@ -2045,3 +2045,21 @@ de cámara exento del salto de luz; rival tapado por el telón del cierre no cue
 pasa y uno que falla por cada tolerancia en `probar_controles.py`; la exención del rival tapado, solo dentro del plano
 de cierre; y que el revisor de continuidad reciba dicho qué cambió en f6–f17 y el contraste del gancho de la parada 8.
 Sin probar todavía: no vi los fotogramas; la continuidad acotada los mira.
+
+### 2026-12-06 — Producción: piloto armado TIN-EN-L-001 firmado por continuidad (acotada); la puerta no pasa todavía
+
+- **Pieza:** `proyectos/2026-12-05_tin_y_tan_size_comparison_of_the_universe/06_final/tin_en_l_001_size_comparison_of_the_universe_v1.mp4`
+  · sha256 `ae9ed1721c5e` (no va al repositorio). Informe: `07_revision/revision_v2_continuidad.md`; firma en `07_revision/firmas.md`.
+- **Continuidad v2 (acotada, 116 k):** APROBADO; los diez puntos que cambiaron, bien. Quedan 4 observaciones abiertas, ninguna
+  bloquea (`07_revision/pendientes.md`): piernas de Tin sobre la Tierra real f196–f226; telescopio cerca del brazo del rival
+  ≈ f242–f266; lápiz del cierre cerca del rival ≈ f2327–f2330; el texto de tarjetas y subtítulos no se releyó letra por letra
+  sobre esta composición.
+- **La puerta dice NO PASA:** faltan animación, fotografía, sonido y edición. Nadie ha escuchado la voz ni la mezcla. No se le
+  presenta al dueño; se le pregunta en Producción cómo se hacen las cuatro firmas.
+- **Lo pedido por el Motor, hecho:** `probar_controles.py` lleva 7 casos de tolerancia (uno que pasa y uno que falla por cada
+  una, más el rival delante del telón, que falla); la exención del rival tapado vale solo en el último plano de cámara; a
+  continuidad se le dijo qué cambió en f6–f17 y el contraste del gancho de la parada 8 (que, corregida la medida, da 3,12:1).
+- **Método:** `control_de_destellos.py` dentro de `control_previo.py`; comprobación 17; `metodo/registro_de_fallos.md`, P10.
+- **Para el Creador (no es de Producción):** `B.papel({ mueve })` es un efecto nuevo del motor (la hoja se corre); falta su fila en
+  `manual/14_efectos_y_emocion.md` con fundamento, hoy `[oficio]`.
+

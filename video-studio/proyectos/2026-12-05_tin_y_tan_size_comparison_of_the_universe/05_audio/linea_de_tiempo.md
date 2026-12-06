@@ -42,6 +42,7 @@ regeneran). Cada línea al 100 % (`atempo=1.00`), pausas internas cerradas, resp
 | jab1 | 1476 | 49.20 |
 | jab2 | 1486 | 49.53 |
 | gancho7 | 1548 | 51.60 |
+| toque8 | 1842 | 61.40 |
 | gancho9 | 1940 | 64.67 |
 | remate | 2200 | 73.33 |
 | relevo | 2300 | 76.67 |
