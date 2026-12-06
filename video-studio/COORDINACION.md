@@ -1973,3 +1973,12 @@ ni salto; el sujeto entra opaco sobre el papel y el fondo funde por detrás; pla
 - **Para el Generador:** la tarjeta de Júpiter va sin «≈» y la del Sol lo lleva (observación 4). **Para el Motor:** el agarre de la parada 4 lo hace Tin según la receta y Tan según la orden y `personajes/JUGADAS.md` (observación 5): falta escribir cuál manda.
 - **Control de empalme y láminas sobre el mismo render (terminó después del informe): NO PASA.** Dos objetos de paso aparecen de golpe en vez de entrar por el borde (el telescopio en f195 y Marte en f376), y el rival despedido cruza por delante de la estrella gigante roja con contraste 1,23:1 (f904; mínimo 3:1). Entran en el mismo arreglo, sin render aparte.
 - Pendiente de herramienta: que `control_de_personajes.py` exija que quien sale termine fuera del cuadro, y un `forma.json` del piloto para medir el tono plano final.
+
+### 2026-12-06 — Generador: receta del piloto, parada 4 corregida a Tan y nota de las tarjetas
+
+Por la revisión de continuidad (aviso del Motor): en `receta.json` de `TIN-EN-L-001` la jugada de la parada 4 («agarre y
+suelta») estaba a nombre de Tin; es de **Tan** (orden, fila 4, y `personajes/JUGADAS.md`). Corregido en la receta
+(jugada y gesto del paso 4 → 5) y en las tomas del prompt (`validar_prompt.py`: «Listo para generar»). El error fue del
+Generador. El bloque ya renderizado solo se rehace si el dueño aprueba un render nuevo. Además, `datos.nota_aproximacion`:
+la tarjeta de Júpiter va sin «≈» y la del Sol va aproximada a propósito; cada una es la frase segura de su fuente (hoja
+de hechos 3.5 bis) y no se igualan.
