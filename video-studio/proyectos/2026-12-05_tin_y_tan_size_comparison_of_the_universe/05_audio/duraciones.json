@@ -1,0 +1,134 @@
+[
+ {
+  "n": 1,
+  "quien": "tan",
+  "en": "How big is everything?",
+  "s": 1.254
+ },
+ {
+  "n": 2,
+  "quien": "tin",
+  "en": "Start with Earth.",
+  "s": 0.771
+ },
+ {
+  "n": 3,
+  "quien": "tan",
+  "en": "Is Jupiter bigger?",
+  "s": 1.207
+ },
+ {
+  "n": 4,
+  "quien": "tin",
+  "en": "Jupiter is much wider than Earth.",
+  "s": 1.518
+ },
+ {
+  "n": 5,
+  "quien": "tan",
+  "en": "And the Sun?",
+  "s": 0.789
+ },
+ {
+  "n": 6,
+  "quien": "tin",
+  "en": "The Sun is about 109 times wider than Earth.",
+  "s": 2.88
+ },
+ {
+  "n": 7,
+  "quien": "tan",
+  "en": "Is any star bigger?",
+  "s": 1.196
+ },
+ {
+  "n": 8,
+  "quien": "tin",
+  "en": "One giant star is far wider than the Sun.",
+  "s": 2.122
+ },
+ {
+  "n": 9,
+  "quien": "tan",
+  "en": "How far is the heliopause?",
+  "s": 1.538
+ },
+ {
+  "n": 10,
+  "quien": "tin",
+  "en": "Voyager 1 crossed it about 19 billion kilometers from the Sun.",
+  "s": 3.92
+ },
+ {
+  "n": 11,
+  "quien": "tin",
+  "en": "The Oort Cloud. Predicted, far beyond.",
+  "s": 2.082
+ },
+ {
+  "n": 12,
+  "quien": "tan",
+  "en": "Nobody has seen it.",
+  "s": 1.163
+ },
+ {
+  "n": 13,
+  "quien": "tan",
+  "en": "How wide is our galaxy?",
+  "s": 1.377
+ },
+ {
+  "n": 14,
+  "quien": "tin",
+  "en": "Count the hits.",
+  "s": 0.694
+ },
+ {
+  "n": 15,
+  "quien": "tin",
+  "en": "The Milky Way is more than 100,000 light-years across.",
+  "s": 3.644
+ },
+ {
+  "n": 16,
+  "quien": "tan",
+  "en": "Is our galaxy alone?",
+  "s": 1.263
+ },
+ {
+  "n": 17,
+  "quien": "tin",
+  "en": "No. Andromeda is a neighbor in the Local Group.",
+  "s": 2.36
+ },
+ {
+  "n": 18,
+  "quien": "tin",
+  "en": "Both sit in Laniakea, a supercluster mapped in 2014.",
+  "s": 3.758
+ },
+ {
+  "n": 19,
+  "quien": "tan",
+  "en": "Subscribe for facts, checked.",
+  "s": 1.579
+ },
+ {
+  "n": 20,
+  "quien": "tan",
+  "en": "What's the farthest light?",
+  "s": 1.307
+ },
+ {
+  "n": 21,
+  "quien": "tin",
+  "en": "The oldest light in the universe.",
+  "s": 1.394
+ },
+ {
+  "n": 22,
+  "quien": "tin",
+  "en": "That's as far as we can see from Earth.",
+  "s": 1.597
+ }
+]

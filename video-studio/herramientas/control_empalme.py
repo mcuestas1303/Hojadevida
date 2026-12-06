@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Control automático de un empalme sobre recursos reales, ANTES de pedir firmas (0 créditos).
 
-Uso: python herramientas/control_empalme.py <carpeta del render> [fotograma inicial del tramo real] [fotograma final]
+Uso: python herramientas/control_empalme.py <carpeta del render> [fotograma inicial del tramo real] [fotograma final] [--laminas]
+     --laminas: video armado con láminas (`B.lamina`), sin la consecuencia de viaje por escalas: los controles 1 a 3 no
+     aplican (lo real y lo dibujado los mide el control de personajes) y se dice; corren el 4 y el 5.
 
 Lee `eventos.json` (lo que mide `motor_de_accion/jugadas2.js` al renderizar) y los fotogramas, y comprueba lo que un
 programa puede ver, para no gastar una firma en ello (motor, ciclo de abaratar; reglas de entornos_reales/README.md y
@@ -52,7 +54,8 @@ def apariciones(carpeta, f0, f1, tope=0.0025, paso=14, margen=2, salto=1):
     for i, f in enumerate(fs):
         if i < f0 or (f1 is not None and i > f1):
             continue
-        a = np.asarray(Image.open(f).convert('RGB').resize((270, 480))).astype(int)
+        im = Image.open(f).convert('RGB')
+        a = np.asarray(im.resize((270, 480) if im.height > im.width else (round(480 * im.width / im.height), 480))).astype(int)      # 480 de alto, sin deformar el 16:9
         luz, rival = a.max(axis=2), crece((a[..., 0] > 170) & (a[..., 1] < 140) & (a[..., 2] > 130), 25)
         if antes is not None and (i - f0) % salto == 0:
             previo = antes[0] > 30
@@ -71,12 +74,15 @@ def apariciones(carpeta, f0, f1, tope=0.0025, paso=14, margen=2, salto=1):
 def main():
     if len(sys.argv) < 2:
         print(__doc__); return 2
-    carpeta = pathlib.Path(sys.argv[1])
-    f0, f1 = int(sys.argv[2]) if len(sys.argv) > 2 else 0, int(sys.argv[3]) if len(sys.argv) > 3 else None
+    laminas = '--laminas' in sys.argv; args = [x for x in sys.argv if x != '--laminas']
+    carpeta = pathlib.Path(args[1])
+    f0, f1 = int(args[2]) if len(args) > 2 else 0, int(args[3]) if len(args) > 3 else None
     c = json.loads((carpeta / 'eventos.json').read_text(encoding='utf-8')).get('medidas', {}).get('control_empalme')
-    if not c:
+    if not c and not laminas:
         print('NO PASA: el render no trae «control_empalme» (¿la consecuencia no usa recursos reales?)'); return 1
     ok = True
+    if not c:
+        print('NO APLICA · bordes, cruces y guiños del viaje por escalas: el video va con láminas (--laminas)'); c = {'bordes': [], 'n_cruces': 0, 'guinos': []}
     for b in c['bordes']:
         ok &= b['pasa']; print(f"{'PASA' if b['pasa'] else 'NO PASA'} · borde de «{b['parada']}»: máximo {b['maximo_en_el_borde']} de 255 en el perímetro")
     sin = c['n_cruces'] == 0; ok &= sin

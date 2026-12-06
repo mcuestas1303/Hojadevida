@@ -33,7 +33,9 @@ import efectos as fx  # noqa: E402
 import palitos  # noqa: E402
 from efectos import Capa, LienzoCapa  # noqa: E402
 
-W, H, FPS = 1080, 1920, 30
+HORIZ = getattr(V, "FORMATO", "9x16") == "16x9"          # video largo: 1920×1080 (plantilla de ejemplo: el piloto TIN-EN-L-001)
+FIRMA_EN_MOTOR = getattr(V, "FIRMA_EN_MOTOR", False)     # True: la firma del lápiz la dibuja el motor (FIRMA_LAPIZ_BUMERAN.md 4.4); aquí no se pone encima
+W, H, FPS = (1920, 1080, 30) if HORIZ else (1080, 1920, 30)
 VERSION = V.VERSION
 TL = json.loads((PROY / "05_audio" / "linea_de_tiempo.json").read_text(encoding="utf-8"))
 MED = {}                          # medidas del motor (dónde cae en el cuadro cada impacto y la explosión); las carga main()
@@ -53,17 +55,21 @@ E.update(getattr(V, "ESTILO", {}))
 TINTA, ACENTO, PANEL, CLARO = E["texto"], E["acento"], E["panel"], E["claro"]
 ANCHO_BARRA = 430                 # largo de una barra de medida al 100 %
 FECHA_SELLO = V.FECHA_SELLO      # fecha de la relectura del remate; se actualiza el día de publicar (dirección, D5)
-BANDA = (1376, 1552)              # franja de subtítulos (v3: abajo; antes 905–1085, en mitad del cuadro)
-DATOS_Y = (380, 700)              # zona de la capa de datos
+BANDA = (876, 1052) if HORIZ else (1376, 1552)      # franja de subtítulos (v3: abajo; antes 905–1085, en mitad del cuadro)
+DATOS_Y = (60, 330) if HORIZ else (380, 700)        # zona de la capa de datos
 X0 = 100
+SUB_TOPE = 1500 if HORIZ else 760                   # ancho máximo de un renglón de subtítulo
+SUB_DESDE = 0 if FIRMA_EN_MOTOR else 30             # sin la portada 2D encima, el subtítulo puede entrar desde el primer fotograma
+PORTADA_F = getattr(V, "PORTADA_F", (0, 30))        # con la firma en el motor: fotogramas en que se ve el texto de portada
+PORTADA_Y = getattr(V, "PORTADA_Y", 396)
 
 # ---------------------------------------------------------------- firma del lápiz bumerán y portada
 SUELO, ALTO = 1651.0, 487.0
 X_TAN, X_TIN = 0.24 * W, 0.75 * W
 PORTADA_GEO = dict(R=ALTO / 5.53, x_tan=X_TAN, x_tin=X_TIN, suelo=SUELO, texto=(100, 400, 760, 700),
-                   **V.PORTADA_GEO)             # objeto del tema y caras, medidos en el fotograma 0 del motor
+                   **getattr(V, "PORTADA_GEO", {}))             # objeto del tema y caras, medidos en el fotograma 0 del motor
 DX_CUERPO = 0.5
-GEO = fx.geometria_firma(PORTADA_GEO, subir=0.0, dx_cuerpo=DX_CUERPO)
+GEO = None if FIRMA_EN_MOTOR else fx.geometria_firma(PORTADA_GEO, subir=0.0, dx_cuerpo=DX_CUERPO)
 
 
 palitos.PALETA.update({"tinta": E["firma_tinta"]})     # la tinta de la paleta C, la misma de la pelea (antes la firma salía en tinta parda)
@@ -219,9 +225,9 @@ def partir(texto, tam, tope):
 
 @lru_cache(maxsize=32)
 def panel_subtitulo(texto):
-    tam = 54
-    ren = partir(texto, tam, 760)
-    assert len(ren) <= 2 and max(ancho(r, tam) for r in ren) <= 800, texto
+    tam = 48 if HORIZ else 54
+    ren = partir(texto, tam, SUB_TOPE)
+    assert len(ren) <= 2 and max(ancho(r, tam) for r in ren) <= SUB_TOPE + 40, texto
     aw = max(ancho(r, tam) for r in ren)
     alto = int(len(ren) * tam * 1.3 + 34)
     assert alto <= BANDA[1] - BANDA[0], texto
@@ -237,10 +243,15 @@ def subtitulos(base, f):
     ls = TL["lineas"]
     for i, l in enumerate(ls):
         sig = ls[i + 1]["f0"] if i + 1 < len(ls) else N
-        a, b = max(l.get("sub_f0", l["f0"]), 30), min(l.get("sub_f1", l["f1"] + 4), K["cierre"], sig)      # sale cuando entra el siguiente: nunca dos a la vez
+        a, b = max(l.get("sub_f0", l["f0"]), SUB_DESDE), min(l.get("sub_f1", l["f1"] + 4), K["cierre"], sig)      # sale cuando entra el siguiente: nunca dos a la vez
         if a <= f < b:
             img = panel_subtitulo(l["es"])
-            pegar(base, img, (W - img.width) / 2, (BANDA[0] + BANDA[1]) / 2 - img.height / 2)
+            pegar(base, img, *lugar_subtitulo(img))
+
+
+def lugar_subtitulo(img):
+    """En vertical, centrado en su franja. En 16:9, apoyado en el borde de abajo de la franja: los personajes vuelan justo encima."""
+    return (W - img.width) / 2, (BANDA[1] - img.height) if HORIZ else (BANDA[0] + BANDA[1]) / 2 - img.height / 2
 
 
 # ---------------------------------------------------------------- cuadros de impacto y explosión
@@ -275,7 +286,7 @@ def efectos_post(img, f):
     P = TL["post"]
     if f in P["impacto"]:
         k = P["impacto"].index(f)
-        cx, cy = MED.get(V.IMPACTOS_PX[k // 2], (540, 1000))
+        cx, cy = MED.get(V.IMPACTOS_PX[k // 2], (W // 2, H // 2))
         r = lineas_radiales(int(cx), int(cy), 30, 470, 11 + k // 2)
         img.paste(r, (0, 0), r)
     elif f in P["invertidos"]:                 # una sola vez, 2 f, con máscara circular y a media mezcla
@@ -308,6 +319,16 @@ def fotograma(carpeta, f, medidas=None):
     img = Image.open(carpeta / f"f_{f:04d}.jpg").convert("RGB")
     if f in getattr(V, "CORTES_SUAVES", ()) and f > 0:     # corte con un fotograma de mezcla: parte en dos un salto de luz de pantalla completa
         img = Image.blend(Image.open(carpeta / f"f_{f - 1:04d}.jpg").convert("RGB"), img, 0.5)
+    if FIRMA_EN_MOTOR:                                     # la firma ya viene en los fotogramas: solo texto de portada, datos y subtítulos
+        img = efectos_post(img, f)
+        if PORTADA_F[0] <= f < PORTADA_F[1]:
+            bl, m, _ = bloque(PORTADA_TXT, 3)
+            alfa = min(1.0, (f - PORTADA_F[0] + 1) / 2.0, (PORTADA_F[1] - f) / 3.0)
+            pegar(img, tarjeta(bl.size, m), X0 - m, PORTADA_Y - m, 1.0, alfa)
+            pegar(img, bl, X0 - m, PORTADA_Y - m, 1.0, alfa)
+        capa_datos(img, f, medidas)
+        subtitulos(img, f)
+        return img
     firma = f < 30 or f >= K["cierre"]
     borra = (40, 110, 50)[f - (K["cierre"] - 2)] if K["cierre"] - 2 <= f <= K["cierre"] else 0     # el borrón de 3 f de la firma
     if firma:
@@ -340,7 +361,7 @@ def main():
         solo = [int(x) for x in sys.argv[sys.argv.index("--solo") + 1].split(",")]
     salida = Path(sys.argv[sys.argv.index("--salida") + 1]) if "--salida" in sys.argv else PROY / "06_final"
     (salida / "fotogramas").mkdir(parents=True, exist_ok=True)
-    medidas = {"firma": fx.comprobar_firma(GEO, N), "portada": PORTADA_GEO, "fecha_sello": FECHA_SELLO}
+    medidas = {"firma": {"pasa": True, "despejes_px": None, "nota": "la firma la dibuja el motor"} if FIRMA_EN_MOTOR else fx.comprobar_firma(GEO, N), "portada": PORTADA_GEO, "fecha_sello": FECHA_SELLO}
     if "--video" in sys.argv:
         mp4 = salida / f"{V.NOMBRE}_{VERSION}_sin_audio.mp4"
         ff = subprocess.Popen(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
@@ -349,10 +370,10 @@ def main():
         for f in range(N):
             img = fotograma(carpeta, f, medidas)
             lum.append(fx.luminosidad(img))
-            if f == 0:
+            if f == getattr(V, "MINIATURA_F", 0):
                 img.save(salida / "miniatura.png")
             if f % 6 == 0 or f in TL["post"]["impacto"] + TL["post"]["invertidos"] + TL["post"]["claro"]:
-                img.resize((540, 960), Image.LANCZOS).save(salida / "fotogramas" / f"f_{f:04d}.jpg", quality=88)
+                img.resize((W // 2, H // 2), Image.LANCZOS).save(salida / "fotogramas" / f"f_{f:04d}.jpg", quality=88)
             ff.stdin.write(img.tobytes())
             if f % 100 == 0:
                 print("fotograma", f, flush=True)

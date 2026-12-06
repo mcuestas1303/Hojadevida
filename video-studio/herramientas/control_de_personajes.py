@@ -115,7 +115,7 @@ def main():
     con = [c for c in oc.get('contactos', []) if dentro(c['f'])]; fuertes = [j for j in jug if j.get('fuerza', 0) >= 2 and dentro(j['k'])]
     malos = [f"{j['jugada']} de {j['pega']} en f{j['k']}: sin medir" for j in fuertes if not any(c['f'] == j['k'] and c['pega'] == j['pega'] for c in con)]
     for c in con:
-        tope = TOPE_CONTACTO * c['radio']; fuerte = c['fuerza'] >= 2; toque = c['jugada'] in ('empuja', 'coloca')
+        tope = TOPE_CONTACTO * c['radio']; fuerte = c['fuerza'] >= 2; toque = c['jugada'] in ('empuja', 'coloca', 'agarre')
         if c.get('entre_cabezas', 99) < 0.5 * c['radio'] and not fuerte: malos.append(f"{c['jugada']} de {c['pega']} en f{c['f']}: las cabezas se tocan (hueco de {c['entre_cabezas']} px)")
         if not (fuerte or toque): continue
         if c['dist'] > tope or (c.get('estrella', True) and c['dist_estrella'] > tope): malos.append(f"{c['jugada']} de {c['pega']} en f{c['f']}: puño a {c['dist']} px y estrella a {c['dist_estrella']} px de {c['recibe']} (tope {tope:.0f})")
@@ -149,7 +149,7 @@ def main():
     # 10. real <-> dibujado solo con gesto
     lams, gestos = med.get('laminas', []), med.get('gestos', [])
     if lams:
-        tipos = lambda f: {l['tipo'] for l in lams if f in l['_v']}
+        tipos = lambda f: {l['tipo'] for l in lams if f in l['_v'] and l['tipo'] != 'objeto'}          # los objetos de paso (guiños) no son ni «donde estamos» ni «la comparación»
         for l in lams: l['_v'] = set(l['visto'])
         malos = []
         for f in range(max(f0, 1), f1 + 1):
