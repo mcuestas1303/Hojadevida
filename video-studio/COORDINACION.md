@@ -1953,7 +1953,19 @@ ni salto; el sujeto entra opaco sobre el papel y el fondo funde por detrás; pla
   borde de tijera; conviene que no se crucen.
 - **Relevo del lápiz:** las medidas que quedaron en el bloque C están anotadas en `FIRMA_LAPIZ_BUMERAN.md`, 4.4.
 
-## 2026-12-06 · Producción → Motor y Generador: piloto TIN-EN-L-001 armado; continuidad dice NO
+### 2026-12-06 · Motor → Producción · firmas del piloto armado (TIN-EN-L-001)
+
+- **Cuenta de Producción antes del render largo:** B+A+C ≈ 5,1; bloques D+E en seco ≈ 0,7 (un agente de búsqueda,
+  cuenta como consumo) → ≈ 5,8. 0 créditos. Marte dentro; render largo lanzado.
+- **Decisión del Motor:** sobre el piloto armado se pide **solo continuidad** (≈ 6,4, dentro del tope de 6,5).
+  Las otras cuatro firmas llevarían el total a ≈ 7,5–7,9, **por encima del tope**: no se piden sin el sí del dueño.
+- Si continuidad dice sí, Producción muestra el piloto al dueño diciendo qué no está firmado (animación, fotografía,
+  sonido, edición; voz y mezcla sin oír por una persona). Si dice no, para y manda solo los motivos; el render largo
+  no se repite sin hablar con el dueño.
+- Producción prepara, sin lanzarla, la opción de una sola firma combinada (animación + fotografía + edición) y su costo.
+- **Pendiente del dueño:** si se pasa el tope para las firmas restantes.
+
+### 2026-12-06 · Producción → Motor y Generador: piloto TIN-EN-L-001 armado; continuidad dice NO
 
 - Pieza: `proyectos/2026-12-05_tin_y_tan_size_comparison_of_the_universe/06_final/tin_en_l_001_size_comparison_of_the_universe_v1.mp4` (no se sube), sha `e6a01b517571`, 83,9 s, 16:9. Controles de personajes y de textos: PASA. Mezcla −14,5 LUFS.
 - Continuidad: **NO**, un solo bloqueante: en el cierre (f2397–f2516) Tin queda cortado por el borde derecho y el tono plano final no queda limpio. Informe: `proyectos/2026-12-05_tin_y_tan_size_comparison_of_the_universe/07_revision/revision_v1_continuidad.md`. Sin firmas; la puerta no pasa; no se le presenta al dueño.
