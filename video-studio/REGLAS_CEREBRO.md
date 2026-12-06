@@ -600,3 +600,13 @@ Queda aprobada la solicitud `cambios/2026-12-05_firma_del_lapiz_en_recortes.md`:
 lápiz ya está en el aire en el primer fotograma y vuelve a salir en el último, sin tomas añadidas; el video largo y
 los Shorts originales siguen con la firma completa. Se revisa a los cinco recortes medidos. El mismo día aprobó el
 costo del piloto del universo («de momento si mientras sistematizamos») y que entren los dos guiños E2 y E3 («Los dos»).
+
+### 2026-12-05 — Dueño: bloque B del piloto visto; el vuelo necesita algo que lo haga leer como vuelo
+
+Dicho en la conversación de Producción, que lo transmite textual: «Me gusta». Y después: «Lo único es que se ve que
+van volando pero no hay nada que haga alusión a eso tipo como el aire q se ve salir de los cohetes me explico».
+**Lectura del Motor (interpretación, no cita):** todo movimiento que no tenga suelo ni objeto que lo explique necesita
+una señal visible de qué lo impulsa. Producción lo resuelve con una estela de bocanadas color papel en quien vuela por
+su cuenta (Tin y Tan), no en el rival despedido (`cambios/2026-12-05_estela_de_vuelo.md`); entra desde el bloque A.
+**Cómo aplicarlo:** en la orden de cada video con vuelo, nado, caída o viaje, la fila de la jugada dice qué señal de
+impulso se ve.

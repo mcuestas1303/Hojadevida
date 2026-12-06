@@ -1879,3 +1879,23 @@ escala, `transforma`, crecer y la estela. Producción paró y mandó los motivos
 Queda en el motor: `B.lamina`, `B.gesto`, `B.espacio`, `B.crece`, `B.estela`, `jab({ empuja })`, consecuencia `quedaEnElAire`, y la
 comprobación 10 del control (lo real y lo dibujado cambian solo con gesto). El render sirve `/entornos_dibujados/`.
 
+
+### 2026-12-05 — Dueño: bloque B del piloto visto; el vuelo necesita algo que lo haga leer como vuelo
+
+Dicho en la conversación de Producción, que lo transmite textual: «Me gusta». Y después: «Lo único es que se ve que
+van volando pero no hay nada que haga alusión a eso tipo como el aire q se ve salir de los cohetes me explico».
+**Lectura del Motor (interpretación, no cita):** todo movimiento que no tenga suelo ni objeto que lo explique necesita
+una señal visible de qué lo impulsa. Producción lo resuelve con una estela de bocanadas color papel en quien vuela por
+su cuenta (Tin y Tan), no en el rival despedido (`cambios/2026-12-05_estela_de_vuelo.md`); entra desde el bloque A.
+**Cómo aplicarlo:** en la orden de cada video con vuelo, nado, caída o viaje, la fila de la jugada dice qué señal de
+impulso se ve.
+
+### 2026-12-05 — Generador: estela de vuelo y soplo, en el paquete del piloto
+
+Aplicado el ajuste del dueño (entrada anterior) en el paquete de `TIN-EN-L-001`: fila nueva «Estela de vuelo (señal de
+impulso)» en `02_prompt/perfil_emocional.md` (qué comunica, qué emoción busca, fundamento R22, R25 y R23 del manual 14,
+métrica y riesgo) y el soplo continuo de vuelo en la fila de efectos de sonido; bloque `estela_de_vuelo` en `receta.json`
+(quién la lleva, quién no, desde dónde, cómo se comporta, límites y sonido); nota en la sección de efectos y fila en la
+tabla de sonido de `02_prompt/prompt.md` (`validar_prompt.py`: «Listo para generar»). Forma, tamaño y cadencia de la
+bocanada y el nivel del soplo los define Producción. Que la estela mejore la lectura del viaje entre paradas queda como
+hipótesis: se mira en la curva de los tramos de vuelo.

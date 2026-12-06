@@ -765,7 +765,7 @@
   "nota": "No se narra. Las pistas con su código van en el registro privado, no aquí."
  },
  "accion": "LA LLENA PRODUCCIÓN con jugadas del banco sobre la sección 3 de la orden. Ocho momentos de golpe: 1 (jab de Tan + gancho de Tin), 2–3 (un solo gancho), 4 (agarre y suelta), 5 (gancho con salto), 7 (combo en el aire: Tan, Tan, Tin), 8–9 (un solo gancho), 10 (remate). En la 6 no hay golpe.",
- "sonido": "LO LLENA PRODUCCIÓN. Pedido del guion: silencio de voz desde el final de la línea 22 hasta el corte.",
+ "sonido": "LO LLENA PRODUCCIÓN. Pedido del guion: silencio de voz desde el final de la línea 22 hasta el corte. Soplo continuo y bajo mientras Tin o Tan vuelan (ver estela_de_vuelo).",
  "real_y_dibujado": {
   "regla": "Lo real es «donde estamos»: fondo integrado, sin personajes encima. Lo dibujado es «la comparación que se pone al lado». El paso de uno a otro es siempre un gesto a la vista, nunca un corte seco. La voz nunca dice «this is» sobre lo dibujado. Orden, sección 13.",
   "pasos": [
@@ -873,5 +873,24 @@
    "fuente": "Creador, FIRMA_LAPIZ_BUMERAN.md 4.4; Producción las ajusta con el primer render",
    "no_cae_sobre": "tarjeta, cifra dicha, golpe, ni con el rival entre los dos"
   }
+ },
+ "estela_de_vuelo": {
+  "origen": "Ajuste del dueño tras ver el bloque B (2026-12-05): «se ve que van volando pero no hay nada que haga alusión a eso tipo como el aire q se ve salir de los cohetes». Solicitud: cambios/2026-12-05_estela_de_vuelo.md. Regla: REGLAS_CEREBRO.md.",
+  "quien": [
+   "tin",
+   "tan"
+  ],
+  "quien_no": "El rival: sale despedido o flota, no se impulsa; no lleva estela.",
+  "que_se_ve": "Bocanadas color papel que salen de los pies de quien vuela por su cuenta.",
+  "desde": "Bloque A (despegue de la parada 1) y en todo tramo con las poses vuela, vuela_sube y planea, incluidos los relevos del lápiz en vuelo.",
+  "comportamiento": "Se alarga al acelerar, se acorta al frenar y se corta al posarse o al quedar quietos.",
+  "limites": [
+   "No tapa tarjeta, subtítulo ni el punto de contacto de un golpe",
+   "Sin blanco puro y nunca en el fucsia del rival",
+   "No cuenta como destello ni como golpe",
+   "Sobre el tono plano de apertura y cierre debe seguir viéndose: el contraste lo mide Producción"
+  ],
+  "sonido": "Soplo continuo y bajo durante el vuelo; sigue a la estela, por debajo de la voz, sin tapar las cifras dichas (líneas 6, 10 y 15); se apaga con la rampa final.",
+  "forma_tamano_cadencia": "LO DEFINE PRODUCCIÓN"
  }
 }
