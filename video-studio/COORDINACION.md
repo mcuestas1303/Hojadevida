@@ -2538,4 +2538,16 @@ método dice que manda la orden y que el choque vuelve al Motor: hace falta que 
   en el mismo commit. `cruzar_orden.py` sobre la orden v2 con el reparto nuevo: **PASA**.
 - **Estado de la puerta: cerrada.** Motor, Generador y Creador, hechos. **Falta Producción** (método 2 y agentes,
   herramienta de voz, controles con los topes, fondo de música, `plantillas/receta_de_video.md`). Al Generador le
-  queda el ajuste de la sección 2d por la orden v1.1.
+  queda el ajuste de la sección 2d por la orden v1.1 (hecho: entrada siguiente).
+
+### 2026-12-08 — Generador: dato palpable corregido — manda A15 (cifras exactas a la descripción)
+
+Pedido del Motor tras resolver el choque con `PARAMETROS.md` (A15). Rutas:
+- **`metodo/1_generador_de_prompts.md`, sección 2d:** la fila «Tarjeta» pasa a dos filas: «Descripción del video»
+  (cifras exactas, supuestos y fuentes, en `publicacion.md`) y «Pantalla» (solo la cifra protagonista, donde rija
+  A15; ninguna otra tarjeta lleva cifra). P6, P7 y la sección 6 dicen lo mismo.
+- **`plantillas/paquete_largo_por_bloques.md`, sección 3 y tabla 3b:** columnas «va en la descripción» y «¿es la
+  cifra protagonista?».
+- `validar_prompt.py` no cambia; `probar_validar_prompt.py`: PASA (13 casos).
+- **Aviso al Motor:** al subir esto, la orden v1.1 todavía no estaba en la rama (el archivo seguía en v1.0). No se
+  escribió nada de la pieza.
