@@ -1,6 +1,7 @@
 # Inventario de sistematización — qué se hace a mano, qué ya es sistema y qué sigue
 
 > Lo lleva el Motor de contenido (`MOTOR_DE_CONTENIDO.md`, sección 9d). Se revisa en cada cierre de tanda.
+> **Versión 0.3 (2026-12-08): sección 7 nueva, revisión tras el cambio de métodos; las secciones 1 a 6 son de la 0.2.**
 > **Versión 0.2 (2026-12-05; sección 4 y filas de objetos y entornos corregidas por Producción).** Las filas de cada oficio salen de sus respuestas de hoy y de sus métodos; cada oficio
 > corrige su tabla. «Sin medir» quiere decir que nadie anotó el costo, no que sea barato.
 
@@ -131,3 +132,79 @@ automático (motor 9e). Es el molde de verdad; los candidatos 1 y 2 se retoman s
    **Estudio de (c):** `estudios/2026-12-05_alternativas_de_voz.md`. Hay voces locales con licencia comercial y costo
    cero por video (Kokoro, Chatterbox, Qwen3-TTS); falta la prueba a ciegas contra la voz actual, que necesita el sí del
    dueño para instalar. Varias conocidas (XTTS-v2, F5-TTS) no admiten uso comercial.
+
+## 7. Revisión del 2026-12-08, con los métodos ya cambiados: qué se sistematiza y qué va en bucle
+
+> Pedido del dueño al Motor, textual: «Cuando termines de revisar que hayan actualizado los metodos necesito que revises
+> que se puede sistematizar o cosntruir en loops para producción en masa». Se hizo después de abrir la puerta de métodos
+> (`COORDINACION.md`). **Nada de esta sección está construido salvo lo que dice «ya es programa».** Los costos que no
+> llevan cifra están sin medir. Las secciones 1 a 6 no se reescribieron: esta dice qué cambió sobre ellas.
+
+### 7.1 Qué cambió con la puerta de métodos
+
+| Paso | Antes | Ahora | Efecto para producir en serie |
+|---|---|---|---|
+| Voz | ≈ 3 créditos por Short, una cotización y un sí por video, líneas sueltas | `voz_gemini.py`: 0 créditos, el guion entero en un pedido, estilo por línea desde `partitura.json` | El candidato 8 («voz en ciclo») queda resuelto en costo. **Tope nuevo:** 10 pedidos gratuitos al día; a 1–4 por video caben de 2 a 10 videos al día. Falta oírla en una pieza real |
+| Forma de la voz | Se descubría al oír la pieza | `control_de_voz.py`: línea mínima de 2 s y silencio de voz de 1,5 s | El fallo de la versión 1 del piloto ya lo rechaza un programa |
+| Emoción y ritmo | Perfil por elemento, revisado a mano | Partitura por tramo con copia `partitura.json`; `partitura_medida.py` y `control_previo.py` miden contra topes comunes (`topes_de_arranque.json`) | Hay un dato único del que pueden salir la voz, la receta y los controles |
+| Paquete | `validar_prompt.py` no miraba la voz | Pide `voz.estilo`, línea mínima, tramo sin voz ni silencio escrito y cifra sin equivalencia | Un error de guion ya no cuesta un pedido de voz |
+| Orden del Motor | Texto | `cruzar_orden.py` cruza la orden con el reparto de jugadas antes de emitirla | El Motor no pide una jugada que el personaje no puede hacer |
+
+### 7.2 Lo que sigue a mano y ya se puede volver programa (cuenta fija, sin criterio)
+
+Orden por lo que destraba, no por facilidad. «Dueño del paso» es quien lo construye; el Motor no escribe herramientas ajenas.
+
+| # | Qué | Hoy | Programa propuesto | Dueño del paso | Por qué importa en serie |
+|---|---|---|---|---|---|
+| 1 | Línea de tiempo desde la toma de voz | A mano con `revisar_voz.py --tramos` (lo dijo Producción al cerrar su fila) | De `toma_voz.json` y la toma salen los fotogramas de cada línea | Producción | Es el paso que une voz y render; a mano no escala y es donde se cuela el error |
+| 2 | Reglas de la curva de la partitura (sección 3 de la plantilla) | A mano; la plantilla lo dice como pendiente | Revisión de `partitura.json`: una emoción por tramo, intensidad que no se repite más de dos veces, todo 5 precedido de freno, dos picos como máximo, cambio de estilo de voz entre líneas | Generador (dentro de `validar_prompt.py`) | Son cuentas sobre un JSON; hoy gastan una firma |
+| 3 | Equivalencias y renglones de la descripción | El Motor hace las divisiones a mano (anexo A de la orden) y el Generador las copia | De la hoja de hechos (valor, unidad, supuesto, fuente) salen la equivalencia calculada y el renglón de `publicacion.md` | Motor (hoja de hechos con forma fija) y Generador | Una cifra copiada a mano tres veces es el error más probable de un canal de datos |
+| 4 | Partitura → receta | Dos archivos escritos por dos oficios con los mismos tramos | La receta toma tramos, voz y duraciones de `partitura.json`; solo añade jugadas y cámara | Generador y Producción | Quita una copia y un cruce a mano por video |
+| 5 | Cadena de pieza en un comando | Programas lanzados uno por uno (candidato 7) | Voz en seco → control de voz → medida en seco → `control_previo` → render → sonido → controles → puerta; se detiene en el primer NO PASA y en todo lo que pide el sí del dueño | Producción | Es la condición de la fase 1 del plan del sistema propio |
+| 6 | Bloque «Estadísticas en que se basa» | Se resume a mano de la lectura diaria | `bloque_estadisticas.py` (ya estaba pedido en la sección 3) | Generador | La lectura ya es automática; el resumen no |
+| 7 | Bitácora de coordinación | Un solo `COORDINACION.md` donde escriben cuatro conversaciones | Un archivo por entrada o por oficio | Motor propone; cada oficio lo adopta | Medido hoy: dos choques al subir en una sola tarde con tres oficios escribiendo |
+| 8 | Puerta de métodos | Tabla en la orden, revisada a mano por el Motor | Lista en JSON por orden (fila, oficio, ruta, prueba) que lee la «puerta de entrada» del jefe de producción | Motor | Hoy la revisión costó varias vueltas de mensajes; con lista fija es una lectura |
+| 9 | Costo por paso | `consumo.md` en prosa; `registro.csv` a medias | Cada programa de la cadena escribe su fila (minutos, pedidos, tokens si los hay) | Todos | Sin este número no se sabe qué atacar; es lo que falta desde la versión 0.1 |
+
+### 7.3 Los bucles (lo que se repite solo, con su freno)
+
+Un bucle solo vale si tiene **condición de parada, tope de vueltas y a quién avisa**. Ninguno pasa por encima de un sí del dueño.
+
+| Bucle | Qué repite | Se detiene cuando | Tope | Estado |
+|---|---|---|---|---|
+| **De la semana (Motor)** | Barrido → puntuación → candidatos con caducidad → hoja de hechos del elegido | Hay un tema que pasa las tres puertas, o ninguno (se dice «esta semana no hay») | Una vez por semana; Trends «Explorar» sigue a mano | `barrido.py` y `puntuar_tema.py` existen; falta programarlos como la lectura diaria |
+| **De la pieza (Producción)** | Medida en seco → corregir la receta → medir | `control_previo.py` dice LISTO PARA EL RENDER | El método ya dice: a la tercera corrección igual se para y se busca qué método la provoca | Existe a mano; se cierra con la cadena del punto 5 |
+| **De la medida (Motor)** | Lectura diaria → a 48 h y a 7 días de cada video, llenar la sección 4 de su partitura («sube / plana / cae») → proponer cambio de topes | Cada video tiene sus dos lecturas | Los topes cambian solo por decisión anotada, nunca solos | La lectura diaria existe; el paso a la partitura no |
+| **Del molde (el más grande)** | Una forma de video que ya pasó se vuelve receta con huecos: el Motor entrega otra hoja de hechos y sale otro video | Cada video trae pregunta, datos, remate y pelea propios | Firmas solo de lo nuevo (firmas por molde, regla del 2026-12-05) | No existe. **Primer candidato: «comparación de tamaños»** (paradas con fondo, equivalencia y reacción del rival), si la versión 2 del piloto pasa y se mide bien |
+| **Del lote** | Voces, firmas y controles de varios videos de la misma forma, juntos | Se acaba la cuota de voz del día o el tope de la tanda | 10 pedidos de voz al día | La voz ya lo permite; la cola de trabajos no existe (fase 2 del plan) |
+
+### 7.4 Lo que no se sistematiza ni se pone en bucle
+
+- **El sí del dueño:** gastar, instalar, rehacer, publicar, ver y aprobar. No se hereda de un video al siguiente.
+- **Lo que distingue un video de otro:** la pregunta abierta, el remate y su equivalencia más personal, la primera frase,
+  los guiños del universo, las claves de estructura y de número (motor 9i) y lo que no se puede decir.
+- **Comprobar un hecho en su fuente.** Un programa puede ver que el enlace abre; que la cifra diga lo que decimos lo lee alguien.
+- **Oír la voz y ver la pieza.** Los controles filtran errores; que emocione lo dice una persona y después la retención.
+- **Publicar:** solo el Manager de redes.
+
+### 7.5 Dónde está el cuello hoy (lectura del Motor, con lo medido)
+
+- **No es la máquina ni la voz.** Un largo son ≈ 80 min de render en la PC del dueño y la voz da para 2 a 10 videos al día.
+- **Es el trabajo de criterio por video:** firmas (≈ 1,3 M de tokens en dos rondas en el short 5), el guion de coordenadas
+  a mano (11 pasadas de animática en el short 5) y la coordinación entre conversaciones. Eso lo ataca el **molde**, no más programas sueltos.
+- **Lo que no sé:** cuánto cuesta el segundo video de una misma forma. Sigue sin medirse y es la condición de la fase 0 del
+  plan del sistema propio. Todo orden de prioridad de esta sección es hipótesis hasta tener ese número.
+
+### 7.6 Orden que propone el Motor (uno por tanda, como manda la sección 6)
+
+1. **Con la versión 2 del piloto, ahora:** medir el costo de cada paso (punto 9) y construir solo lo que la propia pieza
+   obliga: la línea de tiempo desde la toma (punto 1). No se construye nada más antes de tener la pieza: cambiar herramientas
+   y pieza a la vez impide saber qué mejoró.
+2. **Si la versión 2 pasa:** volver su forma un molde de «comparación de tamaños» y hacer con él un segundo video. Ese
+   segundo video da el número que falta.
+3. **Después:** cadena de pieza en un comando (punto 5), y las cuentas de la partitura y de las equivalencias (puntos 2 y 3).
+4. **Cuando haya tres videos seguidos sin tocar el código a mano:** cola de trabajos local (fase 2 del plan).
+
+**Riesgo que no se mueve:** producir en serie con un molde es justo lo que YouTube vigila como contenido repetitivo o no
+auténtico (`PLAN_SISTEMA_PROPIO.md`, sección 7). El molde es la forma; cada video necesita dato, guion y pelea propios, y
+eso se comprueba en el filtro de políticas (motor 5b) de cada pieza, no una vez por serie.
