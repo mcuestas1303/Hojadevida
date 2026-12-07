@@ -211,6 +211,13 @@ estado final), con estos cambios. El reparto cruzable está en `2026-12-08_orden
 | 10 | Antes del remate, un tramo que frena: Tan saca la moneda (objeto dibujado, en la mano, plano de emoción ≥ 50 %). El remate deja al rival diminuto y atrás. Después, la caminata | Regla 4 de la curva |
 | Todas | Esperas con `CIC-espera-1`, `CIC-espera-2` y `CIC-escucha` (claves rehechas el 2026-12-06); ningún personaje sostiene una pose más de 1,5 s | 19 % del tiempo congelados |
 
+**Precisiones del Creador (2026-12-08, visto bueno a «qué está en juego»; `personajes/JUGADAS.md` v0.3), aceptadas:**
+el rival crece **por escalones** (≈ 1,4 en la parada 4; el 1,5 se guarda para la Nube de Oort); antes del remate
+«se achica» quiere decir volver hacia ≈ 1,25, nunca menos, y pequeño solo después del remate; el cambio de tamaño se
+ve dentro del plano, nunca de un plano al siguiente; crece terco, no amenazante. **Una que cambia por la v1.1:** el
+rival cede cuando la equivalencia está **comprobada en la hoja de hechos**, no «con su cifra en tarjeta», porque en
+pantalla solo se escribe la cifra del remate.
+
 ## Anexo C. Parte cruzable
 
 `comercial/2026-12-08_orden_piloto_universo_v2.cruce.json`: momentos de golpe y forma (puertas y objetivos). Lo que
