@@ -109,6 +109,45 @@ pantalla; «cuando se presentan los números […] se vuelve repetitivo y un tan
 | Lo que la pieza no afirma | Que el universo es infinito, que tiene borde, que hay algo afuera, que lo último que se ve es un lugar. Frase segura: «That's as far as we can see from Earth.» |
 | Filtro de políticas (5b) | Pasado el 2026-12-05 para tema, hechos y guiños; se repite sobre el guion final. Ningún aviso nuevo |
 
+## 5b. Pedidos del canal que esta pieza lleva (enmienda v1.2, 2026-12-08, tras leer la partitura)
+
+La orden no los nombraba y por eso la partitura no los trajo. `PARAMETROS.md`, sección 7, dice que son la definición
+que pide el dueño («lo que se mide y se ajusta es el cómo y la dosis, no si va») y la regla de «ninguna prueba a
+medias» impide presentar la pieza sin ellos. **Van todos.** El Motor dice qué y dónde cabe por el tema; el cómo es del
+director creativo, de animación y de sonido. Dosis baja: es un video de escalas, no una pelea larga.
+
+| Pedido | Cómo cabe en este tema (dirección, no guion) | Se comprueba |
+|---|---|---|
+| A16 · forma de contar | **Suspenso:** la respuesta se retiene desde el fotograma 0 y cada parada la acerca. El brief lo dice y nombra la forma del video anterior | Línea en el brief |
+| A17 · cambio de técnica con causa | **Un cruce de portal**, uno solo: el paso de lo real a lo dibujado que la sección 5 ya pedía «con un gesto a la vista» es ese cruce. La partitura nombra la técnica de cada tramo y el fotograma del cruce. Si el portal no está construido, Producción lo estima **antes** de la receta y avisa si pasa el tope de máquina | Técnica por tramo y fotograma del cruce; destellos sin avisos |
+| A18 · idea visual por tramo | Cada tramo dice qué muestra la imagen que la voz no dice | Columna «Imagen» de la partitura |
+| A4 · fuego y humo | El Sol y la estrella gigante los traen por el tema; también el rival al crecer | Legibles en un celular |
+| A5 · choques | El rival o un golpe contra un cuerpo del fondo o contra la hoja del cuaderno, con reacción del mundo | Con A8 |
+| A6 · explosión e implosión | El rival al ceder en el remate **implosiona** (se achica hacia adentro); una onda hacia afuera donde crece | Dentro del límite de destellos |
+| A7 · sonidos de golpes | Ya están en la partitura (un efecto por golpe, pegado al fotograma) | Línea de tiempo de audio |
+| A8 · daños que se quedan | Las marcas de cada choque quedan en la hoja del cuaderno hasta el final | El plano final muestra el daño acumulado |
+
+**Lo que el Motor contestó sobre la partitura (2026-12-08):**
+
+- **Cantidades en los subtítulos:** vale escribirlas con letras. Los subtítulos tienen que traducir la voz (regla del
+  dueño) y A15 pide que la única cifra en pantalla sea la protagonista: «≈ 20 km» es la única con números.
+- **Júpiter y la Nube de Oort:** manda la sección 3 (sin número en la voz); sus cifras del anexo A van solo a la descripción.
+- **Tramo 9:** la fecha «2014» sale de la voz y pasa a la descripción; la línea conserva nueve palabras o más. Así la
+  voz no dice ningún año ni cifra fuera de las cinco equivalencias.
+- **«Subscribe» en el tramo 10:** se queda. Es una palabra, no demora el remate y deja el cierre con un solo pedido (la
+  pregunta para comentar). Hipótesis: se mide en suscriptores por mil vistas contra los cortos anteriores.
+- **Tramo 11:** el remate está a 18 % de alto del sujeto y pide un gesto de asombro que a ese tamaño no se lee en un
+  teléfono (fue el defecto de la versión 1). Dentro del tramo van dos tamaños: abierto para la escala y la caminata, y
+  la reacción de Tin y Tan a 50 % o más.
+- **Un pedido de voz o cuatro:** el guion (20 líneas, ≈ 72 s) nunca se ha probado entero en un pedido; la prueba más
+  larga fue de 23 s. Si se pide por bloques son cuatro pedidos, que es el tope de la pieza: no queda ninguno de sobra.
+- **Comprobado por el Motor contra la hoja de hechos:** «almost two days», «weeks, not days», «more than six months»,
+  «would not live long enough», «almost thirty-five» (34,97 años), «no one alive today», «nobody has ever seen it»,
+  «over a thousand lifetimes» y «about twenty kilometers… almost four hours» casan con el anexo A. Las reglas de la
+  curva (sección 3 de la plantilla) se revisaron a mano y cumplen.
+- **Sigue siendo cierto y el dueño lo sabe:** la voz dice cinco cantidades con palabras. A15 está «a prueba» y este es
+  el primer video que la mide.
+
 ## 6. Qué entrega cada oficio (orden de trabajo, no calendario)
 
 | # | Oficio | Entrega | Depende de |
