@@ -1,0 +1,185 @@
+# Orden de video — Tin & Tan · «Size Comparison of the Universe», versión 2 · 2026-12-08
+
+> **v1.0 — emitida por el Motor** (`MOTOR_DE_CONTENIDO.md`, 9b, 9b.3 y 9e a 9i; plantilla `plantillas/orden_de_tanda.md`).
+> El dueño pidió la orden del próximo video (`REGLAS_CEREBRO.md`, 2026-12-08). **El próximo video es la versión 2 del
+> piloto `TIN-EN-L-001`**, no un tema nuevo (razón en la sección 1).
+> **Estado: los oficios pueden escribir (partitura, paquete, receta); nada se renderiza ni se genera voz hasta que el
+> dueño diga que sí a rehacer la pieza.** Es una pieza ya generada: rehacerla necesita su sí. Costo: 0 créditos.
+> Sustituye, para esta pieza, a `comercial/2026-12-05_orden_piloto_universo.md` en todo lo que aquí cambia; lo que aquí
+> no se nombra (fuentes, licencias, lo real y lo dibujado, relevo del lápiz) sigue como en aquella. La tanda 02 sigue en espera.
+
+## 1. En qué se basa
+
+- **Por qué este video y no otro.** (1) Es el tema con más demanda medida de los cinco comprobados: 75 puntos
+  (`comercial/2026-12-05_hechos_tanda_02.md`; barrido y contraste del 2026-12-05). (2) El dueño vio la versión 1 y dijo
+  qué le faltaba: razón para quedarse, datos con arraigo, emoción y una voz que suene a persona
+  (`REGLAS_CEREBRO.md`, 2026-12-06 y 2026-12-08). (3) El motor ya fijó que las reglas nuevas se prueban primero aquí
+  (9b.3). (4) Fondos, personajes, jugadas, poses y controles ya están en el banco: es el video más barato que puede
+  probar a la vez la partitura, los topes medidos y la voz nueva.
+- **Estadísticas del canal:** la lectura vigente es la del 2026-12-05 (cifras en `estadisticas/datos/`, solo en
+  local): dos Shorts medidos, casi todo el tráfico viene del feed de Shorts, faltan sobre todo suscriptores, y **no
+  hay ningún video largo medido**. No hay lectura más nueva en poder del Motor: el Generador abre el brief con la
+  lectura de 7 días del short 4 y la de 48 h del short 5 (ya debe existir). Si esas lecturas contradicen esta orden,
+  se le devuelve al Motor antes de escribir el prompt.
+- **Medida de la versión 1** (`proyectos/2026-12-05_…/07_revision/diagnostico_v1_feedback_del_dueno.md` y
+  `estudios/2026-12-07_medida_de_las_referencias.md`): 67 % del tiempo con la imagen casi quieta; 1,5 golpes por
+  10 s; un silencio de voz de 13,2 s; voz el 49 % del tiempo en 22 líneas sueltas, 16 de menos de 1,5 s; personaje al
+  14 % del alto del cuadro siempre; sonido callado el 25 % del tiempo.
+- **Estudios:** `estudios/2026-12-06_psicologia_del_nicho.md` (reglas 1, 3 y 4: pregunta abierta, ninguna cifra sola,
+  equivalencia en segunda persona), `manual/15` a `manual/17`, y `estudios/2026-12-08_voz_de_nivel_alto_sin_costo.md`.
+- **Qué prueba (hipótesis del equipo):** si la misma comparación, contada con pregunta abierta, equivalencias que se
+  sienten, dos caídas y subidas y la voz nueva, sostiene 80 a 88 s. Cambian varias cosas a la vez respecto a la
+  versión 1: si mejora, no se sabrá cuál lo hizo; las reglas 2 y 8 del estudio se prueban por separado después.
+- **Métrica, meta y plazo:** antes de publicar, la pieza cumple los topes de la sección 3 medidos con
+  `partitura_medida.py` y `medir_referencia.py` (la versión 1 es el caso fallido). Publicada: retención media,
+  «Intro» (quién sigue a los 30 s) y suscriptores por mil vistas, a 48 h y a 7 días. **No hay línea base de largo:**
+  esta pieza la crea. Sus recortes verticales se comparan con los Shorts 2 a 5.
+
+## 2. La pieza
+
+| Qué | Decisión |
+|---|---|
+| Código | `TIN-EN-L-001`, versión 2. No se conserva ningún fotograma de la versión 1 |
+| Formato | 16:9, **80 a 88 s**, 30 fotogramas por segundo; cuatro bloques recortables (paradas 1–3 · 4–6 · 7–9 · 10 y cierre) |
+| Título a evaluar | «Size Comparison of the Universe». El Generador propone variantes que prometan la pregunta abierta; 0 errores en `revisar_titulo.py` |
+| Hechos | Los de la versión 1 (`hechos_tanda_02.md`, 3.5 y 3.5 bis) más el anexo A de esta orden |
+| Paradas, reparto y fondos | Las diez de la versión 1, mismo reparto y mismos fondos (tabla de la sección 3 de la orden anterior), con los cambios del anexo B |
+| Firma, subtítulos y marca | Lápiz bumerán al abrir y al cerrar; voz en inglés y subtítulos en español dentro del video; ningún `.srt` a YouTube |
+| Créditos | **0.** La voz es gratuita (sección 4); la imagen es del motor propio |
+
+## 3. La curva pedida (sección 1 de la partitura; la escribe el director creativo)
+
+| Qué | Valor de la orden | De dónde sale |
+|---|---|---|
+| Pregunta abierta (una sola, en los primeros 5 s, se contesta en el remate) | «If our whole galaxy fit in your hand, how big would everything we can see be?» (redacción final del Generador; la idea no cambia) | Regla 1 del estudio del nicho; anexo A, fila 10 |
+| Qué está en juego | Cada escala que **no se puede sentir** hace crecer al rival (ya es canon: crece cuando nadie responde); cada equivalencia que se siente lo achica. Lo comprueba el Creador contra `personajes/JUGADAS.md` | Estudio del nicho, 4.1; orden anterior, parada 6 |
+| Caídas y subidas | **Dos.** Loop 1 (paradas 1–4): Tin y Tan van ganando con el avión; cae en la estrella gigante («no terminarías la vuelta»). Loop 2 (paradas 5–9): ningún referente alcanza y el rival llega a su tope en la Nube de Oort; sube con la Vía Láctea. Quien va ganando cambia en cada loop | 9b.3, punto 2; hipótesis de arranque |
+| Emoción del remate y su equivalencia más personal | Asombro (pico, intensidad 5): la moneda en tu mano y la caminata de casi cuatro horas (anexo A, fila 10). Va precedida de un tramo que frena | Reglas 4 y 10 del estudio |
+| Cierre | Calidez: los dos juntos, pequeños pero parte de eso; cierra la pregunta y abre **una** nueva. No baja de intensidad 3 | Regla 11; `manual/14`, 4b |
+| Emociones que no se usan | Miedo, vértigo como amenaza, enojo, tristeza, burla al rival | Línea editorial; aviso del estudio (1.3) |
+| Golpes de imagen por 10 s | Mediana ≥ 3; ráfaga ≥ 12; la mitad o menos de las ventanas de 10 s sin golpe | Medida de las referencias (hipótesis) |
+| Segundos por tramo | 4 a 14 s; ninguna parada con una sola acción durante más de 4 s | Diagnóstico de la versión 1 (hipótesis) |
+| Imagen quieta | Racha ≤ 4 s. No se usa sola como NO PASA (aviso del 2026-12-07) | Medida de las referencias |
+| Personajes congelados | Racha ≤ 1,5 s (`personajes_congelados_s`); versión 1: 5,4 s | **Hipótesis nueva del Motor**, sin referencia medida |
+| Sonido callado | ≤ 5 % del tiempo y ≤ 1,5 s seguidos, fuera de los silencios escritos | Medida de las referencias (hipótesis) |
+| Silencio de voz | ≤ 1,5 s, salvo los escritos a propósito con su duración (el del cierre lo es) | 9b.2; **hipótesis** |
+| Tamaño del sujeto | Acción 35–45 % del alto del cuadro; emoción ≥ 50 %; abierto solo para mostrar escala; tres tamaños o más | Medida de las referencias (hipótesis) |
+
+**Dato palpable (reglas 3 y 4, obligatorias).** La voz dice la **equivalencia** y la cifra exacta va en tarjeta
+pequeña. Ninguna cifra sola. Como mucho una equivalencia dicha por parada; las paradas 8 y 9 van en tarjeta y en
+ráfaga. Un solo referente por loop (el avión en el primero) para que la escalera se entienda. Nunca «tu ciudad» como
+si se supiera cuál es.
+
+## 4. La voz (decisiones del dueño del 2026-12-08)
+
+| Qué | Decisión |
+|---|---|
+| Motor y voces | Gemini `gemini-3.8-flash-tts`, nivel gratuito. **Tin = Puck · Tan = Kore.** Sustituye a las voces locales de la versión 1 |
+| Cómo se pide | **El guion entero en un solo pedido**, los dos personajes juntos, con **un estilo por línea** en inglés (dos a cuatro palabras) tomado de la partitura. Si el servicio no devuelve el guion entero en una toma, se pide **por bloque** (cuatro pedidos), nunca por frase |
+| Cuota | 10 pedidos gratuitos al día y 3 por minuto. Esta pieza gasta como mucho 4. El texto pasa `revisar_texto.py` y la hoja de hechos **antes** de generar |
+| Por programa | La genera la herramienta de Producción: clave leída del entorno, nunca impresa ni escrita en archivos. **Nunca se enlaza una clave de pago.** Si el servicio falla o se acaba, respaldo local por pasaje entero; no una factura |
+| Qué no entra al texto | Ningún secreto del universo ni dato personal (el nivel gratuito lo lee Google) |
+| Líneas | Cada línea dura **2 s o más** de voz (medible); a unas 170 palabras por minuto. Quedan sin efecto los topes de la versión 1 (pregunta de ≤ 5 palabras, hecho de ≤ 12). Entre una línea y la siguiente cambia al menos una cosa del estilo (regla 9 de la partitura) |
+| Orden de trabajo | La voz va **antes** del render: los tiempos de cada línea se sacan de la toma. La toma no se recorta al ras, no se reordena ni se pega con otra |
+| Control | `revisar_voz.py` y `medir_voz.py` sobre la toma; `partitura_medida.py` para el silencio de voz |
+| Sin comprobar | Cuánto audio admite un pedido (la prueba fue de 23 s); si la voz sale idéntica de un pedido a otro (importa si se pide por bloques) |
+
+## 5. Lo común y lo que no cambia
+
+| Qué | Decisión |
+|---|---|
+| Producir o integrar (9g) | Igual que la versión 1: Tierra, sistema solar, Vía Láctea, Andrómeda y Webb, **del banco**; lo demás se produce. El paso de lo real a lo dibujado, con un gesto a la vista |
+| Guiños (9h) | E9, E2 y E3, donde estaban. El paso de Marte ya no es un tramo mudo y quieto: lleva voz y acción (anexo B). **El Motor relee la vigencia de los tres en el barrido del jueves 2026-12-10**; el que haya vencido sale |
+| Claves de estructura y de número (9i) | 10 paradas declaradas · 1 remate · plano final ≈ 207 fotogramas desde que la última parada sale de cuadro (objetivo, no puerta). Sin más explicación |
+| Apertura y cierre | Como en la sección 4 de la orden anterior (tono #F3E9D2 plano, relevo del lápiz a la vista, Tin y Tan no se disuelven, el rival queda atrás y pequeño). **Cambia:** en el plano final la imagen no queda quieta y el sonido no queda callado; el silencio de voz de ese plano es un silencio escrito |
+| Música | La del canal es solo percusión con vacío entre golpes y por eso la versión 1 calla el 25 % del tiempo. **Pedido al diseñador de sonido:** un fondo sostenido bajo la percusión que cumpla el tope, a 0 créditos, con lo que ya tiene. Es cambio de diseño de sonido de esta pieza; si funciona, pasa a `manual/08` |
+| Lo que la pieza no afirma | Que el universo es infinito, que tiene borde, que hay algo afuera, que lo último que se ve es un lugar. Frase segura: «That's as far as we can see from Earth.» |
+| Filtro de políticas (5b) | Pasado el 2026-12-05 para tema, hechos y guiños; se repite sobre el guion final. Ningún aviso nuevo |
+
+## 6. Qué entrega cada oficio (orden de trabajo, no calendario)
+
+| # | Oficio | Entrega | Depende de |
+|---|---|---|---|
+| 1 | Director creativo (Producción) | `02_prompt/partitura_emocional.md` y `partitura.json` llenas con esta curva, con el estilo de voz de cada línea | Esta orden |
+| 2 | Generador de prompts | Paquete de la versión 2 en cuatro bloques: guion con las equivalencias del anexo A, tarjetas, título, receta con el campo `pega`. `cruzar_orden.py --receta` y `validar_prompt.py` en PASA | Partitura; lecturas de Studio |
+| 3 | Creador de personajes | Visto bueno a «qué está en juego» contra `JUGADAS.md`; fichas de Tin (Puck) y Tan (Kore); la moneda en la mano y el tramo de caminata del remate, en estilo cuaderno; las poses de emoción que la partitura pida | Partitura |
+| 4 | Producción | Herramienta de voz definitiva; fondo de música; firmas de las cinco columnas de la partitura **antes** de producir; medida en seco contra los topes | Paquete |
+| 5 | Producción | **Solo con el sí del dueño:** la toma de voz, un render completo, controles, firmas y puerta de presentación | Sí del dueño |
+| 6 | Analista | Sección 4 de la partitura con la pieza terminada, al lado de la versión 1 | Pieza |
+| 7 | Manager de redes | Publicación y lecturas de Studio a 48 h y 7 días | Pieza firmada y otro sí del dueño |
+
+## 7. Topes y medida
+
+| Qué | Tope | Quién lo anota |
+|---|---|---|
+| Créditos | 0 | Producción, en `consumo.md` |
+| Pedidos de voz | 4 (de los 10 gratuitos del día) | Producción |
+| Tokens de firmas | 300 a 480 mil (estimación de Producción del 2026-12-06); cada vuelta de corrección ≈ 35 mil | Cada oficio, en `costos/registro.csv` |
+| Máquina | ≈ 2,5 a 3 h; un solo render completo | Producción |
+
+Quien vea que va a pasar un tope, para y avisa al Motor. Gastar créditos, instalar, rehacer y publicar siguen
+necesitando el sí del dueño. La pieza terminada se le muestra al dueño solo con la puerta de presentación en PASA.
+
+## 8. Qué se decide después
+
+- Si cumple los topes y el dueño la aprueba: se publica el largo y después sus cuatro recortes, uno por día (9e), y
+  la curva de retención por tramo dice qué regla se queda.
+- Con esa lectura el Motor retoma o reescribe la tanda 02 con la voz, la partitura y los topes de esta orden.
+- Si no cumple un tope, se dice cuál y de quién depende; no se presenta «con reservas».
+
+## Anexo A. Equivalencias en segunda persona (se suma a la hoja de hechos 3.5 y 3.5 bis)
+
+Todas son **cálculo nuestro** sobre el dato de la fuente. Los supuestos (velocidad del avión, del paso, tamaño de la
+moneda) **se dicen en la tarjeta**, así la frase es verdadera para cualquiera. Leído el 2026-12-07.
+
+| n | Parada | Dato y fuente | Cuenta | Lo que dice la voz (idea) | Lo que dice la tarjeta |
+|---|---|---|---|---|---|
+| 1 | Tierra | Radio ecuatorial 6 378,137 km · NASA NSSDCA, https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html (página abierta; actualizada 2024-11-15) | 2π × 6 378 = 40 075 km; ÷ 900 km/h = 44,5 h | Darle la vuelta sin parar en un avión de línea: **casi dos días** | 40,075 km around · jet at 900 km/h |
+| 2 | Júpiter | 142 984 km de diámetro · NASA NSSDCA | π × 142 984 = 449 200 km; ÷ 900 = 499 h = 20,8 días | En el mismo avión: **unas tres semanas** | 11 times wider than Earth |
+| 3 | Sol | Radio 695 700 km · NASA NSSDCA | 2π × 695 700 = 4,37 millones de km; ÷ 900 = 4 857 h = 202 días | **Más de seis meses** sin aterrizar | about 109 times wider than Earth |
+| 4 | Estrella gigante (WOH G64) | «Roughly 2,000 times the size of our Sun» · ESO, 2024-11-21 | × 2 000 ≈ 1 100 años; con 1 500 seguirían siendo más de 800 | **No vivirías para terminar una vuelta.** Sin cifra en la voz | roughly 2,000 Suns wide · ESO, 2024 |
+| 5 | Heliopausa | Voyager 1 salió el 5 de septiembre de 1977 y entró al espacio interestelar el 25 de agosto de 2012, a unas 122 unidades astronómicas del Sol · NASA, https://science.nasa.gov/mission/voyager/fact-sheet/ y https://science.nasa.gov/mission/voyager/interstellar-mission/ (abiertas; la segunda, actualizada 2026-11-05) | 2012 − 1977 = casi 35 años | Si hubieras nacido el día que despegó, **tendrías casi 35 años** cuando cruzó | about 122 times the Sun–Earth distance · NASA |
+| 6 | Nube de Oort | «Voyager 1 spacecraft won't enter the Oort Cloud for about 300 years» y «won't exit the outer edge for maybe 30,000 years»; nunca observada · NASA, https://science.nasa.gov/solar-system/oort-cloud/facts/ (abierta; 2025-01-02) | Ninguna: es cita | Esa misma sonda **tardará unos 300 años más solo en llegar**; nadie la ha visto. Aquí el rival llega a su tope | never observed · NASA |
+| 7 | Vía Láctea | «More than 100,000 light-years» · NASA | 100 000 ÷ 100 años = 1 000 | Ni a la velocidad de la luz: **más de mil vidas como la tuya** (vale para cualquier vida de hasta 100 años) | more than 100,000 light-years across |
+| 8 | Grupo Local | «Nearly 10 million light years» · NASA Goddard | ÷ 100 000 ≈ 100 | Sin voz de cifra | about 100 Milky Ways across |
+| 9 | Laniakea | «500 million light-years in diameter» · Universidad de Hawái, 2014 | ÷ 10 millones = 50 | Sin voz de cifra; «as mapped in 2014» | about 50 Local Groups across |
+| 10 | Universo observable (**remate**) | «About 92 billion light-years across» (otra página de NASA dice 94) · NASA, 2025 | 92 mil millones ÷ 100 000 = 920 000; × 2 cm = 18,4 km (18,8 con 94); ÷ 5 km/h = 3,7 h | Si toda la galaxia fuera **una moneda en tu mano**, todo lo que alcanzamos a ver mediría **casi 20 km**: caminarías **casi cuatro horas** para cruzarlo | coin = 2 cm · galaxy = 100,000 light-years · walking at 5 km/h |
+
+- **Cambio en un dato de la versión 1:** la página de NASA actualizada el 2026-11-05 da el cruce de la heliopausa a
+  «about 122 AU, or about 11 billion miles (18 billion kilometers) from the Sun»; el comunicado de 2013 daba ≈ 19 000
+  millones. **No se dicen kilómetros**; va la distancia en veces Sol–Tierra, en tarjeta.
+- **Discrepancia dentro de la fuente de la Nube de Oort:** el borde interior aparece como 2 000–5 000 y como 5 000
+  unidades astronómicas en la misma página. No se dice el borde interior.
+- **Sin abrir (las páginas bloquearon la lectura):** la velocidad de crucero de un avión de línea (≈ Mach 0,85, unos
+  900 km/h, según SKYbrary y British Airways por el resumen del buscador) y la velocidad media al caminar (≈ 4,7 a
+  5,1 km/h, un metaanálisis y dos estudios por el resumen del buscador). Por eso van **como supuesto dicho en la
+  tarjeta** y no como hecho; con 4,7 km/h la caminata da 3,9 h y con 5,1 da 3,6 h: «casi cuatro horas» vale en los dos.
+- **Sensibilidad del remate:** si la galaxia mide 120 000 años luz, salen 15 km y tres horas. Por eso la tarjeta dice
+  el supuesto de 100 000 y la voz dice «about».
+- **No se puede decir** (además de lo de la versión 1): «the fastest thing ever built» de la Voyager; que la sonda
+  «salió del Sistema Solar»; «tu ciudad» sin condicional; la moneda como si tuviera nombre o país.
+
+## Anexo B. Cambios a la tabla dato → jugada → consecuencia de la versión 1
+
+La tabla de la sección 3 de la orden anterior sigue valiendo fila por fila (jugada, quién pega, consecuencia, fondo y
+estado final), con estos cambios. El reparto cruzable está en `2026-12-08_orden_piloto_universo_v2.cruce.json`
+(`cruzar_orden.py`: resultado en `COORDINACION.md`).
+
+| Parada | Cambio | Por qué (medida de la versión 1) |
+|---|---|---|
+| 1 → 2 (paso de Marte) | En vuelo, el rival **empuja a Tin** y Tan lo recoloca; la voz no calla: Tan lanza la apuesta del avión mientras pasan los guiños | 13,2 s sin voz y 5,9 s con los tres congelados |
+| 2 y 3 | Cada equivalencia cae **con** su golpe o su colocación: la voz la dice sobre la consecuencia, no antes | El dato llegaba como rótulo |
+| 4 | El rival crece **porque** la equivalencia falla («no terminarías la vuelta»): primera caída | Qué está en juego |
+| 5 | Tan coloca antes del gancho de Tin; el vuelo usa `CIC-vuelo` y `vuelo-mira` del banco | 6,6 s idénticos |
+| 6 | Sin golpe, como estaba; el rival llega a 1,5. Tin traza a puntos con el lápiz. Segundo fondo de la curva | Sin cambio de jugada |
+| 7 | El combo en el aire es la subida del loop 2; el rival **sigue crecido** al salir | Sin cambio |
+| 8 y 9 | En ráfaga: dos paradas en un solo tramo corto, cifras solo en tarjeta | Ráfaga ≥ 12 golpes de imagen por 10 s |
+| 10 | Antes del remate, un tramo que frena: Tan saca la moneda (objeto dibujado, en la mano, plano de emoción ≥ 50 %). El remate deja al rival diminuto y atrás. Después, la caminata | Regla 4 de la curva |
+| Todas | Esperas con `CIC-espera-1`, `CIC-espera-2` y `CIC-escucha` (claves rehechas el 2026-12-06); ningún personaje sostiene una pose más de 1,5 s | 19 % del tiempo congelados |
+
+## Anexo C. Parte cruzable
+
+`comercial/2026-12-08_orden_piloto_universo_v2.cruce.json`: momentos de golpe y forma (puertas y objetivos). Lo que
+esta orden pide y **ningún programa comprueba todavía**: las reglas de la curva (sección 3 de la plantilla de
+partitura), que cada equivalencia vaya con su tarjeta, el tamaño del sujeto por tramo y el estilo por línea. Los
+firma cada oficio en su columna y lo dice en la firma.

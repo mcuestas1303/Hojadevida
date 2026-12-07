@@ -861,3 +861,13 @@ distinto), a la pregunta de si los estilos por línea sonaban como quería, text
 **Lectura del Motor (interpretación, no cita):** queda aprobada la **forma de pedir la voz**: el pasaje entero en un
 solo pedido, los dos personajes juntos y un estilo corto por línea que sale de la partitura emocional. No aprueba un
 video ni un guion. Límite que manda el diseño: 10 pedidos gratuitos al día (`estudios/2026-12-08_voz_de_nivel_alto_sin_costo.md`, 5f).
+
+### 2026-12-08 — El dueño pide la orden del próximo video (dueño, al Motor)
+
+El Motor había dicho que los encargos de la voz no arrancaban hasta emitir la orden del próximo video. Respuesta
+textual: «emití la orden del próximo video».
+
+**Lectura del Motor (interpretación, no cita):** es el pedido de emitir la orden; no dice cuál es el próximo video ni
+autoriza rehacer una pieza. El Motor decide que es la versión 2 del piloto del universo (motor 9b.3) y la emite:
+`comercial/2026-12-08_orden_piloto_universo_v2.md`. Los oficios pueden escribir; **generar la voz y renderizar la
+versión 2 siguen pidiendo el sí del dueño**, porque es rehacer una pieza ya generada.

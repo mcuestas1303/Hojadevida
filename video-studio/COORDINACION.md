@@ -2394,3 +2394,22 @@ modelo aprobado (sección 5f del estudio). **Para Producción:** un pedido por v
 frase; texto revisado antes de generar; contar los pedidos del día; probar cuánto audio admite un pedido y si el
 modelo «Lite» sirve de segundo cupo. **Para el Generador de prompts:** la partitura lleva el estilo de voz de cada
 línea en inglés, corto (dos a cuatro palabras), porque es lo que lee el servicio.
+
+### 2026-12-08 — Motor: ORDEN EMITIDA — versión 2 del piloto del universo (`TIN-EN-L-001`)
+
+El dueño pidió la orden del próximo video (cita en `REGLAS_CEREBRO.md`). Orden:
+`comercial/2026-12-08_orden_piloto_universo_v2.md` y su parte cruzable `…_v2.cruce.json`
+(`cruzar_orden.py`, orden ↔ reparto: **PASA**). Trae la curva pedida, los topes medidos, la voz nueva (Tin = Puck,
+Tan = Kore, guion entero en un pedido, estilo por línea) y diez equivalencias en segunda persona con su cuenta (anexo A).
+
+- **Pueden arrancar ya, a costo cero (es escribir):** director creativo → partitura; Generador → paquete en cuatro
+  bloques (abre con las lecturas de Studio del short 4 a 7 días y del short 5 a 48 h; si contradicen la orden, vuelve
+  al Motor); Creador → visto bueno a «qué está en juego», fichas de voz, moneda y caminata del remate; Producción →
+  herramienta de voz, fondo de música, firmas de la partitura, medida en seco.
+- **No arranca sin el sí del dueño:** la toma de voz y el render (es rehacer una pieza). Publicar es otro sí, y es del
+  Manager de redes.
+- **Dato que cambia respecto a la versión 1:** NASA da hoy el cruce de la heliopausa a unas 122 unidades astronómicas
+  (≈ 18 000 millones de km), no 19 000: no se dicen kilómetros.
+- **Sin abrir:** las fuentes de la velocidad de un avión de línea y del paso al caminar; por eso van como supuesto
+  dicho en la tarjeta.
+- **Del Motor, pendiente:** releer la vigencia de los guiños E9, E2 y E3 en el barrido del jueves 2026-12-10.

@@ -1,0 +1,55 @@
+{
+  "_que_es": "Parte cruzable de la orden de la version 2 del piloto TIN-EN-L-001 (comercial/2026-12-08_orden_piloto_universo_v2.md, secciones 3 a 5 y anexo B). La orden en Markdown explica; este archivo es lo que comprueba herramientas/cruzar_orden.py. Si difieren, se corrigen los dos a la vez.",
+  "codigo": "TIN-EN-L-001",
+  "version": 2,
+  "orden": "comercial/2026-12-08_orden_piloto_universo_v2.md",
+  "paradas": 10,
+  "momentos": [
+    {"momento": 1, "paradas": [1], "jugadas": [
+      {"jugada": "jab_de_colocacion", "pega": "tan", "recibe": "rival", "fuerza": 1, "con": "mano"},
+      {"jugada": "gancho_ascendente", "pega": "tin", "recibe": "rival", "fuerza": 3, "con": "mano libre"},
+      {"jugada": "empujon", "pega": "rival", "recibe": "tin", "fuerza": 1, "con": "manos abiertas al cuerpo; en vuelo, paso de Marte"},
+      {"jugada": "jab_de_colocacion", "pega": "tan", "recibe": "rival", "fuerza": 1, "con": "mano; lo recoloca en vuelo"}]},
+    {"momento": 2, "paradas": [2, 3], "jugadas": [
+      {"jugada": "empujon", "pega": "rival", "recibe": "tan", "fuerza": 1, "con": "manos abiertas al cuerpo"},
+      {"jugada": "jab_de_colocacion", "pega": "tan", "recibe": "rival", "fuerza": 1, "con": "mano"},
+      {"jugada": "gancho_ascendente", "pega": "tin", "recibe": "rival", "fuerza": 3, "con": "mano libre"}]},
+    {"momento": 3, "paradas": [4], "rival_al_salir": "crecido", "jugadas": [
+      {"jugada": "crecer", "pega": "rival", "recibe": "nadie", "fuerza": 0, "con": "aguanta el primer toque"},
+      {"jugada": "agarre", "pega": "tan", "recibe": "rival", "fuerza": 2, "con": "manos; aparta, no estrella"}]},
+    {"momento": 4, "paradas": [5], "rival_al_salir": "crecido", "jugadas": [
+      {"jugada": "jab_de_colocacion", "pega": "tan", "recibe": "rival", "fuerza": 1, "con": "mano"},
+      {"jugada": "gancho_ascendente", "pega": "tin", "recibe": "rival", "fuerza": 3, "con": "mano libre"}]},
+    {"momento": 5, "paradas": [6], "rival_al_salir": "crecido", "jugadas": [
+      {"jugada": "trazo_con_lapiz", "pega": "tin", "recibe": "nadie", "fuerza": 0, "con": "lapiz, sobre el aire"},
+      {"jugada": "crecer", "pega": "rival", "recibe": "nadie", "fuerza": 0, "con": "nadie responde; llega a 1,5"}]},
+    {"momento": 6, "paradas": [7], "rival_al_salir": "crecido", "jugadas": [
+      {"jugada": "combo_en_el_aire", "pega": "tan", "recibe": "rival", "fuerza": 1, "con": "mano; dos toques"},
+      {"jugada": "combo_en_el_aire", "pega": "tin", "recibe": "rival", "fuerza": 3, "con": "mano libre; cierra"}]},
+    {"momento": 7, "paradas": [8, 9], "rival_al_salir": "de_su_tamano", "jugadas": [
+      {"jugada": "jab_de_colocacion", "pega": "tan", "recibe": "rival", "fuerza": 1, "con": "mano"},
+      {"jugada": "gancho_ascendente", "pega": "tin", "recibe": "rival", "fuerza": 3, "con": "mano libre"}]},
+    {"momento": 8, "paradas": [10], "rival_al_salir": "pequeno", "jugadas": [
+      {"jugada": "remate", "pega": "tin", "recibe": "rival", "fuerza": 3, "con": "mano libre"}]}
+  ],
+  "forma": {
+    "puertas": [
+      {"que": "color_plano", "donde": "apertura", "fotogramas": [0, 5], "esperado": "#F3E9D2", "puntos_fuera": 0},
+      {"que": "color_plano", "donde": "cierre", "fotogramas": "ultimo tramo, hasta el ultimo fotograma", "esperado": "#F3E9D2", "puntos_fuera": 0},
+      {"que": "nadie_cortado_al_final", "donde": "cierre", "regla": "quien sale termina 100 % fuera y no vuelve a entrar"}
+    ],
+    "objetivos": [
+      {"que": "plano_final_fotogramas", "valor": 207, "nota": "objetivo, no puerta: no limita la accion"},
+      {"que": "duracion_s", "valor": [80, 88]},
+      {"que": "golpes_imagen_10s_mediana_min", "valor": 3},
+      {"que": "golpes_imagen_10s_rafaga_min", "valor": 12},
+      {"que": "imagen_quieta_racha_max_s", "valor": 4},
+      {"que": "personajes_congelados_racha_max_s", "valor": 1.5},
+      {"que": "sonido_callado_pct_max", "valor": 5},
+      {"que": "silencio_voz_max_s", "valor": 1.5, "nota": "salvo los escritos en la partitura"},
+      {"que": "linea_de_voz_min_s", "valor": 2},
+      {"que": "sujeto_alto_pct", "valor": {"accion": [35, 45], "emocion_min": 50, "tamanos_distintos_min": 3}},
+      {"que": "pedidos_de_voz_max", "valor": 4}
+    ]
+  }
+}
