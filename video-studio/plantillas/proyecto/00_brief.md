@@ -16,6 +16,15 @@
 - **Idioma de voz / texto en pantalla:**
 - **Aprendizaje que aplicamos:** (del último informe de estadísticas, o "sin datos todavía")
 
+## Estadísticas en que se basa (va primero; método 1, paso G1)
+
+Las lecturas de Studio más nuevas de `estadisticas/datos/` (como mínimo la de 7 días del último video medido y la de
+48 h del más reciente), en palabras: las cifras no se suben. Si una contradice la orden, se para y vuelve al Motor.
+
+| Lectura (video, plazo, fecha y fuente) | Qué dice | Qué se hace en este video | ¿Contradice la orden? |
+|---|---|---|---|
+| […] | […] | […] | no / sí: vuelve al Motor |
+
 ## Tema y pregunta validada (método: `video-studio/MOTOR_DE_CONTENIDO.md`, secciones 5 a 7)
 
 | Renglón | Valor | Fuente y fecha |

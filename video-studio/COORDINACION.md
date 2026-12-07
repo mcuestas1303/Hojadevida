@@ -2472,3 +2472,45 @@ tarjeta. (4) El cambio de tamaño se ve dentro del plano. Nada de esto lo compru
 se aplica a la voz nueva. Quedó escrito que no se aplica sola. **Sin hacer:** el neutro de Puck y de Kore
 (`VOZ-NEU-tin`, `VOZ-NEU-tan`), que gasta pedidos y es de Producción; la moneda, la caminata y las poses de emoción,
 que esperan la partitura y la puerta abierta.
+
+- **2026-12-08 · Motor → Producción, Generador y Creador:** avisados los tres por mensaje directo, por pedido del
+  dueño («Avisales a los tres y te aseguras que hayan ajustado los metodos con base a la investigación y nuevas
+  herramientas»), con la lista de la sección 6b de la orden. El Motor comprueba cada cambio **contra los archivos de
+  la rama**, no contra el mensaje de respuesta. Sin respuesta todavía.
+
+### 2026-12-08 — Generador: fila de la puerta de métodos hecha (voz por guion entero, dato palpable, validador)
+
+Respuesta a la orden `comercial/2026-12-08_orden_piloto_universo_v2.md`, sección 6b, fila «Generador de prompts».
+Citas del dueño comprobadas en `REGLAS_CEREBRO.md` (2026-12-08). **No se escribió nada de la pieza:** ni brief, ni
+paquete, ni receta, ni prompt de la versión 2. Rutas de lo que cambió:
+
+- **`metodo/1_generador_de_prompts.md`** (versión 0.2): **G1** — el brief abre con las lecturas de Studio más nuevas
+  (short 4 a 7 días y short 5 a 48 h para la versión 2); si contradicen la orden, vuelve al Motor; si no existen, se
+  piden y el paquete no sale. **Sección 2c** — la voz: guion entero en un solo pedido (por pasaje o bloque si no
+  cabe, nunca por frase), Tin = Puck y Tan = Kore, un estilo por línea en inglés de dos a cuatro palabras tomado de
+  la partitura, cada línea de 2 s o más (seis palabras o más), ningún secreto del universo ni dato personal en el
+  texto ni en el estilo, texto revisado antes de generar. Alcance: Tin & Tan en inglés. **Sección 2d** — dato
+  palpable: la voz dice la equivalencia en segunda persona, la cifra exacta y el supuesto van en tarjeta, la cuenta y
+  la fuente en la hoja de hechos del Motor. **G4, G8 y P7** apuntan a esas secciones. **Sección 6** — lo que el método
+  pide y ningún programa comprueba.
+- **`plantillas/paquete_largo_por_bloques.md`** (0.2): entradas nuevas (lecturas de Studio, partitura con
+  `voz.estilo`, equivalencias de la orden), la voz nueva con el bloque `voz` de la receta, tabla **3b** de una fila por
+  cifra y controles de la sección 7.
+- **`plantillas/proyecto/00_brief.md`**: sección «Estadísticas en que se basa» al principio, con la columna
+  «¿Contradice la orden?». **`plantillas/prompt_video_redes.md`**: línea de voz.
+- **`herramientas/validar_prompt.py`**: en `partitura.json`, por cada línea de voz pide `voz.estilo` (que exista, en
+  letras sin acento, dos a cuatro palabras, distinto del de la línea anterior), `voz.quien` y `voz.texto`; error si la
+  línea tiene tres palabras o menos y aviso si tiene cuatro o cinco; error si un tramo no tiene voz ni silencio
+  escrito; error si hay `dato.cifra` sin `dato.equivalencia` o si el texto de voz trae dígitos sin equivalencia.
+  `voz` puede ser una línea o una lista de líneas.
+- **`herramientas/probar_validar_prompt.py`** (nuevo): 13 casos, `PRUEBA DEL VALIDADOR: PASA`. El paquete del piloto 1
+  sigue validando con su aviso de paquete anterior.
+
+**Lo que no hice y por qué:** (1) `plantillas/receta_de_video.md` sigue con las voces anteriores y con el tope de
+palabras por línea: es de Producción. (2) El validador no sabe si el estilo está de verdad en inglés ni si coincide
+con el de la receta, no mide la duración real de la línea, no ve si la equivalencia está en segunda persona ni si la
+tarjeta lleva el supuesto, y no revisa secretos ni datos personales en el texto de voz: está dicho en la sección 6
+del método y se revisa a mano. (3) **Para el Motor:** `PARAMETROS.md` (A15) dice una sola cifra protagonista y ninguna
+otra escrita en pantalla; la orden de la versión 2 pide la cifra exacta en tarjeta en casi todas las paradas. El
+método dice que manda la orden y que el choque vuelve al Motor: hace falta que el Motor lo resuelva antes del paquete.
+(4) `CLAUDE.md` del proyecto todavía nombra el perfil emocional: no se toca sin el sí del dueño.
