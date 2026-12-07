@@ -38,3 +38,5 @@ video-studio/herramientas/fuentes/
 
 # Recursos externos preparados para el motor (salen del banco fuera del repo; no se suben)
 video-studio/motor_de_accion/_externos/
+# Tomas de voz (se regeneran con voz_gemini.py; el audio no va al repo público)
+video-studio/proyectos/*/05_audio/toma_voz*.wav

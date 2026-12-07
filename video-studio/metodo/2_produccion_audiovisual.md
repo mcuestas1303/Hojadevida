@@ -7,7 +7,62 @@
 > **De quién es este método (dueño, 2026-11-26):** del Equipo de producción audiovisual. El Generador de prompts entrega
 > el paquete y no produce.
 
-## 0. Orden entre imagen y audio (decisión de producción, 2026-11-26)
+## 0. La voz va antes del render (dueño, 2026-12-08; reemplaza el orden del 2026-11-26)
+
+Decisiones del dueño del 2026-12-08 (`REGLAS_CEREBRO.md`; orden `comercial/2026-12-08_orden_piloto_universo_v2.md`, sección 4):
+la voz de Tin y Tan es de Gemini en su nivel gratuito (Tin = Puck, Tan = Kore), se genera por programa, el guion entero en un
+solo pedido con un estilo por línea, y nunca con una clave de pago. Con eso cambia el orden de trabajo de toda pieza con partitura:
+
+1. **Partitura firmada** (`02_prompt/partitura_emocional.md` y `partitura.json`): cada tramo con su línea de voz, quién la dice
+   y `voz.estilo`, o con su silencio escrito. Sin esto no se abre producción (puerta de entrada del jefe de producción).
+2. **Toma de voz**, una sola: `herramientas/voz_gemini.py <proyecto>`. Antes de enviar, el programa revisa el texto
+   (`revisar_texto.py`, estilo de 2 a 4 palabras por línea, hasta dos personajes) y la cuenta del día (tope 10 pedidos; esta
+   pieza, 4 como mucho). Si el servicio no devuelve el guion entero, se pide por bloque (`--tramos a-b --sufijo _bN`), nunca por
+   frase. Si falla o se acaba la cuota: `--respaldo` (voz local, pasaje entero). Nunca una factura.
+3. **Control de la toma:** `control_de_voz.py` (texto contra guion; ninguna línea de menos de 2 s; ningún silencio de voz de más
+   de 1,5 s salvo los escritos) y `medir_voz.py`. **La oye una persona antes de seguir.** La toma no se recorta al ras, no se
+   reordena ni se pega con otra.
+4. **Línea de tiempo desde la toma:** los fotogramas de cada línea salen de la toma (`revisar_voz.py --tramos` da los tiempos);
+   la imagen se ajusta a la voz, no al revés.
+5. **Medida en seco** del motor con esos tiempos y `control_previo.py` en LISTO PARA EL RENDER; recién entonces el **render**,
+   y después efectos, música, mezcla y `control_previo.py` en LISTO PARA FIRMAS.
+
+- **Por qué cambia:** la razón del orden anterior era que la voz costaba créditos y tenía un solo intento, y por eso se generaba
+  al final. Ahora la voz no cuesta y sale de una toma continua con sus propias pausas: partirla para encajarla en la imagen fue lo
+  que el dueño oyó «cortado» y «con silencios» en el piloto v1 (16 de 22 líneas sin medida posible, 13,2 s sin voz).
+- **Lo que se conserva del orden anterior:** la coreografía se sigue midiendo en seco antes del render largo, y lo caro (el render)
+  va cuando ya se sabe cuánto dura cada tramo.
+- **Cómo se mide si fue buena decisión:** silencio de voz más largo y líneas medibles de la pieza (`partitura_medida.py`), y la
+  retención por tramo en Studio a 48 horas.
+- **Piezas sin partitura** (los cortos anteriores al 2026-12-07) conservan su voz y su orden; no se rehacen sin el sí del dueño.
+
+### 0-bis. Firmar contra la partitura (dueño, 2026-12-07: la partitura reemplaza al perfil emocional)
+
+Cada oficio firma su columna de la partitura **antes** de producir y la pieza **después**, con el texto de su definición de agente
+(«Contra la partitura emocional», sacado de `manual/17`, módulos 2.1 a 2.9). Primero miden los programas; la firma cubre lo que
+un programa no ve.
+
+| Oficio | Firma en la partitura | Programa que mide antes de su firma |
+|---|---|---|
+| Director creativo | curva, qué está en juego, estilo de voz de cada línea | `validar_prompt.py` (lo pide el Generador) |
+| Jefe de producción | puerta de entrada (agente, «Puerta de entrada») | `control_previo.py`, `voz_gemini.py --cuenta` |
+| Animación | pose y transición por tramo, respiro que respira | `partitura_medida.py`: golpes por 10 s, poses congeladas |
+| Fotografía | tamaño del sujeto, cámara y luz por tramo | `partitura_medida.py`: luz y saturación; `--pieza`: zona en movimiento |
+| Sonido | voz, fondo, efectos y silencios escritos | `control_de_voz.py`, `medir_voz.py`, `sonido_canal.py` (sonido callado, separación) |
+| Edición | duraciones, pausas con motivo, respiro tras ráfaga | `partitura_medida.py`: racha quieta y silencio de voz por tramo |
+| Continuidad | que la emoción pedida sea la que se lee, tramo a tramo | `control_previo.py` completo; `partitura_medida.py --pieza` |
+| Analista | sección 4 de la partitura con la pieza terminada | `medir_referencia.py` |
+
+**Topes:** `herramientas/topes_de_arranque.json` (silencio de voz 1,5 s, línea mínima 2 s, racha de imagen quieta 4 s, sonido
+callado 5 % y 1,5 s); los de `partitura.json` mandan. Son hipótesis: se revisan con la retención real de cada pieza.
+
+**Lo que este método pide y ningún programa comprueba (2026-12-08):** que el texto de voz no lleve secretos del universo ni datos
+personales; que la clave sea gratuita y sin tarjeta; cómo suena la voz y si el estilo escrito se oye; que la emoción de cada tramo
+sea la que se lee; la «pose que respira» cuando el personaje no está del todo congelado; el punto de interés en cada corte; que un
+silencio escrito tenga motivo; y que la línea de tiempo salga de la toma sin reordenarla (no hay programa todavía: paso 4 a mano
+con `revisar_voz.py --tramos`). Cada uno lo responde la firma del oficio que lo nombra en su definición.
+
+## 0-ant. Orden entre imagen y audio del 2026-11-26 (histórico; vale para las piezas sin partitura)
 
 El dueño propuso: «el video va primero y después va el audio». **Producción lo adopta desde el video siguiente al short 4,
 con una precisión:** lo primero es la imagen *en borrador*, no la imagen terminada.

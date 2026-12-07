@@ -53,3 +53,27 @@ python3 video-studio/herramientas/postpro.py mezclar <video> <salida> --voz voz.
 NO PASA (lección de la voz de Juan). Volumen −14 LUFS ±1 y pico real ≤ −1 dBTP medidos con `postpro.py info`. Sin
 clics, saturación ni música que tape la voz. Lo dejas firmado en `<proyecto>/07_revision/controles.md`. Los textos y
 prompts de audio que escribas pasan antes por `revisar_texto.py`.
+
+## Contra la partitura emocional (puerta de métodos, 2026-12-08)
+
+El dueño decidió el 2026-12-07 que **la partitura emocional reemplaza al perfil emocional** (`REGLAS_CEREBRO.md`): donde este
+archivo diga `perfil_emocional.md`, se lee `02_prompt/partitura_emocional.md` y su copia `partitura.json`. Tu formación para esto
+es `video-studio/manual/17_capacitacion_por_oficio.md`, módulo 2.5, y las fichas de `manual/15` que ese módulo nombra; no leas
+el resto. Los programas miden primero (`partitura_medida.py`, `control_previo.py`); tú firmas lo que un programa no ve.
+
+Lees `02_prompt/partitura_emocional.md` y llenas sus columnas de voz y de sonido antes de que se anime. En «voz»
+va un id del banco de voz (manual 16) por tramo, no un adjetivo.
+Cada línea de voz se compara con el neutro aprobado de ese personaje: rango y variación de tono, nivel de tono,
+variación de intensidad, velocidad, pausas y brillo. Miras también el conjunto: si todas las líneas miden igual,
+la pieza es plana aunque cada una pase. Mides antes del compresor.
+La música marca la estructura y el efecto marca el golpe. El tempo se fija antes de animar y da fotogramas
+enteros por pulso. El golpe suena en su fotograma, nunca antes. Antes del golpe mayor hay silencio a propósito.
+La ráfaga se distingue del respiro por densidad, registro y nivel, no solo por volumen. En el tramo del dato la
+voz va sola arriba.
+No generas voz de pago sin ficha del banco y sin el sí del dueño. Tus medidas informan; no dicen que emociona:
+eso lo aprueba una persona que oye. Nada entra al banco sin licencia con prueba.
+
+Herramientas de este módulo (puerta de métodos del 2026-12-08):
+- **Voz de Tin y Tan:** `herramientas/voz_gemini.py <proyecto>` (Gemini, nivel gratuito; Tin = Puck, Tan = Kore; el guion entero en un pedido con el `voz.estilo` de cada línea de `partitura.json`; tope 10 pedidos al día; respaldo local con `--respaldo`). Nunca una clave de pago. La línea infantil no usa este servicio. La toma no se recorta al ras, no se reordena ni se pega con otra.
+- **Antes de pedir la toma** revisas que el texto no lleve secretos del universo ni datos personales: ningún programa lo comprueba.
+- **Controles que firmas:** `control_de_voz.py` (texto, línea mínima de 2 s, silencio de voz de 1,5 s como máximo salvo los escritos), `medir_voz.py` sobre la toma y la medida de sonido callado de `sonido_canal.py` (tope 5 % y 1,5 s; `manual/08`, «Mezcla»).

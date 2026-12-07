@@ -1,0 +1,8 @@
+{
+ "nota": "Topes de arranque de toda pieza con partitura (hipótesis del Motor, medidas de referencias del 2026-12-07 y orden del 2026-12-08). Los de `partitura.json` mandan sobre estos. Se revisan con la retención real de cada pieza.",
+ "silencio_voz_s": 1.5,
+ "linea_minima_s": 2.0,
+ "imagen_quieta_s": 4.0,
+ "sonido_callado_pct": 5.0,
+ "sonido_callado_s": 1.5
+}

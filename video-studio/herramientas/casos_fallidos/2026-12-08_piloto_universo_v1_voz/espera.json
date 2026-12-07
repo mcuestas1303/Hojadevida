@@ -1,0 +1,8 @@
+{
+ "control": "control_de_voz.py",
+ "origen": "Piloto TIN-EN-L-001 v1: el dueño oyó la voz plana y con silencios (2026-12-06); 15 de 22 líneas duraban menos de 2 s y hubo 13,2 s sin voz. Puerta de métodos del 2026-12-08.",
+ "debe_fallar": [
+  "15 de 22 líneas duran menos de 2.0 s",
+  "silencio de voz de 13.2 s en f125–f520"
+ ]
+}

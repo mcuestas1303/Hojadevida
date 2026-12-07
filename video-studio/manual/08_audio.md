@@ -40,6 +40,17 @@ cortas y repetidas.
 
 ## Mezcla
 
+- **Fondo de música (decisión de diseño de sonido, 2026-12-08): excepción de la pieza TIN-EN-L-001 v2, no norma todavía.** La
+  música del canal sigue siendo percusión a 120 pulsos por minuto, pero en las piezas con partitura lleva debajo un **fondo
+  sostenido** hecho por código (0 créditos, con lo que ya tiene `sonido_canal.py`): una nota grave tenida con su quinta, sin
+  melodía, a unos 6 dB por debajo de la percusión, que se agacha con la voz igual que ella y calla solo en los silencios escritos.
+  Motivo: la percusión sola deja cero digital entre golpes (piloto v1: 25 % del tiempo callado) y ninguna referencia medida usa
+  pulso y vacío. Se activa por video en `sonido(K, L)` (`"fondo": true`); los cortos ya publicados no cambian. **Pasa a norma del
+  canal** si la versión 2 cumple el tope de sonido callado y el dueño, al oírla, no la objeta; si no, se retira y se anota por
+  qué. Nadie la ha oído: es hipótesis. El código del fondo se escribe al producir la pieza, no antes.
+- **Voz de Tin y Tan (dueño, 2026-12-08):** Gemini `gemini-3.8-flash-tts`, nivel gratuito, Tin = Puck y Tan = Kore, con
+  `herramientas/voz_gemini.py`: guion entero en un pedido, estilo por línea desde `partitura.json`, 10 pedidos al día, respaldo
+  local. Sustituye a Kevin y Zelda y a las voces locales del piloto. La línea infantil no usa este servicio.
 - **Sonido callado (tope de arranque, hipótesis del Motor, 2026-12-07):** la mezcla no pasa del 5 % del tiempo bajo −60 dBFS ni de 1,5 s seguidos, fuera de los silencios escritos. `sonido_canal.py` lo mide y avisa. Motivo: el piloto TIN-EN-L-001 callaba el 25 % porque la música del canal es pulso y vacío; las referencias medidas callan 1–9 %, y las que callan más lo hacen dentro de un ambiente, no en cero digital.
 - Voz siempre por encima: la música **se agacha** cuando hay voz (`postpro.py mezclar` lo hace solo, con ducking).
 - **Separación voz–música: una sola norma (2026-12-06).** Se mide **mientras hay voz**, con la música ya agachada: la música

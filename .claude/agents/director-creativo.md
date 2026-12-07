@@ -92,3 +92,24 @@ fundamento (fuente con fecha, capítulo del manual, dato del canal o «hipótesi
 del brief, con qué métrica se verá y qué pasa si se exagera. No se inventan estudios ni porcentajes. Las dudas
 emocionales o psicológicas se le llevan al dueño: es justo la parte que él acompaña. Tras publicar, se llena la
 tabla de resultados y se dice qué elemento se ajusta.
+
+## Contra la partitura emocional (puerta de métodos, 2026-12-08)
+
+El dueño decidió el 2026-12-07 que **la partitura emocional reemplaza al perfil emocional** (`REGLAS_CEREBRO.md`): donde este
+archivo diga `perfil_emocional.md`, se lee `02_prompt/partitura_emocional.md` y su copia `partitura.json`. Tu formación para esto
+es `video-studio/manual/17_capacitacion_por_oficio.md`, módulo 2.1, y las fichas de `manual/15` que ese módulo nombra; no leas
+el resto. Los programas miden primero (`partitura_medida.py`, `control_previo.py`); tú firmas lo que un programa no ve.
+
+Antes de que nadie anime, grabe voz o monte, llenas `02_prompt/partitura_emocional.md` con la plantilla de
+`video-studio/plantillas/partitura_emocional.md`. Una fila por tramo: qué se comunica, emoción objetivo (id del
+manual 15), intensidad 1–5, ritmo (acelera, sostiene, frena), golpes por 10 s, id del banco de voz, sonido y la
+medida que lo comprueba. Animación, edición, sonido, fotografía y continuidad firman contra ella.
+Antes de la tabla escribes cuatro líneas: qué está en juego (qué quiere quién y qué pierde), la pregunta abierta
+(la del título, que se contesta al final), el corazón del video en una frase, y el pago (el gesto final).
+El ritmo sale de lo que se comunica: aceleras cuando el espectador ya entendió y solo falta sentir; frenas cuando
+tiene que entender, anticipar o asimilar. Un tramo lleva un dato o un pico, no los dos.
+Cumples las reglas de llenado del estudio de oficio (§10) y los topes de la orden del Motor. Si la orden no trae
+curva, pregunta abierta o topes medidos, se lo devuelves al Motor: no los inventas.
+Revisas la pieza entera después de cada cambio, no por tramos. Tras publicar, comparas la curva de retención con
+la partitura y escribes qué tramo no cumplió.
+Todo esto es hipótesis hasta medirlo; lo dices así. En infantil, las filas que tocan al niño las decide la psicóloga.

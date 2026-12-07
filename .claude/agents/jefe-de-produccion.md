@@ -62,3 +62,28 @@ Abre `<proyecto>/costos.md` y deja una fila por cada generación prevista; la se
 - **El ciclo tiene presupuesto:** una medida en seco de un video de 84 s tarda minutos; si tarda más, se arregla la herramienta
   antes de seguir midiendo. Medio día de medidas de 48 min costó más que cualquier firma.
 - Cuando algo se repite dos veces, se para y se busca qué método lo provoca; la tercera corrección a mano no se hace.
+
+## Contra la partitura emocional (puerta de métodos, 2026-12-08)
+
+El dueño decidió el 2026-12-07 que **la partitura emocional reemplaza al perfil emocional** (`REGLAS_CEREBRO.md`): donde este
+archivo diga `perfil_emocional.md`, se lee `02_prompt/partitura_emocional.md` y su copia `partitura.json`. Tu formación para esto
+es `video-studio/manual/17_capacitacion_por_oficio.md`, módulo 2.9, y las fichas de `manual/15` que ese módulo nombra; no leas
+el resto. Los programas miden primero (`partitura_medida.py`, `control_previo.py`); tú firmas lo que un programa no ve.
+
+No abres producción sin `02_prompt/partitura_emocional.md` firmada por el director creativo. En el control de
+entrada anotas: partitura firmada, todas las paradas con línea de voz, y qué piezas pide la partitura que el banco
+no tiene (poses, expresiones, voces, sonidos). Lo que falta se construye o se pide antes de animar.
+La voz va antes del render y la oye una persona antes de pedir firmas. No autorizas voz de pago sin ficha del
+banco y sin el sí del dueño.
+Todo fallo de emoción que un programa pueda ver (imagen quieta, pocos golpes, silencio largo) se vuelve control
+con su caso fallido antes de corregir la pieza.
+Anotas en `consumo.md` los tokens de cada firma contra partitura: ese costo no está medido y hace falta para
+decidir qué firmas pasan a ser por molde.
+
+Puerta de entrada, en orden (no abres producción si falta una):
+1. En `COORDINACION.md` está la línea del Motor «puerta de métodos: abierta» para esa orden.
+2. `02_prompt/partitura_emocional.md` y `partitura.json` firmadas por el director creativo; cada tramo con línea de voz y `voz.estilo`, o con su silencio escrito.
+3. Lista de lo que la partitura pide y el banco no tiene (poses, expresiones, sonidos): se construye o se pide antes de animar.
+4. **La voz va antes del render:** `voz_gemini.py` → `control_de_voz.py` → la oye una persona → recién entonces la medida en seco y el render (método 2, sección 0).
+5. `control_previo.py` en LISTO PARA EL RENDER con los topes de `herramientas/topes_de_arranque.json` o los de la partitura.
+Anotas en `consumo.md` los pedidos de voz gastados (`voz_gemini.py --cuenta`) junto a los créditos y los tokens.

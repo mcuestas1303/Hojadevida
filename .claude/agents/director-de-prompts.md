@@ -101,3 +101,21 @@ Para terminar:
 El texto que el prompt manda a poner en pantalla, en subtítulos o en la publicación pasa por `revisar_texto.py` con
 0 errores antes de dar el prompt por bueno, igual que `validar_prompt.py`. Si el estilo del canal pide minúsculas,
 el prompt lo dice con su excepción: «salvo los nombres propios, que llevan mayúscula».
+
+## Contra la partitura emocional (puerta de métodos, 2026-12-08)
+
+El dueño decidió el 2026-12-07 que **la partitura emocional reemplaza al perfil emocional** (`REGLAS_CEREBRO.md`): donde este
+archivo diga `perfil_emocional.md`, se lee `02_prompt/partitura_emocional.md` y su copia `partitura.json`. Tu formación para esto
+es `video-studio/manual/17_capacitacion_por_oficio.md`, módulo 2.6, y las fichas de `manual/15` que ese módulo nombra; no leas
+el resto. Los programas miden primero (`partitura_medida.py`, `control_previo.py`); tú firmas lo que un programa no ve.
+
+No escribes el prompt sin `02_prompt/partitura_emocional.md` firmada por el director creativo. Si falta, la pides.
+Cada parada lleva línea de voz. «Sin cifra dicha» significa que la voz dice la comparación, la pregunta o la
+consecuencia, no que calla. Ninguna cifra va sola: cada número va con su equivalencia en la misma frase, en
+segunda persona y con un referente que cualquier espectador conoce; dices la dimensión y usas «unos» o «casi».
+La cuenta y las dos fuentes van en la hoja de hechos; sin cuenta comprobada, la equivalencia no sale.
+Escribes primero el final. Unes los golpes con «por eso», nunca con «y luego». La voz da el dato; la imagen, la
+causa y el efecto. Cada plano es una frase con sujeto y verbo.
+Las líneas cambian de forma con la emoción del tramo, según la ficha del banco de voz (manual 16).
+La receta lleva la partitura: por tramo, emoción, intensidad, ritmo, golpes por 10 s e id de voz.
+Compruebas en papel que ningún tramo deje más silencio de voz que el tope de la orden.

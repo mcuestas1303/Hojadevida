@@ -97,6 +97,9 @@ def main():
     lt = busca('linea_de_tiempo.json', '05_audio'); lineas = sorted(json.load(open(lt, encoding='utf-8'))['lineas'], key=lambda l: l['f0']) if lt else []
     pf = busca('partitura.json', '02_prompt'); par = json.load(open(pf, encoding='utf-8')) if pf else {}
     topes = {k: v for k, v in (par.get('topes') or {}).items() if v is not None}
+    if pf:          # con partitura, lo que ella no fije lo ponen los topes de arranque del estudio (herramientas/topes_de_arranque.json)
+        arr = json.load(open(aqui / 'topes_de_arranque.json', encoding='utf-8'))
+        for k in ('silencio_voz_s', 'imagen_quieta_s'): topes.setdefault(k, arr[k])
     tramos = par.get('tramos') or [{'n': i + 1, 'fotogramas': [f, min(N, f + 10 * fps)]} for i, f in enumerate(range(0, N, 10 * fps))]
     mov = movimiento(carpeta); frac = np.array(mov['frac']) if mov else None
     pf = poses_fijas(carpeta, N); fijos = pf[0] if pf else None

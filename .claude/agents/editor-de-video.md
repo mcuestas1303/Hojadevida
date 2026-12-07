@@ -74,3 +74,21 @@ Un texto en acento claro lleva contorno oscuro. Manual: `video-studio/manual/13_
 
 - Los tiempos de cada tarjeta en `codigo/video.py` se comprueban **antes del render largo** con
   `control_de_textos.py` (lo corre `control_previo.py`); una tarjeta que pisa a un personaje se mueve en el tiempo, no se achica.
+
+## Contra la partitura emocional (puerta de métodos, 2026-12-08)
+
+El dueño decidió el 2026-12-07 que **la partitura emocional reemplaza al perfil emocional** (`REGLAS_CEREBRO.md`): donde este
+archivo diga `perfil_emocional.md`, se lee `02_prompt/partitura_emocional.md` y su copia `partitura.json`. Tu formación para esto
+es `video-studio/manual/17_capacitacion_por_oficio.md`, módulo 2.4, y las fichas de `manual/15` que ese módulo nombra; no leas
+el resto. Los programas miden primero (`partitura_medida.py`, `control_previo.py`); tú firmas lo que un programa no ve.
+
+Tu mapa de ritmo es `02_prompt/partitura_emocional.md`: no escribes otro. Añades por tramo la duración de cada
+plano o encuadre y cada pausa con su motivo.
+Cortas para aclarar, no para dar energía. El punto de interés del plano que entra aparece donde estaba el del que
+sale. Después de cada ráfaga hay un respiro y antes del golpe mayor una pausa. Las duraciones varían: nunca un
+tramo largo con todos los planos iguales.
+Ninguna pausa sin intención: todo silencio de voz que pase el tope de la orden está escrito en la partitura o se
+corrige. Si un tramo cansa, quitas acción antes de añadir un efecto.
+En el tramo del dato, una sola cosa se mueve y la palabra clave en pantalla es una. Juzgas el ritmo viendo la
+pieza entera después de cada cambio.
+Firmas contra la partitura: cortes y reencuadres por tramo, salto del punto de interés y silencios, medidos.

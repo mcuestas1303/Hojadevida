@@ -11,6 +11,9 @@ Regla (dueño, 2026-12-06: «identifiques qué es lo que está causando esos pro
 Corre, en orden: control_de_personajes (geometría: 16 puntos), control_de_textos (tarjetas y subtítulos contra personajes) y,
 si la carpeta tiene todos los fotogramas, control_empalme --laminas (imagen: contraste y apariciones) y control_de_forma
 (tono plano de apertura y cierre, con el `forma.json` del proyecto). Deja el resultado en <carpeta>/control_previo.json.
+Con `02_prompt/partitura.json` suma los topes de la orden (`topes_de_arranque.json`, o los de la partitura): forma de la voz
+(línea mínima y silencio de voz, en `control_de_voz.py`), partitura medida (silencio de voz, racha de imagen quieta, golpes) y
+sonido callado de la mezcla (`05_audio/medidas_audio.json`).
 Todo fallo que una firma o el dueño encuentren y que un programa pueda ver se agrega aquí antes de corregir la pieza.
 """
 import json, pathlib, subprocess, sys
@@ -57,6 +60,16 @@ def main():
     ev = json.load(open(carpeta / 'eventos.json', encoding='utf-8'))
     if ev.get('seco') and ev.get('segundos') and ev['segundos'] / max(1, cuadros) > 0.25:
         print(f"AVISO   la medida en seco tardó {ev['segundos']} s ({ev['segundos'] / cuadros:.2f} s por fotograma; meta 0,1). Algo pinta de más: se arregla antes de seguir midiendo.")
+    # 0d. sonido callado de la mezcla contra el tope (piloto v1: 25 % por la música de pulso y vacío). Solo en piezas con partitura.
+    ma = pdir / '05_audio' / 'medidas_audio.json'
+    if (pdir / '02_prompt' / 'partitura.json').exists():
+        arr = json.load(open(aqui / 'topes_de_arranque.json', encoding='utf-8')); m = json.load(open(ma, encoding='utf-8')) if ma.exists() else {}
+        if 'sonido_callado_pct' not in m: print('AVISO   la mezcla no trae la medida de sonido callado (se rehace con sonido_canal.py antes de firmas)')
+        else:
+            pasa = m['sonido_callado_pct'] <= arr['sonido_callado_pct'] and m['sonido_callado_mas_largo_s'] <= arr['sonido_callado_s']; ok = ok and pasa
+            res['sonido_callado'] = {'pasa': pasa, 'pct': m['sonido_callado_pct'], 'mas_largo_s': m['sonido_callado_mas_largo_s']}
+            print(('PASA    ' if pasa else 'NO PASA ') + f"sonido callado {m['sonido_callado_pct']} % del tiempo, el más largo {m['sonido_callado_mas_largo_s']} s (tope {arr['sonido_callado_pct']} % y {arr['sonido_callado_s']} s, fuera de silencios escritos)")
+    else: print('AVISO   el proyecto no tiene 02_prompt/partitura.json: sin topes de voz, imagen quieta ni sonido callado. Toda pieza nueva la lleva (dueño, 2026-12-07).')
     for nombre, orden in pasos:
         r = subprocess.run([sys.executable, *map(str, orden)], capture_output=True, text=True, encoding='utf-8', errors='replace')
         malas = [l for l in r.stdout.splitlines() if l.startswith('NO PASA')]

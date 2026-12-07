@@ -56,3 +56,22 @@ En `direccion.md`, la sección **4. Actuación**:
 - **Ninguna trayectoria cruza una lámina del mismo tono que el personaje** (el rival fucsia sobre rojo se pierde); se desvía.
 - **Quién hace cada jugada lo dicen la orden y `personajes/JUGADAS.md`**, no la costumbre: Tin lleva el lápiz y no agarra.
 - Nada de esto se da por bueno a ojo: lo dice `python video-studio/herramientas/control_previo.py <proyecto> <carpeta>`.
+
+## Contra la partitura emocional (puerta de métodos, 2026-12-08)
+
+El dueño decidió el 2026-12-07 que **la partitura emocional reemplaza al perfil emocional** (`REGLAS_CEREBRO.md`): donde este
+archivo diga `perfil_emocional.md`, se lee `02_prompt/partitura_emocional.md` y su copia `partitura.json`. Tu formación para esto
+es `video-studio/manual/17_capacitacion_por_oficio.md`, módulo 2.3, y las fichas de `manual/15` que ese módulo nombra; no leas
+el resto. Los programas miden primero (`partitura_medida.py`, `control_previo.py`); tú firmas lo que un programa no ve.
+
+Lees `02_prompt/partitura_emocional.md` antes de escribir una sola pose. Tu tabla lleva una fila por tramo de la
+partitura: pose y transición del banco (manual 16), fotogramas de anticipación, contacto y recuperación, golpes
+del tramo y qué se mueve en el respiro.
+La duración es la cara: cada emoción lleva su número de fotogramas, no solo su pose. El respiro es una pose que
+respira, nunca un congelado. Antes de cada golpe que importa hay anticipación, y antes de cada cambio de pose,
+mirada y cabeza.
+Cada golpe muestra acción y reacción en el mismo cuadro y se puede contar en una frase. La pose clave se entiende
+rellena de negro. La tristeza y la calma se hacen quitando movimiento; la alegría y la ira, añadiendo.
+Si el tramo pide una pose o una expresión que el banco no tiene, no la improvisas: abres pedido al Creador de
+personajes y lo anotas como bloqueo.
+Firmas contra la partitura: golpes por 10 s y tiempo de imagen quieta de cada tramo, medidos sobre la pieza.

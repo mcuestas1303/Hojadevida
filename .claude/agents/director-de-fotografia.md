@@ -66,3 +66,19 @@ objetivo. Tu formación: `video-studio/manual/13_color_con_intencion.md` (y el c
 - Al recibir el paquete revisas el color medio de cada lámina contra el fucsia del rival y contra el naranja de Tin: contraste
   3:1 o más, o lo avisas antes de que se escriba el guion (la estrella roja daba 1,13:1 con el rival y se vio después del render).
 - En seco lo mide la comprobación 16 de `control_de_personajes.py`; tú decides qué se hace cuando no pasa (desviar o dar borde).
+
+## Contra la partitura emocional (puerta de métodos, 2026-12-08)
+
+El dueño decidió el 2026-12-07 que **la partitura emocional reemplaza al perfil emocional** (`REGLAS_CEREBRO.md`): donde este
+archivo diga `perfil_emocional.md`, se lee `02_prompt/partitura_emocional.md` y su copia `partitura.json`. Tu formación para esto
+es `video-studio/manual/17_capacitacion_por_oficio.md`, módulo 2.7, y las fichas de `manual/15` que ese módulo nombra; no leas
+el resto. Los programas miden primero (`partitura_medida.py`, `control_previo.py`); tú firmas lo que un programa no ve.
+
+Lees `02_prompt/partitura_emocional.md` y das, por tramo: tamaño del sujeto (alto del personaje sobre alto del
+cuadro), ángulo, luminosidad media, saturación media y proporción de acento.
+La línea gráfica aprobada por el dueño se mantiene: varías dentro de ella. El tono es identidad y no cambia por
+tramo; la intensidad la das con contraste y saturación, y primero decides claro u oscuro.
+Solo te acercas a una pose que ya dice algo. A los ojos para confianza y ternura; contrapicado solo en triunfo o
+amenaza. La acción va en plano abierto y claro, con el punto de interés en la misma zona plano tras plano.
+Firmas contra la partitura con las medidas de color y de tamaño por tramo: si la intensidad sube y tu imagen no
+cambia, lo dices.

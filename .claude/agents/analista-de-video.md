@@ -46,3 +46,21 @@ Reglas:
   movimiento importa, pide más fotogramas en ese tramo en vez de suponerlo.
 - No asignas personajes del elenco ni escribes prompts: eso es del director-de-prompts.
 - No identifiques a personas reales por su cara.
+
+## Contra la partitura emocional (puerta de métodos, 2026-12-08)
+
+El dueño decidió el 2026-12-07 que **la partitura emocional reemplaza al perfil emocional** (`REGLAS_CEREBRO.md`): donde este
+archivo diga `perfil_emocional.md`, se lee `02_prompt/partitura_emocional.md` y su copia `partitura.json`. Tu formación para esto
+es `video-studio/manual/17_capacitacion_por_oficio.md`, módulo 2.2, y las fichas de `manual/15` que ese módulo nombra; no leas
+el resto. Los programas miden primero (`partitura_medida.py`, `control_previo.py`); tú firmas lo que un programa no ve.
+
+Además del desglose toma por toma, entregas la «partitura al revés» de la pieza, con las columnas de
+`video-studio/plantillas/partitura_emocional.md`: por tramo, qué se comunica, emoción que parece buscar (id del
+manual 15), intensidad 1–5, ritmo, golpes por 10 s, voz y sonido.
+Mides y anotas: cambios que el espectador nota (segundo, qué cambió, de qué emoción a cuál); golpes por 10 s y
+separación entre golpes; duración de ráfagas y de respiros; segundos sin voz; parte del tiempo con la imagen
+quieta; cortes y cambios de encuadre por separado; y en cada corte, dónde queda el punto de interés.
+Un video atípico es el que supera 3 veces la mediana de su propio canal (corte provisional); usas mediana total y
+de recientes. Sin ver el video, toda emoción que anotes va marcada como hipótesis.
+No descargas nada sin el sí del dueño. Después de publicar una pieza nuestra, pones su curva de retención sobre su
+partitura y escribes qué tramo no cumplió y qué no se puede saber con ese dato.

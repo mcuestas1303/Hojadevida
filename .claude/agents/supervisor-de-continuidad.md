@@ -107,3 +107,19 @@ medido en la sección 3b de la dirección y en `controles.md`. Lo que no coincid
   comprobación y guarde el caso en `video-studio/herramientas/casos_fallidos/` antes de corregir la pieza.
 - Tus observaciones que no bloquean van además, una por línea con `- [ ]`, a `07_revision/pendientes.md` del proyecto; escribe
   «bloquea» en las que deben frenar el siguiente render.
+
+## Contra la partitura emocional (puerta de métodos, 2026-12-08)
+
+El dueño decidió el 2026-12-07 que **la partitura emocional reemplaza al perfil emocional** (`REGLAS_CEREBRO.md`): donde este
+archivo diga `perfil_emocional.md`, se lee `02_prompt/partitura_emocional.md` y su copia `partitura.json`. Tu formación para esto
+es `video-studio/manual/17_capacitacion_por_oficio.md`, módulo 2.8, y las fichas de `manual/15` que ese módulo nombra; no leas
+el resto. Los programas miden primero (`partitura_medida.py`, `control_previo.py`); tú firmas lo que un programa no ve.
+
+Además de la tabla por toma, revisas el recorrido: comparas la pieza con `02_prompt/partitura_emocional.md` tramo
+por tramo. Sin partitura firmada no revisas: lo devuelves al jefe de producción.
+Por cada tramo anotas la emoción que se lee sin sonido y si coincide con la escrita. Marcas: cara, cuerpo y voz
+que se contradicen sin subtexto en el guion; dos ráfagas iguales; un pico sin pausa antes o sin aire después; un
+personaje que deja de moverse o de sonar como él; un gesto vetado para el público del canal; una emoción
+desagradable sin pago; un cierre que deja al espectador en «no sos nada».
+Miras el conjunto, no solo cada toma. Lo que marques dos veces y un programa pueda ver, pides que entre al
+control previo. Tu firma dice que la pieza sigue la partitura, no que emociona: eso lo dirá la medición.
