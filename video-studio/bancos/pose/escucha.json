@@ -1,0 +1,144 @@
+[
+ {
+  "id": "POS-escucha-1",
+  "para": [
+   "tin",
+   "tan"
+  ],
+  "emocion": null,
+  "intensidad": null,
+  "pose": {
+   "t": 7,
+   "c": -6,
+   "aF": [
+    14,
+    58
+   ],
+   "aB": [
+    8,
+    50
+   ],
+   "lF": [
+    10,
+    0
+   ],
+   "lB": [
+    -14,
+    -6
+   ],
+   "col": 6,
+   "hom": 10
+  },
+  "cara": "curiosidad",
+  "ciclo": null,
+  "nota": "Vuelto hacia quien habla, inclinado un poco hacia él, manos juntas delante: atiende.",
+  "estado": "visto en hoja",
+  "firmas": []
+ },
+ {
+  "id": "POS-escucha-asiente",
+  "para": [
+   "tin",
+   "tan"
+  ],
+  "emocion": null,
+  "intensidad": null,
+  "pose": {
+   "t": 8,
+   "c": 8,
+   "aF": [
+    14,
+    58
+   ],
+   "aB": [
+    8,
+    50
+   ],
+   "lF": [
+    10,
+    0
+   ],
+   "lB": [
+    -14,
+    -6
+   ],
+   "col": 9,
+   "hom": 10
+  },
+  "cara": "feliz",
+  "ciclo": null,
+  "nota": "La misma escucha con la cabeza bajando: asiente. Clave del ciclo; un asentimiento por idea, no continuo.",
+  "estado": "visto en hoja",
+  "firmas": []
+ },
+ {
+  "id": "POS-escucha-reacciona",
+  "para": [
+   "tin",
+   "tan"
+  ],
+  "emocion": null,
+  "intensidad": null,
+  "pose": {
+   "t": -7,
+   "c": -12,
+   "aF": [
+    8,
+    24
+   ],
+   "aB": [
+    40,
+    126
+   ],
+   "lF": [
+    18,
+    6
+   ],
+   "lB": [
+    -8,
+    0
+   ],
+   "col": -8,
+   "hom": -6,
+   "mano": {
+    "aB": "abierta"
+   },
+   "lar": {
+    "aB": 1.25
+   }
+  },
+  "cara": "sorpresa",
+  "ciclo": null,
+  "nota": "Se echa atrás y levanta la palma de la mano libre: lo que oyó no se lo esperaba. Entra una sola vez, sobre el dato.",
+  "estado": "visto en hoja",
+  "firmas": []
+ },
+ {
+  "id": "CIC-escucha",
+  "para": [
+   "tin",
+   "tan"
+  ],
+  "emocion": null,
+  "intensidad": null,
+  "pose": null,
+  "cara": null,
+  "ciclo": {
+   "claves": [
+    "POS-escucha-1",
+    "POS-escucha-asiente"
+   ],
+   "periodo_f": [
+    10,
+    16
+   ],
+   "amplitud": [
+    0.5,
+    1.0
+   ]
+  },
+  "nota": "Asentir mientras el otro habla. El periodo es la duración de un asentimiento; entre uno y otro, la respiración de la espera.",
+  "estado": "visto en hoja",
+  "firmas": []
+ }
+]

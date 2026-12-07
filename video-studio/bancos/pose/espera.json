@@ -1,0 +1,214 @@
+[
+ {
+  "id": "POS-espera-1",
+  "para": [
+   "tin",
+   "tan"
+  ],
+  "emocion": null,
+  "intensidad": null,
+  "pose": {
+   "t": -3,
+   "c": -3,
+   "aF": [
+    10,
+    22
+   ],
+   "aB": [
+    -34,
+    44
+   ],
+   "lF": [
+    16,
+    2
+   ],
+   "lB": [
+    -3,
+    -3
+   ],
+   "col": 5,
+   "cad": 12,
+   "hom": -8
+  },
+  "cara": "feliz",
+  "ciclo": null,
+  "nota": "Peso en la pierna de atrás, una mano a la cadera y la otra suelta: espera tranquilo, no en guardia.",
+  "estado": "visto en hoja",
+  "firmas": []
+ },
+ {
+  "id": "POS-espera-1-aire",
+  "para": [
+   "tin",
+   "tan"
+  ],
+  "emocion": null,
+  "intensidad": null,
+  "pose": {
+   "t": -4,
+   "c": -5,
+   "aF": [
+    11,
+    20
+   ],
+   "aB": [
+    -36,
+    46
+   ],
+   "lF": [
+    16,
+    2
+   ],
+   "lB": [
+    -3,
+    -3
+   ],
+   "col": 2,
+   "cad": 12,
+   "hom": -8,
+   "est": 1.015
+  },
+  "cara": "feliz",
+  "ciclo": null,
+  "nota": "La misma espera con el aire dentro: la columna se endereza y el cuerpo sube 1,5 %. Solo existe como clave del ciclo.",
+  "estado": "visto en hoja",
+  "firmas": []
+ },
+ {
+  "id": "POS-espera-2",
+  "para": [
+   "tin",
+   "tan"
+  ],
+  "emocion": null,
+  "intensidad": null,
+  "pose": {
+   "t": 6,
+   "c": 4,
+   "aF": [
+    8,
+    30
+   ],
+   "aB": [
+    -22,
+    -64
+   ],
+   "lF": [
+    6,
+    -2
+   ],
+   "lB": [
+    -22,
+    -14
+   ],
+   "col": -5,
+   "cad": -6,
+   "hom": 6,
+   "pie": {
+    "lB": 28
+   }
+  },
+  "cara": "curiosidad",
+  "ciclo": null,
+  "nota": "Peso adelante, talón de atrás levantado y una mano tras la espalda: espera con ganas de que pase algo.",
+  "estado": "visto en hoja",
+  "firmas": []
+ },
+ {
+  "id": "POS-espera-2-aire",
+  "para": [
+   "tin",
+   "tan"
+  ],
+  "emocion": null,
+  "intensidad": null,
+  "pose": {
+   "t": 5,
+   "c": 2,
+   "aF": [
+    9,
+    28
+   ],
+   "aB": [
+    -23,
+    -66
+   ],
+   "lF": [
+    6,
+    -2
+   ],
+   "lB": [
+    -22,
+    -14
+   ],
+   "col": -8,
+   "cad": -6,
+   "hom": 6,
+   "est": 1.015,
+   "pie": {
+    "lB": 28
+   }
+  },
+  "cara": "curiosidad",
+  "ciclo": null,
+  "nota": "Clave de aire de la espera 2.",
+  "estado": "visto en hoja",
+  "firmas": []
+ },
+ {
+  "id": "CIC-espera-1",
+  "para": [
+   "tin",
+   "tan"
+  ],
+  "emocion": null,
+  "intensidad": null,
+  "pose": null,
+  "cara": null,
+  "ciclo": {
+   "claves": [
+    "POS-espera-1",
+    "POS-espera-1-aire"
+   ],
+   "periodo_f": [
+    75,
+    105
+   ],
+   "amplitud": [
+    0.6,
+    1.0
+   ]
+  },
+  "nota": "Respiración de la espera 1. Tin respira más corto que Tan (cadencia como carácter): él hacia el mínimo del periodo, ella hacia el máximo.",
+  "estado": "visto en hoja",
+  "firmas": []
+ },
+ {
+  "id": "CIC-espera-2",
+  "para": [
+   "tin",
+   "tan"
+  ],
+  "emocion": null,
+  "intensidad": null,
+  "pose": null,
+  "cara": null,
+  "ciclo": {
+   "claves": [
+    "POS-espera-2",
+    "POS-espera-2-aire"
+   ],
+   "periodo_f": [
+    75,
+    105
+   ],
+   "amplitud": [
+    0.6,
+    1.0
+   ]
+  },
+  "nota": "Respiración de la espera 2, con un mecerse corto adelante y atrás.",
+  "estado": "visto en hoja",
+  "firmas": []
+ }
+]

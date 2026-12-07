@@ -1,0 +1,241 @@
+[
+ {
+  "id": "POS-vuelo-1",
+  "para": [
+   "tin",
+   "tan"
+  ],
+  "emocion": null,
+  "intensidad": null,
+  "pose": {
+   "t": 76,
+   "c": -46,
+   "aF": [
+    52,
+    70
+   ],
+   "aB": [
+    22,
+    50
+   ],
+   "lF": [
+    -84,
+    -90
+   ],
+   "lB": [
+    -72,
+    -80
+   ],
+   "col": -12,
+   "lar": {
+    "aF": 1.6
+   },
+   "mano": {
+    "aB": "abierta"
+   }
+  },
+  "cara": "concentrado",
+  "ciclo": null,
+  "nota": "Tendido, un brazo largo al frente por debajo de la cabeza y el otro bajo el pecho. Ningún brazo cruza la cara.",
+  "estado": "visto en hoja",
+  "firmas": []
+ },
+ {
+  "id": "POS-vuelo-2",
+  "para": [
+   "tin",
+   "tan"
+  ],
+  "emocion": null,
+  "intensidad": null,
+  "pose": {
+   "t": 68,
+   "c": -38,
+   "aF": [
+    44,
+    62
+   ],
+   "aB": [
+    34,
+    70
+   ],
+   "lF": [
+    -72,
+    -98
+   ],
+   "lB": [
+    -88,
+    -70
+   ],
+   "col": 4,
+   "mano": {
+    "aB": "abierta"
+   },
+   "lar": {
+    "aF": 1.35
+   }
+  },
+  "cara": "concentrado",
+  "ciclo": null,
+  "nota": "Segunda clave del vuelo: la columna ondula al otro lado y las piernas se cruzan.",
+  "estado": "visto en hoja",
+  "firmas": []
+ },
+ {
+  "id": "POS-vuelo-brazada",
+  "para": [
+   "tin",
+   "tan"
+  ],
+  "emocion": null,
+  "intensidad": null,
+  "pose": {
+   "t": 70,
+   "c": -40,
+   "aF": [
+    54,
+    74
+   ],
+   "aB": [
+    -28,
+    -52
+   ],
+   "lF": [
+    -70,
+    -76
+   ],
+   "lB": [
+    -92,
+    -100
+   ],
+   "col": -18,
+   "est": 1.05,
+   "lar": {
+    "aF": 1.75,
+    "aB": 1.3
+   },
+   "mano": {
+    "aF": "abierta",
+    "aB": "abierta"
+   }
+  },
+  "cara": "eureka",
+  "ciclo": null,
+  "nota": "Brazada: un brazo se estira al frente y el otro barre hacia atrás. Para ganar velocidad a la vista.",
+  "estado": "visto en hoja",
+  "firmas": []
+ },
+ {
+  "id": "POS-vuelo-mira",
+  "para": [
+   "tin",
+   "tan"
+  ],
+  "emocion": null,
+  "intensidad": null,
+  "pose": {
+   "t": 52,
+   "c": -64,
+   "aF": [
+    44,
+    72
+   ],
+   "aB": [
+    -34,
+    6
+   ],
+   "lF": [
+    -70,
+    -82
+   ],
+   "lB": [
+    -56,
+    -70
+   ],
+   "col": -8,
+   "mano": {
+    "aF": "abierta"
+   },
+   "lar": {
+    "aF": 1.3
+   }
+  },
+  "cara": "curiosidad",
+  "ciclo": null,
+  "nota": "Planea más erguido y levanta la cara para mirar algo que pasa arriba: para los datos y los guiños del camino.",
+  "estado": "visto en hoja",
+  "firmas": []
+ },
+ {
+  "id": "POS-vuelo-frena",
+  "para": [
+   "tin",
+   "tan"
+  ],
+  "emocion": null,
+  "intensidad": null,
+  "pose": {
+   "t": 12,
+   "c": -8,
+   "aF": [
+    80,
+    102
+   ],
+   "aB": [
+    62,
+    86
+   ],
+   "lF": [
+    48,
+    20
+   ],
+   "lB": [
+    26,
+    -6
+   ],
+   "col": -14,
+   "est": 0.97,
+   "mano": {
+    "aF": "abierta",
+    "aB": "abierta"
+   },
+   "lar": {
+    "aF": 1.5,
+    "aB": 1.4
+   }
+  },
+  "cara": "sorpresa",
+  "ciclo": null,
+  "nota": "Frena en el aire: el cuerpo se pone de pie, las palmas al frente a la altura del hombro (por debajo de la cara) y las piernas adelantadas.",
+  "estado": "visto en hoja",
+  "firmas": []
+ },
+ {
+  "id": "CIC-vuelo",
+  "para": [
+   "tin",
+   "tan"
+  ],
+  "emocion": null,
+  "intensidad": null,
+  "pose": null,
+  "cara": null,
+  "ciclo": {
+   "claves": [
+    "POS-vuelo-1",
+    "POS-vuelo-2"
+   ],
+   "periodo_f": [
+    18,
+    30
+   ],
+   "amplitud": [
+    0.6,
+    1.0
+   ]
+  },
+  "nota": "Vuelo de crucero: alterna las dos claves; la brazada entra como acento cada dos o tres vueltas, no en cada una.",
+  "estado": "visto en hoja",
+  "firmas": []
+ }
+]

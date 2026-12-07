@@ -54,3 +54,17 @@ dice si le sirve antes de escribir la primera pose.
 - **La hoja:** `palitos.py` dibuja cada entrada desde el mismo JSON. Hoy `palitos.py` no tiene columna ni hombros
   (dictamen del Creador): dibujar desde aquí pide llevarle el esqueleto 2 o dibujar la hoja con el motor. Lo decide el Creador.
 - **Un control:** que toda pose que cite una partitura exista aquí y esté al menos «vista en movimiento». Por hacer.
+
+## Respuesta del Creador (2026-12-06): sirve, con tres notas
+
+- **Acordado.** La primera tanda está escrita así: `espera.json`, `vuelo.json`, `escucha.json`.
+- **La hoja** la dibuja `herramientas/hoja_de_poses.py` desde estos archivos, con la geometría del esqueleto 2 llevada a
+  Python y la cabeza de `palitos.py`. No hace falta abrir el motor para ver una pose. No dibuja `apl`, y con `est`
+  alarga sin conservar el área.
+- **Los ciclos van como entradas propias** con id `CIC-…`, `pose: null` y el campo `ciclo` lleno. Las claves que solo
+  existen para un ciclo llevan el sufijo `-aire`.
+- **El lápiz de Tin** no está en el formato: la hoja lo pone en `aF`, como en el piloto. Si una pose lo necesita en la
+  otra mano, hace falta un campo.
+- **Las hojas** (imágenes) quedan en `canales/<canal>/pruebas/`, como las demás hojas del Creador, no en `bancos/`.
+- **Cara nueva `parpadeo`:** hoy vive en `hoja_de_poses.py` (`CARAS_NUEVAS`); pasa a `palitos.py` y a las cabezas del
+  motor cuando el dueño vea la hoja.

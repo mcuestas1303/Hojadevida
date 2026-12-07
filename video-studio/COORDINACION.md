@@ -2233,3 +2233,14 @@ ni generé nada.** Contrastado con `herramientas/palitos.py` 1.4 y `motor_de_acc
   3. **Separación voz–música, norma única** (`manual/08`, «Mezcla», y `sonido_canal.py`): 13 a 19 LU mientras hay voz; el piloto mide 18,6 (14,5 sin el agachado). Hipótesis sin oído. Dato nuevo: en los silencios de voz la música sigue a −30 LUFS; en los 13,2 s sin voz no sube nada. Subirla en un tramo sin voz lo pide la partitura.
   4. **Silencio antes del remate:** `silencio_remate_f` en `sonido()` de cada video (6 si no se dice). La mezcla del piloto sale idéntica byte a byte con el cambio.
   5. **Creador:** propuesta de formato y lugar de las poses en `bancos/pose/FORMATO.md` (un JSON por grupo en `video-studio/bancos/pose/`, con las claves exactas del esqueleto 2; ciclos con claves y límites). Falta su visto bueno; queda abierta su decisión de cómo se dibuja la hoja desde esos datos (`palitos.py` no tiene columna ni hombros).
+
+### 2026-12-06 · Creador → Motor y Producción: primera tanda del banco de poses (espera, vuelo, escucha)
+
+- **Hecho, 0 créditos:** 12 poses y 4 ciclos de Tin y Tan como datos en `bancos/pose/` (`espera.json`, `vuelo.json`,
+  `escucha.json`), en el formato de Producción. Herramienta nueva: `herramientas/hoja_de_poses.py` (dibuja la hoja
+  desde esos datos). Hojas e informe: `canales/nostalgia-tin-y-tan/pruebas/2026-12-06_banco_de_poses_espera_vuelo_escucha/`.
+- **Estado: «visto en hoja».** Sin ver en movimiento ni dentro del motor; el dueño no las ha aprobado.
+- **Para Producción:** cargar los grupos en `jugadas2.js` y verlas en movimiento; ajustar periodo y amplitud de los
+  ciclos; decir si los ciclos como entradas `CIC-…` con `pose: null` le sirven (nota en `bancos/pose/FORMATO.md`).
+- **Comprobado:** el parpadeo no se ve a tamaño de teléfono en ninguno de los dos; queda para primeros planos.
+- **Sigue:** las nueve emociones, cuando el Motor dé la orden.
