@@ -82,18 +82,19 @@ el asalto que no se gana.
 | 1 | […] | […] | […] | […] | […] | […] | B1, B2 |
 
 Reglas del acto: las cifras que fije la orden (A15; si la orden y `PARAMETROS.md` no dicen lo mismo, vuelve al Motor),
-y **ninguna sola**: la voz dice la equivalencia y la cifra exacta va en tarjeta (sección 3b) · empieza en desventaja y se gana el final · el paso al acto siguiente
+y **ninguna sola**: la voz dice la equivalencia; las cifras exactas van en la descripción y en pantalla solo la protagonista, donde rija A15 (sección 3b) · empieza en desventaja y se gana el final · el paso al acto siguiente
 tiene causa visible (el portal o una consecuencia del golpe) · la pista del universo que paga y la que siembra, con
 segundo y zona de pantalla.
 
 ### 3b. Dato palpable: una fila por cifra (método 1, sección 2d)
 
-| Parada o acto | Cifra exacta (tarjeta) | Equivalencia que dice la voz (segunda persona, línea n.º) | Supuesto escrito en la tarjeta | Fila de la hoja de hechos (cuenta y fuente) |
-|---|---|---|---|---|
-| […] | […] | «[…]» o «solo tarjeta» | […] o «ninguno» | […] |
+| Parada o acto | Cifra exacta (va en la descripción) | Equivalencia que dice la voz (segunda persona, línea n.º; ¿lleva número de escala humana?) | Supuesto (va en la descripción) | ¿Es la cifra protagonista? (la única escrita en pantalla, donde rija A15) | Fila de la hoja de hechos (cuenta y fuente) |
+|---|---|---|---|---|---|
+| […] | […] | «[…]» o «sin voz» | […] o «ninguno» | sí / no | […] |
 
 Nunca «tu ciudad» ni nada que suponga quién mira. Como mucho una equivalencia dicha por parada y un solo referente por
-tramo de subida. La cuenta es del Motor: si falta, se pide; el Generador no calcula equivalencias nuevas.
+tramo de subida. En pantalla no hay más tarjeta de cifra que la protagonista; cifras exactas, supuestos y fuentes van
+en la descripción (`publicacion.md`). La cuenta es del Motor: si falta, se pide; el Generador no calcula equivalencias nuevas.
 
 ## 4. Los bloques (la unidad de producción)
 

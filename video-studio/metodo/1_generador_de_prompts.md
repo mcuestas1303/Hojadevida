@@ -85,13 +85,16 @@ orden no la trae, se le pide al Motor.
 | Dónde | Qué va | Cómo |
 |---|---|---|
 | **Voz** | La **equivalencia**, no la cifra | En segunda persona («you'd be flying for…»), con un referente que cualquiera lleva encima (su vida, su mano, un vuelo, una caminata). Nunca «tu ciudad» ni nada que suponga quién mira. Como mucho una por parada; un solo referente por tramo de subida |
-| **Tarjeta** | La **cifra exacta** y el **supuesto** de la equivalencia | Texto exacto en `datos` de la receta, atado a la línea de voz o al golpe. Si la equivalencia depende de un supuesto nuestro (velocidad del avión, del paso, tamaño del objeto), el supuesto va escrito en la tarjeta: así la frase es cierta para cualquiera |
+| **Descripción del video** | Las **cifras exactas**, los **supuestos** de cada equivalencia y las **fuentes** | En `publicacion.md`, una línea por cifra. Si la equivalencia depende de un supuesto nuestro (velocidad del avión, del paso, tamaño del objeto), el supuesto va escrito ahí: así la frase es cierta para cualquiera |
+| **Pantalla** | Solo la **cifra protagonista**, donde rija A15 (`PARAMETROS.md`: una cifra por video, dicha y puesta en pantalla; ninguna otra escrita) | Texto exacto en `datos` de la receta. Ninguna otra tarjeta lleva cifra; las demás tarjetas, si las hay, son de palabras |
 | **Hoja de hechos** (del Motor) | La **cuenta** y la **fuente** | El Generador no hace cuentas nuevas: usa las del anexo de la orden. Si falta una equivalencia o su cuenta, se le pide al Motor (bifurcación «un dato»): bloquea |
 | **`partitura.json`** | `dato.cifra` y `dato.equivalencia` del tramo | Con cifra y sin equivalencia, `validar_prompt.py` da error |
 
-Una cifra que la orden manda solo a tarjeta (sin voz) lleva igual su comparación en la tarjeta. Cuántas cifras lleva
-el video lo fija la orden; si la orden y `PARAMETROS.md` (A15) no dicen lo mismo, se le devuelve al Motor: el
-Generador no elige entre los dos.
+Corregido el 2026-12-08 (el Motor resolvió el choque: manda A15): antes esta sección mandaba la cifra exacta y el
+supuesto a una tarjeta por cifra. Una comparación dicha puede llevar un número de escala humana (días, años, horas);
+la voz no dice cifras que no se puedan sentir. Cuál es la cifra protagonista y qué comparaciones llevan número lo
+fija la orden; donde A15 no rija (otro canal, otra línea), manda el `PARAMETROS.md` de ese canal. Si la orden y
+`PARAMETROS.md` no dicen lo mismo, se le devuelve al Motor: el Generador no elige entre los dos.
 
 ## 3. El entregable: el paquete de prompt
 
@@ -102,8 +105,8 @@ Generador no elige entre los dos.
 | P3 | Ficha técnica (rúbrica) | `02_prompt/ficha_tecnica.md` | Sí |
 | P4 | Partitura emocional (reemplaza al perfil emocional; dueño, 2026-12-07): la curva tramo por tramo y su copia para programas. `validar_prompt.py` las exige llenas y con los mismos tramos; si la orden no trae la curva pedida ni los topes, se le piden al Motor | `02_prompt/partitura_emocional.md`, `02_prompt/partitura.json` | Sí |
 | P5 | Prompt validado | `02_prompt/prompt.md` | Sí |
-| P6 | Publicación: título con su ficha, descripción con fuentes, portada, **miniatura propia definida** (formato, texto, imagen, porqué y métrica; nunca «un fotograma del video» con subtítulo), etiquetas | `publicacion.md`, `ficha.json` | Sí |
-| P7 | Guion de voz y subtítulos (idioma del canal y traducción): guion entero para un solo pedido, voces, un estilo por línea igual al de la partitura, líneas de 2 s o más (2c); por cada cifra, su equivalencia dicha y su tarjeta con el supuesto (2d) | dentro de la dirección y en `voz` y `datos` de la receta; `subtitulos_*.srt` los hace producción | Sí |
+| P6 | Publicación: título con su ficha, descripción con fuentes, portada, **miniatura propia definida** (formato, texto, imagen, porqué y métrica; nunca «un fotograma del video» con subtítulo), etiquetas; la descripción lleva las cifras exactas, los supuestos de cada equivalencia y las fuentes (2d) | `publicacion.md`, `ficha.json` | Sí |
+| P7 | Guion de voz y subtítulos (idioma del canal y traducción): guion entero para un solo pedido, voces, un estilo por línea igual al de la partitura, líneas de 2 s o más (2c); por cada cifra, su equivalencia dicha; en pantalla solo la cifra protagonista (2d) | dentro de la dirección y en `voz` y `datos` de la receta; `subtitulos_*.srt` los hace producción | Sí |
 | P8 | Lista de piezas: qué se reutiliza de la biblioteca, qué se adapta, qué se construye, con quién lo hace | tabla en el brief | Sí |
 | P9 | Pedidos abiertos a otras conversaciones y su estado | `COORDINACION.md` | Sí, si alguno bloquea |
 | P10 | Definición de generación, si alguna pieza se genera con créditos: modelo, imagen de arranque, costo cotizado | `03_keyframes/definicion.md` | Solo si hay generación |
@@ -154,7 +157,7 @@ publicar, la fila del video en la lectura de estadísticas lleva su estilo, para
 ## 6. Lo que este método pide y ningún programa comprueba (se revisa a mano y se dice en la entrega)
 
 Que el estilo de cada línea de la receta sea el mismo de la partitura y que esté en inglés · que la equivalencia esté
-en segunda persona y lleve su tarjeta con el supuesto (el validador solo ve que exista en `partitura.json`) · que la
+en segunda persona, que las cifras exactas, supuestos y fuentes estén en la descripción y que en pantalla no haya más cifra que la protagonista (el validador solo ve que la equivalencia exista en `partitura.json`) · que la
 cuenta de la equivalencia sea la de la hoja de hechos · que el texto de voz no lleve secretos del universo ni datos
 personales (2c, punto 6; la lista de palabras es privada y `armar_prompt.py` no existe todavía) · la duración real de
 cada línea (el validador la estima por palabras; la mide Producción sobre la toma) · que las lecturas de Studio del
