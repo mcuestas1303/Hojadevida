@@ -2648,3 +2648,14 @@ Leída entera (`partitura.json`). Hechos de la voz comprobados contra el anexo A
 4. **Brief:** forma de contar = suspenso (A16), con la forma del video anterior.
 **Confirmado:** cantidades con letras en los subtítulos; Júpiter y Oort sin número; «Subscribe» se queda en el tramo 10.
 **Aviso de voz:** el guion entero nunca se probó en un pedido; por bloques son cuatro, el tope, sin ninguno de sobra.
+
+### 2026-12-08 — Producción: partitura de la v2 corregida contra la orden v1.2 (sección 5b); lista para el Generador
+
+Mismas rutas (`02_prompt/partitura_emocional.md` y `partitura.json` del proyecto del piloto). Vuelta de 48 mil tokens y 3 min; 0 créditos, 0 pedidos de voz.
+
+- **Forma:** 13 tramos contiguos, 2592 fotogramas (86,4 s); 20 líneas, 211 palabras, todas de 9 o más; plano final de 207. `voz_gemini.py --en-seco` sin errores. Los ocho pedidos del canal declarados por tramo y en la raíz (`pedidos_canal`): el control nuevo de `control_previo.py` no encuentra ninguno faltante.
+- **Cambios:** tramo 9 sin año ni cifra («…then Laniakea, the supercluster around us.»; «supercluster» viene de la voz de la v1, **sin comprobar contra la hoja de hechos**); tramo 11 con dos tamaños (`sujeto_alto_pct` [18, 52]: primero abierto, después la reacción) y con el choque del rival contra la hoja y su implosión antes de la voz y la cifra; fuego y humo en los tramos 4, 5 y 7; técnica nombrada en cada tramo.
+- **Cruce de portal (A17): uno, en el tramo 10, fotograma 1740** (`cruce_de_portal_f`). Tan dobla la hoja para que la galaxia quepa en una mano y Tin, Tan y el rival la cruzan a la vista: entran como recortes de cartón sobre fondo real y salen en trazo de cuaderno, con el mismo diseño. Decisión del director creativo (causa en la historia, cae en el tramo que frena, deja limpio el remate). Hipótesis: nadie lo ha visto.
+- **Consecuencia para el motor, medida leyendo el código:** el motor dibuja hoy a los personajes con UNA técnica (trazo); fuego, humo, marcas que se quedan e implosión ya existen. Faltan dos construcciones: la segunda técnica de personaje (recorte de cartón, mismo diseño) y la jugada de cruce por doblez. La estimación de máquina dada al Motor contaba solo la jugada de cruce; con la segunda técnica sube y no está medida.
+- **Sigue pendiente de otros:** poses de emoción, moneda y caminata (Creador); fondo sostenido y sonidos de doblez, choque contra la hoja, moneda y pasos (Producción, con la pieza).
+
