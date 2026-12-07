@@ -3,14 +3,131 @@
  "version": 2,
  "fps": 30,
  "titulo_de_trabajo": "Size Comparison of the Universe",
- "orden": "comercial/2026-12-08_orden_piloto_universo_v2.md (v1.1)",
+ "orden": "comercial/2026-12-08_orden_piloto_universo_v2.md (v1.2)",
+ "forma_de_contar": {
+  "esta_pieza": "suspenso",
+  "video_anterior": "short 5: pregunta con la respuesta delante"
+ },
+ "cruce_de_portal_f": 1740,
+ "cruce_de_portal": {
+  "tramo": 10,
+  "de": "real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón; Tin, Tan y el rival como recortes de cartón",
+  "a": "cuaderno dibujado: mundo a lápiz sobre la hoja; Tin, Tan y el rival en trazo de cuaderno, con el mismo diseño, colores y proporciones",
+  "quienes_cruzan_a_la_vista": [
+   "tin",
+   "tan",
+   "rival"
+  ],
+  "cambia": "cómo están dibujados el mundo y los personajes",
+  "no_cambia": "el diseño de los personajes: forma, colores y proporciones",
+  "como": "doblez de la hoja, sin luz ni destello",
+  "nota": "objetivo; el fotograma final sale de la toma de voz"
+ },
+ "pedidos_canal": {
+  "A4": {
+   "tramos": [
+    4,
+    5,
+    7
+   ],
+   "como": "Fuego y humo: llamas y humo del Sol (4) y de la estrella gigante (5); humo de tinta del rival al crecer (5 y 7)"
+  },
+  "A5": {
+   "tramos": [
+    11
+   ],
+   "como": "Choque: en el remate el rival choca contra la hoja del cuaderno; la hoja se arruga y lo dibujado tiembla (11)"
+  },
+  "A6": {
+   "tramos": [
+    5,
+    11
+   ],
+   "como": "Onda hacia afuera cuando el rival crece (5); implosión del rival al ceder en el remate (11). Sin destello"
+  },
+  "A7": {
+   "tramos": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    11
+   ],
+   "como": "Un efecto de sonido por golpe, pegado a su fotograma, nunca adelantado; confirmado en todos los tramos con golpe"
+  },
+  "A8": {
+   "tramos": [
+    11,
+    12,
+    13
+   ],
+   "como": "La marca del choque y el pliegue del doblez se quedan en la hoja (11 y 12) y el plano final muestra el daño acumulado (13)"
+  },
+  "A16": {
+   "tramos": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "como": "Forma de contar: suspenso. La respuesta se retiene desde el fotograma 0 y cada parada la acerca. El video anterior (short 5) usó «pregunta con la respuesta delante»"
+  },
+  "A17": {
+   "tramos": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "como": "Un solo cruce, en f1740 (tramo 10): Tan dobla la hoja y Tin, Tan y el rival cruzan a la vista: entran como recortes de cartón sobre fondo real y salen en trazo de cuaderno, sin cambiar de diseño. Cada tramo nombra la técnica del mundo y de los personajes"
+  },
+  "A18": {
+   "tramos": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "como": "La columna Imagen de cada tramo dice qué muestra la imagen que la voz no dice"
+  }
+ },
  "pregunta_abierta": "If our galaxy fit in your hand, how big is everything we can see?",
  "en_juego": "Cada escala que no se puede sentir hace crecer al rival; cada equivalencia que se siente lo achica.",
  "corazon": "El universo deja de ser una lista de números cuando cabe en tu mano.",
  "pago": "Una moneda en tu mano y una caminata de casi cuatro horas.",
  "duracion_objetivo": {
-  "fotogramas": 2577,
-  "segundos": 85.9,
+  "fotogramas": 2592,
+  "segundos": 86.4,
   "nota": "objetivo; los tiempos finales salen de la toma de voz, que va antes del render"
  },
  "claves": {
@@ -65,7 +182,7 @@
    ],
    "fotogramas": [
     1695,
-    2577
+    2592
    ]
   }
  ],
@@ -146,6 +263,13 @@
     "GES-tan-E09-3 (pregunta con la mano abierta hacia cámara)"
    ],
    "sujeto_alto_pct": 50,
+   "tecnica": "real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón; Tin, Tan y el rival como recortes de cartón",
+   "pedidos_canal": [
+    "A16",
+    "A17",
+    "A18"
+   ],
+   "imagen_dice": "la mano abierta de Tan, vacía: el lugar donde al final va a caber la galaxia",
    "dato": {
     "cifra": null,
     "equivalencia": null
@@ -206,6 +330,14 @@
     "GES-tin-E02-4 (rebote y torso hacia el objeto)"
    ],
    "sujeto_alto_pct": 38,
+   "tecnica": "real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón; Tin, Tan y el rival como recortes de cartón",
+   "pedidos_canal": [
+    "A7",
+    "A16",
+    "A17",
+    "A18"
+   ],
+   "imagen_dice": "el rival perdiendo un escalón de tamaño en el momento en que la Tierra queda abajo: la regla se ve cumplirse",
    "dato": {
     "cifra": "40 075 km de contorno (solo en la descripción)",
     "equivalencia": "dar la vuelta sin parar en un avión de línea: casi dos días"
@@ -256,6 +388,14 @@
     "rival empuja a Tin en vuelo (el banco lo tiene contra Tan y de pie)"
    ],
    "sujeto_alto_pct": 35,
+   "tecnica": "real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón; Tin, Tan y el rival como recortes de cartón",
+   "pedidos_canal": [
+    "A7",
+    "A16",
+    "A17",
+    "A18"
+   ],
+   "imagen_dice": "el rival estorbando en pleno vuelo mientras pasan objetos reales del camino, que nadie nombra",
    "dato": {
     "cifra": null,
     "equivalencia": null
@@ -302,7 +442,8 @@
      "SFX-GOLPE-empuje",
      "SFX-GOLPE-jab",
      "SFX-GOLPE-gancho",
-     "SFX-ANTICIPA-silbido_sube"
+     "SFX-ANTICIPA-silbido_sube",
+     "SFX-AMBIENTE-fuego_crece"
     ],
     "silencio_s": 0,
     "nota": "ninguno escrito; pausa del golpe SFX-SIL-1"
@@ -313,9 +454,19 @@
     "POS-escucha-asiente"
    ],
    "gesto_falta_en_el_banco": [
-    "GES-tan-E08-4 (puño arriba, 12 fotogramas sostenidos)"
+    "GES-tan-E08-4 (puño arriba, 12 fotogramas sostenidos)",
+    "llamas y humo del Sol sobre lámina, legibles en un celular"
    ],
    "sujeto_alto_pct": 35,
+   "tecnica": "real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón; Tin, Tan y el rival como recortes de cartón",
+   "pedidos_canal": [
+    "A4",
+    "A7",
+    "A16",
+    "A17",
+    "A18"
+   ],
+   "imagen_dice": "la Tierra de cartón al lado de Júpiter y luego Júpiter vuelto un punto junto al Sol, con sus llamas: cuánto más ancho es cada uno, sin número",
    "dato": {
     "cifra": "Júpiter 11 veces y Sol unas 109 veces el ancho de la Tierra (solo en la descripción)",
     "equivalencia": "Júpiter: semanas, no días, en el mismo avión (sin número). Sol: más de seis meses sin aterrizar"
@@ -360,7 +511,9 @@
     "fondo": true,
     "efectos": [
      "SFX-GOLPE-golpe_grave",
-     "SFX-CAIDA-caida"
+     "SFX-CAIDA-caida",
+     "SFX-REMATE-explosion (corta y baja, para la onda)",
+     "SFX-AMBIENTE-fuego_crece"
     ],
     "silencio_s": 0,
     "nota": "ninguno escrito; la música se corta 9 a 15 fotogramas en la ruptura, el fondo sigue"
@@ -371,9 +524,22 @@
    ],
    "gesto_falta_en_el_banco": [
     "GES-tin-E04-4 (salto atrás en 2 a 4 fotogramas)",
-    "rival crece por escalón a ≈ 1,4 dentro del plano"
+    "rival crece por escalón a ≈ 1,4 dentro del plano",
+    "onda hacia afuera del rival al crecer",
+    "humo de tinta del rival",
+    "llamas y humo de la estrella sobre lámina"
    ],
    "sujeto_alto_pct": 50,
+   "tecnica": "real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón; Tin, Tan y el rival como recortes de cartón",
+   "pedidos_canal": [
+    "A4",
+    "A6",
+    "A7",
+    "A16",
+    "A17",
+    "A18"
+   ],
+   "imagen_dice": "el Sol vuelto un punto junto a la estrella y el rival creciendo con una onda y humo de tinta: la causa (la regla falló) y el efecto en el mismo plano",
    "dato": {
     "cifra": "unas 2 000 veces el ancho del Sol, ESO 2024 (solo en la descripción)",
     "equivalencia": "en el mismo avión no vivirías para terminar una vuelta (sin número)"
@@ -431,6 +597,14 @@
    ],
    "gesto_falta_en_el_banco": [],
    "sujeto_alto_pct": 40,
+   "tecnica": "real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón; Tin, Tan y el rival como recortes de cartón",
+   "pedidos_canal": [
+    "A7",
+    "A16",
+    "A17",
+    "A18"
+   ],
+   "imagen_dice": "la sonda cruzando sola y pequeña, y el rival que recibe el golpe sin achicarse: la regla nueva todavía no alcanza",
    "dato": {
     "cifra": "unas 122 veces la distancia Sol–Tierra, NASA (solo en la descripción)",
     "equivalencia": "si hubieras nacido el día en que despegó la Voyager 1, tendrías casi 35 años cuando cruzó"
@@ -474,7 +648,8 @@
     "musica": "MUS-E14-2",
     "fondo": true,
     "efectos": [
-     "SFX-MATERIAL-trazo_de_lapiz"
+     "SFX-MATERIAL-trazo_de_lapiz",
+     "SFX-AMBIENTE-chispas (muy bajo, para el humo)"
     ],
     "silencio_s": 0,
     "nota": "ninguno escrito; es el tramo más callado, el fondo no se apaga"
@@ -488,6 +663,14 @@
     "rival en 1,5"
    ],
    "sujeto_alto_pct": 20,
+   "tecnica": "real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón; Tin, Tan y el rival como recortes de cartón",
+   "pedidos_canal": [
+    "A4",
+    "A16",
+    "A17",
+    "A18"
+   ],
+   "imagen_dice": "la nube hecha de puntos, no de línea continua: es una hipótesis, nadie la ha visto; y el rival en su tamaño máximo, humeando quieto",
    "dato": {
     "cifra": "nunca observada, NASA (solo en la descripción)",
     "equivalencia": "nadie vivo hoy verá llegar esa sonda (sin número)"
@@ -547,6 +730,14 @@
     "GES-tin-E08-4 (puño arriba tras el combo)"
    ],
    "sujeto_alto_pct": 42,
+   "tecnica": "real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón; Tin, Tan y el rival como recortes de cartón",
+   "pedidos_canal": [
+    "A7",
+    "A16",
+    "A17",
+    "A18"
+   ],
+   "imagen_dice": "la galaxia entera a medio cuadro y los tres diminutos delante; el rival cede un escalón justo cuando la frase termina",
    "dato": {
     "cifra": "más de 100 000 años luz de ancho, NASA (solo en la descripción)",
     "equivalencia": "ni a la velocidad de la luz: más de mil vidas como la tuya"
@@ -574,7 +765,7 @@
    "golpes_10s": 13,
    "voz": {
     "quien": "tin",
-    "texto": "Past our neighbors, the Local Group; then Laniakea, as mapped in 2014.",
+    "texto": "Past our neighbors, the Local Group; then Laniakea, the supercluster around us.",
     "estilo": "fast, breathless",
     "banco": "VOZ-E02-4"
    },
@@ -597,9 +788,17 @@
    ],
    "gesto_falta_en_el_banco": [],
    "sujeto_alto_pct": 35,
+   "tecnica": "real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón; Tin, Tan y el rival como recortes de cartón",
+   "pedidos_canal": [
+    "A7",
+    "A16",
+    "A17",
+    "A18"
+   ],
+   "imagen_dice": "la Vía Láctea como un punto entre sus vecinas y luego un hilo entre miles: dos saltos de escala que la voz solo nombra",
    "dato": {
     "cifra": null,
-    "equivalencia": "sin número en la voz: se cuenta con la imagen lado a lado; «about 100 Milky Ways» y «about 50 Local Groups» van solo en la descripción; 2014 es la fecha del mapa"
+    "equivalencia": "sin número ni año en la voz: se cuenta con la imagen lado a lado; «about 100 Milky Ways», «about 50 Local Groups» y la fecha del mapa van solo en la descripción"
    },
    "medida": {
     "produccion": "M1, M4 (ráfaga de 12 o más por 10 s) y M14",
@@ -633,7 +832,8 @@
     "fondo": true,
     "efectos": [
      "SFX-MATERIAL-moneda",
-     "SFX-SUBIDA-subida"
+     "SFX-SUBIDA-subida",
+     "SFX-MATERIAL-doblez_de_papel"
     ],
     "silencio_s": 0,
     "nota": "ninguno escrito aquí; el silencio total va al abrir el tramo 11"
@@ -645,15 +845,25 @@
    ],
    "gesto_falta_en_el_banco": [
     "GES-tan-E10-3 con la moneda dibujada en la mano abierta",
-    "rival quieto en ≈ 1,25, atrás"
+    "rival quieto en ≈ 1,25, atrás",
+    "cruce de técnica por doblez de la hoja (el portal no está construido)",
+    "Tin, Tan y el rival en dos técnicas con el mismo diseño: recorte de cartón y trazo de cuaderno",
+    "la transición de los tres al cruzar el doblez"
    ],
    "sujeto_alto_pct": 55,
+   "tecnica": "hasta f1740, real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón; Tin, Tan y el rival como recortes de cartón. En f1740 los tres cruzan a la vista el doblez de la hoja. Desde ahí, cuaderno dibujado: mundo a lápiz sobre la hoja; Tin, Tan y el rival en trazo de cuaderno, con el mismo diseño, colores y proporciones",
+   "pedidos_canal": [
+    "A16",
+    "A17",
+    "A18"
+   ],
+   "imagen_dice": "la hoja que se dobla y deja a los tres dentro del cuaderno, y la galaxia entera convertida en una moneda sobre la palma",
    "dato": {
     "cifra": null,
     "equivalencia": null
    },
    "medida": {
-    "produccion": "M6, M9 y M10",
+    "produccion": "M6, M9 y M10, comprobar_destellos sin avisos en el cruce",
     "publico": "suscriptores por mil vistas; retención del tramo; inicio del bloque 4"
    },
    "fundamento": "E10 (manual/15): se sabe qué viene y no cómo; subida corta y silencio antes del dato. Orden, sección 3: todo 5 va precedido de un tramo que frena. Segunda y última apuesta (módulo 2.1, regla 4)."
@@ -662,7 +872,7 @@
    "n": 11,
    "fotogramas": [
     1860,
-    2100
+    2115
    ],
    "bloque": 4,
    "parada": "10 universo observable (remate)",
@@ -672,7 +882,7 @@
    "emocion": "E05",
    "intensidad": 5,
    "ritmo": "frena casi a cero",
-   "golpes_10s": 1,
+   "golpes_10s": 2,
    "voz": {
     "quien": "tin",
     "texto": "Everything we can see: about twenty kilometers. Almost four hours on foot.",
@@ -685,6 +895,8 @@
     "efectos": [
      "SFX-SIL-2",
      "SFX-REMATE-remate",
+     "SFX-MATERIAL-choque_contra_la_hoja",
+     "SFX-REMATE-implosion",
      "SFX-PASOS_Y_ROCE-pasos"
     ],
     "silencio_s": 1.5,
@@ -695,16 +907,32 @@
    ],
    "gesto_falta_en_el_banco": [
     "GES-tin-E05-5 y GES-tan-E05-5 (cabeza +25°, brazos flojos, medio paso atrás lento)",
-    "rival diminuto y quieto",
+    "rival que implosiona y queda diminuto y quieto",
+    "marca de choque en la hoja que se queda hasta el final",
     "figura que camina en estilo cuaderno"
    ],
-   "sujeto_alto_pct": 18,
+   "sujeto_alto_pct": [
+    18,
+    52
+   ],
+   "sujeto_alto_nota": "primero abierto al 18 % (el remate, la escala, la cifra y la caminata); después la reacción de Tin y Tan al 52 %, durante el silencio de voz que sigue a la cifra",
+   "tecnica": "cuaderno dibujado: mundo a lápiz sobre la hoja; Tin, Tan y el rival en trazo de cuaderno, con el mismo diseño, colores y proporciones",
+   "pedidos_canal": [
+    "A5",
+    "A6",
+    "A7",
+    "A8",
+    "A16",
+    "A17",
+    "A18"
+   ],
+   "imagen_dice": "la distancia dibujada a escala de la moneda y una figura a lápiz que la cruza paso a paso; el rival, implosionado, cabe detrás de la moneda",
    "dato": {
     "cifra": "≈ 20 km (18,4 km con 92 mil millones de años luz, moneda de 2 cm y galaxia de 100 000 años luz)",
     "equivalencia": "si toda la galaxia fuera una moneda en tu mano: casi cuatro horas caminando para cruzarlo"
    },
    "medida": {
-    "produccion": "M1 (plano más largo), M6, M10 y M14",
+    "produccion": "M1 (plano más largo), M6 (dos tamaños), M10, M14 y comprobar_destellos sin avisos",
     "publico": "retención al remate; compartidos; se quedó a mirar"
    },
    "fundamento": "E05 (manual/15): revelación demorada de algo mayor de lo apostado, comparada con algo propio; frase corta y lenta, pausa después de la cifra. Reglas 4 y 10 del estudio del nicho. Hipótesis: ninguna fuente dice cuánto asombro hace falta."
@@ -712,8 +940,8 @@
   {
    "n": 12,
    "fotogramas": [
-    2100,
-    2370
+    2115,
+    2385
    ],
    "bloque": 4,
    "parada": "cierre con voz",
@@ -763,6 +991,14 @@
     "GES-tin-E31-3 y GES-tan-E31-3 (la misma pose desfasada 2 a 3 fotogramas, hombro con hombro)"
    ],
    "sujeto_alto_pct": 50,
+   "tecnica": "cuaderno dibujado: mundo a lápiz sobre la hoja; Tin, Tan y el rival en trazo de cuaderno, con el mismo diseño, colores y proporciones",
+   "pedidos_canal": [
+    "A8",
+    "A16",
+    "A17",
+    "A18"
+   ],
+   "imagen_dice": "la marca del choque y el doblez de la hoja siguen ahí, y el rival pequeño no se ha ido: nada se borra",
    "dato": {
     "cifra": null,
     "equivalencia": null
@@ -776,8 +1012,8 @@
   {
    "n": 13,
    "fotogramas": [
-    2370,
-    2577
+    2385,
+    2592
    ],
    "bloque": 4,
    "parada": "plano final",
@@ -803,9 +1039,18 @@
     "CIC-vuelo"
    ],
    "gesto_falta_en_el_banco": [
-    "lanzamiento del lápiz de Tan en plano abierto"
+    "lanzamiento del lápiz de Tan en plano abierto",
+    "la hoja con su daño visible durante la rampa de alejamiento"
    ],
    "sujeto_alto_pct": 15,
+   "tecnica": "cuaderno dibujado: mundo a lápiz sobre la hoja; Tin, Tan y el rival en trazo de cuaderno, con el mismo diseño, colores y proporciones",
+   "pedidos_canal": [
+    "A8",
+    "A16",
+    "A17",
+    "A18"
+   ],
+   "imagen_dice": "la hoja entera con su daño acumulado alejándose, y los dos que siguen el lápiz con el cuerpo",
    "dato": {
     "cifra": null,
     "equivalencia": null
