@@ -2321,3 +2321,11 @@ Por la decisión del dueño de hoy (`REGLAS_CEREBRO.md`, 2026-12-07: la partitur
 Cita en `REGLAS_CEREBRO.md` (2026-12-08). Para Producción y diseño de sonido: la voz se pedirá por pasajes, no por
 frases sueltas, y con un tipo de voz según el video. Nombró ElevenLabs como referencia; **no hay sí para gastar ni
 cuenta abierta**. La voz de Tin y Tan sigue sin decidir.
+
+### 2026-12-08 — Motor: el dueño autoriza una prueba de voz en ElevenLabs (plan gratuito)
+
+Cita en `REGLAS_CEREBRO.md` (2026-12-08, segunda entrada). La cuenta se abre con la cuenta de Google del dueño y la
+valida él. **Para Producción y diseño de sonido:** cuando la cuenta exista, la prueba es un pasaje entero de Tin y Tan
+(no frases sueltas), con voz de tipo «locutor / narrador», medido con `medir_voz.py` y con la misma vara que el
+piloto. Plan gratuito: sin licencia comercial, así que **no se publica** nada de esa prueba. Pagar un plan no está
+autorizado. La voz definitiva de Tin y Tan sigue sin decidir hasta oír la prueba.

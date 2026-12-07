@@ -778,3 +778,17 @@ promocional…), no una sola para todo. **No autoriza gasto ni abrir cuentas:** 
 el dueño. **Cómo aplicarlo:** en la orden, la voz se pide por pasajes y no por frases sueltas (en el piloto fueron 22
 líneas generadas una a una, 16 de menos de 1,5 s); el banco de voz (`manual/16`, sección B) añade el tipo de video
 como campo; la comparación de motores de voz (`estudios/2026-12-05_alternativas_de_voz.md`) se rehace con esta vara.
+
+### 2026-12-08 — Voz con tinte de locutor y sí a la prueba en ElevenLabs (dueño, al Motor)
+
+Textual: «1 no te lo puedo pasar porq es un video institucional pero lo que busca el es generar una voz con tinte de
+locutor. 2 si, abrirá con la cuenta de google cuando pida la validacion voy a hacerlo».
+
+- **1 · El video del amigo no se puede medir** (es institucional, no se comparte). Queda la descripción: voz **con
+  tinte de locutor**. La vara de la voz narrada se mide entonces en referencias públicas, no en ese video.
+- **2 · Autorizado:** una **prueba** de voz en ElevenLabs, con cuenta abierta con la cuenta de Google del dueño; la
+  validación la hace él. **Lectura del Motor (interpretación):** el sí cubre abrir la cuenta y probar; **no** cubre
+  pagar un plan. La prueba se hace en el plan gratuito (precio leído en elevenlabs.io/pricing el día de esta entrada:
+  0 dólares, 10 mil créditos al mes, unos 10 minutos de voz, **sin licencia comercial**). Lo generado ahí sirve para
+  oír y medir, no para publicar; publicar pide el plan de 6 dólares al mes (1 dólar el primer mes) y otro sí del dueño.
+  Contraseñas y códigos no los escribe ninguna conversación.
