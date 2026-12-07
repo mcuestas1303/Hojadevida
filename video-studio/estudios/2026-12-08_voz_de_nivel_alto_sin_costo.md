@@ -127,6 +127,22 @@ https://aistudio.google.com/docs/speech-generation · https://aistudio.google.co
 
 **Riesgo de fondo:** un nivel gratuito cambia sin aviso. La voz local por pasaje entero queda como respaldo.
 
+## 5d. Automatización, cobro y primera pareja de voces (2026-12-07)
+
+El dueño puso dos condiciones: no perder automatización y que no cobren (cita en `REGLAS_CEREBRO.md`).
+
+- **Cobro:** la prueba se hizo con la página diciendo «No API key selected», sin tarjeta. La misma página ofrece
+  «Link a Paid Key» para ver más voces: **eso no se hace**. Sin clave de pago enlazada no hay a qué cobrar [J: así lo
+  muestra la página; la regla exacta de facturación no se leyó].
+- **Automatización:** el mismo modelo se llama por programa (API) con hasta dos voces por pedido y estilo por turno
+  [L, sección 5c]. Falta: que el dueño cree una clave **gratuita**, que Producción escriba el programa, y comprobar la
+  cuota gratuita de esa vía (sin publicar). Hasta entonces la página es solo para probar.
+- **Voces estables:** se probaron voces de la lista de 30 con nombre documentada para la API, no de la biblioteca
+  ampliada (parte de ella pide clave de pago).
+- **Pareja A generada** (mismo pasaje, una toma, 21 s): Tan = «Kore» (firme, tono medio), Tin = «Puck» (animado, tono
+  medio). Elegidas por su descripción escrita contra el perfil de la sección 6b del estudio del 2026-12-05; **el Motor
+  no las oyó**. Otras de la lista por probar: para Tan, «Leda» (juvenil, tono alto) y «Zephyr» (brillante, tono alto).
+
 ## 6. Lo que no se pudo comprobar
 
 Qué modelo entrega el nivel gratuito de Speechify, cuántas voces trae y si pide atribución; la cuota real de Gemini y

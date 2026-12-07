@@ -828,3 +828,14 @@ del estudio. Aprueba el **nivel**, no las dos voces de la prueba (eran las que l
 lleva Tin y cuál Tan sigue sin decidir. No autoriza pagar nada. Condiciones leídas en los términos y pendientes en
 `estudios/2026-12-08_voz_de_nivel_alto_sin_costo.md`, sección 5c; la que más pesa: **la línea infantil no usa este
 servicio hasta aclarar su cláusula sobre menores**.
+
+### 2026-12-08 — Dos condiciones para la voz: no perder automatización y que no nos cobren (dueño, al Motor)
+
+A la pregunta de si se generaban candidatas de voz para Tin y Tan en Gemini, textual: «Si solo me preocupa q perdamos
+automatización y q en algun momento nos cobren».
+
+**Lectura del Motor (interpretación, no cita):** sí a generar candidatas, con dos condiciones que pasan a ser regla
+para cualquier motor de voz: (1) **la voz se genera por programa**, no a mano en una página; la página sirve solo
+para probar y elegir; (2) **nunca se enlaza una clave de pago ni una tarjeta** a la cuenta de voz: si el nivel
+gratuito se acaba o cambia, la producción cae al respaldo local, no a una factura. Crear la clave gratuita es del
+dueño y no se pega en ningún chat.
