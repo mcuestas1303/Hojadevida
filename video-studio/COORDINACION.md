@@ -2450,3 +2450,7 @@ anote aquí. La lista por oficio y cómo se comprueba está en la orden, secció
 - **Creador de personajes:** fichas de Tin y Tan con sus voces; `manual/16`, sección B.
 - **Cada oficio responde aquí** con las rutas de lo que cambió. El Motor las revisa y escribe «puerta de métodos:
   abierta». Hasta entonces la pieza está detenida. Estado hoy: **cerrada** (solo la fila del Motor está hecha).
+- **2026-12-08 · Motor → Producción, Generador y Creador:** avisados los tres por mensaje directo, por pedido del
+  dueño («Avisales a los tres y te aseguras que hayan ajustado los metodos con base a la investigación y nuevas
+  herramientas»), con la lista de la sección 6b de la orden. El Motor comprueba cada cambio **contra los archivos de
+  la rama**, no contra el mensaje de respuesta. Sin respuesta todavía.
