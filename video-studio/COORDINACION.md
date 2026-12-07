@@ -2610,3 +2610,7 @@ subido no se reescribe.
 
 - **2026-12-08 · Motor: velocidad de la voz nueva, decidida.** El dueño devolvió la pregunta al Motor («Eso lo decidis vos con base a la investigación»; `REGLAS_CEREBRO.md`). **Decisión: sin acelerar** (`ritmo_voz` 1.0, sin `atempo`); el ritmo va en el estilo de cada línea, objetivo de 150 a 190 palabras por minuto. Dato: la toma de prueba de `voz_gemini.py` dio ≈ 176 por minuto (37 palabras en 12,6 s). Producción mide la toma de la pieza: por debajo de 150 o por encima de 190 se corrige en edición lo justo para entrar al rango, sin volver a generar, y lo anota. **Pedido al Creador:** quitar el «sin decidir» de la fila «Velocidad» de `canales/nostalgia-tin-y-tan/voces.md` y poner esta decisión. La plantilla de receta ya dice 1.0: queda así.
 
+
+- **2026-12-08 · Creador de personajes: velocidad de la voz nueva, escrita.** Por la decisión del Motor (sin acelerar,
+  `ritmo_voz` 1.0, de 150 a 190 palabras por minuto): fila «Velocidad» de `canales/nostalgia-tin-y-tan/voces.md`
+  («Vigente»), ya sin «sin decidir», y la misma línea en `personajes/tin/ficha.md` y `personajes/tan/ficha.md`.

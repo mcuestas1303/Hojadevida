@@ -13,7 +13,7 @@
 | Cómo se pide | Por programa (herramienta de Producción), el guion o pasaje entero en un pedido, los dos juntos, con un estilo por línea en inglés tomado de la partitura (el dueño, al oírlo: «Sí, así») |
 | Condiciones del dueño | No perder automatización y que no cobren: nunca se enlaza una clave de pago; la clave gratuita vive en el entorno de su equipo, no en archivos |
 | Cuota | 10 pedidos al día y 3 por minuto (leída el 2026-12-07 en la página de límites de la cuenta) |
-| Velocidad | La regla del 110 % (`atempo=1.10`) se eligió para Kevin y Zelda. A la voz nueva no se le aplica sola: la velocidad se pide en el estilo. **Sin decidir** si el dueño quiere además acelerarla |
+| Velocidad | **Sin acelerar:** sin `atempo` (`ritmo_voz` 1.0). El ritmo se pide en el estilo de cada línea, con objetivo de 150 a 190 palabras por minuto; la toma de prueba dio ≈ 176. Se mide en la toma de la pieza y, si sale del rango, se corrige en edición sin volver a generar. Decisión del Motor del 2026-12-08, a quien el dueño devolvió la pregunta («Eso lo decidis vos con base a la investigación»; `REGLAS_CEREBRO.md`). El 110 % del 2026-11-21 queda como elección para Kevin y Zelda |
 | Respaldo | Voz local por pasaje entero si el servicio falla o cambia; no una factura |
 | Fuente | `estudios/2026-12-08_voz_de_nivel_alto_sin_costo.md`, secciones 5c a 5f; `manual/16_bancos_de_emocion.md`, B.0 |
 
