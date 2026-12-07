@@ -115,6 +115,19 @@ Qué sigue, según el orden del estudio (5.5) y sin créditos: grabar el neutro 
 fichas del banco con dos o tres escrituras y medir si algo se mueve respecto al neutro. Lo arranca el Motor con la
 partitura emocional; Producción pone el medidor y las generaciones locales.
 
+### Corrección a c2 (mismo día, al ajustar el medidor)
+
+Una línea con menos de ≈ 1,5 s de voz no da una medida de tono fiable, y **16 de las 22 líneas del piloto no llegan**
+(las diez de Tan duran 0,7 a 1,2 s de voz). Las cifras de Tan de arriba (0,7 semitonos, 0,3 dB, 0,9 semitonos entre
+líneas) salen de líneas no medibles: no se sostienen como medida. Con las seis líneas medibles de Tin el resultado se
+mantiene (el rango de tono cambia 0,5 semitonos de una línea a otra). Lo que sí queda firme: líneas tan cortas no dejan
+medir ni dan lugar a que la voz se mueva. El nivel de cada línea (`nivel_db`) solo se puede comparar sobre la salida
+cruda del motor; los archivos del piloto están recortados.
+
+Medida tramo por tramo de toda la pieza: `herramientas/partitura_medida.py` (el piloto quedó como caso fallido en
+`herramientas/casos_fallidos/2026-12-06_piloto_universo_v1_partitura/`). Mezcla: la música queda 18,6 LU bajo la voz
+mientras hay voz y a −30 LUFS en los silencios de voz (14 LU bajo la voz): en los 13,2 s sin voz no sube nada.
+
 ## d) Costo de una versión 2
 
 **Se conserva:** los fondos reales y las láminas, los personajes, la paleta, las tarjetas, las jugadas del banco, el

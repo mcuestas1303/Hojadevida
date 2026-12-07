@@ -41,7 +41,14 @@ cortas y repetidas.
 ## Mezcla
 
 - Voz siempre por encima: la música **se agacha** cuando hay voz (`postpro.py mezclar` lo hace solo, con ducking).
-- Niveles orientativos: voz −16 a −12 LUFS de corto plazo, música −24 a −20 debajo de la voz, efectos según la acción.
+- **Separación voz–música: una sola norma (2026-12-06).** Se mide **mientras hay voz**, con la música ya agachada: la música
+  queda de **13 a 19 LU por debajo de la voz**. `herramientas/sonido_canal.py` la mide en cada mezcla
+  (`separacion_voz_musica_lu` en `medidas_audio.json`) y avisa si se sale. Es lo que miden las piezas hechas con ese
+  programa (piloto `TIN-EN-L-001`: 18,6 LU; sin el agachado, 14,5) y es **hipótesis: nadie la ha validado al oído**. La
+  cifra anterior de este manual (música 8 LU bajo la voz) queda retirada: ninguna pieza del canal se mezcló así.
+- **Sin voz, la música no sube sola:** en el piloto quedó a −30 LUFS también en los silencios de voz, 14 LU bajo la voz.
+  Si un tramo sin voz debe sentirse lleno, lo pide la partitura (música arriba en ese tramo); no se arregla en la mezcla.
+- Voz de −16 a −12 LUFS de corto plazo; efectos según la acción.
 - Final a −14 LUFS integrados, picos bajo −1 dBTP (`postpro.py normalizar`).
 - En infantil: sin golpes fuertes ni sonidos estridentes; volumen parejo.
 

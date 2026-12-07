@@ -1,0 +1,9 @@
+{
+ "control": "partitura_medida.py",
+ "origen": "Piloto TIN-EN-L-001 v1 (pieza 9c3a2371982e): pasó cinco firmas y la puerta; el dueño lo vio cortado, lento y con silencios (2026-12-06).",
+ "debe_fallar": [
+  "silencio de voz de 13.2 s en f125–f520",
+  "imagen quieta (menos del 2 % del cuadro en movimiento) de 6.6 s",
+  "tramo 2 (f300–f600): 1.0 golpes por 10 s"
+ ]
+}

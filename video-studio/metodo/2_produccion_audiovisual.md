@@ -66,6 +66,19 @@ El dueño pidió hallar la causa de las vueltas del piloto y sistematizar (`camb
 
 Análisis completo de por qué falló cada uno: `metodo/registro_de_fallos.md`, patrón P10.
 
+**Lo que la pieza provoca también se mide (2026-12-06, tras el feedback del dueño al piloto L-001).** El piloto pasó las cinco
+firmas y la puerta, y el dueño lo vio «cortado», lento, con silencios y con la voz plana: ningún programa medía nada de eso.
+- `herramientas/partitura_medida.py <carpeta del render> --proyecto <nombre>` mide por tramo golpes por 10 s, imagen quieta,
+  silencio de voz, cambio de la voz respecto al tramo anterior, luz y saturación. Da NO PASA contra los topes de
+  `02_prompt/partitura.json`; sin partitura solo informa. `control_previo.py` lo corre cuando el proyecto trae `partitura.json`.
+  En seco mide golpes y silencios; la imagen quieta, con fotogramas. El piloto es su caso fallido.
+- `herramientas/medir_voz.py` mide tono, intensidad, pausas, velocidad, brillo y nivel de cada línea. Solo informa (no hay cortes
+  validados). Una línea con menos de 1,5 s de voz no es medible; el nivel entre líneas se compara sobre la salida cruda del motor.
+- `sonido_canal.py` mide la separación voz–música mientras hay voz (norma única en `manual/08`) y toma de cada video el silencio
+  antes del remate (`silencio_remate_f`, 6 si no se dice).
+- Los topes son hipótesis hasta que el Motor mida las referencias. Estas medidas filtran errores; que la pieza emocione lo dice
+  una persona. Los bancos de emoción viven en `video-studio/bancos/{voz,sonido,pose}/`, sin audios ni imágenes (repositorio público).
+
 ## 0c. Producción en masa
 
 Cada vuelta de animática se corre con `herramientas/cadena_animatica.py`, no a mano. La firma del lápiz bumerán, la portada, los subtítulos quemados y la

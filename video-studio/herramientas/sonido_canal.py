@@ -36,6 +36,10 @@ DUR = N / FPS
 LF = {l["id"]: l["f0"] for l in TL["lineas"]}
 CFG = V.sonido(K, LF)                 # golpes, remate, ambientes, capas, musica_calla, ganancias, semilla, sonidos
 rng = np.random.default_rng(CFG.get("semilla", 4004))
+# Silencio total antes del remate, en fotogramas. Lo fija cada video (`silencio_remate_f` en `sonido()`, que sale de la partitura).
+# 6 es lo que llevan las piezas hechas hasta hoy; el estudio de música (2026-12-06) propone probar 9 a 15. Hipótesis: nadie lo ha oído.
+SIL_REMATE = int(CFG.get("silencio_remate_f", 6))
+SEPARACION_LU = (13.0, 19.0)      # norma única voz–música MIENTRAS HAY VOZ (manual/08, «Mezcla»): lo que miden las piezas hechas; hipótesis sin oído
 
 
 def t_(d):
@@ -183,7 +187,7 @@ def poner(pista, x, f, pico_db):
 def pausas():
     """Tramos sin efectos (la pausa de cada golpe) y el silencio total antes del remate. (inicio, fin, también música)"""
     ks = [K[k] for k in CFG["golpes"]]
-    return [(k - 6, k - 1, False) for k in ks] + [(K[CFG["remate"]] - 7, K[CFG["remate"]] - 1, True)]      # v4 (S6): 6 f de silencio total medidos
+    return [(k - 6, k - 1, False) for k in ks] + [(K[CFG["remate"]] - SIL_REMATE - 1, K[CFG["remate"]] - 1, True)]      # v4 (S6): 6 f de silencio total medidos; desde 2026-12-06 lo fija cada video
 
 
 def puerta(solo_total=False):
@@ -339,12 +343,23 @@ def main():
     l2, p2 = medir(SAL / "mezcla_final.wav")
     guardar(SAL / "_v.wav", voz); lv, pv = medir(SAL / "_v.wav"); (SAL / "_v.wav").unlink()
     lm, _ = medir(SAL / "musica.wav"); le, pe = medir(SAL / "efectos.wav")
-    i0, i1 = int((K[CFG["remate"]] - 6) / FPS * SR), int((K[CFG["remate"]] - 1) / FPS * SR)
+    i0, i1 = int((K[CFG["remate"]] - SIL_REMATE) / FPS * SR), int((K[CFG["remate"]] - 1) / FPS * SR)
+    # separación voz–música medida donde hay voz (la música ya agachada) y nivel de la música donde no la hay
+    hay = np.zeros(n, bool)
+    for lc in TL["lineas"]: hay[int(lc["f0"] / FPS * SR):int(lc["f1"] / FPS * SR)] = True
+    def tramo(x, nombre):
+        guardar(SAL / nombre, x); v = medir(SAL / nombre)[0]; (SAL / nombre).unlink(); return v
+    sep = mus_sola = None
+    if hay.sum() > 3 * SR and (~hay).sum() > 3 * SR:
+        sep = round(tramo(voz[hay], "_sv.wav") - tramo((musica * agacha)[hay], "_sm.wav"), 1); mus_sola = tramo(musica[~hay], "_ss.wav")
     medidas = {"mezcla_LUFS": l2, "mezcla_pico_dBTP": p2, "voz_LUFS": lv, "musica_LUFS": lm, "efectos_LUFS": le, "efectos_pico_dBFS": pe,
-               "silencio_total_f": [K[CFG["remate"]] - 6, K[CFG["remate"]] - 1], "pico_en_el_silencio": float(np.abs(mezcla[i0:i1]).max()),
+               "silencio_total_f": [K[CFG["remate"]] - SIL_REMATE, K[CFG["remate"]] - 1],
+               "separacion_voz_musica_lu": sep, "separacion_norma_lu": list(SEPARACION_LU), "musica_sin_voz_LUFS": mus_sola, "pico_en_el_silencio": float(np.abs(mezcla[i0:i1]).max()),
                "eventos": [{"f": f, "sonido": s, "pico_dBFS": d} for f, s, d in usados]}
     (SAL / "medidas_audio.json").write_text(json.dumps(medidas, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     print({k: v for k, v in medidas.items() if k != "eventos"}, len(usados), "eventos")
+    if sep is not None and not SEPARACION_LU[0] <= sep <= SEPARACION_LU[1]:
+        print(f"AVISO   separación voz–música de {sep} LU mientras hay voz; la norma es {SEPARACION_LU[0]}–{SEPARACION_LU[1]} (manual/08). Se corrige o se justifica en la firma de sonido.")
 
 
 if __name__ == "__main__":
