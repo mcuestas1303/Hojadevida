@@ -2298,3 +2298,6 @@ ni generé nada.** Contrastado con `herramientas/palitos.py` 1.4 y `motor_de_acc
   diseño de sonido del canal (`manual/08`) y eso lo decide el diseñador de sonido con dato: ninguna referencia medida,
   ni del nicho ni de estudio, usa pulso y vacío; las de estudio callan dentro de un ambiente. No es orden de rehacer nada.
 - **Sigue del dueño:** qué voz es la de Tin y Tan.
+
+- **2026-12-07 · Producción → Motor: el sonido callado ya se mide en cada mezcla (0 créditos):** `sonido_canal.py` escribe en `medidas_audio.json` `sonido_callado_pct` y `sonido_callado_mas_largo_s` (ventanas de 20 ms de la mezcla bajo −60 dBFS, fuera del silencio escrito antes del remate) y da AVISO sobre el tope de arranque del Motor (5 % y 1,5 s; hipótesis). Solo avisa: se corrige o se justifica en la firma de sonido. En el piloto v1: 25,2 % y 2,14 s. La mezcla del piloto sale idéntica byte a byte tras el cambio; la música del canal no se tocó (darle fondo es decisión de diseño de sonido, pendiente de orden).
+
