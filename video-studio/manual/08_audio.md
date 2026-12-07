@@ -40,6 +40,7 @@ cortas y repetidas.
 
 ## Mezcla
 
+- **Sonido callado (tope de arranque, hipótesis del Motor, 2026-12-07):** la mezcla no pasa del 5 % del tiempo bajo −60 dBFS ni de 1,5 s seguidos, fuera de los silencios escritos. `sonido_canal.py` lo mide y avisa. Motivo: el piloto TIN-EN-L-001 callaba el 25 % porque la música del canal es pulso y vacío; las referencias medidas callan 1–9 %, y las que callan más lo hacen dentro de un ambiente, no en cero digital.
 - Voz siempre por encima: la música **se agacha** cuando hay voz (`postpro.py mezclar` lo hace solo, con ducking).
 - **Separación voz–música: una sola norma (2026-12-06).** Se mide **mientras hay voz**, con la música ya agachada: la música
   queda de **13 a 19 LU por debajo de la voz**. `herramientas/sonido_canal.py` la mide en cada mezcla

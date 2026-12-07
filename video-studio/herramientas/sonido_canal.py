@@ -40,6 +40,7 @@ rng = np.random.default_rng(CFG.get("semilla", 4004))
 # 6 es lo que llevan las piezas hechas hasta hoy; el estudio de música (2026-12-06) propone probar 9 a 15. Hipótesis: nadie lo ha oído.
 SIL_REMATE = int(CFG.get("silencio_remate_f", 6))
 SEPARACION_LU = (13.0, 19.0)      # norma única voz–música MIENTRAS HAY VOZ (manual/08, «Mezcla»): lo que miden las piezas hechas; hipótesis sin oído
+CALLADO = (5.0, 1.5)               # tope de arranque del sonido callado: % del tiempo y segundos seguidos (hipótesis del Motor, 2026-12-07; solo avisa)
 
 
 def t_(d):
@@ -352,14 +353,22 @@ def main():
     sep = mus_sola = None
     if hay.sum() > 3 * SR and (~hay).sum() > 3 * SR:
         sep = round(tramo(voz[hay], "_sv.wav") - tramo((musica * agacha)[hay], "_sm.wav"), 1); mus_sola = tramo(musica[~hay], "_ss.wav")
+    # sonido callado: ventanas de 20 ms de la mezcla por debajo de −60 dBFS, fuera del silencio escrito antes del remate.
+    # Origen: el piloto TIN-EN-L-001 callaba el 25 % (música de pulso y vacío); las referencias medidas por el Motor, 1–9 %.
+    v = SR // 50; kk = len(mezcla) // v; cal = np.sqrt((mezcla[:kk * v].reshape(kk, v) ** 2).mean(axis=1)) < db(-60.0)
+    cal[i0 // v:i1 // v + 1] = False
+    cam = np.diff(np.r_[0, cal.astype(int), 0]); largo = (np.where(cam == -1)[0] - np.where(cam == 1)[0])
+    callado_pct, callado_max = round(100 * float(cal.mean()), 1), round(float(largo.max()) / 50 if len(largo) else 0.0, 2)
     medidas = {"mezcla_LUFS": l2, "mezcla_pico_dBTP": p2, "voz_LUFS": lv, "musica_LUFS": lm, "efectos_LUFS": le, "efectos_pico_dBFS": pe,
                "silencio_total_f": [K[CFG["remate"]] - SIL_REMATE, K[CFG["remate"]] - 1],
-               "separacion_voz_musica_lu": sep, "separacion_norma_lu": list(SEPARACION_LU), "musica_sin_voz_LUFS": mus_sola, "pico_en_el_silencio": float(np.abs(mezcla[i0:i1]).max()),
+               "separacion_voz_musica_lu": sep, "separacion_norma_lu": list(SEPARACION_LU), "musica_sin_voz_LUFS": mus_sola, "sonido_callado_pct": callado_pct, "sonido_callado_mas_largo_s": callado_max, "sonido_callado_tope": list(CALLADO), "pico_en_el_silencio": float(np.abs(mezcla[i0:i1]).max()),
                "eventos": [{"f": f, "sonido": s, "pico_dBFS": d} for f, s, d in usados]}
     (SAL / "medidas_audio.json").write_text(json.dumps(medidas, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     print({k: v for k, v in medidas.items() if k != "eventos"}, len(usados), "eventos")
     if sep is not None and not SEPARACION_LU[0] <= sep <= SEPARACION_LU[1]:
         print(f"AVISO   separación voz–música de {sep} LU mientras hay voz; la norma es {SEPARACION_LU[0]}–{SEPARACION_LU[1]} (manual/08). Se corrige o se justifica en la firma de sonido.")
+    if callado_pct > CALLADO[0] or callado_max > CALLADO[1]:
+        print(f"AVISO   sonido callado el {callado_pct} % del tiempo (el más largo, {callado_max} s) fuera del silencio escrito; el tope de arranque es {CALLADO[0]} % y {CALLADO[1]} s (hipótesis, motor 9b.3). Se corrige o se justifica en la firma de sonido.")
 
 
 if __name__ == "__main__":
