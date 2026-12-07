@@ -69,6 +69,11 @@ def main():
             pasa = m['sonido_callado_pct'] <= arr['sonido_callado_pct'] and m['sonido_callado_mas_largo_s'] <= arr['sonido_callado_s']; ok = ok and pasa
             res['sonido_callado'] = {'pasa': pasa, 'pct': m['sonido_callado_pct'], 'mas_largo_s': m['sonido_callado_mas_largo_s']}
             print(('PASA    ' if pasa else 'NO PASA ') + f"sonido callado {m['sonido_callado_pct']} % del tiempo, el más largo {m['sonido_callado_mas_largo_s']} s (tope {arr['sonido_callado_pct']} % y {arr['sonido_callado_s']} s, fuera de silencios escritos)")
+        # 0e. pedidos del canal declarados en la partitura (el piloto v2 se escribió sin ellos porque la orden no los nombraba)
+        par = json.load(open(pdir / '02_prompt' / 'partitura.json', encoding='utf-8')); dec = par.get('pedidos_canal') or {}
+        if str(par.get('codigo', '')).startswith('TIN-'):
+            faltan_p = [x for x in arr['pedidos_canal']['obligatorios'] if not dec.get(x)]; ok = ok and not faltan_p; res['pedidos_canal'] = {'pasa': not faltan_p, 'faltan': faltan_p}
+            print(('PASA    ' if not faltan_p else 'NO PASA ') + 'pedidos del canal declarados en la partitura' + ('' if not faltan_p else ': faltan ' + ', '.join(faltan_p) + ' (PARAMETROS.md, sección 7: ninguna prueba a medias)'))
     else: print('AVISO   el proyecto no tiene 02_prompt/partitura.json: sin topes de voz, imagen quieta ni sonido callado. Toda pieza nueva la lleva (dueño, 2026-12-07).')
     for nombre, orden in pasos:
         r = subprocess.run([sys.executable, *map(str, orden)], capture_output=True, text=True, encoding='utf-8', errors='replace')
