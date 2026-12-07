@@ -167,17 +167,16 @@ exclusivamente los prompts y fichas».
   «Título (ficha)» va en la ficha de publicación y en `ficha.json`. El comercial mantiene el estudio.
 - Ficha técnica de cada video (`02_prompt/ficha_tecnica.md`): abre con los **objetivos comerciales** que fijó el dueño
   (con su métrica, meta y plazo); si el dueño no los ha fijado, se le pregunta y no se pone uno por defecto.
-- **Partitura emocional (decisión del dueño, 2026-12-07): reemplaza al perfil emocional.** Va en
-  `02_prompt/partitura_emocional.md` (plantilla en `video-studio/plantillas/`), por tramo de tiempo; la escribe el
-  director creativo. Regla anterior, ya sustituida —
-  Perfil emocional (regla del dueño, 2026-11-23): la ficha de cada video lleva `02_prompt/perfil_emocional.md`: por
-  cada elemento (contenido, colores, animaciones, efectos de luz, velocidad del video y del audio, voces, música,
-  efectos, texto, cierre, título) qué emoción se busca, con qué fundamento, cómo acerca al objetivo y con qué métrica
-  se verá. Lo escribe el director creativo (en infantil decide la psicóloga); `validar_prompt.py` lo exige lleno.
+- **Partitura emocional (decisión del dueño, 2026-12-07): reemplaza al perfil emocional** (regla del 2026-11-23).
+  Cada video lleva `02_prompt/partitura_emocional.md` y su copia `02_prompt/partitura.json` (plantilla en
+  `video-studio/plantillas/partitura_emocional.md`): por tramo de tiempo, qué se comunica, qué emoción se busca y con
+  qué intensidad, el ritmo, la voz con su estilo, música, efectos, gesto, imagen y la medida que lo comprueba. La
+  escribe el director creativo (en infantil decide la psicóloga); `validar_prompt.py` la exige llena. Los paquetes
+  anteriores a esa fecha conservan su `perfil_emocional.md` y validan con un aviso.
 - Efectos y animación (regla del dueño, 2026-11-23): «cada efecto animado comunica y al mismo tiempo provoca una
   emoción, por eso debe ser basado en tu investigación». Ningún efecto se elige por gusto ni se le pregunta al dueño
   cuál prefiere: se elige con `video-studio/manual/14_efectos_y_emocion.md` (qué comunica, qué emoción provoca, con
-  fuente) y se justifica en el perfil emocional del video.
+  fuente) y se justifica en la partitura emocional del video.
 - Color con intención: 2 neutros + 1 acento; por qué cada color y cómo ayuda al objetivo va en la dirección
   (sección 3b) y en `ficha.json`; se mide con `video-studio/herramientas/revisar_color.py` (`manual/13`).
 
