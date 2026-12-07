@@ -67,7 +67,9 @@ orden no la trae, se le pide al Motor.
    partitura**: es `voz.estilo` del tramo en `partitura.json`. El Generador no lo inventa ni lo cambia; si la partitura
    no lo trae, se le pide al director creativo y el paquete no sale. Entre una línea y la siguiente cambia al menos
    una cosa del estilo (regla 9 de la partitura).
-4. **Cada línea dura 2 s o más de voz.** A unas 170 palabras por minuto son **seis palabras o más**. Una línea más
+4. **Cada línea dura 2 s o más de voz: unas nueve palabras o más.** Medida de Producción con la voz nueva (una toma
+   de prueba, 2026-12-07: 7 palabras duraron 1,54 s y 9, 2,02 s; las 170 por minuto incluyen las pausas). Es hipótesis
+   de arranque: se corrige con la toma real de la pieza (`herramientas/tiempos_de_toma.py`). Una línea más
    corta se une a la vecina o se reescribe. Quedan sin efecto los topes de palabras del piloto 1.
 5. **Sin huecos:** ningún tramo sin línea de voz, salvo un silencio escrito a propósito con su duración en la
    partitura. El silencio de voz entre líneas no pasa del tope de la orden.
@@ -166,7 +168,7 @@ plantilla) · los puntos 3 a 5 de la escritura sin referencias hacia atrás. Lo 
 entrada de `COORDINACION.md` de cada paquete, con quién lo revisó.
 
 Lo que sí comprueba un programa: la forma de la partitura, `voz.estilo` (que exista, dos a cuatro palabras en letras
-sin acento, distinto del de la línea anterior), líneas de tres palabras o menos, tramo sin voz ni silencio escrito y
+sin acento, distinto del de la línea anterior), líneas de cinco palabras o menos (aviso con seis a ocho), tramo sin voz ni silencio escrito y
 cifra sin equivalencia (`validar_prompt.py`; sus casos: `python herramientas/probar_validar_prompt.py`, que se corre
 cada vez que se toca el validador) y el reparto de golpes (`cruzar_orden.py`).
 

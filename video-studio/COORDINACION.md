@@ -2620,6 +2620,15 @@ subido no se reescribe.
 
 - **2026-12-08 · Producción: la línea de tiempo desde la toma ya es programa** (`herramientas/tiempos_de_toma.py`; método 2, sección 0, paso 4): alinea la toma con el guion (Whisper local) y deja `05_audio/tiempos_de_toma.json` con inicio, fin, fotogramas y pausa de cada línea; NO PASA si falta una línea o dos caen sin silencio entre ellas. Probado en la toma de prueba: 4 de 4 líneas, 176 palabras por minuto, pausa más larga 1,04 s. **Dato para el Generador y el director creativo:** una línea de 7 palabras duró 1,54 s y una de 9, 2,02 s; la línea de 2 s pide 9 palabras o más. `voz_gemini.py` informa las palabras por minuto y avisa fuera de 150–190. Costos de la v2: se anotan por paso en `costos/registro.csv` (dos filas ya puestas).
 
+### 2026-12-08 — Generador: la línea de 2 s pide nueve palabras, no seis (medida de Producción)
+
+Dato del Motor (una toma de prueba: 7 palabras = 1,54 s; 9 = 2,02 s). Hipótesis de arranque; se corrige con la toma
+real. Rutas: `herramientas/validar_prompt.py` (error con cinco palabras o menos, aviso con seis a ocho; constantes
+`PALABRAS_LINEA_MIN` y `PALABRAS_POR_S` arriba de `revisar_partitura`), `herramientas/probar_validar_prompt.py`
+(14 casos, PASA), `metodo/1_generador_de_prompts.md` (2c, punto 4, y sección 6) y
+`plantillas/paquete_largo_por_bloques.md` (sección 2). El día real es 2026-12-07; el encabezado sigue la fecha de las
+entradas del Motor.
+
 ### 2026-12-08 — Producción: partitura de la versión 2 escrita (fila 1 de la sección 6); pasa al Generador
 
 `proyectos/2026-12-05_tin_y_tan_size_comparison_of_the_universe/02_prompt/partitura_emocional.md` y `partitura.json`, del director creativo (186 mil tokens, 11 min, 0 créditos, 0 pedidos de voz). No se generó voz ni imagen.
@@ -2628,4 +2637,3 @@ subido no se reescribe.
 - **Comprobado por programa:** el JSON carga, los fotogramas son contiguos, `voz_gemini.py --en-seco` no da errores (incluye `revisar_texto.py`). **Sin comprobar:** `validar_prompt.py` (lo corre el Generador), las reglas de la curva (ningún programa las mide), la redacción contra la hoja de hechos 3.5 y 3.5 bis (se usó solo el anexo A; mirar «Laniakea, as mapped in 2014» y «Almost thirty-five when it crossed here») y `JUGADAS.md` (visto bueno del Creador).
 - **Choques que el director señala, para el Motor:** (1) a 170 palabras por minuto la voz da ≈ 74 s de 79 s con voz, justo; a 176 como la prueba, parecido; lo decide la toma y está escrito qué líneas salen primero si pasa de 88 s. (2) A15 y los subtítulos quemados: se resolvió escribiendo en letras las cantidades que dice la voz; pide confirmación. (3) La voz lleva cinco equivalencias con número; A15 pide menos números: es lo que manda la orden v1.1. (4) El anexo A da número para Júpiter y la Nube de Oort y la sección 3 dice que van sin número: se siguió la sección 3. (5) El tramo 9 pide ráfaga de 12 golpes o más y la tabla de jugadas solo da dos golpes de pelea: salen de colocaciones y saltos de escala; animación dirá si alcanza. (6) Los pedidos del canal de `PARAMETROS.md` (A16, A17, A4 a A8) no aparecen en la orden y no entraron: que el Motor diga si este piloto los lleva, por la regla de «ninguna prueba a medias». (7) Hay un «Subscribe» dentro de la línea del tramo 10.
 - **Lo que la partitura pide y los bancos no tienen:** poses de emoción para E09, E02, E04, E08, E14, E10, E05 y E31 (el banco solo trae espera, escucha y vuelo); el rival empujando en vuelo y sus escalones de tamaño; la moneda dibujada, la figura que camina y el lanzamiento del lápiz en plano abierto (Creador). De sonido: el fondo sostenido, moneda, trazo de lápiz, pasos y ambiente del espacio (Producción, con la pieza).
-

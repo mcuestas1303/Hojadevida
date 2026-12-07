@@ -5,3 +5,5 @@
 *.wav binary
 *.mp3 binary
 *.otf binary
+# Bitácora a la que cuatro conversaciones añaden al final: al unir ramas se conservan las dos entradas, sin choque
+video-studio/COORDINACION.md merge=union
