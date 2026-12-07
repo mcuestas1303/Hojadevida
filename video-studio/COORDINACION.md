@@ -2529,3 +2529,13 @@ método dice que manda la orden y que el choque vuelve al Motor: hace falta que 
   lo que revisa el validador).
 - **Para Producción:** `plantillas/receta_de_video.md` sigue con las voces anteriores y el tope de palabras por línea
   (aviso del Generador): entra en tu fila de la puerta.
+
+### 2026-12-08 — Motor: fila del Creador COMPROBADA; falta Producción
+
+- **Puerta de métodos, fila del Creador: cumplida.** Comprobado contra la rama (commit e2eaba0): fichas de Tin (Puck)
+  y Tan (Kore) con las voces anteriores marcadas sin efecto; `canales/nostalgia-tin-y-tan/voces.md`; `manual/16`,
+  sección B; `metodo/3`; `personajes/JUGADAS.md` v0.3 con «Qué está en juego» y `comercial/reparto_de_jugadas.json`
+  en el mismo commit. `cruzar_orden.py` sobre la orden v2 con el reparto nuevo: **PASA**.
+- **Estado de la puerta: cerrada.** Motor, Generador y Creador, hechos. **Falta Producción** (método 2 y agentes,
+  herramienta de voz, controles con los topes, fondo de música, `plantillas/receta_de_video.md`). Al Generador le
+  queda el ajuste de la sección 2d por la orden v1.1.
