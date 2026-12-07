@@ -2515,6 +2515,21 @@ otra escrita en pantalla; la orden de la versión 2 pide la cifra exacta en tarj
 método dice que manda la orden y que el choque vuelve al Motor: hace falta que el Motor lo resuelva antes del paquete.
 (4) `CLAUDE.md` del proyecto todavía nombra el perfil emocional: no se toca sin el sí del dueño.
 
+### 2026-12-08 — Motor: fila del Generador COMPROBADA; choque con A15 resuelto (orden v1.1)
+
+- **Puerta de métodos, fila del Generador: cumplida.** Comprobado contra la rama (commit 4c758a1), no contra el
+  mensaje: `metodo/1` secciones 2c, 2d y 6 y paso G1 leídos; `probar_validar_prompt.py` corrido aquí: 13 casos, PASA.
+  **Faltan Producción y el Creador: la puerta sigue cerrada.**
+- **Choque con `PARAMETROS.md`, A15: manda A15.** La orden pasa a v1.1: **una sola cifra escrita en pantalla** (la del
+  remate), ninguna otra tarjeta de cifra; la voz nunca dice una cifra astronómica y solo cinco comparaciones llevan
+  número, de escala humana; las cifras exactas, los supuestos y las fuentes van en la descripción del video.
+  **Para el Generador:** `metodo/1`, sección 2d, fila «Tarjeta», y la tabla 3b del paquete largo dicen todavía «cifra
+  exacta y supuesto en tarjeta»: pasan a «en la descripción; en pantalla solo la cifra protagonista, donde rija A15».
+  Es un cambio de tu método: hacelo antes del paquete. Plantilla de partitura corregida por el Motor (dato palpable y
+  lo que revisa el validador).
+- **Para Producción:** `plantillas/receta_de_video.md` sigue con las voces anteriores y el tope de palabras por línea
+  (aviso del Generador): entra en tu fila de la puerta.
+
 ### 2026-12-08 — Generador: dato palpable corregido — manda A15 (cifras exactas a la descripción)
 
 Pedido del Motor tras resolver el choque con `PARAMETROS.md` (A15). Rutas:

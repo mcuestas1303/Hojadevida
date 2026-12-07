@@ -1,6 +1,6 @@
 # Orden de video — Tin & Tan · «Size Comparison of the Universe», versión 2 · 2026-12-08
 
-> **v1.0 — emitida por el Motor** (`MOTOR_DE_CONTENIDO.md`, 9b, 9b.3 y 9e a 9i; plantilla `plantillas/orden_de_tanda.md`).
+> **v1.1 (2026-12-08): una sola cifra en pantalla, por A15 (sección 3 y anexo A).** v1.0 — emitida por el Motor (`MOTOR_DE_CONTENIDO.md`, 9b, 9b.3 y 9e a 9i; plantilla `plantillas/orden_de_tanda.md`).
 > El dueño pidió la orden del próximo video (`REGLAS_CEREBRO.md`, 2026-12-08). **El próximo video es la versión 2 del
 > piloto `TIN-EN-L-001`**, no un tema nuevo (razón en la sección 1).
 > **Estado: autorizada, detrás de una puerta.** El dueño dijo «Sí, rehacelo» y después «que primero cambien los
@@ -67,10 +67,21 @@
 | Silencio de voz | ≤ 1,5 s, salvo los escritos a propósito con su duración (el del cierre lo es) | 9b.2; **hipótesis** |
 | Tamaño del sujeto | Acción 35–45 % del alto del cuadro; emoción ≥ 50 %; abierto solo para mostrar escala; tres tamaños o más | Medida de las referencias (hipótesis) |
 
-**Dato palpable (reglas 3 y 4, obligatorias).** La voz dice la **equivalencia** y la cifra exacta va en tarjeta
-pequeña. Ninguna cifra sola. Como mucho una equivalencia dicha por parada; las paradas 8 y 9 van en tarjeta y en
-ráfaga. Un solo referente por loop (el avión en el primero) para que la escalera se entienda. Nunca «tu ciudad» como
-si se supiera cuál es.
+**Dato palpable (reglas 3 y 4, obligatorias), ajustado a A15 — enmienda v1.1 del 2026-12-08.** El Generador avisó
+que la v1.0 chocaba con `PARAMETROS.md`, A15 (dueño, 2026-12-04: una cifra protagonista y ninguna otra escrita en
+pantalla; «cuando se presentan los números […] se vuelve repetitivo y un tanto aburrido»). **Manda A15.** Queda así:
+
+- **Una sola cifra escrita en pantalla: la del remate** («casi 20 km»), dicha con voz. **Ninguna otra tarjeta de
+  cifra.** La columna «tarjeta» del anexo A pasa a la **descripción del video** (cifra exacta, supuesto, cuenta y
+  fuente), que es donde queda la verdad comprobable.
+- **La voz nunca dice una cifra astronómica.** Dice comparaciones que se sienten, y solo **cinco llevan número**, todos
+  de escala humana: Tierra («casi dos días»), Sol («más de seis meses»), heliopausa («casi 35 años»), Vía Láctea
+  («más de mil vidas») y el remate («casi cuatro horas caminando»). Júpiter, la estrella gigante, la Nube de Oort, el
+  Grupo Local y Laniakea se cuentan **sin número**: con imagen, con la pelea y con frases como «semanas, no días» o
+  «nadie vivo hoy la verá llegar». Dos equivalencias con número nunca van en líneas seguidas.
+- El supuesto de cada comparación va **dentro de la frase**, en palabras («on a passenger jet», «on foot», «a coin
+  in your hand»), y exacto en la descripción.
+- Un solo referente por loop (el avión en el primero). Nunca «tu ciudad» como si se supiera cuál es.
 
 ## 4. La voz (decisiones del dueño del 2026-12-08)
 
@@ -150,10 +161,12 @@ necesitando el sí del dueño. La pieza terminada se le muestra al dueño solo c
 
 ## Anexo A. Equivalencias en segunda persona (se suma a la hoja de hechos 3.5 y 3.5 bis)
 
-Todas son **cálculo nuestro** sobre el dato de la fuente. Los supuestos (velocidad del avión, del paso, tamaño de la
-moneda) **se dicen en la tarjeta**, así la frase es verdadera para cualquiera. Leído el 2026-12-07.
+Todas son **cálculo nuestro** sobre el dato de la fuente. Leído el 2026-12-07. **Enmienda v1.1:** la última columna
+ya no es una tarjeta en pantalla: es el renglón de ese dato en la **descripción del video**, con su supuesto (velocidad
+del avión, del paso, tamaño de la moneda). En pantalla solo se escribe la cifra del remate (fila 10). En las filas 2, 4,
+6, 8 y 9 la voz no dice número (sección 3).
 
-| n | Parada | Dato y fuente | Cuenta | Lo que dice la voz (idea) | Lo que dice la tarjeta |
+| n | Parada | Dato y fuente | Cuenta | Lo que dice la voz (idea) | Renglón en la descripción (no en pantalla, salvo la fila 10) |
 |---|---|---|---|---|---|
 | 1 | Tierra | Radio ecuatorial 6 378,137 km · NASA NSSDCA, https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html (página abierta; actualizada 2024-11-15) | 2π × 6 378 = 40 075 km; ÷ 900 km/h = 44,5 h | Darle la vuelta sin parar en un avión de línea: **casi dos días** | 40,075 km around · jet at 900 km/h |
 | 2 | Júpiter | 142 984 km de diámetro · NASA NSSDCA | π × 142 984 = 449 200 km; ÷ 900 = 499 h = 20,8 días | En el mismo avión: **unas tres semanas** | 11 times wider than Earth |

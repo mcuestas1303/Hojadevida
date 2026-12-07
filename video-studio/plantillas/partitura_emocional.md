@@ -75,7 +75,9 @@ Una fila por tramo. Un tramo termina cuando cambia lo que se comunica, quién va
 - **Imagen:** incluye el **tamaño del sujeto** (alto del personaje ÷ alto del cuadro). Un tramo cuya emoción se
   actúa con el cuerpo no va en plano abierto: a 14 % del alto, como en el piloto, el gesto no se ve en un teléfono.
 - **Dato palpable:** si el tramo trae una cifra, la voz dice la equivalencia (segunda persona, referente que todos
-  llevan encima) y la cifra exacta va en tarjeta. La cuenta y la fuente están en la hoja de hechos.
+  llevan encima). **En pantalla se escribe como mucho una cifra por video** (la protagonista; `PARAMETROS.md` del
+  canal, A15, donde rija); las demás cifras exactas, con su supuesto, van en la descripción. La cuenta y la fuente
+  están en la hoja de hechos.
 - **Medida que lo comprueba:** una de producción (se mide en la pieza: golpes por 10 s, silencio, contraste de voz
   entre líneas, porcentaje del cuadro en movimiento) y una de público (retención del tramo, se quedó a mirar,
   compartidos). Las medidas de producción son las M1–M14 del estudio de palancas y las de `medir_voz.py`.
@@ -151,7 +153,9 @@ Misma información, forma fija, para que un programa la cruce con la receta y co
 }
 ```
 
-**Programas que la leen:** `herramientas/validar_prompt.py` exige la partitura llena (forma, no reglas);
+**Programas que la leen:** `herramientas/validar_prompt.py` exige la partitura llena y, desde el 2026-12-08, revisa
+`voz.estilo` por línea, líneas demasiado cortas, tramo sin voz ni silencio escrito y cifra sin equivalencia (no las
+reglas de la curva);
 `herramientas/partitura_medida.py` llena la sección 4 con la pieza terminada y, con `--pieza`, la mide como a una
 referencia (`medir_referencia.py`). **Pendiente:** ningún programa revisa todavía las reglas de la sección 3; se
 revisan a mano y eso se dice en la firma.
