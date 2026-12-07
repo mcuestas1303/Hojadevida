@@ -2614,3 +2614,6 @@ subido no se reescribe.
 - **2026-12-08 · Creador de personajes: velocidad de la voz nueva, escrita.** Por la decisión del Motor (sin acelerar,
   `ritmo_voz` 1.0, de 150 a 190 palabras por minuto): fila «Velocidad» de `canales/nostalgia-tin-y-tan/voces.md`
   («Vigente»), ya sin «sin decidir», y la misma línea en `personajes/tin/ficha.md` y `personajes/tan/ficha.md`.
+
+- **2026-12-08 · Producción: la línea de tiempo desde la toma ya es programa** (`herramientas/tiempos_de_toma.py`; método 2, sección 0, paso 4): alinea la toma con el guion (Whisper local) y deja `05_audio/tiempos_de_toma.json` con inicio, fin, fotogramas y pausa de cada línea; NO PASA si falta una línea o dos caen sin silencio entre ellas. Probado en la toma de prueba: 4 de 4 líneas, 176 palabras por minuto, pausa más larga 1,04 s. **Dato para el Generador y el director creativo:** una línea de 7 palabras duró 1,54 s y una de 9, 2,02 s; la línea de 2 s pide 9 palabras o más. `voz_gemini.py` informa las palabras por minuto y avisa fuera de 150–190. Costos de la v2: se anotan por paso en `costos/registro.csv` (dos filas ya puestas). La sección 7 de `costos/sistematizacion.md` no está en la rama (hasta ce61682): no pude revisarla.
+

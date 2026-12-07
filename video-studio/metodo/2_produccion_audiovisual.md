@@ -23,8 +23,9 @@ solo pedido con un estilo por línea, y nunca con una clave de pago. Con eso cam
    de 1,5 s salvo los escritos) y `medir_voz.py`. **La oye una persona antes de seguir.** La toma no se recorta al ras, no se
    reordena ni se pega con otra. **Velocidad:** sin acelerar; la toma entera va a 150–190 palabras por minuto (lo informa
    `voz_gemini.py`); si sale del rango se corrige en edición lo justo para entrar, sin volver a generar, y se anota.
-4. **Línea de tiempo desde la toma:** los fotogramas de cada línea salen de la toma (`revisar_voz.py --tramos` da los tiempos);
-   la imagen se ajusta a la voz, no al revés.
+4. **Línea de tiempo desde la toma:** `herramientas/tiempos_de_toma.py <proyecto>` alinea la toma con el guion y deja
+   `05_audio/tiempos_de_toma.json` (inicio, fin, fotogramas y pausa de cada línea). La imagen se ajusta a la voz, no al revés.
+   Dato medido en la toma de prueba: una línea de 7 palabras dura ≈ 1,5 s; para llegar a 2 s hacen falta 9 o más.
 5. **Medida en seco** del motor con esos tiempos y `control_previo.py` en LISTO PARA EL RENDER; recién entonces el **render**,
    y después efectos, música, mezcla y `control_previo.py` en LISTO PARA FIRMAS.
 
@@ -60,8 +61,7 @@ callado 5 % y 1,5 s); los de `partitura.json` mandan. Son hipótesis: se revisan
 **Lo que este método pide y ningún programa comprueba (2026-12-08):** que el texto de voz no lleve secretos del universo ni datos
 personales; que la clave sea gratuita y sin tarjeta; cómo suena la voz y si el estilo escrito se oye; que la emoción de cada tramo
 sea la que se lee; la «pose que respira» cuando el personaje no está del todo congelado; el punto de interés en cada corte; que un
-silencio escrito tenga motivo; y que la línea de tiempo salga de la toma sin reordenarla (no hay programa todavía: paso 4 a mano
-con `revisar_voz.py --tramos`). Cada uno lo responde la firma del oficio que lo nombra en su definición.
+silencio escrito tenga motivo; y que la toma se use entera y en su orden (`tiempos_de_toma.py` mide, no impide recortarla). Cada uno lo responde la firma del oficio que lo nombra en su definición.
 
 ## 0-ant. Orden entre imagen y audio del 2026-11-26 (histórico; vale para las piezas sin partitura)
 
