@@ -1,5 +1,6 @@
 # 17 · Capacitación por oficio: quién aprende qué para que el video provoque emoción
 
+- **Nota del Motor (2026-12-06):** los capítulos 15 y 16 ya existen; donde este texto dice «sección por confirmar», se busca por el nombre del contenido en `manual/15` (1 uso, 2 catálogo, 3 fichas, 4 secuencias, 5 conflictos, 6 hipótesis, 7 veto infantil) y `manual/16` (A reglas, B voz, C música y efectos, D expresión y pose, E prioridad, F hipótesis). La partitura vive en `02_prompt/partitura_emocional.md`, no en `perfil_emocional.md`.
 - **Fecha:** 2026-12-06. **Lo propone:** el Motor de contenido. **Estado:** propuesta; nada de esto se ha probado en un video.
 - **De dónde sale.** El dueño vio el piloto largo de Tin & Tan y dijo que la imagen está bien, pero que la voz es plana,
   hay silencios largos, el ritmo es lento y los datos solos aburren. Dijo que provocar la emoción es tarea del director,

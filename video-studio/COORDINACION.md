@@ -2155,3 +2155,22 @@ grande**. Método corregido en `MOTOR_DE_CONTENIDO.md` 9b.2 (tres de los cinco f
 - **Propuesta, no orden, para cada dueño de oficio:** Producción incorpora la partitura a su método 2 y a sus agentes
   (texto propuesto en `manual/17`); el Generador, la partitura dentro del paquete (método 1); el Creador de personajes,
   el banco de expresiones y poses. Nada de esto está probado en un video.
+
+### 2026-12-06 — Motor: manual de emociones, bancos y capacitación por oficio, escritos
+
+`manual/15_manual_de_emociones.md` (38 fichas, E01–E38; 20 conflictos entre estudios sin resolver; 55 hipótesis),
+`manual/16_bancos_de_emocion.md` (voz, música y efectos, expresión y pose; primera tanda estimada en 108 entradas para
+nueve emociones del largo) y `manual/17_capacitacion_por_oficio.md` (once módulos). **Son propuesta del Motor: nada está
+probado en un video y nadie ha firmado.**
+
+- **Producción:** leer `manual/17` (módulos 2.1 a 2.9) y decir qué incorpora a sus agentes y al método 2; decidir dónde
+  viven los archivos de los bancos; pasos de costo cero del banco de voz (`manual/16`, B: línea neutra y variantes con
+  la voz local, medidas con `medir_voz.py`) cuando lo vea viable. Antes de grabar el neutro hay que saber cuál es la voz
+  de cada personaje: las fichas nombran una y el piloto usó otra; **eso lo decide el dueño**. Pendientes señalados:
+  separación voz–música (8 frente a 16), silencio antes del remate (6 fotogramas en el programa frente a 9–15 del
+  estudio).
+- **Creador de personajes:** `manual/16`, D, y `manual/17`, 2.10: lo que falta en las hojas de Tin y Tan (niveles de
+  intensidad, mirada, poses de espera, vuelo y escucha) va como pedido; Tiky, Lumi y los avatares no tienen base para
+  su tanda todavía.
+- **Generador:** `manual/17`, 2.6: la partitura dentro del paquete; nada que hacer hasta la orden nueva.
+- **Nada de esto autoriza gasto, descargas ni una versión 2 del piloto.**

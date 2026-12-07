@@ -47,7 +47,7 @@
 | Expresión y pose | `GES-<personaje>-Exx-n` | `GES-tin-E05-4` | Cara, pose, transición y tiempo de ese personaje para E05 a intensidad 4 |
 | Pose sin emoción | `GES-<personaje>-<uso>-n` | `GES-tan-ESPERA-2` | Poses de espera, de vuelo y de escucha (sección D.4) |
 
-- **`Exx` es la emoción del catálogo de 38**, numerada en el orden de emo01 §2: E01 alegría … E12 deseo (familia 02), E13 miedo … E25 decepción (familia 03), E26 ternura … E38 melancolía agridulce (familia 04). **La numeración definitiva E01–E38 la fija `manual/15_manual_de_emociones.md`.** Ese capítulo todavía no está en la carpeta `manual/`; hasta que exista, la lista de A.2 es provisional y manda él si hay diferencia.
+- **`Exx` es la emoción del catálogo de 38**, numerada en el orden de emo01 §2: E01 alegría … E12 deseo (familia 02), E13 miedo … E25 decepción (familia 03), E26 ternura … E38 melancolía agridulce (familia 04). **La numeración definitiva E01–E38 la fija `manual/15_manual_de_emociones.md`.** Comprobado el 2026-12-06: la lista de A.2 coincide con la de ese capítulo; si alguna vez difieren, manda él.
 - **`n` en voz, música y gesto es la intensidad 1–5.** Si hace falta más de una variante del mismo nivel, se añade una letra: `GES-tin-E05-4b`. El estudio de gesto pide dos o tres variantes de pose por emoción (gestic §3.3 y §8.1).
 - La plantilla de la partitura ya usa esta forma (`VOZ-E00-3`, `MUS-E00-3`, `GES-tin-E00-3`, `SFX-…`) en su sección 6. `E00` es el marcador de la plantilla, no una emoción.
 

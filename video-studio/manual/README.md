@@ -32,6 +32,9 @@ de su oficio antes de trabajar; nadie trabaja de memoria.
 | 13 | [Color con intención](13_color_con_intencion.md): psicología del color con fuentes, 2 neutros + 1 acento, color según el objetivo y el público, colorimetría medible y qué se escribe en la ficha | director de fotografía, director creativo, supervisor, editor |
 | 12 | [Controles de calidad](12_controles_de_calidad.md): los filtros bloqueantes de texto, cifras, voz, imagen, video, entrega y marca, quién firma cada uno | todos |
 | 14 | [Efectos y emoción](14_efectos_y_emocion.md): la gramática de efectos; qué comunica y qué emoción provoca cada efecto de profundidad, cámara, montaje, animación, luz, texto y sonido, con su respaldo (investigación, oficio o hipótesis), dosis, público, seguridad y métrica; **sección 4b: cómo se cierra un video y con qué emoción terminar** | director creativo, fotografía, animación, editor, sonido, supervisor |
+| 15 | [Manual de emociones](15_manual_de_emociones.md): catálogo único de 38 emociones (E01–E38) y una ficha por emoción con sus palancas de guion, voz, música, imagen, montaje y gesto, dosis, pago y salvedades por formato; conflictos sin resolver e hipótesis sin probar | todos; director creativo primero |
+| 16 | [Bancos de emoción](16_bancos_de_emocion.md): diseño de los bancos de voz, música y efectos, y expresión y pose, con ficha, medida y firma; primera tanda para el largo de Tin & Tan | sonido, animación, Creador de personajes, director creativo |
+| 17 | [Capacitación por oficio](17_capacitacion_por_oficio.md): qué debe saber, leer y firmar cada oficio para provocar emoción, con texto propuesto para cada agente y un ejercicio sin costo | todos |
 
 ## El equipo
 
