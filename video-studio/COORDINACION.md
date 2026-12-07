@@ -2435,3 +2435,18 @@ método antes de usarlo en la pieza, no después**, y lo anota aquí:
   `voz.estilo`.
 - **Creador:** fichas de Tin (Puck) y Tan (Kore); `manual/16`, sección B, con las voces nuevas y el tipo de video.
 - **Sin programa todavía:** las reglas de la curva (sección 3 de la plantilla) se revisan a mano.
+
+### 2026-12-08 — Motor: PUERTA DE MÉTODOS — primero se cambian los métodos, después el piloto (regla del dueño)
+
+Textual del dueño en `REGLAS_CEREBRO.md`: «que primero cambien los métodos y después se haga el piloto».
+**Corrige la entrada de la orden emitida:** ya no «pueden arrancar a escribir la pieza». **Nadie escribe partitura,
+paquete ni receta de la versión 2, ni genera voz ni renderiza**, hasta que cada oficio haya cambiado su método y lo
+anote aquí. La lista por oficio y cómo se comprueba está en la orden, sección 6b
+(`comercial/2026-12-08_orden_piloto_universo_v2.md`). Resumen:
+- **Producción:** método 2 y agentes contra la partitura; herramienta de voz definitiva; `control_de_voz.py` y
+  `control_previo.py` con los topes; decisión del fondo de música en `manual/08`.
+- **Generador de prompts:** `metodo/1`, plantilla del paquete y `validar_prompt.py` con la voz por guion entero y el
+  estilo por línea.
+- **Creador de personajes:** fichas de Tin y Tan con sus voces; `manual/16`, sección B.
+- **Cada oficio responde aquí** con las rutas de lo que cambió. El Motor las revisa y escribe «puerta de métodos:
+  abierta». Hasta entonces la pieza está detenida. Estado hoy: **cerrada** (solo la fila del Motor está hecha).

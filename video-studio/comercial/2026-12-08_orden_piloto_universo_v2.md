@@ -3,9 +3,10 @@
 > **v1.0 — emitida por el Motor** (`MOTOR_DE_CONTENIDO.md`, 9b, 9b.3 y 9e a 9i; plantilla `plantillas/orden_de_tanda.md`).
 > El dueño pidió la orden del próximo video (`REGLAS_CEREBRO.md`, 2026-12-08). **El próximo video es la versión 2 del
 > piloto `TIN-EN-L-001`**, no un tema nuevo (razón en la sección 1).
-> **Estado: autorizada.** El dueño dijo «Sí, rehacelo» (2026-12-08, `REGLAS_CEREBRO.md`): Producción puede generar la
-> toma de voz y hacer un render completo cuando la partitura esté firmada y el paquete cruce en PASA. Costo: 0 créditos;
-> una sola generación de la pieza; publicar es otro sí.
+> **Estado: autorizada, detrás de una puerta.** El dueño dijo «Sí, rehacelo» y después «que primero cambien los
+> métodos y después se haga el piloto» (2026-12-08, `REGLAS_CEREBRO.md`). **Ningún oficio trabaja esta pieza hasta
+> que su fila de la sección 6b esté hecha y anotada en `COORDINACION.md`, y el Motor lo confirme ahí.** Costo: 0
+> créditos; una sola generación de la pieza; publicar es otro sí.
 > Sustituye, para esta pieza, a `comercial/2026-12-05_orden_piloto_universo.md` en todo lo que aquí cambia; lo que aquí
 > no se nombra (fuentes, licencias, lo real y lo dibujado, relevo del lápiz) sigue como en aquella. La tanda 02 sigue en espera.
 
@@ -108,6 +109,25 @@ si se supiera cuál es.
 | 5 | Producción | **Solo con el sí del dueño:** la toma de voz, un render completo, controles, firmas y puerta de presentación | Sí del dueño |
 | 6 | Analista | Sección 4 de la partitura con la pieza terminada, al lado de la versión 1 | Pieza |
 | 7 | Manager de redes | Publicación y lecturas de Studio a 48 h y 7 días | Pieza firmada y otro sí del dueño |
+
+## 6b. La puerta: métodos cambiados antes de tocar la pieza (regla del dueño, 2026-12-08)
+
+La sección 6 no empieza hasta que esto esté hecho. Cada oficio cambia lo suyo, lo prueba donde se pueda sin producir
+(casos de prueba, el caso fallido de la versión 1) y lo anota en `COORDINACION.md` con la ruta de lo que cambió.
+
+| Oficio | Qué cambia en su método antes de la pieza | Cómo se sabe que está |
+|---|---|---|
+| Motor | `MOTOR_DE_CONTENIDO.md` 9b.3 con la voz nueva; plantilla de partitura con el estilo por línea | **Hecho** (2026-12-08) |
+| Producción | Método 2 y sus agentes con los textos «contra la partitura» de `manual/17` y la puerta de entrada del jefe de producción; la voz antes del render, escrita en el método | Rutas anotadas; cada agente nombra la partitura |
+| Producción | Herramienta de voz definitiva (clave del entorno, turnos y estilos desde `partitura.json`, cuenta de pedidos del día, respaldo local) | Corre sobre un texto de prueba **sin secretos**; gasta un pedido gratuito, no es la pieza |
+| Producción | `control_de_voz.py` con el tope de silencio de voz y la línea mínima de 2 s; los topes de esta orden dentro de `control_previo.py` | NO PASA sobre la versión 1 (caso fallido) |
+| Producción (sonido) | La decisión del fondo de música, escrita en `manual/08` como norma o como excepción de esta pieza | Texto en `manual/08` |
+| Generador de prompts | `metodo/1` y la plantilla del paquete: voz por guion entero con estilo por línea, equivalencia y tarjeta por cada cifra, ningún secreto en el texto de voz; `validar_prompt.py` pide `voz.estilo` | Casos de prueba del validador |
+| Creador de personajes | Fichas de Tin (Puck) y Tan (Kore); `manual/16`, sección B, con las voces nuevas y el tipo de video; `JUGADAS.md` si «qué está en juego» lo toca | Fichas y manual cambiados |
+| Todos | Lo que su método pide y ningún programa comprueba, dicho por escrito en el propio método | Una línea en cada método |
+
+**Cierre de la puerta:** cuando las filas estén anotadas, el Motor las revisa contra los archivos y escribe en
+`COORDINACION.md` «puerta de métodos: abierta». Sin esa línea nadie escribe partitura, paquete ni receta de esta pieza.
 
 ## 7. Topes y medida
 

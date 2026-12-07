@@ -879,3 +879,15 @@ A la pregunta «¿Autorizás rehacer el piloto como versión 2, a 0 créditos?»
 **Lectura del Motor (interpretación, no cita):** autoriza la toma de voz gratuita y **un** render de la versión 2 de
 `TIN-EN-L-001` según `comercial/2026-12-08_orden_piloto_universo_v2.md`. No autoriza créditos, instalar nada, una
 segunda generación de la misma pieza ni publicar. La produce Producción, no el Motor.
+
+### 2026-12-08 — Primero se cambian los métodos y después se hace el piloto (dueño, al Motor)
+
+El Motor le dijo que los métodos de los oficios estaban cambiados solo en parte. Textual: «que primero cambien los
+métodos y después se haga el piloto».
+
+**Lectura del Motor (interpretación, no cita):** es una puerta, no una preferencia. Ningún paso de la versión 2
+(partitura, paquete, voz, render) se hace con un método viejo: cada oficio cambia primero su método, sus agentes y
+sus herramientas con lo que dejaron las investigaciones y las decisiones de voz, lo anota en `COORDINACION.md`, y
+recién entonces trabaja la pieza. El sí a rehacer el piloto sigue en pie, pero detrás de esa puerta. Vale como regla
+general: una decisión que cambia cómo se trabaja entra al método antes de usarse en un video.
+**Cómo aplicarlo:** lista de cambios por oficio en la orden (`comercial/2026-12-08_orden_piloto_universo_v2.md`, sección 6b).
