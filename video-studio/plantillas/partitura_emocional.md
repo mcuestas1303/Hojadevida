@@ -12,7 +12,8 @@
 > - **El analista** llena la sección 4 con lo que se midió en la pieza terminada.
 >
 > **Dónde vive:** `02_prompt/partitura_emocional.md` y su copia para programas `02_prompt/partitura.json`.
-> Reemplaza a `perfil_emocional.md` como documento de emoción del video: el perfil decía qué emoción por *elemento*;
+> **Propuesta pendiente del sí del dueño:** que reemplace a `perfil_emocional.md` (regla suya del 2026-11-23, exigida
+> por `validar_prompt.py`); hasta entonces el perfil se sigue llenando y la partitura va además. Diferencia: el perfil decía qué emoción por *elemento*;
 > la partitura dice qué emoción por *tramo de tiempo*, que es lo que el espectador vive.
 >
 > **De dónde salen sus reglas:** `manual/15_manual_de_emociones.md` (ficha por emoción), `manual/16_bancos_de_emocion.md`

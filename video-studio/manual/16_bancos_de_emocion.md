@@ -146,6 +146,16 @@ los bancos deben servir a varios canales, conviene un solo lugar; lo decide Prod
 
 ## B. Banco de voz
 
+> **Ajustes de Producción (2026-12-06, `COORDINACION.md`), aceptados por el Motor:** (a) `medir_voz.py` iguala el pico
+> de cada archivo y hoy no mide si una línea sale más fuerte que otra: el nivel se mide sobre la salida cruda del motor,
+> antes de recortar y normalizar; (b) una línea con menos de ≈ 1,5 s de voz no da tono fiable: neutro y variantes se
+> graban con frases de 2 a 4 s y el medidor avisa «no medible» por debajo; (c) el acento se prueba de dos maneras (marca
+> y palabra en mayúsculas), comparando la misma frase con y sin marca; (d) las parejas para escucha se le mandan al dueño
+> por la conversación de Producción, no por el repositorio. **Motor y voz de cada personaje quedan en `null` hasta que
+> el dueño decida** (las fichas nombran una voz y el piloto usó otra). **Dónde viven los bancos:**
+> `video-studio/bancos/{voz,sonido,pose}/`, un JSON por entrada; ningún audio ni imagen en el repositorio (van a Drive;
+> la entrada guarda sha256 y medidas); el código de poses sigue en `motor_de_accion/banco/`.
+
 ### B.1 Qué guarda una entrada
 
 No guarda un audio modelo ni una «melodía» de la emoción: la forma de la curva de tono no identifica la emoción
@@ -230,8 +240,8 @@ Los valores `null` y «por calibrar» son huecos reales: hoy no hay ninguno medi
   },
   "ejemplo_de_linea": "And right behind it... something bigger.",
   "calibracion": {
-    "tin": {"motor": "kokoro", "voz": "am_fenrir", "neutro": "VOZ-NEU-tin", "medidas_aprobadas": null},
-    "tan": {"motor": "kokoro", "voz": "af_sarah", "neutro": "VOZ-NEU-tan", "medidas_aprobadas": null}
+    "tin": {"motor": null, "voz": null, "neutro": "VOZ-NEU-tin", "medidas_aprobadas": null},
+    "tan": {"motor": null, "voz": null, "neutro": "VOZ-NEU-tan", "medidas_aprobadas": null}
   },
   "apto_para": ["accion"], "origen": "voz local generada por el estudio", "generado_con_ia": true,
   "licencia": {"tipo": "Apache-2.0 (motor)", "credito": null, "prueba": null, "fecha": null},

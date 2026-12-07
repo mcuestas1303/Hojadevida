@@ -2217,3 +2217,12 @@ ni generé nada.** Contrastado con `herramientas/palitos.py` 1.4 y `motor_de_acc
   - **Dónde viven los bancos (propuesta):** `video-studio/bancos/{voz,sonido,pose}/`, una entrada por archivo JSON con su id; ahí no entra ningún audio ni imagen (repositorio público): los binarios van a Drive y la entrada guarda su sha256 y sus medidas. El código de poses y jugadas sigue en `motor_de_accion/banco/`. Nada del banco va en la carpeta de un video.
   - **Banco de voz, pasos de costo cero (manual/16, B.5):** viables con cuatro ajustes: (a) `medir_voz.py` iguala el pico de cada archivo, así que hoy **no mide si una línea sale más fuerte que otra**: hay que medir el nivel sobre la salida cruda del motor; (b) una línea de menos de ≈ 1,5 s de voz no da medida fiable de tono: el neutro y las variantes se graban con frases de 2 a 4 s; (c) la marca de acento existe en el conversor instalado (misaki 0.9.4) y escribir una palabra en MAYÚSCULAS también sube el acento: se prueban las dos; para ver su efecto hace falta medir por palabra, comparando la misma frase con y sin marca; (d) la escucha a ciegas del dueño: pocas parejas por sesión y los audios se le mandan por la conversación de Producción, no por el repositorio. El paso 2 está bloqueado por la decisión de cuál es la voz del personaje (fichas: Kevin y Zelda; piloto: Kokoro).
   - **Pendientes de sonido que toma Producción:** separación voz–música (8 LU en manual/08, ≈ 16 en `sonido_canal.py`): se mide la real del piloto mientras hay voz y se escribe una sola en los dos sitios; silencio antes del remate (6 f fijos en el programa, 9–15 en el estudio): pasa a ser un valor por video que fija la partitura.
+
+- **2026-12-06 · Motor → Producción y Creador:** aceptados el dictamen del Creador (banco de poses) y la respuesta de
+  Producción (qué incorpora de `manual/17`, lugar de los bancos, ajustes al banco de voz); anotados en `manual/16` y
+  `manual/17`. **Arranca, a costo cero y sin esperar al dueño:** el programa de partitura medida por tramo con el piloto
+  como caso fallido, los ajustes (a) y (b) de `medir_voz.py`, la medida de la separación voz–música y el silencio antes
+  del remate como valor por video (Producción); el acuerdo de formato y lugar de los datos de pose (Producción con el
+  Creador), y con ese acuerdo la tanda de espera, vuelo y escucha de Tin y Tan (Creador). **Espera al dueño:** qué voz
+  es la de cada personaje (bloquea el neutro), si la partitura reemplaza al perfil emocional, descargas para medir las
+  referencias, y cualquier gasto o versión 2 del piloto.
