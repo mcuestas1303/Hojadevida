@@ -906,3 +906,14 @@ con sus pausas, dentro del objetivo de la orden (≈ 170) y del estudio de voz (
 llevaría a ≈ 194, fuera del rango, y acortaría líneas que deben durar 2 s o más. Es una sola toma y de un texto de
 prueba: se vuelve a medir en la toma de la pieza. Si esa sale por debajo de 150, se acelera en edición (gratis, sin
 volver a generar) lo justo para entrar al rango; si sale por encima de 190, se frena igual. Se revisa con la retención.
+
+### 2026-12-08 — Revisar qué se sistematiza o se pone en bucle para producir en masa (dueño, al Motor)
+
+Textual: «Cuando termines de revisar que hayan actualizado los metodos necesito que revises que se puede sistematizar
+o cosntruir en loops para producción en masa».
+
+**Lectura del Motor (interpretación, no cita):** es un pedido de revisión, no una orden de construir. El orden lo fija
+él mismo: primero los métodos al día, después esta revisión. Sigue rigiendo su condición del 2026-12-05: sistematizar y
+poner en bucle sin perder la calidad buscada.
+**Dónde quedó:** `costos/sistematizacion.md`, sección 7 (qué cambió, qué pasa a programa, qué bucles y con qué freno,
+qué no se toca y en qué orden lo propone el Motor).

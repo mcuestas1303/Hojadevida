@@ -86,7 +86,10 @@ Hoy la «base de datos» son archivos Markdown, JSON y CSV. Para salir de Claude
   caben, cincuenta no.
 - **El costo por API de los pasos B** fuera de Claude: no está medido; hoy se mide en «pruebas» de una conversación.
 - **Trends «Explorar» y Studio** no tienen lectura automática fiable hoy; siguen siendo paso a mano.
-- **La voz:** hoy local (Kokoro) y sin oír por una persona en el piloto; su calidad en serie no está probada.
+- **La voz:** desde el 2026-12-08 es de Gemini en su nivel gratuito, generada por programa (`herramientas/voz_gemini.py`),
+  con respaldo local; tope de 10 pedidos al día. Su calidad en una pieza real y en serie no está probada: nadie la ha
+  oído todavía dentro de un video. Qué se puede sistematizar y poner en bucle con los métodos nuevos:
+  `costos/sistematizacion.md`, sección 7.
 
 ## 7. Riesgos que el diseño tiene que cerrar
 
