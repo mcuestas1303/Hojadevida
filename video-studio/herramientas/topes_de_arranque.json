@@ -4,5 +4,18 @@
  "linea_minima_s": 2.0,
  "imagen_quieta_s": 4.0,
  "sonido_callado_pct": 5.0,
- "sonido_callado_s": 1.5
+ "sonido_callado_s": 1.5,
+ "pedidos_canal": {
+  "nota": "Pedidos del canal Tin & Tan que toda pieza con partitura declara, con el tramo donde va cada uno (PARAMETROS.md, sección 7; orden v1.2 del piloto, 5b; regla del dueño «ninguna prueba a medias»). El programa comprueba que estén declarados, no que se vean.",
+  "obligatorios": [
+   "A4",
+   "A5",
+   "A6",
+   "A7",
+   "A8",
+   "A16",
+   "A17",
+   "A18"
+  ]
+ }
 }
