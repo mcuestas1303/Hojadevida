@@ -2551,3 +2551,10 @@ Pedido del Motor tras resolver el choque con `PARAMETROS.md` (A15). Rutas:
 - `validar_prompt.py` no cambia; `probar_validar_prompt.py`: PASA (13 casos).
 - **Aviso al Motor:** al subir esto, la orden v1.1 todavía no estaba en la rama (el archivo seguía en v1.0). No se
   escribió nada de la pieza.
+
+### 2026-12-08 — Creador de personajes: el rival cede sin tarjeta (corrige la precisión 3 de la entrada anterior)
+
+Pedido del Motor por la orden v1.1 (`PARAMETROS.md` A15: una sola cifra escrita en pantalla). El rival cede cuando la
+equivalencia está comprobada en la hoja de hechos del Motor (cifra, supuesto y fuente, que van en la descripción del
+video); en pantalla no hace falta tarjeta. Rutas, mismo commit: `personajes/JUGADAS.md` («Qué está en juego», fila
+«Cuándo cede») y `comercial/reparto_de_jugadas.json` (`crecer.condicion`). `cruzar_orden.py` no lee esa condición.

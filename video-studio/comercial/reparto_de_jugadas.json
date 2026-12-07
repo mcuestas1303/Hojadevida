@@ -10,7 +10,7 @@
     "barrida": {"tin": "si", "tan": "si", "rival": "si"},
     "combo_en_el_aire": {"tin": "si", "tan": "si", "rival": "no", "condicion": "Tan da los primeros, Tin el ultimo"},
     "rebote_contra_la_pared": {"tin": "si", "tan": "si", "rival": "no", "condicion": "lo provoca Tan, remata Tin"},
-    "crecer": {"tin": "no", "tan": "no", "rival": "si", "condicion": "crece cuando la pregunta sigue sin respuesta para quien mira (dato que nadie ha observado o escala que no se puede sentir); cede cuando una equivalencia se siente y lleva su cifra comprobada"},
+    "crecer": {"tin": "no", "tan": "no", "rival": "si", "condicion": "crece cuando la pregunta sigue sin respuesta para quien mira (dato que nadie ha observado o escala que no se puede sentir); cede cuando una equivalencia se siente y esta comprobada en la hoja de hechos del Motor (cifra, supuesto y fuente); en pantalla no hace falta tarjeta"},
     "patada_giratoria": {"tin": "condicional", "tan": "condicional", "rival": "no", "condicion": "al final de la lista: riesgo de Produccion"},
     "jab_de_colocacion": {"tin": "condicional", "tan": "si", "rival": "no", "condicion": "Tan abre y coloca. Tin solo si Tan no esta en el plano, y con la mano libre (la que no lleva el lapiz)"},
     "trazo_con_lapiz": {"tin": "si", "tan": "no", "rival": "no", "condicion": "no es golpe: dibuja Tin; el lapiz nunca toca al rival. Tan solo lo atrapa, lo pasa y lo lanza en la firma: no dibuja con el"}

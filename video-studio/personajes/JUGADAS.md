@@ -50,7 +50,7 @@ comprobado»; «puede ganar un asalto»). Lo que la orden añade es qué cuenta 
 | Qué | Regla | Por qué |
 |---|---|---|
 | Cuándo crece | Cuando la pregunta sigue sin respuesta **para quien mira**: un dato que nadie ha observado, o una escala que ninguna equivalencia logra hacer sentir | Una cifra que no se siente no responde |
-| Cuándo cede | Cuando una equivalencia se siente **y lleva su cifra comprobada** (tarjeta y hoja de hechos). Una comparación sin dato detrás no lo achica | La ficha dice «dato comprobado», no «frase bonita» |
+| Cuándo cede | Cuando una equivalencia se siente **y está comprobada en la hoja de hechos del Motor** (cifra, supuesto y fuente; van en la descripción del video). En pantalla no hace falta tarjeta: `PARAMETROS.md` A15 deja una sola cifra escrita por video. Una comparación sin dato detrás no lo achica | La ficha dice «dato comprobado», no «frase bonita» |
 | Cuánto crece | Por escalones, de ≈ 1,25 hasta **1,5 como tope**. Si el video lo hace crecer dos veces, la primera se queda por debajo (≈ 1,4) y el tope se guarda para la parada donde nadie puede responder | Si llega al tope a la primera, la segunda crecida no se ve |
 | Cuánto cede | «Achicarse» antes del remate es **volver hacia ≈ 1,25**, nunca menos: sigue siendo más alto que Tin y Tan | Su tamaño es parte de cómo se le reconoce (ficha, «Tamaño») |
 | Pequeño | **Solo después del remate:** queda atrás, quieto y pequeño (o se borra), según diga la orden. Nadie lo vuelve a tocar | Fila «Remate» |
