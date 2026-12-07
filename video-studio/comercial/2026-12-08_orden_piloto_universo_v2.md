@@ -127,6 +127,14 @@ director creativo, de animación y de sonido. Dosis baja: es un video de escalas
 | A7 · sonidos de golpes | Ya están en la partitura (un efecto por golpe, pegado al fotograma) | Línea de tiempo de audio |
 | A8 · daños que se quedan | Las marcas de cada choque quedan en la hoja del cuaderno hasta el final | El plano final muestra el daño acumulado |
 
+**Precisión sobre A17 (2026-12-08, tras la estimación de Producción):** el motor hoy dibuja a Tin, Tan y el rival con
+una sola técnica (trazo). El dueño aprobó la línea visual de la versión 1 y pidió mantenerla, así que **en los tramos 1
+a 9 los personajes van como en la versión 1**. El cruce es uno, en el tramo 10 (doblez de la hoja, decisión del director
+creativo). Al cruzar, el mundo pasa a cuaderno y los tres personajes salen dibujados con **otra técnica, el mismo
+diseño**, solo en los tramos 10 a 13; la eligen el director y el Creador entre las que ya dibuja
+`herramientas/palitos_estilos.py`. Antes de la receta, Producción hace una **prueba corta fuera de la pieza** (300
+fotogramas, 0 créditos, ≈ 10 min) para medir el tiempo por fotograma; no es una prueba para el dueño.
+
 **Lo que el Motor contestó sobre la partitura (2026-12-08):**
 
 - **Cantidades en los subtítulos:** vale escribirlas con letras. Los subtítulos tienen que traducir la voz (regla del
