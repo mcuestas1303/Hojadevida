@@ -200,7 +200,7 @@ vida, «K.O.», «Round 1», «Fight!», contador de combo) de un juego de pelea
 
 ## 6. Fichas
 
-- **Del largo:** ficha técnica (abre con los objetivos comerciales), perfil emocional por acto y publicación (título,
+- **Del largo:** ficha técnica (abre con los objetivos comerciales), partitura emocional por tramo (reemplaza al perfil emocional; dueño, 2026-12-07) y publicación (título,
   descripción con fuentes, capítulos por acto).
 - **De cada recorte:** solo título, descripción y fuentes; lo demás lo hereda de lo común.
 

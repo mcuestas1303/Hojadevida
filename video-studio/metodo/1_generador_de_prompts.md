@@ -26,7 +26,7 @@ El Generador no empieza sin estas seis cosas. Si falta una, la pide; no la supon
 | G2 | **Inventario de piezas:** recorrer lo que el video necesita y marcar cada pieza como «existe en la biblioteca», «se adapta» o «no existe» | Generador, con `motor_de_accion/catalogo.json` y `personajes/REGISTRO.md` | Tabla de piezas en el brief |
 | G3 | **Resolver lo que no existe** con la tabla de bifurcaciones (sección 4). Lo que bloquea se pide antes de seguir | Generador | Pedidos a otras conversaciones |
 | G4 | **Dirección:** público, emoción y arco; guion por segundos con el dato fuerte antes del segundo 5; coreografía con los tiempos de golpe medidos; cámara; color; sonido | `director-creativo`, `director-de-fotografia`, `director-de-animacion`, `disenador-de-sonido` | `02_prompt/direccion.md` |
-| G5 | **Fichas:** técnica (objetivos y requisitos uno por uno), perfil emocional, publicación con título y fuentes | `director-creativo`, `comercial-inteligencia-digital` | `ficha_tecnica.md`, `perfil_emocional.md`, `publicacion.md`, `ficha.json` |
+| G5 | **Fichas:** técnica (objetivos y requisitos uno por uno), **partitura emocional** (reemplaza al perfil emocional; dueño, 2026-12-07: se copia `plantillas/partitura_emocional.md`, la sección 1 es la curva pedida de la orden del Motor, la sección 2 la escribe el director creativo —en infantil decide la psicóloga— y se deja su copia `partitura.json`; quién llena qué: `MOTOR_DE_CONTENIDO.md`, 9b.3), publicación con título y fuentes | `director-creativo`, `comercial-inteligencia-digital` | `ficha_tecnica.md`, `partitura_emocional.md`, `partitura.json`, `publicacion.md`, `ficha.json` |
 | G6 | **Universo:** escribir la conexión que cobra y la que siembra (segundo y zona de pantalla) y anotar la fila en el registro de pistas | Generador, `supervisor-de-continuidad` | Sección del brief; registro (privado) |
 | G7 | **Prompt:** el texto de producción, con elenco, entorno, paleta, tiempos y lo que no debe verse | `director-de-prompts` | `02_prompt/prompt.md` |
 | G8 | **Controles:** `validar_prompt.py`, `revisar_texto.py`, `revisar_titulo.py`, filtro de políticas otra vez sobre el guion final, control «se entiende solo» | `director-de-prompts`, `supervisor-de-continuidad` | 0 errores, firmas |
@@ -54,7 +54,7 @@ mismo cruce lo corre el Motor al emitir la orden y Producción antes del render 
 | P1 | Brief con «Estadísticas en que se basa», tema validado, estrategia, universo y requisitos | `00_brief.md` | Sí |
 | P2 | Dirección | `02_prompt/direccion.md` | Sí |
 | P3 | Ficha técnica (rúbrica) | `02_prompt/ficha_tecnica.md` | Sí |
-| P4 | Perfil emocional | `02_prompt/perfil_emocional.md` | Sí |
+| P4 | Partitura emocional (reemplaza al perfil emocional; dueño, 2026-12-07): la curva tramo por tramo y su copia para programas. `validar_prompt.py` las exige llenas y con los mismos tramos; si la orden no trae la curva pedida ni los topes, se le piden al Motor | `02_prompt/partitura_emocional.md`, `02_prompt/partitura.json` | Sí |
 | P5 | Prompt validado | `02_prompt/prompt.md` | Sí |
 | P6 | Publicación: título con su ficha, descripción con fuentes, portada, **miniatura propia definida** (formato, texto, imagen, porqué y métrica; nunca «un fotograma del video» con subtítulo), etiquetas | `publicacion.md`, `ficha.json` | Sí |
 | P7 | Guion de voz y subtítulos (idioma del canal y traducción) | dentro de la dirección; `subtitulos_*.srt` los hace producción | Sí |

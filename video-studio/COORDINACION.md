@@ -2298,3 +2298,18 @@ ni generé nada.** Contrastado con `herramientas/palitos.py` 1.4 y `motor_de_acc
   diseño de sonido del canal (`manual/08`) y eso lo decide el diseñador de sonido con dato: ninguna referencia medida,
   ni del nicho ni de estudio, usa pulso y vacío; las de estudio callan dentro de un ambiente. No es orden de rehacer nada.
 - **Sigue del dueño:** qué voz es la de Tin y Tan.
+
+### 2026-12-07 — Generador: el validador y el método 1 piden la partitura emocional en vez del perfil
+
+Por la decisión del dueño de hoy (`REGLAS_CEREBRO.md`, 2026-12-07: la partitura reemplaza al perfil emocional).
+- **`herramientas/validar_prompt.py`:** ya no exige `02_prompt/perfil_emocional.md`. Pide `partitura_emocional.md` y
+  `partitura.json` llenos: datos del video, al menos dos tramos sin columnas vacías, y en el `.json` código, pregunta
+  abierta, y por tramo fotogramas, qué comunica, paso, emoción (E..), intensidad 1–5, ritmo y las dos medidas; el mismo
+  número de tramos en los dos archivos. Sin partitura da ERROR. **Excepción:** un paquete anterior a hoy que ya trae su
+  perfil lleno (el piloto y los Shorts hechos) pasa con AVISO, para no bloquear lo ya entregado.
+- **Lo que no mira:** las reglas de la curva (sección 3 de la plantilla) ni los topes; eso es de `partitura_medida.py`
+  y de las firmas. Probado con cuatro casos de prueba (sin nada, plantilla vacía, partitura llena, perfil sin llenar).
+- **`metodo/1_generador_de_prompts.md`:** G5 y P4 pasan de perfil a partitura; `plantillas/paquete_largo_por_bloques.md`,
+  sección 6, también. No se escribió ninguna partitura ni prompt nuevo: eso espera la orden del Motor.
+- **Sin tocar:** el `CLAUDE.md` del proyecto y `manual/12` todavía nombran el perfil emocional; ese archivo lo cambia el
+  dueño o quien él diga.

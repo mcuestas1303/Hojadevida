@@ -125,6 +125,97 @@ def reglas_de_serie(ruta, ficha, elenco, tomas, total_s, errores):
     return nombre
 
 
+def revisar_partitura(carpeta, errores, avisos):
+    """Exige 02_prompt/partitura_emocional.md y partitura.json llenos (plantillas/partitura_emocional.md).
+
+    Decisión del dueño (2026-12-07): la partitura emocional reemplaza al perfil emocional. Un paquete anterior a esa
+    fecha que solo trae perfil_emocional.md no se bloquea: se avisa y se revisa su perfil como antes.
+    Aquí se mira que esté llena y que el .md y el .json digan lo mismo; las reglas de la curva las revisa
+    partitura_medida.py y las firma cada oficio.
+    """
+    import json
+    md, js, perfil = carpeta / "partitura_emocional.md", carpeta / "partitura.json", carpeta / "perfil_emocional.md"
+    corchetes = r"\[[^\]\n]*\]"
+    if not md.exists() and not js.exists():
+        if perfil.exists():
+            avisos.append("Paquete anterior al 2026-12-07: trae perfil_emocional.md y no partitura. Desde esa fecha se "
+                          "exige 02_prompt/partitura_emocional.md y partitura.json (plantillas/partitura_emocional.md).")
+            cuerpo = re.sub(r"<!--.*?-->", "", perfil.read_text(encoding="utf8"), flags=re.S)
+            if re.search(corchetes, cuerpo):
+                errores.append("Falta la partitura emocional (02_prompt/partitura_emocional.md y partitura.json; plantilla: "
+                               "plantillas/partitura_emocional.md). El perfil_emocional.md sin llenar ya no se usa: "
+                               "la partitura lo reemplaza.")
+        else:
+            errores.append("Falta la partitura emocional: 02_prompt/partitura_emocional.md y 02_prompt/partitura.json "
+                           "(plantilla: plantillas/partitura_emocional.md). Reemplaza al perfil emocional.")
+        return
+    for falta in (x for x in (md, js) if not x.exists()):
+        errores.append(f"Falta 02_prompt/{falta.name}: la partitura va en .md y en su copia .json.")
+
+    def vacio(v):
+        return v is None or (isinstance(v, str) and v.strip() in ("", "…", "..."))
+
+    def tabla_de(cuerpo, numero):
+        m = re.search(r"^## %d\.[^\n]*\n(.*?)(?=^## |\Z)" % numero, cuerpo, flags=re.S | re.M)
+        lineas = [l for l in (m.group(1) if m else "").splitlines() if l.strip().startswith("|")]
+        return [[c.strip() for c in l.strip().strip("|").split("|")] for l in lineas[2:]]
+
+    filas = None
+    if md.exists():
+        cuerpo = re.sub(r"<!--.*?-->", "", md.read_text(encoding="utf8"), flags=re.S)
+        datos = [c for c in tabla_de(cuerpo, 2) if c and c[0] not in ("…", "...")]
+        filas = len(datos)
+        if filas < 2:
+            errores.append("partitura_emocional.md: la sección 2 necesita al menos dos tramos llenos.")
+        for c in datos:
+            huecos = sum(1 for x in c if vacio(x))
+            if huecos:
+                errores.append(f"partitura_emocional.md: el tramo {c[0] or '?'} tiene {huecos} columnas sin llenar.")
+        for c in tabla_de(cuerpo, 0):
+            if len(c) >= 2 and (vacio(c[1]) or c[1].startswith("(")):
+                errores.append(f"partitura_emocional.md: falta «{c[0]}» en los datos del video (sección 0).")
+        if re.search(corchetes, re.sub(r"\[[ xX]\]", "", cuerpo)):
+            errores.append("partitura_emocional.md tiene campos sin llenar (corchetes).")
+    if js.exists():
+        try:
+            p = json.loads(js.read_text(encoding="utf8"))
+        except ValueError as e:
+            errores.append(f"partitura.json no se puede leer: {e}")
+            return
+        if vacio(p.get("codigo")) or str(p.get("codigo")).endswith("-000"):
+            errores.append("partitura.json: falta el código del video.")
+        if vacio(p.get("pregunta_abierta")):
+            errores.append("partitura.json: falta la pregunta abierta.")
+        if not isinstance(p.get("topes"), dict) or all(v is None for v in p["topes"].values()):
+            avisos.append("partitura.json: ningún tope lleno; partitura_medida.py solo informará, sin PASA ni NO PASA.")
+        tramos = p.get("tramos") or []
+        if len(tramos) < 2:
+            errores.append("partitura.json: hacen falta al menos dos tramos.")
+        fin = None
+        for i, tr in enumerate(tramos, 1):
+            n = tr.get("n", i)
+            fo = tr.get("fotogramas")
+            if not (isinstance(fo, list) and len(fo) == 2 and all(isinstance(x, (int, float)) for x in fo)
+                    and fo[0] < fo[1]):
+                errores.append(f"partitura.json, tramo {n}: «fotogramas» debe ser [inicio, fin] con inicio < fin.")
+            else:
+                if fin is not None and fo[0] != fin:
+                    avisos.append(f"partitura.json, tramo {n}: empieza en {fo[0]} y el anterior termina en {fin}.")
+                fin = fo[1]
+            for k in ("comunica", "paso", "ritmo"):
+                if vacio(tr.get(k)):
+                    errores.append(f"partitura.json, tramo {n}: falta «{k}».")
+            if not re.fullmatch(r"E\d+", str(tr.get("emocion", ""))) or tr.get("emocion") == "E00":
+                errores.append(f"partitura.json, tramo {n}: «emocion» lleva el identificador del manual 15 (E..).")
+            if tr.get("intensidad") not in (1, 2, 3, 4, 5):
+                errores.append(f"partitura.json, tramo {n}: «intensidad» va de 1 a 5.")
+            med = tr.get("medida")
+            if not isinstance(med, dict) or vacio(med.get("produccion")) or vacio(med.get("publico")):
+                errores.append(f"partitura.json, tramo {n}: falta la medida de producción o la de público.")
+        if filas is not None and tramos and filas != len(tramos):
+            errores.append(f"La partitura tiene {filas} tramos en el .md y {len(tramos)} en el .json: deben ser los mismos.")
+
+
 def main():
     if len(sys.argv) != 2:
         sys.exit(__doc__)
@@ -135,15 +226,8 @@ def main():
     texto = re.sub(r"<!--.*?-->", "", crudo, flags=re.S)
     errores, avisos = [], []
 
-    # Perfil emocional (regla del dueño, 2026-11-23): va en la ficha de cada video.
-    perfil = ruta.parent / "perfil_emocional.md"
-    if not perfil.exists():
-        avisos.append("Falta 02_prompt/perfil_emocional.md (emoción buscada con cada elemento y cómo acerca al "
-                      "objetivo). Plantilla: plantillas/proyecto/02_prompt/perfil_emocional.md.")
-    else:
-        cuerpo = re.sub(r"<!--.*?-->", "", perfil.read_text(encoding="utf8"), flags=re.S)
-        if re.search(r"\[[^\]\n]*\]", cuerpo):
-            errores.append("perfil_emocional.md tiene campos sin llenar (corchetes).")
+    # Partitura emocional (dueño, 2026-12-07): reemplaza al perfil emocional del 2026-11-23.
+    revisar_partitura(ruta.parent, errores, avisos)
     if re.search(r"\[[^\]\n]*\]", re.sub(r"\[[ xX]\]", "", texto)):
         pendientes = sorted(set(re.findall(r"\[[^\]\n]*\]", texto)))[:5]
         errores.append("Quedan campos de plantilla sin llenar: " + ", ".join(pendientes))
