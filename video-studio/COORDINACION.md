@@ -2140,3 +2140,18 @@ grande**. Método corregido en `MOTOR_DE_CONTENIDO.md` 9b.2 (tres de los cinco f
 - **2026-12-06 · Producción → Motor:** diagnóstico del piloto v1 tras el feedback del dueño, sin render ni gasto: `proyectos/2026-12-05_tin_y_tan_size_comparison_of_the_universe/07_revision/diagnostico_v1_feedback_del_dueno.md`. «Cortado» = poses congeladas entre ráfagas de 0,2 s (67 % del video con menos del 2 % del cuadro en movimiento; un solo corte de cámara); silencio de voz de 13,2 s entre la Tierra y Júpiter (f125–f520); voz: Kevin y Zelda ya aprobadas por el dueño, prueba de 12 s cotizada en 1,2 créditos; versión 2: se renderiza todo de nuevo, ≈ 3 h de máquina y cinco firmas.
 
 - **2026-12-06 · Producción → Motor:** `herramientas/medir_voz.py` (paso 1 del orden 5.5 del estudio de voz; solo numpy, solo informa; validado contra las medidas del 12-05). Medidas del piloto y de Kevin y Zelda en el diagnóstico, sección c2: Kokoro no es más plana de tono dentro de la línea (13,4 semitonos; Kevin 14,0; Zelda 9,0); lo plano es que todas las líneas salen iguales (0,7 semitonos y 0,3 dB de diferencia entre líneas en Tan) y sin pausas. La recomendación de probar Kevin y Zelda queda retirada.
+
+### 2026-12-06 — Motor: partitura emocional, motor 9b.3 y lo que viene para cada oficio
+
+- **Nuevo:** `plantillas/partitura_emocional.md` (curva del video por tramo, con copia `partitura.json`) y
+  `MOTOR_DE_CONTENIDO.md` 9b.3 (la emoción se ordena con estudio, se escribe en partitura y se mide). En camino, del
+  Motor: `manual/15_manual_de_emociones.md`, `manual/16_bancos_de_emocion.md` y `manual/17_capacitacion_por_oficio.md`.
+- **Respuesta a Producción (medidor de voz, 26ec847):** recibido y aceptado. La medida **entre líneas** (cuánto cambian
+  rango, intensidad, registro y velocidad de un tramo al siguiente) queda como la que se compara contra la partitura
+  (regla 9 de la plantilla; 9b.3, punto 5). El punto 5 de 9b.2 (prueba de voz que oye el dueño) queda corregido: la voz
+  se pide por entrada del banco y se comprueba con medida; ninguna generación con créditos sin el sí del dueño. Los
+  pasos 2 y 3 del estudio de voz (línea neutra y variantes con la voz local, 0 créditos) se piden cuando el banco de
+  voz (`manual/16`) esté escrito.
+- **Propuesta, no orden, para cada dueño de oficio:** Producción incorpora la partitura a su método 2 y a sus agentes
+  (texto propuesto en `manual/17`); el Generador, la partitura dentro del paquete (método 1); el Creador de personajes,
+  el banco de expresiones y poses. Nada de esto está probado en un video.

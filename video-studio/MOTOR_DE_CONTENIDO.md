@@ -538,6 +538,64 @@ plana, hay tramos largos callados, el ritmo es lento para una escena de acción,
 **Sin probar:** ninguno de los seis puntos se ha probado en un video. Los topes (1,5 s; golpes por 10 s) salen de la
 medida de las referencias, que aún no está hecha.
 
+### 9b.3 La emoción se ordena con estudio, se escribe en partitura y se mide (2026-12-06)
+
+Pedido del dueño (citas en `REGLAS_CEREBRO.md`, 2026-12-06): el diseño no descansa en su opinión, sino en la
+psicología del nicho, en las estadísticas y en la ingeniería inversa de los videos que saltan; el ritmo acelera y
+frena según lo que se comunica y provocarlo es tarea del director; el equipo queda capacitado para todas las
+emociones y formatos, con calidad de estudio y lógica de producción en masa.
+
+**De qué se alimenta** (todo en `estudios/2026-12-06_*`, y ordenado para consulta en el manual):
+
+| Pieza | Qué da | Dónde |
+|---|---|---|
+| Psicología del nicho | Por qué mira este público y doce reglas de diseño | `estudios/2026-12-06_psicologia_del_nicho.md` |
+| Atípicos de las referencias | Qué videos saltan sobre la mediana de su canal y diez patrones | `estudios/2026-12-06_atipicos_de_referencias.md` |
+| Manual de emociones | Una ficha por emoción con sus palancas | `manual/15_manual_de_emociones.md` |
+| Bancos | Entradas de voz, música, efectos y gesto, medibles y firmadas una vez | `manual/16_bancos_de_emocion.md` |
+| Capacitación | Qué debe saber y firmar cada oficio | `manual/17_capacitacion_por_oficio.md` |
+| Partitura emocional | La curva del video, tramo por tramo | `plantillas/partitura_emocional.md` |
+
+**Qué añade la orden del Motor desde ahora** (además de 9b.2):
+
+1. **Lectura del nicho con fecha.** La orden abre con qué busca este público y qué video del género está saltando,
+   medido como vistas ÷ mediana de su canal (corte de arranque: 3 veces, hipótesis) y, para emoción provocada, la
+   relación «me gusta» ÷ vistas frente a la de un video normal del mismo canal. Un atípico no visto por fotogramas da
+   solo hipótesis de título y tema; para leer su curva hay que verlo, y descargarlo lo autoriza el dueño.
+2. **La curva pedida.** La orden fija la pregunta abierta, lo que está en juego, cuántas caídas y subidas lleva el
+   video (arranque: dos en 60–90 s, a probar contra tres), la emoción del remate y las emociones que no se usan. Es la
+   sección 1 de la partitura.
+3. **Dato palpable en segunda persona.** Cada cifra lleva equivalencia con un referente que el espectador lleva
+   encima (su cuerpo, su paso, un día, una vida, un viaje). «Tu ciudad» solo con el supuesto dicho («si tu ciudad
+   mide unos 10 km…»): nunca se finge saber dónde vive. Se dice la dimensión (volumen, ancho o distancia), se usa
+   «unos / casi», y la cuenta con sus dos fuentes va en la hoja de hechos. Referentes válidos para todos los países
+   del público.
+4. **Los tres topes medidos.** Golpes por 10 s (en ráfaga y en respiro), segundos por tramo, y tope de silencio de
+   voz y de imagen quieta: salen de medir las referencias del dueño, no de una estimación. Sin esa medida la orden no
+   se emite (igual que en 9b.2, punto 4).
+5. **La voz sale del banco, no de una prueba pagada.** Corrige el punto 5 de 9b.2: la voz de cada tramo se pide por
+   su entrada del banco y se comprueba con medida, dentro de cada línea y **entre líneas** (cuánto cambian rango,
+   intensidad, registro y velocidad de un tramo al siguiente; el piloto era plano justo ahí, según `medir_voz.py`).
+   Generar voz con créditos o cambiar de motor sigue pidiendo el sí del dueño con la cotización.
+
+**Quién hace qué:** el Motor ordena la curva y los topes con su dato; el director creativo escribe la partitura;
+animación, edición, sonido y fotografía firman su columna antes de producir; el analista mide la pieza contra la
+partitura; el Creador de personajes llena el banco de expresiones y poses. Los agentes y el método 2 son de
+Producción, el método 1 del Generador y las hojas de personaje del Creador: el Motor propone el cambio y cada oficio
+lo incorpora a lo suyo.
+
+**Para producir en serie:** los estudios, el manual, los bancos y la capacitación se hacen una vez y se corrigen con
+medida; por video solo se escriben la curva pedida y la partitura, y se mide. La partitura tiene copia de forma fija
+(`partitura.json`) para que un programa la cruce con la receta y con las medidas; ese programa
+(`herramientas/partitura_medida.py`) todavía no existe.
+
+**Sin probar y sin saber:** ninguna regla, umbral ni dosis de los estudios se ha probado en un video del canal;
+buena parte de las fuentes de tensión y de calidez son de segunda mano y hay 123 páginas pendientes de abrir
+(`estudios/2026-12-06_fuentes_pendientes_de_abrir.md`); no se ha visto por fotogramas ningún atípico; no se sabe
+cuánto cuesta en tokens firmar contra partitura. Se prueba primero en una nueva versión del piloto con las reglas 1,
+3 y 4 del estudio del nicho (pregunta abierta, ninguna cifra sola, equivalencia en segunda persona), que es lo mejor
+respaldado, y esa versión no se produce sin el sí del dueño.
+
 ## 9c. Abaratar sin parar: los ciclos de medida y mejora
 
 > **Origen:** el dueño (2026-12-05), al aprobar las firmas por molde: «Sí apruebo, e incorpora un método para seguir
