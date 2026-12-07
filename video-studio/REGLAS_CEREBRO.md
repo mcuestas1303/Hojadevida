@@ -681,3 +681,16 @@ se debe de capacitar. O te estoy mencionando al director, pero no sé quiénes m
 por tramo según la emoción que se busca, y esa curva la escribe y la defiende el director creativo; los demás oficios
 la ejecutan y firman contra ella. **Cómo aplicarlo:** `MOTOR_DE_CONTENIDO.md` 9b.3 (pendiente de los dos estudios del
 2026-12-06) y la plantilla de partitura emocional.
+
+### 2026-12-06 — El nivel a alcanzar: Disney, Pixar, DreamWorks y el cine de acción (dueño, al Motor)
+
+Textual: «Necesito que agregues a este estudio los cortos de Disney. O de Pixar, necesito que lleguemos a ese nivel de
+provocación de sensaciones, de reacciones, de generación de emociones […] Disney casi no tiene pelea, pero ahí es donde
+puedes ver otras productoras, como por ejemplo quien produjo John Wick […] que atraen totalmente la atención, mantienen
+la atención, generan emociones».
+Textual: «que queden capacitados, porque en calidad no me refiero solo a calidad gráfica, sino a la producción del
+contenido que involucra todo esto que estamos hablando».
+
+**Lectura del Motor (interpretación, no cita):** «alta calidad» incluye lo que el video provoca, no solo cómo se ve. Se
+estudia la forma de trabajar de esos estudios; no se copia material de nadie. **Cómo aplicarlo:**
+`estudios/2026-12-06_oficio_de_la_emocion_animacion_y_accion.md` (en curso) y la capacitación por oficio que salga de él.
