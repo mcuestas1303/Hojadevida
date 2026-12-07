@@ -2279,3 +2279,6 @@ ni generé nada.** Contrastado con `herramientas/palitos.py` 1.4 y `motor_de_acc
   `medir_referencia.py` sobre la pieza terminada, o que digan si prefieren otra forma de comparar.
 - **Sigue del dueño:** voz de Tin y Tan, partitura o perfil, de dónde salen las diez piezas de estudio. Nada de esto
   autoriza gasto ni una versión 2 del piloto.
+
+- **2026-12-07 · Producción → Motor: el silencio digital del piloto v1 es de la música, no de la mezcla (0 créditos):** medido pista por pista en ventanas de 20 ms. `musica.wav` está en cero exacto el 65 % del tiempo: es solo percusión a 120 pulsos por minuto (`sonido_canal.py`, `pista_musica`), un golpe de ≈ 0,16 s cada 0,5 s y nada entre golpes; no hay fondo sostenido. La mezcla hereda los huecos donde no hay voz ni efecto: 25 % bajo −60 dB y 35 % bajo −45 dB, igual en `mezcla_final.wav` y en el mp4 (no lo introduce la exportación). Es diseño del canal («música solo de percusión», `manual/08`), no un fallo de mezcla; cambiarlo es decisión de diseño de sonido con las referencias a la vista, no se tocó. `partitura_medida.py` acepta ahora `--pieza final.mp4` y llama a `medir_referencia.py` (solo informa; deja `como_referencia.json`).
+

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Partitura medida: lo que la pieza hizo de verdad, tramo por tramo, al lado de lo que pedía la partitura (0 créditos).
 
-Uso: python herramientas/partitura_medida.py <carpeta del render> [--proyecto <nombre>] [--md salida.md]
+Uso: python herramientas/partitura_medida.py <carpeta del render> [--proyecto <nombre>] [--md salida.md] [--pieza final.mp4]
 
 Origen: el dueño vio el piloto TIN-EN-L-001 «cortado», lento, con silencios y con la voz plana, y cinco firmas lo habían
 aprobado porque ningún programa medía nada de eso (`metodo/registro_de_fallos.md`; diagnóstico en el proyecto del piloto).
@@ -13,6 +13,9 @@ Lee de la carpeta (o del proyecto, si se da `--proyecto`):
   partitura.json         tramos y topes (carpeta, o <proyecto>/02_prompt/). Sin ella mide en ventanas de 10 s y solo informa
   movimiento.json        parte del cuadro que cambia de un fotograma al siguiente; si falta y hay fotogramas, se calcula y se guarda
 Con `--proyecto` añade las medidas de voz de cada línea (`medir_voz.py`) y el cambio respecto al tramo anterior.
+Con `--pieza` mide además el mp4 terminado con `medir_referencia.py`, la misma vara con que el Motor midió las referencias
+(`estudios/2026-12-07_medida_de_las_referencias.md`): golpes de imagen, cortes, racha quieta, silencio del sonido. Solo informa;
+queda en `<carpeta>/como_referencia.json` y dentro de `partitura_medida.json` (`como_referencia`).
 
 Qué mide por tramo: golpes y golpes por 10 s; tiempo con menos del 2 % del cuadro en movimiento y el tramo quieto más largo;
 tiempo con TODOS los personajes con la pose congelada (de `pistas.json`: se mide en seco; tope `personajes_congelados_s`);
@@ -22,7 +25,7 @@ Da NO PASA solo contra los topes que traiga `partitura.json` (`topes`: `silencio
 (`sonido.silencio_s`) y el tramo de cierre (`paso: "cierre"`) no cuentan para el tope de voz ni de imagen quieta.
 Todos los topes son hipótesis hasta medirlos en las referencias; este programa filtra errores, no dice que la pieza emocione.
 """
-import json, pathlib, sys
+import json, pathlib, subprocess, sys
 import numpy as np
 
 QUIETO = 0.02          # menos del 2 % del cuadro cambiando = imagen quieta (definición del diagnóstico del piloto)
@@ -161,6 +164,14 @@ def main():
     if fijos is not None: res['congelados_pct'] = round(100 * float(fijos.mean())); res['congelados_max_s'] = round(racha(fijos)[0] / fps, 1)
     if lineas: res['voz_pct'] = round(100 * float(con_voz.mean()))
     print(f"TOTAL: {res['golpes']} golpes ({res['golpes_10s']} por 10 s)" + (f" · imagen quieta {res['quieto_pct']} %" if 'quieto_pct' in res else ' · sin fotogramas: no se midió la imagen') + (f" · todos con la pose congelada {res['congelados_pct']} % (racha más larga {res['congelados_max_s']} s)" if 'congelados_pct' in res else '') + (f" · voz {res['voz_pct']} %" if 'voz_pct' in res else ''))
+    if '--pieza' in a:          # la pieza terminada, con la vara de las referencias (solo informa)
+        sal = carpeta / 'como_referencia.json'
+        pr = subprocess.run([sys.executable, str(aqui / 'medir_referencia.py'), a[a.index('--pieza') + 1], '--json', str(sal)], capture_output=True, text=True, encoding='utf-8')
+        if pr.returncode or not sal.exists(): print('AVISO: no se pudo medir la pieza como referencia: ' + (pr.stderr or '').strip()[-200:])
+        else:
+            c = res['como_referencia'] = json.load(open(sal, encoding='utf-8')); so = c.get('sonido') or {}
+            print(f"COMO REFERENCIA ({c['video']}): golpes de imagen por 10 s: mediana {c['golpes_imagen_10s'].get('mediana')}, máximo {c['golpes_imagen_10s'].get('maximo')} · cortes por minuto {c['cortes_por_min']} · racha quieta más larga {c['imagen_quieta_mas_larga_s']} s · "
+                  f"zona en movimiento {c['zona_en_movimiento_alto_pct']} % del alto · sonido callado {so.get('silencio_pct', '—')} % (más largo {so.get('silencio_mas_largo_s', '—')} s)")
     for m in malas: print(m)
     json.dump(res, open(carpeta / 'partitura_medida.json', 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
     if '--md' in a: pathlib.Path(a[a.index('--md') + 1]).write_text('\n'.join(lin) + '\n', encoding='utf-8', newline='\n')
