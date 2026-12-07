@@ -33,8 +33,12 @@
   "cara": "feliz",
   "ciclo": null,
   "nota": "Peso en la pierna de atrás, una mano a la cadera y la otra suelta: espera tranquilo, no en guardia.",
-  "estado": "visto en hoja",
-  "firmas": []
+  "estado": "visto en movimiento",
+  "firmas": [],
+  "tamano_px": {
+   "minimo_del_personaje": 150,
+   "cuadro": 1080
+  }
  },
  {
   "id": "POS-espera-1-aire",
@@ -45,34 +49,38 @@
   "emocion": null,
   "intensidad": null,
   "pose": {
-   "t": -4,
-   "c": -5,
+   "t": 5,
+   "c": -9,
    "aF": [
-    11,
-    20
+    20,
+    38
    ],
    "aB": [
-    -36,
-    46
+    -30,
+    40
    ],
    "lF": [
-    16,
-    2
+    10,
+    4
    ],
    "lB": [
-    -3,
-    -3
+    -9,
+    -1
    ],
-   "col": 2,
-   "cad": 12,
-   "hom": -8,
-   "est": 1.015
+   "col": -5,
+   "cad": 4,
+   "hom": 2,
+   "est": 1.03
   },
   "cara": "feliz",
   "ciclo": null,
-  "nota": "La misma espera con el aire dentro: la columna se endereza y el cuerpo sube 1,5 %. Solo existe como clave del ciclo.",
+  "nota": "Segunda clave de la espera 1: toma aire, se endereza, el peso pasa a la pierna de delante y el brazo suelto se adelanta. Es respirar y mecerse a la vez, para que se vea con el cuerpo entero.",
   "estado": "visto en hoja",
-  "firmas": []
+  "firmas": [],
+  "tamano_px": {
+   "minimo_del_personaje": 150,
+   "cuadro": 1080
+  }
  },
  {
   "id": "POS-espera-2",
@@ -112,7 +120,11 @@
   "ciclo": null,
   "nota": "Peso adelante, talón de atrás levantado y una mano tras la espalda: espera con ganas de que pase algo.",
   "estado": "visto en hoja",
-  "firmas": []
+  "firmas": [],
+  "tamano_px": {
+   "minimo_del_personaje": 150,
+   "cuadro": 1080
+  }
  },
  {
   "id": "POS-espera-2-aire",
@@ -123,37 +135,41 @@
   "emocion": null,
   "intensidad": null,
   "pose": {
-   "t": 5,
-   "c": 2,
+   "t": -3,
+   "c": -5,
    "aF": [
-    9,
-    28
+    0,
+    14
    ],
    "aB": [
-    -23,
-    -66
+    -26,
+    -58
    ],
    "lF": [
-    6,
-    -2
+    10,
+    2
    ],
    "lB": [
-    -22,
-    -14
+    -15,
+    -7
    ],
-   "col": -8,
-   "cad": -6,
-   "hom": 6,
-   "est": 1.015,
+   "col": -9,
+   "cad": 2,
+   "hom": -2,
+   "est": 1.03,
    "pie": {
-    "lB": 28
+    "lB": 0
    }
   },
   "cara": "curiosidad",
   "ciclo": null,
-  "nota": "Clave de aire de la espera 2.",
+  "nota": "Segunda clave de la espera 2: se mece hacia atrás, apoya el talón y el brazo de delante cae junto al cuerpo.",
   "estado": "visto en hoja",
-  "firmas": []
+  "firmas": [],
+  "tamano_px": {
+   "minimo_del_personaje": 150,
+   "cuadro": 1080
+  }
  },
  {
   "id": "CIC-espera-1",
@@ -175,13 +191,17 @@
     105
    ],
    "amplitud": [
-    0.6,
-    1.0
+    0.5,
+    1.3
    ]
   },
-  "nota": "Respiración de la espera 1. Tin respira más corto que Tan (cadencia como carácter): él hacia el mínimo del periodo, ella hacia el máximo.",
+  "nota": "Respirar y mecerse en la espera 1. Tin más corto que Tan (cadencia como carácter): él hacia el mínimo del periodo, ella hacia el máximo. En Tan la bufanda acompaña con retraso.",
   "estado": "visto en hoja",
-  "firmas": []
+  "firmas": [],
+  "tamano_px": {
+   "minimo_del_personaje": 150,
+   "cuadro": 1080
+  }
  },
  {
   "id": "CIC-espera-2",
@@ -203,12 +223,16 @@
     105
    ],
    "amplitud": [
-    0.6,
-    1.0
+    0.5,
+    1.3
    ]
   },
-  "nota": "Respiración de la espera 2, con un mecerse corto adelante y atrás.",
+  "nota": "Mecerse adelante y atrás en la espera 2, con el talón que sube y baja.",
   "estado": "visto en hoja",
-  "firmas": []
+  "firmas": [],
+  "tamano_px": {
+   "minimo_del_personaje": 150,
+   "cuadro": 1080
+  }
  }
 ]

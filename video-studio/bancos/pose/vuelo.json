@@ -37,8 +37,12 @@
   "cara": "concentrado",
   "ciclo": null,
   "nota": "Tendido, un brazo largo al frente por debajo de la cabeza y el otro bajo el pecho. Ningún brazo cruza la cara.",
-  "estado": "visto en hoja",
-  "firmas": []
+  "estado": "visto en movimiento",
+  "firmas": [],
+  "tamano_px": {
+   "minimo_del_personaje": 40,
+   "cuadro": 1080
+  }
  },
  {
   "id": "POS-vuelo-2",
@@ -78,8 +82,12 @@
   "cara": "concentrado",
   "ciclo": null,
   "nota": "Segunda clave del vuelo: la columna ondula al otro lado y las piernas se cruzan.",
-  "estado": "visto en hoja",
-  "firmas": []
+  "estado": "visto en movimiento",
+  "firmas": [],
+  "tamano_px": {
+   "minimo_del_personaje": 40,
+   "cuadro": 1080
+  }
  },
  {
   "id": "POS-vuelo-brazada",
@@ -122,8 +130,12 @@
   "cara": "eureka",
   "ciclo": null,
   "nota": "Brazada: un brazo se estira al frente y el otro barre hacia atrás. Para ganar velocidad a la vista.",
-  "estado": "visto en hoja",
-  "firmas": []
+  "estado": "visto en movimiento",
+  "firmas": [],
+  "tamano_px": {
+   "minimo_del_personaje": 40,
+   "cuadro": 1080
+  }
  },
  {
   "id": "POS-vuelo-mira",
@@ -163,8 +175,12 @@
   "cara": "curiosidad",
   "ciclo": null,
   "nota": "Planea más erguido y levanta la cara para mirar algo que pasa arriba: para los datos y los guiños del camino.",
-  "estado": "visto en hoja",
-  "firmas": []
+  "estado": "visto en movimiento",
+  "firmas": [],
+  "tamano_px": {
+   "minimo_del_personaje": 40,
+   "cuadro": 1080
+  }
  },
  {
   "id": "POS-vuelo-frena",
@@ -207,8 +223,12 @@
   "cara": "sorpresa",
   "ciclo": null,
   "nota": "Frena en el aire: el cuerpo se pone de pie, las palmas al frente a la altura del hombro (por debajo de la cara) y las piernas adelantadas.",
-  "estado": "visto en hoja",
-  "firmas": []
+  "estado": "visto en movimiento",
+  "firmas": [],
+  "tamano_px": {
+   "minimo_del_personaje": 40,
+   "cuadro": 1080
+  }
  },
  {
   "id": "CIC-vuelo",
@@ -236,6 +256,10 @@
   },
   "nota": "Vuelo de crucero: alterna las dos claves; la brazada entra como acento cada dos o tres vueltas, no en cada una.",
   "estado": "visto en hoja",
-  "firmas": []
+  "firmas": [],
+  "tamano_px": {
+   "minimo_del_personaje": 40,
+   "cuadro": 1080
+  }
  }
 ]

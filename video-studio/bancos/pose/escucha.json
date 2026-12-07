@@ -33,7 +33,11 @@
   "ciclo": null,
   "nota": "Vuelto hacia quien habla, inclinado un poco hacia él, manos juntas delante: atiende.",
   "estado": "visto en hoja",
-  "firmas": []
+  "firmas": [],
+  "tamano_px": {
+   "minimo_del_personaje": 150,
+   "cuadro": 1080
+  }
  },
  {
   "id": "POS-escucha-asiente",
@@ -44,32 +48,36 @@
   "emocion": null,
   "intensidad": null,
   "pose": {
-   "t": 8,
-   "c": 8,
+   "t": 12,
+   "c": 14,
    "aF": [
-    14,
-    58
+    20,
+    70
    ],
    "aB": [
-    8,
-    50
+    12,
+    60
    ],
    "lF": [
-    10,
+    12,
     0
    ],
    "lB": [
-    -14,
-    -6
+    -16,
+    -8
    ],
-   "col": 9,
+   "col": 12,
    "hom": 10
   },
   "cara": "feliz",
   "ciclo": null,
-  "nota": "La misma escucha con la cabeza bajando: asiente. Clave del ciclo; un asentimiento por idea, no continuo.",
+  "nota": "Asiente con el cuerpo: se inclina hacia quien habla, la cabeza baja hasta el tope de la ficha (25°) y las manos suben un poco. Un asentimiento por idea, no continuo.",
   "estado": "visto en hoja",
-  "firmas": []
+  "firmas": [],
+  "tamano_px": {
+   "minimo_del_personaje": 150,
+   "cuadro": 1080
+  }
  },
  {
   "id": "POS-escucha-reacciona",
@@ -110,8 +118,12 @@
   "cara": "sorpresa",
   "ciclo": null,
   "nota": "Se echa atrás y levanta la palma de la mano libre: lo que oyó no se lo esperaba. Entra una sola vez, sobre el dato.",
-  "estado": "visto en hoja",
-  "firmas": []
+  "estado": "visto en movimiento",
+  "firmas": [],
+  "tamano_px": {
+   "minimo_del_personaje": 150,
+   "cuadro": 1080
+  }
  },
  {
   "id": "CIC-escucha",
@@ -134,11 +146,15 @@
    ],
    "amplitud": [
     0.5,
-    1.0
+    1.2
    ]
   },
   "nota": "Asentir mientras el otro habla. El periodo es la duración de un asentimiento; entre uno y otro, la respiración de la espera.",
   "estado": "visto en hoja",
-  "firmas": []
+  "firmas": [],
+  "tamano_px": {
+   "minimo_del_personaje": 150,
+   "cuadro": 1080
+  }
  }
 ]

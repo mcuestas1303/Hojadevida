@@ -37,3 +37,24 @@
 4. Las caras son las ocho que ya existen; calma, suspenso, sorpresa suave y alivio vienen con la tanda de emociones.
 5. Tin y Tan comparten las mismas poses. La diferencia de carácter va en la cadencia del ciclo, no en el dibujo.
 6. Tokens del paso: sin medir.
+
+## Segunda vuelta (2026-12-06): Producción las vio en movimiento
+
+- **Cargan en el motor** y Producción las vio moverse (300 fotogramas de prueba, 0 créditos). Se leen bien y quedan
+  «vistas en movimiento»: espera 1, vuelo 1 y 2, brazada, vuelo-mira, frena y escucha-reacciona.
+- **Lo que falló:** con el personaje a 155 px de alto (el tamaño del piloto), la respiración y el asentir no se veían: la
+  cabeza recorría 2 a 3 px en todo el ciclo. Una respiración de 1,5 % es correcta de cerca e invisible con cuerpo entero.
+- **Corrección:** las claves de aire ya no son solo respirar: el peso cambia de pierna, el torso se mece y el brazo
+  suelto acompaña. El asentir es con el cuerpo, hasta el tope de 25° de la ficha. Medido en la hoja a 155 px de alto:
+
+| Ciclo | Cabeza | Mano de delante | Giro de cabeza |
+|---|---|---|---|
+| `CIC-espera-1` | 7 px (antes ≈ 3) | 15 px (antes 0) | 4° |
+| `CIC-espera-2` | 12 px | 14 px | 16° |
+| `CIC-escucha` | 8 px (antes ≈ 2) | 7 px | 25° (≈ 14 px en el borde de la cabeza) |
+
+- La medida es de la geometría de la hoja, no del motor: **falta que Producción las vuelva a ver en movimiento.**
+- Cada entrada dice ahora desde qué alto de personaje está pensada (`tamano_px`): 150 px para espera y escucha, 40 px
+  para vuelo, en un cuadro de 1080.
+- El tope de amplitud de los ciclos sube a 1,3 en espera y a 1,2 en escucha.
+- **Lección:** una pose se diseña para un tamaño en pantalla. Lo que se ve a 500 px no existe a 150.

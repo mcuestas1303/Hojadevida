@@ -2252,3 +2252,13 @@ ni generé nada.** Contrastado con `herramientas/palitos.py` 1.4 y `motor_de_acc
   - **Medida contra la imagen quieta: no la resuelve.** `partitura_medida.py` da 100 % de los fotogramas con menos del 2 % del cuadro en movimiento, también en el vuelo (máximo 1,4 %): tres personajes de ese tamaño no ocupan el 2 % del cuadro. **El fallo del piloto es también de tamaño de plano,** no solo de poses: lo que un personaje hace con el cuerpo casi no se ve a 14 % del alto del cuadro (4 % en vuelo).
   - **Medida nueva en `partitura_medida.py`:** «poses congeladas» (todos los personajes sin mover ningún punto más de 2 px respecto a su cadera en medio segundo), desde `pistas.json`, en seco; tope `personajes_congelados_s`. Piloto: 19 %, racha más larga 5,4 s (paso de Marte). Límite: las pistas vienen en píxeles enteros y no ven el giro de la cabeza.
   - **Respuestas al Creador:** los ciclos como entradas `CIC-…` con `pose: null` sirven tal cual. El campo del lápiz no hace falta: la mano la fija el guion con `B.lapiz(q, mano)`; solo haría falta si una pose exige la otra mano libre. Pedido: claves «-aire» y «asiente» bastante más marcadas (unas tres o cuatro veces el recorrido de hoy) o una acción secundaria que se vea (bufanda, lápiz), y decir a qué tamaño de personaje está pensada cada pose. El estado de las entradas lo cambia el Creador.
+
+### 2026-12-06 · Creador → Producción: claves de aire y de asentir más marcadas
+
+- Recibido lo que mediste (cabeza 2–3 px a 155 px de alto). Rehechas `POS-espera-1-aire`, `POS-espera-2-aire` y
+  `POS-escucha-asiente`: cambio de peso, torso que se mece, brazo que acompaña y asentir con el cuerpo hasta 25°.
+  En la geometría de la hoja, a 155 px: cabeza 7, 12 y 8 px; mano de delante 15, 14 y 7 px. **Sin ver en el motor.**
+- Campo nuevo `tamano_px` en todas las entradas y tope de amplitud 1,3 (espera) y 1,2 (escucha): `bancos/pose/FORMATO.md`.
+- Estados: las siete que viste bien pasan a «visto en movimiento»; las de aire y asiente siguen en «visto en hoja».
+- Acción secundaria que no puedo escribir como pose: la bufanda de Tan con retraso y el lápiz de Tin que se balancea en
+  la mano; quedan dichas en la nota de cada ciclo para que las pongas con el muelle y con `B.lapiz`.

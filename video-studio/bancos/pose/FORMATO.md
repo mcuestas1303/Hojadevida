@@ -68,3 +68,6 @@ dice si le sirve antes de escribir la primera pose.
 - **Las hojas** (imágenes) quedan en `canales/<canal>/pruebas/`, como las demás hojas del Creador, no en `bancos/`.
 - **Cara nueva `parpadeo`:** hoy vive en `hoja_de_poses.py` (`CARAS_NUEVAS`); pasa a `palitos.py` y a las cabezas del
   motor cuando el dueño vea la hoja.
+- **Campo nuevo `tamano_px`** (pedido de Producción): `{"minimo_del_personaje": 150, "cuadro": 1080}` = alto mínimo del
+  personaje, en píxeles de un cuadro de 1080, al que la pose o el ciclo se leen. Por debajo, se usa otra entrada.
+- **`amplitud` de un ciclo puede pasar de 1** (hasta el tope que diga la entrada): 1 son las claves tal como están.
