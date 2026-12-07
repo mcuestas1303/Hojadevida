@@ -2363,3 +2363,16 @@ condiciones en la sección 5c del estudio. Encargos, sin gasto y a la espera de 
 - **Generador de prompts:** ningún secreto de universo ni dato personal en un texto de voz (el nivel gratuito lo lee
   Google).
 - **Línea infantil:** no usa este servicio hasta que el dueño aclare la cláusula sobre menores.
+
+### 2026-12-08 — Motor: el dueño aprueba las voces: Tan = Kore, Tin = Puck (Gemini, gratis)
+
+Cita en `REGLAS_CEREBRO.md`. Dos condiciones suyas, también citadas: la voz se genera **por programa** y **nunca se
+enlaza una clave de pago**. Detalle en la sección 5d de `estudios/2026-12-08_voz_de_nivel_alto_sin_costo.md`.
+- **Creador de personajes:** el encargo de proponer candidatas queda cerrado. Actualizar `personajes/tin/ficha.md`
+  (Puck) y `personajes/tan/ficha.md` (Kore) con modelo, voz y fecha; decir cómo se transforma cada una para los
+  otros universos.
+- **Producción y diseño de sonido:** escribir el programa que genera la voz por pasaje con las dos voces y estilo por
+  turno tomado de la partitura; anotar la cuota gratuita real; respaldo local si el servicio falla. Necesita una clave
+  **gratuita** que crea el dueño: no se pega en ningún chat ni se sube al repositorio.
+- **Generador de prompts:** en `metodo/1` y en el paquete, la voz pasa a pedirse por pasaje con estas dos voces.
+- Nada de esto arranca producción: espera la orden del Motor.

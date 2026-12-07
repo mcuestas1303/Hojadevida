@@ -839,3 +839,16 @@ para cualquier motor de voz: (1) **la voz se genera por programa**, no a mano en
 para probar y elegir; (2) **nunca se enlaza una clave de pago ni una tarjeta** a la cuenta de voz: si el nivel
 gratuito se acaba o cambia, la producción cae al respaldo local, no a una factura. Crear la clave gratuita es del
 dueño y no se pega en ningún chat.
+
+### 2026-12-08 — Voces de Tin y Tan aprobadas: Puck y Kore, de Gemini (dueño, al Motor)
+
+A la pregunta de si servían «Kore» para Tan y «Puck» para Tin, tras oír el diálogo de prueba, textual: «aprobadas las
+dos».
+
+**Decidido:** Tan lleva la voz **Kore** y Tin la voz **Puck**, del modelo `gemini-3.8-flash-tts`, nivel gratuito.
+Reemplaza a Zelda y Kevin de Higgsfield (decisión del 2026-11-21) y a las voces locales del piloto.
+
+**Lectura del Motor (interpretación, no cita):** vale para la línea de Tin y Tan en inglés, universo de origen. No
+decide las voces de otros universos, del narrador ni de la línea infantil (que no usa este servicio todavía). Siguen
+en pie las dos condiciones del dueño: generar por programa y no enlazar clave de pago. Las fichas de personaje las
+actualiza el Creador de personajes.
