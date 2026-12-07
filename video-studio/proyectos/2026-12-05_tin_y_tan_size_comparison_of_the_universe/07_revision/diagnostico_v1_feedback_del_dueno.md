@@ -72,7 +72,7 @@ hablar»). Ya está conectado, no pide instalar nada. Cotizado hoy: 30 palabras 
 | ElevenLabs | Crear cuenta y plan pago (el gratis no permite uso comercial) | Sin cotizar | Descartada antes por eso |
 | Modelo local expresivo | Instalar; la máquina no tiene tarjeta gráfica | 0 créditos, lento | Sin probar |
 
-**Recomendación:** prueba de 10–15 s con Kevin y Zelda (1,2 créditos, una sola generación) al lado de la misma prueba
+**Recomendación (RETIRADA el mismo día, ver c2):** prueba de 10–15 s con Kevin y Zelda (1,2 créditos, una sola generación) al lado de la misma prueba
 con Kokoro (gratis). El dueño oye las dos y decide.
 
 **Puerta propuesta en el método 2 (paso nuevo, antes de la medida en seco):** la voz va antes del render porque el
@@ -81,6 +81,39 @@ oye. Su sí se guarda en `05_audio/voz_escuchada.json` con el sha256 de la prueb
 `control_de_voz.py` da NO PASA si falta ese registro o si las voces de la pieza no son las de la prueba; con eso
 `control_previo.py` no llega a LISTO PARA EL RENDER. La firma de sonido sigue midiendo niveles; la emoción la firma el
 dueño una vez por molde de voz, no por video.
+
+## c2) Corrección: la recomendación de voz no tenía medida detrás
+
+El dueño dijo que no a la prueba: «Te dije que no porque no habías hecho la investigación». Tenía razón: propuse a
+Kevin y Zelda por una frase suya de noviembre, sin medir nada. Hecha la medida (0 créditos, `herramientas/medir_voz.py`,
+las medidas de `estudios/2026-12-06_voz_medidas_de_la_emocion.md`, sección 3.3; el medidor da los mismos números que
+el estudio del 12-05 en las cinco voces comparadas), la recomendación no se sostiene:
+
+| Voz | Rango de tono (semitonos) | Desviación de tono | Variación de intensidad (dB; p95−p10) | Pausas (% del tiempo) | Brillo (dB) |
+|---|---|---|---|---|---|
+| Tin, Kokoro `am_fenrir` (12 líneas del piloto, mediana) | 13,4 | 4,45 | 4,4; 12,8 | 0 dentro de la línea | −7,0 |
+| Tin, Kevin `seed_audio` (5 líneas seguidas, 21 s) | 14,0 | 4,79 | 5,1; 14,4 | 24 | −10,2 |
+| Tan, Kokoro `af_sarah` (10 líneas del piloto, mediana) | 13,5 | 4,31 | 4,5; 13,5 | 0 dentro de la línea | −6,9 |
+| Tan, Zelda `seed_audio` (3 líneas seguidas, 12 s) | 9,0 | 3,05 | 5,9; 17,3 | 39 | −10,4 |
+
+Qué dicen (es lectura de medidas; los textos no son los mismos y nadie lo ha validado al oído):
+
+1. **Dentro de cada línea, Kokoro no es más plana de tono que las voces de pago.** Zelda mueve el tono menos que
+   `af_sarah`. Cambiar de motor no garantiza el «boom».
+2. **Lo plano del piloto está entre líneas: todas suenan igual.** En Tan, el rango de tono cambia 0,7 semitonos de una
+   línea a otra, la variación de intensidad 0,3 dB y el registro 0,9 semitonos: la pregunta del gancho, la duda y la
+   llamada a suscribirse salen con la misma energía. En Tin, 2,5, 0,4 y 1,7.
+3. **Kevin y Zelda se distinguen por intensidad y pausas, no por tono:** más diferencia entre lo fuerte y lo suave
+   (14–17 dB frente a 13) y pausas (24–39 % del tiempo). El piloto cortó cada línea al ras y la soltó sola.
+4. **Parte es del guion y del montaje, no del motor:** líneas de 3 a 4 palabras, sin pausa interna, todas con la misma
+   forma (pregunta corta de Tan, dato de Tin).
+
+Límites: el medidor es de autocorrelación simple y puede saltar de octava (las líneas 02 y 14 de Tin dan 180 Hz y la
+11 da 20,6 semitonos: sospechosas). Ninguna medida tiene corte validado; solo informan.
+
+Qué sigue, según el orden del estudio (5.5) y sin créditos: grabar el neutro de Tin y de Tan con Kokoro, generar las
+fichas del banco con dos o tres escrituras y medir si algo se mueve respecto al neutro. Lo arranca el Motor con la
+partitura emocional; Producción pone el medidor y las generaciones locales.
 
 ## d) Costo de una versión 2
 
