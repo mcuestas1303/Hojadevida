@@ -502,6 +502,42 @@ por dos cosas reales: los golpes de la receta no traen quién pega como campo, y
 donde la orden dice `#F3E9D2`. **Lo que no cubre:** que la jugada se vea bien, la altura del golpe y lo que solo se
 juzga mirando; eso sigue siendo de los controles de imagen y de las revisiones.
 
+### 9b.2 Lo que retiene se ordena y se mide: voz, silencio, ritmo y dato palpable (2026-12-06)
+
+Feedback del dueño al piloto `TIN-EN-L-001` (citas en `REGLAS_CEREBRO.md`, 2026-12-06): la imagen está bien; la voz es
+plana, hay tramos largos callados, el ritmo es lento para una escena de acción, se ve cortado y los datos solos aburren.
+
+**Qué falló en el método, y de quién:**
+
+| Fallo | Quién lo provocó | Por qué |
+|---|---|---|
+| Tramos callados | **El Motor** | La orden puso «sin cifra dicha» en siete de diez paradas y un tope de palabras por línea para no afirmar de más; cuidó el hecho y dejó la parada sin voz |
+| Ritmo lento | **El Motor** | La orden fijó ≈ 6–7 s por parada y nunca midió el ritmo de las referencias del dueño |
+| Dato sin comparación | **El Motor** | La orden pidió cifra con fuente; solo Júpiter llevaba equivalencia («eleven Earths») |
+| Voz plana | El método 2 y el Motor | Nadie oyó la voz: las firmas de sonido miden niveles, no emoción; el Motor lo anotó como «sin probar» y no lo convirtió en puerta |
+| «Se ve cortado» | **Sin diagnosticar** | Puede ser el empalme entre bloques, los cortes de cámara o poses mantenidas; lo diagnostica Producción con fotogramas |
+
+**Corrección (rige desde la próxima orden; todo número es hipótesis hasta medir):**
+
+1. **Cada parada lleva línea de voz.** «Sin cifra dicha» quiere decir que la voz no dice la cifra, no que calle: dice
+   la comparación, la pregunta o la consecuencia. La orden trae una columna «qué dice la voz» llena en todas las filas.
+2. **Tope de silencio de voz.** La orden fija el máximo de fotogramas seguidos sin voz (hipótesis de arranque: 1,5 s
+   salvo el cierre) y Producción lo mide en `control_de_voz.py` sobre la línea de tiempo, antes del render.
+3. **Dato palpable.** Cada dato lleva su equivalencia con algo que el público ya conoce (cuántas Tierras caben, cuánto
+   tardaría un avión, cuántos estadios), con la cuenta escrita y la fuente de las dos medidas en la hoja de hechos. Una
+   equivalencia sin cuenta comprobada no sale. La cifra exacta va en la tarjeta; la voz dice la equivalencia.
+4. **Ritmo medido contra las referencias.** Antes de la orden, el Motor mide en las referencias del dueño los golpes
+   por cada 10 s y los segundos por tramo, y la orden fija esos dos números como objetivo. Sin esa medida la orden no
+   se emite.
+5. **La voz se oye antes de firmar.** Ninguna pieza con voz pasa a firmas sin una prueba de voz de 10–15 s (el gancho
+   y una parada) que **el dueño escucha**: es lo psicológico y emocional, que es suyo. Cambiar de motor de voz es
+   instalar o gastar: lo decide él con la cotización.
+6. **Razón para quedarse.** El gancho abre una pregunta que solo se contesta al final y cada parada la recuerda o la
+   sube; la orden la escribe en una línea.
+
+**Sin probar:** ninguno de los seis puntos se ha probado en un video. Los topes (1,5 s; golpes por 10 s) salen de la
+medida de las referencias, que aún no está hecha.
+
 ## 9c. Abaratar sin parar: los ciclos de medida y mejora
 
 > **Origen:** el dueño (2026-12-05), al aprobar las firmas por molde: «Sí apruebo, e incorpora un método para seguir

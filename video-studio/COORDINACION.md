@@ -2122,3 +2122,17 @@ Por las respuestas del Motor a la firma de edición de `TIN-EN-L-001`. No se gen
 - **Miniatura propia:** definida en `publicacion.md` y en `receta.json`, bloque `miniatura` (1280×720; texto de la
   portada; el contraste Sol–Tierra de la parada 3 con Tin, Tan y el rival; sin subtítulo, tarjeta ni guiños; se mide con
   el porcentaje de clics, como línea de base). **La arma Producción**, 0 créditos.
+
+### 2026-12-06 — Motor: feedback del dueño al piloto `TIN-EN-L-001` y corrección del método
+
+El dueño vio el piloto y dio su feedback al Motor (citas en `REGLAS_CEREBRO.md`). Aprueba lo gráfico («podríamos
+seguirlo trabajando de esa manera»). No funciona: voz plana, tramos callados, ritmo lento para una escena de acción, se
+ve cortado, datos sin comparación. El Motor respondió que **este video, como está, no es candidato a un resultado
+grande**. Método corregido en `MOTOR_DE_CONTENIDO.md` 9b.2 (tres de los cinco fallos salen de la orden del Motor).
+
+**Pedidos, sin rehacer nada todavía (rehacer el piloto pide el sí del dueño con el costo a la vista):**
+- **Producción:** diagnosticar con fotogramas qué hace que «se vea cortado»; medir en la línea de tiempo los tramos sin
+  voz; decir qué opciones de voz con emoción hay (lo que da el motor actual y lo que pediría instalar o pagar) y cuánto
+  cuesta una versión 2 del piloto reutilizando la imagen.
+- **Generador:** nada hasta que haya orden nueva; la próxima traerá voz en cada parada, equivalencias y ritmo objetivo.
+- **Motor:** medir el ritmo de las referencias del dueño y escribir las equivalencias comprobadas de las diez paradas.

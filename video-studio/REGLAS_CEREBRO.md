@@ -619,3 +619,25 @@ q eso no este pasando llevas mas de 1/2 dia intentando trabajar en eso».
 o en programa; no se sigue corrigiendo a mano. La causa aquí: medidas de 48 min, controles sueltos y con huecos, y firmas pedidas
 antes de que pasaran todos los controles.
 **Cómo aplicarlo:** método 2, sección 0d; `herramientas/control_previo.py`. Detalle: `cambios/2026-12-06_ciclo_de_medida_y_control_previo.md`.
+
+### 2026-12-06 — Feedback del dueño al piloto largo `TIN-EN-L-001` (dicho al Motor, tras verlo)
+
+**Lo que aprueba.** Textual: «A nivel gráfico considero que hemos mejorado drásticamente […] muy buena calidad del video,
+los elementos se ven con colores vivos, has hecho una excelente integración de elementos reales con los cartoons y
+podríamos seguirlo trabajando de esa manera».
+
+**Lo que no funciona.** Textual:
+- Voz: «la voz […] no tiene ese boom, eso que llame la atención, esa emoción […] a pesar que sea una voz generada,
+  debería expresar, llamar la atención, retener con la voz […] inicia el video y la voz de la mujer es como bien plana
+  […] ni siquiera dan ganas de quedarse».
+- Corte: «hay muy buena animación, hay muy buena interacción entre los elementos, se ve demasiado cortado».
+- Silencios: «hay lapsos cuando pasa Marte, donde se quedan demasiado callados […] si bien es cierto, la animación
+  llama la atención, no hay una razón como para quedarse».
+- Ritmo: «los videos que te he dado como referencia, es un video de interacción sumamente rápida, porque es un video de
+  acción, como una escena de acción».
+- Datos: «los datos estadísticos per se son aburridos […] deberían ser como comparados con algo […] para poderlo hacer
+  palpable […] a cuántos estadios equivale […] cuántos elefantes equivaldrían».
+
+**Lectura del Motor (interpretación, no cita):** la imagen queda como base del molde; lo que falla es lo que retiene:
+voz con emoción, ninguna pausa larga sin voz, ritmo de escena de acción y cada dato con una equivalencia que se pueda
+imaginar. **Cómo aplicarlo:** `MOTOR_DE_CONTENIDO.md`, sección 9b.2.
