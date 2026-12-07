@@ -577,6 +577,13 @@ emociones y formatos, con calidad de estudio y lógica de producción en masa.
    su entrada del banco y se comprueba con medida, dentro de cada línea y **entre líneas** (cuánto cambian rango,
    intensidad, registro y velocidad de un tramo al siguiente; en el piloto las líneas eran tan cortas, menos de 1,5 s de voz en 16 de 22, que no dejan medir ni mover la voz; por eso cada línea de voz dura lo bastante para medirse).
    Generar voz con créditos o cambiar de motor sigue pidiendo el sí del dueño con la cotización.
+   **Motor de voz y forma de pedirla (decisiones del dueño, 2026-12-08; `REGLAS_CEREBRO.md`):** para Tin y Tan en
+   inglés, Gemini `gemini-3.8-flash-tts` en su nivel gratuito, Tin = Puck y Tan = Kore. La orden pide la voz **por
+   guion o pasaje entero en un solo pedido**, los dos personajes juntos, con **un estilo por línea** en inglés (dos a
+   cuatro palabras) que sale de la partitura; nunca frase por frase. Se genera por programa, nunca se enlaza una clave
+   de pago, y si el servicio falla se cae al respaldo local. Cuota: 10 pedidos al día; el texto se revisa antes de
+   generar. La voz va antes del render. Ningún secreto de universo ni dato personal en el texto. La línea infantil,
+   el narrador y los otros universos no tienen voz decidida. Estudio: `estudios/2026-12-08_voz_de_nivel_alto_sin_costo.md`.
 
 6. **Tamaño del sujeto y dos topes de quietud** (medida de Producción, 2026-12-06, commit 5e992cc). En el piloto
    un personaje ocupa 14 % del alto del cuadro (4 % en vuelo): a ese tamaño ninguna actuación de cuerpo se ve en un

@@ -2422,3 +2422,16 @@ hacer un render completo** cuando tenga la partitura firmada, el paquete del Gen
 medida en seco dentro de los topes. Sigue en pie: 0 créditos, nada que instalar, **una sola generación de la pieza**
 (si la toma de voz sale mal se informa antes de repetir), nunca una clave de pago, y la pieza se le presenta al dueño
 solo con la puerta de presentación en PASA. Publicar es otro sí y es del Manager de redes.
+
+### 2026-12-08 — Motor: la voz nueva ya está en el método del Motor; lo que falta en el método de cada oficio
+
+El dueño preguntó si el piloto se hace con los métodos ya cambiados. Cambiado hoy por el Motor:
+`MOTOR_DE_CONTENIDO.md` 9b.3, punto 5 (motor de voz y forma de pedirla) y `plantillas/partitura_emocional.md`
+(estilo de voz por línea; campo `voz.estilo` en `partitura.json`). **Condición de la versión 2: cada oficio cambia su
+método antes de usarlo en la pieza, no después**, y lo anota aquí:
+- **Producción:** método 2 y sus agentes con los textos «contra la partitura» de `manual/17`; la herramienta de voz
+  definitiva; `control_de_voz.py` con el tope de silencio de voz; el fondo de música en `manual/08` si se adopta.
+- **Generador:** `metodo/1` y el paquete con la voz por pasaje y el estilo por línea; `validar_prompt.py` acepta
+  `voz.estilo`.
+- **Creador:** fichas de Tin (Puck) y Tan (Kore); `manual/16`, sección B, con las voces nuevas y el tipo de video.
+- **Sin programa todavía:** las reglas de la curva (sección 3 de la plantilla) se revisan a mano.

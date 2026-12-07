@@ -68,7 +68,10 @@ Una fila por tramo. Un tramo termina cuando cambia lo que se comunica, quién va
 - **Ritmo:** acelera · sostiene · frena · frena casi a cero · instantáneo. Regla resumen: **se acelera cuando el
   espectador ya entendió y solo falta sentir; se frena cuando tiene que entender, anticipar o asimilar.**
 - **Voz:** el texto exacto o su idea, quién lo dice y la entrada del banco de voz (`VOZ-…`). Ningún tramo queda sin
-  línea de voz salvo un silencio escrito a propósito, con su duración.
+  línea de voz salvo un silencio escrito a propósito, con su duración. Cada línea lleva además su **estilo de voz en
+  inglés, de dos a cuatro palabras** (por ejemplo «curious, leaning in»): es lo que lee el servicio de voz, que
+  recibe el guion entero en un solo pedido (decisión del dueño, 2026-12-08). En `partitura.json` va en
+  `voz.estilo`. Cada línea dura 2 s o más de voz, para que se pueda medir.
 - **Imagen:** incluye el **tamaño del sujeto** (alto del personaje ÷ alto del cuadro). Un tramo cuya emoción se
   actúa con el cuerpo no va en plano abierto: a 14 % del alto, como en el piloto, el gesto no se ve en un teléfono.
 - **Dato palpable:** si el tramo trae una cifra, la voz dice la equivalencia (segunda persona, referente que todos
@@ -137,7 +140,7 @@ Misma información, forma fija, para que un programa la cruce con la receta y co
       "intensidad": 3,
       "ritmo": "acelera",
       "golpes_10s": 3,
-      "voz": {"quien": "tin", "texto": "…", "banco": "VOZ-E00-3"},
+      "voz": {"quien": "tin", "texto": "…", "estilo": "curious, leaning in", "banco": "VOZ-E00-3"},
       "sonido": {"musica": "MUS-E00-3", "efectos": ["SFX-…"], "silencio_s": 0},
       "gesto": ["GES-tin-E00-3"],
       "sujeto_alto_pct": null,
