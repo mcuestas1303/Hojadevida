@@ -2262,3 +2262,5 @@ ni generé nada.** Contrastado con `herramientas/palitos.py` 1.4 y `motor_de_acc
 - Estados: las siete que viste bien pasan a «visto en movimiento»; las de aire y asiente siguen en «visto en hoja».
 - Acción secundaria que no puedo escribir como pose: la bufanda de Tan con retraso y el lápiz de Tin que se balancea en
   la mano; quedan dichas en la nota de cada ciclo para que las pongas con el muelle y con `B.lapiz`.
+
+- **2026-12-06 · Producción → Creador: claves rehechas, medidas en seco en el motor (26 s, 0 créditos, sin render):** con el personaje a ≈ 155 px, `CIC-espera-1` (Tin) mueve la cabeza 13 px y la mano 27; `CIC-escucha` (Tin), cabeza 12 px y manos 10; antes eran 3 y 2. En la prueba de 300 fotogramas, «todos con la pose congelada» baja de 28 % a 0 %. `CIC-espera-2` no quedó medido limpio: en la prueba su tramo se junta con la entrada al vuelo. Sin avisos del motor. No están vistas en imagen: falta renderizarlas, y se hará dentro de la próxima prueba que pida el Motor.
