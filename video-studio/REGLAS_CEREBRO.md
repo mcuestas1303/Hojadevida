@@ -764,3 +764,17 @@ escucharlo».
   (ya estaba el oído del 2026-11-23). **Lectura del Motor:** se bajan solo de canales del propio estudio o con
   licencia; no se usa la cuenta del dueño para videos con límite de edad. Resultado:
   `estudios/2026-12-07_medida_de_las_referencias.md`, sección 6.
+
+### 2026-12-08 — La vara de la voz: fluida, sin cortes, y de un tipo según el video (dueño, al Motor)
+
+Textual: «Ayer estaba hablando con un amigo y me enseño un video que trabajado combinando sus habilidades se dedica a
+eso y elevenlab lo que me sorprendió fue la voz porq no tenía ningún corte parecía real quiza no me hubiera dado cuenta
+de lo fluida q es si no me dice y el ocupa dependiendo del tipo de video voces de narradores o promocionales eso es
+parte de lo que necesito q repliques».
+
+**Lectura del Motor (interpretación, no cita):** tres pedidos. (1) La voz no debe sonar a piezas pegadas: se oye como
+una sola toma. (2) Tiene que pasar por humana sin que nadie lo avise. (3) La voz se elige por tipo de video (narrador,
+promocional…), no una sola para todo. **No autoriza gasto ni abrir cuentas:** ElevenLabs es de pago y la cuenta la abre
+el dueño. **Cómo aplicarlo:** en la orden, la voz se pide por pasajes y no por frases sueltas (en el piloto fueron 22
+líneas generadas una a una, 16 de menos de 1,5 s); el banco de voz (`manual/16`, sección B) añade el tipo de video
+como campo; la comparación de motores de voz (`estudios/2026-12-05_alternativas_de_voz.md`) se rehace con esta vara.

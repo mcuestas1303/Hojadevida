@@ -2315,3 +2315,9 @@ Por la decisión del dueño de hoy (`REGLAS_CEREBRO.md`, 2026-12-07: la partitur
   sección 6, también. No se escribió ninguna partitura ni prompt nuevo: eso espera la orden del Motor.
 - **Sin tocar:** el `CLAUDE.md` del proyecto todavía nombra el perfil emocional; ese archivo lo cambia el dueño o
   quien él diga.
+
+### 2026-12-08 — Motor: vara nueva de la voz, dicha por el dueño (fluida, sin cortes, por tipo de video)
+
+Cita en `REGLAS_CEREBRO.md` (2026-12-08). Para Producción y diseño de sonido: la voz se pedirá por pasajes, no por
+frases sueltas, y con un tipo de voz según el video. Nombró ElevenLabs como referencia; **no hay sí para gastar ni
+cuenta abierta**. La voz de Tin y Tan sigue sin decidir.
