@@ -3,8 +3,9 @@
 > **v1.0 — emitida por el Motor** (`MOTOR_DE_CONTENIDO.md`, 9b, 9b.3 y 9e a 9i; plantilla `plantillas/orden_de_tanda.md`).
 > El dueño pidió la orden del próximo video (`REGLAS_CEREBRO.md`, 2026-12-08). **El próximo video es la versión 2 del
 > piloto `TIN-EN-L-001`**, no un tema nuevo (razón en la sección 1).
-> **Estado: los oficios pueden escribir (partitura, paquete, receta); nada se renderiza ni se genera voz hasta que el
-> dueño diga que sí a rehacer la pieza.** Es una pieza ya generada: rehacerla necesita su sí. Costo: 0 créditos.
+> **Estado: autorizada.** El dueño dijo «Sí, rehacelo» (2026-12-08, `REGLAS_CEREBRO.md`): Producción puede generar la
+> toma de voz y hacer un render completo cuando la partitura esté firmada y el paquete cruce en PASA. Costo: 0 créditos;
+> una sola generación de la pieza; publicar es otro sí.
 > Sustituye, para esta pieza, a `comercial/2026-12-05_orden_piloto_universo.md` en todo lo que aquí cambia; lo que aquí
 > no se nombra (fuentes, licencias, lo real y lo dibujado, relevo del lápiz) sigue como en aquella. La tanda 02 sigue en espera.
 

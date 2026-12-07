@@ -871,3 +871,11 @@ textual: «emití la orden del próximo video».
 autoriza rehacer una pieza. El Motor decide que es la versión 2 del piloto del universo (motor 9b.3) y la emite:
 `comercial/2026-12-08_orden_piloto_universo_v2.md`. Los oficios pueden escribir; **generar la voz y renderizar la
 versión 2 siguen pidiendo el sí del dueño**, porque es rehacer una pieza ya generada.
+
+### 2026-12-08 — Sí a rehacer el piloto como versión 2, a 0 créditos (dueño, al Motor)
+
+A la pregunta «¿Autorizás rehacer el piloto como versión 2, a 0 créditos?», textual: «Sí, rehacelo».
+
+**Lectura del Motor (interpretación, no cita):** autoriza la toma de voz gratuita y **un** render de la versión 2 de
+`TIN-EN-L-001` según `comercial/2026-12-08_orden_piloto_universo_v2.md`. No autoriza créditos, instalar nada, una
+segunda generación de la misma pieza ni publicar. La produce Producción, no el Motor.

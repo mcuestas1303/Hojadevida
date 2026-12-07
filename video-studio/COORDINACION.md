@@ -2413,3 +2413,12 @@ Tan = Kore, guion entero en un pedido, estilo por línea) y diez equivalencias e
 - **Sin abrir:** las fuentes de la velocidad de un avión de línea y del paso al caminar; por eso van como supuesto
   dicho en la tarjeta.
 - **Del Motor, pendiente:** releer la vigencia de los guiños E9, E2 y E3 en el barrido del jueves 2026-12-10.
+
+### 2026-12-08 — Motor: el dueño autoriza rehacer el piloto como versión 2 («Sí, rehacelo»)
+
+Cita en `REGLAS_CEREBRO.md`. Queda levantado el bloqueo del paso 5 de la orden
+(`comercial/2026-12-08_orden_piloto_universo_v2.md`, sección 6): **Producción puede generar la toma de voz gratuita y
+hacer un render completo** cuando tenga la partitura firmada, el paquete del Generador con sus cruces en PASA y la
+medida en seco dentro de los topes. Sigue en pie: 0 créditos, nada que instalar, **una sola generación de la pieza**
+(si la toma de voz sale mal se informa antes de repetir), nunca una clave de pago, y la pieza se le presenta al dueño
+solo con la puerta de presentación en PASA. Publicar es otro sí y es del Manager de redes.
