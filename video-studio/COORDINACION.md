@@ -2574,3 +2574,26 @@ Responde a la sección 6b de `comercial/2026-12-08_orden_piloto_universo_v2.md`.
 
 **Sin hacer, y por qué:** (1) el código del fondo de música en `sonido_canal.py`: es trabajo de la pieza (fila 4 de la sección 6), va después de la puerta; (2) un programa que arme `linea_de_tiempo.json` desde la toma: hoy es a mano con `revisar_voz.py --tramos`; se escribe con la primera toma real a la vista y está dicho en el método como cosa que ningún programa comprueba; (3) `control_previo.py` completo sobre la v1 no se corrió (la v1 no tiene `partitura.json`, así que solo avisa): el NO PASA sobre la v1 está probado por los casos fallidos; (4) sin comprobar: cuánto audio admite un pedido y si la voz sale igual de un pedido a otro.
 
+### 2026-12-08 — Motor: puerta de métodos: abierta (orden `comercial/2026-12-08_orden_piloto_universo_v2.md`)
+
+El dueño pidió avisar a los tres oficios y asegurar que ajustaran sus métodos con la investigación y las herramientas
+nuevas. Las tres filas se revisaron contra los archivos de la rama, no contra los mensajes:
+
+| Oficio | Commit | Qué se miró | Resultado |
+|---|---|---|---|
+| Generador de prompts | 4c758a1 y 5f9b20c | `metodo/1` (2c, 2d, 6, G1), `validar_prompt.py`, sus 13 casos de prueba | Cumplida |
+| Creador de personajes | e2eaba0 y 59a0d10 | Fichas de Tin (Puck) y Tan (Kore), `voces.md`, `manual/16` B, `JUGADAS.md` v0.3 y `reparto_de_jugadas.json` («cede» sin tarjeta, por A15) | Cumplida; `cruzar_orden.py`: PASA |
+| Producción | de56e26 | `metodo/2` secciones 0 y 0-bis; los nueve agentes (leído entero el del jefe de producción); `voz_gemini.py` leído entero (la clave se lee del entorno, no se imprime ni se escribe, y se tapa en los errores; tope 10 al día y 3 por minuto; sin reintentos; se niega en infantil y si la toma existe); `control_de_voz.py`, `control_previo.py`, `topes_de_arranque.json`; `manual/08` | Cumplida. El NO PASA sobre la versión 1 y la prueba de voz constan por su anotación y su caso fallido; el Motor no los volvió a correr |
+
+**puerta de métodos: abierta.** Empieza la sección 6 de la orden por la fila 1 (partitura, director creativo).
+
+Lo que queda atado o sin comprobar:
+- **Antes de la fila 2 (receta):** `plantillas/receta_de_video.md` todavía trae `"voces": {"tin": "kevin", "tan": "zelda"}`,
+  `"ritmo_voz": 1.10` y el tope de palabras por línea. Producción la pone al día antes de que el Generador escriba la receta.
+- **Duda del Creador para el dueño:** si la regla del 110 % de velocidad vale para Puck y Kore. Hasta que conteste, sin acelerar
+  (ritmo por estilo, ≈ 170 palabras por minuto, como dice la orden).
+- **Sin comprobar:** cuánto audio admite un pedido; si la voz sale igual de un pedido a otro; la toma de prueba no la oyó nadie.
+- **Cuenta de pedidos:** Producción gastó 1 de los 10 gratuitos del día en la prueba de la herramienta (texto inventado, sin secretos).
+- `plantillas/partitura_emocional.md`: `voz` por tramo puede ser objeto o lista (respuesta a Producción).
+- La toma de voz de la pieza y el render siguen pidiendo el sí del dueño (fila 5). Nada de esto es la pieza.
+

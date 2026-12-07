@@ -153,6 +153,9 @@ Misma información, forma fija, para que un programa la cruce con la receta y co
 }
 ```
 
+**`voz` por tramo:** un objeto cuando el tramo trae una sola línea, o una **lista de objetos** (en el orden en que se
+dicen) cuando trae varias; cada uno con `quien`, `texto` y `estilo`. `herramientas/voz_gemini.py` acepta las dos formas.
+
 **Programas que la leen:** `herramientas/validar_prompt.py` exige la partitura llena y, desde el 2026-12-08, revisa
 `voz.estilo` por línea, líneas demasiado cortas, tramo sin voz ni silencio escrito y cifra sin equivalencia (no las
 reglas de la curva);

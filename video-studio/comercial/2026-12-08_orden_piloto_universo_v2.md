@@ -140,6 +140,12 @@ La sección 6 no empieza hasta que esto esté hecho. Cada oficio cambia lo suyo,
 **Cierre de la puerta:** cuando las filas estén anotadas, el Motor las revisa contra los archivos y escribe en
 `COORDINACION.md` «puerta de métodos: abierta». Sin esa línea nadie escribe partitura, paquete ni receta de esta pieza.
 
+**Estado (2026-12-08): puerta de métodos: abierta.** Las filas del Generador (commit 4c758a1), del Creador (e2eaba0 y
+59a0d10) y de Producción (de56e26) se revisaron contra los archivos; el detalle está en `COORDINACION.md`. Empieza la
+sección 6 por su fila 1 (la partitura). **Una corrección queda atada a la fila 2:** `plantillas/receta_de_video.md`
+todavía trae las voces anteriores, el ritmo de voz 1,10 y el tope de palabras por línea; Producción la pone al día
+antes de que el Generador escriba la receta. La toma de voz y el render siguen pidiendo el sí del dueño (fila 5).
+
 ## 7. Topes y medida
 
 | Qué | Tope | Quién lo anota |
