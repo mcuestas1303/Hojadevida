@@ -91,6 +91,21 @@ voz incluida o una voz creada por descripción escrita.
 4. **Se cambia de voz solo si gana a ciegas** contra la actual, y si aguanta la transformación de voz de los universos
    (condiciones de la sección 6b del estudio del 2026-12-05).
 
+## 5b. Primera prueba en Gemini (2026-12-07, con la cuenta de Google del dueño, 0 dólares)
+
+Hecha por el Motor en Google AI Studio, pantalla de texto a voz, sin clave de API ni tarjeta. Modelo que mostró la
+página: `gemini-3.8-flash-tts` [L]. Mismo pasaje que la prueba de ElevenLabs (Júpiter a la heliopausa, 262 caracteres).
+
+| Prueba | Cómo | Resultado |
+|---|---|---|
+| Narrador | Un bloque, una voz de la casa («Fola») | Generó; 21 s |
+| **Diálogo** | Ocho bloques alternados, dos voces de la casa («Fola» pregunta, «Rami» responde), **una sola generación** | Generó; 21 s. **Confirmado: hace dos personajes en una misma toma** |
+
+**Lo que falta:** el Motor no puede oírlas (no se bajó ningún archivo): **el juicio de oído es del dueño**. Sin medir
+pausas ni entonación. Sin probar: estilo por bloque, etiquetas de expresión, voz diseñada por descripción, la cuota
+diaria real y si una voz se mantiene idéntica de un video a otro. Las voces «Fola» y «Rami» fueron las que la página
+puso por defecto, no una elección para Tin y Tan.
+
 ## 6. Lo que no se pudo comprobar
 
 Qué modelo entrega el nivel gratuito de Speechify, cuántas voces trae y si pide atribución; la cuota real de Gemini y

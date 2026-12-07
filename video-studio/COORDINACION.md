@@ -2344,3 +2344,9 @@ Cita en `REGLAS_CEREBRO.md` (2026-12-08, cuarta entrada). Estudio: `estudios/202
 (lectura en la web; nada instalado ni probado). **Para Producción, sin gasto ni instalación:** generar la voz local
 actual por pasaje entero por personaje, no frase por frase, y medirla; espera la orden del Motor. Abrir cuentas en
 servicios gratuitos o instalar otro motor de voz necesita el sí del dueño.
+
+### 2026-12-08 — Motor: primera prueba de voz gratuita en Gemini (dos voces en una toma)
+
+El dueño dijo «ya volví, sigamos con la prueba de voz». Hecha en Google AI Studio con su cuenta, sin gasto: el pasaje
+del piloto como narrador y como diálogo de dos voces en una sola generación (sección 5b de
+`estudios/2026-12-08_voz_de_nivel_alto_sin_costo.md`). Falta el juicio de oído del dueño; nada medido ni decidido.
