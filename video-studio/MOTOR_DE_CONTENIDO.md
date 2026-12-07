@@ -575,7 +575,7 @@ emociones y formatos, con calidad de estudio y lógica de producción en masa.
    se emite (igual que en 9b.2, punto 4).
 5. **La voz sale del banco, no de una prueba pagada.** Corrige el punto 5 de 9b.2: la voz de cada tramo se pide por
    su entrada del banco y se comprueba con medida, dentro de cada línea y **entre líneas** (cuánto cambian rango,
-   intensidad, registro y velocidad de un tramo al siguiente; el piloto era plano justo ahí, según `medir_voz.py`).
+   intensidad, registro y velocidad de un tramo al siguiente; en el piloto las líneas eran tan cortas, menos de 1,5 s de voz en 16 de 22, que no dejan medir ni mover la voz; por eso cada línea de voz dura lo bastante para medirse).
    Generar voz con créditos o cambiar de motor sigue pidiendo el sí del dueño con la cotización.
 
 **Quién hace qué:** el Motor ordena la curva y los topes con su dato; el director creativo escribe la partitura;

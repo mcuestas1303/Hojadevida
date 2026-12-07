@@ -52,7 +52,7 @@
 | «Se ve demasiado cortado» | No son cortes: hay un solo salto brusco de imagen en toda la pieza. Es arranque y frenada: 56,4 s de 83,9 (67 %) con menos del 2 % del cuadro en movimiento; 53 ráfagas de movimiento con mediana de 0,2 s; la imagen pasa de quieta a movida o al revés 106 veces, una cada 0,8 s | DIAG a) |
 | Ritmo lento para una escena de acción | 13 golpes en 84 s: 1,5 por cada 10 s; entre golpe y golpe pasan casi siempre 9 a 10 s; tras el último, 10,5 s sin ninguno | DIAG a) |
 | Silencios largos | La voz ocupa 40,9 s de 83,9 (49 %); 34,9 s de silencio de voz; nueve tramos pasan de 1,5 s; el mayor dura 13,2 s (de la Tierra a Júpiter) | DIAG b) |
-| Voz plana | Dentro de cada línea la voz no es más plana que las de pago. Lo plano está **entre líneas**: en Tan, de una línea a otra el rango de tono cambia 0,7 semitonos y la variación de intensidad 0,3 dB; en Tin, 2,5 y 0,4. Líneas de 3 a 4 palabras, sin pausa interna, todas con la misma forma | DIAG c2) |
+| Voz plana | Dentro de cada línea la voz no es más plana que las de pago. Lo plano está **entre líneas**: en Tan, de una línea a otra el rango de tono cambia 0,7 semitonos y la variación de intensidad 0,3 dB; en Tin, 2,5 y 0,4. Líneas de 3 a 4 palabras, sin pausa interna, todas con la misma forma | DIAG c2) **[Corrección de Producción, 2026-12-06: 16 de las 22 líneas del piloto duran menos de 1,5 s de voz y no son medibles, las diez de Tan entre ellas; las cifras de Tan entre líneas no se sostienen como medida. Con las seis medibles de Tin el rango cambia 0,5 semitonos entre líneas. Lo firme: líneas tan cortas no dejan medir ni mover la voz.]** |
 | Los datos solos aburren | De diez paradas, solo una (Júpiter) llevaba equivalencia; siete iban «sin cifra dicha» y quedaron sin voz | MOTOR 9b.2 |
 
 Límite del propio diagnóstico: es lectura de medidas; el dueño no dijo en qué fotogramas lo vio cortado, y el medidor de
@@ -340,7 +340,7 @@ de hueco con un motivo que salga de la partitura y si su reordenamiento deja un 
 guion). Su firma mide que se oiga, no que emocione. Fallos del piloto que le tocan: **voz plana y silencios**. Nadie oyó
 la voz antes de firmar; las líneas de un mismo personaje salieron todas con la misma energía (DIAG c2: de una línea a
 otra, 0,7 semitonos de rango en Tan y 2,5 en Tin) y la voz ocupó solo el 49 % del tiempo (DIAG b). Parte es del guion
-(líneas de 3 a 4 palabras, todas con la misma forma), no del motor de voz.
+(líneas de 3 a 4 palabras, todas con la misma forma), no del motor de voz. **[Corrección de Producción, 2026-12-06: 16 de las 22 líneas del piloto duran menos de 1,5 s de voz y no son medibles, las diez de Tan entre ellas; las cifras de Tan entre líneas no se sostienen como medida. Con las seis medibles de Tin el rango cambia 0,5 semitonos entre líneas. Lo firme: líneas tan cortas no dejan medir ni mover la voz.]**
 
 **(b) Qué debe saber ahora.**
 
