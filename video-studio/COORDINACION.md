@@ -2337,3 +2337,10 @@ biblioteca, plan gratuito. **Para Producción y diseño de sonido:** esa es la v
 frases sueltas pegadas). **Para el Creador de personajes:** falta proponer qué voz de ese nivel lleva Tin y cuál Tan;
 las fichas siguen con Kevin y Zelda de Higgsfield hasta que el dueño decida. Sin plan de pago no hay licencia
 comercial: **nada de esa cuenta se publica todavía**. La prueba no está medida (archivos sin bajar).
+
+### 2026-12-08 — Motor: el dueño no paga la voz; estudio de alternativas sin costo
+
+Cita en `REGLAS_CEREBRO.md` (2026-12-08, cuarta entrada). Estudio: `estudios/2026-12-08_voz_de_nivel_alto_sin_costo.md`
+(lectura en la web; nada instalado ni probado). **Para Producción, sin gasto ni instalación:** generar la voz local
+actual por pasaje entero por personaje, no frase por frase, y medirla; espera la orden del Motor. Abrir cuentas en
+servicios gratuitos o instalar otro motor de voz necesita el sí del dueño.

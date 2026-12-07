@@ -1,0 +1,100 @@
+# Voz de nivel alto sin costo (estudio del Motor)
+
+> **Fecha de lectura:** 2026-12-07 (se anota junto a las entradas del 2026-12-08 de `REGLAS_CEREBRO.md`).
+> **Pedido del dueño:** «No hay q buscar una alternativa para llegar a ese nivel de voz sin costo». La vara es la prueba
+> que oyó en ElevenLabs (un pasaje entero en una sola toma, voz de narrador de biblioteca).
+> **Qué es esto:** lectura en la web hecha por un ayudante del Motor, con un extractor automático. **Nada se instaló,
+> nada se probó, no se abrió ninguna cuenta.** Las cifras hay que confirmarlas a ojo en la fuente antes de decidir.
+> Amplía y corrige `estudios/2026-12-05_alternativas_de_voz.md`.
+> Marcas: **[L]** leído ese día en la fuente · **[2]** de segunda mano · **[J]** juicio, sin dato.
+
+## 1. Lo que importa para decidir
+
+1. **Ningún modelo local con licencia libre iguala hoy a la voz más nueva de ElevenLabs.** El mejor con licencia
+   limpia queda cerca de la generación anterior de ElevenLabs [L, tabla de la sección 2].
+2. **El plan gratuito de ElevenLabs no sirve para publicar**, ni con atribución: «The free plan does not include a
+   commercial license and cannot be used for any commercial purpose» [L]. Lo generado en esa prueba se queda de vara.
+3. **Lo más cercano a ese nivel a costo cero está en la nube**, en dos servicios con nivel gratuito: Speechify (API) y
+   Gemini (Google AI Studio). Los dos quedan por encima de la generación anterior de ElevenLabs en la tabla a ciegas.
+   Los dos piden que el dueño abra la cuenta y acepte los términos.
+4. **Parte de lo «cortado» del piloto no es el motor sino el método:** se generó frase por frase. Pasar la voz local
+   actual (Kokoro) a pasaje entero por personaje es gratis y no instala nada nuevo; su techo de calidad es bajo.
+5. **Sin medir:** qué modelo de ElevenLabs usó la voz que oyó el dueño. Si fue el más nuevo, la distancia con lo local
+   es grande.
+
+## 2. Calidad, medida por terceros
+
+Artificial Analysis, arena de voz a ciegas, 109 modelos, puntos Elo [L]. La página no da fecha de corte y mide frases
+sueltas, no un pasaje ni un diálogo. https://artificialanalysis.ai/text-to-speech/arena?tab=leaderboard
+
+| Puesto | Modelo | Elo | ¿Se puede usar gratis y publicar? |
+|---|---|---|---|
+| 2 y 4 | Eleven v4 Turbo / Eleven v4 | 1346 / 1339 | No (de pago) |
+| 6 | Speechify Simba 3.5 | 1298 | Nivel gratuito de la API con uso comercial; falta saber si incluye este modelo |
+| 8 | Gemini 3.8 Flash TTS | 1286 | Nivel gratuito; los términos no prohíben el uso comercial |
+| 9 | Fish Audio Drama 3 | 1281 | Dudoso, y no cabe en un equipo normal |
+| 12 | Gemini 3.8 Flash-Lite TTS | 1267 | Igual que el puesto 8 |
+| 24 | Eleven v3 | 1194 | No (de pago) |
+| 27 | Ming-3.0-tts 0.5B | 1180 | Sí: licencia MIT, local |
+| 51 | Phonon 31M (inglés) | 1105 | Sí: Apache 2.0, local, corre en un portátil |
+| 72 | **Kokoro 82M** (la del piloto) | 1060 | Sí |
+| 85 | Azure Neural | 1034 | No mejora a Kokoro |
+| 90 | Chatterbox | 1022 | Sí, pero retirado y con marca de agua |
+
+Sin puesto en esa tabla: Dia, Dia2, Orpheus, Sesame CSM, Qwen3-TTS, Maya1, Kyutai. La tabla de TTS Arena de Hugging
+Face no se pudo leer.
+
+## 3. Servicios con nivel gratuito
+
+| Servicio | Nivel gratuito | ¿Canal que monetiza? | Fuente |
+|---|---|---|---|
+| **Speechify (API)** | 500 000 caracteres al mes, sin tarjeta [L] | **Sí**: «The first 500,000 characters each month are free, commercial use included» [L]. Ojo: su aplicación «Studio» es otra cosa y no da ese derecho [2] | https://speechify.ai/text-to-speech-api |
+| **Gemini (Google AI Studio)** | Gratis en sus modelos de voz Flash y Flash-Lite [L]; cuota sin publicar, en foros se habla de 10 pedidos al día [2] | **No lo prohíbe** [L]. En el nivel gratuito Google usa lo enviado para mejorar sus productos | https://aistudio.google.com/docs/pricing · https://aistudio.google.com/docs/terms |
+| Azure Speech | 500 000 caracteres al mes [L] | Sin restricción a la vista; términos sin leer. No mejora la calidad | https://azure.microsoft.com/en-us/pricing/details/cognitive-services/speech-services/ |
+| ElevenLabs | 10 000 créditos al mes [L] | **No** [L] | https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform.md |
+| Cartesia | 20 000 créditos al mes [L] | **No**: uso comercial desde 5 dólares al mes [L] | https://cartesia.ai/pricing |
+| Edge TTS (acceso no oficial) | — | Sin licencia clara; descartado | — |
+
+Sin verificar: OpenAI, Hume, Resemble. PlayHT cerró [2].
+
+## 4. Modelos locales con licencia que permite publicar
+
+| Modelo | Licencia | Equipo que pide | Lo que aporta | Voces |
+|---|---|---|---|---|
+| **Kokoro v1** | Apache 2.0 | Procesador | Ya se usa. Trozos de hasta unos 510 fonemas; sin emoción ni etiquetas | 54 con nombre |
+| **Phonon 31M** | Apache 2.0 | Portátil, sin tarjeta | Sube de puesto sobre Kokoro; parte el texto por frases (la entonación no se arrastra) | Unas 100 |
+| **Ming-3.0-tts 0.5B** | MIT | **Sin publicar** (probado por sus autores solo en tarjetas enormes) | Emoción explícita y 14 etiquetas; el mejor puesto con licencia limpia | Dos inglesas incluidas; voz por descripción |
+| **Qwen3-TTS** | Apache 2.0 el código | 6 a 8 GB de memoria gráfica [2] | Estilo por instrucción escrita; pasajes largos | Dos inglesas, masculinas; voz por descripción |
+| Dia2 | Apache 2.0 | Tarjeta reciente | Dos personajes en una misma toma, hasta 2 minutos | Cambian si no se fijan con un clip |
+| Orpheus 3B | Apache 2.0 | Sin publicar | Etiquetas de risa, suspiro | Ocho con nombre |
+| Chatterbox | MIT | Liviano | Retirado desde agosto de 2026; marca de agua inaudible; pide clip de referencia | — |
+
+**No sirven para un canal que monetiza:** F5-TTS, XTTS-v2, Fish Speech / OpenAudio, Higgs Audio v3, Breeze TTS 2,
+IndexTTS-2 (licencias no comerciales o con permiso aparte) y VibeVoice (Microsoft lo desaconseja para uso real y mete
+un aviso audible).
+
+**Equipos del estudio:** el portátil donde corre el Motor tiene procesador de dos núcleos y tarjeta antigua: solo le
+caben Kokoro y Phonon. El PC de escritorio (GTX 1070 Ti, 8 GB) es el único candidato para Ming o Qwen3-TTS, y las
+versiones nuevas de PyTorch ya no admiten esa tarjeta [2]. Nadie ha publicado pruebas en ese equipo.
+
+**Clonar voces:** fuera. Ninguna voz de biblioteca de ElevenLabs se usa como clip de referencia. La vía limpia es una
+voz incluida o una voz creada por descripción escrita.
+
+## 5. Orden recomendado por el Motor
+
+1. **Hoy, sin instalar ni abrir nada:** Producción genera la voz local actual por **pasaje entero por personaje**
+   (no frase por frase) y se mide con la misma vara. Dice cuánto del problema era el método.
+2. **Prueba de oído con el mismo pasaje del piloto** en los dos servicios gratuitos: Speechify (API) y Gemini.
+   Necesita que el dueño abra cada cuenta. Antes de publicar nada con ellos, leer completos sus términos.
+3. **Camino sin depender de nadie:** Ming-3.0-tts o Qwen3-TTS en el PC de escritorio. Es instalar un programa nuevo:
+   necesita el sí del dueño, y no hay garantía de que corra en esa tarjeta.
+4. **Se cambia de voz solo si gana a ciegas** contra la actual, y si aguanta la transformación de voz de los universos
+   (condiciones de la sección 6b del estudio del 2026-12-05).
+
+## 6. Lo que no se pudo comprobar
+
+Qué modelo entrega el nivel gratuito de Speechify, cuántas voces trae y si pide atribución; la cuota real de Gemini y
+si hace dos personajes en una misma toma (juicio del ayudante, sin confirmar); los requisitos reales de Ming y de
+Qwen3-TTS; los términos completos de cada servicio (se leyeron resúmenes, no es revisión legal); cómo cambia la
+entonación de Kokoro entre trozos. Los niveles gratuitos cambian sin aviso: ninguna producción debe depender de uno
+solo.
