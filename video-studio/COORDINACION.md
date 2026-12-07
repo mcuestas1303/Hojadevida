@@ -2619,3 +2619,12 @@ subido no se reescribe.
   («Vigente»), ya sin «sin decidir», y la misma línea en `personajes/tin/ficha.md` y `personajes/tan/ficha.md`.
 
 - **2026-12-08 · Producción: la línea de tiempo desde la toma ya es programa** (`herramientas/tiempos_de_toma.py`; método 2, sección 0, paso 4): alinea la toma con el guion (Whisper local) y deja `05_audio/tiempos_de_toma.json` con inicio, fin, fotogramas y pausa de cada línea; NO PASA si falta una línea o dos caen sin silencio entre ellas. Probado en la toma de prueba: 4 de 4 líneas, 176 palabras por minuto, pausa más larga 1,04 s. **Dato para el Generador y el director creativo:** una línea de 7 palabras duró 1,54 s y una de 9, 2,02 s; la línea de 2 s pide 9 palabras o más. `voz_gemini.py` informa las palabras por minuto y avisa fuera de 150–190. Costos de la v2: se anotan por paso en `costos/registro.csv` (dos filas ya puestas).
+
+### 2026-12-08 — Generador: la línea de 2 s pide nueve palabras, no seis (medida de Producción)
+
+Dato del Motor (una toma de prueba: 7 palabras = 1,54 s; 9 = 2,02 s). Hipótesis de arranque; se corrige con la toma
+real. Rutas: `herramientas/validar_prompt.py` (error con cinco palabras o menos, aviso con seis a ocho; constantes
+`PALABRAS_LINEA_MIN` y `PALABRAS_POR_S` arriba de `revisar_partitura`), `herramientas/probar_validar_prompt.py`
+(14 casos, PASA), `metodo/1_generador_de_prompts.md` (2c, punto 4, y sección 6) y
+`plantillas/paquete_largo_por_bloques.md` (sección 2). El día real es 2026-12-07; el encabezado sigue la fecha de las
+entradas del Motor.

@@ -125,13 +125,17 @@ def reglas_de_serie(ruta, ficha, elenco, tomas, total_s, errores):
     return nombre
 
 
+# Línea de voz de 2 s o más, estimada por palabras (hipótesis de arranque; medida de Producción, 2026-12-07).
+PALABRAS_POR_S, PALABRAS_LINEA_MIN, PALABRAS_LINEA_ERROR = 4.45, 9, 5
+
+
 def revisar_partitura(carpeta, errores, avisos):
     """Exige 02_prompt/partitura_emocional.md y partitura.json llenos (plantillas/partitura_emocional.md).
 
     Decisión del dueño (2026-12-07): la partitura emocional reemplaza al perfil emocional. Un paquete anterior a esa
     fecha que solo trae perfil_emocional.md no se bloquea: se avisa y se revisa su perfil como antes.
     Desde el 2026-12-08 (voz aprobada por el dueño; orden del piloto v2) cada línea de voz lleva «voz.estilo» en
-    inglés (dos a cuatro palabras, distinto del de la línea anterior), no puede ser de tres palabras o menos, y un
+    inglés (dos a cuatro palabras, distinto del de la línea anterior), pide unas nueve palabras (error con cinco o menos, aviso con seis a ocho), y un
     tramo con cifra lleva su equivalencia. Casos de prueba: herramientas/probar_validar_prompt.py.
     Aquí se mira que esté llena y que el .md y el .json digan lo mismo; las reglas de la curva las revisa
     partitura_medida.py y las firma cada oficio.
@@ -246,12 +250,14 @@ def revisar_partitura(carpeta, errores, avisos):
                 txt = "" if vacio(ln.get("texto")) else str(ln["texto"])
                 texto_tramo += " " + txt
                 np_ = len(re.findall(r"[A-Za-z0-9][A-Za-z0-9'’.,-]*", txt))
-                if txt and np_ <= 3:
-                    errores.append(f"{donde}: {np_} palabras (≈ {np_ * 60 / 170:.1f} s a 170 por minuto); cada línea dura 2 s o "
-                                   "más: se une a la vecina o se reescribe.")
-                elif txt and np_ <= 5:
-                    avisos.append(f"{donde}: {np_} palabras (≈ {np_ * 60 / 170:.1f} s estimados); la línea debe durar 2 s o "
-                                  "más en la toma (lo mide Producción).")
+                # Medida de Producción (una toma de prueba, 2026-12-07): 7 palabras = 1,54 s y 9 = 2,02 s; dentro de la
+                # línea la voz va a unas 4,5 palabras por segundo. Hipótesis de arranque: se corrige con la toma real.
+                if txt and np_ <= PALABRAS_LINEA_ERROR:
+                    errores.append(f"{donde}: {np_} palabras (≈ {np_ / PALABRAS_POR_S:.1f} s estimados); cada línea dura 2 s o "
+                                   f"más (unas {PALABRAS_LINEA_MIN} palabras): se une a la vecina o se reescribe.")
+                elif txt and np_ < PALABRAS_LINEA_MIN:
+                    avisos.append(f"{donde}: {np_} palabras (≈ {np_ / PALABRAS_POR_S:.1f} s estimados); la línea debe durar 2 s o "
+                                  f"más en la toma: unas {PALABRAS_LINEA_MIN} palabras (lo mide Producción con tiempos_de_toma.py).")
             # Dato palpable (orden del 2026-12-08): ninguna cifra sola.
             dato = tr.get("dato") if isinstance(tr.get("dato"), dict) else {}
             sin_equiv = vacio(dato.get("equivalencia"))

@@ -46,9 +46,9 @@ BUENA = {
     "codigo": "PRU-EN-S-001", "pregunta_abierta": "How far can a paper plane really fly?",
     "topes": {"silencio_voz_s": 1.5},
     "tramos": [
-        tramo(1, 0, 120, linea("tan", "How far can a paper plane really fly?", "curious, leaning in")),
+        tramo(1, 0, 120, linea("tan", "How far can a plain paper plane really fly today?", "curious, leaning in")),
         tramo(2, 120, 300, [linea("tin", "You could cross a whole football field with it.", "bright, a little smug"),
-                            linea("tan", "And you would still have room to spare.", "warm, amused")],
+                            linea("tan", "And you would still have plenty of room to spare.", "warm, amused")],
               dato={"cifra": "69.14 m", "equivalencia": "a whole football field"}),
         tramo(3, 300, 420, None, sonido={"silencio_s": 2.0}),
     ],
@@ -67,7 +67,8 @@ def _estilo_largo(p): p["tramos"][0]["voz"]["estilo"] = "curious and leaning in 
 def _estilo_una(p): p["tramos"][0]["voz"]["estilo"] = "curious"
 def _estilo_repetido(p): p["tramos"][1]["voz"][1]["estilo"] = "Bright, a little smug"
 def _linea_corta(p): p["tramos"][0]["voz"]["texto"] = "How far?"
-def _linea_justa(p): p["tramos"][0]["voz"]["texto"] = "How far can it fly?"
+def _linea_cinco(p): p["tramos"][0]["voz"]["texto"] = "How far can it fly?"
+def _linea_siete(p): p["tramos"][0]["voz"]["texto"] = "How far can a paper plane fly?"
 def _sin_voz(p): p["tramos"][2]["sonido"] = {"silencio_s": 0}
 def _cifra_sola(p): p["tramos"][1]["dato"]["equivalencia"] = None
 def _cifra_dicha(p):
@@ -86,7 +87,8 @@ CASOS = [
     ("estilo de una palabra", cambia(_estilo_una), ["dos a cuatro palabras"], []),
     ("estilo igual al de la línea anterior", cambia(_estilo_repetido), ["igual al de la línea anterior"], []),
     ("línea de dos palabras", cambia(_linea_corta), ["cada línea dura 2 s o"], []),
-    ("línea de cinco palabras (solo aviso)", cambia(_linea_justa), [], ["la línea debe durar 2 s"]),
+    ("línea de cinco palabras", cambia(_linea_cinco), ["cada línea dura 2 s o"], []),
+    ("línea de siete palabras (solo aviso)", cambia(_linea_siete), [], ["la línea debe durar 2 s"]),
     ("tramo sin voz ni silencio escrito", cambia(_sin_voz), ["sin línea de voz y sin silencio escrito"], []),
     ("cifra sin equivalencia", cambia(_cifra_sola), ["«dato.cifra» sin «dato.equivalencia»"], []),
     ("la voz dice una cifra sin equivalencia", cambia(_cifra_dicha), ["la voz dice una cifra"], []),

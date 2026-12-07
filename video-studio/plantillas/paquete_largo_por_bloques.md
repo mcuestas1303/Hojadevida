@@ -62,7 +62,7 @@ empalmar recursos de fuera y crear algo impresionante»). El brief lleva una fil
 **La voz** (método 1, sección 2c; decisiones del dueño del 2026-12-08). Para Tin & Tan en inglés: **Tin = Puck · Tan =
 Kore** (Gemini, nivel gratuito). El guion se escribe para pedirse **entero en un solo pedido**, los dos personajes
 juntos; si no cabe, **por bloque**, nunca por frase. Cada línea lleva **un estilo en inglés de dos a cuatro palabras
-tomado de la partitura** y dura **2 s o más** (seis palabras o más a unas 170 por minuto). En el texto de voz y en el
+tomado de la partitura** y dura **2 s o más** (unas nueve palabras o más, medida de Producción; hipótesis de arranque). En el texto de voz y en el
 estilo no entra **ningún secreto del universo ni dato personal**: lo lee un tercero. Para otra línea u otro universo,
 la voz la entrega el Motor en la orden. La toma la genera Producción; el Generador solo escribe.
 
