@@ -1,4 +1,4 @@
-# Paquete de video largo por bloques, con Shorts que salen de él — plantilla 0.1
+# Paquete de video largo por bloques, con Shorts que salen de él — plantilla 0.2
 
 > La llena el Generador de prompts (`metodo/1_generador_de_prompts.md`). Formato del Motor: `MOTOR_DE_CONTENIDO.md`,
 > sección 9e; estudio: `estudios/2026-12-05_peleas_robustas_y_largo_a_shorts.md`.
@@ -6,12 +6,15 @@
 > la prueba de 3 a 5 s y el piloto de 60 a 90 s de Producción, y el dueño los haya visto (condición Q5).
 > Es la misma receta de Producción (`plantillas/receta_de_video.md`) con dos bloques más: `bloques` y `recortes`.
 > El Generador llena todo menos `accion`; no dibuja, no renderiza y no publica.
+> **0.2 (2026-12-08):** voz por guion entero con estilo por línea, dato palpable (3b) y lecturas de Studio al abrir.
 
 ## 0. Antes de empezar (si falta algo, se pide una vez y junto)
 
 | Entrada | De quién | ¿Bloquea? |
 |---|---|---|
-| Estadísticas vigentes del canal (lectura diaria, `estadisticas/datos/`) | Generador | Sí |
+| Estadísticas vigentes del canal (lectura diaria, `estadisticas/datos/`): las lecturas de Studio más nuevas, como mínimo la de 7 días del último video medido y la de 48 h del más reciente. Si contradicen la orden, vuelve al Motor antes de escribir (método 1, G1) | Generador | Sí |
+| Partitura emocional con el estilo de voz de cada línea (`voz.estilo`) | Director creativo | Sí, para el guion de voz |
+| Equivalencias en segunda persona con su cuenta y su fuente (anexo de la orden) | Motor | Sí, por cada cifra |
 | Orden del Motor con hechos comprobados, lo que no se puede decir y filtro de políticas | Motor | Sí |
 | Historia base de Tin y Tan, textual del dueño | Creador de personajes | Sí, para el guion |
 | Biblia del universo y registro de pistas (privados) | Generador | Sí |
@@ -20,7 +23,8 @@
 
 ## 1. Brief del largo
 
-- **Estadísticas en que se basa** (cifras, fecha y fuente). Se dice con todas las letras lo que **no** hay: mientras no
+- **Estadísticas en que se basa** (cifras, fecha y fuente): abre con las lecturas de Studio más nuevas y una fila
+  «¿contradice la orden?» por cada supuesto de la orden. Se dice con todas las letras lo que **no** hay: mientras no
   exista un largo medido, «no hay dato propio de que este público mire minutos».
 - **Objetivo comercial** con métrica, meta, plazo y línea base. Métricas del formato: vistas del largo que llegan desde
   Shorts, duración media vista del largo, suscriptores por recorte y costo por bloque.
@@ -55,8 +59,18 @@ empalmar recursos de fuera y crear algo impresionante»). El brief lleva una fil
   una, el paquete no sale.
 - El contraste de los personajes se mide sobre cada recurso integrado (≥ 3:1 donde actúan).
 
-**La voz y su velocidad** las entrega el Motor, elegidas por investigación; van a la ficha tal como lleguen. Al dueño
-se le muestran para opinar, no para elegir.
+**La voz** (método 1, sección 2c; decisiones del dueño del 2026-12-08). Para Tin & Tan en inglés: **Tin = Puck · Tan =
+Kore** (Gemini, nivel gratuito). El guion se escribe para pedirse **entero en un solo pedido**, los dos personajes
+juntos; si no cabe, **por bloque**, nunca por frase. Cada línea lleva **un estilo en inglés de dos a cuatro palabras
+tomado de la partitura** y dura **2 s o más** (seis palabras o más a unas 170 por minuto). En el texto de voz y en el
+estilo no entra **ningún secreto del universo ni dato personal**: lo lee un tercero. Para otra línea u otro universo,
+la voz la entrega el Motor en la orden. La toma la genera Producción; el Generador solo escribe.
+
+```json
+"ficha": { "voces": { "tin": "Puck", "tan": "Kore" }, "voz_pedido": "guion_entero" },
+"voz": [ { "n": 1, "bloque": "B1", "quien": "tan", "estilo": "curious, leaning in",
+           "texto": "…", "subtitulo": "…", "tramo_partitura": 1 } ]
+```
 
 ## 3. Los actos
 
@@ -67,9 +81,19 @@ el asalto que no se gana.
 |---|---|---|---|---|---|---|---|
 | 1 | […] | […] | […] | […] | […] | […] | B1, B2 |
 
-Reglas del acto: una cifra como máximo (A15) · empieza en desventaja y se gana el final · el paso al acto siguiente
+Reglas del acto: las cifras que fije la orden (A15; si la orden y `PARAMETROS.md` no dicen lo mismo, vuelve al Motor),
+y **ninguna sola**: la voz dice la equivalencia y la cifra exacta va en tarjeta (sección 3b) · empieza en desventaja y se gana el final · el paso al acto siguiente
 tiene causa visible (el portal o una consecuencia del golpe) · la pista del universo que paga y la que siembra, con
 segundo y zona de pantalla.
+
+### 3b. Dato palpable: una fila por cifra (método 1, sección 2d)
+
+| Parada o acto | Cifra exacta (tarjeta) | Equivalencia que dice la voz (segunda persona, línea n.º) | Supuesto escrito en la tarjeta | Fila de la hoja de hechos (cuenta y fuente) |
+|---|---|---|---|---|
+| […] | […] | «[…]» o «solo tarjeta» | […] o «ninguno» | […] |
+
+Nunca «tu ciudad» ni nada que suponga quién mira. Como mucho una equivalencia dicha por parada y un solo referente por
+tramo de subida. La cuenta es del Motor: si falta, se pide; el Generador no calcula equivalencias nuevas.
 
 ## 4. Los bloques (la unidad de producción)
 
@@ -206,9 +230,11 @@ vida, «K.O.», «Round 1», «Fight!», contador de combo) de un juego de pelea
 
 ## 7. Controles antes de entregar
 
-`armar_prompt.py` (cuando exista) → `validar_prompt.py` → `revisar_texto.py` (inglés y español) → `revisar_titulo.py`
-para el largo y para cada recorte → filtro de políticas sobre el guion final → cuenta de cifras (una por acto y una por
-recorte) → comprobación de que la suma de bloques da la duración del largo → **cruce con la orden** (método 1, paso G8b):
+`armar_prompt.py` (cuando exista) → `validar_prompt.py` (partitura con `voz.estilo`, líneas de 2 s o más y cifra con
+equivalencia) → `revisar_texto.py` (inglés y español; el texto de voz, antes de que se genere) → repaso a mano del
+texto de voz contra secretos del universo y datos personales → `revisar_titulo.py`
+para el largo y para cada recorte → filtro de políticas sobre el guion final → cuenta de cifras (las de la orden; cada
+una con su fila en 3b) → comprobación de que la suma de bloques da la duración del largo → **cruce con la orden** (método 1, paso G8b):
 cada golpe de `accion.golpes` con su campo `pega` y `cruzar_orden.py <orden>.cruce.json --receta <receta.json>` en PASA.
 
 ## 8. Lo que choca con `PARAMETROS.md` y cómo se resuelve aquí

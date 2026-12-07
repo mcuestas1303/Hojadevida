@@ -95,7 +95,7 @@ Método:
 
 ## 7. Audio
 
-- **Voz:** [TTS / grabada / la del generador; quién habla y en qué toma]
+- **Voz:** [servicio y voz de cada personaje (Tin & Tan en inglés: Tin = Puck, Tan = Kore); guion entero en un solo pedido, un estilo por línea tomado de la partitura, líneas de 2 s o más: método 1, sección 2c]
 - **Música:** [archivo en 05_audio/ y su licencia, o "ninguna"]
 - **Efectos:** [lista]
 

@@ -130,6 +130,9 @@ def revisar_partitura(carpeta, errores, avisos):
 
     Decisión del dueño (2026-12-07): la partitura emocional reemplaza al perfil emocional. Un paquete anterior a esa
     fecha que solo trae perfil_emocional.md no se bloquea: se avisa y se revisa su perfil como antes.
+    Desde el 2026-12-08 (voz aprobada por el dueño; orden del piloto v2) cada línea de voz lleva «voz.estilo» en
+    inglés (dos a cuatro palabras, distinto del de la línea anterior), no puede ser de tres palabras o menos, y un
+    tramo con cifra lleva su equivalencia. Casos de prueba: herramientas/probar_validar_prompt.py.
     Aquí se mira que esté llena y que el .md y el .json digan lo mismo; las reglas de la curva las revisa
     partitura_medida.py y las firma cada oficio.
     """
@@ -191,7 +194,7 @@ def revisar_partitura(carpeta, errores, avisos):
         tramos = p.get("tramos") or []
         if len(tramos) < 2:
             errores.append("partitura.json: hacen falta al menos dos tramos.")
-        fin = None
+        fin, estilo_anterior = None, None
         for i, tr in enumerate(tramos, 1):
             n = tr.get("n", i)
             fo = tr.get("fotogramas")
@@ -212,6 +215,53 @@ def revisar_partitura(carpeta, errores, avisos):
             med = tr.get("medida")
             if not isinstance(med, dict) or vacio(med.get("produccion")) or vacio(med.get("publico")):
                 errores.append(f"partitura.json, tramo {n}: falta la medida de producción o la de público.")
+            # Voz (dueño, 2026-12-08): guion entero en un pedido, un estilo por línea en inglés de 2 a 4 palabras.
+            voz = tr.get("voz")
+            lineas = voz if isinstance(voz, list) else ([voz] if isinstance(voz, dict) else [])
+            sil = (tr.get("sonido") or {}).get("silencio_s") if isinstance(tr.get("sonido"), dict) else None
+            if not lineas and not (isinstance(sil, (int, float)) and sil > 0):
+                errores.append(f"partitura.json, tramo {n}: sin línea de voz y sin silencio escrito (sonido.silencio_s).")
+            texto_tramo = ""
+            for j, ln in enumerate(lineas, 1):
+                donde = f"partitura.json, tramo {n}, línea {j}"
+                if not isinstance(ln, dict):
+                    errores.append(f"{donde}: «voz» lleva quien, texto y estilo.")
+                    continue
+                for k in ("quien", "texto"):
+                    if vacio(ln.get(k)):
+                        errores.append(f"{donde}: falta «voz.{k}».")
+                est = ln.get("estilo")
+                if vacio(est):
+                    errores.append(f"{donde}: falta «voz.estilo» (inglés, dos a cuatro palabras; lo lee el servicio de voz).")
+                else:
+                    est = str(est).strip()
+                    palabras_est = re.findall(r"[A-Za-z][A-Za-z'-]*", est)
+                    if not re.fullmatch(r"[A-Za-z ,'-]+", est) or not 2 <= len(palabras_est) <= 4:
+                        errores.append(f"{donde}: «voz.estilo» va en inglés y con dos a cuatro palabras; dice «{est}».")
+                    clave = " ".join(w.lower() for w in palabras_est)
+                    if clave and clave == estilo_anterior:
+                        errores.append(f"{donde}: «voz.estilo» igual al de la línea anterior; entre una línea y la "
+                                       "siguiente cambia al menos una cosa (regla 9 de la partitura).")
+                    estilo_anterior = clave
+                txt = "" if vacio(ln.get("texto")) else str(ln["texto"])
+                texto_tramo += " " + txt
+                np_ = len(re.findall(r"[A-Za-z0-9][A-Za-z0-9'’.,-]*", txt))
+                if txt and np_ <= 3:
+                    errores.append(f"{donde}: {np_} palabras (≈ {np_ * 60 / 170:.1f} s a 170 por minuto); cada línea dura 2 s o "
+                                   "más: se une a la vecina o se reescribe.")
+                elif txt and np_ <= 5:
+                    avisos.append(f"{donde}: {np_} palabras (≈ {np_ * 60 / 170:.1f} s estimados); la línea debe durar 2 s o "
+                                  "más en la toma (lo mide Producción).")
+            # Dato palpable (orden del 2026-12-08): ninguna cifra sola.
+            dato = tr.get("dato") if isinstance(tr.get("dato"), dict) else {}
+            sin_equiv = vacio(dato.get("equivalencia"))
+            if not vacio(dato.get("cifra")) and sin_equiv:
+                errores.append(f"partitura.json, tramo {n}: «dato.cifra» sin «dato.equivalencia»; ninguna cifra va sola.")
+            if sin_equiv and re.search(r"\d", texto_tramo):
+                errores.append(f"partitura.json, tramo {n}: la voz dice una cifra y el tramo no tiene «dato.equivalencia»; "
+                               "la voz dice la equivalencia y la cifra exacta va en tarjeta.")
+            elif sin_equiv and re.search(r"\b(hundred|thousand|million|billion|trillion)s?\b", texto_tramo, re.I):
+                avisos.append(f"partitura.json, tramo {n}: la voz nombra una cantidad y el tramo no tiene «dato.equivalencia».")
         if filas is not None and tramos and filas != len(tramos):
             errores.append(f"La partitura tiene {filas} tramos en el .md y {len(tramos)} en el .json: deben ser los mismos.")
 
