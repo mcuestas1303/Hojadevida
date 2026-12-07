@@ -694,3 +694,17 @@ contenido que involucra todo esto que estamos hablando».
 **Lectura del Motor (interpretación, no cita):** «alta calidad» incluye lo que el video provoca, no solo cómo se ve. Se
 estudia la forma de trabajar de esos estudios; no se copia material de nadie. **Cómo aplicarlo:**
 `estudios/2026-12-06_oficio_de_la_emocion_animacion_y_accion.md` (en curso) y la capacitación por oficio que salga de él.
+
+### 2026-12-06 — La voz se diseña desde la investigación: banco de emociones de voz con medidas (dueño, al Motor)
+
+El Motor preguntó si autorizaba una prueba de voz de 1,2 créditos. **Respuesta: no.** Textual: «no, porque posterior a
+esta investigación vos ya debes tener los elementos de cómo deberían de ser estas voces».
+Textual: «así como en el sheet, queda algunas emociones de los personajes, tendría que haber una especie de banco de
+emociones, pero en las voces […] o más allá de un banco de emociones, tratar de entender cómo debe de variar la
+tonalidad a nivel de frecuencia o la medida que necesites evaluar para poder obtener esas sensaciones y esas reacciones
+en el público».
+
+**Lectura del Motor (interpretación, no cita):** no se prueba una voz a ver si gusta; primero se define, con fuentes y
+medidas, cómo debe sonar cada emoción, y luego se genera contra esa definición. **Cómo aplicarlo:**
+`estudios/2026-12-06_voz_medidas_de_la_emocion.md` (en curso); de ahí salen el banco de emociones de voz y el control
+que mide que una línea no sea plana. Ninguna generación de voz de pago hasta entonces.
