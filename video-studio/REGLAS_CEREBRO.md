@@ -708,3 +708,14 @@ en el público».
 medidas, cómo debe sonar cada emoción, y luego se genera contra esa definición. **Cómo aplicarlo:**
 `estudios/2026-12-06_voz_medidas_de_la_emocion.md` (en curso); de ahí salen el banco de emociones de voz y el control
 que mide que una línea no sea plana. Ninguna generación de voz de pago hasta entonces.
+
+### 2026-12-06 — La investigación de emociones es para todas las emociones y todos los formatos (dueño, al Motor)
+
+Textual: «necesito ahorita que toda la investigación quede para todas las emociones […] quiero de todas las emociones
+de una sola vez dejarlo investigado, porque así como estamos produciendo hoy videos con Stickman, más adelante podemos
+producir para niños, o más adelante podríamos producir anuncios comerciales. Entonces necesito que todo el equipo esté
+capacitado para todas las emociones, así que hacer una investigación robusta».
+
+**Cómo aplicarlo:** estudios `estudios/2026-12-06_emociones_*` con ficha común
+(`2026-12-06_emociones_00_formato_de_ficha.md`); de ahí sale un capítulo del manual para todo el equipo. En infantil
+sigue mandando `infantil/guia_1_a_3.md` y el veto de la psicóloga.
