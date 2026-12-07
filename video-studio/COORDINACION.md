@@ -2329,3 +2329,11 @@ valida él. **Para Producción y diseño de sonido:** cuando la cuenta exista, l
 (no frases sueltas), con voz de tipo «locutor / narrador», medido con `medir_voz.py` y con la misma vara que el
 piloto. Plan gratuito: sin licencia comercial, así que **no se publica** nada de esa prueba. Pagar un plan no está
 autorizado. La voz definitiva de Tin y Tan sigue sin decidir hasta oír la prueba.
+
+### 2026-12-08 — Motor: el dueño aprueba el nivel de voz de la prueba en ElevenLabs
+
+Cita en `REGLAS_CEREBRO.md` (2026-12-08, tercera entrada). Un pasaje del piloto en una sola toma, voz de narrador de
+biblioteca, plan gratuito. **Para Producción y diseño de sonido:** esa es la vara (toma continua por pasaje; nada de
+frases sueltas pegadas). **Para el Creador de personajes:** falta proponer qué voz de ese nivel lleva Tin y cuál Tan;
+las fichas siguen con Kevin y Zelda de Higgsfield hasta que el dueño decida. Sin plan de pago no hay licencia
+comercial: **nada de esa cuenta se publica todavía**. La prueba no está medida (archivos sin bajar).

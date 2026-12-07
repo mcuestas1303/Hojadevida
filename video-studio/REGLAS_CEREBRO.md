@@ -792,3 +792,17 @@ locutor. 2 si, abrirá con la cuenta de google cuando pida la validacion voy a h
   0 dólares, 10 mil créditos al mes, unos 10 minutos de voz, **sin licencia comercial**). Lo generado ahí sirve para
   oír y medir, no para publicar; publicar pide el plan de 6 dólares al mes (1 dólar el primer mes) y otro sí del dueño.
   Contraseñas y códigos no los escribe ninguna conversación.
+
+### 2026-12-08 — El dueño oyó la prueba de ElevenLabs: «es lo que necesitamos» (dueño, al Motor)
+
+Textual: «ya las escuche y si comparas contra las generadas + la investigación es lo que necesitamos».
+
+**Qué oyó:** el pasaje del piloto de Júpiter a la heliopausa (ocho frases, 262 caracteres) pedido entero en **una sola
+toma** en ElevenLabs, plan gratuito, voz de biblioteca «David Tyserre – Documentary Narrator»; dos versiones; 20,7 s.
+En el piloto esas ocho frases eran ocho archivos sueltos (15,7 s de voz repartidos en 21 s).
+
+**Lectura del Motor (interpretación, no cita):** esa calidad de voz es la vara del estudio: se aprueba el **nivel**
+(toma continua, suena a persona), no todavía una voz concreta para Tin ni para Tan, que son dos personajes y no un
+narrador. **No autoriza pagar:** el plan gratuito no trae licencia comercial y nada de esa prueba se publica. **Sin
+medir:** los archivos no se bajaron; de la prueba solo hay la duración. Pendiente del dueño: el plan de pago y qué
+voz lleva cada personaje.
