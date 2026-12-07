@@ -21,7 +21,8 @@ solo pedido con un estilo por línea, y nunca con una clave de pago. Con eso cam
    frase. Si falla o se acaba la cuota: `--respaldo` (voz local, pasaje entero). Nunca una factura.
 3. **Control de la toma:** `control_de_voz.py` (texto contra guion; ninguna línea de menos de 2 s; ningún silencio de voz de más
    de 1,5 s salvo los escritos) y `medir_voz.py`. **La oye una persona antes de seguir.** La toma no se recorta al ras, no se
-   reordena ni se pega con otra.
+   reordena ni se pega con otra. **Velocidad:** sin acelerar; la toma entera va a 150–190 palabras por minuto (lo informa
+   `voz_gemini.py`); si sale del rango se corrige en edición lo justo para entrar, sin volver a generar, y se anota.
 4. **Línea de tiempo desde la toma:** los fotogramas de cada línea salen de la toma (`revisar_voz.py --tramos` da los tiempos);
    la imagen se ajusta a la voz, no al revés.
 5. **Medida en seco** del motor con esos tiempos y `control_previo.py` en LISTO PARA EL RENDER; recién entonces el **render**,
