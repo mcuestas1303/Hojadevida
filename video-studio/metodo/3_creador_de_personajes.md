@@ -4,7 +4,7 @@
 > está creado, entonces deberá darle todos los detalles al creador de personajes; por tanto el creador de personajes
 > también debe definir el método». El procedimiento largo, fase por fase, sigue en `video-studio/MANUAL.md`; el afinado
 > vuelta a vuelta, en la habilidad `/afinar-personaje`. Este archivo fija la entrada, la salida y las bifurcaciones.
-> Versión 0.2 (2026-12-05: la fábrica, sección 5). Caso que lo probó: el rival de Tin y Tan (2026-11-26), creado en dos vueltas.
+> Versión 0.3 (2026-12-08: la voz y lo que ningún programa comprueba, sección 6; 2026-12-05: la fábrica, sección 5). Caso que lo probó: el rival de Tin y Tan (2026-11-26), creado en dos vueltas.
 
 ## 1. Qué recibe: el pedido de personaje
 
@@ -18,7 +18,7 @@ Plantilla: `plantillas/pedido_de_personaje.md`. Sin estos renglones el Creador n
 | Público medido y canal | Tono, intensidad, color |
 | Lo que no puede ser ni parecer (línea editorial, personas reales, marcas, personajes ajenos, público infantil) | Borde |
 | Cómo se va a dibujar (código, generado o mixto) y en qué motor | Define el entregable técnico |
-| Si tiene nombre en pantalla, voz y sonidos | Ficha y voz |
+| Si tiene nombre en pantalla, voz y sonidos. Si habla: para qué tipo de video (diálogo de personajes, narrador, promocional, infantil) y en qué idioma y universo | Ficha y voz (sección 6) |
 | Qué se sabe del dueño: frases textuales, gustos y disgustos ya dichos | Evita vueltas |
 
 ## 2. Los pasos
@@ -92,3 +92,25 @@ qué hace (actúa, se rompe o solo está), tamaño junto a Tin y color si ya est
 | El entorno pide curvas, texturas dibujadas o piezas que no están en la utilería | Se escribe a mano en el motor (Producción) o se añade la pieza a la utilería |
 | El fondo es real | Solo con fila en `fondos.json` y licencia CC0, dominio público o comercial sin compartir igual |
 | Un universo ya fue visitado | Se usa tal como quedó en «Universos visitados»; cambiarlo es rehacer: solicitud de cambio |
+
+## 6. La voz en la ficha y lo que ningún programa comprueba (2026-12-08)
+
+**La voz en la ficha.** El Creador no elige ni genera voces: anota en la línea **Voz:** de la ficha la que el dueño
+aprobó, con motor, modelo, nombre de la voz, fecha, **para qué vale** (idioma, universo y tipo de video) y **lo que
+sigue sin decidir**. Hoy: Tin = Puck y Tan = Kore, Gemini `gemini-3.8-flash-tts`, nivel gratuito, para la línea en
+inglés del universo de origen; otros universos, narrador y línea infantil, sin decidir. Cómo se pide y cómo se mide
+está en `manual/16_bancos_de_emocion.md`, sección B.0. Un personaje nuevo que habla no entra al elenco con una voz
+«parecida»: entra con `voz: sin decidir` hasta que el dueño la oiga. Nunca se clona la voz de una persona.
+
+**Lo que este método pide y ningún programa comprueba** (lo revisa el Creador a mano y lo dice al firmar):
+
+| Qué pide | Dónde está escrito | Por qué no hay programa |
+|---|---|---|
+| Que la voz de la pieza sea la de la ficha | Ficha, línea **Voz:** | `control_de_voz.py` compara palabras, no quién las dice |
+| Cuándo crece y cuándo cede el rival, sus tamaños intermedios y que el cambio se vea | `personajes/JUGADAS.md`, «Qué está en juego» | `cruzar_orden.py` solo lee el tope de 1,5 y quién pega |
+| Que el lápiz cambie de mano a la vista y nunca toque al rival dentro de la imagen | `JUGADAS.md` y la firma del lápiz | El cruce lee el texto de la orden, no la imagen |
+| Que un personaje se reconozca en miniatura y no se parezca a uno ajeno | Pasos C2, C3 y C5 | La fábrica mide silueta y color contra el elenco propio, no contra personajes de otros |
+| Lo que cambia y lo que no al cruzar a otro universo | `personajes/universos/UNIVERSOS.md` | Se mira la lámina |
+| Que una pose del banco se lea al tamaño en que sale en pantalla | `bancos/pose/`, campo `tamano_px` | El campo existe; ningún control lo compara con el tamaño real del plano |
+| Que un guiño evoque sin reproducir marca ni persona | `personajes/GUINOS.md` | Es juicio; pasa además el filtro de políticas del motor |
+

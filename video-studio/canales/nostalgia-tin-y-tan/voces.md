@@ -1,6 +1,27 @@
 # Prueba de voces · canal Tin & Tan
 
-> **En curso desde el 2026-11-21.** Decide el dueño. Instalar o pagar cualquier cosa necesita su sí.
+> **Voces vigentes desde el 2026-12-08: Tin = Puck · Tan = Kore** (Gemini `gemini-3.8-flash-tts`, nivel gratuito).
+> Decisión del dueño, textual: «aprobadas las dos» (`REGLAS_CEREBRO.md`, 2026-12-08). Lo de abajo es la historia de
+> cómo se llegó: Kevin y Zelda (2026-11-21) y las voces locales del piloto (2026-12-05) quedan sin efecto.
+
+## Vigente (2026-12-08)
+
+| Qué | Decisión |
+|---|---|
+| Voces | **Tin = Puck · Tan = Kore**, de las 30 voces con nombre del modelo. No se clona ninguna voz |
+| Alcance | La línea de Tin y Tan **en inglés, universo de origen**. Sin decidir: otros universos, narrador y línea infantil (que no usa este servicio) |
+| Cómo se pide | Por programa (herramienta de Producción), el guion o pasaje entero en un pedido, los dos juntos, con un estilo por línea en inglés tomado de la partitura (el dueño, al oírlo: «Sí, así») |
+| Condiciones del dueño | No perder automatización y que no cobren: nunca se enlaza una clave de pago; la clave gratuita vive en el entorno de su equipo, no en archivos |
+| Cuota | 10 pedidos al día y 3 por minuto (leída el 2026-12-07 en la página de límites de la cuenta) |
+| Velocidad | La regla del 110 % (`atempo=1.10`) se eligió para Kevin y Zelda. A la voz nueva no se le aplica sola: la velocidad se pide en el estilo. **Sin decidir** si el dueño quiere además acelerarla |
+| Respaldo | Voz local por pasaje entero si el servicio falla o cambia; no una factura |
+| Fuente | `estudios/2026-12-08_voz_de_nivel_alto_sin_costo.md`, secciones 5c a 5f; `manual/16_bancos_de_emocion.md`, B.0 |
+
+---
+
+# Historia de la prueba de voces
+
+> Empezó el 2026-11-21. Decide el dueño. Instalar o pagar cualquier cosa necesita su sí.
 
 ## Qué hay hoy en la PC del dueño
 
@@ -40,7 +61,7 @@ El dueño pidió hacer la prueba de sonido con Tin y Tan y eligió él mismo la 
 - Uso comercial en Higgsfield: su centro de ayuda dice que no reclama propiedad de lo generado, audio incluido, ni restringe el uso comercial, y que no depende del plan ([fuente](https://higgsfield.ai/creator-hub/help-center/account-and-privacy/who-owns-my-generations-and-can-i-use-them-commercially), visto en resumen de buscador el 2026-11-21; conviene leer los términos completos antes de publicar).
 - Total gastado en la prueba de voces: 3 créditos.
 
-## Resultado (2026-11-21)
+## Resultado (2026-11-21) — sin efecto desde el 2026-12-08
 
 - **Tin: Kevin. Tan: Zelda.** Decisión del dueño, textual: «Ambas voces me gustan pero para el tipo de video necesita más energía y creo que eso se logra acelerando un poco la reproducción; tómalo en cuenta para cuando se esté trabajando».
 - **Regla del canal:** la voz se acelera un poco en edición, sin cambiar el tono (`atempo` de ffmpeg) y sin volver a generar. Es gratis.
@@ -49,7 +70,7 @@ El dueño pidió hacer la prueba de sonido con Tin y Tan y eligió él mismo la 
 - Por probar más adelante (cuesta créditos, necesita autorización): el modelo tiene un ajuste propio de velocidad del habla (`speech_rate`) y otro de intensidad de la expresión; podrían dar más energía que acelerar en edición.
 - Las voces de Windows, Kokoro y Gemini no se probaron: el dueño eligió directamente entre las de Higgsfield.
 
-## Revisión técnica de las voces locales (Producción, 2026-12-05)
+## Revisión técnica de las voces locales (Producción, 2026-12-05) — hoy solo respaldo
 
 Orden del Motor. Voces: Tin = Kokoro `am_fenrir` a 1,0; Tan = `af_sarah` a 0,9; suplente de Tan `af_heart` a 0,9. Sin `atempo`.
 Diálogo de prueba de 6 líneas (43 palabras), generado en local, 0 créditos. **Veredicto: apta con ajuste.** Nadie la ha

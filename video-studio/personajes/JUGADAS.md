@@ -1,6 +1,6 @@
 # Qué jugada de pelea puede hacer cada uno
 
-> **Versión 0.2 · 2026-12-06 · Creador de personajes.** Pedido del Motor por la regla del dueño «la pelea se integra a
+> **Versión 0.3 · 2026-12-08 · Creador de personajes.** Pedido del Motor por la regla del dueño «la pelea se integra a
 > la explicación» (`MOTOR_DE_CONTENIDO.md`, 9f; textual en `REGLAS_CEREBRO.md`). Sale de las fichas de Tin, Tan y el
 > rival: no añade rasgos, reparte las jugadas según lo que cada uno ya es. El Creador revisa con esta tabla cada fila
 > «jugada · pega · recibe» de la orden de tanda. **Hipótesis del equipo; ninguna estadística la respalda todavía.**
@@ -20,7 +20,7 @@
 | Barrida o empujón | Sí | **Sí** | **Sí, es lo suyo** | Lo que el rival hace siempre: estorbar |
 | Combo en el aire | Sí, da el último golpe | Sí, da los primeros | Recibe | Tin y Tan pelean juntos, nunca entre sí |
 | Rebote contra la pared | Remata al rebote | **Lo provoca** | Recibe; crecido, el rebote rompe utilería | Abre Tan, cierra Tin |
-| Crecer (solo el rival) | — | — | **Sí:** crecido aguanta un golpe sin moverse | Crece mientras nadie responde |
+| Crecer y ceder (solo el rival) | — | — | **Sí:** crecido aguanta un golpe sin moverse; cede (vuelve hacia su tamaño) cuando la respuesta llega | Crece mientras nadie responde. Cuándo y cuánto: sección «Qué está en juego» |
 | Jab de colocación | Solo si Tan no está en el plano, y con la mano libre | **Sí, es la suya** | No | Colocar es de Tan; Tin lo hace cuando está solo, igual que Tan da el gancho cuando falta Tin |
 | Trazo con el lápiz (no es golpe) | **Sí:** dibuja | **No:** lo atrapa, lo pasa y lo lanza en la firma, pero no dibuja con él | No | El lápiz es de Tin. Lo que Tan lanza es tinta que Tin ya dibujó (fila «Proyectil») |
 | Patada giratoria | Al final de la lista (el muñeco es de perfil) | Igual | No | Riesgo de Producción |
@@ -40,6 +40,27 @@ Salió de revisar la orden del piloto del universo (`comercial/2026-12-05_orden_
   (`canales/nostalgia-tin-y-tan/FIRMA_LAPIZ_BUMERAN.md`); en el cuerpo del video lo lleva Tin. Por eso hay dos relevos y
   los dos se ven: Tan se lo pasa a Tin después de atraparlo, y Tin se lo devuelve antes del lanzamiento. Nunca aparece
   en otra mano de un plano al siguiente.
+
+## Qué está en juego: cuándo crece el rival y cuándo cede (2026-12-08)
+
+Salió de revisar la orden de la versión 2 del piloto (`comercial/2026-12-08_orden_piloto_universo_v2.md`, sección 3).
+**Visto bueno del Creador:** coincide con la ficha del rival («crece mientras nadie responde y cede con cada dato
+comprobado»; «puede ganar un asalto»). Lo que la orden añade es qué cuenta como respuesta, y queda como regla:
+
+| Qué | Regla | Por qué |
+|---|---|---|
+| Cuándo crece | Cuando la pregunta sigue sin respuesta **para quien mira**: un dato que nadie ha observado, o una escala que ninguna equivalencia logra hacer sentir | Una cifra que no se siente no responde |
+| Cuándo cede | Cuando una equivalencia se siente **y lleva su cifra comprobada** (tarjeta y hoja de hechos). Una comparación sin dato detrás no lo achica | La ficha dice «dato comprobado», no «frase bonita» |
+| Cuánto crece | Por escalones, de ≈ 1,25 hasta **1,5 como tope**. Si el video lo hace crecer dos veces, la primera se queda por debajo (≈ 1,4) y el tope se guarda para la parada donde nadie puede responder | Si llega al tope a la primera, la segunda crecida no se ve |
+| Cuánto cede | «Achicarse» antes del remate es **volver hacia ≈ 1,25**, nunca menos: sigue siendo más alto que Tin y Tan | Su tamaño es parte de cómo se le reconoce (ficha, «Tamaño») |
+| Pequeño | **Solo después del remate:** queda atrás, quieto y pequeño (o se borra), según diga la orden. Nadie lo vuelve a tocar | Fila «Remate» |
+| Cómo se ve el cambio | A la vista, dentro del plano, con su sonido. Nunca aparece con otro tamaño de un plano al siguiente | Igual que el lápiz: lo que cambia, se ve cambiar |
+| Tono | Crece terco y juguetón, no amenazante: sin miedo ni vértigo. Tin y Tan no se burlan de él cuando cede | Ficha del rival y línea del canal |
+
+**Hipótesis del equipo:** ninguna estadística dice todavía que ver crecer y ceder al rival retenga más. Los tamaños
+intermedios (≈ 1,4) son norma de partida; Producción puede pedir otros con la prueba a la vista.
+`cruzar_orden.py` **no comprueba nada de esta sección** salvo el tope de 1,5 escrito en el reparto: lo revisa el
+Creador a mano en la orden y en la receta.
 
 ## Lo que ninguna jugada puede hacer
 

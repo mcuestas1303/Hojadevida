@@ -1,5 +1,5 @@
 {
-  "_que_es": "Transcripcion del Motor de personajes/JUGADAS.md para que un programa la cruce. Adoptado por el Creador el 2026-12-06 contra JUGADAS.md v0.2. Manda JUGADAS.md: si difieren, este archivo esta mal. Quien cambie JUGADAS.md cambia este archivo en el mismo commit.",
+  "_que_es": "Transcripcion del Motor de personajes/JUGADAS.md para que un programa la cruce. Adoptado por el Creador el 2026-12-06; al dia con JUGADAS.md v0.3 (2026-12-08). Manda JUGADAS.md: si difieren, este archivo esta mal. Quien cambie JUGADAS.md cambia este archivo en el mismo commit.",
   "valores": "si | condicional | no | sin_regla. 'condicional' pide una nota escrita en la orden que diga por que vale.",
   "jugadas": {
     "gancho_ascendente": {"tin": "si", "tan": "condicional", "rival": "no", "condicion": "Tan solo si Tin no esta en el plano"},
@@ -10,7 +10,7 @@
     "barrida": {"tin": "si", "tan": "si", "rival": "si"},
     "combo_en_el_aire": {"tin": "si", "tan": "si", "rival": "no", "condicion": "Tan da los primeros, Tin el ultimo"},
     "rebote_contra_la_pared": {"tin": "si", "tan": "si", "rival": "no", "condicion": "lo provoca Tan, remata Tin"},
-    "crecer": {"tin": "no", "tan": "no", "rival": "si"},
+    "crecer": {"tin": "no", "tan": "no", "rival": "si", "condicion": "crece cuando la pregunta sigue sin respuesta para quien mira (dato que nadie ha observado o escala que no se puede sentir); cede cuando una equivalencia se siente y lleva su cifra comprobada"},
     "patada_giratoria": {"tin": "condicional", "tan": "condicional", "rival": "no", "condicion": "al final de la lista: riesgo de Produccion"},
     "jab_de_colocacion": {"tin": "condicional", "tan": "si", "rival": "no", "condicion": "Tan abre y coloca. Tin solo si Tan no esta en el plano, y con la mano libre (la que no lleva el lapiz)"},
     "trazo_con_lapiz": {"tin": "si", "tan": "no", "rival": "no", "condicion": "no es golpe: dibuja Tin; el lapiz nunca toca al rival. Tan solo lo atrapa, lo pasa y lo lanza en la firma: no dibuja con el"}
@@ -20,6 +20,10 @@
     "el_lapiz_nunca_golpea": true,
     "tin_pega_con_la_mano_libre": true,
     "rival_estorba_al_menos_una_de_cada_n_paradas": 4,
-    "rival_crecido_maximo": 1.5
+    "rival_crecido_maximo": 1.5,
+    "rival_tamano_base": 1.25,
+    "rival_minimo_antes_del_remate": 1.25,
+    "rival_pequeno_solo_despues_del_remate": true,
+    "rival_cambia_de_tamano_a_la_vista": true
   }
 }

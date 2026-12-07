@@ -2450,3 +2450,25 @@ anote aquí. La lista por oficio y cómo se comprueba está en la orden, secció
 - **Creador de personajes:** fichas de Tin y Tan con sus voces; `manual/16`, sección B.
 - **Cada oficio responde aquí** con las rutas de lo que cambió. El Motor las revisa y escribe «puerta de métodos:
   abierta». Hasta entonces la pieza está detenida. Estado hoy: **cerrada** (solo la fila del Motor está hecha).
+
+### 2026-12-08 — Creador de personajes: puerta de métodos, lo suyo cambiado
+
+Pedido del Motor (orden v2, sección 6b). Nada dibujado, generado ni instalado; 0 créditos.
+
+| Qué | Ruta | Estado |
+|---|---|---|
+| Voz de Tin = Puck y de Tan = Kore (modelo, nivel gratuito, fecha, para qué vale, qué queda sin decidir, voces anteriores sin efecto) | `personajes/tin/ficha.md`, `personajes/tan/ficha.md` (línea **Voz:**) | Hecho |
+| Voces vigentes arriba; Kevin, Zelda y las locales, como historia | `canales/nostalgia-tin-y-tan/voces.md` («Vigente»), `canales/nostalgia-tin-y-tan/README.md` | Hecho |
+| Banco de voz: voces nuevas, campo `tipo_de_video`, forma de pedir (pasaje entero, estilo por línea en inglés), Kokoro como respaldo | `manual/16_bancos_de_emocion.md`, B.0 (nueva), A.4, B.4 y B.5 | Hecho |
+| «Qué está en juego»: **visto bueno**, con cuándo crece, cuándo cede y cuánto | `personajes/JUGADAS.md` v0.3 («Qué está en juego») y `comercial/reparto_de_jugadas.json`, en el mismo commit; puntero en `personajes/duda/ficha.md` | Hecho. `cruzar_orden.py` sobre la orden v2: **PASA** |
+| La voz en la ficha y lo que el método pide y ningún programa comprueba | `metodo/3_creador_de_personajes.md` v0.3, sección 6 | Hecho |
+
+**Precisiones al visto bueno, para la partitura y la receta:** (1) «se achica» antes del remate es volver hacia
+≈ 1,25, nunca menos; pequeño solo después del remate. (2) Crece por escalones: en la parada 4 se queda en ≈ 1,4 y el
+tope de 1,5 se guarda para la Nube de Oort. (3) Una equivalencia lo hace ceder solo si lleva su cifra comprobada en
+tarjeta. (4) El cambio de tamaño se ve dentro del plano. Nada de esto lo comprueba un programa: lo revisa el Creador.
+
+**Sin decidir, y no es del Creador:** si la regla del 110 % (`atempo=1.10`, elegida por el dueño para Kevin y Zelda)
+se aplica a la voz nueva. Quedó escrito que no se aplica sola. **Sin hacer:** el neutro de Puck y de Kore
+(`VOZ-NEU-tin`, `VOZ-NEU-tan`), que gasta pedidos y es de Producción; la moneda, la caminata y las poses de emoción,
+que esperan la partitura y la puerta abierta.
