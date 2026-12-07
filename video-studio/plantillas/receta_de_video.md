@@ -79,8 +79,8 @@ Una jugada nueva entra a esta tabla cuando pasa en un video real y los cinco ofi
 
 1. Toda `voz` citada en un `ancla` existe; todo `dato`, también; todo id está en `elenco` o en el entorno.
 2. Los estados encadenan (sección 3).
-3. La suma de duraciones estimadas cabe en `ficha.duracion_s` (cada jugada trae su duración; la voz, palabras × ritmo medido).
-4. Ninguna línea de voz pasa el tope de palabras; si la voz real sale larga, se aplica `recorte` sin tocar la acción.
+3. La suma de duraciones estimadas cabe en `ficha.duracion_s` (cada jugada trae su duración; la voz, la duración medida de la toma; antes de tenerla, palabras ÷ 170 por minuto).
+4. La voz es una sola toma con el guion entero (`herramientas/voz_gemini.py`; Tin = Puck, Tan = Kore; dueño, 2026-12-08) y va **antes** del render: los tiempos de cada línea salen de la toma, no de una estimación. Cada línea dura 2 s o más y lleva su `voz.estilo` de la partitura; ya no hay tope de palabras por línea. La toma no se acelera (`ritmo_voz` 1.0, ritmo por estilo, ≈ 170 palabras por minuto) hasta que el dueño diga si el 110 % vale para estas voces, y no se recorta al ras: si sale larga, se ajusta la acción.
 5. Cuánto del video sale del banco (jugadas firmadas ÷ total): va a `costos/registro.csv`, columna `del_banco`.
 
 Después corre lo de siempre: `cadena_animatica.py` (pasada en seco, control de encuadre, hojas) y, con la voz, la cadena de pieza.
@@ -104,7 +104,7 @@ aquí a propósito.
   "ficha": { "codigo": "TIN-EN-S-005", "titulo": "Is GTA 6 Coming to PC? Here's What's Announced",
              "pregunta": "is gta 6 coming to pc", "duracion_s": [29, 32], "tanda": "01" },
   "comun": { "entorno": "patio_tienda_de_computadoras", "paleta": "b_noche_de_tinta",
-             "voces": { "tin": "kevin", "tan": "zelda" }, "ritmo_voz": 1.10, "forma": "pregunta con la respuesta delante" },
+             "voces": { "tin": "Puck", "tan": "Kore" }, "motor_voz": "gemini-3.8-flash-tts", "ritmo_voz": 1.0, "forma": "pregunta con la respuesta delante" },
   "elenco": { "tin": {}, "tan": {}, "rival": { "color": "fucsia" },
               "objetos": ["regla", "paquete", "telescopio", "torre_pc", "caja_registradora"] },
   "voz": [

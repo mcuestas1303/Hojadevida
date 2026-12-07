@@ -2597,3 +2597,5 @@ Lo que queda atado o sin comprobar:
 - `plantillas/partitura_emocional.md`: `voz` por tramo puede ser objeto o lista (respuesta a Producción).
 - La toma de voz de la pieza y el render siguen pidiendo el sí del dueño (fila 5). Nada de esto es la pieza.
 
+- **2026-12-08 · Producción: plantilla de receta al día con la voz nueva** (pedido del Motor, atado a la fila 2): `plantillas/receta_de_video.md` — `voces` Puck y Kore, `motor_voz`, `ritmo_voz` 1.0 (sin acelerar hasta que el dueño conteste por el 110 %), y la regla 4 ya no trae tope de palabras: una toma con el guion entero, antes del render, líneas de 2 s o más con su `voz.estilo`. La partitura de la v2 (fila 1) está en manos del director creativo.
+
