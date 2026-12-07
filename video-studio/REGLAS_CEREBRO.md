@@ -663,3 +663,21 @@ Motor estudia la psicología del nicho con fuentes; (2) en cada canal de referen
 propia media y les saca, tramo a tramo, qué emoción provocan y con qué; (3) la orden de cada video lleva su curva de
 emociones; (4) las equivalencias se dicen en segunda persona y con el mundo del que mira.
 **Cómo aplicarlo:** `MOTOR_DE_CONTENIDO.md`, sección 9b.3; estudios en `estudios/2026-12-06_*`.
+
+### 2026-12-06 — El ritmo sale de lo que se comunica, y provocar la emoción es oficio del director (dueño, al Motor)
+
+Textual: «mi pregunta es, ¿en qué te está basando? […] para mí es más importante el ritmo […] hay un punto donde el
+ritmo se acelera y se desacelera, pero es basado en […] cómo se está desarrollando el video […] o dependiendo de qué es
+lo que se está queriendo comunicar».
+Textual: «eso debería ser tarea del director, porque quien tiene esa habilidad, uno, de poder provocar algo a nivel
+psicológico, o dos, provocar algo por medio de una imagen o un video, que ambos deben de ir empalmados […] la emoción
+con lo que se está actuando en el video».
+Textual: «cómo le podemos dar esa lógica de trabajo al director para que lo que nos produzca lleve ese tinte […] y
+tomemos como referencia los videos más exitosos para poder darle también otros recursos al director, aparte de los que
+se debe de capacitar. O te estoy mencionando al director, pero no sé quiénes más se deben de capacitar».
+
+**Respuesta del Motor, dicha al dueño:** el ritmo del piloto no se basó en ninguna medida; salió del largo de la voz
+(6–7 s por parada). **Lectura (interpretación, no cita):** el ritmo no es un número fijo para todo el video: sube y baja
+por tramo según la emoción que se busca, y esa curva la escribe y la defiende el director creativo; los demás oficios
+la ejecutan y firman contra ella. **Cómo aplicarlo:** `MOTOR_DE_CONTENIDO.md` 9b.3 (pendiente de los dos estudios del
+2026-12-06) y la plantilla de partitura emocional.
