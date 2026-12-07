@@ -806,3 +806,12 @@ En el piloto esas ocho frases eran ocho archivos sueltos (15,7 s de voz repartid
 narrador. **No autoriza pagar:** el plan gratuito no trae licencia comercial y nada de esa prueba se publica. **Sin
 medir:** los archivos no se bajaron; de la prueba solo hay la duración. Pendiente del dueño: el plan de pago y qué
 voz lleva cada personaje.
+
+### 2026-12-08 — No se paga la voz: llegar a ese nivel sin costo (dueño, al Motor)
+
+A la pregunta de si pagaba el plan de ElevenLabs, textual: «No hay q buscar una alternativa para llegar a ese nivel de
+voz sin costo».
+
+**Lectura del Motor (interpretación, no cita):** el plan de pago de ElevenLabs queda **descartado**; su prueba sirve
+solo de vara para comparar. El encargo es encontrar una voz de ese nivel con costo cero por video **y** con derecho a
+publicar en un canal que monetiza. Instalar un programa nuevo sigue necesitando el sí del dueño.
