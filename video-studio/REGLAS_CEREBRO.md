@@ -852,3 +852,12 @@ Reemplaza a Zelda y Kevin de Higgsfield (decisión del 2026-11-21) y a las voces
 decide las voces de otros universos, del narrador ni de la línea infantil (que no usa este servicio todavía). Siguen
 en pie las dos condiciones del dueño: generar por programa y no enlazar clave de pago. Las fichas de personaje las
 actualiza el Creador de personajes.
+
+### 2026-12-08 — La voz se pide con un estilo por línea (dueño, al Motor)
+
+Tras oír el diálogo generado por programa (Tan = Kore, Tin = Puck, ocho líneas, cada una con un estilo escrito
+distinto), a la pregunta de si los estilos por línea sonaban como quería, textual: «Sí, así».
+
+**Lectura del Motor (interpretación, no cita):** queda aprobada la **forma de pedir la voz**: el pasaje entero en un
+solo pedido, los dos personajes juntos y un estilo corto por línea que sale de la partitura emocional. No aprueba un
+video ni un guion. Límite que manda el diseño: 10 pedidos gratuitos al día (`estudios/2026-12-08_voz_de_nivel_alto_sin_costo.md`, 5f).

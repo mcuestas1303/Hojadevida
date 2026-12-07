@@ -163,6 +163,31 @@ ni en el repositorio. Prueba del Motor con un programa de un solo uso (fuera del
 partitura. **Lo que no:** la cuota diaria (una sola llamada no la muestra), si la voz sale idéntica en dos llamadas,
 el control fino del ritmo, y si el estilo escrito se oye como se pidió (juicio de oído del dueño).
 
+**Juicio del dueño (2026-12-08):** a si los estilos por línea sonaban como quería: «Sí, así».
+
+## 5f. Cuota gratuita, leída en la página de límites de la cuenta (2026-12-07)
+
+Página «Límite de frecuencia» de AI Studio, nivel gratuito [L]. Leída en un proyecto del dueño; el límite es **por
+proyecto y por modelo**. Sin comprobar que el proyecto nuevo de la clave muestre lo mismo.
+
+| Modelo de voz | Pedidos por minuto | Fichas de entrada por minuto | **Pedidos por día** |
+|---|---|---|---|
+| Gemini 3.8 Flash TTS (el aprobado) | 3 | 10 000 | **10** |
+| Gemini 3.8 Flash Lite TTS | 3 | 10 000 | 10 |
+| Gemini 3.1 Flash TTS | 3 | 10 000 | 10 |
+| Gemini 2.5 Flash TTS | 3 | 10 000 | 10 |
+
+**Qué implica para producir en masa:**
+- El tope real son **10 pedidos al día** con el modelo aprobado. El diálogo de prueba (8 líneas, 23 s) gastó 68
+  fichas de entrada: por tamaño, el guion entero de un video cabe de sobra en un pedido.
+- Regla de diseño: **un pedido por video** (o por pasaje largo), nunca uno por frase. Eso coincide con lo que pide la
+  vara de la voz (toma continua) y da hasta unos 10 videos al día **si ninguno se repite**. Cada reintento gasta uno.
+- **Sin comprobar:** cuánto audio admite un solo pedido (la documentación no lo dice); si el modelo «Lite» suena igual
+  con las mismas voces (daría otros 10 al día); a qué hora se renueva (la documentación general dice medianoche del
+  Pacífico).
+- Antes de generar se revisa el texto (tope de palabras, hechos, ortografía): un error de guion no debe costar un
+  pedido.
+
 ## 6. Lo que no se pudo comprobar
 
 Qué modelo entrega el nivel gratuito de Speechify, cuántas voces trae y si pide atribución; la cuota real de Gemini y

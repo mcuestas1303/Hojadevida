@@ -2385,3 +2385,12 @@ medidas en la sección 5e de `estudios/2026-12-08_voz_de_nivel_alto_sin_costo.md
 escribe la herramienta definitiva (leer la clave del entorno, nunca imprimirla; turnos y estilos desde
 `partitura.json`; control con `revisar_voz.py` y `medir_voz.py`; respaldo local). El programa de prueba del Motor no
 está en el repositorio y no es la herramienta.
+
+### 2026-12-08 — Motor: estilo por línea aprobado y cuota gratuita leída (10 pedidos al día)
+
+El dueño oyó el diálogo generado por programa con un estilo por línea: «Sí, así» (queda como forma de pedir la voz).
+Cuota del nivel gratuito, leída en la página de límites de la cuenta: **3 pedidos por minuto y 10 por día** con el
+modelo aprobado (sección 5f del estudio). **Para Producción:** un pedido por video o por pasaje largo, nunca por
+frase; texto revisado antes de generar; contar los pedidos del día; probar cuánto audio admite un pedido y si el
+modelo «Lite» sirve de segundo cupo. **Para el Generador de prompts:** la partitura lleva el estilo de voz de cada
+línea en inglés, corto (dos a cuatro palabras), porque es lo que lee el servicio.
