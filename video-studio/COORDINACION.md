@@ -2597,3 +2597,12 @@ Lo que queda atado o sin comprobar:
 - `plantillas/partitura_emocional.md`: `voz` por tramo puede ser objeto o lista (respuesta a Producción).
 - La toma de voz de la pieza y el render siguen pidiendo el sí del dueño (fila 5). Nada de esto es la pieza.
 
+**Decisión del Motor sobre las lecturas (pregunta del Generador):** el brief de la versión 2 abre con la lectura del
+short 4 (API del 2026-12-07 07:00, a 10 días de publicado; solo en local) y dice «short 5: sin publicar, sin lectura».
+Porqué: es la lectura más nueva que existe (método 1, G1) y esperar al short 5 ataría el piloto a una publicación que
+depende de otro sí del dueño. Si el short 5 se publica antes de cerrar el paquete, se suma; no se espera por él.
+
+**Nota de fechas:** el reloj del equipo marca 2026-12-07; las entradas del Motor de esta orden van encabezadas
+2026-12-08 por continuidad con las decisiones del dueño ya escritas con esa fecha. Es el mismo día de trabajo; lo
+subido no se reescribe.
+
