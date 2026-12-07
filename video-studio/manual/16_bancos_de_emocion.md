@@ -450,6 +450,16 @@ el del canal. Todo lo demás está en `null` porque no se ha medido.
 
 ## D. Banco de expresión y pose
 
+> **Corrección del Creador de personajes (2026-12-06, `COORDINACION.md`, commit 1ca83f1), aceptada por el Motor:**
+> columna y hombros **sí existen** en el esqueleto 2 del motor de acción (`col`, `hom`), que es el que anima; faltan
+> solo en `palitos.py`, que dibuja las hojas. Las marcas de «falta» de esta sección valen para la hoja, no para el video.
+> Cambios al plan de la primera tanda: las poses se escriben una vez como datos del esqueleto 2 y la hoja se dibuja desde
+> ahí (formato y lugar: a acordar con Producción); las caras van en `palitos.py` y faltan cinco (sorpresa suave, ojos
+> cerrados suaves, calma, suspenso, parpadeo); orden: primero espera, vuelo y escucha, después las nueve emociones; se
+> aprueba el nivel alto y una variante por emoción, y el nivel medio sale de escalar; los ciclos (vuelo con movimiento,
+> respiración) los anima Producción a partir de poses clave y límites. La hoja nueva la ve el dueño antes de entrar al
+> elenco. Tin y Tan: sin gasto. Tiky, Lumi y avatares: piden gasto y el sí del dueño; sin cotizar.
+
 **Regla de oficio:** crear o cambiar una expresión o una pose es trabajo del **Creador de personajes**. Este banco **lista
 pedidos**; no dibuja nada ni cambia ninguna ficha. Una entrada `GES-…` sin hoja aprobada del Creador queda en `borrador`.
 
