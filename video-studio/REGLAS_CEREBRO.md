@@ -719,3 +719,20 @@ capacitado para todas las emociones, así que hacer una investigación robusta»
 **Cómo aplicarlo:** estudios `estudios/2026-12-06_emociones_*` con ficha común
 (`2026-12-06_emociones_00_formato_de_ficha.md`); de ahí sale un capítulo del manual para todo el equipo. En infantil
 sigue mandando `infantil/guia_1_a_3.md` y el veto de la psicóloga.
+
+### 2026-12-06 — Música, efectos de sonido y gesticulación entran en la investigación; nivel de estudio, en serie (dueño, al Motor)
+
+Textual: «Así como vas a estudiar e investigar la voz, necesito que investigues la música y los efectos de sonido. Si
+mal no recuerdo, Disney lanzó varias producciones relacionadas, sin voz. Todo era música y gesticulación de los
+personajes».
+Textual: «de una sola vez deja también el tema de gesticulación, porque dentro de los personajes ahorita tenemos
+personajes avatares y también a Tiki, entonces que son personajes que tienen elementos humanos y puede ser que lo
+necesitemos más adelante».
+Textual: «con esa calidad de un estudio y quién sabe más adelante podamos incluso competir por algún premio […] tiene que
+ser de muy alta calidad […] cuidando todos los detalles de los que estamos hablando, siempre con una lógica de
+producción en masa».
+
+**Lectura del Motor (interpretación, no cita):** la vara es la de un estudio de animación, y cada hallazgo tiene que
+terminar en algo repetible: banco, ficha, medida o control. **Cómo aplicarlo:**
+`estudios/2026-12-06_musica_y_efectos_medidas_y_banco.md` y
+`estudios/2026-12-06_gesticulacion_y_actuacion_de_personajes.md` (en curso).
