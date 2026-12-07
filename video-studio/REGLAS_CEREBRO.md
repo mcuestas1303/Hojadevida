@@ -815,3 +815,16 @@ voz sin costo».
 **Lectura del Motor (interpretación, no cita):** el plan de pago de ElevenLabs queda **descartado**; su prueba sirve
 solo de vara para comparar. El encargo es encontrar una voz de ese nivel con costo cero por video **y** con derecho a
 publicar en un canal que monetiza. Instalar un programa nuevo sigue necesitando el sí del dueño.
+
+### 2026-12-08 — La voz gratuita de Gemini «llega al nivel» (dueño, al Motor)
+
+A la pregunta de cómo sonaba el diálogo de Gemini frente a la prueba de ElevenLabs, textual: «Llega al nivel».
+
+**Qué oyó:** el pasaje del piloto (Júpiter a la heliopausa) como diálogo de dos voces de la casa en **una sola
+generación**, 21 s, en Google AI Studio con su cuenta, modelo `gemini-3.8-flash-tts`, sin gasto.
+
+**Lectura del Motor (interpretación, no cita):** Gemini en su nivel gratuito pasa a ser **el motor de voz candidato**
+del estudio. Aprueba el **nivel**, no las dos voces de la prueba (eran las que la página puso por defecto): qué voz
+lleva Tin y cuál Tan sigue sin decidir. No autoriza pagar nada. Condiciones leídas en los términos y pendientes en
+`estudios/2026-12-08_voz_de_nivel_alto_sin_costo.md`, sección 5c; la que más pesa: **la línea infantil no usa este
+servicio hasta aclarar su cláusula sobre menores**.

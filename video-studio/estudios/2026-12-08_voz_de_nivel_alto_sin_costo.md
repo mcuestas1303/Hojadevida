@@ -106,6 +106,27 @@ pausas ni entonación. Sin probar: estilo por bloque, etiquetas de expresión, v
 diaria real y si una voz se mantiene idéntica de un video a otro. Las voces «Fola» y «Rami» fueron las que la página
 puso por defecto, no una elección para Tin y Tan.
 
+**Juicio del dueño (2026-12-08):** «Llega al nivel» (cita en `REGLAS_CEREBRO.md`).
+
+## 5c. Condiciones de Gemini leídas en sus páginas (2026-12-07; no es revisión legal)
+
+Fuentes: https://aistudio.google.com/docs/terms (vigentes desde el 2026-03-23) ·
+https://aistudio.google.com/docs/speech-generation · https://aistudio.google.com/docs/rate-limits
+
+| Asunto | Lo que dice [L] | Qué implica |
+|---|---|---|
+| Uso comercial | No hay prohibición. «Google won't claim ownership over that content». El servicio es «for professional or business purposes, not for consumer use» | Se puede publicar; la responsabilidad del uso es del estudio |
+| Datos en el nivel gratuito | Google usa lo enviado y lo generado para mejorar sus productos; revisores humanos pueden leerlo. «Do not submit sensitive, confidential, or personal information» | **Ningún secreto de universo ni dato personal va en un texto de voz** antes de publicarse el video |
+| **Menores** | «You also will not use the Services as part of a website, application, or other service … directed towards or is likely to be accessed by individuals under the age of 18» | Lectura dudosa para un video. **La línea infantil no usa Gemini** hasta aclararlo; la decide el dueño con la psicóloga y el experto en reglas del canal |
+| Personajes por toma | Hasta **2** con voces de la casa | Tin y Tan caben; un narrador además de ellos va en otra toma |
+| Voces | 30 con nombre, más una biblioteca ampliada | Hay de dónde elegir sin clonar a nadie |
+| Dirección | Estilo por turno y etiquetas dentro del texto (pausa corta, risa) | Sirve a la partitura emocional: una emoción por tramo |
+| Salida | WAV, 24 kHz, mono | — |
+| Cuota gratuita | **No publicada** para los modelos de voz; se ve por cuenta en https://aistudio.google.com/rate-limit | Sin esto no se sabe cuántos videos al día aguanta |
+| Sin leer | La política de usos prohibidos, la marca de agua, el largo máximo por pedido, las reglas para espectadores de Europa | Pendiente antes de publicar |
+
+**Riesgo de fondo:** un nivel gratuito cambia sin aviso. La voz local por pasaje entero queda como respaldo.
+
 ## 6. Lo que no se pudo comprobar
 
 Qué modelo entrega el nivel gratuito de Speechify, cuántas voces trae y si pide atribución; la cuota real de Gemini y

@@ -2350,3 +2350,16 @@ servicios gratuitos o instalar otro motor de voz necesita el sí del dueño.
 El dueño dijo «ya volví, sigamos con la prueba de voz». Hecha en Google AI Studio con su cuenta, sin gasto: el pasaje
 del piloto como narrador y como diálogo de dos voces en una sola generación (sección 5b de
 `estudios/2026-12-08_voz_de_nivel_alto_sin_costo.md`). Falta el juicio de oído del dueño; nada medido ni decidido.
+
+### 2026-12-08 — Motor: el dueño dice que la voz gratuita de Gemini «llega al nivel»
+
+Cita en `REGLAS_CEREBRO.md`. Gemini (nivel gratuito, `gemini-3.8-flash-tts`) queda como **motor de voz candidato**;
+condiciones en la sección 5c del estudio. Encargos, sin gasto y a la espera de la orden del Motor:
+- **Creador de personajes:** proponer, de las 30 voces de la casa, dos o tres candidatas para Tin y otras para Tan
+  según el perfil de la sección 6b del estudio del 2026-12-05. Elige el dueño de oído. No se clona ninguna voz.
+- **Producción y diseño de sonido:** la voz se genera por pasaje (los dos personajes en una toma), con estilo por
+  turno tomado de la partitura; medirla con `medir_voz.py`; ver la cuota real de la cuenta; mantener la voz local por
+  pasaje entero como respaldo. La cuenta es del dueño: ninguna conversación crea claves ni cuentas.
+- **Generador de prompts:** ningún secreto de universo ni dato personal en un texto de voz (el nivel gratuito lo lee
+  Google).
+- **Línea infantil:** no usa este servicio hasta que el dueño aclare la cláusula sobre menores.
