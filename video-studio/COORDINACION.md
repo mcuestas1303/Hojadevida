@@ -2648,3 +2648,5 @@ Leída entera (`partitura.json`). Hechos de la voz comprobados contra el anexo A
 4. **Brief:** forma de contar = suspenso (A16), con la forma del video anterior.
 **Confirmado:** cantidades con letras en los subtítulos; Júpiter y Oort sin número; «Subscribe» se queda en el tramo 10.
 **Aviso de voz:** el guion entero nunca se probó en un pedido; por bloques son cuatro, el tope, sin ninguno de sobra.
+
+- **2026-12-08 · Motor: portal y plantilla de orden.** Producción informa que fuego, humo, daños que se quedan e implosión ya existen en el motor y que falta el cruce de portal como jugada; lo estima dentro del tope de máquina (hipótesis, sin construir). **Lectura de A17 que rige:** el mundo **y los tres personajes** cruzan y salen dibujados con otra técnica; su diseño (forma, colores, proporciones) no cambia. `plantillas/orden_de_tanda.md` lleva desde hoy la sección 3b «Pedidos del canal que la tanda lleva», para que ninguna orden vuelva a salir sin ellos.

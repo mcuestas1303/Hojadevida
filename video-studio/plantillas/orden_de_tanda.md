@@ -38,6 +38,18 @@ Por cada video, su **hoja de hechos** (anexo A): cada afirmación con su valor, 
 | Lugar en el universo: qué cobra y qué siembra la tanda | […] (lo secreto no va aquí) | […] |
 | Filtro de políticas (motor 5b) | pasado el […]; avisos: […] | […] |
 
+## 3b. Pedidos del canal que la tanda lleva (obligatoria desde el 2026-12-08)
+
+Se copian de `PARAMETROS.md` del canal (secciones 7 y 8) **todos** los pedidos del dueño que estén vigentes, uno por
+fila; no se elige cuáles. Para cada uno, el Motor dice dónde cabe por el tema; el cómo es del director creativo.
+Un pedido que no quepa no se borra: se dice por qué y se lleva al dueño antes de emitir la orden. Nació del piloto
+TIN-EN-L-001 v2: la orden no los nombraba, la partitura no los trajo y se vio al leerla. En Tin & Tan son hoy A1 a A18;
+`control_previo.py` exige que `partitura.json` declare en `pedidos_canal` dónde va cada uno de A4 a A8 y A16 a A18.
+
+| Pedido (código y nombre) | Dónde cabe en esta tanda | Cómo se comprueba |
+|---|---|---|
+| […] | […] | […] |
+
 ## 4. Elenco y objetos (pedido al Creador de personajes, todo junto)
 
 | Pieza | ¿Existe? | Qué hace en pantalla | En qué videos | Ruta (código / generado) | Para cuándo |
