@@ -148,8 +148,9 @@ Misma información, forma fija, para que un programa la cruce con la receta y co
 }
 ```
 
-**Programa pendiente (no existe todavía):** `herramientas/partitura_medida.py`, que revise las reglas de la sección 3
-sobre `partitura.json` antes de producir y llene la sección 4 con la pieza terminada. Hasta que exista, las reglas se
+**Programas que la leen:** `herramientas/validar_prompt.py` exige la partitura llena (forma, no reglas);
+`herramientas/partitura_medida.py` llena la sección 4 con la pieza terminada y, con `--pieza`, la mide como a una
+referencia (`medir_referencia.py`). **Pendiente:** ningún programa revisa todavía las reglas de la sección 3; se
 revisan a mano y eso se dice en la firma.
 
 ## 7. Ejemplo llenado
