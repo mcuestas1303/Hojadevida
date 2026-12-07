@@ -2376,3 +2376,12 @@ enlaza una clave de pago**. Detalle en la sección 5d de `estudios/2026-12-08_vo
   **gratuita** que crea el dueño: no se pega en ningún chat ni se sube al repositorio.
 - **Generador de prompts:** en `metodo/1` y en el paquete, la voz pasa a pedirse por pasaje con estas dos voces.
 - Nada de esto arranca producción: espera la orden del Motor.
+
+### 2026-12-08 — Motor: la voz aprobada ya sale por programa (prueba de una llamada)
+
+El dueño creó la clave gratuita; está en la variable de usuario `GEMINI_API_KEY` de su equipo (no en archivos). Una
+llamada de prueba dio el pasaje del piloto con las dos voces y un estilo por línea: forma exacta de la llamada y
+medidas en la sección 5e de `estudios/2026-12-08_voz_de_nivel_alto_sin_costo.md`. **Para Producción:** con eso se
+escribe la herramienta definitiva (leer la clave del entorno, nunca imprimirla; turnos y estilos desde
+`partitura.json`; control con `revisar_voz.py` y `medir_voz.py`; respaldo local). El programa de prueba del Motor no
+está en el repositorio y no es la herramienta.

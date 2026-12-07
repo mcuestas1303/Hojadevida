@@ -143,6 +143,26 @@ El dueño puso dos condiciones: no perder automatización y que no cobren (cita 
   medio). Elegidas por su descripción escrita contra el perfil de la sección 6b del estudio del 2026-12-05; **el Motor
   no las oyó**. Otras de la lista por probar: para Tan, «Leda» (juvenil, tono alto) y «Zephyr» (brillante, tono alto).
 
+**Juicio del dueño (2026-12-08):** «aprobadas las dos» (Tan = Kore, Tin = Puck).
+
+## 5e. Primera generación por programa (2026-12-07, clave gratuita del dueño, 0 dólares)
+
+La clave la creó el dueño y vive como variable de su usuario de Windows (`GEMINI_API_KEY`); no está en ningún archivo
+ni en el repositorio. Prueba del Motor con un programa de un solo uso (fuera del repositorio):
+
+| Qué | Resultado |
+|---|---|
+| Llamada | `POST https://generativelanguage.googleapis.com/v1beta/interactions`, modelo `gemini-3.8-flash-tts`, ocho turnos con `speech_metadata` (quién habla y un estilo por línea), dos voces en `speech_config.speakers` |
+| Respuesta | Audio WAV en 8,9 s; 24 kHz mono; 1,1 MB |
+| Duración | 23,1 s (las mismas ocho frases en el piloto: 15,7 s de voz en ocho archivos repartidos en 21 s) |
+| Pausas entre frases | Once, de 0,24 a 0,74 s; ninguna de 1 s o más |
+| Consumo que informa el servicio | 68 fichas de texto y 578 de audio |
+| Texto dicho | Oído con Whisper por tramos de 4 s: 50 palabras reconocidas, el contenido coincide a grandes rasgos. **Sin comprobar palabra por palabra** (el corte por tramos parte frases): eso lo hace `revisar_voz.py` en Producción |
+
+**Lo que confirma:** la voz aprobada se genera sin página y sin manos, con un estilo por línea que puede salir de la
+partitura. **Lo que no:** la cuota diaria (una sola llamada no la muestra), si la voz sale idéntica en dos llamadas,
+el control fino del ritmo, y si el estilo escrito se oye como se pidió (juicio de oído del dueño).
+
 ## 6. Lo que no se pudo comprobar
 
 Qué modelo entrega el nivel gratuito de Speechify, cuántas voces trae y si pide atribución; la cuota real de Gemini y
