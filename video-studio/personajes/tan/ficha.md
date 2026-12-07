@@ -12,7 +12,8 @@
 - **Edad aparente:** adulta (sin edad marcada)
 - **Personalidad en una línea:** cálida y curiosa; pregunta sin vueltas lo que todos quieren saber y los datos la asombran.
 - **Público / canal:** adultos, sin edad fija (el que tenga la demanda del tema); canal «Tin & Tan». **Nunca** en contenido infantil.
-- **Voz:** **Zelda** de Higgsfield (`seed_audio`, voz predefinida `b7aaea29-0c88-5925-90c0-8f66754cda53`), elegida por el dueño el 2026-11-21. En edición se acelera un 10 % sin cambiar el tono (`atempo=1.10`), velocidad elegida por el dueño el 2026-11-21.
+- **Voz:** **Kore**, del modelo `gemini-3.8-flash-tts` de Gemini, nivel gratuito (0 créditos, 0 dólares). Aprobada por el dueño el 2026-12-08 al oír el diálogo de prueba («aprobadas las dos»; cita en `REGLAS_CEREBRO.md`). **Vale para la línea en inglés del universo de origen.** Se genera por programa, junto con Tin en la misma toma, con un estilo por línea en inglés (dos a cuatro palabras) tomado de la partitura; nunca se enlaza una clave de pago y en el texto no va ningún secreto del universo ni dato personal. **Sin decidir:** su voz en otros universos (`personajes/universos/UNIVERSOS.md`), la del narrador y la de la línea infantil, que no usa este servicio. Detalle y forma de pedirla: `manual/16_bancos_de_emocion.md`, sección B.0; historia de la elección: `canales/nostalgia-tin-y-tan/voces.md`.
+  - *Voces anteriores, sin efecto desde el 2026-12-08:* Zelda de Higgsfield (`seed_audio`, `b7aaea29-0c88-5925-90c0-8f66754cda53`), elegida por el dueño el 2026-11-21, con su aceleración del 10 % en edición (`atempo=1.10`); y `af_sarah` de Kokoro, usada en la versión 1 del piloto. Los videos ya publicados no se tocan. La aceleración del 10 % era de aquella voz: a la nueva no se le aplica sola; su velocidad se pide en el estilo (la orden del piloto v2 pide ≈ 170 palabras por minuto).
 
 ## Bloque de identidad
 

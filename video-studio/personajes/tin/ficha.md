@@ -14,7 +14,8 @@
 - **Personalidad en una línea:** preciso y entusiasta con los datos; se emociona cuando la respuesta cierra («eureka»).
 - **Público / canal:** adultos, sin edad fija (el que tenga la demanda del tema); canal «Tin & Tan» (inglés, EE. UU.).
   **Nunca** en contenido infantil.
-- **Voz:** **Kevin** de Higgsfield (`seed_audio`, voz predefinida `f1373f24-3b96-433f-9a68-e595810ef608`), elegida por el dueño el 2026-11-21 («tiene una energía más encendida al hablar»). En edición se acelera un 10 % sin cambiar el tono (`atempo=1.10`), velocidad elegida por el dueño el 2026-11-21.
+- **Voz:** **Puck**, del modelo `gemini-3.8-flash-tts` de Gemini, nivel gratuito (0 créditos, 0 dólares). Aprobada por el dueño el 2026-12-08 al oír el diálogo de prueba («aprobadas las dos»; cita en `REGLAS_CEREBRO.md`). **Vale para la línea en inglés del universo de origen.** Se genera por programa, junto con Tan en la misma toma, con un estilo por línea en inglés (dos a cuatro palabras) tomado de la partitura; nunca se enlaza una clave de pago y en el texto no va ningún secreto del universo ni dato personal. **Sin decidir:** su voz en otros universos (`personajes/universos/UNIVERSOS.md`), la del narrador y la de la línea infantil, que no usa este servicio. Detalle y forma de pedirla: `manual/16_bancos_de_emocion.md`, sección B.0; historia de la elección: `canales/nostalgia-tin-y-tan/voces.md`.
+  - *Voces anteriores, sin efecto desde el 2026-12-08:* Kevin de Higgsfield (`seed_audio`, `f1373f24-3b96-433f-9a68-e595810ef608`), elegida por el dueño el 2026-11-21 («tiene una energía más encendida al hablar»), con su aceleración del 10 % en edición (`atempo=1.10`); y `am_fenrir` de Kokoro, usada en la versión 1 del piloto. Los videos ya publicados no se tocan. La aceleración del 10 % era de aquella voz: a la nueva no se le aplica sola; su velocidad se pide en el estilo (la orden del piloto v2 pide ≈ 170 palabras por minuto).
 
 ## Bloque de identidad
 

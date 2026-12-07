@@ -107,7 +107,8 @@ producción mide ese solape; la puesta en escena la separa por carriles.
 - **Desenlace:** no pierde siempre igual. Puede ganar un asalto, puede quedar un resto de trazo cuando un dato no está
   confirmado y puede partirse en dos. El desenlace lo decide el dato del video (política de YouTube sobre contenido
   repetitivo: https://support.google.com/youtube/answer/1311392?hl=en).
-- **Tamaño:** entre ≈ 1,25 y ≈ 1,5 veces la altura de Tin y Tan.
+- **Tamaño:** entre ≈ 1,25 y ≈ 1,5 veces la altura de Tin y Tan. Pequeño solo después del remate. Cuándo crece y cuándo
+  cede: `personajes/JUGADAS.md`, «Qué está en juego» (2026-12-08).
 - **Chamuscado:** hollín `#0B0F1F` sobre su línea cuando la escena lo quema.
 
 ## Prohibido

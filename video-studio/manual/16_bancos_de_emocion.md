@@ -84,6 +84,7 @@ niveles que su naturaleza permite (la calma vive en 1–2; el triunfo, en 4–5)
 | `fuente` | Código de fuente del estudio (V1…, F16…, G3…) o «hipótesis del equipo» | sí |
 | `como_se_obtiene` | Cómo se pide al motor, cómo se sintetiza o cómo se dibuja | sí |
 | `apto_para` | acción · infantil · anuncio | sí |
+| `tipo_de_video` (solo voz, desde el 2026-12-08) | diálogo de personajes · narrador · promocional · infantil (B.0) | sí en voz |
 | `origen` y `licencia` | De dónde sale, licencia, crédito exigido, prueba y fecha (A.5) | sí |
 | `creo`, `fecha` | Qué oficio la creó | sí |
 | `medida` | Programa, versión y resultado obtenido | sí |
@@ -155,6 +156,47 @@ los bancos deben servir a varios canales, conviene un solo lugar; lo decide Prod
 > el dueño decida** (las fichas nombran una voz y el piloto usó otra). **Dónde viven los bancos:**
 > `video-studio/bancos/{voz,sonido,pose}/`, un JSON por entrada; ningún audio ni imagen en el repositorio (van a Drive;
 > la entrada guarda sha256 y medidas); el código de poses sigue en `motor_de_accion/banco/`.
+>
+> **Cambio del 2026-12-08 (puerta de métodos, B.0):** el dueño decidió motor y voces para Tin y Tan en inglés. Lo que
+> este capítulo dice de Kokoro (`am_fenrir`, `af_sarah`, marca de acento) queda como **respaldo local**, no como camino
+> principal.
+
+### B.0 Voces vigentes, tipo de video y forma de pedir (2026-12-08)
+
+Decisiones del dueño, textuales en `REGLAS_CEREBRO.md` (2026-12-08); medidas y condiciones en
+`estudios/2026-12-08_voz_de_nivel_alto_sin_costo.md`, 5c a 5f.
+
+| Qué | Hoy |
+|---|---|
+| Motor | Gemini `gemini-3.8-flash-tts`, nivel gratuito. Nunca una clave de pago |
+| Voces | **Tin = Puck · Tan = Kore** («aprobadas las dos»). Fichas: `personajes/tin/ficha.md`, `personajes/tan/ficha.md` |
+| Para qué valen | La línea de Tin y Tan en inglés, universo de origen |
+| **Sin decidir** (`motor` y `voz` siguen en `null`) | Otros universos, narrador, promocional y línea infantil. La infantil **no usa este servicio** hasta que el dueño aclare la cláusula sobre menores |
+| Respaldo | Kokoro local por pasaje entero, si el servicio falla o se acaba la cuota |
+
+**Campo nuevo: `tipo_de_video`.** El dueño pidió que la voz se elija según el tipo de video («dependiendo del tipo de
+video voces de narradores o promocionales»). Cada entrada dice para qué tipo vale: `dialogo_de_personajes` ·
+`narrador` · `promocional` · `infantil`. Hoy solo el primero tiene voz decidida; una entrada de otro tipo no se puede
+firmar. No sustituye a `apto_para` (acción · infantil · anuncio), que dice en qué línea de contenido cabe la emoción:
+`tipo_de_video` dice **quién habla y cómo se le pide**.
+
+**Forma de pedir** (aprobada por el dueño al oírla: «Sí, así»):
+
+1. **El guion o el pasaje entero en un solo pedido**, los dos personajes en la misma toma (el servicio admite dos
+   voces por toma: un narrador además de Tin y Tan iría en otra). Nunca una frase por pedido: la cuota es de 10
+   pedidos al día y la toma tiene que oírse sin costuras.
+2. **Un estilo por línea, en inglés, de dos a cuatro palabras** («curious, leaning in»), que sale de la partitura
+   (`voz.estilo`). La entrada del banco guarda ese estilo en `como_se_obtiene.gemini.estilo`: es lo único que el
+   servicio lee de la emoción. Entre una línea y la siguiente cambia al menos una cosa del estilo.
+3. **Cada línea dura 2 s o más de voz**; por debajo no se puede medir ni mover.
+4. **El texto se revisa antes de generar** (`revisar_texto.py` y hoja de hechos) y no lleva secretos del universo ni
+   datos personales: en el nivel gratuito lo lee Google.
+5. **La toma no se recorta al ras, no se reordena ni se pega con otra.** Los tiempos de cada línea se sacan de la toma.
+
+**Lo que esto cambia en las entradas:** el objetivo de B.2 (direcciones frente al neutro) sigue valiendo y se mide
+igual; cambia el «cómo se obtiene». **Hipótesis sin medir:** que un estilo escrito mueva las seis medidas de B.1 en la
+dirección pedida, y que la voz salga igual de un pedido a otro. El neutro de cada personaje (`VOZ-NEU-tin`,
+`VOZ-NEU-tan`) hay que volver a tomarlo con estas voces; los de Kokoro no sirven para compararlas.
 
 ### B.1 Qué guarda una entrada
 
@@ -234,27 +276,35 @@ Los valores `null` y «por calibrar» son huecos reales: hoy no hay ninguno medi
   },
   "contraste": {"cambia_respecto_al_tramo_anterior": ["velocidad", "pausas"], "minimo": "por calibrar"},
   "fuente": ["voz §2 (V11, sin comprobar)", "hipótesis del equipo"],
+  "tipo_de_video": "dialogo_de_personajes",
   "como_se_obtiene": {
-    "kokoro": {"velocidad": "un punto abajo", "texto": "frase partida en dos, pausa antes del dato", "marca_de_acento": "por probar"},
+    "gemini": {"estilo": "slow, holding back", "texto": "frase partida en dos, pausa antes del dato", "pedido": "guion o pasaje entero"},
+    "kokoro": {"respaldo": true, "velocidad": "un punto abajo", "texto": "frase partida en dos, pausa antes del dato", "marca_de_acento": "por probar"},
     "edicion": {"pausa_anadida_s": null, "ganancia_db": null}
   },
   "ejemplo_de_linea": "And right behind it... something bigger.",
   "calibracion": {
-    "tin": {"motor": null, "voz": null, "neutro": "VOZ-NEU-tin", "medidas_aprobadas": null},
-    "tan": {"motor": null, "voz": null, "neutro": "VOZ-NEU-tan", "medidas_aprobadas": null}
+    "tin": {"motor": "gemini-3.8-flash-tts", "voz": "Puck", "neutro": "VOZ-NEU-tin", "medidas_aprobadas": null},
+    "tan": {"motor": "gemini-3.8-flash-tts", "voz": "Kore", "neutro": "VOZ-NEU-tan", "medidas_aprobadas": null}
   },
-  "apto_para": ["accion"], "origen": "voz local generada por el estudio", "generado_con_ia": true,
-  "licencia": {"tipo": "Apache-2.0 (motor)", "credito": null, "prueba": null, "fecha": null},
+  "apto_para": ["accion"], "origen": "voz generada por el estudio con un servicio (nivel gratuito)", "generado_con_ia": true,
+  "licencia": {"tipo": "términos del servicio (estudio del 2026-12-08, 5c; no es revisión legal)", "credito": null, "prueba": null, "fecha": "2026-12-07"},
   "creo": "disenador-de-sonido", "medida": {"programa": "medir_voz.py", "resultado": null},
   "visto_u_oido_por": null, "firmas": [], "estado": "borrador"
 }
 ```
 
-La línea de ejemplo y el «cómo se pide» son los de voz §5.3 y son **[hipótesis del equipo]** a probar con Kokoro. Las
-voces `am_fenrir` y `af_sarah` son las que eligió el Motor y usó el piloto (`estudios/2026-12-05_voz_que_atrae_atencion.md`
+La línea de ejemplo y el «cómo se pide» son los de voz §5.3 y son **[hipótesis del equipo]**; el estilo escrito para
+Gemini es un ejemplo, no una entrada medida. Las voces vigentes son Puck y Kore (B.0). `am_fenrir` y `af_sarah` son las
+que eligió el Motor y usó la versión 1 del piloto: hoy, respaldo (`estudios/2026-12-05_voz_que_atrae_atencion.md`
 §4; diag, c).
 
 ### B.5 Orden de construcción: primero lo que cuesta cero
+
+> **2026-12-08:** el orden de abajo se escribió para la voz local. Con las voces de B.0 el paso 2 (neutro) y el 4
+> (medir cada entrada) se hacen con Puck y Kore, **dentro de un pasaje entero** y contando los pedidos del día; el
+> paso 3 (marca de acento de Kokoro) pasa a ser del respaldo; los pasos 6 y 7 (de pago) quedan cerrados por el dueño:
+> la voz no se paga.
 
 Es el orden de voz §5.5, con lo que el diagnóstico añadió.
 
