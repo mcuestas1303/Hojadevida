@@ -118,7 +118,7 @@ Misma información, forma fija, para que un programa la cruce con la receta y co
 {
   "codigo": "TIN-EN-L-000",
   "version": 1,
-  "fps": 24,
+  "fps": 30,
   "pregunta_abierta": "…",
   "topes": {"silencio_voz_s": null, "imagen_quieta_s": null, "golpes_10s_rafaga": null, "golpes_10s_respiro": null},
   "tramos": [
