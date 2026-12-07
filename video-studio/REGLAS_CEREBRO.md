@@ -641,3 +641,25 @@ podríamos seguirlo trabajando de esa manera».
 **Lectura del Motor (interpretación, no cita):** la imagen queda como base del molde; lo que falla es lo que retiene:
 voz con emoción, ninguna pausa larga sin voz, ritmo de escena de acción y cada dato con una equivalencia que se pueda
 imaginar. **Cómo aplicarlo:** `MOTOR_DE_CONTENIDO.md`, sección 9b.2.
+
+### 2026-12-06 — Psicología del nicho e ingeniería inversa emocional (regla del dueño, dicha al Motor)
+
+Textual: «está bien […] que yo te vaya dando feedback, pero recordad que todos estos elementos idealmente tienen que
+estar basados en estadísticas y con base a tu investigación».
+Textual: «Necesito que busques la manera de entender la psicología del nicho que estamos atacando. De lo contrario, no
+vas a tener elementos suficientes como para poder diseñar con base al nicho, porque todo esto es psicológico».
+Textual, sobre las equivalencias: «tienen que tener como cierto nivel de arraigo […] la ciudad donde vivirías, donde
+vivís ahora, probablemente mediría 7 veces más […] algo que me dé como ese nivel de apropiación dentro del video, pero
+más allá de que tomes en cuenta mi opinión es entender la psicología del nicho».
+Textual: «uno, que te capacites, y dos, que […] puedas hacer […] una especie de ingeniería inversa con respecto a
+inteligencia emocional dentro del video […] Los videos más virales, de donde estamos tomando referencia […] si un
+video en promedio tiene 15,000 likes, pero hay un video que saltó a 25,000, a 50,000 likes o más, deberíamos hacerle
+ingeniería inversa para tratar de entender las emociones que se provocaron en ese video».
+Textual: «Las películas de Disney tienen loops emocionales […] la historia está diseñada de manera que las escenas
+provoquen una emoción. Entonces eso sería sumamente importante para el diseño».
+
+**Lectura del Motor (interpretación, no cita):** el feedback del dueño afina, pero el diseño sale del dato: (1) el
+Motor estudia la psicología del nicho con fuentes; (2) en cada canal de referencia busca los videos que se salen de su
+propia media y les saca, tramo a tramo, qué emoción provocan y con qué; (3) la orden de cada video lleva su curva de
+emociones; (4) las equivalencias se dicen en segunda persona y con el mundo del que mira.
+**Cómo aplicarlo:** `MOTOR_DE_CONTENIDO.md`, sección 9b.3; estudios en `estudios/2026-12-06_*`.
