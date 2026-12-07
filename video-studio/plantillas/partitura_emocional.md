@@ -38,10 +38,10 @@
 | Qué está en juego entre los personajes | | |
 | Emoción del remate y su equivalencia más personal | | |
 | Número de caídas y subidas («loops»): | | hipótesis de arranque: dos en 60–90 s |
-| Golpes por 10 s: objetivo en ráfaga y en respiro | | medida de las referencias |
+| Golpes de imagen por 10 s: mediana, ráfaga y ventanas sin golpe | | arranque: mediana ≥ 3, ráfaga ≥ 12, la mitad o menos de las ventanas sin golpe (`estudios/2026-12-07_medida_de_las_referencias.md`) |
 | Segundos por tramo: mínimo y máximo | | medida de las referencias |
-| Tope de silencio de voz, de imagen quieta (área del cuadro) y de personajes congelados | | medida de las referencias |
-| Tamaño del sujeto por tipo de tramo (alto del personaje ÷ alto del cuadro) | | medida de las referencias; en el piloto fue 14 % y no se lee en teléfono |
+| Topes: racha de imagen quieta, sonido callado, silencio de voz y personajes congelados | | arranque: racha quieta ≤ 4 s; sonido callado ≤ 5 % y ≤ 1,5 s seguidos; voz y personajes congelados, sin número todavía |
+| Tamaño del sujeto por tipo de tramo (alto del personaje ÷ alto del cuadro) | | arranque: acción 35–45 %, emoción ≥ 50 %, abierto solo para escala, tres tamaños o más por video; en el piloto fue 14 % siempre |
 | Emociones que NO se usan en este video | | formato, público, línea editorial |
 
 ## 2. La partitura

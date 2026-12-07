@@ -736,3 +736,15 @@ producción en masa».
 terminar en algo repetible: banco, ficha, medida o control. **Cómo aplicarlo:**
 `estudios/2026-12-06_musica_y_efectos_medidas_y_banco.md` y
 `estudios/2026-12-06_gesticulacion_y_actuacion_de_personajes.md` (en curso).
+
+### 2026-12-07 — El dueño autoriza descargar las referencias para medirlas (dicho al Motor)
+
+El Motor preguntó tres cosas: si autorizaba descargar los videos de referencia (los cinco atípicos y las diez piezas de
+estudio) para medir su ritmo y su tamaño de plano; qué voz es la de Tin y Tan (la local del piloto o Kevin y Zelda); y
+si la partitura reemplaza al perfil emocional o se llenan los dos. Respuesta textual: «Si a los 3».
+
+**Lectura del Motor (interpretación, no cita):** la primera queda autorizada: se descarga solo para medir, nada de
+terceros se copia al repositorio, y las obras con licencia no se bajan de copias de terceros. La segunda y la tercera
+eran preguntas de «esto o aquello» y un «sí» no dice cuál: **no se da por decidida ninguna**; se le vuelven a hacer de
+forma que se contesten con sí o no. Mientras tanto no se gasta en voz y se siguen llenando perfil y partitura.
+**Cómo aplicarlo:** `estudios/2026-12-07_medida_de_las_referencias.md` y `herramientas/medir_referencia.py`.

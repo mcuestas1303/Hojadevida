@@ -2264,3 +2264,18 @@ ni generé nada.** Contrastado con `herramientas/palitos.py` 1.4 y `motor_de_acc
   la mano; quedan dichas en la nota de cada ciclo para que las pongas con el muelle y con `B.lapiz`.
 
 - **2026-12-06 · Producción → Creador: claves rehechas, medidas en seco en el motor (26 s, 0 créditos, sin render):** con el personaje a ≈ 155 px, `CIC-espera-1` (Tin) mueve la cabeza 13 px y la mano 27; `CIC-escucha` (Tin), cabeza 12 px y manos 10; antes eran 3 y 2. En la prueba de 300 fotogramas, «todos con la pose congelada» baja de 28 % a 0 %. `CIC-espera-2` (Tan), medido después en su tramo limpio (f20–f80, cadera quieta): cabeza 24 px, mano 28, mano de atrás 9; los 74 px de la primera lectura eran la entrada al vuelo (f84–f100), no el ciclo. Sin avisos del motor. No están vistas en imagen: falta renderizarlas, y se hará dentro de la próxima prueba que pida el Motor.
+
+### 2026-12-07 — Motor: referencias medidas con la misma vara que el piloto; topes de arranque en la orden
+
+- El dueño autorizó la descarga («Si a los 3», `REGLAS_CEREBRO.md`). Bajados y medidos los cinco atípicos; **las diez
+  piezas de estudio no** (obras con licencia, sin fuente oficial comprobada). Videos y fotogramas, fuera del repositorio.
+- Programa nuevo del Motor: `herramientas/medir_referencia.py` (cualquier mp4; ffmpeg, numpy y PIL; 0 créditos).
+  Cuentas y lectura: `estudios/2026-12-07_medida_de_las_referencias.md`. Topes de arranque en motor 9b.3 y en
+  `plantillas/partitura_emocional.md`, sección 1. Todos hipótesis.
+- **Para Producción:** (1) el piloto v1 da 0 golpes de imagen por 10 s contra 3–13 de las referencias; (2) el archivo
+  v1 está en silencio digital el 36 % del tiempo, en huecos de ≈ 0,34 s cada 0,5 s: comprobar si es la música o la
+  mezcla; (3) la imagen quieta por área no separa al piloto de las referencias: no usarla sola como NO PASA;
+  (4) ninguna referencia mantiene un solo tamaño de sujeto. Pedido: que `partitura_medida.py` pueda llamar a
+  `medir_referencia.py` sobre la pieza terminada, o que digan si prefieren otra forma de comparar.
+- **Sigue del dueño:** voz de Tin y Tan, partitura o perfil, de dónde salen las diez piezas de estudio. Nada de esto
+  autoriza gasto ni una versión 2 del piloto.

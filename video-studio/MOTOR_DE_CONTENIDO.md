@@ -604,6 +604,15 @@ cuánto cuesta en tokens firmar contra partitura. Se prueba primero en una nueva
 3 y 4 del estudio del nicho (pregunta abierta, ninguna cifra sola, equivalencia en segunda persona), que es lo mejor
 respaldado, y esa versión no se produce sin el sí del dueño.
 
+**Primera medida de las referencias (2026-12-07).** El dueño autorizó la descarga; se midieron los cinco atípicos y
+el piloto con `herramientas/medir_referencia.py`: `estudios/2026-12-07_medida_de_las_referencias.md`. Topes de
+arranque que lleva la orden, **como hipótesis**: golpes de imagen por 10 s con mediana de 3 o más y ráfaga de 12 o más;
+la mitad o menos de las ventanas de 10 s sin golpe; racha de imagen quieta de 4 s como máximo; sonido callado el 5 % o
+menos del tiempo y 1,5 s como silencio más largo fuera de los escritos; tamaño del sujeto 35–45 % en acción, 50 % o más
+en emoción y abierto solo para mostrar escala, con al menos tres tamaños por video. **Sin número todavía:** la voz
+(estos cinco casi no tienen narrador) y la imagen quieta por área (no separa al piloto de las referencias). Las diez
+piezas de estudio no se descargaron: son obras con licencia y falta saber de dónde las tiene el dueño.
+
 ## 9c. Abaratar sin parar: los ciclos de medida y mejora
 
 > **Origen:** el dueño (2026-12-05), al aprobar las firmas por molde: «Sí apruebo, e incorpora un método para seguir
