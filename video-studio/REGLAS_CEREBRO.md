@@ -891,3 +891,18 @@ sus herramientas con lo que dejaron las investigaciones y las decisiones de voz,
 recién entonces trabaja la pieza. El sí a rehacer el piloto sigue en pie, pero detrás de esa puerta. Vale como regla
 general: una decisión que cambia cómo se trabaja entra al método antes de usarse en un video.
 **Cómo aplicarlo:** lista de cambios por oficio en la orden (`comercial/2026-12-08_orden_piloto_universo_v2.md`, sección 6b).
+
+### 2026-12-08 — La velocidad de la voz nueva la decide el Motor con la investigación (dueño, al Motor)
+
+El Motor le preguntó si las voces nuevas (Puck y Kore) se aceleran al 110 %, como eligió el 2026-11-21 para las
+anteriores. Textual: «Eso lo decidis vos con base a la investigación».
+
+**Lectura del Motor (interpretación, no cita):** la velocidad de la voz deja de ser una pregunta de gusto para el
+dueño y pasa a ser una decisión técnica del Motor, con dato y revisable. El «me gusta 110» del 2026-11-21 queda como
+elección para aquellas voces, no como regla de toda voz.
+**Decisión del Motor:** sin acelerar (`ritmo_voz` 1.0). El ritmo se pide en el estilo de cada línea, con objetivo de
+150 a 190 palabras por minuto. Dato: la toma de prueba de la herramienta dio 37 palabras en 12,6 s, ≈ 176 por minuto
+con sus pausas, dentro del objetivo de la orden (≈ 170) y del estudio de voz (172 a 182); acelerarla un 10 % la
+llevaría a ≈ 194, fuera del rango, y acortaría líneas que deben durar 2 s o más. Es una sola toma y de un texto de
+prueba: se vuelve a medir en la toma de la pieza. Si esa sale por debajo de 150, se acelera en edición (gratis, sin
+volver a generar) lo justo para entrar al rango; si sale por encima de 190, se frena igual. Se revisa con la retención.
