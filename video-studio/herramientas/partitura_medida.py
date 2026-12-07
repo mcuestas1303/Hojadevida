@@ -15,6 +15,7 @@ Lee de la carpeta (o del proyecto, si se da `--proyecto`):
 Con `--proyecto` añade las medidas de voz de cada línea (`medir_voz.py`) y el cambio respecto al tramo anterior.
 
 Qué mide por tramo: golpes y golpes por 10 s; tiempo con menos del 2 % del cuadro en movimiento y el tramo quieto más largo;
+tiempo con TODOS los personajes con la pose congelada (de `pistas.json`: se mide en seco; tope `personajes_congelados_s`);
 porcentaje con voz y el silencio de voz más largo; luz y saturación medias (si hay fotogramas); voz frente al tramo anterior.
 Da NO PASA solo contra los topes que traiga `partitura.json` (`topes`: `silencio_voz_s`, `imagen_quieta_s`,
 `golpes_10s_respiro` como mínimo de cualquier tramo; por tramo, `golpes_10s`). Un silencio escrito a propósito
@@ -47,6 +48,28 @@ def movimiento(carpeta):
     json.dump(r, open(f, 'w', encoding='utf-8', newline='\n')); return r
 
 
+def poses_fijas(carpeta, N):
+    """Por fotograma, si TODOS los personajes a la vista tienen la pose congelada: ninguno de sus puntos (cabeza, manos, pies) se
+    movió más de 2 px respecto a su cadera en el último medio segundo (15 fotogramas; las pistas vienen en píxeles enteros, así que
+    de un fotograma al siguiente el redondeo tapa una respiración lenta). Sale de `pistas.json`: se mide en seco, sin render.
+    Devuelve (todos_fijos[f], alguno_a_la_vista[f]) o None."""
+    f = carpeta / 'pistas.json'
+    if not f.exists(): return None
+    P = json.load(open(f, encoding='utf-8')); todos, hay = np.zeros(N, bool), np.zeros(N, bool); antes = {}; VENTANA, PX = 15, 2
+    for fila in P:
+        n = fila.get('f');
+        if n is None or n >= N: continue
+        fijos, vistos = 0, 0
+        for q, d in fila.items():
+            if not isinstance(d, dict) or not d.get('v') or not d.get('k'): antes.pop(q, None); continue
+            k = d['k']; rel = [(d[c][0] - k[0], d[c][1] - k[1]) for c in ('c', 'm', 'mb', 'pa', 'pie') if isinstance(d.get(c), list)]
+            vistos += 1
+            h = antes.setdefault(q, []); h.append(rel); del h[:-VENTANA - 1]
+            if len(h) > VENTANA and len(h[0]) == len(rel) and max(max(abs(a[0] - b[0]), abs(a[1] - b[1])) for a, b in zip(rel, h[0])) <= PX: fijos += 1
+        hay[n] = vistos > 0; todos[n] = vistos > 0 and fijos == vistos
+    return todos, hay
+
+
 def racha(marcas):
     """Largo de la racha más larga de True y dónde empieza."""
     mejor, ini, c, a = 0, 0, 0, 0
@@ -73,6 +96,7 @@ def main():
     topes = {k: v for k, v in (par.get('topes') or {}).items() if v is not None}
     tramos = par.get('tramos') or [{'n': i + 1, 'fotogramas': [f, min(N, f + 10 * fps)]} for i, f in enumerate(range(0, N, 10 * fps))]
     mov = movimiento(carpeta); frac = np.array(mov['frac']) if mov else None
+    pf = poses_fijas(carpeta, N); fijos = pf[0] if pf else None
     con_voz = np.zeros(N, bool)
     for l in lineas: con_voz[l['f0']:l['f1']] = True
     voz = {}
@@ -93,6 +117,8 @@ def main():
             fila['quieto_pct'] = round(100 * float(q.mean())) if len(q) else 0; fila['quieto_max_s'] = round(r / fps, 1); fila['quieto_desde'] = f0 + ri
             i0, i1 = f0 // mov['cada'], max(f0 // mov['cada'] + 1, f1 // mov['cada'])
             fila['luz'] = round(float(np.mean(mov['luz'][i0:i1])), 2); fila['saturacion'] = round(float(np.mean(mov['sat'][i0:i1])), 2)
+        if fijos is not None:
+            q = fijos[f0:f1]; r, ri = racha(q); fila['congelados_pct'] = round(100 * float(q.mean())) if len(q) else 0; fila['congelados_max_s'] = round(r / fps, 1); fila['congelados_desde'] = f0 + ri
         if lineas:
             v = con_voz[f0:f1]; r, ri = racha(~v); fila['voz_pct'] = round(100 * float(v.mean())); fila['silencio_max_s'] = round(r / fps, 1)
             ms = [voz[l['id']] for l in lineas if f0 <= l['f0'] < f1 and voz.get(l['id'], {}).get('medible')]
@@ -119,20 +145,22 @@ def main():
                 if c / fps > tope_s: malas.append(f'NO PASA · {texto} de {c / fps:.1f} s en f{ini}–f{ini + c} (tope {tope_s} s)')
                 c = 0
     if 'silencio_voz_s' in topes and lineas: rachas(~con_voz, topes['silencio_voz_s'], 'silencio de voz')
+    if 'personajes_congelados_s' in topes and fijos is not None: rachas(fijos, topes['personajes_congelados_s'], 'todos los personajes con la pose congelada')
     if 'imagen_quieta_s' in topes and frac is not None: rachas(frac < QUIETO, topes['imagen_quieta_s'], 'imagen quieta (menos del 2 % del cuadro en movimiento)')
 
-    cab = '| # | Fotogramas | s | Pedido (emoción · int. · ritmo · golpes/10 s) | Golpes/10 s | Quieto % · máx. s | Voz % · silencio máx. s | Voz frente al tramo anterior | Luz · sat. |'
-    lin = [cab, '|' + '---|' * 9]
+    cab = '| # | Fotogramas | s | Pedido (emoción · int. · ritmo · golpes/10 s) | Golpes/10 s | Quieto % · máx. s | Poses congeladas % · máx. s | Voz % · silencio máx. s | Voz frente al tramo anterior | Luz · sat. |'
+    lin = [cab, '|' + '---|' * 10]
     for f in filas:
         p = f['pedido']; vc = f.get('voz_cambia', '—')
         if isinstance(vc, dict): vc = ' · '.join(f'{k} {v:+}' for k, v in vc.items())
         lin.append(f"| {f['n']} | {f['fotogramas'][0]}–{f['fotogramas'][1]} | {f['segundos']} | {' · '.join(str(p.get(k, '—')) for k in ('emocion', 'intensidad', 'ritmo', 'golpes_10s'))} | {f['golpes_10s']} | "
-                   f"{f.get('quieto_pct', '—')} · {f.get('quieto_max_s', '—')} | {f.get('voz_pct', '—')} · {f.get('silencio_max_s', '—')} | {vc} | {f.get('luz', '—')} · {f.get('saturacion', '—')} |")
+                   f"{f.get('quieto_pct', '—')} · {f.get('quieto_max_s', '—')} | {f.get('congelados_pct', '—')} · {f.get('congelados_max_s', '—')} | {f.get('voz_pct', '—')} · {f.get('silencio_max_s', '—')} | {vc} | {f.get('luz', '—')} · {f.get('saturacion', '—')} |")
     print('\n'.join(lin))
     res = {'cuadros': N, 'golpes': len(golpes), 'golpes_10s': round(len(golpes) / N * fps * 10, 2), 'topes': topes, 'tramos': filas, 'fallas': malas}
     if frac is not None: res['quieto_pct'] = round(100 * float((frac < QUIETO).mean()))
+    if fijos is not None: res['congelados_pct'] = round(100 * float(fijos.mean())); res['congelados_max_s'] = round(racha(fijos)[0] / fps, 1)
     if lineas: res['voz_pct'] = round(100 * float(con_voz.mean()))
-    print(f"TOTAL: {res['golpes']} golpes ({res['golpes_10s']} por 10 s)" + (f" · imagen quieta {res['quieto_pct']} %" if 'quieto_pct' in res else ' · sin fotogramas: no se midió la imagen') + (f" · voz {res['voz_pct']} %" if 'voz_pct' in res else ''))
+    print(f"TOTAL: {res['golpes']} golpes ({res['golpes_10s']} por 10 s)" + (f" · imagen quieta {res['quieto_pct']} %" if 'quieto_pct' in res else ' · sin fotogramas: no se midió la imagen') + (f" · todos con la pose congelada {res['congelados_pct']} % (racha más larga {res['congelados_max_s']} s)" if 'congelados_pct' in res else '') + (f" · voz {res['voz_pct']} %" if 'voz_pct' in res else ''))
     for m in malas: print(m)
     json.dump(res, open(carpeta / 'partitura_medida.json', 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
     if '--md' in a: pathlib.Path(a[a.index('--md') + 1]).write_text('\n'.join(lin) + '\n', encoding='utf-8', newline='\n')

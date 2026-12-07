@@ -9,7 +9,7 @@ const paleta = process.argv[4] || 'a_papel_con_fondo_frio', entorno = process.ar
 const apaisado = process.env.FORMATO === '16x9';   // FORMATO=16x9 graba en 1920x1080 (video largo)
 const tipos = { '.html': 'text/html', '.js': 'text/javascript', '.png': 'image/png', '.json': 'application/json' };
 const srv = http.createServer((q, r) => {
-  const ruta = decodeURIComponent(q.url.split('?')[0]), f = ruta.startsWith('/entornos_dibujados/') ? path.join(__dirname, '..', ruta) : path.join(__dirname, ruta);   // los astros dibujados del Creador viven fuera del motor
+  const ruta = decodeURIComponent(q.url.split('?')[0]), f = (ruta.startsWith('/entornos_dibujados/') || ruta.startsWith('/bancos/')) ? path.join(__dirname, '..', ruta) : path.join(__dirname, ruta);   // los astros dibujados del Creador y los bancos (poses como datos) viven fuera del motor
   fs.readFile(f, (e, d) => { if (e) { r.writeHead(404); r.end(); } else { r.writeHead(200, { 'Content-Type': tipos[path.extname(f)] || 'application/octet-stream' }); r.end(d); } });
 });
 (async () => {
@@ -20,6 +20,7 @@ const srv = http.createServer((q, r) => {
   const p = await b.newPage({ viewport: apaisado ? { width: 1920, height: 1080 } : { width: 1080, height: 1920 } });
   p.on('console', m => { if (m.type() === 'error') console.log('consola:', m.text()); });
   p.on('pageerror', e => console.log('error de página:', e.message));
+  p.on('response', r => { if (r.status() === 404) console.log('no existe:', r.url().replace(/^http:\/\/[^/]+/, '')); });
   await p.goto(url); await p.waitForFunction('window.LISTO === true', null, { timeout: 60000 });
   const t0 = Date.now(); let n = 0, velocidades = [];
   for (; n < maximo; n++) {

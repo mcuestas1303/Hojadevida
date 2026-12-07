@@ -22,6 +22,10 @@ export const MEDIDAS2 = { jab: 0.84, gancho: 0.34, retro: 0.2, carril: 0.4, riva
 // Carga una imagen para una parada real o un objeto de paso (el guion debe ser async y esperar esto antes de llamar a la consecuencia).
 export const cargarImagen = url => new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => no(new Error('no carga ' + url)); i.src = url; });
 
+// Banco de poses como datos (video-studio/bancos/pose/<grupo>.json, formato en bancos/pose/FORMATO.md). El guion lo carga antes de usarlo:
+//   const datos = await cargarBanco(); B.banco(datos);  →  Z2['POS-espera-1'] y B.ciclo('tin', 'CIC-espera-1', f0, f1)
+export const cargarBanco = async (grupos = ['espera', 'vuelo', 'escucha']) => (await Promise.all(grupos.map(async g => { const r = await fetch(`/bancos/pose/${g}.json`); if (!r.ok) throw new Error('no carga el banco de poses «' + g + '»'); return r.json(); }))).flat();
+
 export function banco2(m, ids = ['tin', 'tan', 'duda']) {
   const { P, V, pista, marca, estrella, soltar, onda, mancha, grieta, personajes } = m;
   const G = {}, est = {}, lugar = {}, mira = {}, esc = {}, ultimo = {}, PREVIOS = [], RELEVOS = [], SALIDAS = [];
@@ -497,5 +501,21 @@ export function banco2(m, ids = ['tin', 'tan', 'duda']) {
     return malla;
   };
   const relevo = (f0, f1) => RELEVOS.push([f0, f1]), salida = (q, f0, f1) => SALIDAS.push({ q, f0, f1 });
-  return { G, Z2, coloca, fuera, jab, toque, agarra, ganchoAscendente, consecuencia, cerrar, plano, c, estados: est, lugar, ultimo, registro, avisos, MEDIDAS2, lapiz, relevo, salida, crece, lamina, gesto, espacio, estela, lapizSuelto, papel, pista, personajes };
+  // ------------------------------------------------------------ banco de poses como datos y ciclos (espera con respiración, vuelo, escucha)
+  const CICLOS = {};
+  const mezclaPose = (a, b, u) => typeof a === 'number' ? a + (b - a) * u : Array.isArray(a) ? a.map((v, i) => mezclaPose(v, b[i], u)) : (a && typeof a === 'object') ? Object.fromEntries(Object.keys(a).map(k => [k, mezclaPose(a[k], b[k] === undefined ? a[k] : b[k], u)])) : (u < 0.5 ? a : b);
+  const banco = datos => { for (const e of datos) { if (e.pose) Z2[e.id] = pose2(e.pose); if (e.ciclo) CICLOS[e.id] = { ...e.ciclo, para: e.para }; } return Object.keys(CICLOS); };
+  // ciclo: alterna las dos claves del ciclo entre f0 y f1. periodo en fotogramas (ida y vuelta); si no se da, Tin toma el corto y los demás el largo
+  // (cadencia como carácter, nota del Creador). amplitud: cuánto se acerca a la segunda clave (se recorta a los límites del ciclo).
+  // desfase: fotogramas que se atrasa el arranque, para que dos personajes no respiren a la vez.
+  const ciclo = (q, id, f0, f1, { periodo = null, amplitud = null, desfase = 0 } = {}) => {
+    const c = CICLOS[id]; if (!c) { avisos.push(`ciclo: no existe «${id}» en el banco cargado`); return; }
+    const [a, b] = c.claves.map(k => Z2[k]); if (!a || !b) { avisos.push(`ciclo ${id}: falta una clave (${c.claves.join(', ')})`); return; }
+    const T = Math.min(c.periodo_f[1], Math.max(c.periodo_f[0], periodo ?? (q === 'tin' ? c.periodo_f[0] : c.periodo_f[1])));
+    const amp = Math.min(c.amplitud[1], Math.max(c.amplitud[0], amplitud ?? c.amplitud[1])), alto = mezclaPose(a, b, amp);
+    pose(q, [f0, a, 'io']); if (desfase > 0) pose(q, [f0 + desfase, a]);
+    for (let f = f0 + desfase + T / 2, i = 1; f <= f1; f += T / 2, i++) pose(q, [Math.round(f), i % 2 ? alto : a, 'io']);
+    ultimo[q] = Math.max(ultimo[q], f1); fin = Math.max(fin, f1); registro.push({ accion: 'ciclo', q, id, f0, f1, periodo: T, amplitud: amp });
+  };
+  return { G, Z2, coloca, fuera, jab, toque, agarra, ganchoAscendente, consecuencia, cerrar, plano, c, estados: est, lugar, ultimo, registro, avisos, MEDIDAS2, lapiz, relevo, salida, crece, lamina, gesto, espacio, estela, lapizSuelto, papel, pista, personajes, banco, ciclo };
 }
