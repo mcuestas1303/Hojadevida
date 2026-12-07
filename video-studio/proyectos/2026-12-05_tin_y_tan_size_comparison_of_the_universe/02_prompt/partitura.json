@@ -1,0 +1,820 @@
+{
+ "codigo": "TIN-EN-L-001",
+ "version": 2,
+ "fps": 30,
+ "titulo_de_trabajo": "Size Comparison of the Universe",
+ "orden": "comercial/2026-12-08_orden_piloto_universo_v2.md (v1.1)",
+ "pregunta_abierta": "If our galaxy fit in your hand, how big is everything we can see?",
+ "en_juego": "Cada escala que no se puede sentir hace crecer al rival; cada equivalencia que se siente lo achica.",
+ "corazon": "El universo deja de ser una lista de números cuando cabe en tu mano.",
+ "pago": "Una moneda en tu mano y una caminata de casi cuatro horas.",
+ "duracion_objetivo": {
+  "fotogramas": 2577,
+  "segundos": 85.9,
+  "nota": "objetivo; los tiempos finales salen de la toma de voz, que va antes del render"
+ },
+ "claves": {
+  "paradas": 10,
+  "remates": 1,
+  "plano_final_fotogramas": 207
+ },
+ "bloques": [
+  {
+   "n": 1,
+   "tramos": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "fotogramas": [
+    0,
+    735
+   ]
+  },
+  {
+   "n": 2,
+   "tramos": [
+    5,
+    6,
+    7
+   ],
+   "fotogramas": [
+    735,
+    1335
+   ]
+  },
+  {
+   "n": 3,
+   "tramos": [
+    8,
+    9
+   ],
+   "fotogramas": [
+    1335,
+    1695
+   ]
+  },
+  {
+   "n": 4,
+   "tramos": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "fotogramas": [
+    1695,
+    2577
+   ]
+  }
+ ],
+ "emociones_que_no_se_usan": [
+  "miedo",
+  "vértigo como amenaza",
+  "enojo",
+  "tristeza",
+  "burla al rival"
+ ],
+ "cifra_en_pantalla": {
+  "tramo": 11,
+  "texto": "≈ 20 km",
+  "nota": "la única cifra escrita del video (PARAMETROS.md, A15); los subtítulos escriben las demás cantidades con letras"
+ },
+ "topes": {
+  "silencio_voz_s": 1.5,
+  "imagen_quieta_s": 4,
+  "personajes_congelados_s": 1.5,
+  "golpes_10s_rafaga": 12,
+  "golpes_10s_respiro": null,
+  "golpes_10s_mediana": 3,
+  "ventanas_10s_sin_golpe_pct": 50,
+  "sonido_callado_pct": 5,
+  "sonido_callado_s": 1.5,
+  "linea_minima_s": 2.0,
+  "tramo_s": [
+   4,
+   14
+  ],
+  "sujeto_alto_pct": {
+   "accion": [
+    35,
+    45
+   ],
+   "emocion_minimo": 50,
+   "tamanos_distintos_minimo": 3
+  }
+ },
+ "tramos": [
+  {
+   "n": 1,
+   "fotogramas": [
+    0,
+    165
+   ],
+   "bloque": 1,
+   "parada": "apertura",
+   "comunica": "Hay una pregunta que te toca a ti: si la galaxia cupiera en tu mano, cuánto mediría todo lo que alcanzamos a ver.",
+   "paso": "gancho",
+   "va_ganando": "nadie todavía",
+   "emocion": "E09",
+   "intensidad": 3,
+   "ritmo": "sostiene",
+   "golpes_10s": 3,
+   "voz": {
+    "quien": "tan",
+    "texto": "If our galaxy fit in your hand, how big is everything we can see?",
+    "estilo": "curious, leaning in",
+    "banco": "VOZ-E09-3"
+   },
+   "sonido": {
+    "musica": "MUS-E09-3",
+    "fondo": true,
+    "efectos": [
+     "SFX-FIRMA-whoosh_regreso",
+     "SFX-FIRMA-atrapada",
+     "SFX-FIRMA-chasquido"
+    ],
+    "silencio_s": 0,
+    "nota": "ninguno escrito; medio segundo de aire tras la pregunta"
+   },
+   "gesto": [
+    "POS-espera-2",
+    "POS-escucha-1"
+   ],
+   "gesto_falta_en_el_banco": [
+    "GES-tan-E09-3 (pregunta con la mano abierta hacia cámara)"
+   ],
+   "sujeto_alto_pct": 50,
+   "dato": {
+    "cifra": null,
+    "equivalencia": null
+   },
+   "medida": {
+    "produccion": "M3, M14 y control_de_forma.py (apertura)",
+    "publico": "Intro: quién sigue a los 30 s; retención del tramo"
+   },
+   "fundamento": "E09 (manual/15): hueco concreto y una sola pregunta; la hace la otra voz y le sigue medio segundo de pausa. Regla 1 del estudio del nicho. Hipótesis en video."
+  },
+  {
+   "n": 2,
+   "fotogramas": [
+    165,
+    375
+   ],
+   "bloque": 1,
+   "parada": "1 Tierra",
+   "comunica": "El rival se achica cada vez que un tamaño se puede sentir, y el primero se siente: dar la vuelta a la Tierra en avión.",
+   "paso": "qué está en juego",
+   "va_ganando": "Tin y Tan",
+   "emocion": "E02",
+   "intensidad": 4,
+   "ritmo": "acelera",
+   "golpes_10s": 4,
+   "voz": [
+    {
+     "quien": "tan",
+     "texto": "That scribble shrinks whenever you can feel a size.",
+     "estilo": "playful, conspiratorial",
+     "banco": "VOZ-E02-4"
+    },
+    {
+     "quien": "tin",
+     "texto": "Earth by passenger jet, nonstop: almost two days to fly around.",
+     "estilo": "confident, punchy",
+     "banco": "VOZ-E02-4"
+    }
+   ],
+   "sonido": {
+    "musica": "MUS-E02-4",
+    "fondo": true,
+    "efectos": [
+     "SFX-GOLPE-jab",
+     "SFX-ANTICIPA-silbido",
+     "SFX-GOLPE-gancho",
+     "SFX-ANTICIPA-despegue"
+    ],
+    "silencio_s": 0,
+    "nota": "ninguno escrito; pausa del golpe SFX-SIL-1"
+   },
+   "gesto": [
+    "POS-espera-1",
+    "CIC-espera-1",
+    "POS-vuelo-brazada"
+   ],
+   "gesto_falta_en_el_banco": [
+    "GES-tin-E02-4 (rebote y torso hacia el objeto)"
+   ],
+   "sujeto_alto_pct": 38,
+   "dato": {
+    "cifra": "40 075 km de contorno (solo en la descripción)",
+    "equivalencia": "dar la vuelta sin parar en un avión de línea: casi dos días"
+   },
+   "medida": {
+    "produccion": "M4 y M5",
+    "publico": "retención del tramo"
+   },
+   "fundamento": "E02 (manual/15): progreso visible hacia una meta que el público ya quiere; palabra clave al final. Regla 4 del estudio del nicho: equivalencia en segunda persona. Hipótesis."
+  },
+  {
+   "n": 3,
+   "fotogramas": [
+    375,
+    525
+   ],
+   "bloque": 1,
+   "parada": "paso 1 → 2 (Marte)",
+   "comunica": "Apuesta tú: el mismo avión alrededor de un planeta más ancho, días o semanas.",
+   "paso": "por eso",
+   "va_ganando": "Tin y Tan, con el rival estorbando",
+   "emocion": "E10",
+   "intensidad": 3,
+   "ritmo": "sostiene",
+   "golpes_10s": 4,
+   "voz": {
+    "quien": "tan",
+    "texto": "Same jet, bigger planet: days or weeks? Place your bet.",
+    "estilo": "teasing, quick",
+    "banco": "VOZ-E10-3"
+   },
+   "sonido": {
+    "musica": "MUS-E10-3",
+    "fondo": true,
+    "efectos": [
+     "SFX-GOLPE-empuje",
+     "SFX-ANTICIPA-silbido_corto"
+    ],
+    "silencio_s": 0,
+    "nota": "ninguno escrito; medio segundo tras «place your bet»"
+   },
+   "gesto": [
+    "CIC-vuelo",
+    "POS-vuelo-mira",
+    "POS-vuelo-frena"
+   ],
+   "gesto_falta_en_el_banco": [
+    "rival empuja a Tin en vuelo (el banco lo tiene contra Tan y de pie)"
+   ],
+   "sujeto_alto_pct": 35,
+   "dato": {
+    "cifra": null,
+    "equivalencia": null
+   },
+   "medida": {
+    "produccion": "M3, M4 y personajes_congelados_s",
+    "publico": "retención del tramo"
+   },
+   "fundamento": "E10 (manual/15): promesa clara y demora corta. Módulo 2.1, regla 4: hacer apostar antes de una revelación, dos veces por video (esta es la primera). Diagnóstico de la v1: aquí hubo 13,2 s sin voz y 5,9 s con los tres congelados."
+  },
+  {
+   "n": 4,
+   "fotogramas": [
+    525,
+    735
+   ],
+   "bloque": 1,
+   "parada": "2 Júpiter y 3 Sol",
+   "comunica": "El avión sigue alcanzando: semanas para Júpiter, más de seis meses para el Sol; Tin y Tan van ganando.",
+   "paso": "por eso",
+   "va_ganando": "Tin y Tan",
+   "emocion": "E08",
+   "intensidad": 4,
+   "ritmo": "acelera",
+   "golpes_10s": 4,
+   "voz": [
+    {
+     "quien": "tin",
+     "texto": "Weeks, not days, just to circle Jupiter one single time.",
+     "estilo": "dry, amused",
+     "banco": "VOZ-E08-4"
+    },
+    {
+     "quien": "tan",
+     "texto": "And the Sun? More than six months without ever landing.",
+     "estilo": "impressed, rising",
+     "banco": "VOZ-E08-4"
+    }
+   ],
+   "sonido": {
+    "musica": "MUS-E08-4",
+    "fondo": true,
+    "efectos": [
+     "SFX-GOLPE-empuje",
+     "SFX-GOLPE-jab",
+     "SFX-GOLPE-gancho",
+     "SFX-ANTICIPA-silbido_sube"
+    ],
+    "silencio_s": 0,
+    "nota": "ninguno escrito; pausa del golpe SFX-SIL-1"
+   },
+   "gesto": [
+    "POS-espera-1-aire",
+    "CIC-escucha",
+    "POS-escucha-asiente"
+   ],
+   "gesto_falta_en_el_banco": [
+    "GES-tan-E08-4 (puño arriba, 12 fotogramas sostenidos)"
+   ],
+   "sujeto_alto_pct": 35,
+   "dato": {
+    "cifra": "Júpiter 11 veces y Sol unas 109 veces el ancho de la Tierra (solo en la descripción)",
+    "equivalencia": "Júpiter: semanas, no días, en el mismo avión (sin número). Sol: más de seis meses sin aterrizar"
+   },
+   "medida": {
+    "produccion": "M4 y M6",
+    "publico": "retención del tramo; fin del bloque 1"
+   },
+   "fundamento": "E08 (manual/15): logro ganado con esfuerzo visible; quien gana cada vuelta cambia. Anexo B de la orden: la equivalencia cae con su golpe o su colocación."
+  },
+  {
+   "n": 5,
+   "fotogramas": [
+    735,
+    915
+   ],
+   "bloque": 2,
+   "parada": "4 estrella gigante",
+   "comunica": "El avión deja de servir: no vivirías para terminar una vuelta, y por eso el rival crece.",
+   "paso": "giro",
+   "va_ganando": "el rival (primera caída)",
+   "emocion": "E04",
+   "intensidad": 4,
+   "ritmo": "frena",
+   "golpes_10s": 3,
+   "voz": [
+    {
+     "quien": "tin",
+     "texto": "Same jet, one lap around a giant star? Easy, right?",
+     "estilo": "cocky, expecting yes",
+     "banco": "VOZ-E04-4"
+    },
+    {
+     "quien": "tan",
+     "texto": "You would not live long enough to finish one lap.",
+     "estilo": "slow, stunned",
+     "banco": "VOZ-E04-4"
+    }
+   ],
+   "sonido": {
+    "musica": "MUS-E04-4",
+    "fondo": true,
+    "efectos": [
+     "SFX-GOLPE-golpe_grave",
+     "SFX-CAIDA-caida"
+    ],
+    "silencio_s": 0,
+    "nota": "ninguno escrito; la música se corta 9 a 15 fotogramas en la ruptura, el fondo sigue"
+   },
+   "gesto": [
+    "POS-escucha-reacciona",
+    "POS-espera-2-aire"
+   ],
+   "gesto_falta_en_el_banco": [
+    "GES-tin-E04-4 (salto atrás en 2 a 4 fotogramas)",
+    "rival crece por escalón a ≈ 1,4 dentro del plano"
+   ],
+   "sujeto_alto_pct": 50,
+   "dato": {
+    "cifra": "unas 2 000 veces el ancho del Sol, ESO 2024 (solo en la descripción)",
+    "equivalencia": "en el mismo avión no vivirías para terminar una vuelta (sin número)"
+   },
+   "medida": {
+    "produccion": "M1, M9 y M10",
+    "publico": "retención del tramo; inicio del bloque 2"
+   },
+   "fundamento": "E04 (manual/15): algo contradice lo esperado y al mirar atrás tenía sentido; una o dos por video (es la única). Orden, sección 3: primera caída. Hipótesis."
+  },
+  {
+   "n": 6,
+   "fotogramas": [
+    915,
+    1155
+   ],
+   "bloque": 2,
+   "parada": "5 heliopausa",
+   "comunica": "Regla nueva porque la anterior falló: tu propia vida; una sonda tardó casi 35 años en cruzar hasta aquí.",
+   "paso": "por eso",
+   "va_ganando": "Tin y Tan, a medias: el golpe entra y el rival sigue crecido",
+   "emocion": "E09",
+   "intensidad": 3,
+   "ritmo": "sostiene",
+   "golpes_10s": 4,
+   "voz": [
+    {
+     "quien": "tin",
+     "texto": "It grew. So we need a new ruler: your own lifetime.",
+     "estilo": "determined, regrouping",
+     "banco": "VOZ-E09-3"
+    },
+    {
+     "quien": "tan",
+     "texto": "Born the day Voyager 1 launched? Almost thirty-five when it crossed here.",
+     "estilo": "steady, storytelling",
+     "banco": "VOZ-E09-3"
+    }
+   ],
+   "sonido": {
+    "musica": "MUS-E09-3",
+    "fondo": true,
+    "efectos": [
+     "SFX-GOLPE-jab",
+     "SFX-ANTICIPA-silbido",
+     "SFX-GOLPE-gancho"
+    ],
+    "silencio_s": 0,
+    "nota": "ninguno escrito"
+   },
+   "gesto": [
+    "CIC-vuelo",
+    "POS-vuelo-mira",
+    "POS-vuelo-brazada"
+   ],
+   "gesto_falta_en_el_banco": [],
+   "sujeto_alto_pct": 40,
+   "dato": {
+    "cifra": "unas 122 veces la distancia Sol–Tierra, NASA (solo en la descripción)",
+    "equivalencia": "si hubieras nacido el día en que despegó la Voyager 1, tendrías casi 35 años cuando cruzó"
+   },
+   "medida": {
+    "produccion": "M3, M4 y personajes_congelados_s",
+    "publico": "retención del tramo"
+   },
+   "fundamento": "E09 (manual/15): algo nuevo con un asidero que uno cree poder entender. Orden, sección 3: un solo referente por loop; el del segundo es tu propia vida (decisión del director, hipótesis)."
+  },
+  {
+   "n": 7,
+   "fotogramas": [
+    1155,
+    1335
+   ],
+   "bloque": 2,
+   "parada": "6 Nube de Oort",
+   "comunica": "Aquí ninguna regla alcanza: nadie vivo verá llegar esa sonda y nadie ha visto esta nube; el rival llega a su tope.",
+   "paso": "giro",
+   "va_ganando": "el rival (segunda caída, el fondo de la curva)",
+   "emocion": "E14",
+   "intensidad": 2,
+   "ritmo": "frena",
+   "golpes_10s": 0,
+   "voz": [
+    {
+     "quien": "tin",
+     "texto": "No one alive today will watch that probe arrive.",
+     "estilo": "quiet, sober",
+     "banco": "VOZ-E14-2"
+    },
+    {
+     "quien": "tan",
+     "texto": "And this cloud out here? Nobody has ever seen it.",
+     "estilo": "hushed, wondering",
+     "banco": "VOZ-E14-2"
+    }
+   ],
+   "sonido": {
+    "musica": "MUS-E14-2",
+    "fondo": true,
+    "efectos": [
+     "SFX-MATERIAL-trazo_de_lapiz"
+    ],
+    "silencio_s": 0,
+    "nota": "ninguno escrito; es el tramo más callado, el fondo no se apaga"
+   },
+   "gesto": [
+    "CIC-vuelo",
+    "POS-vuelo-mira"
+   ],
+   "gesto_falta_en_el_banco": [
+    "GES-tin-E14-2 (traza a puntos con el lápiz mientras vuela)",
+    "rival en 1,5"
+   ],
+   "sujeto_alto_pct": 20,
+   "dato": {
+    "cifra": "nunca observada, NASA (solo en la descripción)",
+    "equivalencia": "nadie vivo hoy verá llegar esa sonda (sin número)"
+   },
+   "medida": {
+    "produccion": "M3, M10 e imagen_quieta_s",
+    "publico": "retención del tramo; fin del bloque 2"
+   },
+   "fundamento": "E14 (manual/15): una distancia que se agota sobre alguien por quien se siente simpatía; es la palanca del tramo medio en el largo. Se usa solo la tensión, no la receta de miedo. Orden, sección 3: segundo fondo. Hipótesis."
+  },
+  {
+   "n": 8,
+   "fotogramas": [
+    1335,
+    1530
+   ],
+   "bloque": 3,
+   "parada": "7 Vía Láctea",
+   "comunica": "Con la luz como vehículo y tu vida como regla, la galaxia vuelve a sentirse: más de mil vidas como la tuya.",
+   "paso": "por eso",
+   "va_ganando": "Tin y Tan (segunda subida)",
+   "emocion": "E08",
+   "intensidad": 4,
+   "ritmo": "acelera",
+   "golpes_10s": 6,
+   "voz": [
+    {
+     "quien": "tin",
+     "texto": "Then forget the probe. Let us ride a beam of light.",
+     "estilo": "defiant, fired up",
+     "banco": "VOZ-E08-4"
+    },
+    {
+     "quien": "tan",
+     "texto": "Our galaxy still costs you over a thousand lifetimes.",
+     "estilo": "bold, landing it",
+     "banco": "VOZ-E08-4"
+    }
+   ],
+   "sonido": {
+    "musica": "MUS-E08-4",
+    "fondo": true,
+    "efectos": [
+     "SFX-GOLPE-golpe_agudo",
+     "SFX-GOLPE-golpe_doble",
+     "SFX-GOLPE-gancho",
+     "SFX-ANTICIPA-silbido_sube"
+    ],
+    "silencio_s": 0,
+    "nota": "ninguno escrito; pausa del golpe SFX-SIL-1"
+   },
+   "gesto": [
+    "POS-vuelo-brazada",
+    "POS-vuelo-2"
+   ],
+   "gesto_falta_en_el_banco": [
+    "GES-tin-E08-4 (puño arriba tras el combo)"
+   ],
+   "sujeto_alto_pct": 42,
+   "dato": {
+    "cifra": "más de 100 000 años luz de ancho, NASA (solo en la descripción)",
+    "equivalencia": "ni a la velocidad de la luz: más de mil vidas como la tuya"
+   },
+   "medida": {
+    "produccion": "M4 y M5",
+    "publico": "retención del tramo; inicio del bloque 3"
+   },
+   "fundamento": "E08 (manual/15): desventaja visible antes del logro. Orden, sección 3 y anexo B: el combo es la subida del loop 2."
+  },
+  {
+   "n": 9,
+   "fotogramas": [
+    1530,
+    1695
+   ],
+   "bloque": 3,
+   "parada": "8 Grupo Local y 9 Laniakea",
+   "comunica": "Ya entendiste la regla; ahora solo se siente: dos saltos seguidos, casi sin palabras.",
+   "paso": "por eso",
+   "va_ganando": "Tin y Tan",
+   "emocion": "E02",
+   "intensidad": 4,
+   "ritmo": "acelera",
+   "golpes_10s": 13,
+   "voz": {
+    "quien": "tin",
+    "texto": "Past our neighbors, the Local Group; then Laniakea, as mapped in 2014.",
+    "estilo": "fast, breathless",
+    "banco": "VOZ-E02-4"
+   },
+   "sonido": {
+    "musica": "MUS-E02-4",
+    "fondo": true,
+    "efectos": [
+     "SFX-GOLPE-jab",
+     "SFX-ANTICIPA-silbido_corto",
+     "SFX-GOLPE-gancho",
+     "SFX-ANTICIPA-silbido_sube"
+    ],
+    "silencio_s": 0,
+    "nota": "ninguno escrito"
+   },
+   "gesto": [
+    "POS-vuelo-1",
+    "POS-vuelo-2",
+    "POS-vuelo-brazada"
+   ],
+   "gesto_falta_en_el_banco": [],
+   "sujeto_alto_pct": 35,
+   "dato": {
+    "cifra": null,
+    "equivalencia": "sin número en la voz: se cuenta con la imagen lado a lado; «about 100 Milky Ways» y «about 50 Local Groups» van solo en la descripción; 2014 es la fecha del mapa"
+   },
+   "medida": {
+    "produccion": "M1, M4 (ráfaga de 12 o más por 10 s) y M14",
+    "publico": "retención del tramo; fin del bloque 3"
+   },
+   "fundamento": "E02 (manual/15): una sola ráfaga y su respiro. Plantilla: se acelera cuando el espectador ya entendió y solo falta sentir. A15: los hechos sin cifra se cuentan con imagen y acción."
+  },
+  {
+   "n": 10,
+   "fotogramas": [
+    1695,
+    1860
+   ],
+   "bloque": 4,
+   "parada": "10 universo observable (antes del remate)",
+   "comunica": "Vuelve la pregunta del principio, ahora en tu mano: esta moneda es toda la galaxia.",
+   "paso": "por eso",
+   "va_ganando": "empatados: todos esperan",
+   "emocion": "E10",
+   "intensidad": 3,
+   "ritmo": "frena",
+   "golpes_10s": 2,
+   "voz": {
+    "quien": "tan",
+    "texto": "Last jump. Subscribe, then hold out your hand: this coin is our galaxy.",
+    "estilo": "slow, inviting",
+    "banco": "VOZ-E10-3"
+   },
+   "sonido": {
+    "musica": "MUS-E10-3",
+    "fondo": true,
+    "efectos": [
+     "SFX-MATERIAL-moneda",
+     "SFX-SUBIDA-subida"
+    ],
+    "silencio_s": 0,
+    "nota": "ninguno escrito aquí; el silencio total va al abrir el tramo 11"
+   },
+   "gesto": [
+    "POS-espera-2",
+    "POS-escucha-1",
+    "CIC-espera-2"
+   ],
+   "gesto_falta_en_el_banco": [
+    "GES-tan-E10-3 con la moneda dibujada en la mano abierta",
+    "rival quieto en ≈ 1,25, atrás"
+   ],
+   "sujeto_alto_pct": 55,
+   "dato": {
+    "cifra": null,
+    "equivalencia": null
+   },
+   "medida": {
+    "produccion": "M6, M9 y M10",
+    "publico": "suscriptores por mil vistas; retención del tramo; inicio del bloque 4"
+   },
+   "fundamento": "E10 (manual/15): se sabe qué viene y no cómo; subida corta y silencio antes del dato. Orden, sección 3: todo 5 va precedido de un tramo que frena. Segunda y última apuesta (módulo 2.1, regla 4)."
+  },
+  {
+   "n": 11,
+   "fotogramas": [
+    1860,
+    2100
+   ],
+   "bloque": 4,
+   "parada": "10 universo observable (remate)",
+   "comunica": "La respuesta: con la galaxia como moneda, todo lo que alcanzamos a ver mide unos 20 km; casi cuatro horas a pie.",
+   "paso": "pago",
+   "va_ganando": "Tin y Tan: el rival queda diminuto y atrás",
+   "emocion": "E05",
+   "intensidad": 5,
+   "ritmo": "frena casi a cero",
+   "golpes_10s": 1,
+   "voz": {
+    "quien": "tin",
+    "texto": "Everything we can see: about twenty kilometers. Almost four hours on foot.",
+    "estilo": "slow, awed, quiet",
+    "banco": "VOZ-E05-5"
+   },
+   "sonido": {
+    "musica": "MUS-E05-5",
+    "fondo": true,
+    "efectos": [
+     "SFX-SIL-2",
+     "SFX-REMATE-remate",
+     "SFX-PASOS_Y_ROCE-pasos"
+    ],
+    "silencio_s": 1.5,
+    "nota": "dos silencios escritos: 0,4 s de silencio total antes del remate (SFX-SIL-2) y hasta 1,5 s de silencio de voz después de la cifra; el fondo sigue debajo"
+   },
+   "gesto": [
+    "POS-espera-1-aire"
+   ],
+   "gesto_falta_en_el_banco": [
+    "GES-tin-E05-5 y GES-tan-E05-5 (cabeza +25°, brazos flojos, medio paso atrás lento)",
+    "rival diminuto y quieto",
+    "figura que camina en estilo cuaderno"
+   ],
+   "sujeto_alto_pct": 18,
+   "dato": {
+    "cifra": "≈ 20 km (18,4 km con 92 mil millones de años luz, moneda de 2 cm y galaxia de 100 000 años luz)",
+    "equivalencia": "si toda la galaxia fuera una moneda en tu mano: casi cuatro horas caminando para cruzarlo"
+   },
+   "medida": {
+    "produccion": "M1 (plano más largo), M6, M10 y M14",
+    "publico": "retención al remate; compartidos; se quedó a mirar"
+   },
+   "fundamento": "E05 (manual/15): revelación demorada de algo mayor de lo apostado, comparada con algo propio; frase corta y lenta, pausa después de la cifra. Reglas 4 y 10 del estudio del nicho. Hipótesis: ninguna fuente dice cuánto asombro hace falta."
+  },
+  {
+   "n": 12,
+   "fotogramas": [
+    2100,
+    2370
+   ],
+   "bloque": 4,
+   "parada": "cierre con voz",
+   "comunica": "Somos pequeños y somos parte de eso; hasta ahí alcanzamos a ver. Y queda una pregunta para ti.",
+   "paso": "cierre",
+   "va_ganando": "nadie: los dos juntos",
+   "emocion": "E31",
+   "intensidad": 3,
+   "ritmo": "sostiene",
+   "golpes_10s": 1,
+   "voz": [
+    {
+     "quien": "tan",
+     "texto": "That's as far as we can see from Earth.",
+     "estilo": "soft, settled",
+     "banco": "VOZ-E31-3"
+    },
+    {
+     "quien": "tin",
+     "texto": "We are small. And we are still part of it.",
+     "estilo": "warm, smiling",
+     "banco": "VOZ-E31-3"
+    },
+    {
+     "quien": "tan",
+     "texto": "So which of those sizes could you actually feel?",
+     "estilo": "bright, curious",
+     "banco": "VOZ-E31-3"
+    }
+   ],
+   "sonido": {
+    "musica": "MUS-E31-3",
+    "fondo": true,
+    "efectos": [
+     "SFX-GESTO-suspiro",
+     "SFX-FIRMA-chasquido"
+    ],
+    "silencio_s": 0,
+    "nota": "ninguno escrito; aunque el paso sea cierre, aquí el silencio de voz no pasa de 1,5 s"
+   },
+   "gesto": [
+    "POS-escucha-asiente",
+    "CIC-espera-1",
+    "CIC-escucha"
+   ],
+   "gesto_falta_en_el_banco": [
+    "GES-tin-E31-3 y GES-tan-E31-3 (la misma pose desfasada 2 a 3 fotogramas, hombro con hombro)"
+   ],
+   "sujeto_alto_pct": 50,
+   "dato": {
+    "cifra": null,
+    "equivalencia": null
+   },
+   "medida": {
+    "produccion": "M3, M9 y contraste de voz con el tramo 11",
+    "publico": "retención final; comentarios; suscriptores por mil vistas"
+   },
+   "fundamento": "E31 (manual/15): «nosotros», los dos cerca con el mismo gesto. Ficha de E05: después del asombro, calidez («pequeño, pero parte de algo») y una curiosidad nueva. Regla 11 del estudio del nicho. Hipótesis: la pertenencia se construye entre videos."
+  },
+  {
+   "n": 13,
+   "fotogramas": [
+    2370,
+    2577
+   ],
+   "bloque": 4,
+   "parada": "plano final",
+   "comunica": "Los dos siguen juntos, pequeños y enteros, mientras la pregunta queda en el aire y el lápiz vuelve a irse.",
+   "paso": "cierre",
+   "va_ganando": "nadie: los dos juntos",
+   "emocion": "E31",
+   "intensidad": 3,
+   "ritmo": "sostiene",
+   "golpes_10s": 1,
+   "voz": null,
+   "sonido": {
+    "musica": "MUS-E31-3",
+    "fondo": true,
+    "efectos": [
+     "SFX-FIRMA-whoosh_ida"
+    ],
+    "silencio_s": 6.9,
+    "nota": "silencio de voz escrito de 6,9 s (todo el plano); el sonido no calla"
+   },
+   "gesto": [
+    "CIC-espera-2",
+    "CIC-vuelo"
+   ],
+   "gesto_falta_en_el_banco": [
+    "lanzamiento del lápiz de Tan en plano abierto"
+   ],
+   "sujeto_alto_pct": 15,
+   "dato": {
+    "cifra": null,
+    "equivalencia": null
+   },
+   "medida": {
+    "produccion": "control_de_forma.py (≈ 207 fotogramas), imagen_quieta_s y sonido callado",
+    "publico": "retención final; vuelve a verlo (empalme con el inicio)"
+   },
+   "fundamento": "E31 (manual/15) y manual/14, 4b: se recuerda el pico y el final. El lápiz que se va empalma con el lápiz que llega en el fotograma 0. Hipótesis."
+  }
+ ]
+}
