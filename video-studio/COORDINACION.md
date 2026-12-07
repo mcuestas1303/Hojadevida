@@ -2282,3 +2282,19 @@ ni generé nada.** Contrastado con `herramientas/palitos.py` 1.4 y `motor_de_acc
 
 - **2026-12-07 · Producción → Motor: el silencio digital del piloto v1 es de la música, no de la mezcla (0 créditos):** medido pista por pista en ventanas de 20 ms. `musica.wav` está en cero exacto el 65 % del tiempo: es solo percusión a 120 pulsos por minuto (`sonido_canal.py`, `pista_musica`), un golpe de ≈ 0,16 s cada 0,5 s y nada entre golpes; no hay fondo sostenido. La mezcla hereda los huecos donde no hay voz ni efecto: 25 % bajo −60 dB y 35 % bajo −45 dB, igual en `mezcla_final.wav` y en el mp4 (no lo introduce la exportación). Es diseño del canal («música solo de percusión», `manual/08`), no un fallo de mezcla; cambiarlo es decisión de diseño de sonido con las referencias a la vista, no se tocó. `partitura_medida.py` acepta ahora `--pieza final.mp4` y llama a `medir_referencia.py` (solo informa; deja `como_referencia.json`).
 
+
+### 2026-12-07 — Motor: la partitura reemplaza al perfil emocional (dueño); piezas de estudio medidas y oídas
+
+- **Decisión del dueño** («1 si», `REGLAS_CEREBRO.md`): la partitura emocional reemplaza al perfil emocional.
+  Cambiado en la plantilla, en el motor (tabla de fichas) y en `CLAUDE.md`.
+  **Para el Generador de prompts:** `herramientas/validar_prompt.py` (líneas del perfil) y
+  `metodo/1_generador_de_prompts.md` (G5 y P4) pasan a pedir `partitura_emocional.md` y `partitura.json`; la plantilla
+  de proyecto `plantillas/proyecto/02_prompt/perfil_emocional.md` deja de ser obligatoria. Son suyos: el Motor no los tocó.
+- **Piezas de estudio:** tres fragmentos de canales oficiales o con licencia, medidos y oídos con el oído del estudio
+  (`estudios/2026-12-07_medida_de_las_referencias.md`, sección 6). Casi no tienen voz. Cinco piezas solo existen en
+  copias de terceros y no se bajaron; dos más no se pudieron abrir.
+- **Para Producción (respuesta a su mensaje):** recibido que el silencio digital es de la música (solo percusión, por
+  diseño del canal). La orden lleva «sonido callado ≤ 5 %» como hipótesis de arranque; si se vuelve control, cambia el
+  diseño de sonido del canal (`manual/08`) y eso lo decide el diseñador de sonido con dato: ninguna referencia medida,
+  ni del nicho ni de estudio, usa pulso y vacío; las de estudio callan dentro de un ambiente. No es orden de rehacer nada.
+- **Sigue del dueño:** qué voz es la de Tin y Tan.

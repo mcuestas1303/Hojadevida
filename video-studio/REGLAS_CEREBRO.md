@@ -748,3 +748,19 @@ terceros se copia al repositorio, y las obras con licencia no se bajan de copias
 eran preguntas de «esto o aquello» y un «sí» no dice cuál: **no se da por decidida ninguna**; se le vuelven a hacer de
 forma que se contesten con sí o no. Mientras tanto no se gasta en voz y se siguen llenando perfil y partitura.
 **Cómo aplicarlo:** `estudios/2026-12-07_medida_de_las_referencias.md` y `herramientas/medir_referencia.py`.
+
+### 2026-12-07 — La partitura emocional reemplaza al perfil emocional; las piezas de estudio se ven desde YouTube (dueño, al Motor)
+
+El Motor volvió a preguntar: 1) ¿la partitura reemplaza al perfil emocional?; 2) ¿la voz de Tin y Tan es la local del
+piloto o Kevin y Zelda?; 3) ¿tenés las diez piezas de estudio en alguna plataforma o disco?
+Respuesta textual: «1 si, 2. si, 3. Podes buscarlas en youtube y verlas desde acá solo instala whisper par que podas
+escucharlo».
+
+- **1 · Decidido:** la partitura emocional (`plantillas/partitura_emocional.md`) **reemplaza** al perfil emocional
+  por elemento (regla del 2026-11-23). Lo que el perfil pedía por elemento (color, efectos, música, texto, título)
+  vive en las columnas de la partitura. El validador y el método 1 los cambia el Generador de prompts.
+- **2 · Sin decidir** (lectura del Motor): la pregunta era entre dos voces y «sí» no dice cuál. No se gasta en voz.
+- **3 · Autorizado:** buscar las piezas en YouTube, verlas y oírlas. Instalar Whisper quedó autorizado; no hizo falta
+  (ya estaba el oído del 2026-11-23). **Lectura del Motor:** se bajan solo de canales del propio estudio o con
+  licencia; no se usa la cuenta del dueño para videos con límite de edad. Resultado:
+  `estudios/2026-12-07_medida_de_las_referencias.md`, sección 6.

@@ -401,7 +401,7 @@ El prompt de un video es una carpeta, no un texto suelto. Mínimo, y todo con su
 | **Estrategia** | dentro del brief y de la ficha técnica | A qué umbral acerca; qué se prueba en este video (un solo cambio grande) y contra qué se compara; qué resultado lo confirma y cuál lo descarta; lugar en la tanda |
 | **Dirección** | `02_prompt/direccion.md` | Público, emoción y arco; guion por segundos con el dato fuerte antes del segundo 5; coreografía con los tiempos de golpe medidos; cámara; color (3b); sonido |
 | **Ficha técnica** | `02_prompt/ficha_tecnica.md` | Objetivos por disciplina; formato y duración; elenco; entorno y paleta; efectos; requisitos del formato (A1 en adelante) marcados uno por uno; es la rúbrica con que se puntúa |
-| **Perfil emocional** | `02_prompt/perfil_emocional.md` | Por cada elemento: emoción, fundamento, cómo acerca al objetivo y métrica |
+| **Partitura emocional** (reemplaza al perfil emocional; dueño, 2026-12-07) | `02_prompt/partitura_emocional.md` y `partitura.json` | Por cada tramo: qué se comunica, emoción, intensidad, ritmo, voz, sonido, gesto, imagen y la medida que lo comprueba (9b.3) |
 | **Universo** | sección del brief | Hoja, conexión que cobra, conexión que siembra (segundo y zona de pantalla), control «se entiende solo» |
 | **Prompt** | `02_prompt/prompt.md` | El texto para producir, validado con `validar_prompt.py` |
 | **Publicación** | `publicacion.md`, `ficha.json` | Título con su bloque de ficha (pasa `revisar_titulo.py`), descripción con fuentes, portada, etiquetas, subtítulos |
@@ -610,8 +610,9 @@ arranque que lleva la orden, **como hipótesis**: golpes de imagen por 10 s con 
 la mitad o menos de las ventanas de 10 s sin golpe; racha de imagen quieta de 4 s como máximo; sonido callado el 5 % o
 menos del tiempo y 1,5 s como silencio más largo fuera de los escritos; tamaño del sujeto 35–45 % en acción, 50 % o más
 en emoción y abierto solo para mostrar escala, con al menos tres tamaños por video. **Sin número todavía:** la voz
-(estos cinco casi no tienen narrador) y la imagen quieta por área (no separa al piloto de las referencias). Las diez
-piezas de estudio no se descargaron: son obras con licencia y falta saber de dónde las tiene el dueño.
+(estos cinco casi no tienen narrador) y la imagen quieta por área (no separa al piloto de las referencias). De las diez
+piezas de estudio se midieron tres fragmentos de canales oficiales o con licencia (sección 6 del estudio): casi no
+tienen voz y confirman los topes.
 
 ## 9c. Abaratar sin parar: los ciclos de medida y mejora
 

@@ -7,10 +7,8 @@
 > midieron con `herramientas/medir_referencia.py`, junto con el piloto `TIN-EN-L-001` v1, **con la misma vara**.
 > **Los videos no están en el repositorio** ni sus fotogramas: aquí solo hay números. 0 créditos.
 >
-> **Qué NO se hizo:** las diez piezas de estudio (cortos de Pixar, Disney y DreamWorks y tres secuencias de cine) **no
-> se descargaron**. Son obras con licencia; no encontré una publicación oficial comprobada de dónde bajarlas y no se
-> bajan de copias de terceros. Siguen pendientes: hace falta que el dueño diga de dónde las tiene (disco, compra o
-> plataforma) o se estudian solo por lectura.
+> **Las diez piezas de estudio:** el dueño dijo después que se buscaran en YouTube y se vieran desde aquí (sección 6).
+> Solo se bajaron las que publica el propio estudio o un canal con licencia; las copias de terceros no.
 
 ## 1. Las cuentas
 
@@ -81,3 +79,43 @@ Se miden en la pieza terminada con `medir_referencia.py`, igual que las referenc
   de los mismos canales, así que no se sabe si estas cuentas los distinguen de los que no despegaron.
 - El golpe de imagen y la zona en movimiento son sustitutos; el tamaño del sujeto es lectura a ojo.
 - Ninguna de estas cuentas dice que una pieza emocione: filtran lo que se sabe que falla.
+
+## 6. Las piezas de estudio (añadido el mismo día)
+
+El dueño, textual: «Podes buscarlas en youtube y verlas desde acá solo instala whisper par que podas escucharlo». No
+hizo falta instalar nada: el «oído» del estudio (Whisper small.en con sherpa-onnx, autorizado el 2026-11-23) ya estaba.
+
+**Qué se encontró en un canal oficial o con licencia, y qué no:**
+
+| Pieza | Qué hay | Estado |
+|---|---|---|
+| «Piper» | Fragmento de 95 s en el canal Disney UK | medido |
+| «Bao» | Escena inicial, 135 s, canal Pixar, en pantalla partida con el guion gráfico | medido (la pantalla partida deforma las cuentas de imagen) |
+| *John Wick*, club nocturno | Clip de 208 s en Movieclips (los últimos ≈ 30 s son la cortinilla del canal) | medido |
+| *Spider-Verse* | «First 9 Minutes», canal Sony Pictures Animation | YouTube lo da como no disponible desde aquí |
+| *Mad Max: Fury Road* | Clips en Movieclips | piden iniciar sesión por edad; no se usó la cuenta del dueño |
+| «For the Birds», «Presto», «Paperman», «Feast», «Bilby» | Completos solo en copias de terceros; de «Paperman» el estudio publica el avance | **no se bajaron** |
+
+| Pieza | Dura | Quieta en rachas | Racha quieta más larga | Cortes por min | Plano: mediana (p10–p90) | Golpes de imagen por 10 s: mediana (p10–p90) | Sonido callado | Tramos de 4 s con palabras |
+|---|---|---|---|---|---|---|---|---|
+| «Piper» (fragmento) | 95 s | 16 % | 4,9 s | 5,7 | 9,0 s (3,0–18,0) | 9 (2–23) | 18 % | 0 % |
+| «Bao» (escena inicial) | 135 s | 39 % | 10,0 s | 12,5 | 3,7 s (1,7–7,8) | 5 (1–8) | 20 % | 0 % |
+| *John Wick* (club) | 208 s | 4 % | 5,3 s | 9,5 | 3,0 s (0,8–12,5) | 18,5 (11–25) | 1 % | 8 % |
+| Piloto v1, para comparar | 84 s | 62 % | 6,8 s | 0 | un solo plano | 0 (0–0,3) | 36 % | 81 % |
+
+**Tamaño del sujeto, a ojo:** «Piper» pasa de la cara llenando el cuadro (más del 100 %) a cuerpo entero al 40–60 % y a
+la bandada en plano abierto: al menos cuatro tamaños en 95 s. *John Wick* trabaja casi todo en plano medio (de la
+cintura hacia arriba).
+
+**Lo que añaden:**
+
+1. **Las piezas de estudio casi no hablan.** «Piper» y «Bao», cero palabras; *John Wick*, 15 palabras en 208 s. El
+   piloto tiene palabras en ocho de cada diez tramos de 4 s. El nivel que el dueño puso como vara lleva la emoción con
+   cuerpo, plano y sonido; la voz no es lo que la carga. (El oído cuenta tramos con palabras, no segundos exactos:
+   Producción mide 49 % de voz en el piloto por línea de tiempo.)
+2. **Confirman los topes de arranque** de la sección 4: racha quieta de 4 a 5 s en las piezas enteras, golpes de imagen
+   con mediana de 5 a 18 y ráfaga de 8 a 25.
+3. **El sonido de un corto de estudio sí calla** (18–20 % en «Piper» y «Bao», con silencios de 1,8 a 3,0 s): son
+   silencios dentro de un fondo de ambiente, no huecos entre pulsos. El tope de 5 % sale de los atípicos del nicho y
+   queda como hipótesis; lo que no aparece en ninguna referencia es el patrón de pulso y vacío del piloto.
+4. Son fragmentos, no las piezas completas: no sirven para la curva entera (giros por minuto, dónde cae el pago).

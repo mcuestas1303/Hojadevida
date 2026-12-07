@@ -12,9 +12,11 @@
 > - **El analista** llena la sección 4 con lo que se midió en la pieza terminada.
 >
 > **Dónde vive:** `02_prompt/partitura_emocional.md` y su copia para programas `02_prompt/partitura.json`.
-> **Propuesta pendiente del sí del dueño:** que reemplace a `perfil_emocional.md` (regla suya del 2026-11-23, exigida
-> por `validar_prompt.py`); hasta entonces el perfil se sigue llenando y la partitura va además. Diferencia: el perfil decía qué emoción por *elemento*;
-> la partitura dice qué emoción por *tramo de tiempo*, que es lo que el espectador vive.
+> **Reemplaza a `perfil_emocional.md`** (decisión del dueño, 2026-12-07; la regla anterior era del 2026-11-23). El
+> perfil decía qué emoción por *elemento*; la partitura dice qué emoción por *tramo de tiempo*, que es lo que el
+> espectador vive, y lleva en sus columnas lo que el perfil pedía (color, efectos, velocidad, voz, música, texto,
+> cierre). El título se justifica en la ficha de publicación. Mientras `validar_prompt.py` no se cambie (es del
+> Generador de prompts) seguirá avisando del perfil: ese aviso ya no bloquea.
 >
 > **De dónde salen sus reglas:** `manual/15_manual_de_emociones.md` (ficha por emoción), `manual/16_bancos_de_emocion.md`
 > (entradas de voz, música, efectos y gesto que se citan aquí), `manual/17_capacitacion_por_oficio.md` y los estudios

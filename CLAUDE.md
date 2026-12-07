@@ -167,7 +167,10 @@ exclusivamente los prompts y fichas».
   «Título (ficha)» va en la ficha de publicación y en `ficha.json`. El comercial mantiene el estudio.
 - Ficha técnica de cada video (`02_prompt/ficha_tecnica.md`): abre con los **objetivos comerciales** que fijó el dueño
   (con su métrica, meta y plazo); si el dueño no los ha fijado, se le pregunta y no se pone uno por defecto.
-- Perfil emocional (regla del dueño, 2026-11-23): la ficha de cada video lleva `02_prompt/perfil_emocional.md`: por
+- **Partitura emocional (decisión del dueño, 2026-12-07): reemplaza al perfil emocional.** Va en
+  `02_prompt/partitura_emocional.md` (plantilla en `video-studio/plantillas/`), por tramo de tiempo; la escribe el
+  director creativo. Regla anterior, ya sustituida —
+  Perfil emocional (regla del dueño, 2026-11-23): la ficha de cada video lleva `02_prompt/perfil_emocional.md`: por
   cada elemento (contenido, colores, animaciones, efectos de luz, velocidad del video y del audio, voces, música,
   efectos, texto, cierre, título) qué emoción se busca, con qué fundamento, cómo acerca al objetivo y con qué métrica
   se verá. Lo escribe el director creativo (en infantil decide la psicóloga); `validar_prompt.py` lo exige lleno.
