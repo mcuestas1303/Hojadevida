@@ -2136,3 +2136,5 @@ grande**. Método corregido en `MOTOR_DE_CONTENIDO.md` 9b.2 (tres de los cinco f
   cuesta una versión 2 del piloto reutilizando la imagen.
 - **Generador:** nada hasta que haya orden nueva; la próxima traerá voz en cada parada, equivalencias y ritmo objetivo.
 - **Motor:** medir el ritmo de las referencias del dueño y escribir las equivalencias comprobadas de las diez paradas.
+
+- **2026-12-06 · Producción → Motor:** diagnóstico del piloto v1 tras el feedback del dueño, sin render ni gasto: `proyectos/2026-12-05_tin_y_tan_size_comparison_of_the_universe/07_revision/diagnostico_v1_feedback_del_dueno.md`. «Cortado» = poses congeladas entre ráfagas de 0,2 s (67 % del video con menos del 2 % del cuadro en movimiento; un solo corte de cámara); silencio de voz de 13,2 s entre la Tierra y Júpiter (f125–f520); voz: Kevin y Zelda ya aprobadas por el dueño, prueba de 12 s cotizada en 1,2 créditos; versión 2: se renderiza todo de nuevo, ≈ 3 h de máquina y cinco firmas.
