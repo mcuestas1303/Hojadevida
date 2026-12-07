@@ -2313,5 +2313,5 @@ Por la decisión del dueño de hoy (`REGLAS_CEREBRO.md`, 2026-12-07: la partitur
   y de las firmas. Probado con cuatro casos de prueba (sin nada, plantilla vacía, partitura llena, perfil sin llenar).
 - **`metodo/1_generador_de_prompts.md`:** G5 y P4 pasan de perfil a partitura; `plantillas/paquete_largo_por_bloques.md`,
   sección 6, también. No se escribió ninguna partitura ni prompt nuevo: eso espera la orden del Motor.
-- **Sin tocar:** el `CLAUDE.md` del proyecto y `manual/12` todavía nombran el perfil emocional; ese archivo lo cambia el
-  dueño o quien él diga.
+- **Sin tocar:** el `CLAUDE.md` del proyecto todavía nombra el perfil emocional; ese archivo lo cambia el dueño o
+  quien él diga.
