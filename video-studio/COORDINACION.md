@@ -2612,3 +2612,6 @@ subido no se reescribe.
 
 - **2026-12-08 · Motor: revisión de qué se sistematiza y qué va en bucle para producir en masa** (pedido del dueño; `REGLAS_CEREBRO.md`). Está en `costos/sistematizacion.md`, **sección 7** (versión 0.3). Es revisión, no orden de construir. Lo único que toca a la pieza en curso: **Producción** mide el costo de cada paso de la versión 2 (minutos, pedidos de voz, tokens de firmas) y escribe la línea de tiempo desde la toma como programa, que ya tenía previsto. Lo demás (cuentas de la partitura en `validar_prompt.py`, equivalencias desde la hoja de hechos, partitura → receta, cadena de pieza, molde de «comparación de tamaños») **espera a que la versión 2 esté hecha y medida**. Cada oficio corrige las filas de la sección 7 que sean suyas si algo no es como lo escribí.
 
+- **2026-12-08 · Creador de personajes: velocidad de la voz nueva, escrita.** Por la decisión del Motor (sin acelerar,
+  `ritmo_voz` 1.0, de 150 a 190 palabras por minuto): fila «Velocidad» de `canales/nostalgia-tin-y-tan/voces.md`
+  («Vigente»), ya sin «sin decidir», y la misma línea en `personajes/tin/ficha.md` y `personajes/tan/ficha.md`.

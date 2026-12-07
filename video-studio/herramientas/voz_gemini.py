@@ -33,6 +33,7 @@ URL = 'https://generativelanguage.googleapis.com/v1beta/interactions'
 VOCES = {'tin': 'Puck', 'tan': 'Kore'}
 LOCALES = {'tin': ('am_fenrir', 1.0), 'tan': ('af_sarah', 0.9)}          # respaldo: las del piloto v1
 TOPE_DIA, TOPE_MIN = 10, 3
+PPM = (150, 190)          # palabras por minuto de la toma entera, sin acelerar (decisión devuelta al Motor por el dueño, 2026-12-08)
 CUENTA = pathlib.Path.home() / '.video_studio' / 'pedidos_voz_gemini.json'
 PY_LOCAL = pathlib.Path('C:/Users/HP/voces_locales/venv/Scripts/python.exe')
 PRUEBA = [('tan', 'Okay, quick question. How far can you throw that pencil?', 'curious, teasing'),
@@ -162,10 +163,12 @@ def main():
         print(f'VOZ: pedido {len(gastados) + 1} de {TOPE_DIA} de hoy')
     with wave.open(str(sal), 'rb') as w: dur = w.getnframes() / w.getframerate(); sr = w.getframerate()
     info = {'motor': motor, 'voces': {q: (VOCES if motor == MODELO else {k: v[0] for k, v in LOCALES.items()})[q] for q in sorted({q for q, *_ in turnos})}, 'fecha': datetime.datetime.now().strftime('%Y-%m-%d %H:%M'),
-            'origen': origen, 'archivo': sal.name, 'sha256': hashlib.sha256(sal.read_bytes()).hexdigest(), 'duracion_s': round(dur, 2), 'hz': sr, 'consumo': uso,
+            'origen': origen, 'archivo': sal.name, 'sha256': hashlib.sha256(sal.read_bytes()).hexdigest(), 'duracion_s': round(dur, 2), 'palabras_por_minuto': round(palabras / dur * 60), 'hz': sr, 'consumo': uso,
             'turnos': [{'n': i, 'tramo': tr, 'quien': q, 'texto': t, 'estilo': e} for i, (q, t, e, tr) in enumerate(turnos, 1)]}
     (sal_dir / f'toma_voz{suf}.json').write_text(json.dumps(info, ensure_ascii=False, indent=1) + '\n', encoding='utf-8', newline='\n')
-    print(f'VOZ: {sal} · {dur:.1f} s · {motor}. Sigue: revisar_voz.py (texto) y medir_voz.py; la oye una persona antes de usarla.')
+    ppm = palabras / dur * 60
+    if not PPM[0] <= ppm <= PPM[1]: print(f'AVISO   la toma va a {ppm:.0f} palabras por minuto; el rango es {PPM[0]}–{PPM[1]}. No se vuelve a generar: se corrige en edición lo justo para entrar y se anota en COORDINACION.md.')
+    print(f'VOZ: {sal} · {dur:.1f} s · {ppm:.0f} palabras por minuto · {motor}. Sigue: revisar_voz.py (texto) y medir_voz.py; la oye una persona antes de usarla.')
 
 
 if __name__ == '__main__':
