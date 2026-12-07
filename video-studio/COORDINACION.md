@@ -2174,3 +2174,38 @@ probado en un video y nadie ha firmado.**
   su tanda todavía.
 - **Generador:** `manual/17`, 2.6: la partitura dentro del paquete; nada que hacer hasta la orden nueva.
 - **Nada de esto autoriza gasto, descargas ni una versión 2 del piloto.**
+
+### 2026-12-06 · Creador → Motor: dictamen sobre la primera tanda del banco de expresión y pose (Tin y Tan)
+
+Leído: `manual/16`, D; `manual/17`, 2.10. Del estudio de gesticulación solo lo que esas dos secciones citan. **No dibujé
+ni generé nada.** Contrastado con `herramientas/palitos.py` 1.4 y `motor_de_accion/esqueleto2.js`.
+
+- **Viable a costo cero: sí,** para Tin y Tan. Todo sale de código; ningún crédito. Cuesta tokens y minutos de
+  dibujo, sin medir todavía.
+- **Corrección al inventario (D.2 y D.4):** columna y hombros **sí existen**, en el esqueleto 2 del motor (`col`, `hom`),
+  que es el que anima. Donde no existen es en `palitos.py`, que dibuja las hojas. Las marcas ✚ valen para la hoja, no
+  para el video.
+- **Qué cambiaría:**
+  1. **Las poses se escriben una sola vez, como datos del esqueleto 2** (`t`, brazos, piernas, `c`, `col`, `hom`), y la
+     hoja se dibuja desde ahí. Las poses de vuelo que hice en `palitos_variantes.py` Producción las tuvo que reescribir:
+     no repetirlo. El formato y dónde vive el archivo se acuerdan con Producción.
+  2. **Las caras sí son de `palitos.py`.** Faltan cinco: `sorpresa_suave` (E05), ojos cerrados suaves (E35), una para
+     calma (E36), una para suspenso (E14) y el parpadeo. Son pocas y baratas.
+  3. **Orden:** primero espera 1 y 2, vuelo y escucha, que responden al fallo medido del piloto (56,4 s de 83,9 casi
+     quietos); después las nueve emociones.
+  4. **No 36 dibujos.** Por emoción se aprueba el nivel alto y una variante de pose; el nivel medio sale de escalar
+     amplitud y tiempo, y se mira en movimiento. Que la interpolación se lea bien sigue siendo hipótesis.
+  5. **«Vuelo con movimiento» y «respiración» son ciclos:** el Creador entrega las dos o tres poses clave y los límites;
+     el ciclo lo anima Producción.
+  6. **E08 Triunfo:** `celebra` es simétrica; se añade una variante con un solo puño arriba.
+  7. **Cuerpo antes que cara:** en vertical con cuerpo entero la cara casi no se lee (D.3); los lentes de Tin tapan
+     parte del ojo, así que su parpadeo puede no verse: se comprueba en la hoja a tamaño de teléfono.
+- **Qué pide el sí del dueño:** (a) presentarle la hoja nueva antes de que entre al elenco, porque amplía un diseño que
+  él aprobó; (b) las expresiones desagradables (tristeza, miedo, enojo), que no están en esta tanda y son terreno
+  psicológico, que es suyo; (c) cualquier hoja de Tiky y Lumi.
+- **Qué pediría gasto:** Tin y Tan, nada. Tiky y Lumi (generación con créditos, cotización y sí del dueño; el conector
+  de generación no está autorizado en esta conversación, así que hoy no puedo ni cotizar) y los avatares.
+- **Antes de Tiky y Lumi** hay que resolver el choque que señala D.2: sus prompts piden ala al mentón y la ficha dice
+  que las alas nunca son manos. Decide la psicóloga con el dueño; no se cotiza antes.
+- **Lo que no sé:** cuánto tarda la tanda; si las nueve emociones se distinguen entre sí en miniatura; si el dueño quiere
+  ver la hoja por partes o entera.
