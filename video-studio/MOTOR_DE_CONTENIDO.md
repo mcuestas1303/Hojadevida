@@ -578,6 +578,14 @@ emociones y formatos, con calidad de estudio y lógica de producción en masa.
    intensidad, registro y velocidad de un tramo al siguiente; en el piloto las líneas eran tan cortas, menos de 1,5 s de voz en 16 de 22, que no dejan medir ni mover la voz; por eso cada línea de voz dura lo bastante para medirse).
    Generar voz con créditos o cambiar de motor sigue pidiendo el sí del dueño con la cotización.
 
+6. **Tamaño del sujeto y dos topes de quietud** (medida de Producción, 2026-12-06, commit 5e992cc). En el piloto
+   un personaje ocupa 14 % del alto del cuadro (4 % en vuelo): a ese tamaño ninguna actuación de cuerpo se ve en un
+   teléfono, y la prueba de las poses nuevas dio 100 % de fotogramas «quietos» aun con respiración y vuelo en ciclo. La
+   orden fija por tramo el **tamaño del sujeto** (alto del personaje ÷ alto del cuadro; un tramo de emoción no va en
+   plano abierto) y **dos topes distintos**: imagen quieta como área del cuadro (castiga el plano abierto) y
+   **personajes congelados** (`personajes_congelados_s`: ningún punto se mueve más de 2 px respecto a la cadera en medio
+   segundo; piloto: 19 % del tiempo, racha de 5,4 s en el paso de Marte). Los valores salen de las referencias.
+
 **Quién hace qué:** el Motor ordena la curva y los topes con su dato; el director creativo escribe la partitura;
 animación, edición, sonido y fotografía firman su columna antes de producir; el analista mide la pieza contra la
 partitura; el Creador de personajes llena el banco de expresiones y poses. Los agentes y el método 2 son de

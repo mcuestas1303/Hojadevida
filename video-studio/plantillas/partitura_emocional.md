@@ -40,7 +40,8 @@
 | Número de caídas y subidas («loops»): | | hipótesis de arranque: dos en 60–90 s |
 | Golpes por 10 s: objetivo en ráfaga y en respiro | | medida de las referencias |
 | Segundos por tramo: mínimo y máximo | | medida de las referencias |
-| Tope de silencio de voz y de imagen quieta | | medida de las referencias |
+| Tope de silencio de voz, de imagen quieta (área del cuadro) y de personajes congelados | | medida de las referencias |
+| Tamaño del sujeto por tipo de tramo (alto del personaje ÷ alto del cuadro) | | medida de las referencias; en el piloto fue 14 % y no se lee en teléfono |
 | Emociones que NO se usan en este video | | formato, público, línea editorial |
 
 ## 2. La partitura
@@ -66,6 +67,8 @@ Una fila por tramo. Un tramo termina cuando cambia lo que se comunica, quién va
   espectador ya entendió y solo falta sentir; se frena cuando tiene que entender, anticipar o asimilar.**
 - **Voz:** el texto exacto o su idea, quién lo dice y la entrada del banco de voz (`VOZ-…`). Ningún tramo queda sin
   línea de voz salvo un silencio escrito a propósito, con su duración.
+- **Imagen:** incluye el **tamaño del sujeto** (alto del personaje ÷ alto del cuadro). Un tramo cuya emoción se
+  actúa con el cuerpo no va en plano abierto: a 14 % del alto, como en el piloto, el gesto no se ve en un teléfono.
 - **Dato palpable:** si el tramo trae una cifra, la voz dice la equivalencia (segunda persona, referente que todos
   llevan encima) y la cifra exacta va en tarjeta. La cuenta y la fuente están en la hoja de hechos.
 - **Medida que lo comprueba:** una de producción (se mide en la pieza: golpes por 10 s, silencio, contraste de voz
@@ -121,7 +124,7 @@ Misma información, forma fija, para que un programa la cruce con la receta y co
   "version": 1,
   "fps": 30,
   "pregunta_abierta": "…",
-  "topes": {"silencio_voz_s": null, "imagen_quieta_s": null, "golpes_10s_rafaga": null, "golpes_10s_respiro": null},
+  "topes": {"silencio_voz_s": null, "imagen_quieta_s": null, "personajes_congelados_s": null, "golpes_10s_rafaga": null, "golpes_10s_respiro": null},
   "tramos": [
     {
       "n": 1,
@@ -135,6 +138,7 @@ Misma información, forma fija, para que un programa la cruce con la receta y co
       "voz": {"quien": "tin", "texto": "…", "banco": "VOZ-E00-3"},
       "sonido": {"musica": "MUS-E00-3", "efectos": ["SFX-…"], "silencio_s": 0},
       "gesto": ["GES-tin-E00-3"],
+      "sujeto_alto_pct": null,
       "dato": {"cifra": null, "equivalencia": null},
       "medida": {"produccion": "M4", "publico": "retencion_tramo"}
     }
