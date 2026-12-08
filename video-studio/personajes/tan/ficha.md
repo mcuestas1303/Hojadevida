@@ -54,7 +54,7 @@ en un plano de los dos se dibujan con el mismo `alto`.
 
 ## Variaciones permitidas
 
-- Expresiones y poses: las mismas de Tin (ver `palitos.py`).
+- Expresiones y poses: las mismas de Tin (ver `palitos.py`), incluidas `sorpresa_suave`, `suspenso` y `calma` (2026-12-08).
 - **Objetos de mano por video (añadido el 2026-11-21, pedido del dueño: «agrega variaciones al sheet si es necesario»):**
   cada prompt puede darle al personaje un objeto de utilería en la mano que gesticula, dibujado con el mismo trazo
   tinta y solo con colores de `PALETA`. El objeto se define en el prompt con medidas en R. Aprobados hasta hoy:

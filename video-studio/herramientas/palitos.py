@@ -131,6 +131,10 @@ EXPRESIONES = {
     "sorpresa":    {"ojos": "grandes",        "cejas": (-0.2, -0.2, -0.1), "boca": "o",      "rubor": False},
     "risa":        {"ojos": "felices",        "cejas": (-0.06, -0.06, 0),  "boca": "risa",   "rubor": True},
     "eureka":      {"ojos": "grandes",        "cejas": (-0.14, -0.14, 0),  "boca": "dientes", "rubor": True},
+    # las tres del 2026-12-08 (banco de poses; el dueño vio la hoja: «Si entran»)
+    "sorpresa_suave": {"ojos": "grandes",     "cejas": (-0.14, -0.14, 0),  "boca": "suave",   "rubor": False},   # asombro
+    "suspenso":    {"ojos": "grandes",        "cejas": (-0.1, -0.1, 0.18), "boca": "plana",   "rubor": False},
+    "calma":       {"ojos": "punto",          "cejas": (-0.03, -0.03, 0),  "boca": "suave",   "rubor": True},
 }
 
 VISTAS = ("frente", "perfil", "espalda")

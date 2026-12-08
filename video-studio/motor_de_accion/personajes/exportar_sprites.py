@@ -32,7 +32,7 @@ def exportar(out, pal):
     linea, papel = pal["colores"]["rival"], pal["colores"]["fondo"]
     out.mkdir(parents=True, exist_ok=True)
     for pid in ("tin", "tan"):
-        for ex in ("curiosidad", "sorpresa", "eureka", "risa", "concentrado"):
+        for ex in ("curiosidad", "sorpresa", "eureka", "risa", "concentrado", "sorpresa_suave", "suspenso", "calma"):
             c = Capa(LADO)
             if pid == "tan":                                   # la bufanda es de Tan siempre: va con la cabeza
                 pl = palitos.Pluma(c, LADO / 2, LADO / 2, RAD)

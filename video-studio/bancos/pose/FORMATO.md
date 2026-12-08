@@ -85,8 +85,10 @@ Archivos nuevos: `emociones.json`, `lanzamiento.json`, `rival.json` y `rival_esc
 - **`pareja`**: pose que va junto a otra (`con`, `separacion_R`, `desfase_f`).
 - **`para: ["duda"]`**: poses del rival, con las mismas claves del esqueleto 2. Sus tamaños van aparte, en
   `rival_escalones.json` (`veces` = su alto entre el de Tin de pie).
-- **Caras nuevas** (`sorpresa_suave`, `suspenso`, `calma`): viven en `herramientas/hoja_de_poses.py` (`CARAS_NUEVAS`)
-  hasta que el dueño vea la hoja. **El motor no las tiene:** mientras tanto, `sorpresa_suave` → `sorpresa`,
-  `suspenso` → `concentrado`, `calma` → `feliz`.
+- **Caras `sorpresa_suave`, `suspenso` y `calma`:** aprobadas por el dueño el 2026-12-08 («Si entran»). Están en
+  `herramientas/palitos.py` (`EXPRESIONES`) y como cabezas del motor en las tres paletas (`tin_<cara>.png`, `tan_<cara>.png`;
+  se rehacen con `python personajes/exportar_sprites.py sprites` desde `motor_de_accion/`, porque `sprites/` no se sube).
+  Ya no hacen falta las sustitutas. `parpadeo` sigue solo en `hoja_de_poses.py` (`CARAS_NUEVAS`): el dueño no la ha visto.
+  El motor no tiene cabeza `feliz` ni `nostalgia` ni `pensando`: solo las ocho que exporta ese programa.
 - La hoja se saca con `python herramientas/hoja_de_poses.py <carpeta> --piloto-v2`.
 

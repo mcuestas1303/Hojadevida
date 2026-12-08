@@ -59,7 +59,10 @@ en un plano de los dos se dibujan con el mismo `alto`.
 ## Variaciones permitidas
 
 - Sin lápiz cuando la acción necesita las dos manos (`objeto=False`).
-- Expresiones: `feliz`, `nostalgia`, `curiosidad`, `pensando`, `concentrado`, `sorpresa`, `risa`, `eureka`.
+- Expresiones: `feliz`, `nostalgia`, `curiosidad`, `pensando`, `concentrado`, `sorpresa`, `risa`, `eureka`; y desde el
+  2026-12-08, `sorpresa_suave` (asombro), `suspenso` y `calma` (el dueño vio la hoja: «Si entran»). Las tres nuevas se ven en
+  `canales/nostalgia-tin-y-tan/pruebas/2026-12-08_poses_de_emocion_piloto_v2/hoja_caras_nuevas.jpg`; `referencias/expresiones.png`
+  muestra solo las ocho primeras.
   (`nostalgia` es el nombre técnico de una cara en `palitos.py`: ojos cerrados suaves y boca suave. No es un rasgo
   del personaje ni un criterio del canal; se usa como cara de calma o ternura.)
 - Poses: `parado`, `saluda`, `senala`, `piensa`, `pregunta`, `explica`, `encoge`, `celebra`, `camina`.

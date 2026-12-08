@@ -25,10 +25,8 @@ PR = dict(cuello=0.18, torso=1.45, brazo=0.78, ante=0.72, muslo=0.85, pierna=0.8
 NEUTRO = dict(t=0, c=0, col=0, cad=0, hom=0, est=1, lar={}, mano={}, pie={})
 ANCHO_CADERA, ANCHO_HOMBRO = 0.2, 0.26
 # caras que todavía no están en palitos.EXPRESIONES (se suman aquí hasta que el dueño vea la hoja)
-CARAS_NUEVAS = {"parpadeo": {"ojos": "cerrados_suave", "cejas": (0, 0, 0), "boca": "sonrisa", "rubor": True},
-                "sorpresa_suave": {"ojos": "grandes", "cejas": (-0.14, -0.14, 0), "boca": "suave", "rubor": False},
-                "suspenso": {"ojos": "grandes", "cejas": (-0.1, -0.1, 0.18), "boca": "plana", "rubor": False},
-                "calma": {"ojos": "punto", "cejas": (-0.03, -0.03, 0), "boca": "suave", "rubor": True}}
+CARAS_NUEVAS = {"parpadeo": {"ojos": "cerrados_suave", "cejas": (0, 0, 0), "boca": "sonrisa", "rubor": True}}
+# sorpresa_suave, suspenso y calma ya están en palitos.EXPRESIONES (aprobadas por el dueño el 2026-12-08)
 # el rival (ficha de la Duda): más alto y de línea más gruesa; su cabeza aquí es de referencia, la oficial es la del motor
 PR_RIVAL = dict(cuello=0.18, torso=1.9, brazo=0.95, ante=0.9, muslo=1.05, pierna=1.0, g=0.19, mano=0.13, pie=(0.26, 0.12), sube=1.0, cabeza=1.3)
 P.PALETA["lapiz2"] = "#8F8779"                                   # la segunda pasada del trazo de cuaderno: tinta al 50 % sobre la hoja
