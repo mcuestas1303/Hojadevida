@@ -21,7 +21,7 @@ export async function guion(m) {
   const B = banco2(m), { G, Z2, lugar, ultimo } = B, Y = 60, N = t1(13), RB = MEDIDAS2.rivalBase;
   // tamaños del rival: bancos/pose/rival_escalones.json («veces» el alto de Tin de pie) llevados a la escala del motor
   const NORMAL = 1.25 / RB, CRECIDO = 1.4 / RB, TOPE = 1.5 / RB, PEQUENO = 0.35 / RB;
-  B.banco(await cargarBanco());
+  const BANCO = await cargarBanco(); B.banco(BANCO);
   const carga = n => cargarImagen(n).catch(() => { console.error('GUION: no carga la imagen ' + n); return null; });
   const [tierraR, sistemaR, galaxiaR, webbR, andromedaR, tierra, jupiter, sol, estrella, oort, grupo, laniakea, marte, telescopio, coche, camioneta, sonda, moneda, camina1, camina2] = await Promise.all(
     ['_externos/tierra.jpg', '_externos/sistema_solar.jpg', '_externos/vialactea.jpg', '_externos/webb.jpg', '_externos/andromeda.jpg',
@@ -75,12 +75,12 @@ export async function guion(m) {
   const ppu = (x, y, z) => Math.abs(window.proyecta(x + 1, y, z)[0] - window.proyecta(x, y, z)[0]);          // píxeles por unidad del mundo en ese punto, con la cámara de este fotograma
   const tinta = '#2B2420', crema = '#F3E9D2';
   // Poses del banco con un brazo apartado del cuerpo, para que el control vea al menos una mano (las del banco la dejan sobre la pierna o la cadera)
-  const ESP1 = { ...Z2['POS-espera-1'], aF: [24, 40] };
-  const E31N = { ...Z2['GES-tin-E31-3'], aB: [-50, -20], aF: [34, 30] }, E31A = { ...Z2['GES-tan-E31-3'], aB: [-50, -20], aF: [34, 30] };
-  const E05N = { ...Z2['GES-tin-E05-5'], aB: [-55, -25], aF: [30, 30] }, E05A = { ...Z2['GES-tan-E05-5'], aB: [-55, -25], aF: [30, 30] };
+  const ESP1 = { ...Z2['POS-espera-1'], aF: [24, 40] };          // ajuste de plano del guion (no está en el banco)
+  const E31N = z2('GES-tin-E31-3'), E31A = z2('GES-tan-E31-3');          // del banco, tal cual
+  const E05N = z2('GES-tin-E05-5'), E05A = z2('GES-tan-E05-5');
   // Tin tendido con el lápiz: la mano del lápiz va por debajo de la cara, no delante (medido: a 1,4 radios o más del centro de la cabeza)
-  const TRAZA = { ...Z2['GES-tin-E14-2'], aF: [40, 58] }, LEVANTA = { ...Z2['GES-tin-E14-2-levanta'], aF: [26, 66] }, V1N = { ...Z2['POS-vuelo-1'], aF: [40, 62] };
-  const EMPV = { ...Z2['POS-rival-empuja-vuelo'], lar: { aF: 2.3, aB: 2.3 } };          // el rival empuja en vuelo con los brazos bien estirados: las manos llegan y la cabeza queda lejos de Tin
+  const TRAZA = z2('GES-tin-E14-2'), LEVANTA = z2('GES-tin-E14-2-levanta'), V1N = z2('POS-vuelo-1-lapiz');
+  const EMPV = (() => { const e = BANCO.find(x => x.id === 'POS-rival-empuja-vuelo'); if (!e) throw new Error('no carga POS-rival-empuja-vuelo'); return { ...z2(e.id), lar: { ...z2(e.id).lar, ...e.pose.lar }, mano: { ...z2(e.id).mano, ...e.pose.mano } }; })();          // del banco, tal cual; `B.banco` no pasa `lar` ni `mano` de la entrada y esta pose los necesita (brazos a 2,3)          // el rival empuja en vuelo con los brazos bien estirados: las manos llegan y la cabeza queda lejos de Tin
   const TQ = { dy: -0.45, dist: 1.1 };          // toque de Tan al rival en su tamaño: medio cuerpo más abajo, el puño da en la cadera y las cabezas quedan lejos (medido)
 
   // ================================================================ TRAMO 1 · apertura: tono plano, el lápiz llega, Tan lo atrapa y se lo pasa a Tin; Tan pregunta con la mano abierta
@@ -164,19 +164,19 @@ export async function guion(m) {
   B.plano(a4, [a4, camC(1.9, 2.4, 35)], [t1(4), camC(2.0, 2.4, 35)]);
 
   // ================================================================ TRAMO 5 · parada 4: el Sol es un punto junto a la estrella; Tan agarra al rival, que aguanta y crece; Tin salta atrás; Tan lo aparta
-  const a5 = t0(5), e0 = a5 + 18, e1f = a5 + 58, K5 = par(a5 + 96), SOS = 84, S0 = K5 + SOS, fR = v1(7) + 2;          // fR: la ruptura, entre las dos líneas
+  const a5 = t0(5), e0 = a5 + 18, e1f = a5 + 58, K5 = par(a5 + 96), SOS = 122, S0 = K5 + SOS, fR = v1(7) + 2;          // fR: la ruptura, entre las dos líneas
   baja(a5 - 16, [3.0, A], 28); vive('duda', 'guardia', a5 + 12, K5 - 6, 20);
   ps('tan', a5 + 40, 'POS-escucha-1', 10); car('tan', a5 + 36, 'curiosidad'); mv('tan', K5 - 40, [1.3, A - 0.3], 20);
   ps('tin', a5 + 10, 'POS-espera-2', 8); car('tin', a5 + 6, 'eureka'); mv('tin', a5 + 26, [-0.4, Y + 1.2], 20); vive('tin', 'POS-espera-2', a5 + 10, v1(7) - 30, 18); ps('tin', v1(7) - 14, 'POS-espera-2-aire', 10);
-  prep('duda'); const ag = B.agarra({ pega: 'tan', recibe: 'duda', k: K5, lanza: [3.9, A + 0.4], queda: [4.0, A + 0.1], sosten: SOS, dura: 56, dist: 1.22 });
+  prep('duda'); const ag = B.agarra({ pega: 'tan', recibe: 'duda', k: K5, lanza: [3.9, A + 0.4], queda: [4.0, A + 0.1], sosten: SOS, dura: 40, dist: 1.22 });
   B.gesto('tan', K5, S0 + 60);
   tamano(fR, [1.32 / RB, CRECIDO], 8); en(fR, () => m.marca('onda')); humo(fR + 4, S0 - 6, 6);
   mete('tan', [fR + 4, { ...Z2.agarraUna, c: -18, t: -7 }, 'out'], [fR + 34, { ...Z2.agarraUna, c: -6 }, 'io'], [S0 - 12, Z2.agarraUna, 'io']); car('tan', fR + 4, 'sorpresa');
   { const f = fR + 2, b = lugar.tin; ps('tin', f + 2, 'POS-E04-aire', 2, 'out'); ps('tin', f + 6, 'GES-tin-E04-4', 4); G.tin.pos.push([f, [...b]], [f + 3, [b[0] - 0.16, b[1] + 0.12, b[2]], 'out'], [f + 6, [b[0] - 0.29, b[1], b[2]], 'in']); lugar.tin = [b[0] - 0.29, b[1], b[2]];
-    car('tin', f, 'sorpresa'); vive('tin', 'GES-tin-E04-4', f + 6, f + 44, 16, 0.6); ps('tin', f + 56, 'POS-escucha-reacciona', 10); vive('tin', 'POS-escucha-reacciona', f + 56, t1(5), 18, 0.7); mv('tin', S0 - 24, [lugar.tin[0] + 0.34, lugar.tin[1]], 18); }          // se arrima un paso para seguir en cuadro cuando el plano acompaña al rival
+    car('tin', f, 'sorpresa'); vive('tin', 'GES-tin-E04-4', f + 6, S0 - 4, 16, 0.6); ps('tin', S0 + 12, 'POS-escucha-reacciona', 10); mv('tin', S0, [lugar.tin[0] + 0.45, lugar.tin[1]], 12); }          // se arrima un paso para seguir en cuadro cuando el plano acompaña al rival
   ps('tan', S0 + 34, ESP1, 8); car('tan', S0 + 24, 'concentrado'); mv('tan', S0 + 7, [lugar.tan[0] - 0.7, lugar.tan[1]], 6);
   B.plano(a5, [a5, camC(2.4, 2.4, 38)], [e1f + 1, camC(2.3, 2.4, 38)]);          // dos segundos abiertos para ver entrar la estrella y al Sol hacerse punto
-  B.plano(e1f + 2, [e1f + 2, camC(1.5, 2.9, 48)], [S0 - 14, camC(1.5, 2.9, 50)], [S0 + 8, camC(2.8, 2.9, 46), 'io'], [t1(5), camC(2.8, 2.9, 46)]);          // plano de emoción sobre la reacción; al soltarlo acompaña al rival sin abrirse
+  B.plano(e1f + 2, [e1f + 2, camC(1.5, 2.9, 50)], [S0 - 2, camC(1.5, 2.9, 52)], [S0 + 14, camC(2.9, 2.9, 49), 'io'], [t1(5), camC(2.9, 2.9, 49)]);          // plano de emoción sobre la reacción; al soltarlo acompaña al rival sin abrirse
 
   // ================================================================ TRAMO 6 · parada 5: fondo real con la heliopausa; toque de Tan, la sonda cruza y gancho de Tin; el rival sigue crecido
   const a6 = t0(6), K6a = par(v1(9) - 20), K6b = par(v0(10) + 62);
@@ -196,11 +196,11 @@ export async function guion(m) {
   const a7 = t0(7), OORT = [8.4, Y + 2.8];
   ps('tin', a7 + 10, TRAZA, 16); car('tin', a7 + 2, 'suspenso'); B.gesto('tin', a7, v1(11));
   for (let f = v0(11) + 12; f < v1(11) - 2; f += 7) G.tin.pose.push([f, LEVANTA, 'io'], [f + 4, TRAZA, 'io']);          // un punto por golpe de lápiz
-  viveP('tin', TRAZA, v1(11) + 2, t1(7) - 6, 20);
+  ps('tin', v1(11) + 12, LEVANTA, 8); viveP('tin', LEVANTA, v1(11) + 12, t1(7) - 6, 20);          // se contiene con el lápiz levantado
   baja(g5.q.fin + 4, [5.9, Y + 1.3], 24); vive('duda', 'guardia', g5.q.fin + 28, v0(12) + 2, 22);
   const fT = v0(12) + 8; tamano(fT, [1.45 / RB, TOPE], 12, true); G.duda.pose.push([fT + 40, Z2.guardia, 'io']); vive('duda', 'guardia', fT + 40, t1(7) + 6, 24); humo(fT, t1(7) - 4, 9);          // humo lento, sin onda
-  car('tan', a7 + 4, 'suspenso'); vive('tan', 'POS-vuelo-mira', K6b + 18, v0(12) + 30, 20); G.tan.pose.push([v0(12) + 40, { ...Z2['POS-vuelo-mira'], c: (Z2['POS-vuelo-mira'].c || 0) - 16, t: Z2['POS-vuelo-mira'].t - 8 }, 'io']);          // mira al rival y luego a la nube
-  vive('tan', 'POS-vuelo-mira', v0(12) + 44, t1(7), 22, -0.6);
+  car('tan', a7 + 4, 'suspenso'); vive('tan', 'POS-vuelo-mira', K6b + 18, a7 + 2, 20); ps('tan', a7 + 22, 'POS-vuelo-frena', 14); vive('tan', 'POS-vuelo-frena', a7 + 22, v0(12) + 8, 22, 0.6);          // Tan se endereza
+  ps('tan', v0(12) + 30, 'POS-vuelo-mira', 14); vive('tan', 'POS-vuelo-mira', v0(12) + 30, t1(7), 22, 0.6);          // y mira al rival
   B.plano(a7, [a7, camC(5.5, 2.6, 19)], [t1(7), camC(5.6, 2.6, 20.5)]);
 
   // ================================================================ TRAMO 8 · parada 7: Tan aparta lo dibujado y queda la Vía Láctea; combo Tan, Tan, Tin; el rival cede un escalón al acabar la frase
@@ -244,7 +244,7 @@ export async function guion(m) {
   // ================================================================ TRAMO 10 · la moneda y el único cruce: Tan saca la moneda y dobla la hoja; los tres pasan a trazo de cuaderno
   const a10 = t0(10), fM = v0(16) + 22, XS = [10.2, 1.5];          // fM: «Last jump.» y saca la moneda; XS: de dónde a dónde viaja el canto de la hoja
   ps('tan', fM + 8, 'GES-tan-E10-3', 10); car('tan', fM, 'curiosidad');
-  const DOBLA = { ...Z2['GES-tan-E10-3'], aB: [128, 134], t: Z2['GES-tan-E10-3'].t + 6, lar: { ...Z2['GES-tan-E10-3'].lar, aB: 1.5 }, mano: { ...Z2['GES-tan-E10-3'].mano, aB: 'abierta' } };          // la mano libre lleva la hoja
+  const DOBLA = { ...Z2['GES-tan-E10-3'], aB: [128, 134], t: Z2['GES-tan-E10-3'].t + 6, lar: { ...Z2['GES-tan-E10-3'].lar, aB: 1.5 }, mano: { ...Z2['GES-tan-E10-3'].mano, aB: 'abierta' } };          // ajuste de plano del guion (no está en el banco): la mano libre lleva la hoja
   G.tan.pose.push([CRUCE[0] - 8, Z2['GES-tan-E10-3']], [CRUCE[0] + 2, DOBLA, 'io'], [CRUCE[1] - 4, { ...DOBLA, aB: [70, 60] }, 'io'], [CRUCE[1] + 12, Z2['GES-tan-E10-3b'], 'io']);          // «this coin is our galaxy»: tiende la palma
   vive('tan', 'GES-tan-E10-3b', CRUCE[1] + 12, t1(10) + 26, 22, 0.5);
   vive('tin', 'POS-escucha-1', a10 - 6, v1(16) - 60, 22, 0.8); asiente('tin', v1(16) - 52); vive('tin', 'POS-escucha-1', v1(16) - 40, t1(10) - 6, 20, 0.8);
@@ -263,13 +263,12 @@ export async function guion(m) {
   G.duda.escala.splice(-2); G.duda.escala.push([fC, NORMAL], [fC + 6, PEQUENO, 'in']);          // llega con su tamaño e implosiona en 6 fotogramas: no se aleja encogiéndose
   G.duda.pose.push([jr.L + 56, Z2['POS-rival-encogido'], 'io']);
   en(fC, () => m.marca('choque')); en(fC + 1, () => m.marca('implosion'));
-  G.tin.pose.push([jr.fin + 4, Z2['POS-espera-1-aire'], 'io']); mv('tin', jr.fin + 2, [XTIN, PIE], 22); vive('tin', 'POS-espera-1-aire', jr.fin + 24, RX - 4, 22);
-  car('tin', v0(17) + 50, 'sorpresa_suave');
-  const AGACHA = { ...Z2['GES-tan-E10-3'], t: 40, col: 20, c: 14, aF: [52, 40], lar: { ...Z2['GES-tan-E10-3'].lar, aF: 1.3 } };
-  G.tan.pose.push([AP0, Z2['GES-tan-E10-3b']], [AP0 + 6, AGACHA, 'io'], [AP1, AGACHA], [AP1 + 12, Z2['POS-espera-2'], 'io']); vive('tan', 'POS-espera-2', AP1 + 12, RX - 4, 24);
+  G.tin.pose.push([jr.fin + 4, Z2['POS-espera-1-aire'], 'io']); mv('tin', jr.fin + 2, [XTIN, PIE], 22); ps('tin', AP1 + 16, E05N, 16); car('tin', AP1 + 4, 'sorpresa_suave'); viveP('tin', E05N, AP1 + 16, t1(11) + 2, 24);
+  const AGACHA = { ...Z2['GES-tan-E10-3'], t: 40, col: 20, c: 14, aF: [52, 40], lar: { ...Z2['GES-tan-E10-3'].lar, aF: 1.3 } };          // ajuste de plano del guion (no está en el banco): se agacha a apoyar la moneda
+  G.tan.pose.push([AP0, Z2['GES-tan-E10-3b']], [AP0 + 6, AGACHA, 'io'], [AP1, AGACHA], [AP1 + 18, E05A, 'io']); car('tan', AP1 + 8, 'sorpresa_suave'); viveP('tan', E05A, AP1 + 18, t1(11) + 2, 26);
   { const bt = lugar.tin, bn = lugar.tan;          // reacción: suben la mirada y dan medio paso atrás, Tan dos o tres fotogramas después
-    ps('tin', RX + 12, E05N, 12); G.tin.pos.push([RX, [...bt]], [RX + 16, [bt[0] - 0.14, bt[1], bt[2]], 'io']); lugar.tin = [bt[0] - 0.14, bt[1], bt[2]];
-    ps('tan', RX + 15, E05A, 12); G.tan.pos.push([RX + 3, [...bn]], [RX + 19, [bn[0] - 0.14, bn[1], bn[2]], 'io']); lugar.tan = [bn[0] - 0.14, bn[1], bn[2]]; car('tan', RX + 3, 'sorpresa_suave'); }
+    G.tin.pos.push([RX, [...bt]], [RX + 16, [bt[0] - 0.14, bt[1], bt[2]], 'io']); lugar.tin = [bt[0] - 0.14, bt[1], bt[2]];
+    G.tan.pos.push([RX + 3, [...bn]], [RX + 19, [bn[0] - 0.14, bn[1], bn[2]], 'io']); lugar.tan = [bn[0] - 0.14, bn[1], bn[2]]; }
   const ABRE = [8.6, 1.9];
   B.plano(a11, [a11, camC(6.6, 2.1, 40)], [AP0 + 2, camC(6.6, 2.1, 40)], [AP1 + 34, camC(ABRE[0], ABRE[1], 18), 'io'], [RX - 1, camC(ABRE[0] + 0.2, ABRE[1], 17.5)]);          // con la moneda en la hoja el plano se abre
 
@@ -289,7 +288,7 @@ export async function guion(m) {
     G.duda.pos.push([f, [...REPOSO]], [f1, sale, 'io']); lugar.duda = sale; B.salida('duda', f, f1 + 2); G.duda.visible.push([f1 + 1, false]); }
 
   // ================================================================ TRAMO 13 · plano final, sin voz: Tan lanza el lápiz y los dos lo siguen con el cuerpo; una sola rampa de alejamiento
-  ps('tan', LZ - 4, 'POS-lanza-abierto-carga', 8); ps('tan', LZ, { ...Z2['POS-lanza-abierto-suelta'], aB: [40, 60] }, 4, 'out'); car('tan', LZ - 8, 'concentrado'); car('tan', LZ + 2, 'calma');          // la mano libre se queda delante: en el latigazo no se pierden las dos manos a la vez
+  ps('tan', LZ - 4, 'POS-lanza-abierto-carga', 8); ps('tan', LZ, 'POS-lanza-abierto-suelta', 4, 'out'); car('tan', LZ - 8, 'concentrado'); car('tan', LZ + 2, 'calma');          // la mano libre se queda delante: en el latigazo no se pierden las dos manos a la vez
   B.lapizSuelto({ f0: LZ, f1: LZ + 36, de: 'tan', a: { ancla: 'tan', r: [46, 21] }, tam: [1.0, 2.2], vueltas: 3, sale: true });
   en(LZ, () => m.marca('firma_lanza'));
   ps('tin', LZ + 10, 'POS-sigue-lapiz', 8); ps('tan', LZ + 14, 'POS-sigue-lapiz', 10); vive('tin', 'POS-sigue-lapiz', LZ + 10, LZ + 74, 20, 0.7); vive('tan', 'POS-sigue-lapiz', LZ + 14, LZ + 70, 24, 0.7);
@@ -305,7 +304,7 @@ export async function guion(m) {
   L(3, 'andromeda_real', andromedaR, [[K9a + 6, 9.9, Y + 4.0, 0.2], [K9a + 22, 9.9, Y + 4.0, 2.0], [K9b - 2, 9.9, Y + 4.0, 2.0], [K9b + 8, 9.9, Y + 4.0, 0]], { tipo: 'real', z: -2.3, mascara: 0.75 });
   L(4, 'jupiter', jupiter, [[jEntra - 8, 9.0, JP[1], J0], [jEntra + 34, JP[0], JP[1], J0], [tL0, JP[0], JP[1], J0], [tL1, PX[0], PX[1], J0 / RAZON], [e0, PX[0], PX[1], J0 / RAZON], [e0 + 12, PX[0], PX[1], 0]]);
   L(4, 'sol', solSuave, [[tL0 + 20, 9.4, SOL[1], J0], [tL1 + 36, SOL[0], SOL[1], J0], [e0, SOL[0], SOL[1], J0], [e1f, 3.75, Y + 4.4, J0 / 7], [S0 - 4, 3.75, Y + 4.4, J0 / 7], [S0 + 6, 3.75, Y + 4.4, 0]]);
-  L(5, 'estrella', estrella, [[e0, 11.5, Y + 3.0, 6.6], [e1f, 7.5, Y + 3.0, 6.6], [S0 - 20, 7.5, Y + 3.0, 6.6], [S0 + 36, 13.5, Y + 3.2, 6.6], [S0 + 37, 13.5, Y + 3.2, 0]]);
+  L(5, 'estrella', estrella, [[e0, 11.5, Y + 3.0, 6.6], [e1f, 7.5, Y + 3.0, 6.6], [S0, 7.5, Y + 3.0, 6.6], [t1(5) - 1, 10.0, Y + 3.1, 6.6], [t1(5), 10.0, Y + 3.1, 0]]);
   L(5, 'nube_de_oort', oort, [[v0(11) + 6, 4.3, Y + 2.2, 0.3], [v1(11) - 6, OORT[0], OORT[1], 9.0], [g8 + 16, OORT[0], OORT[1], 9.0], [g8 + 44, OORT[0], OORT[1], 0.4], [g8 + 50, OORT[0], OORT[1], 0]]);
   L(5, 'grupo_local', grupo, [[g9 + 10, 5.6, Y + 3.2, 0.3], [g9 + 44, GRU[0], GRU[1], 5.6], [K9b + 4, GRU[0], GRU[1], 5.6], [K9b + 40, GRU[0], GRU[1], 0.5], [K9b + 50, GRU[0], GRU[1], 0]]);
   L(6, 'laniakea', laniakea, [[K9b + 4, GRU[0], GRU[1], 0.5], [K9b + 44, GRU[0], GRU[1], 9.0], [a10 - 1, GRU[0], GRU[1], 9.0], [a10, 6.0, Y + 2.6, 2.4]]);          // en el corte al plano de la moneda queda pequeña, al fondo
@@ -327,8 +326,8 @@ export async function guion(m) {
   // la moneda: en la mano de Tan solo en el plano cerrado del tramo 10; tras el remate Tan la apoya en la hoja y desde ahí es un objeto propio
   // que conserva su tamaño EN PANTALLA (≈ 13 % del alto) aunque el plano se abra: todo se achica menos la unidad de medida. No vuelve a la mano.
   const XM = XTAN + 0.65, YM = PIE - 0.25, PXM = 140;          // dónde se apoya: delante de Tan, con el borde de arriba un poco por debajo de los pies
-  const enHoja = () => Math.max(0.3, PXM * m.H / 1080 / ppu(XM, YM, -0.3));
-  const tamM = f => f < fM ? 0 : f < fM + 8 ? mez(0.08, 0.5, u01(f, fM, fM + 8)) : f <= AP0 ? 0.5 : mez(0.5, enHoja(), u01(f, AP0, AP1));
+  let mFija = null; const enHoja = f => { if (f >= t0(13)) { if (mFija == null) mFija = Math.max(0.3, PXM * m.H / 1080 / ppu(XM, YM, -0.3)); return mFija; } return Math.max(0.3, PXM * m.H / 1080 / ppu(XM, YM, -0.3)); };          // desde el plano final conserva su tamaño EN LA HOJA y se aleja con todo lo demás
+  const tamM = f => f < fM ? 0 : f < fM + 8 ? mez(0.08, 0.5, u01(f, fM, fM + 8)) : f <= AP0 ? 0.5 : mez(0.5, enHoja(f), u01(f, AP0, AP1));
   if (moneda) { let m0 = null;
     B.lamina({ nombre: 'moneda', imagen: moneda, z: -0.3, orden: 6, tam: tamM,
       pos: f => { const p = B.personajes.tan.manoMundo, h = [p.x, p.y + 0.14]; if (f <= AP0) { m0 = h; return h; } const d = [XM, YM - tamM(f) / 2], u = u01(f, AP0, AP1), o = m0 || h; return [mez(o[0], d[0], u), mez(o[1], d[1], u)]; } }); }
