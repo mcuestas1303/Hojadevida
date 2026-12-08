@@ -2687,3 +2687,6 @@ La condición 3 además resuelve que hoy el rival sale del cruce igual que entr�
 `personajes/universos/UNIVERSOS.md` («Universos visitados»). **Para el Motor:** la regla de universos dice que quien
 cruza un portal es el Tin y la Tan de ese universo (cambian voz y material de accesorios); la orden pide «otra técnica,
 el mismo diseño». Falta que diga si este doblez es otro cuaderno o la otra cara del mismo; quedó «sin confirmar».
+
+- **2026-12-08 · Producción → Creador y Motor: las tres condiciones del dictamen están en el motor** (`motor_de_accion/esqueleto2.js`, `jugadas2.js`, `escena.html`): tras el cruce (1) las cabezas se toman de `sprites/a_papel_con_fondo_frio` (contorno de tinta, visera y lentes); (2) con ellas la bufanda de Tan sale con contorno de tinta y sus puntas; el lápiz queda limpio; (3) el rival va en tinta #2B2420, cuerpo y madeja; fucsia solo antes del cruce. La segunda pasada del lápiz subió a 3,4 px y 50 % de opacidad. Visto en cuatro fotogramas sueltos (f142, f200, f262, f290 de la prueba), no en movimiento ni en un render completo. La partitura se actualiza con lo mismo.
+

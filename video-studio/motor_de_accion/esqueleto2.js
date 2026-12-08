@@ -46,7 +46,7 @@ export function instalar({ THREE, escena, personajes, U, LIENZO, CAD, C, IMG }) 
     p.dibujar2 = function (pose, mira, cabeza, borron, opaco = 1, extra = null) {
       const g = this.cx, pr = this.pr, e = esqueleto2(pr, pose, mira);
       const lapizOscuro = extra && extra.boceto !== undefined && extra.boceto !== null;          // sobre la hoja clara la línea clara de la paleta de noche no se ve (prueba del 2026-12-08): el lápiz es oscuro
-      const tinta = this.id === 'duda' ? (C.rival || C.linea) : (lapizOscuro ? '#2B2420' : C.linea);
+      const tinta = lapizOscuro ? '#2B2420' : (this.id === 'duda' ? (C.rival || C.linea) : C.linea);          // tras el cruce también el rival va en tinta: su ficha dice fucsia solo en la hoja de noche
       g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, LIENZO, LIENZO);
       const est = pose.est || 1;
       if (est !== 1) {                                             // estirar o aplastar a lo largo del eje cadera → cuello, con el pie más bajo fijo
@@ -90,12 +90,12 @@ export function instalar({ THREE, escena, personajes, U, LIENZO, CAD, C, IMG }) 
         for (const u of [0.4, 0.72]) { g.globalAlpha = 0.2 + 0.2 * u; g.lineWidth = pr.g * U; g.beginPath(); g.moveTo(c0[0] + (c1[0] - c0[0]) * u, c0[1] + (c1[1] - c0[1]) * u); g.lineTo(q0[0] + (q1[0] - q0[0]) * u, q0[1] + (q1[1] - q0[1]) * u); g.stroke(); }
       };
       if (boceto) {          // pasada de abajo: la misma figura, corrida 2–3 px y más clara (la línea repasada del lápiz)
-        const s = extra.boceto * 1.0; ox = Math.sin(s * 12.9898) * 2.6; oy = Math.cos(s * 78.233) * 2.6; pasada = 0.42;
+        const s = extra.boceto * 1.0; ox = Math.sin(s * 12.9898) * 3.4; oy = Math.cos(s * 78.233) * 3.4; pasada = 0.5;
         for (const k of ['lB', 'aB', 'lF', 'aF']) miembro(e, k, opaco); columna(e, opaco); ox = oy = 0; pasada = 0.92;
       }
       for (const k of ['lB', 'aB']) { arco(k); miembro(e, k, opaco); }
       columna(e, opaco);
-      const im = IMG[cabeza], q = px(e.cabeza), s = pr.sprite;
+      const im = (lapizOscuro && IMG['clara:' + cabeza]) || IMG[cabeza], q = px(e.cabeza), s = pr.sprite;
       g.save(); g.globalAlpha = opaco; g.translate(q[0], q[1]); g.scale(mira, 1); g.rotate(e.giroCabeza * Math.PI / 180);
       if (extra && extra.papel) { g.fillStyle = C.fondo; g.beginPath(); g.arc(0, s * 0.05, s * 0.255, 0, 7); g.fill(); }
       g.drawImage(im, -s / 2, -s / 2, s, s); g.restore();
