@@ -66,8 +66,8 @@
    ],
    "col": -6,
    "lar": {
-    "aF": 1.4,
-    "aB": 1.4
+    "aF": 2.3,
+    "aB": 2.3
    },
    "mano": {
     "aF": "abierta",
@@ -76,7 +76,7 @@
   },
   "cara": null,
   "ciclo": null,
-  "nota": "Empuja con las dos manos abiertas, sin estrella ni gotas. Empuja a Tin en el cuerpo, nunca en el lápiz.",
+  "nota": "Empuja con las dos manos abiertas, sin estrella ni gotas. Empuja a Tin en el cuerpo, nunca en el lápiz. Medida de Producción en el guion v2 (2026-12-08, en seco y en 60 fotogramas sueltos): brazos a 2,3 de largo: las manos llegan a Tin y la cabeza del rival ya no lo tapa. Se usa con el rival 0,3 más abajo y a 1,6 de distancia.",
   "estado": "visto en hoja",
   "firmas": [],
   "tamano_px": {

@@ -45,6 +45,50 @@
   }
  },
  {
+  "id": "POS-vuelo-1-lapiz",
+  "para": [
+   "tin"
+  ],
+  "emocion": null,
+  "intensidad": null,
+  "pose": {
+   "t": 76,
+   "c": -46,
+   "aF": [
+    40,
+    62
+   ],
+   "aB": [
+    22,
+    50
+   ],
+   "lF": [
+    -84,
+    -90
+   ],
+   "lB": [
+    -72,
+    -80
+   ],
+   "col": -12,
+   "lar": {
+    "aF": 1.6
+   },
+   "mano": {
+    "aB": "abierta"
+   }
+  },
+  "cara": "concentrado",
+  "ciclo": null,
+  "nota": "POS-vuelo-1 para Tin con el lápiz en la mano: el brazo del frente va más bajo para que el lápiz no cruce la cara. Medida de Producción en el guion v2 (2026-12-08, en seco y en 60 fotogramas sueltos): sale del retoque que hizo el guion.",
+  "estado": "visto en fotogramas sueltos",
+  "firmas": [],
+  "tamano_px": {
+   "minimo_del_personaje": 40,
+   "cuadro": 1080
+  }
+ },
+ {
   "id": "POS-vuelo-2",
   "para": [
    "tin",

@@ -517,8 +517,8 @@
    "t": 72,
    "c": -40,
    "aF": [
-    60,
-    64
+    40,
+    58
    ],
    "aB": [
     -44,
@@ -539,7 +539,7 @@
   },
   "cara": "suspenso",
   "ciclo": null,
-  "nota": "En vuelo, casi inmóvil: el brazo del lápiz tendido marca un punto. Alterna con la clave -levanta cada 6 a 8 fotogramas, un punto por golpe; el resto del cuerpo no se mueve (solo la bufanda de Tan, si está).",
+  "nota": "En vuelo, casi inmóvil: el brazo del lápiz tendido marca un punto. Alterna con la clave -levanta cada 6 a 8 fotogramas, un punto por golpe; el resto del cuerpo no se mueve (solo la bufanda de Tan, si está). Medida de Producción en el guion v2 (2026-12-08, en seco y en 60 fotogramas sueltos): la mano del lápiz baja para no tapar la cara.",
   "estado": "visto en hoja",
   "firmas": [],
   "tamano_px": {
@@ -568,8 +568,8 @@
    "t": 72,
    "c": -42,
    "aF": [
-    48,
-    86
+    26,
+    66
    ],
    "aB": [
     -44,
@@ -590,7 +590,7 @@
   },
   "cara": "suspenso",
   "ciclo": null,
-  "nota": "Clave del ciclo de puntos: el lápiz se levanta del aire entre punto y punto.",
+  "nota": "Clave del ciclo de puntos: el lápiz se levanta del aire entre punto y punto. Medida de Producción en el guion v2 (2026-12-08, en seco y en 60 fotogramas sueltos): misma corrección de la mano del lápiz.",
   "estado": "visto en hoja",
   "firmas": [],
   "tamano_px": {
@@ -709,12 +709,12 @@
    "t": -7,
    "c": -25,
    "aF": [
-    6,
-    12
+    30,
+    30
    ],
    "aB": [
-    -8,
-    -4
+    -55,
+    -25
    ],
    "lF": [
     14,
@@ -728,7 +728,7 @@
   },
   "cara": "sorpresa_suave",
   "ciclo": null,
-  "nota": "Cabeza echada atrás 25°, brazos flojos, medio paso atrás lento (14 a 18 fotogramas). El lápiz cuelga. Pensada para verse pequeña (18 % del alto) y en el plano de emoción (52 %).",
+  "nota": "Cabeza echada atrás 25°, brazos flojos, medio paso atrás lento (14 a 18 fotogramas). El lápiz cuelga. Pensada para verse pequeña (18 % del alto) y en el plano de emoción (52 %). Medida de Producción en el guion v2 (2026-12-08, en seco y en 60 fotogramas sueltos): los brazos flojos se perdían contra el cuerpo; cuelgan abiertos a cada lado.",
   "estado": "visto en hoja",
   "firmas": [],
   "tamano_px": {
@@ -761,12 +761,12 @@
    "t": -5,
    "c": -22,
    "aF": [
-    10,
-    18
+    30,
+    30
    ],
    "aB": [
-    -4,
-    4
+    -55,
+    -25
    ],
    "lF": [
     12,
@@ -781,7 +781,7 @@
   },
   "cara": "sorpresa_suave",
   "ciclo": null,
-  "nota": "La de Tan, casi igual pero no gemela: un poco menos echada atrás; entra 2 o 3 fotogramas después que Tin.",
+  "nota": "La de Tan, casi igual pero no gemela: un poco menos echada atrás; entra 2 o 3 fotogramas después que Tin. Medida de Producción en el guion v2 (2026-12-08, en seco y en 60 fotogramas sueltos): los brazos flojos se perdían contra el cuerpo; cuelgan abiertos a cada lado.",
   "estado": "visto en hoja",
   "firmas": [],
   "tamano_px": {
@@ -813,12 +813,12 @@
    "t": -3,
    "c": 6,
    "aF": [
-    8,
-    18
+    34,
+    30
    ],
    "aB": [
-    -10,
-    6
+    -50,
+    -20
    ],
    "lF": [
     12,
@@ -834,7 +834,7 @@
   },
   "cara": "calma",
   "ciclo": null,
-  "nota": "De pie, peso en una pierna, hombros sueltos, cabeza apenas inclinada. Va hombro con hombro con Tan.",
+  "nota": "De pie, peso en una pierna, hombros sueltos, cabeza apenas inclinada. Va hombro con hombro con Tan. Medida de Producción en el guion v2 (2026-12-08, en seco y en 60 fotogramas sueltos): con los brazos pegados al cuerpo no se leían las manos; se abren un poco a cada lado.",
   "estado": "visto en hoja",
   "firmas": [],
   "tamano_px": {
@@ -862,12 +862,12 @@
    "t": -2,
    "c": 8,
    "aF": [
-    10,
-    22
+    34,
+    30
    ],
    "aB": [
-    -8,
-    8
+    -50,
+    -20
    ],
    "lF": [
     10,
@@ -883,7 +883,7 @@
   },
   "cara": "calma",
   "ciclo": null,
-  "nota": "La misma pose con dos o tres fotogramas de desfase respecto a Tin.",
+  "nota": "La misma pose con dos o tres fotogramas de desfase respecto a Tin. Medida de Producción en el guion v2 (2026-12-08, en seco y en 60 fotogramas sueltos): con los brazos pegados al cuerpo no se leían las manos; se abren un poco a cada lado.",
   "estado": "visto en hoja",
   "firmas": [],
   "tamano_px": {

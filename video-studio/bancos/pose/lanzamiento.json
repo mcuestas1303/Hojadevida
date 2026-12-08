@@ -59,8 +59,8 @@
     86
    ],
    "aB": [
-    -52,
-    -72
+    40,
+    60
    ],
    "lF": [
     40,
@@ -83,9 +83,9 @@
     "lB": 30
    }
   },
-  "cara": "feliz",
+  "cara": "calma",
   "ciclo": null,
-  "nota": "Suelta: todo el cuerpo va detrás del brazo, mano abierta. El lápiz ya no está en la mano.",
+  "nota": "Suelta: todo el cuerpo va detrás del brazo, mano abierta. El lápiz ya no está en la mano. Medida de Producción en el guion v2 (2026-12-08, en seco y en 60 fotogramas sueltos): la mano libre se queda delante: en el latigazo no se pierden las dos manos a la vez. Cara: calma (el motor no tiene «feliz»).",
   "estado": "visto en hoja",
   "firmas": [],
   "tamano_px": {

@@ -214,7 +214,7 @@ def piloto_v2(sal):
                "Piloto v2 · E09 curiosidad y E02 entusiasmo (borrador)", sal / "hoja_e09_e02.jpg", minis=(150,))
     hoja_libre(celdas(["POS-E08-carga", "GES-tan-E08-4", "GES-tin-E08-4", "POS-E04-aire", "GES-tin-E04-4"], E),
                "Piloto v2 · E08 triunfo y E04 sorpresa (borrador)", sal / "hoja_e08_e04.jpg", minis=(150,))
-    hoja_libre(celdas(["GES-tin-E14-2", "GES-tin-E14-2-levanta"], E) + [("tin", V["POS-recibe-empuje-vuelo"])],
+    hoja_libre(celdas(["GES-tin-E14-2", "GES-tin-E14-2-levanta"], E) + [("tin", V["POS-recibe-empuje-vuelo"]), ("tin", lee("vuelo")["POS-vuelo-1-lapiz"])],
                "Piloto v2 · E14 suspenso en vuelo y Tin empujado (borrador)", sal / "hoja_e14_vuelo.jpg", minis=(216,))
     remate = celdas(["GES-tan-E10-3", "GES-tan-E10-3b", "GES-tin-E05-5", "GES-tan-E05-5", "GES-tin-E31-3", "GES-tan-E31-3"], E) \
         + celdas(["POS-lanza-abierto-carga", "POS-lanza-abierto-suelta", "POS-sigue-lapiz"], L)

@@ -55,3 +55,24 @@ de cabeza grande, «arriba» se lee mejor como «arriba y adelante».
 grande y a tamaño de teléfono. Lo que se ve: a tamaño de teléfono `sorpresa_suave` sí se distingue de `sorpresa` (boca
 cerrada en vez de «o»); `suspenso` y `calma` casi no se distinguen de sus sustitutas a ese tamaño, sí en primer plano.
 No entran a `palitos.py` ni al motor hasta que el dueño las vea; se le muestran en Producción.
+
+## Medida de Producción en el guion v2 y lo que cambió en el banco (2026-12-08)
+
+Producción midió las poses dentro del guion (`motor_de_accion/guiones/tin_en_l_001_v2.js`), en seco y en 60 fotogramas
+sueltos; **no en movimiento**. Lo que no alcanzó lo retocó en el guion y el Creador lo pasó al banco tal cual:
+
+| Entrada | Qué cambió | Por qué |
+|---|---|---|
+| `GES-tin-E31-3`, `GES-tan-E31-3` | Brazos `aB [-50, -20]`, `aF [34, 30]` | Pegados al cuerpo no se leían las manos |
+| `GES-tin-E05-5`, `GES-tan-E05-5` | Brazos `aB [-55, -25]`, `aF [30, 30]` | Los brazos flojos se perdían contra el cuerpo |
+| `GES-tin-E14-2` y `-levanta` | Brazo del lápiz `aF [40, 58]` y `[26, 66]` | La mano del lápiz tapaba la cara |
+| `POS-vuelo-1-lapiz` (nueva, solo Tin) | `POS-vuelo-1` con `aF [40, 62]` | El lápiz cruzaba la cara; `POS-vuelo-1` queda igual para Tan |
+| `POS-rival-empuja-vuelo` | Largo de brazos 2,3 | La cabeza del rival tapaba a Tin; con 1,4 las manos no llegaban |
+| `POS-lanza-abierto-suelta` | Mano libre `aB [40, 60]`; cara `calma` | En el latigazo se perdían las dos manos; el motor no tiene «feliz» |
+
+Hojas redibujadas: `hoja_remate_cuaderno.jpg`, `hoja_e14_vuelo.jpg` (la última miniatura sale cortada en el borde) y
+`hoja_rival.jpg`. Otras medidas de Producción: el rival crecido da 1,51 veces a Tin; `control_de_personajes.py` PASA.
+
+**Límite medido de las caras:** `suspenso` y `sorpresa_suave` se distinguen con la cabeza a ≈ 90 px de radio y **no** a
+≈ 35 px, que es el tamaño del tramo 7, donde se usa `suspenso`. A ese tamaño la emoción la lleva la pose, no la cara.
+No se cambió el dibujo de las caras: son las que aprobó el dueño.
