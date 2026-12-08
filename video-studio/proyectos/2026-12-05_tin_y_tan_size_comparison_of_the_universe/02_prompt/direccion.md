@@ -17,7 +17,7 @@ letras porque la única cifra en pantalla es «≈ 20 km». Fuente de verdad: `.
 | n | Bloque | Tramo | Quién | Estilo | Voz (inglés) | Subtítulo (español) |
 |---|---|---|---|---|---|---|
 | 1 | B1 | 1 | Tan | curious, leaning in | If our galaxy fit in your hand, how big is everything we can see? | Si nuestra galaxia cupiera en tu mano, ¿qué tan grande es todo lo que podemos ver? |
-| 2 | B1 | 2 | Tan | playful, conspiratorial | That scribble shrinks whenever you can feel a size. | Ese garabato se achica cada vez que puedes sentir un tamaño. |
+| 2 | B1 | 2 | Tan | playful, conspiratorial | That scribble backs off whenever you can feel a size. | Ese garabato retrocede cada vez que puedes sentir un tamaño. |
 | 3 | B1 | 2 | Tin | confident, punchy | Earth by passenger jet, nonstop: almost two days to fly around. | La Tierra en avión de pasajeros, sin escalas: casi dos días para darle la vuelta. |
 | 4 | B1 | 3 | Tan | teasing, quick | Same jet, bigger planet: days or weeks? Place your bet. | Mismo avión, planeta más grande: ¿días o semanas? Haz tu apuesta. |
 | 5 | B1 | 4 | Tin | dry, amused | Weeks, not days, just to circle Jupiter one single time. | Semanas, no días, solo para rodear Júpiter una sola vez. |
