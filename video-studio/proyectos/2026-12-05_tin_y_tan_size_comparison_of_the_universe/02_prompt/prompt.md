@@ -16,7 +16,7 @@ el sonido son de Producción. El prompt de la versión 1 está en `v1/prompt.md`
 - **Objetivo de aprendizaje:** no aplica
 - **Generador:** ninguno: dibujo por código con el motor de acción (`motor_de_accion/`, `FORMATO=16x9`), imágenes integradas de dominio público o CC BY y voz de Gemini en el nivel gratuito (Tin = Puck, Tan = Kore), generada por Producción con `herramientas/voz_gemini.py`
 - **Aspecto:** 16:9
-- **Duración total:** 86,9 s (objetivo 2 607 fotogramas a 30 f/s; tolerancia 80 a 88 s; se recalcula con la toma de voz)
+- **Duración total:** 87,9 s (objetivo 2 638 fotogramas a 30 f/s; tolerancia 80 a 88 s; se recalcula con la toma de voz)
 - **Resolución de borrador:** 960x540 a 30 f/s
 - **Resolución final:** 1920x1080 a 30 f/s, H.264
 - **Precio por segundo:** 0 (render propio y voz gratuita; 0 créditos)
@@ -55,7 +55,7 @@ La pieza se dibuja por código; este bloque fija el aspecto para el motor y para
 Hand-drawn stick figures flying through real space, then inside a drawn notebook page. Stops 1 to 9: characters are
 flat, opaque, bold-outlined paper cut-outs with a thin white scissor edge, over real astronomy imagery (public domain
 or CC BY, credited) or cardboard sheets with to-scale discs and dotted ink drawings; a produced drawing never imitates
-a photograph. Fire and smoke on the Sun and the giant star; ink smoke on the rival when it grows. At frame 1755 the
+a photograph. Fire and smoke on the Sun and the giant star; ink smoke on the rival when it grows. At frame 1869 the
 page folds from right to left and the world becomes a pencil-drawn notebook; the three characters keep the same design
 (shape, proportions) drawn in pencil with a slightly trembling double line, no scissor edge, with their light-page
 heads (ink outline, visor and glasses visible); Tin and Tan keep their colours and the rival turns dark ink #2B2420. Marks made on the
@@ -94,107 +94,107 @@ partitura, letra por letra. La jugada es la de la orden; Producción la baja a f
 
 ### Toma 1 — Apertura: la pregunta en la mano
 
-- **Duración:** 5,5 s
+- **Duración:** 5,1 s
 - **Personajes:** @tan, @tin, @duda
 - **Método:** edición
 - **Escenario:** tono_plano y espacio_cercano
-- **Encuadre:** sujeto al 50 % del alto del cuadro; bloque B1, fotogramas 0 a 165
+- **Encuadre:** sujeto al 50 % del alto del cuadro; bloque B1, fotogramas 0 a 154
 - **Cámara:** estable, acompaña a los personajes (ritmo: sostiene; intensidad 3 de 5; objetivo de 3 golpes de imagen por 10 s)
 - **Acción:** Hay una pregunta que te toca a ti: si la galaxia cupiera en tu mano, cuánto mediría todo lo que alcanzamos a ver. Jugadas de la orden: sin golpe. La imagen dice lo que la voz no: la mano abierta de Tan, vacía: el lugar donde al final va a caber la galaxia. Técnica: trazo con borde de tijera sobre fondo real o láminas. Pedidos del canal: A16, A17, A18.
-- **Audio:** Tan, línea 1 (curious, leaning in): "If our galaxy fit in your hand, how big is everything we can see?"
+- **Audio:** Tan, línea 1 (curious, leaning in, desde f8): "If our galaxy fit in your hand, how big is everything we can see?"
 - **Referencia:** —
 
 ### Toma 2 — Parada 1: la Tierra
 
-- **Duración:** 7 s
+- **Duración:** 8,6 s
 - **Personajes:** @tan, @tin, @duda
 - **Método:** edición
 - **Escenario:** espacio_cercano
-- **Encuadre:** sujeto al 38 % del alto del cuadro; bloque B1, fotogramas 165 a 375
+- **Encuadre:** sujeto al 38 % del alto del cuadro; bloque B1, fotogramas 154 a 411
 - **Cámara:** acompaña la acción; cortes más cortos (ritmo: acelera; intensidad 4 de 5; objetivo de 4 golpes de imagen por 10 s)
 - **Acción:** El rival retrocede cada vez que un tamaño se puede sentir, y el primero se siente: dar la vuelta a la Tierra en avión. Jugadas de la orden: Tan: Tan coloca al rival con la mano; Tin: Tin, con la mano libre; la Tierra queda abajo. La imagen dice lo que la voz no: el rival, de su tamaño, retrocediendo con cada golpe en el momento en que la Tierra queda abajo: la regla se ve cumplirse en el mismo tramo. Técnica: trazo con borde de tijera sobre fondo real o láminas. Pedidos del canal: A7, A16, A17, A18.
-- **De fondo (guiños; nunca en voz, subtítulo, tarjeta, título ni descripción; sin marca, logotipo ni nombre; no reciben golpes):** telescopio dorado de espejo hexagonal, lejos, tercio superior derecho, lejos, a la vista de f305 a f365 (45 fotogramas o más), en el plano el del despegue.
+- **De fondo (guiños; nunca en voz, subtítulo, tarjeta, título ni descripción; sin marca, logotipo ni nombre; no reciben golpes):** telescopio dorado de espejo hexagonal, lejos, tercio superior derecho, lejos, a la vista de f345 a f405 (45 fotogramas o más), en el plano el del despegue.
 - **Tamaño del rival:** de_su_tamano (≈ 1,25)
-- **Audio:** Tan, línea 2 (playful, conspiratorial): "That scribble backs off whenever you can feel a size." · Tin, línea 3 (confident, punchy): "Earth by passenger jet, nonstop: almost two days to fly around."
+- **Audio:** Tan, línea 2 (playful, conspiratorial, desde f156): "That scribble backs off whenever you can feel a size." · Tin, línea 3 (confident, punchy, desde f265): "Earth by passenger jet, nonstop: almost two days to fly around."
 - **Referencia:** —
 
 ### Toma 3 — Paso de Marte: la apuesta
 
-- **Duración:** 5,5 s
+- **Duración:** 4,1 s
 - **Personajes:** @tan, @tin, @duda
 - **Método:** edición
 - **Escenario:** espacio_cercano
-- **Encuadre:** sujeto al 35 % del alto del cuadro; bloque B1, fotogramas 375 a 540
+- **Encuadre:** sujeto al 35 % del alto del cuadro; bloque B1, fotogramas 411 a 535
 - **Cámara:** estable, acompaña a los personajes (ritmo: sostiene; intensidad 3 de 5; objetivo de 4 golpes de imagen por 10 s)
 - **Acción:** Apuesta tú: el mismo avión alrededor de un planeta más ancho, días o semanas. Jugadas de la orden: el rival: el rival empuja a Tin en vuelo (paso de Marte); Tan: Tan recoloca al rival en vuelo. La imagen dice lo que la voz no: el rival estorbando en pleno vuelo mientras pasan objetos reales del camino, que nadie nombra. Técnica: trazo con borde de tijera sobre fondo real o láminas. Pedidos del canal: A7, A16, A17, A18.
-- **De fondo (guiños; nunca en voz, subtítulo, tarjeta, título ni descripción; sin marca, logotipo ni nombre; no reciben golpes):** descapotable rojo con maniquí, fondo, cruza de izquierda a derecha por debajo de la línea de vuelo, detrás de la acción, a la vista de f383 a f433 (45 fotogramas o más), en el plano primero del tramo (f375–f455): el rival empuja a Tin; camioneta angular con banderín genérico, dibujada a lápiz, fondo, tercio inferior izquierdo, quieta sobre un Marte pequeño que pasa, detrás de la acción, a la vista de f478 a f530 (45 fotogramas o más), en el plano segundo y posterior del tramo (f455–f540): Tan recoloca y lanza la apuesta.
+- **De fondo (guiños; nunca en voz, subtítulo, tarjeta, título ni descripción; sin marca, logotipo ni nombre; no reciben golpes):** descapotable rojo con maniquí, fondo, cruza de izquierda a derecha por debajo de la línea de vuelo, detrás de la acción, a la vista de f415 a f461 (45 fotogramas o más), en el plano primero del tramo (f411–f471): el rival empuja a Tin; camioneta angular con banderín genérico, dibujada a lápiz, fondo, tercio inferior izquierdo, quieta sobre un Marte pequeño que pasa, detrás de la acción, a la vista de f481 a f529 (45 fotogramas o más), en el plano segundo y posterior del tramo (f471–f535): Tan recoloca y lanza la apuesta.
 - **Tamaño del rival:** de_su_tamano (≈ 1,25)
-- **Audio:** Tan, línea 4 (teasing, quick): "Same jet, bigger planet: days or weeks? Place your bet."
+- **Audio:** Tan, línea 4 (teasing, quick, desde f413): "Same jet, bigger planet: days or weeks? Place your bet."
 - **Referencia:** —
 
 ### Toma 4 — Paradas 2 y 3: Júpiter y el Sol
 
-- **Duración:** 7 s
+- **Duración:** 7,7 s
 - **Personajes:** @tan, @tin, @duda
 - **Método:** edición
 - **Escenario:** espacio_cercano
-- **Encuadre:** sujeto al 35 % del alto del cuadro; bloque B1, fotogramas 540 a 750
+- **Encuadre:** sujeto al 35 % del alto del cuadro; bloque B1, fotogramas 535 a 765
 - **Cámara:** acompaña la acción; cortes más cortos (ritmo: acelera; intensidad 4 de 5; objetivo de 4 golpes de imagen por 10 s)
 - **Acción:** El avión sigue alcanzando: semanas para Júpiter, más de seis meses para el Sol; Tin y Tan van ganando. Jugadas de la orden: el rival: el rival empuja a Tan con las manos abiertas; Tan: Tan coloca; Tin: Tin, con la mano libre; Júpiter se vuelve un punto junto al Sol. La imagen dice lo que la voz no: la Tierra de cartón al lado de Júpiter y luego Júpiter vuelto un punto junto al Sol, con sus llamas: cuánto más ancho es cada uno, sin número. Técnica: trazo con borde de tijera sobre fondo real o láminas. Pedidos del canal: A4, A7, A16, A17, A18.
 - **Tamaño del rival:** de_su_tamano (≈ 1,25)
-- **Audio:** Tin, línea 5 (dry, amused): "Weeks, not days, just to circle Jupiter one single time." · Tan, línea 6 (impressed, rising): "And the Sun? More than six months without ever landing."
+- **Audio:** Tin, línea 5 (dry, amused, desde f537): "Weeks, not days, just to circle Jupiter one single time." · Tan, línea 6 (impressed, rising, desde f654): "And the Sun? More than six months without ever landing."
 - **Referencia:** —
 
 ### Toma 5 — Parada 4: una estrella gigante
 
-- **Duración:** 6 s
+- **Duración:** 7,6 s
 - **Personajes:** @tan, @tin, @duda
 - **Método:** edición
 - **Escenario:** espacio_estelar
-- **Encuadre:** sujeto al 50 % del alto del cuadro; bloque B2, fotogramas 750 a 930
+- **Encuadre:** sujeto al 50 % del alto del cuadro; bloque B2, fotogramas 765 a 992
 - **Cámara:** se detiene y se acerca despacio (ritmo: frena; intensidad 4 de 5; objetivo de 3 golpes de imagen por 10 s)
 - **Acción:** El avión deja de servir: no vivirías para terminar una vuelta, y por eso el rival crece. Jugadas de la orden: el rival: aguanta el primer toque y crece a ≈ 1,4 dentro del plano, con onda y humo de tinta; Tan: Tan lo aparta con las manos; aparta, no estrella. La imagen dice lo que la voz no: el Sol vuelto un punto junto a la estrella y el rival creciendo con una onda y humo de tinta: la causa (la regla falló) y el efecto en el mismo plano. Técnica: trazo con borde de tijera sobre fondo real o láminas. Pedidos del canal: A4, A6, A7, A16, A17, A18.
 - **Tamaño del rival:** de_su_tamano (≈ 1,25) → crecido (≈ 1,4)
-- **Audio:** Tin, línea 7 (cocky, expecting yes): "Same jet, one lap around a giant star? Easy, right?" · Tan, línea 8 (slow, stunned): "You would not live long enough to finish one lap."
+- **Audio:** Tin, línea 7 (cocky, expecting yes, desde f767): "Same jet, one lap around a giant star? Easy, right?" · Tan, línea 8 (slow, stunned, desde f897): "You would not live long enough to finish one lap."
 - **Referencia:** —
 
 ### Toma 6 — Parada 5: la heliopausa
 
-- **Duración:** 8 s
+- **Duración:** 8,1 s
 - **Personajes:** @tan, @tin, @duda
 - **Método:** edición
 - **Escenario:** espacio_estelar
-- **Encuadre:** sujeto al 40 % del alto del cuadro; bloque B2, fotogramas 930 a 1170
+- **Encuadre:** sujeto al 40 % del alto del cuadro; bloque B2, fotogramas 992 a 1236
 - **Cámara:** estable, acompaña a los personajes (ritmo: sostiene; intensidad 3 de 5; objetivo de 4 golpes de imagen por 10 s)
 - **Acción:** Regla nueva porque la anterior falló: tu propia vida; una sonda tardó casi 35 años en cruzar hasta aquí. Jugadas de la orden: Tan: Tan coloca antes del gancho; Tin: Tin, con la mano libre; el golpe entra y el rival sigue crecido. La imagen dice lo que la voz no: la sonda cruzando sola y pequeña, y el rival que recibe el golpe sin achicarse: la regla nueva todavía no alcanza. Técnica: trazo con borde de tijera sobre fondo real o láminas. Pedidos del canal: A7, A16, A17, A18.
 - **Tamaño del rival:** crecido (≈ 1,4)
-- **Audio:** Tin, línea 9 (determined, regrouping): "It grew. So we need a new ruler: your own lifetime." · Tan, línea 10 (steady, storytelling): "Born the day Voyager 1 launched? Almost thirty-five when it crossed here."
+- **Audio:** Tin, línea 9 (determined, regrouping, desde f994): "It grew. So we need a new ruler: your own lifetime." · Tan, línea 10 (steady, storytelling, desde f1113): "Born the day Voyager 1 launched? Almost thirty-five when it crossed here."
 - **Referencia:** —
 
 ### Toma 7 — Parada 6: la Nube de Oort
 
-- **Duración:** 6 s
+- **Duración:** 6,3 s
 - **Personajes:** @tan, @tin, @duda
 - **Método:** edición
 - **Escenario:** espacio_estelar
-- **Encuadre:** sujeto al 20 % del alto del cuadro; bloque B2, fotogramas 1170 a 1350
+- **Encuadre:** sujeto al 20 % del alto del cuadro; bloque B2, fotogramas 1236 a 1425
 - **Cámara:** se detiene y se acerca despacio (ritmo: frena; intensidad 2 de 5; objetivo de 0 golpes de imagen por 10 s)
 - **Acción:** Aquí ninguna regla alcanza: nadie vivo verá llegar esa sonda y nadie ha visto esta nube; el rival llega a su tope. Jugadas de la orden: Tin: Tin traza la nube a puntos, sobre el aire; no golpea; el rival: nadie responde y llega a 1,5. La imagen dice lo que la voz no: la nube hecha de puntos, no de línea continua: es una hipótesis, nadie la ha visto; y el rival en su tamaño máximo, humeando quieto. Técnica: trazo con borde de tijera sobre fondo real o láminas. Pedidos del canal: A4, A16, A17, A18.
 - **Tamaño del rival:** crecido (≈ 1,4) → 1,5, su tope, solo aquí
-- **Audio:** Tin, línea 11 (quiet, sober): "No one alive today will watch that probe arrive." · Tan, línea 12 (hushed, wondering): "And this cloud out here? Nobody has ever seen it."
+- **Audio:** Tin, línea 11 (quiet, sober, desde f1238): "No one alive today will watch that probe arrive." · Tan, línea 12 (hushed, wondering, desde f1324): "And this cloud out here? Nobody has ever seen it."
 - **Referencia:** —
 
 ### Toma 8 — Parada 7: la Vía Láctea
 
-- **Duración:** 6,5 s
+- **Duración:** 7,3 s
 - **Personajes:** @tan, @tin, @duda
 - **Método:** edición
 - **Escenario:** espacio_galactico
-- **Encuadre:** sujeto al 42 % del alto del cuadro; bloque B3, fotogramas 1350 a 1545
+- **Encuadre:** sujeto al 42 % del alto del cuadro; bloque B3, fotogramas 1425 a 1645
 - **Cámara:** acompaña la acción; cortes más cortos (ritmo: acelera; intensidad 4 de 5; objetivo de 6 golpes de imagen por 10 s)
 - **Acción:** Con la luz como vehículo y tu vida como regla, la galaxia vuelve a sentirse: más de mil vidas como la tuya. Jugadas de la orden: Tan: dos toques de Tan; Tin: Tin cierra con la mano libre; el rival cede un escalón y sigue crecido. La imagen dice lo que la voz no: la galaxia entera a medio cuadro y los tres diminutos delante; el rival cede un escalón justo cuando la frase termina. Técnica: trazo con borde de tijera sobre fondo real o láminas. Pedidos del canal: A7, A16, A17, A18.
 - **Tamaño del rival:** 1,5 → crecido (≈ 1,4)
-- **Audio:** Tin, línea 13 (defiant, fired up): "Then forget the probe. Let us ride a beam of light." · Tan, línea 14 (bold, landing it): "Our galaxy still costs you over a thousand lifetimes."
+- **Audio:** Tin, línea 13 (defiant, fired up, desde f1427): "Then forget the probe. Let us ride a beam of light." · Tan, línea 14 (bold, landing it, desde f1539): "Our galaxy still costs you over a thousand lifetimes."
 - **Referencia:** —
 
 ### Toma 9 — Paradas 8 y 9: el Grupo Local y Laniakea
@@ -203,51 +203,51 @@ partitura, letra por letra. La jugada es la de la orden; Producción la baja a f
 - **Personajes:** @tan, @tin, @duda
 - **Método:** edición
 - **Escenario:** espacio_galactico
-- **Encuadre:** sujeto al 35 % del alto del cuadro; bloque B3, fotogramas 1545 a 1710
+- **Encuadre:** sujeto al 35 % del alto del cuadro; bloque B3, fotogramas 1645 a 1811
 - **Cámara:** acompaña la acción; cortes más cortos (ritmo: acelera; intensidad 4 de 5; objetivo de 13 golpes de imagen por 10 s)
 - **Acción:** Ya entendiste la regla; ahora solo se siente: dos saltos seguidos, casi sin palabras. Jugadas de la orden: Tan: Tan coloca, en ráfaga; Tin: Tin, con la mano libre, en ráfaga. La imagen dice lo que la voz no: la Vía Láctea como un punto entre sus vecinas y luego un hilo entre miles: dos saltos de escala que la voz solo nombra. Técnica: trazo con borde de tijera sobre fondo real o láminas. Pedidos del canal: A7, A16, A17, A18.
 - **Tamaño del rival:** crecido (≈ 1,4) → de_su_tamano (≈ 1,25)
-- **Audio:** Tin, línea 15 (fast, breathless): "Past our neighbors, the Local Group; then Laniakea, the supercluster around us."
+- **Audio:** Tin, línea 15 (fast, breathless, desde f1647): "Past our neighbors, the Local Group; then Laniakea, the supercluster around us."
 - **Referencia:** —
 
 ### Toma 10 — Antes del remate: la moneda y el doblez
 
-- **Duración:** 5,5 s
+- **Duración:** 5,8 s
 - **Personajes:** @tan, @tin, @duda
 - **Método:** edición
 - **Escenario:** campo_profundo y cuaderno
-- **Encuadre:** sujeto al 55 % del alto del cuadro; bloque B4, fotogramas 1710 a 1875
+- **Encuadre:** sujeto al 55 % del alto del cuadro; bloque B4, fotogramas 1811 a 1986
 - **Cámara:** se detiene y se acerca despacio (ritmo: frena; intensidad 3 de 5; objetivo de 2 golpes de imagen por 10 s)
-- **Acción:** Vuelve la pregunta del principio, ahora en tu mano: esta moneda es toda la galaxia. Jugadas de la orden: sin golpe. La imagen dice lo que la voz no: la hoja que se dobla y deja a los tres dentro del cuaderno, y la galaxia entera convertida en una moneda sobre la palma. Técnica: como en la versión 1 hasta f1755; ahí la hoja se dobla y los tres pasan a trazo de cuaderno. Pedidos del canal: A16, A17, A18.
+- **Acción:** Vuelve la pregunta del principio, ahora en tu mano: esta moneda es toda la galaxia. Jugadas de la orden: sin golpe. La imagen dice lo que la voz no: la hoja que se dobla y deja a los tres dentro del cuaderno, y la galaxia entera convertida en una moneda sobre la palma. Técnica: como en la versión 1 hasta f1869; ahí la hoja se dobla y los tres pasan a trazo de cuaderno. Pedidos del canal: A16, A17, A18.
 - **Tamaño del rival:** de_su_tamano (≈ 1,25)
-- **Audio:** Tan, línea 16 (slow, inviting): "Last jump. Subscribe, then hold out your hand: this coin is our galaxy."
+- **Audio:** Tan, línea 16 (slow, inviting, desde f1813): "Last jump. Subscribe, then hold out your hand: this coin is our galaxy."
 - **Referencia:** —
 
 ### Toma 11 — Parada 10: el remate
 
-- **Duración:** 8,5 s
+- **Duración:** 7,2 s
 - **Personajes:** @tan, @tin, @duda
 - **Método:** edición
 - **Escenario:** cuaderno
-- **Encuadre:** dos tamaños: 18 % (abierto: el remate, la escala, la cifra y la caminata) y después 52 % (la reacción de Tin y Tan); bloque B4, fotogramas 1875 a 2130
+- **Encuadre:** dos tamaños: 18 % (abierto: el remate, la escala, la cifra y la caminata) y después 52 % (la reacción de Tin y Tan); bloque B4, fotogramas 1986 a 2203
 - **Cámara:** casi quieta; un solo movimiento lento (ritmo: frena casi a cero; intensidad 5 de 5; objetivo de 2 golpes de imagen por 10 s)
 - **Acción:** La respuesta: con la galaxia como moneda, todo lo que alcanzamos a ver mide unos 20 km; casi cuatro horas a pie. Jugadas de la orden: Tin: el único; Tin, con la mano libre. El rival choca contra la hoja, implosiona y queda diminuto y atrás. La imagen dice lo que la voz no: la moneda quieta y grande sobre la hoja mientras todo lo demás se achica: es la unidad de medida; una figura a lápiz recorre paso a paso lo que la cifra dice, y el rival, implosionado, queda más chico que la moneda. Técnica: trazo de cuaderno sobre la hoja. Pedidos del canal: A5, A6, A7, A8, A16, A17, A18.
 - **La moneda:** en el plano abierto va como objeto propio sobre la hoja, quieta, de 12 % del alto del cuadro o más (en la mano de Tan solo en el tramo 10); el rival, después del remate, queda más chico que la moneda (≈ 0,35).
 - **Tamaño del rival:** de_su_tamano (≈ 1,25) → pequeno (≈ 0,35), después del remate
-- **Audio:** Tin, línea 17 (slow, awed, quiet): "Everything we can see: about twenty kilometers. Almost four hours on foot." Silencio escrito: dos silencios escritos: 0,4 s de silencio total antes del remate (SFX-SIL-2) y hasta 1,5 s de silencio de voz después de la cifra; el fondo sigue debajo.
+- **Audio:** Tin, línea 17 (slow, awed, quiet, desde f2029): "Everything we can see: about twenty kilometers. Almost four hours on foot." Silencio escrito: silencios escritos: 0,4 s de silencio total antes del remate (f1986–f1998); la voz entra en f2029, 1,5 s después de la línea anterior; tras la voz, 1,0 s de silencio de voz para la reacción (f2173–f2203); el fondo sigue debajo salvo en el silencio total.
 - **Referencia:** —
 
 ### Toma 12 — Cierre con voz
 
-- **Duración:** 9 s
+- **Duración:** 7,6 s
 - **Personajes:** @tan, @tin, @duda
 - **Método:** edición
 - **Escenario:** cuaderno
-- **Encuadre:** sujeto al 50 % del alto del cuadro; bloque B4, fotogramas 2130 a 2400
+- **Encuadre:** sujeto al 50 % del alto del cuadro; bloque B4, fotogramas 2203 a 2431
 - **Cámara:** estable, acompaña a los personajes (ritmo: sostiene; intensidad 3 de 5; objetivo de 1 golpes de imagen por 10 s)
 - **Acción:** Somos pequeños y somos parte de eso; hasta ahí alcanzamos a ver. Y queda una pregunta para ti. Jugadas de la orden: sin golpe. La imagen dice lo que la voz no: la marca del choque y el doblez de la hoja siguen ahí, y el rival pequeño no se ha ido: nada se borra. Técnica: trazo de cuaderno sobre la hoja. Pedidos del canal: A8, A16, A17, A18.
 - **Tamaño del rival:** pequeno (≈ 0,35)
-- **Audio:** Tan, línea 18 (soft, settled): "That's as far as we can see from Earth." · Tin, línea 19 (warm, smiling): "We are small. And we are still part of it." · Tan, línea 20 (bright, curious): "So which of those sizes could you actually feel?"
+- **Audio:** Tan, línea 18 (soft, settled, desde f2205): "That's as far as we can see from Earth." · Tin, línea 19 (warm, smiling, desde f2264): "We are small. And we are still part of it." · Tan, línea 20 (bright, curious, desde f2355): "So which of those sizes could you actually feel?"
 - **Referencia:** —
 
 ### Toma 13 — Plano final
@@ -256,7 +256,7 @@ partitura, letra por letra. La jugada es la de la orden; Producción la baja a f
 - **Personajes:** @tan, @tin, @duda
 - **Método:** edición
 - **Escenario:** cuaderno y tono_plano
-- **Encuadre:** sujeto al 15 % del alto del cuadro; bloque B4, fotogramas 2400 a 2607
+- **Encuadre:** sujeto al 15 % del alto del cuadro; bloque B4, fotogramas 2431 a 2638
 - **Cámara:** estable, acompaña a los personajes (ritmo: sostiene; intensidad 3 de 5; objetivo de 1 golpes de imagen por 10 s)
 - **Acción:** Los dos siguen juntos, pequeños y enteros, mientras la pregunta queda en el aire y el lápiz vuelve a irse. Jugadas de la orden: sin golpe. La imagen dice lo que la voz no: la hoja entera con su daño acumulado alejándose, y los dos que siguen el lápiz con el cuerpo. Técnica: trazo de cuaderno sobre la hoja. Pedidos del canal: A8, A16, A17, A18.
 - **Audio:** sin voz: silencio de voz escrito de 6,9 s (todo el plano); el sonido no calla.
@@ -270,7 +270,7 @@ partitura, letra por letra. La jugada es la de la orden; Producción la baja a f
 
 ## 8. Montaje
 
-Cuatro bloques recortables: B1 f0–f750 (tramos 1 a 4), B2 f750–f1350 (5 a 7), B3 f1350–f1710 (8 y 9), B4 f1710–f2607
+Cuatro bloques recortables: B1 f0–f765 (tramos 1 a 4), B2 f765–f1425 (5 a 7), B3 f1425–f1811 (8 y 9), B4 f1811–f2638
 (10 a 13). En cada frontera los tres están en el aire y el lápiz cambia de mano por el aire (`firma_en_recortes`).
 Los recortes 9:16 se vuelven a renderizar con su cámara; no se sacan del centro del 16:9. Los recortes 008 y 009 tienen
 un pendiente de texto (sección 10 del brief): no bloquea el largo.
