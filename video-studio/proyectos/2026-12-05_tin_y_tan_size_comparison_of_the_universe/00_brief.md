@@ -129,9 +129,9 @@ Las cuentas son del Motor (orden, anexo A); el Generador no calculó ninguna.
 
 | Qué | De quién |
 |---|---|
-| Los recortes 008 y 009 abren con una referencia a otro bloque («Same jet», «Then forget the probe»): no se sostienen solos. No bloquea el largo | Director creativo (el texto de voz es de la partitura) |
-| Los guiños E2 y E3 ya no caben en el tramo 3 con 2 s de aire entre los dos; su vigencia se relee el 2026-12-10 | Director creativo y Motor |
-| «de_su_tamano» en la parte cruzable de la orden frente a «nunca menos de ≈ 1,25» antes del remate | Motor |
+| Resuelto (Motor, 2026-12-08): los recortes 008 y 009 no se cortan (no se sostienen sueltos; `receta.json`, `suelto_aviso`). Los recortes 007 y 010 no se cortan ni se publican antes de que el largo esté terminado, medido y con su lectura | — |
+| Guiños E2 y E3: se quedan los dos en el tramo 3, de fondo y de paso, 1,5 s o más cada uno y en planos distintos (orden v1.2, 5b); falta que la partitura lo escriba y, si hace falta, alargue el tramo | Director creativo; después el Generador ajusta receta y prompt |
+| Resuelto (orden v1.2, 5b): «de_su_tamano» ≈ 1,25; «crecido» ≈ 1,4 (1,5 solo en Oort); «pequeno» ≈ 0,35, solo después del remate | — |
 | Tamaño del rival al arrancar (el tramo 2 dice que pierde un escalón) | Director creativo y Creador |
 | Que la doble línea del trazo de cuaderno se lea en movimiento y al 15 % de alto (el cuerpo ya tiene el visto bueno del Creador) | Producción (prueba corta) |
 | Demanda del título nuevo del recorte 010 | Motor |
