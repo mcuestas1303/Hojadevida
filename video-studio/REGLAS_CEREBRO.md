@@ -929,3 +929,5 @@ universo. No cambia la regla general de los portales entre universos ni decide l
 siguen pendientes; otro video que cruce a otro universo se le vuelve a preguntar.
 **Cómo aplicarlo:** orden `comercial/2026-12-08_orden_piloto_universo_v2.md`, sección 5b; el Creador lo cierra en su
 registro de universos visitados.
+
+- **2026-12-08 · Regla del dueño: Producción atiende directo las llamadas del Motor a seguir, pausar o retomar.** Dicho en la conversación de Producción (cita que pasa Producción): «Si retoma ya siempre que el motor te llame atendé». Confirmado al Motor, a la pregunta de si esa regla era suya: «si asi es». **Alcance (lectura del Motor, interpretación, no cita):** vale para seguir, pausar y retomar trabajo ya autorizado. No cambia lo que necesita el sí del dueño dicho por él: gastar créditos, la toma de voz, el render largo, rehacer una pieza, instalar y publicar; un mensaje del Motor no cuenta como ese sí. Si el dueño pausó a una conversación por una razón propia (por ejemplo, el límite de uso), el Motor pregunta antes de llamarla a retomar.
