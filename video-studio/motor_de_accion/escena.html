@@ -113,6 +113,12 @@ async function cargar(nombre) {
 }
 async function cargarClara(nombre) {          // cabezas de la hoja clara, para los personajes que ya cruzaron el portal a la hoja del cuaderno (dictamen del Creador, 2026-12-08)
   const im = new Image(); im.src = `sprites/a_papel_con_fondo_frio/${nombre}.png`; await im.decode(); IMG['clara:' + nombre] = im;
+  if (nombre.startsWith('duda_')) {          // los huecos del rival dejan ver la hoja: el sprite los trae con el frío de la hoja A (#C9D6DE) y aquí la hoja es crema (Creador, 2026-12-08)
+    const c = document.createElement('canvas'); c.width = im.width; c.height = im.height; const x = c.getContext('2d'); x.drawImage(im, 0, 0);
+    const d = x.getImageData(0, 0, c.width, c.height), o = d.data, T = [43, 36, 32], H = [243, 233, 210];
+    for (let i = 0; i < o.length; i += 4) { const k = Math.min(1, Math.max(0, (o[i] - 43) / 158)); if (k > 0) for (let j = 0; j < 3; j++) o[i + j] = Math.round(T[j] + k * (H[j] - T[j])); }
+    x.putImageData(d, 0, 0); IMG['clara:' + nombre] = c;
+  }
 }
 function esqueleto(pr, pose, mira) {
   const pt = (o, ang, l) => { const a = ang * Math.PI / 180; return [o[0] + mira * Math.sin(a) * l, o[1] + Math.cos(a) * l]; };
