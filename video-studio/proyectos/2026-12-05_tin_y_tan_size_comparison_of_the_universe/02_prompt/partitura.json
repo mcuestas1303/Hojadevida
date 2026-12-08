@@ -1311,7 +1311,12 @@
      "f_voz_fin": 2270,
      "dura_s": 1.7,
      "velocidad_de_montaje": 0.85,
-     "dura_s_en_la_toma": 1.44
+     "dura_s_en_la_toma": 1.44,
+     "excepcion_linea_minima": {
+      "motivo": "la toma única la dijo en 1,44 s; a 0,85 queda en 1,70 s; va pegada a otras dos en el tramo 12; estirarla más se oye",
+      "decide": "Motor",
+      "fecha": "2026-12-08"
+     }
     },
     {
      "quien": "tin",

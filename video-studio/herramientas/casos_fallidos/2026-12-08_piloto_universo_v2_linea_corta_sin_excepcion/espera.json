@@ -1,0 +1,7 @@
+{
+ "control": "control_de_voz.py",
+ "origen": "Piloto TIN-EN-L-001 v2 (2026-12-08): la línea 18 dura 1,70 s. Aquí la partitura va SIN `excepcion_linea_minima`: una línea corta sin excepción con nombre debe seguir dando NO PASA. Si alguien vuelve la excepción un pase general, este caso deja de fallar.",
+ "debe_fallar": [
+  "1 de 20 líneas duran menos de 2.0 s (líneas 18)"
+ ]
+}

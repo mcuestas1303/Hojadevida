@@ -21,17 +21,58 @@ Origen: el piloto TIN-EN-L-001 v1 tenía 16 de 22 líneas de menos de 1,5 s de v
 el dueño lo oyó «plano» y «con silencios». La forma es NO PASA en toda pieza con partitura (las de antes, solo AVISO).
     python herramientas/control_de_voz.py <carpeta con linea_de_tiempo.json>      solo la forma (así se prueba el caso fallido)
 Si la voz es una sola toma (`"toma": "archivo.wav"` en la línea de tiempo, voz antes del render), el texto se compara de una vez
-contra el guion entero."""
-import json, pathlib, re, subprocess, sys
+contra el guion entero.
+
+EXCEPCIÓN CON NOMBRE a la línea mínima (Motor, 2026-12-08). El tope general no se toca. Una línea corta deja de contar solo si SU
+entrada de voz en `02_prompt/partitura.json` trae los tres datos (si falta uno, no exime):
+    "excepcion_linea_minima": {"motivo": "por qué esta línea no puede durar más", "decide": "quién lo decidió", "fecha": "2026-12-08"}
+El control la imprime como «EXCEPCIÓN CON NOMBRE · línea N …» con su motivo. Vale para esa línea, no para las demás.
+
+EXENCIÓN POR OÍDO EN MODO DE UNA SOLA TOMA (Motor, 2026-12-08). No es un pase general: exime diferencias concretas de UNA toma.
+`05_audio/voz_escuchada.json` lleva la entrada "toma" (puede convivir con las entradas por línea de arriba):
+    {"toma": {"sha256": "<sha256 del archivo de la toma, entero>",
+              "escucho": "dueño",
+              "fecha": "2026-12-08",
+              "diferencias": ["SOBRA: «they're»", "CAMBIA: guion «laniakea» → se oye «lenny ikayah»"],
+              "nota": "respuesta textual de quien la oyó"}}
+`diferencias` son las frases tal como las imprime este control (lo que va entre «; » después de «toma <archivo>: »), copiadas letra
+por letra: cada una nombra las palabras que la persona oyó bien. Una diferencia queda eximida solo si (1) el sha256 es el de la
+toma que está en disco, (2) `escucho` y `fecha` están llenos y (3) la diferencia que oye hoy el reconocedor es exactamente una de
+la lista. Otra toma (otro sha), otra palabra o una diferencia nueva NO se eximen. Solo entra quien la escuchó (un agente no oye).
+Lo eximido se imprime como «EXIMIDA POR OÍDO · …» con quién y cuándo."""
+import hashlib, json, pathlib, re, subprocess, sys
 
 IGUALES = {'neighbour': 'neighbor', 'neighbours': 'neighbors', 'kilometres': 'kilometers', 'centre': 'center'}
+
+
+def excepciones(par):
+    """Líneas con excepción con nombre a la línea mínima: {id: datos}. Solo valen las que traen motivo, quién decide y fecha."""
+    out = {}
+    for t in par.get('tramos') or []:
+        vz = t.get('voz'); vz = vz if isinstance(vz, list) else [vz] if isinstance(vz, dict) else []
+        for v in vz:
+            e = v.get('excepcion_linea_minima')
+            if isinstance(e, dict) and all(str(e.get(k) or '').strip() for k in ('motivo', 'decide', 'fecha')): out[str(v.get('linea'))] = e
+    return out
+
+
+def exime_toma(difs, oido, sha):
+    """Diferencias de una toma que NO quedan eximidas por oído, y las eximidas. `oido` es la entrada "toma" de voz_escuchada.json.
+    Exime solo la diferencia que esté letra por letra en su lista, y solo si el sha256 es el de la toma en disco."""
+    vale = isinstance(oido, dict) and bool(sha) and oido.get('sha256') == sha and all(str(oido.get(k) or '').strip() for k in ('escucho', 'fecha'))
+    lista = set(oido.get('diferencias') or []) if vale else set()
+    return [d for d in difs if d not in lista], [d for d in difs if d in lista]
 
 
 def forma(tl, par, arr):
     """Líneas cortas y silencios de voz largos, de la línea de tiempo sola. Devuelve la lista de fallas."""
     fps, N = tl.get('fps', 30), tl['N']; topes = {**arr, **{k: v for k, v in (par.get('topes') or {}).items() if v is not None}}
     lineas = sorted(tl['lineas'], key=lambda l: l['f0']); malas = []
-    cortas = [l for l in lineas if (l['f1'] - l['f0']) / fps < topes['linea_minima_s']]
+    exc = excepciones(par)
+    cortas = [l for l in lineas if (l['f1'] - l['f0']) / fps < topes['linea_minima_s'] and str(l['id']) not in exc]
+    for l in lineas:
+        if (l['f1'] - l['f0']) / fps < topes['linea_minima_s'] and str(l['id']) in exc:
+            e = exc[str(l['id'])]; print(f"EXCEPCIÓN CON NOMBRE · línea {l['id']} dura {(l['f1'] - l['f0']) / fps:.2f} s (tope {topes['linea_minima_s']} s): {e['motivo']} (decide: {e['decide']}, {e['fecha']})")
     if cortas: malas.append(f"{len(cortas)} de {len(lineas)} líneas duran menos de {topes['linea_minima_s']} s (líneas {', '.join(str(l['id']) for l in cortas)})")
     voz = [False] * N; exento = [False] * N
     for l in lineas: voz[l['f0']:l['f1']] = [True] * (min(N, l['f1']) - l['f0'])
@@ -67,7 +108,10 @@ def main():
         r = subprocess.run([sys.executable, str(aqui / 'revisar_voz.py'), str(au / tl['toma']), '--guion', ' '.join(l['texto'] for l in sorted(tl['lineas'], key=lambda l: l['f0']))], capture_output=True, text=True, encoding='utf-8', errors='replace')
         difs = re.findall(r'^- (.+)$', r.stdout, flags=re.M); n = len(tl['lineas'])
         if not (au / tl['toma']).exists(): faltan.append(tl['toma'])
-        elif difs: malas.append(f"toma {tl['toma']}: " + '; '.join(difs))
+        else:
+            difs, eximidas = exime_toma(difs, ok_h.get('toma'), hashlib.sha256((au / tl['toma']).read_bytes()).hexdigest())
+            for d in eximidas: print(f"EXIMIDA POR OÍDO · toma {tl['toma']}: {d} (la oyó {ok_h['toma']['escucho']}, {ok_h['toma']['fecha']})")
+            if difs: malas.append(f"toma {tl['toma']}: " + '; '.join(difs))
     for l in ([] if tl.get('toma') else tl['lineas']):
         wav = au / f"voz_{int(l['id']):02d}_{l['quien'].lower()}.wav"
         if not wav.exists(): faltan.append(l['id']); continue

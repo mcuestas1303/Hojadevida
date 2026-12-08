@@ -24,7 +24,27 @@ def main():
             visto = any(texto in l for l in malas); ok = ok and visto
             print(('SIGUE VIENDO · ' if visto else 'NO LO VE · ') + f"{caso.parent.name}: {texto}")
     t_ok, t_n = tolerancias(aqui); ok = ok and t_ok
+    v_ok, v_n = exenciones_de_voz(aqui); ok = ok and v_ok; t_n += v_n
     print(f"PRUEBA DE CONTROLES: {'PASA' if ok else 'NO PASA'} ({n} casos fallidos, {t_n} casos de tolerancia)"); sys.exit(0 if ok else 1)
+
+
+def exenciones_de_voz(aqui):
+    """La exención por oído de una toma y la excepción con nombre de una línea corta valen solo para lo que nombran (Motor, 2026-12-08)."""
+    sys.path.insert(0, str(aqui)); import control_de_voz as cv
+    D1, D2 = "SOBRA: «they're»", 'CAMBIA: guion «laniakea» → se oye «lenny ikayah»'
+    oido = {'sha256': 'a' * 64, 'escucho': 'dueño', 'fecha': '2026-12-08', 'diferencias': [D1, D2]}
+    exc = lambda e: cv.excepciones({'tramos': [{'voz': {'linea': 18, 'excepcion_linea_minima': e}}]})
+    pruebas = [
+        ('oído: la misma toma y las mismas palabras quedan eximidas', cv.exime_toma([D1, D2], oido, 'a' * 64)[0] == []),
+        ('oído: con otro sha (otra toma) no exime', cv.exime_toma([D1, D2], oido, 'b' * 64)[0] == [D1, D2]),
+        ('oído: otra palabra no queda eximida', cv.exime_toma([D1, 'CAMBIA: guion «oort» → se oye «oot»'], oido, 'a' * 64)[0] == ['CAMBIA: guion «oort» → se oye «oot»']),
+        ('oído: sin quién la oyó o sin fecha no exime', cv.exime_toma([D1], {**oido, 'escucho': ''}, 'a' * 64)[0] == [D1] and cv.exime_toma([D1], {**oido, 'fecha': None}, 'a' * 64)[0] == [D1]),
+        ('oído: sin entrada «toma» no exime', cv.exime_toma([D1], None, 'a' * 64)[0] == [D1]),
+        ('línea corta: la excepción completa (motivo, decide, fecha) vale para su línea', list(exc({'motivo': 'm', 'decide': 'Motor', 'fecha': '2026-12-08'})) == ['18']),
+        ('línea corta: la excepción sin motivo, sin quién decide o sin fecha no vale', not exc({'motivo': '', 'decide': 'Motor', 'fecha': '2026-12-08'}) and not exc({'motivo': 'm', 'fecha': '2026-12-08'}) and not exc(True)),
+    ]
+    for nombre, bien in pruebas: print(('TOLERANCIA BIEN · ' if bien else 'TOLERANCIA ROTA · ') + nombre)
+    return all(b for _, b in pruebas), len(pruebas)
 
 
 def tolerancias(aqui):
