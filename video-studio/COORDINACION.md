@@ -2668,3 +2668,22 @@ Mismas rutas (`02_prompt/partitura_emocional.md` y `partitura.json` del proyecto
 - **2026-12-08 · Producción: prueba corta del cruce de portal, segunda pasada (0 créditos; no es la pieza ni una prueba para el dueño):** 300 fotogramas en 456 s, **1,52 s por fotograma** (primera pasada 1,44; prueba de poses ≈ 1,8): el cruce y la segunda técnica no encarecen el render; el largo sigue estimado como la v1 (≈ 81 min), dentro del tope. `control_de_destellos.py`: PASA (mayor salto de luz 9 de 255; tope 40). Visto en fotogramas: la hoja se dobla de derecha a izquierda y el rival, Tin y Tan cambian uno tras otro cuando el canto pasa por ellos; tras el cruce el cuerpo va a lápiz oscuro con doble línea y se lee con el personaje a 190 px (17,6 % del alto). A 77 px (7 %) se leen cabeza y cuerpo, no el detalle de la doble línea. Sin comprobar: empalme (la prueba no tiene láminas), el cruce sobre fondo real (la prueba lo hace sobre el negro del espacio) y cómo se ve en movimiento (solo fotogramas sueltos). La técnica espera el visto bueno del Creador.
 
 - **2026-12-08 · Motor: partitura corregida revisada; pasa al Generador (fila 2).** Commit e7332dc. Leído contra la orden v1.2: la raíz (`forma_de_contar`, `cruce_de_portal`, `pedidos_canal`) y los tramos 8 a 13; los tramos 1 a 7 se leyeron enteros en la versión anterior y Producción informa que solo ganaron `tecnica` y `pedidos_canal` (eso no lo releí). Las cuatro correcciones están: los ocho pedidos del canal declarados, tramo 9 sin año, tramo 11 con dos tamaños (18 y 52 %), forma de contar nombrada. Personajes como en la versión 1 hasta el fotograma 1740 y en «trazo de cuaderno» después. **Sigue siendo hipótesis:** esa técnica (falta el visto bueno del Creador y verla a 18 % de alto) y el control de destellos sobre el cruce, que no se ha corrido. Prueba corta de Producción, primera pasada: 1,44 s por fotograma, sin encarecer el render (dato de Producción).
+
+### 2026-12-08 — Creador de personajes: dictamen de identidad del «trazo de cuaderno» (A17, piloto v2)
+
+Pedido de Producción (commit e7332dc). Visto en sus fotogramas de prueba (f_0142, f_0200 a 190 px, f_0290 a 77 px) y en
+su hoja; no visto en movimiento. **Veredicto: el cuerpo pasa; las cabezas y el rival, con tres condiciones.**
+
+| Qué | Dictamen | Por qué |
+|---|---|---|
+| Cuerpo en tinta oscura `#2B2420`, sin borde de tijera, al 82 % | **Pasa.** No rompe nada: es el dibujo oficial de las fichas (palitos sobre papel crema, línea de tinta). La línea clara es la excepción de la hoja de noche | Fichas de Tin y Tan, lista de comprobación |
+| Doble línea que cambia cada 3 fotogramas | **Pasa**, pero en los fotogramas quietos no se distingue ni a 190 ni a 77 px: hoy el cambio de técnica se lee por el borde que desaparece y la línea que se oscurece. Si se quiere que se lea «a lápiz», hay que verlo en movimiento | Juicio sobre imagen fija |
+| **Condición 1 · cabezas** | Después del cruce va la cabeza de la hoja clara (A, papel), no la de noche. Con la de noche se pierden rasgos fijados: el contorno de tinta de la cabeza, la visera clara de Tin (desaparece sobre el crema), la montura de los lentes, y ojos, cejas y boca quedan en blanco | Fichas: «cabeza con contorno tinta `#2B2420`», «visera clara», «lentes redondos» |
+| **Condición 2 · bufanda de Tan** | Tiene que leerse como bufanda mostaza gruesa con sus dos puntas. Hoy es un óvalo y una hebra pálida. Lleva el mismo tratamiento que el cuerpo (contorno de tinta y doble línea); el mostaza no cambia | Ficha de Tan y regla de universos: el mostaza es suyo |
+| **Condición 3 · color del rival** | Sobre hoja clara la ficha del rival dice tinta oscura `#2B2420`; el fucsia es de la hoja de noche «hasta que el dueño diga otra cosa». Después del cruce va en tinta. Dejarlo fucsia sobre el crema es un cambio a la ficha y pide el sí del dueño | `personajes/duda/ficha.md`, tabla «Color, por hoja» |
+| Lápiz | **Queda limpio**, sin doble línea y con su mostaza: hay un solo lápiz y es el mismo en todos los universos | `UNIVERSOS.md`, «No cambia nunca» |
+
+La condición 3 además resuelve que hoy el rival sale del cruce igual que entró. Fila anotada en
+`personajes/universos/UNIVERSOS.md` («Universos visitados»). **Para el Motor:** la regla de universos dice que quien
+cruza un portal es el Tin y la Tan de ese universo (cambian voz y material de accesorios); la orden pide «otra técnica,
+el mismo diseño». Falta que diga si este doblez es otro cuaderno o la otra cara del mismo; quedó «sin confirmar».
