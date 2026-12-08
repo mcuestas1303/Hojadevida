@@ -97,6 +97,8 @@ def apariciones(carpeta, f0, f1, tope=0.0025, paso=14, margen=2, salto=1):
         for c in _j.load(open(carpeta / 'eventos.json', encoding='utf-8'))['medidas']['personajes']['contactos']:
             exentos.update(range(c['f'], c['f'] + 3))
         exentos.update(p['f0'] for p in _j.load(open(carpeta / 'eventos.json', encoding='utf-8'))['medidas'].get('planos', []))      # un corte de cámara cambia todo el cuadro: no es una aparición (misma regla que el punto 15 del control de personajes)
+        for j in _j.load(open(carpeta / 'eventos.json', encoding='utf-8'))['medidas'].get('jugadas', []):
+            if j.get('accion') == 'cruce': exentos.update(range(j['f0'], j['f1'] + 2))      # el cruce de portal (la hoja que se dobla, A17) es un barrido de cuadro entero y cada personaje se redibuja al pasar el canto: no es una aparición; su salto de luz lo mide el control de destellos (prueba del tramo 10, 2026-12-08)
     except Exception:
         pass
     for i, f in enumerate(fs):

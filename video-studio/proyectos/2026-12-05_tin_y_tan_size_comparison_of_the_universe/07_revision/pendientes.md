@@ -39,7 +39,7 @@ Las lee `herramientas/control_previo.py`. Una por línea; «bloquea» frena el s
 
 ## Versión 2 (2026-12-08)
 
-- [ ] bloquea · Antes del render largo: render corto del tramo 10 con su fondo real y sus láminas, y sobre él `control_de_destellos.py` y `control_empalme.py`; resultado al Motor. La prueba del cruce fue sobre el negro del espacio y sin láminas. (Motor, 2026-12-08)
+- [x] bloquea · Antes del render largo: render corto del tramo 10 con su fondo real y sus láminas, y sobre él `control_de_destellos.py` y `control_empalme.py`; resultado al Motor. La prueba del cruce fue sobre el negro del espacio y sin láminas. (Motor, 2026-12-08) Hecho el 2026-12-08: destellos y empalme PASA en la segunda pasada (doblez de 26 fotogramas; moneda por delante de la hoja); cambios bruscos en el tope (3 de 3), se mide otra vez en seco con la pieza.
 - [x] bloquea · Visto bueno del Creador de personajes a la técnica «trazo de cuaderno» de Tin, Tan y el rival después del cruce. (Producción, 2026-12-08) El cuerpo ya pasó; sus tres condiciones (cabezas de la hoja clara, bufanda, rival en tinta) están en el motor y en la partitura; falta que cierre con los fotogramas nuevos. Cerrado: el Creador dio PASA de identidad en imagen fija y su único arreglo (huecos del rival en el color de la hoja) quedó en el motor; en movimiento se mira en la prueba corta del tramo 10.
 - [ ] Tramo 13 (sujeto a 15 % del alto): animación y fotografía miran en su firma si la doble línea se lee; si no, se sube el tamaño o se engrosa el trazo, no se quita la técnica. (Motor, 2026-12-08)
 
