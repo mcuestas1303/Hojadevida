@@ -112,10 +112,10 @@ partitura, letra por letra. La jugada es la de la orden; Producción la baja a f
 - **Escenario:** espacio_cercano
 - **Encuadre:** sujeto al 38 % del alto del cuadro; bloque B1, fotogramas 165 a 375
 - **Cámara:** acompaña la acción; cortes más cortos (ritmo: acelera; intensidad 4 de 5; objetivo de 4 golpes de imagen por 10 s)
-- **Acción:** El rival se achica cada vez que un tamaño se puede sentir, y el primero se siente: dar la vuelta a la Tierra en avión. Jugadas de la orden: Tan: Tan coloca al rival con la mano; Tin: Tin, con la mano libre; la Tierra queda abajo. La imagen dice lo que la voz no: el rival, de su tamaño, saliendo despedido en el momento en que la Tierra queda abajo: la regla se ve cumplirse. Técnica: trazo con borde de tijera sobre fondo real o láminas. Pedidos del canal: A7, A16, A17, A18.
+- **Acción:** El rival retrocede cada vez que un tamaño se puede sentir, y el primero se siente: dar la vuelta a la Tierra en avión. Jugadas de la orden: Tan: Tan coloca al rival con la mano; Tin: Tin, con la mano libre; la Tierra queda abajo. La imagen dice lo que la voz no: el rival, de su tamaño, retrocediendo con cada golpe en el momento en que la Tierra queda abajo: la regla se ve cumplirse en el mismo tramo. Técnica: trazo con borde de tijera sobre fondo real o láminas. Pedidos del canal: A7, A16, A17, A18.
 - **De fondo (guiños; nunca en voz, subtítulo, tarjeta, título ni descripción; sin marca, logotipo ni nombre; no reciben golpes):** telescopio dorado de espejo hexagonal, lejos, tercio superior derecho, lejos, a la vista de f305 a f365 (45 fotogramas o más), en el plano el del despegue.
 - **Tamaño del rival:** de_su_tamano (≈ 1,25)
-- **Audio:** Tan, línea 2 (playful, conspiratorial): "That scribble shrinks whenever you can feel a size." · Tin, línea 3 (confident, punchy): "Earth by passenger jet, nonstop: almost two days to fly around."
+- **Audio:** Tan, línea 2 (playful, conspiratorial): "That scribble backs off whenever you can feel a size." · Tin, línea 3 (confident, punchy): "Earth by passenger jet, nonstop: almost two days to fly around."
 - **Referencia:** —
 
 ### Toma 3 — Paso de Marte: la apuesta
