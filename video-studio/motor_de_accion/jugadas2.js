@@ -396,7 +396,7 @@ export function banco2(m, ids = ['tin', 'tan', 'duda']) {
   // ------------------------------------------------------------ LÁMINAS sueltas: lo real («donde estamos») y lo dibujado («la comparación que se pone al lado»), orden del Motor, sección 13.
   //   pos(f) → [x, y] y tam(f) → ancho en el mundo; las pone el guion. El paso de un tipo a otro pide un gesto declarado: gesto(q, f0, f1). Lo juzga control_de_personajes.py.
   const LAMINAS = [], GESTOS = [];
-  const lamina = ({ nombre, imagen: im0, tipo = 'dibujado', pos: pl, tam, z = -2.4, niveles = [0.16, 1.19], mascara = 0.6 }) => {
+  const lamina = ({ nombre, imagen: im0, tipo = 'dibujado', pos: pl, tam, z = -2.4, niveles = [0.16, 1.19], mascara = 0.6, orden = null }) => {          // orden: para un objeto que va por delante de la hoja del cuaderno (la moneda tras el cruce); sin él, la lámina queda detrás de la hoja
     // lo real se suma como luz sobre el negro: se le corta el punto negro y se funde el borde a negro, para que no se vea el recuadro de la imagen (motor 9g)
     const imagen = tipo !== 'real' ? im0 : m.lienzo(1024, Math.round(1024 * im0.height / im0.width), g => {
       const W = 1024, H = Math.round(1024 * im0.height / im0.width); g.drawImage(im0, 0, 0, W, H);
@@ -407,7 +407,7 @@ export function banco2(m, ids = ['tin', 'tan', 'duda']) {
     });
     const { THREE, escena } = m, tex = new THREE.Texture(imagen); tex.colorSpace = THREE.SRGBColorSpace; tex.needsUpdate = true;
     const malla = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.MeshBasicMaterial({ map: tex, transparent: true, depthWrite: false, blending: tipo === 'real' ? THREE.AdditiveBlending : THREE.NormalBlending }));
-    malla.visible = false; malla.renderOrder = -6 - LAMINAS.length; escena.add(malla);
+    malla.visible = false; malla.renderOrder = orden ?? (-6 - LAMINAS.length); escena.add(malla);
     const l = { nombre, tipo, malla, visto: [], entra: null, sale: null, vmax: [0, 0], rapidos: [], sobre: [], color: null }; LAMINAS.push(l);
     try { const cc = document.createElement('canvas'); cc.width = cc.height = 32; const gc = cc.getContext('2d', { willReadFrequently: true }); gc.drawImage(imagen, 0, 0, 32, 32); const dd = gc.getImageData(8, 8, 16, 16).data; let s = [0, 0, 0], nn = 0; for (let i = 0; i < dd.length; i += 4) { const al = dd[i + 3] / 255; s[0] += dd[i] * al; s[1] += dd[i + 1] * al; s[2] += dd[i + 2] * al; nn++; } if (nn) l.color = s.map(v => Math.round(v / nn)); } catch (e) {}      // color medio del centro: el control cruza con él el fucsia del rival
     let _pa = null, _pa0 = false;          // _pa0: ya existía (encendida) antes de asomar al cuadro
