@@ -7,6 +7,8 @@
 
 | Archivo | Qué es | Tamaño | Nota |
 |---|---|---|---|
+| `moneda.png` | La galaxia vuelta moneda (remate del piloto v2): canto estriado, un aro y una espiral de dos brazos; sin cifra, letras ni cara. **Sin borde de tijera** (va después del cruce) | 1024 × 1024 | En la mano mide ≈ 0,62 R de cabeza (`bancos/pose/emociones.json`, `GES-tan-E10-3`) |
+| `caminante_1.png` … `caminante_4.png` | Pictograma a lápiz que camina, sin cara ni color: **no es un personaje**. Cuatro claves de marcha; la 1 y la 3 se ven iguales (es simétrico). Sin borde | 512 × 768 | Se usa pequeño, sobre la distancia dibujada |
 | `tierra.png`, `marte.png`, `jupiter.png`, `sol.png`, `estrella_gigante.png` | Discos planos con línea de lápiz y borde de tijera | 1024 × 1024; el disco mide 956 px | Diámetros reales y razones en `escalas.json`. Se componen «lado a lado» en el motor |
 | `nube_de_oort.png` | Cáscara de 1 500 puntos alrededor de un sol diminuto | 2048 × 2048 | En crema, para el negro. De puntos porque nunca se ha observado. Sin borde |
 | `grupo_local.png` | Dos espirales grandes, una menor y unas cuarenta enanas como puntos | 3840 × 2160 | Esquema; **no está a escala** ni cada punto es una galaxia con nombre. Sustituye a la imagen de Commons, que no era apta |

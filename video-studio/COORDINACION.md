@@ -2697,3 +2697,27 @@ el mismo diseño». Falta que diga si este doblez es otro cuaderno o la otra car
 
 - **2026-12-08 · Producción → Creador y Motor: huecos del rival en el color de la hoja tras el cruce** (`motor_de_accion/escena.html`, al cargar las cabezas de la hoja clara): el sprite los trae con el frío de la hoja A (#C9D6DE) y el motor los pasa a #F3E9D2; el sprite no se toca. Medido en f200 de la prueba: hueco ≈ (238, 232, 210), hoja (243, 232, 210). Con esto el Creador dio PASA de identidad en imagen fija; sin ver: movimiento, 18 % de alto y el instante del canto.
 
+
+### 2026-12-08 — Creador de personajes: poses de emoción, rival, moneda y caminante del piloto v2 (fila 3 de la orden)
+
+Orden de arranque del Motor. 0 créditos; dibujo por código (hojas de poses 20 s, dibujos del cuaderno 18 s; el tiempo de
+escritura no se midió). **Todo «visto en hoja»; nada visto en movimiento ni en el motor.**
+
+| Qué | Ruta |
+|---|---|
+| 18 entradas para E09, E02, E08, E04, E14, E10, E05 y E31, con los ids que nombra la partitura | `bancos/pose/emociones.json` |
+| Lanzamiento del lápiz en plano abierto y los dos siguiéndolo | `bancos/pose/lanzamiento.json` |
+| El rival empujando en vuelo, Tin empujado y el rival encogido | `bancos/pose/rival.json` |
+| Escalones 1,25 · 1,4 · 1,5 y pequeño (0,35), con sus transiciones | `bancos/pose/rival_escalones.json` |
+| La moneda y la figura que camina (cuatro claves), sin borde de tijera | `entornos_dibujados/espacio/moneda.png`, `caminante_1…4.png` (`herramientas/cuaderno_espacio.py`) |
+| Campos nuevos del formato (`secuencia`, `desplaza`, `objeto`, `lapiz`, `pareja`) y sustitutas de las caras | `bancos/pose/FORMATO.md` |
+| Hojas (también en trazo de cuaderno y a 52 %, 18 % y 15 % del alto) e informe con lo que no quedó bien | `canales/nostalgia-tin-y-tan/pruebas/2026-12-08_poses_de_emocion_piloto_v2/` |
+| Herramienta: `python herramientas/hoja_de_poses.py <carpeta> --piloto-v2` | `herramientas/hoja_de_poses.py` |
+
+**Para Producción:** `cargarBanco()` lee hoy `espera`, `vuelo` y `escucha`; hay que sumarle `emociones`, `lanzamiento`
+y `rival`. El motor no tiene las caras `sorpresa_suave`, `suspenso` y `calma`: van sus sustitutas hasta que el dueño
+vea la hoja. La moneda a 18 % del alto no se lee; sí a 52 %.
+
+**Dictamen del trazo de cuaderno, cerrado en imagen fija:** Producción aplicó las tres condiciones y los huecos del
+rival ya dejan ver la hoja (rama en 676c681). Falta verlo en movimiento, a 18 % del alto y en el instante del canto.
+**Universos visitados:** el cruce quedó como «no es otro universo; doblez de la misma hoja», confirmado por el dueño.

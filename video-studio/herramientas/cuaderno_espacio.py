@@ -291,6 +291,45 @@ ESCALAS = {
 }
 
 
+def moneda(ruta, lado=1024):
+    """La galaxia vuelta moneda (remate del piloto del universo). Sin borde de tijera: va después del cruce, a lápiz sobre la hoja.
+    Sin cifra, sin letras, sin cara: canto, un aro y una espiral de dos brazos."""
+    h = Hoja(lado, lado, semilla=11)
+    c, r = lado / 2, lado / 2 - 40
+    h.disco(c, c, r, PAPEL, 16)
+    h.trazo([(c + r * .86 * math.cos(a / 60 * 2 * math.pi), c + r * .86 * math.sin(a / 60 * 2 * math.pi)) for a in range(61)], 7, GRIS)
+    for k in range(48):                                           # el canto estriado
+        a = k / 48 * 2 * math.pi
+        h.trazo([(c + r * .9 * math.cos(a), c + r * .9 * math.sin(a)), (c + r * .97 * math.cos(a), c + r * .97 * math.sin(a))], 4, GRIS)
+    for brazo in (0, math.pi):
+        h.trazo([(c + r * .7 * (t / 40) * math.cos(.5 + brazo + t / 40 * 3.9), c + r * .7 * (t / 40) * math.sin(.5 + brazo + t / 40 * 3.9)) for t in range(41)], 15, TINTA)
+    h.disco(c, c, r * .1, TINTA, 0)
+    return h.sale(ruta, borde=0)
+
+
+def caminante(carpeta):
+    """La figura que cruza la distancia paso a paso: un pictograma a lápiz, sin cara ni color; no es un personaje.
+    Cuatro claves de un ciclo de marcha (contacto, paso, contacto con la otra pierna, paso), de perfil y hacia la derecha."""
+    claves = [(26, -26, -24, 24), (6, -8, -4, 6), (-26, 26, 24, -24), (-8, 6, 6, -4)]         # muslo delante, muslo atrás, brazo delante, brazo atrás (grados)
+    rodilla = [(-6, -30), (-34, -4), (-30, -6), (-4, -34)]
+    salen = []
+    for i, ((m1, m2, b1, b2), (r1, r2)) in enumerate(zip(claves, rodilla), 1):
+        h = Hoja(512, 768, semilla=20 + i)
+        cad = (256, 430 + (10 if i % 2 == 0 else 0))
+        cue = (cad[0] + 14, cad[1] - 190)
+        pt = lambda o, a, l: (o[0] + math.sin(math.radians(a)) * l, o[1] + math.cos(math.radians(a)) * l)
+        for m, rd in ((m2, r2), (m1, r1)):
+            k = pt(cad, m, 120); p = pt(k, m + rd, 125)
+            h.trazo([cad, k, p, (p[0] + 34, p[1] + 2)], 13, TINTA)
+        h.trazo([cad, cue], 13, TINTA)
+        for b in (b2, b1):
+            c1 = pt((cue[0], cue[1] + 26), b, 82); c2 = pt(c1, b + 26, 78)
+            h.trazo([(cue[0], cue[1] + 26), c1, c2], 12, TINTA)
+        h.disco(cue[0] + 6, cue[1] - 66, 62, CREMA, 13)
+        salen.append((f"caminante_{i}.png", h.sale(carpeta / f"caminante_{i}.png", borde=0)))
+    return salen
+
+
 def contacto(ruta, piezas):
     """Hoja de revisión sobre el negro del espacio, cada pieza a 420 px de ancho como mucho."""
     cols, cel = 4, 460
@@ -312,6 +351,7 @@ def main():
         (g, "telescopio_hexagonal.png", telescopio), (g, "sonda_disco.png", sonda),
         (e, "tierra.png", tierra), (e, "marte.png", marte), (e, "jupiter.png", jupiter), (e, "sol.png", sol), (e, "estrella_gigante.png", estrella),
         (e, "nube_de_oort.png", nube_de_oort), (e, "grupo_local.png", grupo_local), (e, "laniakea.png", laniakea))]
+    piezas += [("moneda.png", moneda(e / "moneda.png"))] + caminante(e)
     (e / "escalas.json").write_text(json.dumps(ESCALAS, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     contacto(e / "hoja_de_revision.jpg", piezas)
     for n, p in piezas:

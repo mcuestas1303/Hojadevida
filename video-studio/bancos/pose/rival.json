@@ -1,0 +1,174 @@
+[
+ {
+  "id": "POS-rival-empuja-vuelo-carga",
+  "para": [
+   "duda"
+  ],
+  "emocion": null,
+  "intensidad": null,
+  "pose": {
+   "t": 58,
+   "c": -30,
+   "aF": [
+    112,
+    170
+   ],
+   "aB": [
+    104,
+    164
+   ],
+   "lF": [
+    -60,
+    -80
+   ],
+   "lB": [
+    -80,
+    -96
+   ],
+   "col": 8,
+   "est": 0.96
+  },
+  "cara": null,
+  "ciclo": null,
+  "nota": "El rival estorba en pleno vuelo (paso de Marte): recoge los dos brazos. Es el empujaCarga del motor tendido.",
+  "estado": "visto en hoja",
+  "firmas": [],
+  "tamano_px": {
+   "minimo_del_personaje": 150,
+   "cuadro": 1080
+  }
+ },
+ {
+  "id": "POS-rival-empuja-vuelo",
+  "para": [
+   "duda"
+  ],
+  "emocion": null,
+  "intensidad": null,
+  "pose": {
+   "t": 74,
+   "c": -36,
+   "aF": [
+    86,
+    90
+   ],
+   "aB": [
+    76,
+    82
+   ],
+   "lF": [
+    -76,
+    -84
+   ],
+   "lB": [
+    -88,
+    -94
+   ],
+   "col": -6,
+   "lar": {
+    "aF": 1.4,
+    "aB": 1.4
+   },
+   "mano": {
+    "aF": "abierta",
+    "aB": "abierta"
+   }
+  },
+  "cara": null,
+  "ciclo": null,
+  "nota": "Empuja con las dos manos abiertas, sin estrella ni gotas. Empuja a Tin en el cuerpo, nunca en el lápiz.",
+  "estado": "visto en hoja",
+  "firmas": [],
+  "tamano_px": {
+   "minimo_del_personaje": 150,
+   "cuadro": 1080
+  },
+  "secuencia": [
+   [
+    "POS-rival-empuja-vuelo-carga",
+    8
+   ],
+   [
+    "POS-rival-empuja-vuelo",
+    6
+   ]
+  ]
+ },
+ {
+  "id": "POS-recibe-empuje-vuelo",
+  "para": [
+   "tin"
+  ],
+  "emocion": null,
+  "intensidad": null,
+  "pose": {
+   "t": 48,
+   "c": -30,
+   "aF": [
+    16,
+    50
+   ],
+   "aB": [
+    -20,
+    30
+   ],
+   "lF": [
+    -46,
+    -14
+   ],
+   "lB": [
+    -70,
+    -56
+   ],
+   "col": 16
+  },
+  "cara": "sorpresa",
+  "ciclo": null,
+  "nota": "Tin, sacado de su línea de vuelo: se encoge un poco y gira; el lápiz no se suelta. Lo recoloca Tan.",
+  "estado": "visto en hoja",
+  "firmas": [],
+  "tamano_px": {
+   "minimo_del_personaje": 150,
+   "cuadro": 1080
+  }
+ },
+ {
+  "id": "POS-rival-encogido",
+  "para": [
+   "duda"
+  ],
+  "emocion": null,
+  "intensidad": null,
+  "pose": {
+   "t": 22,
+   "c": 22,
+   "aF": [
+    30,
+    122
+   ],
+   "aB": [
+    20,
+    112
+   ],
+   "lF": [
+    62,
+    -40
+   ],
+   "lB": [
+    40,
+    -62
+   ],
+   "col": 20,
+   "est": 0.9
+  },
+  "cara": null,
+  "ciclo": null,
+  "nota": "Tras el remate: recogido sobre sí mismo, quieto. Es la pose del estado pequeño.",
+  "estado": "visto en hoja",
+  "firmas": [],
+  "tamano_px": {
+   "minimo_del_personaje": 60,
+   "cuadro": 1080
+  }
+ }
+]

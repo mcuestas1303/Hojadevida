@@ -71,3 +71,22 @@ dice si le sirve antes de escribir la primera pose.
 - **Campo nuevo `tamano_px`** (pedido de Producción): `{"minimo_del_personaje": 150, "cuadro": 1080}` = alto mínimo del
   personaje, en píxeles de un cuadro de 1080, al que la pose o el ciclo se leen. Por debajo, se usa otra entrada.
 - **`amplitud` de un ciclo puede pasar de 1** (hasta el tope que diga la entrada): 1 son las claves tal como están.
+
+## Campos añadidos con las poses de emoción del piloto v2 (Creador, 2026-12-08)
+
+Archivos nuevos: `emociones.json`, `lanzamiento.json`, `rival.json` y `rival_escalones.json`.
+
+- **Ids `GES-<personaje>-Exx-n`** para lo que la partitura pide con ese nombre. `para` dice para quién vale de verdad:
+  `GES-tin-E02-4` y `GES-tin-E04-4` valen para los dos.
+- **`secuencia`**: `[[id, fotogramas], …]`, las claves en orden con lo que dura cada una (carga, aire, pose sostenida).
+- **`desplaza`**: cuánto se mueve el personaje durante la secuencia, en R (`x_R` negativo = hacia atrás; `y_R` = sube).
+- **`objeto`**: lo que lleva en una mano (`id`, `archivo`, `en` = mano, `diametro_R`).
+- **`lapiz`**: `"aF"`, `"aB"` o `null`. Si falta, Tin lo lleva en `aF` y Tan no lo lleva.
+- **`pareja`**: pose que va junto a otra (`con`, `separacion_R`, `desfase_f`).
+- **`para: ["duda"]`**: poses del rival, con las mismas claves del esqueleto 2. Sus tamaños van aparte, en
+  `rival_escalones.json` (`veces` = su alto entre el de Tin de pie).
+- **Caras nuevas** (`sorpresa_suave`, `suspenso`, `calma`): viven en `herramientas/hoja_de_poses.py` (`CARAS_NUEVAS`)
+  hasta que el dueño vea la hoja. **El motor no las tiene:** mientras tanto, `sorpresa_suave` → `sorpresa`,
+  `suspenso` → `concentrado`, `calma` → `feliz`.
+- La hoja se saca con `python herramientas/hoja_de_poses.py <carpeta> --piloto-v2`.
+
