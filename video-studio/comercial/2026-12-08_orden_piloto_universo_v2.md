@@ -151,6 +151,12 @@ fotogramas, 0 créditos, ≈ 10 min) para medir el tiempo por fotograma; no es u
 - **Recortes 008 y 009** (abren con una referencia hacia atrás): manda el video largo; su voz no se toca por los
   recortes. Si sueltos no se entienden, empiezan una línea antes o no se cortan.
 
+- **Línea del tramo 2 («…shrinks whenever you can feel a size»): cambia.** El rival no cambia de tamaño hasta el tramo
+  5, y una promesa dicha en el segundo 6 que la imagen no paga hasta el tramo 8 se lee como error. El verbo tiene que
+  ser lo que se ve en ese mismo tramo (cede, retrocede). La escriben el director creativo y el Generador; la voz no
+  está generada. **Recortes 008 y 009: no se cortan.** Ningún recorte se corta antes de tener el largo medido.
+  Duración vigente de la partitura: 2607 fotogramas (86,9 s), cruce en el fotograma 1755.
+
 **Lo que el Motor contestó sobre la partitura (2026-12-08):**
 
 - **Cantidades en los subtítulos:** vale escribirlas con letras. Los subtítulos tienen que traducir la voz (regla del
