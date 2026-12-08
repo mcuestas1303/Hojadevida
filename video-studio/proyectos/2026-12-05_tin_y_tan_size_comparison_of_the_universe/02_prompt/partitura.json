@@ -12,7 +12,7 @@
  "cruce_de_portal": {
   "tramo": 10,
   "de": "real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón que Tan saca; Tin, Tan y el rival como en la versión 1, sin tocar: trazo de palitos con borde de tijera (recorte blanco fino alrededor)",
-  "a": "cuaderno dibujado: mundo a lápiz sobre la hoja; Tin, Tan y el rival en trazo de cuaderno: la misma figura sin borde de tijera, a lápiz sobre la hoja, con doble línea que tiembla un poco; mismo diseño (forma, colores, proporciones, cabezas). Hipótesis: técnica en prueba en el motor, pendiente del visto bueno del Creador de personajes y de verla al 18 % de alto",
+  "a": "cuaderno dibujado: mundo a lápiz sobre la hoja; Tin, Tan y el rival en trazo de cuaderno: la misma figura sin borde de tijera, a lápiz sobre la hoja, con doble línea que tiembla un poco; mismo diseño (forma, proporciones); cabezas de la hoja clara (contorno de tinta, visera y lentes visibles), no las de noche; la bufanda de Tan también en trazo de cuaderno, con contorno de tinta y su mostaza; el lápiz de Tin queda limpio; el rival en tinta oscura #2B2420 sobre la hoja clara, como dice su ficha (el fucsia es solo de antes del cruce). El cuerpo en trazo de cuaderno tiene el visto bueno del Creador de personajes; queda como hipótesis solo que la doble línea se lea en movimiento y al 15 % de alto",
   "quienes_cruzan_a_la_vista": [
    "rival",
    "tin",
@@ -20,10 +20,14 @@
   ],
   "orden": "el que dé su posición: la hoja se dobla de derecha a izquierda y cada uno cambia cuando el canto pasa por él",
   "personajes_antes": "como en la versión 1, sin tocar: trazo de palitos con borde de tijera",
-  "personajes_despues": "trazo de cuaderno: sin borde de tijera, a lápiz, doble línea que tiembla un poco",
-  "estado_del_trazo_de_cuaderno": "hipótesis: en prueba en el motor; pendiente del visto bueno del Creador de personajes y de verlo al 18 % de alto",
+  "personajes_despues": "trazo de cuaderno: sin borde de tijera, a lápiz, doble línea que tiembla un poco; cabezas de la hoja clara (contorno de tinta, visera y lentes visibles), no las de noche; la bufanda de Tan también en trazo de cuaderno, con contorno de tinta y su mostaza; el lápiz de Tin queda limpio; el rival en tinta oscura #2B2420 sobre la hoja clara, como dice su ficha (el fucsia es solo de antes del cruce)",
+  "rival_color": {
+   "antes": "fucsia #FF2BD6",
+   "despues": "tinta oscura #2B2420"
+  },
+  "estado_del_trazo_de_cuaderno": "El cuerpo en trazo de cuaderno tiene el visto bueno del Creador de personajes; queda como hipótesis solo que la doble línea se lea en movimiento y al 15 % de alto",
   "cambia": "cómo están dibujados el mundo y los personajes",
-  "no_cambia": "el diseño de los personajes: forma, colores y proporciones",
+  "no_cambia": "el diseño de los personajes: forma y proporciones; Tin y Tan conservan sus colores",
   "como": "doblez de la hoja, sin luz ni destello",
   "nota": "objetivo; el fotograma final sale de la toma de voz"
  },
@@ -104,7 +108,7 @@
     12,
     13
    ],
-   "como": "Un solo cruce, en f1740 (tramo 10): Tan dobla la hoja y Tin, Tan y el rival cambian de técnica a la vista cuando el canto de la hoja pasa por cada uno (de derecha a izquierda: rival, Tin, Tan, o el orden que dé su posición): entran como en la versión 1 (trazo de palitos con borde de tijera) y salen en trazo de cuaderno, sin cambiar de diseño. El trazo de cuaderno es hipótesis pendiente del Creador. Cada tramo nombra la técnica del mundo y de los personajes"
+   "como": "Un solo cruce, en f1740 (tramo 10): Tan dobla la hoja y Tin, Tan y el rival cambian de técnica a la vista cuando el canto de la hoja pasa por cada uno (de derecha a izquierda: rival, Tin, Tan, o el orden que dé su posición): entran como en la versión 1 (trazo de palitos con borde de tijera) y salen en trazo de cuaderno, sin cambiar de diseño: cabezas de la hoja clara, bufanda de Tan en trazo con su mostaza, lápiz de Tin limpio y rival en tinta oscura #2B2420 (el fucsia es solo de antes del cruce). Hipótesis que queda: que la doble línea se lea en movimiento y al 15 % de alto. Cada tramo nombra la técnica del mundo y de los personajes"
   },
   "A18": {
    "tramos": [
@@ -851,11 +855,11 @@
     "GES-tan-E10-3 con la moneda dibujada en la mano abierta",
     "rival quieto en ≈ 1,25, atrás",
     "cruce de técnica por doblez de la hoja (el portal no está construido)",
-    "Tin, Tan y el rival en trazo de cuaderno (sin borde de tijera, doble línea que tiembla), con el mismo diseño: en prueba en el motor, falta el visto bueno del Creador y verla al 18 % de alto",
+    "Tin, Tan y el rival en trazo de cuaderno (sin borde de tijera, doble línea que tiembla), con cabezas de la hoja clara, bufanda de Tan en trazo y rival en tinta oscura #2B2420: falta comprobar que la doble línea se lea en movimiento y al 15 % de alto",
     "la transición de los tres al cruzar el doblez"
    ],
    "sujeto_alto_pct": 55,
-   "tecnica": "hasta f1740, real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón que Tan saca; Tin, Tan y el rival como en la versión 1, sin tocar: trazo de palitos con borde de tijera (recorte blanco fino alrededor). En f1740 la hoja se dobla de derecha a izquierda y cada uno cambia de técnica a la vista cuando el canto pasa por él. Desde ahí, cuaderno dibujado: mundo a lápiz sobre la hoja; Tin, Tan y el rival en trazo de cuaderno: la misma figura sin borde de tijera, a lápiz sobre la hoja, con doble línea que tiembla un poco; mismo diseño (forma, colores, proporciones, cabezas). Hipótesis: técnica en prueba en el motor, pendiente del visto bueno del Creador de personajes y de verla al 18 % de alto",
+   "tecnica": "hasta f1740, real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón que Tan saca; Tin, Tan y el rival como en la versión 1, sin tocar: trazo de palitos con borde de tijera (recorte blanco fino alrededor). En f1740 la hoja se dobla de derecha a izquierda y cada uno cambia de técnica a la vista cuando el canto pasa por él. Desde ahí, cuaderno dibujado: mundo a lápiz sobre la hoja; Tin, Tan y el rival en trazo de cuaderno: la misma figura sin borde de tijera, a lápiz sobre la hoja, con doble línea que tiembla un poco; mismo diseño (forma, proporciones); cabezas de la hoja clara (contorno de tinta, visera y lentes visibles), no las de noche; la bufanda de Tan también en trazo de cuaderno, con contorno de tinta y su mostaza; el lápiz de Tin queda limpio; el rival en tinta oscura #2B2420 sobre la hoja clara, como dice su ficha (el fucsia es solo de antes del cruce). El cuerpo en trazo de cuaderno tiene el visto bueno del Creador de personajes; queda como hipótesis solo que la doble línea se lea en movimiento y al 15 % de alto",
    "pedidos_canal": [
     "A16",
     "A17",
@@ -920,7 +924,7 @@
     52
    ],
    "sujeto_alto_nota": "primero abierto al 18 % (el remate, la escala, la cifra y la caminata); después la reacción de Tin y Tan al 52 %, durante el silencio de voz que sigue a la cifra",
-   "tecnica": "cuaderno dibujado: mundo a lápiz sobre la hoja; Tin, Tan y el rival en trazo de cuaderno: la misma figura sin borde de tijera, a lápiz sobre la hoja, con doble línea que tiembla un poco; mismo diseño (forma, colores, proporciones, cabezas). Hipótesis: técnica en prueba en el motor, pendiente del visto bueno del Creador de personajes y de verla al 18 % de alto",
+   "tecnica": "cuaderno dibujado: mundo a lápiz sobre la hoja; Tin, Tan y el rival en trazo de cuaderno: la misma figura sin borde de tijera, a lápiz sobre la hoja, con doble línea que tiembla un poco; mismo diseño (forma, proporciones); cabezas de la hoja clara (contorno de tinta, visera y lentes visibles), no las de noche; la bufanda de Tan también en trazo de cuaderno, con contorno de tinta y su mostaza; el lápiz de Tin queda limpio; el rival en tinta oscura #2B2420 sobre la hoja clara, como dice su ficha (el fucsia es solo de antes del cruce). El cuerpo en trazo de cuaderno tiene el visto bueno del Creador de personajes; queda como hipótesis solo que la doble línea se lea en movimiento y al 15 % de alto",
    "pedidos_canal": [
     "A5",
     "A6",
@@ -995,7 +999,7 @@
     "GES-tin-E31-3 y GES-tan-E31-3 (la misma pose desfasada 2 a 3 fotogramas, hombro con hombro)"
    ],
    "sujeto_alto_pct": 50,
-   "tecnica": "cuaderno dibujado: mundo a lápiz sobre la hoja; Tin, Tan y el rival en trazo de cuaderno: la misma figura sin borde de tijera, a lápiz sobre la hoja, con doble línea que tiembla un poco; mismo diseño (forma, colores, proporciones, cabezas). Hipótesis: técnica en prueba en el motor, pendiente del visto bueno del Creador de personajes y de verla al 18 % de alto",
+   "tecnica": "cuaderno dibujado: mundo a lápiz sobre la hoja; Tin, Tan y el rival en trazo de cuaderno: la misma figura sin borde de tijera, a lápiz sobre la hoja, con doble línea que tiembla un poco; mismo diseño (forma, proporciones); cabezas de la hoja clara (contorno de tinta, visera y lentes visibles), no las de noche; la bufanda de Tan también en trazo de cuaderno, con contorno de tinta y su mostaza; el lápiz de Tin queda limpio; el rival en tinta oscura #2B2420 sobre la hoja clara, como dice su ficha (el fucsia es solo de antes del cruce). El cuerpo en trazo de cuaderno tiene el visto bueno del Creador de personajes; queda como hipótesis solo que la doble línea se lea en movimiento y al 15 % de alto",
    "pedidos_canal": [
     "A8",
     "A16",
@@ -1047,7 +1051,7 @@
     "la hoja con su daño visible durante la rampa de alejamiento"
    ],
    "sujeto_alto_pct": 15,
-   "tecnica": "cuaderno dibujado: mundo a lápiz sobre la hoja; Tin, Tan y el rival en trazo de cuaderno: la misma figura sin borde de tijera, a lápiz sobre la hoja, con doble línea que tiembla un poco; mismo diseño (forma, colores, proporciones, cabezas). Hipótesis: técnica en prueba en el motor, pendiente del visto bueno del Creador de personajes y de verla al 18 % de alto",
+   "tecnica": "cuaderno dibujado: mundo a lápiz sobre la hoja; Tin, Tan y el rival en trazo de cuaderno: la misma figura sin borde de tijera, a lápiz sobre la hoja, con doble línea que tiembla un poco; mismo diseño (forma, proporciones); cabezas de la hoja clara (contorno de tinta, visera y lentes visibles), no las de noche; la bufanda de Tan también en trazo de cuaderno, con contorno de tinta y su mostaza; el lápiz de Tin queda limpio; el rival en tinta oscura #2B2420 sobre la hoja clara, como dice su ficha (el fucsia es solo de antes del cruce). El cuerpo en trazo de cuaderno tiene el visto bueno del Creador de personajes; queda como hipótesis solo que la doble línea se lea en movimiento y al 15 % de alto",
    "pedidos_canal": [
     "A8",
     "A16",
