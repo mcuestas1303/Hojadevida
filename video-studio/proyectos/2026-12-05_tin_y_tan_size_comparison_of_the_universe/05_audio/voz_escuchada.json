@@ -1,0 +1,12 @@
+{
+ "toma": {
+  "sha256": "d597522f822caff4c143bf50872d954e15ad9c6020f322efb03bcf7b470a88d0",
+  "escucho": "dueño",
+  "fecha": "2026-12-08",
+  "diferencias": [
+   "SOBRA: «they're»",
+   "CAMBIA: guion «laniakea» → se oye «lenny ikayah»"
+  ],
+  "nota": "Se le pidió oír «Voyager 1» dicho «one», «Laniakea», el «they're» de más y la línea 18 montada a 0,85, y se le preguntó «¿Aprobás la toma de voz tal como suena, o hay que rehacerla?». Respuesta textual del dueño: «Sí, la apruebo»."
+ }
+}
