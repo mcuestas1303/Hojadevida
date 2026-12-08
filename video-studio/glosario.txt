@@ -83,3 +83,13 @@ oort
 andrómeda
 # nombre propio de la sonda de la NASA (no se traduce)
 voyager
+# siglas de las fuentes y créditos de imagen del piloto TIN-EN-L-001 v2, tal como las escriben sus páginas: NSSDCA (archivo de datos de ciencia espacial de la NASA), ESO (Observatorio Europeo Austral), ESA (Agencia Espacial Europea), CSA (Agencia Espacial Canadiense), STScI (Instituto de Ciencia del Telescopio Espacial)
+nssdca
+eso
+esa
+csa
+stsci
+# WOH G64: nombre de catálogo de la estrella gigante de la parada 4 (ESO, 2024)
+woh
+# heliosfera en inglés: la burbuja del Sol; crédito «Earth and heliosphere: NASA's Scientific Visualization Studio»
+heliosphere

@@ -1,95 +1,50 @@
-# Dirección del video — Tin & Tan, piloto largo: «Size Comparison of the Universe»
+# Dirección del video — Tin & Tan, piloto largo, versión 2
 
-Dirección corta, a propósito: en el piloto se mide cuánto cuesta el paquete (`costos/sistematizacion.md` dice que la
-dirección era el paso más caro del Generador). Lo que antes se repetía aquí vive ahora en un solo sitio:
+**La dirección de la versión 2 es la partitura emocional** (`partitura_emocional.md` y `partitura.json`, del director
+creativo; decisión del dueño del 2026-12-07: la partitura reemplaza al perfil emocional). Ahí están, tramo por tramo,
+qué se comunica, la emoción y su intensidad, el ritmo, la voz con su estilo, la música y los efectos, el gesto, la
+imagen con el tamaño del sujeto y la medida que lo comprueba. Cada oficio firma su columna antes de producir. La
+dirección de la versión 1 está en `v1/direccion.md`; de ella sigue valiendo lo que la orden no cambia: color (dos
+neutros y el fucsia del rival como único acento), firma del lápiz, apertura y cierre en el tono plano, lo real y lo
+dibujado, licencias.
 
-| Qué | Dónde está |
-|---|---|
-| Guion, tarjetas, bloques, guiños, piezas y recortes (ejecutable) | `../receta.json` |
-| Tomas en prosa, estilo, texto en pantalla, restricciones | `prompt.md` |
-| Dato → jugada → consecuencia, apertura y cierre | `comercial/2026-12-05_orden_piloto_universo.md`, secciones 3 y 4 |
-| Emoción por elemento | `perfil_emocional.md` |
-| Objetivos y rúbrica | `ficha_tecnica.md` |
-| Coreografía por fotograma y sonido | Producción (campos `accion` y `sonido` de la receta) |
+## Guion de voz y subtítulos (P7 del paquete)
 
-## 1. Objetivo y público — director-creativo
+Un solo pedido con las 20 líneas, en este orden; por bloque si el servicio no lo devuelve entero. Voces: Tin = Puck,
+Tan = Kore. El estilo es el de la partitura, letra por letra. Los subtítulos traducen la voz; las cantidades van con
+letras porque la única cifra en pantalla es «≈ 20 km». Fuente de verdad: `../receta.json`, bloque `voz`.
 
-Entrar al Programa de socios lo antes posible (dueño, 2026-11-23). El piloto prueba el segundo peldaño: un largo 16:9
-que suma horas y cuatro recortes verticales que suman vistas y suscriptores y remiten al largo. Público: el que mide
-la API (mayoría hombres de 25 a 44 años; EE. UU. primero). No hay largo medido: este es la línea de base.
+| n | Bloque | Tramo | Quién | Estilo | Voz (inglés) | Subtítulo (español) |
+|---|---|---|---|---|---|---|
+| 1 | B1 | 1 | Tan | curious, leaning in | If our galaxy fit in your hand, how big is everything we can see? | Si nuestra galaxia cupiera en tu mano, ¿qué tan grande es todo lo que podemos ver? |
+| 2 | B1 | 2 | Tan | playful, conspiratorial | That scribble shrinks whenever you can feel a size. | Ese garabato se achica cada vez que puedes sentir un tamaño. |
+| 3 | B1 | 2 | Tin | confident, punchy | Earth by passenger jet, nonstop: almost two days to fly around. | La Tierra en avión de pasajeros, sin escalas: casi dos días para darle la vuelta. |
+| 4 | B1 | 3 | Tan | teasing, quick | Same jet, bigger planet: days or weeks? Place your bet. | Mismo avión, planeta más grande: ¿días o semanas? Haz tu apuesta. |
+| 5 | B1 | 4 | Tin | dry, amused | Weeks, not days, just to circle Jupiter one single time. | Semanas, no días, solo para rodear Júpiter una sola vez. |
+| 6 | B1 | 4 | Tan | impressed, rising | And the Sun? More than six months without ever landing. | ¿Y el Sol? Más de seis meses sin aterrizar nunca. |
+| 7 | B2 | 5 | Tin | cocky, expecting yes | Same jet, one lap around a giant star? Easy, right? | Mismo avión, una vuelta a una estrella gigante: fácil, ¿no? |
+| 8 | B2 | 5 | Tan | slow, stunned | You would not live long enough to finish one lap. | No vivirías lo suficiente para terminar una vuelta. |
+| 9 | B2 | 6 | Tin | determined, regrouping | It grew. So we need a new ruler: your own lifetime. | Creció. Entonces hace falta otra regla: tu propia vida. |
+| 10 | B2 | 6 | Tan | steady, storytelling | Born the day Voyager 1 launched? Almost thirty-five when it crossed here. | ¿Naciste el día que despegó la Voyager 1? Tendrías casi treinta y cinco años cuando cruzó por aquí. |
+| 11 | B2 | 7 | Tin | quiet, sober | No one alive today will watch that probe arrive. | Nadie que viva hoy verá llegar esa sonda. |
+| 12 | B2 | 7 | Tan | hushed, wondering | And this cloud out here? Nobody has ever seen it. | ¿Y esta nube de aquí afuera? Nadie la ha visto jamás. |
+| 13 | B3 | 8 | Tin | defiant, fired up | Then forget the probe. Let us ride a beam of light. | Entonces olvida la sonda. Viajemos en un rayo de luz. |
+| 14 | B3 | 8 | Tan | bold, landing it | Our galaxy still costs you over a thousand lifetimes. | Nuestra galaxia igual te cuesta más de mil vidas. |
+| 15 | B3 | 9 | Tin | fast, breathless | Past our neighbors, the Local Group; then Laniakea, the supercluster around us. | Más allá de nuestras vecinas, el Grupo Local; después Laniakea, el supercúmulo que nos rodea. |
+| 16 | B4 | 10 | Tan | slow, inviting | Last jump. Subscribe, then hold out your hand: this coin is our galaxy. | Último salto. Suscríbete y abre la mano: esta moneda es nuestra galaxia. |
+| 17 | B4 | 11 | Tin | slow, awed, quiet | Everything we can see: about twenty kilometers. Almost four hours on foot. | Todo lo que podemos ver: unos veinte kilómetros. Casi cuatro horas a pie. |
+| 18 | B4 | 12 | Tan | soft, settled | That's as far as we can see from Earth. | Hasta ahí alcanzamos a ver desde la Tierra. |
+| 19 | B4 | 12 | Tin | warm, smiling | We are small. And we are still part of it. | Somos pequeños. Y aun así somos parte de eso. |
+| 20 | B4 | 12 | Tan | bright, curious | So which of those sizes could you actually feel? | ¿Y cuál de esos tamaños pudiste sentir de verdad? |
 
-## 2. Emoción, arco y gancho — director-creativo
+El tramo 13 no lleva voz: silencio escrito de 6,9 s, con el sonido sin callar. «Voyager 1» es un nombre propio: es
+el único número que aparece en un subtítulo y no es una cifra.
 
-Curiosidad (pregunta en el primer segundo) → asombro que crece por escala (cada parada vuelve punto a la anterior) →
-tensión en la parada 6 (lo que nadie ha visto; el rival crece) → descarga en el combo de la 7 → vértigo tranquilo y
-silencio (la luz más antigua; el cuadro vuelve al tono del principio).
+## Qué se revisó a mano (ningún programa lo comprueba)
 
-Reglas del guion, que no se mueven:
-
-1. Tan pregunta en cinco palabras o menos; Tin responde en doce o menos. 22 líneas, 129 palabras.
-2. Tres cifras dichas (líneas 6, 10 y 15), una por bloque y ninguna en el último. Lo demás, en tarjeta.
-3. «Wider», nunca «bigger», para la estrella; «from the Sun» para la heliopausa; nunca «this is» sobre la ilustración
-   de la Vía Láctea; «mapped in 2014» para Laniakea; «from Earth» en la frase final.
-4. La línea 14 («Count the hits.») es de construcción: es la primera que se quita si la voz no cabe.
-5. El universo del canal se muestra, no se narra: ninguna línea explica la apertura ni el cierre.
-
-## 3. Cámara y luz — director-de-fotografia
-
-16:9 a todo lo ancho: los vuelos largos cruzan el cuadro. Razón de tamaño en pantalla entre paradas de 6 a 8 como
-mucho: la cifra real la dan la voz o la tarjeta, no la geometría. Personajes siempre sobre negro o sobre zona medida,
-nunca sobre la parte clara de una imagen integrada. Sin destello de lente ni brillo sobre los personajes. Nunca blanco
-puro a cuadro completo; como mucho 3 destellos por segundo.
-
-## 3b. Color con intención — director-de-fotografia (valida director-creativo)
-
-Dos neutros y un acento: negro del espacio y tinta clara `#F3E9D2` (personajes, tarjetas, y el tono plano que abre y
-cierra); acento único fucsia `#FF2BD6` (el rival: lo único que no pertenece al lugar, por eso se sigue con el ojo).
-Las imágenes integradas traen su propio color y por eso van reducidas, a medio cuadro o de inserto: el acento no
-compite. La Nube de Oort va en tinta y a puntos, nunca fucsia: es hipótesis, no rival. Se mide con `revisar_color.py`
-sobre el render; el contraste del rival sobre cada fondo integrado lo mide Producción (decide si la parada 10 se
-integra o se produce).
-
-## 4. Actuación y coreografía — director-de-animacion
-
-Canon de `personajes/JUGADAS.md`: Tan abre y coloca; Tin cierra con la mano libre; el rival estorba (empuja en la 2,
-aguanta en la 4, crece en la 6) y nunca remata; un solo remate, en la 10. Ocho momentos de golpe; en la 6 no hay.
-Estados al empezar y terminar cada bloque: en la receta. Poses de vuelo y las tres acciones nuevas del rival: hoja del
-Creador (`canales/nostalgia-tin-y-tan/pruebas/2026-12-05_piloto_universo_creador/`). El lápiz: Tan lo atrapa y se lo
-pasa a Tin a la vista (apertura); Tin lo lleva en vuelo y traza con él (parada 6); en cada frontera de corte hace el
-relevo por el aire (sección 9); desde la llamada lo lleva Tan, que lo lanza en el cierre.
-
-## 5. Sonido — disenador-de-sonido
-
-De Producción. Pedidos del guion: ninguna música ni efecto tapa una cifra dicha; silencio de voz desde el final de la
-línea 22; el plano final no lleva golpe ni subida.
-
-## 6. Montaje y salida — editor-de-video
-
-Un solo vuelo continuo; recortes según `recortes` de la receta. Cada recorte empieza en su primer fotograma con
-movimiento y con la pregunta de su primera línea en el primer segundo; los recortes 1 a 3 terminan en impacto o en
-pregunta abierta, el 4 termina con el cierre del largo.
-
-## 7. Entorno, ruta de producción y presupuesto — jefe-de-produccion
-
-Código, 0 créditos; piezas que se producen o se integran: tabla `piezas` de la receta; licencias en `../licencias.md`.
-
-## 8. Publicación y medición — director-creativo
-
-`../publicacion.md`. Se mide: retención y porcentaje visto del largo (primera línea de base), tráfico del largo que
-llega desde los recortes, suscriptores por pieza, y retención de cada recorte contra el short 4.
-
-## 9. Firma del lápiz, portada y control «se entiende solo»
-
-Firma: completa en el largo (apertura y cierre). En los recortes va «dentro de la acción» (`FIRMA_LAPIZ_BUMERAN.md`
-4.4; dueño, 2026-12-05): relevo del lápiz por el aire en cada frontera de corte, sin toma añadida (`firma_en_recortes`
-de la receta). Portada: dos renglones, «Size Comparison» / «of the Universe». Control: cada recorte
-se mira sin el resto; lo firma continuidad.
-
-## 10. Sin resolver (con de quién depende)
-
-| Qué | De quién depende |
-|---|---|
-| Medidas del relevo del lápiz en las fronteras de corte | Creador con Producción; se anotan en `FIRMA_LAPIZ_BUMERAN.md` 4.4 |
-| Parada 10: integrar o producir | Producción, con la medida de contraste |
-| Línea de crédito exacta de cada imagen integrada | Creador, al descargar cada recurso |
-| Publicar y cuándo | El dueño; lo ejecuta el Manager |
+- El estilo de cada línea de la receta es el de la partitura y está en inglés: copiado por programa, comprobado.
+- El texto de voz y los estilos no llevan secretos del universo ni datos personales: leído línea por línea.
+- Las equivalencias son las del anexo A de la orden; el Generador no calculó ninguna.
+- Dos equivalencias con número no van en líneas seguidas (3, 6, 10, 14 y 17).
+- **No cumple:** la escritura sin referencias hacia atrás en los recortes 008 («Same jet», línea 7) y 009 («Then
+  forget the probe», línea 13). El texto es de la partitura: lo decide el director creativo. No afecta al largo.

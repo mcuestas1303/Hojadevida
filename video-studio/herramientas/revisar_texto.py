@@ -184,6 +184,8 @@ def revisar_textos(textos, idiomas):
             antes = limpio[max(0, m.start() - 3):m.start()]
             if "≈" in antes or "~" in antes:
                 continue
+            if re.search(r"CC BY(-[A-Z]{2})*\s$", limpio[:m.start()]):
+                continue                       # versión de una licencia Creative Commons («CC BY 4.0»): es su nombre, no una cifra
             if any(num in c for c in citas):
                 avisos.append(f"{origen}: «{num}» dentro de una cita textual: se deja como en la fuente")
             else:
