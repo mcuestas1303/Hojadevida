@@ -79,6 +79,7 @@ ya visitado tiene que verse y sonar igual que la primera vez.
 | Video | Universo | Quién cruza | Qué se llevó o dejó cada uno | Estado |
 |---|---|---|---|---|
 | Short 6 (en producción; código según `registro_codigos.md`) | Lado B en collage | Tin, Tan y el rival | Cambió la técnica; **no cambiaron voz ni accesorios**: se escribió antes de esta regla | No se toca. Si hace falta explicarlo: fue el primer cruce y todavía eran ellos |
+| `TIN-EN-L-001` versión 2 (piloto, en producción) | Hoja del cuaderno en «trazo de cuaderno» (cruce por doblez de la hoja, tramo 10) | Tin, Tan y el rival | Cambia la técnica (sin borde de tijera, línea de lápiz repasada). **No cambian voz ni accesorios.** Sin confirmar por el Motor si cuenta como otro cuaderno o como la otra cara del mismo | Dictamen de identidad del Creador del 2026-12-08, con tres condiciones (`COORDINACION.md`) |
 
 ## Dónde toca la historia ya escrita
 

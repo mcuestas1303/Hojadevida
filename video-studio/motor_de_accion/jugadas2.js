@@ -382,7 +382,7 @@ export function banco2(m, ids = ['tin', 'tan', 'duda']) {
     if (avisos.length) console.error('ENCADENADO: ' + avisos.join(' | '));
     if (cruces.length) console.error('CLAVES CRUZADAS: ' + cruces.join(' | '));
     const todas = ['duda_0', 'duda_1', 'duda_2', 'duda_3', 'tin_concentrado', 'tin_eureka', 'tan_curiosidad', 'tin_curiosidad', ...caras];
-    return { porFotogramas: true, esqueleto2: true, FIN: N, velocidad: () => 1, reloj: () => 1, G, CAM: null, camara, HECHOS, caras: [...new Set(todas)], extra, sosten, cadaCuadro: (S, dS, f) => { for (const fn of CADA) fn(f); }, encara: true, pistas: true, respira: false };
+    return { claras: registro.some(r => r.accion === 'cruce'), porFotogramas: true, esqueleto2: true, FIN: N, velocidad: () => 1, reloj: () => 1, G, CAM: null, camara, HECHOS, caras: [...new Set(todas)], extra, sosten, cadaCuadro: (S, dS, f) => { for (const fn of CADA) fn(f); }, encara: true, pistas: true, respira: false };
   };
 
   // ------------------------------------------------------------ el rival crece (solo él): sube por escalones mientras nadie responde. `pasos` en escala del motor (tope 1,5 de Tin = 1,5 / rivalBase)

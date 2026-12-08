@@ -917,3 +917,15 @@ o cosntruir en loops para producción en masa».
 poner en bucle sin perder la calidad buscada.
 **Dónde quedó:** `costos/sistematizacion.md`, sección 7 (qué cambió, qué pasa a programa, qué bucles y con qué freno,
 qué no se toca y en qué orden lo propone el Motor).
+
+### 2026-12-08 — El cruce de portal del piloto es dentro del mismo cuaderno (dueño, al Motor)
+
+El Motor le preguntó si el cruce de portal del piloto TIN-EN-L-001 v2 vale como doblez dentro del mismo cuaderno o
+tiene que ser hacia otro universo. Textual: «Sí, mismo cuaderno».
+
+**Lectura del Motor (interpretación, no cita):** vale **para este piloto**: la hoja se dobla y Tin, Tan y el rival
+siguen siendo ellos (misma voz, mismos accesorios, mismo diseño), dibujados con otra técnica. No es una visita a otro
+universo. No cambia la regla general de los portales entre universos ni decide las voces de otros universos, que
+siguen pendientes; otro video que cruce a otro universo se le vuelve a preguntar.
+**Cómo aplicarlo:** orden `comercial/2026-12-08_orden_piloto_universo_v2.md`, sección 5b; el Creador lo cierra en su
+registro de universos visitados.
