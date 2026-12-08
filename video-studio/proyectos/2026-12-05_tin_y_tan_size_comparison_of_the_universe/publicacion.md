@@ -75,10 +75,10 @@ que contiene y el largo como «video relacionado». Ninguno nombra los guiños.
 
 | Código | Bloque (fotogramas) | Título (`revisar_titulo.py --formato short`) | Frase buscada | Portada | Primera línea | Renglones | Estado |
 |---|---|---|---|---|---|---|---|
-| `TIN-EN-S-007` | B1 (0–750) | How Big Is the Sun Compared to Earth? | how big is the sun compared to earth | Sun vs Earth / Facts, Checked | «If our galaxy fit in your hand…» | 1 a 3 | Se sostiene solo |
-| `TIN-EN-S-008` | B2 (750–1350) | Voyager 1: Where It Entered Interstellar Space | voyager 1 | Voyager 1 / Where It Crossed | «Same jet, one lap around a giant star?» | 4 a 6 | **No se corta** (decisión del Motor, 2026-12-08): no se sostiene suelto (`receta.json`, `suelto_aviso`) |
-| `TIN-EN-S-009` | B3 (1350–1710) | How Big Is the Milky Way? Wider Than You Think | how big is the milky way | Milky Way / How Wide? | «Then forget the probe…» | 7 a 9 | **No se corta** (decisión del Motor, 2026-12-08): no se sostiene suelto (`receta.json`, `suelto_aviso`) |
-| `TIN-EN-S-010` | B4 (1710–2607) | How Big Is the Universe If the Galaxy Is a Coin? | how big is the universe | Galaxy = a Coin / Universe = ? | «Last jump. Subscribe, then hold out your hand…» | 10 | Se sostiene solo; título nuevo, sin demanda medida. Título provisional: el Motor lo mide el 2026-12-10; no se publica antes |
+| `TIN-EN-S-007` | B1 (0–765) | How Big Is the Sun Compared to Earth? | how big is the sun compared to earth | Sun vs Earth / Facts, Checked | «If our galaxy fit in your hand…» | 1 a 3 | Se sostiene solo |
+| `TIN-EN-S-008` | B2 (765–1425) | Voyager 1: Where It Entered Interstellar Space | voyager 1 | Voyager 1 / Where It Crossed | «Same jet, one lap around a giant star?» | 4 a 6 | **No se corta** (decisión del Motor, 2026-12-08): no se sostiene suelto (`receta.json`, `suelto_aviso`) |
+| `TIN-EN-S-009` | B3 (1425–1811) | How Big Is the Milky Way? Wider Than You Think | how big is the milky way | Milky Way / How Wide? | «Then forget the probe…» | 7 a 9 | **No se corta** (decisión del Motor, 2026-12-08): no se sostiene suelto (`receta.json`, `suelto_aviso`) |
+| `TIN-EN-S-010` | B4 (1811–2638) | How Big Is the Universe If the Galaxy Is a Coin? | how big is the universe | Galaxy = a Coin / Universe = ? | «Last jump. Subscribe, then hold out your hand…» | 10 | Se sostiene solo; título nuevo, sin demanda medida. Título provisional: el Motor lo mide el 2026-12-10; no se publica antes |
 
 **Avisos sobre los recortes:**
 
