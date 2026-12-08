@@ -56,7 +56,20 @@
   "unidad": "veces el alto de Tin de pie",
   "regla": "de_su_tamano ≈ 1,25 · crecido ≈ 1,4 (1,5 solo en la Nube de Oort) · pequeno ≈ 0,35, solo después del remate; el cambio se ve dentro del plano"
  },
- "avisos": [],
+ "avisos": [
+  {
+   "para": "el Motor y el guion",
+   "tema": "la cifra escrita no aparece en el render",
+   "que": "En las hojas del render (f2090–f2180) no se ve «≈ 20 km», la única cifra escrita del video (A15), que es además la respuesta a la pregunta abierta",
+   "recomendacion": "que el guion la escriba a trazo entre f2100 y f2128, grande y lejos del pliegue, y que no se vuelva a renderizar sin verla en la hoja en seco"
+  },
+  {
+   "para": "el Motor y el guion",
+   "tema": "el último fotograma del render no es crema plano",
+   "que": "En f2651 siguen en cuadro Tin, Tan, la moneda, el recorrido y el pliegue",
+   "recomendacion": "la rampa única del plano final saca lo dibujado del cuadro antes de f2640 (tramo 13, movimientos)"
+  }
+ ],
  "avisos_resueltos": [
   "La línea del tramo 2 pasó de «shrinks» a «backs off» (decisión del Motor, propuesta del Generador): el rival retrocede con el golpe en ese mismo tramo, sin cambiar de tamaño",
   "Los recortes 008 y 009 no se cortan (decisión del Motor): las aperturas de los tramos 5 y 8 quedan como están",
@@ -64,6 +77,7 @@
   "La línea 18 dura 1,44 s en la toma: el Motor decidió montarla a 0,85 de velocidad (≈ 1,70 s, 51 fotogramas); el texto y la toma no se tocan",
   "El silencio del tramo 3 se resolvió acortando el tramo a lo que dura su línea en la toma (124 fotogramas), sin añadir línea (decisión del Motor)"
  ],
+ "contraste_rival_regla": "El rival va siempre sobre el negro: entre su contorno y el borde de cualquier lámina queda al menos un radio de cabeza del rival de fondo negro. Se elige mover al rival y no ensanchar el halo ni oscurecer la lámina: el halo cambia la línea aprobada y la lámina es el hecho que se enseña; además, separado se lee mejor lo que el rival hace (estorba el paso, no tapa el dato). No se agrega destello ni fundido; no cambian el alto del sujeto, los fotogramas de los golpes ni la franja de subtítulos",
  "caras_sustitutas_en_el_motor": {
   "sorpresa_suave": "sorpresa",
   "suspenso": "concentrado",
@@ -623,6 +637,26 @@
    "gesto_falta_en_el_banco": [
     "llamas y humo del Sol sobre lámina, legibles en un celular"
    ],
+   "contraste_rival": [
+    {
+     "fotogramas": [
+      660,
+      680
+     ],
+     "lamina": "Júpiter",
+     "decision": "el golpe de f664 despide al rival y su recorrido se detiene un radio de cabeza antes del borde de la lámina de Júpiter; no la toca ni la monta",
+     "medida": "control_empalme.py: rival contra fondo cercano 3:1 o más en todos los fotogramas de la zona"
+    },
+    {
+     "fotogramas": [
+      715,
+      772
+     ],
+     "lamina": "el Sol",
+     "decision": "el rival queda de pie un radio de cabeza a la izquierda del borde de la lámina del Sol (hoy está pegado); hay sitio entre Tan y el Sol sin mover a nadie más",
+     "medida": "control_empalme.py: rival contra fondo cercano 3:1 o más en todos los fotogramas de la zona"
+    }
+   ],
    "sujeto_alto_pct": 35,
    "guinos": [],
    "rival_tamano": "de_su_tamano (≈ 1,25)",
@@ -718,6 +752,17 @@
     "onda hacia afuera del rival al crecer",
     "humo de tinta del rival",
     "llamas y humo de la estrella sobre lámina"
+   ],
+   "contraste_rival": [
+    {
+     "fotogramas": [
+      834,
+      1007
+     ],
+     "lamina": "la estrella gigante",
+     "decision": "el rival se planta un radio de cabeza a la izquierda del borde de la estrella durante todo el tramo, y el golpe que lo despide (f990–f997) lo manda hacia arriba y a la izquierda, sobre el negro, nunca contra el disco rojo; el golpe de f868 no cambia",
+     "medida": "control_empalme.py: rival contra fondo cercano 3:1 o más en todos los fotogramas de la zona"
+    }
    ],
    "sujeto_alto_pct": 50,
    "sujeto_alto_nota": "excepción aceptada por el Motor: el alto del sujeto en el tramo mide 47 % de mediana; la reacción va al 50–52 % y la apertura al 38 % es para que entre la estrella",
@@ -991,6 +1036,17 @@
     "GES-tin-E08-4"
    ],
    "gesto_falta_en_el_banco": [],
+   "contraste_rival": [
+    {
+     "fotogramas": [
+      1440,
+      1680
+     ],
+     "lamina": "la Vía Láctea",
+     "decision": "cambia el orden del cuadro, de izquierda a derecha: lámina de la Vía Láctea en el tercio izquierdo (puede cortarla el borde izquierdo hasta un cuarto de su ancho, con el núcleo y los brazos visibles), Tin y Tan en el centro y el rival en la mitad derecha, sobre el negro, nunca encima de la lámina. Los tres toques (f1570, f1580, f1614) lo empujan hacia la derecha, lejos de la lámina; el despedido de f1614–f1640 va en horizontal y por encima de la franja de subtítulos. Hasta f1680, ya en el tramo 9, sigue igual",
+     "medida": "control_empalme.py: rival contra fondo cercano 3:1 o más en todos los fotogramas de la zona"
+    }
+   ],
    "sujeto_alto_pct": 42,
    "guinos": [],
    "rival_tamano": "1,5 → crecido (≈ 1,4)",
@@ -1235,6 +1291,52 @@
     "apertura de plano que conserva el tamaño de la moneda en pantalla (moneda.png existe)",
     "la marcha del caminante en movimiento (caminante_1 a caminante_4 existen; en la práctica son dos claves)"
    ],
+   "movimientos": {
+    "por_que": "la racha de 4,2 s desde f2059 sale de que el render no trae lo que este tramo ya pedía: no se añade nada nuevo",
+    "lista": [
+     {
+      "fotogramas": [
+       2043,
+       2070
+      ],
+      "que": "Tin y Tan entran en GES-tin-E05-5 y GES-tan-E05-5 (medio paso atrás lento, cabeza arriba)",
+      "comunica": "asombro: el cuerpo cede ante el tamaño"
+     },
+     {
+      "fotogramas": [
+       2043,
+       2130
+      ],
+      "que": "la apertura del plano sigue, lenta y continua, y llega al 18 % en f2130 (hoy se detiene hacia f2059)",
+      "comunica": "la escala se sigue descubriendo mientras se nombra"
+     },
+     {
+      "fotogramas": [
+       2070,
+       2100
+      ],
+      "que": "el recorrido punteado se dibuja de izquierda a derecha y el caminante arranca",
+      "comunica": "la cifra se vuelve algo que se camina"
+     },
+     {
+      "fotogramas": [
+       2100,
+       2128
+      ],
+      "que": "la cifra «≈ 20 km» se escribe a trazo, grande; en el render no aparece",
+      "comunica": "la respuesta a la pregunta del título"
+     },
+     {
+      "fotogramas": [
+       2130,
+       2187
+      ],
+      "que": "ventana quieta: la cámara ya está asentada; no entra ni arranca nada",
+      "comunica": "asimilar"
+     }
+    ],
+    "regla": "ninguna racha de imagen quieta de más de 4 s fuera de la ventana quieta escrita; se comprueba con partitura_medida.py sobre el guion en seco antes de renderizar"
+   },
    "sujeto_alto_pct": [
     40,
     18,
@@ -1356,13 +1458,76 @@
     "CIC-espera-1",
     "CIC-escucha",
     "GES-tin-E31-3",
-    "GES-tan-E31-3"
+    "GES-tan-E31-3",
+    "POS-escucha-reacciona"
    ],
    "gesto_solo_visto_en_hoja": [
     "GES-tin-E31-3",
     "GES-tan-E31-3"
    ],
    "gesto_falta_en_el_banco": [],
+   "movimientos": {
+    "por_que": "rachas de 4,8 s y 93 % quieto: cada línea trae un movimiento de quien habla y una respuesta de quien escucha, y la cámara se acerca despacio durante todo el tramo",
+    "lista": [
+     {
+      "fotogramas": [
+       2217,
+       2425
+      ],
+      "que": "empuje lento y continuo, sujeto del 49 % al 52 % (mediana 50 %)",
+      "comunica": "manual 14, empuje lento: «esto importa cada vez más», intimidad y ternura; es la cercanía del cierre E31"
+     },
+     {
+      "fotogramas": [
+       2219,
+       2270
+      ],
+      "que": "Tan dice la frase segura mirando hacia la hoja; al final Tin asiente (POS-escucha-asiente, f2255–f2272)",
+      "comunica": "acuerdo: la respuesta queda aceptada"
+     },
+     {
+      "fotogramas": [
+       2278,
+       2300
+      ],
+      "que": "Tin entra en GES-tin-E31-3 al empezar «We are small»",
+      "comunica": "calidez"
+     },
+     {
+      "fotogramas": [
+       2300,
+       2345
+      ],
+      "que": "relevo del lápiz de Tin a Tan, completo y lento, sobre «still part of it»",
+      "comunica": "pertenencia: se pasa algo de mano en mano; prepara la firma"
+     },
+     {
+      "fotogramas": [
+       2369,
+       2400
+      ],
+      "que": "Tan entra en GES-tan-E31-3 y gira hacia el espectador con la pregunta nueva",
+      "comunica": "la pregunta se le entrega a quien mira"
+     },
+     {
+      "fotogramas": [
+       2395,
+       2425
+      ],
+      "que": "Tin reacciona (POS-escucha-reacciona)",
+      "comunica": "curiosidad compartida"
+     },
+     {
+      "fotogramas": [
+       2425,
+       2445
+      ],
+      "que": "empieza el alejamiento que continúa en el plano final",
+      "comunica": "salida"
+     }
+    ],
+    "regla": "ninguna racha de imagen quieta de más de 4 s fuera de la ventana quieta escrita; se comprueba con partitura_medida.py sobre el guion en seco antes de renderizar"
+   },
    "sujeto_alto_pct": 50,
    "guinos": [],
    "rival_tamano": "pequeno (≈ 0,35)",
@@ -1435,6 +1600,44 @@
    "gesto_falta_en_el_banco": [
     "la hoja con su daño visible durante la rampa de alejamiento"
    ],
+   "movimientos": {
+    "por_que": "racha de 5,4 s desde f2488: el alejamiento se gasta en 45 fotogramas y el plano se congela. La rampa es una sola y dura todo el plano",
+    "lista": [
+     {
+      "fotogramas": [
+       2445,
+       2640
+      ],
+      "que": "un solo movimiento de cámara, lento y sin parar: se aleja del 50 % al 15 % (llega hacia f2560) mientras se desplaza hacia arriba y a la derecha, por donde se va el lápiz; Tin, Tan, la moneda, la marca y el pliegue salen por abajo a la izquierda, opacos, sin fundido",
+      "comunica": "calma y salida: seguimos al lápiz, no a ellos; empalma con el inicio, donde el lápiz vuelve"
+     },
+     {
+      "fotogramas": [
+       2478,
+       2496
+      ],
+      "que": "Tan lanza el lápiz bumerán (POS-lanza-abierto-carga, POS-lanza-abierto-suelta), como está en el render",
+      "comunica": "la firma"
+     },
+     {
+      "fotogramas": [
+       2496,
+       2560
+      ],
+      "que": "los dos lo siguen con el cuerpo (POS-sigue-lapiz) y luego quedan en CIC-espera-2, con las bufandas en movimiento",
+      "comunica": "espera abierta"
+     },
+     {
+      "fotogramas": [
+       2640,
+       2652
+      ],
+      "que": "solo el tono #F3E9D2 plano: último fotograma en crema",
+      "comunica": "empalme con los seis fotogramas de tono del inicio"
+     }
+    ],
+    "regla": "ninguna racha de imagen quieta de más de 4 s fuera de la ventana quieta escrita; se comprueba con partitura_medida.py sobre el guion en seco antes de renderizar"
+   },
    "sujeto_alto_pct": 15,
    "guinos": [],
    "rival_tamano": null,
