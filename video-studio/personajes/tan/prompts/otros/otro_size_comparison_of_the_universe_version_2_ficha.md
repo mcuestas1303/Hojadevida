@@ -32,7 +32,7 @@ socios; todo debe girar en torno a lograr el objetivo a la mayor brevedad posibl
 | Elenco | `@tin`, `@tan`, `@duda` |
 | Voz | Gemini, nivel gratuito: Tin = Puck, Tan = Kore; 20 líneas, 211 palabras, todas de nueve palabras o más; un estilo por línea; un pedido (cuatro como tope) |
 | Cifra en pantalla | Una: «≈ 20 km» (tramo 11). Cinco equivalencias con número en la voz (líneas 3, 6, 10, 14 y 17), nunca seguidas |
-| Técnica | Trazo con borde de tijera hasta el cruce (tramo 10, f1740); trazo de cuaderno después (hipótesis) |
+| Técnica | Trazo con borde de tijera hasta el cruce (tramo 10, f1740); después, trazo de cuaderno con el mismo diseño y el rival en tinta oscura `#2B2420` (visto bueno del Creador al cuerpo; hipótesis: que la doble línea se lea en movimiento). El cruce es dentro del mismo cuaderno |
 | Forma | 10 paradas, 8 momentos de golpe, 1 remate, plano final ≈ 207 fotogramas (objetivos, no puertas) |
 | Créditos | 0 |
 
@@ -48,7 +48,7 @@ socios; todo debe girar en torno a lograr el objetivo a la mayor brevedad posibl
 | 6 | Tamaño del sujeto por tramo como en la partitura; tres tamaños o más; el gesto del remate se lee en un teléfono | Fotografía | sí | |
 | 7 | El rival crece y cede dentro del plano, por escalones y con causa; un solo remate; no se borra | Continuidad | sí | |
 | 8 | El lápiz nunca golpea y solo cambia de mano a la vista | Continuidad | sí | |
-| 9 | Un solo cruce de técnica, a la vista, sin destello; los tres conservan su diseño | Fotografía | sí | |
+| 9 | Un solo cruce de técnica, a la vista, sin destello; los tres conservan forma y proporciones; el rival pasa de fucsia a tinta oscura | Fotografía | sí | |
 | 10 | Pedidos del canal A4 a A8 presentes donde la partitura los declara; las marcas se quedan hasta el plano final | Animación | sí | |
 | 11 | Primer y último cuadro en el tono plano medido; nunca blanco puro; 3 destellos por segundo como máximo | Fotografía | sí | |
 | 12 | Guiños: los que sigan vigentes, uno por plano, nunca nombrados, sin marca ni nombre | Continuidad | sí | |
