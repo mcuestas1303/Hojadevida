@@ -34,8 +34,9 @@ el sonido son de Producción. El prompt de la versión 1 está en `v1/prompt.md`
 | @duda | El rival. Crece por escalones cuando una escala no se puede sentir (≈ 1,4 en la parada 4; 1,5 en la Nube de Oort) y cede cuando la equivalencia se siente; empuja a Tin en el paso de Marte y a Tan en la parada 2. Nunca remata y no se borra: tras el remate implosiona y queda pequeño, quieto y atrás. Sin nombre en pantalla ni en voz (la voz lo llama «that scribble») | Fucsia `#FF2BD6` sobre negro, contorno solo en la silueta exterior | personajes/duda/referencias/hoja_v2_2026-11-26.png y la misma hoja de vuelo |
 
 Técnica de los tres: en los tramos 1 a 9 y en el 10 hasta el cruce, como en la versión 1 (trazo de palitos con borde de
-tijera); desde el cruce, trazo de cuaderno con el mismo diseño (hipótesis: en prueba, pendiente del visto bueno del
-Creador). Las poses y gestos de cada tramo, y los que faltan en el banco, están en `partitura.json` (`gesto` y
+tijera); desde el cruce, trazo de cuaderno con el mismo diseño (forma y proporciones), cabezas de la hoja clara y el rival en
+tinta oscura `#2B2420`; el cuerpo en trazo de cuaderno tiene el visto bueno del Creador y queda como hipótesis que la
+doble línea se lea en movimiento y al 15 % de alto. El cruce es dentro del mismo cuaderno (dueño: «Sí, mismo cuaderno»). Las poses y gestos de cada tramo, y los que faltan en el banco, están en `partitura.json` (`gesto` y
 `gesto_falta_en_el_banco`). Ningún personaje sostiene una pose más de 1,5 s.
 
 Objetos: `lapiz` (herramienta, nunca arma; cambia de mano siempre a la vista), `sonda_con_disco_dorado` (parada 5),
@@ -57,9 +58,10 @@ flat, opaque, bold-outlined paper cut-outs with a thin white scissor edge, over 
 or CC BY, credited) or cardboard sheets with to-scale discs and dotted ink drawings; a produced drawing never imitates
 a photograph. Fire and smoke on the Sun and the giant star; ink smoke on the rival when it grows. At frame 1740 the
 page folds from right to left and the world becomes a pencil-drawn notebook; the three characters keep the same design
-(shape, colours, proportions) drawn in pencil with a slightly trembling double line, no scissor edge. Marks made on the
+(shape, proportions) drawn in pencil with a slightly trembling double line, no scissor edge, with their light-page
+heads (ink outline, visor and glasses visible); Tin and Tan keep their colours and the rival turns dark ink #2B2420. Marks made on the
 page stay until the last frame. Black space, no lens flare, no glow on characters. One accent colour: the rival's
-magenta #FF2BD6. 16:9, 1920x1080, 30 fps. Opening and closing frame: flat paper tone #F3E9D2, no border, no texture.
+magenta #FF2BD6 (until the fold). 16:9, 1920x1080, 30 fps. Opening and closing frame: flat paper tone #F3E9D2, no border, no texture.
 ```
 
 **Negativo global:**
@@ -274,7 +276,7 @@ un pendiente de texto (sección 10 del brief): no bloquea el largo.
 ```text
 CRITICAL: the only number written on screen is "≈ 20 km"; no other figure, year or source appears on screen.
 CRITICAL: only the text listed in section 12 appears on screen; no logos, brand names, real people, flags or watermarks.
-CRITICAL: the characters keep the same design, colours and proportions in every shot; only the drawing technique changes, once, at the fold.
+CRITICAL: the characters keep the same design and proportions in every shot; only the drawing technique changes, once, at the fold (Tin and Tan keep their colours; the rival goes from magenta to dark ink #2B2420).
 CRITICAL: the pencil is a tool, never a weapon; it changes hands only on screen; Tin strikes with his free hand.
 CRITICAL: one finishing blow in the whole piece; the rival is never erased, never mocked and never lands a finishing blow.
 CRITICAL: the rival changes size inside a shot, never between shots; before the finishing blow it never gets smaller than about 1.25.

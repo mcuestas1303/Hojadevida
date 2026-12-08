@@ -5,7 +5,7 @@ creativo; decisión del dueño del 2026-12-07: la partitura reemplaza al perfil 
 qué se comunica, la emoción y su intensidad, el ritmo, la voz con su estilo, la música y los efectos, el gesto, la
 imagen con el tamaño del sujeto y la medida que lo comprueba. Cada oficio firma su columna antes de producir. La
 dirección de la versión 1 está en `v1/direccion.md`; de ella sigue valiendo lo que la orden no cambia: color (dos
-neutros y el fucsia del rival como único acento), firma del lápiz, apertura y cierre en el tono plano, lo real y lo
+neutros y el fucsia del rival como único acento hasta el cruce; después el rival va en tinta oscura `#2B2420`, según la partitura), firma del lápiz, apertura y cierre en el tono plano, lo real y lo
 dibujado, licencias.
 
 ## Guion de voz y subtítulos (P7 del paquete)

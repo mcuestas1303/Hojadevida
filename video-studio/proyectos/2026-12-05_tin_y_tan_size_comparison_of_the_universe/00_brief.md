@@ -100,7 +100,7 @@ Las cuentas son del Motor (orden, anexo A); el Generador no calculó ninguna.
 | Tin, Tan y el rival, trazo con borde de tijera (tramos 1 a 9) | Existe (versión 1) | Banco |
 | Cinco imágenes reales (Tierra, sistema solar, Vía Láctea, Andrómeda, campo profundo) y láminas | Existen; licencias en `licencias.md` | Banco |
 | Fuego, humo, marcas que se quedan, implosión | Existen en el motor | Producción |
-| Cruce por doblez de la hoja y trazo de cuaderno de los tres | En prueba; hipótesis | Producción; visto bueno del Creador |
+| Cruce por doblez de la hoja (dentro del mismo cuaderno) y trazo de cuaderno de los tres; el rival pasa a tinta oscura | En prueba; el cuerpo tiene el visto bueno del Creador | Producción |
 | Poses de emoción, moneda en la mano, figura que camina, lanzamiento del lápiz en plano abierto | No existen | Creador de personajes |
 | Fondo sostenido de música; sonidos de doblez, choque contra la hoja, moneda y pasos | No existen | Producción (sonido) |
 | Toma de voz | No existe; pide el sí del dueño | Producción |
@@ -133,7 +133,7 @@ Las cuentas son del Motor (orden, anexo A); el Generador no calculó ninguna.
 | Los guiños E2 y E3 ya no caben en el tramo 3 con 2 s de aire entre los dos; su vigencia se relee el 2026-12-10 | Director creativo y Motor |
 | «de_su_tamano» en la parte cruzable de la orden frente a «nunca menos de ≈ 1,25» antes del remate | Motor |
 | Tamaño del rival al arrancar (el tramo 2 dice que pierde un escalón) | Director creativo y Creador |
-| Técnica de los personajes después del cruce | Creador (visto bueno) y Producción (prueba corta) |
+| Que la doble línea del trazo de cuaderno se lea en movimiento y al 15 % de alto (el cuerpo ya tiene el visto bueno del Creador) | Producción (prueba corta) |
 | Demanda del título nuevo del recorte 010 | Motor |
 
 ## Requisitos del formato
