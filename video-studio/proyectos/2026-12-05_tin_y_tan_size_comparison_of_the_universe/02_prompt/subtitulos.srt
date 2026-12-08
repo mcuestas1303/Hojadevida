@@ -1,87 +1,79 @@
 1
-00:00:01,000 --> 00:00:01,733
-How big is everything?
+00:00:00,267 --> 00:00:04,833
+If our galaxy fit in your hand, how big is everything we can see?
 
 2
-00:00:03,333 --> 00:00:04,300
-Start with Earth.
+00:00:05,367 --> 00:00:08,700
+That scribble backs off whenever you can feel a size.
 
 3
-00:00:17,333 --> 00:00:18,733
-Is Jupiter bigger?
+00:00:09,000 --> 00:00:13,633
+Earth by passenger jet, nonstop: almost two days to fly around.
 
 4
-00:00:19,067 --> 00:00:20,800
-Jupiter is much wider than Earth.
+00:00:13,933 --> 00:00:17,767
+Same jet, bigger planet: days or weeks? Place your bet.
 
 5
-00:00:20,933 --> 00:00:21,933
-And the Sun?
+00:00:18,133 --> 00:00:21,767
+Weeks, not days, just to circle Jupiter one single time.
 
 6
-00:00:22,000 --> 00:00:25,100
-The Sun is about 109 times wider than Earth.
+00:00:22,033 --> 00:00:25,500
+And the Sun? More than six months without ever landing.
 
 7
-00:00:25,333 --> 00:00:26,733
-Is any star bigger?
+00:00:25,800 --> 00:00:29,800
+Same jet, one lap around a giant star? Easy, right?
 
 8
-00:00:27,833 --> 00:00:30,133
-One giant star is far wider than the Sun.
+00:00:30,400 --> 00:00:33,333
+You would not live long enough to finish one lap.
 
 9
-00:00:32,000 --> 00:00:33,733
-How far is the heliopause?
+00:00:33,633 --> 00:00:37,333
+It grew. So we need a new ruler: your own lifetime.
 
 10
-00:00:34,333 --> 00:00:38,467
-Voyager 1 crossed it about 19 billion kilometers from the Sun.
+00:00:37,600 --> 00:00:41,467
+Born the day Voyager 1 launched? Almost thirty-five when it crossed here.
 
 11
-00:00:40,000 --> 00:00:42,267
-The Oort Cloud. Predicted, far beyond.
+00:00:41,767 --> 00:00:44,367
+No one alive today will watch that probe arrive.
 
 12
-00:00:43,000 --> 00:00:44,367
-Nobody has seen it.
+00:00:44,633 --> 00:00:47,767
+And this cloud out here? Nobody has ever seen it.
 
 13
-00:00:46,333 --> 00:00:47,900
-How wide is our galaxy?
+00:00:48,067 --> 00:00:51,533
+Then forget the probe. Let us ride a beam of light.
 
 14
-00:00:48,400 --> 00:00:49,267
-Count the hits.
+00:00:51,800 --> 00:00:55,133
+Our galaxy still costs you over a thousand lifetimes.
 
 15
-00:00:52,167 --> 00:00:56,000
-The Milky Way is more than 100,000 light-years across.
+00:00:55,400 --> 00:01:00,667
+Past our neighbors, the Local Group; then Laniakea, the supercluster around us.
 
 16
-00:00:56,000 --> 00:00:57,467
-Is our galaxy alone?
+00:01:00,933 --> 00:01:06,600
+Last jump. Subscribe, then hold out your hand: this coin is our galaxy.
 
 17
-00:00:58,000 --> 00:01:00,533
-No. Andromeda is a neighbor in the Local Group.
+00:01:08,100 --> 00:01:12,867
+Everything we can see: about twenty kilometers. Almost four hours on foot.
 
 18
-00:01:01,667 --> 00:01:05,633
-Both sit in Laniakea, a supercluster mapped in 2014.
+00:01:13,967 --> 00:01:15,667
+That's as far as we can see from Earth.
 
 19
-00:01:06,200 --> 00:01:08,000
-Subscribe for facts, checked.
+00:01:15,933 --> 00:01:18,700
+We are small. And we are still part of it.
 
 20
-00:01:08,200 --> 00:01:09,700
-What's the farthest light?
-
-21
-00:01:11,667 --> 00:01:13,267
-The oldest light in the universe.
-
-22
-00:01:15,267 --> 00:01:17,067
-That's as far as we can see from Earth.
+00:01:18,967 --> 00:01:21,300
+So which of those sizes could you actually feel?

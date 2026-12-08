@@ -9,6 +9,16 @@ Reglas del canal, iguales en todos los videos: el golpe suena en el contacto; na
 música desde c −24; los cuatro sonidos de la firma del lápiz bumerán en sus fotogramas (0, 10, N−17, N−15).
 Lo propio de cada video va en `<proyecto>/codigo/video.py`, en `sonido(K, L)`: qué golpes tienen pausa, cuál es el remate,
 ambientes largos, capas de la percusión, ganancia por línea y sonidos que no estén en el banco.
+Opciones de `sonido()` que por defecto no cambian nada (nacen con el piloto TIN-EN-L-001 v2, pieza con partitura):
+  `voz`: nombre de la pista de voz en 05_audio/ (por defecto `dialogo_110.wav`; con una sola toma, `voz_montada.wav` de `montar_toma.py`);
+  `voz_lufs`: nivel al que se lleva la pista de voz antes de mezclar (una toma de otro motor puede salir más baja que las de siempre);
+  `vueltas_de_nivel`: cuántas veces se ajusta el nivel final tras el limitador (por defecto 1; con una voz de picos altos, 3 deja −14 LUFS);
+  `eventos`: función que recibe los eventos del motor y devuelve los de la pieza (la partitura decide qué sonido lleva cada marca);
+  `silencio_total_f`: (desde, hasta) del silencio total escrito, en vez de contarlo hacia atrás desde el remate;
+  `musica_calla`: una pareja (desde, hasta) o una lista de parejas en que la percusión calla;
+  `fondo`: True (o un dict con `nota_hz`, `bajo_percusion_db`) pone bajo la percusión un fondo sostenido: una nota grave tenida con su
+           quinta, sin melodía, ≈ 6 dB por debajo de la percusión; se agacha con la voz y calla solo en el silencio total (manual/08, «Mezcla»);
+  `fondo_realce`: ((desde, hasta, dB), …) tramos en que el fondo sube y suma su tercera (el acorde después del remate).
 Nadie ha oído estos sonidos: los valida un oído humano.
 
 Uso: python herramientas/sonido_canal.py <proyecto> <eventos.json> [--salida <carpeta>]
@@ -105,6 +115,17 @@ def metal(f):
     return tono(f, 0.3, 7, ((1, 1), (2.76, 0.4), (5.4, 0.2)))
 
 
+def doblez(d):
+    """Papel que se dobla: roce con crujidos sueltos y el chasquido del pliegue al final."""
+    t = t_(d); cruje = np.zeros(len(t))
+    for _ in range(int(d * 45)):
+        i = rng.integers(0, len(t)); k = min(len(t) - i, int(rng.uniform(0.004, 0.02) * SR)); cruje[i:i + k] += np.linspace(1, 0, k) * rng.uniform(0.3, 1.0)
+    roce = ruido(d, 900, 8000) * (0.35 + 0.65 * np.clip(cruje, 0, 1)) * np.sin(np.pi * t / d) ** 0.6
+    k = int(0.03 * SR); pliegue = ruido(0.03, 1500, 9000) * env(0.03, 0.0005, 5)
+    a = max(0, int(0.85 * d * SR) - k); roce[a:a + k] += 0.9 * pliegue[:len(roce[a:a + k])]
+    return roce
+
+
 def chispas(d=0.35, n=22):
     y = np.zeros(int(d * SR))
     for _ in range(n):
@@ -166,6 +187,15 @@ SONIDOS = {  # nombre: (función, pico en dBFS)
     "remate": (lambda: suma(golpe(95, 0.30), golpe(190, 0.12)), -11),
     "caida": (lambda: silbido(2600, 500, 0.22), -24),
     "grieta_abre": (lambda: ruido(1.2, 40, 220) * np.sin(np.pi * t_(1.2) / 1.2), -34),
+    # añadidos con el piloto del universo v2 (cuaderno dibujado: papel, lápiz, moneda, pasos y gesto). Sintetizados; nadie los ha oído
+    "onda_corta": (lambda: suma(barrido(70, 34, 0.5) * env(0.5, 0.004, 4.0), 0.5 * ruido(0.4, 60, 1500) * env(0.4, 0.002, 5.0)), -18),      # la explosión, corta y baja: la onda del rival al crecer
+    "trazo_de_lapiz": (lambda: ruido(0.1, 1800, 6500) * (0.6 + 0.4 * np.sin(2 * np.pi * 60 * t_(0.1))) * env(0.1, 0.004, 3.5), -28),      # un golpe de grafito sobre papel
+    "moneda": (lambda: suma(tono(rng.uniform(3000, 3200), 0.5, 6, ((1, 1), (1.47, 0.6), (2.09, 0.35), (2.9, 0.2))), 0.5 * ruido(0.008, 2500, 9000) * env(0.008, 0.0003, 4)), -22),      # canto de moneda al sacarla
+    "moneda_apoya": (lambda: suma(tono(2400, 0.09, 9, ((1, 1), (1.5, 0.5))), 0.6 * ruido(0.03, 400, 3000) * env(0.03, 0.0005, 5)), -24),      # la moneda se apoya en el papel
+    "doblez_de_papel": (lambda: doblez(26 / FPS), -20),      # lo que dura el cruce del motor (26 fotogramas)
+    "choque_contra_la_hoja": (lambda: suma(golpe(120, 0.2), 0.8 * ruido(0.18, 300, 5000) * env(0.18, 0.001, 6), retraso(0.4 * doblez(0.3), 0.03)), -14),      # golpe sordo y el papel que se arruga
+    "paso_en_papel": (lambda: suma(0.7 * barrido(rng.uniform(160, 200), 90, 0.05) * env(0.05, 0.001, 5), ruido(0.04, 500, 3500) * env(0.04, 0.0005, 5)), -30),
+    "suspiro": (lambda: (ruido(0.5, 400, 1300) + 0.4 * ruido(0.5, 1500, 3500)) * np.sin(np.pi * (t_(0.5) / 0.5) ** 0.6) ** 1.5, -28),      # aire que sale: alivio (manual/16, C.3, GESTO)
 }
 
 
@@ -188,6 +218,8 @@ def poner(pista, x, f, pico_db):
 def pausas():
     """Tramos sin efectos (la pausa de cada golpe) y el silencio total antes del remate. (inicio, fin, también música)"""
     ks = [K[k] for k in CFG["golpes"]]
+    if CFG.get("silencio_total_f"):      # el silencio escrito en la partitura, con sus dos fotogramas
+        return [(k - 6, k - 1, False) for k in ks] + [(CFG["silencio_total_f"][0], CFG["silencio_total_f"][1], True)]
     return [(k - 6, k - 1, False) for k in ks] + [(K[CFG["remate"]] - SIL_REMATE - 1, K[CFG["remate"]] - 1, True)]      # v4 (S6): 6 f de silencio total medidos; desde 2026-12-06 lo fija cada video
 
 
@@ -258,6 +290,7 @@ def pista_musica():
     plato = lambda: ruido(0.04, 6000, 13000) * env(0.04, 0.0005, 5)
     caja = lambda: suma(ruido(0.09, 900, 6000) * env(0.09, 0.0005, 5), 0.5 * tono(190, 0.08, 7))
     capas = CFG["capas"]; calla = CFG["musica_calla"]
+    callas = [calla] if calla and not isinstance(calla[0], (tuple, list)) else list(calla)      # una pareja (desde, hasta) o varias
     def nivel(f):
         n = 0
         for a, v in capas:
@@ -266,7 +299,7 @@ def pista_musica():
         return n
     for f in range(30, N - 30, 15):
         n = nivel(f); pulso = (f - 30) // 15
-        if calla[0] <= f < calla[1] or n == 0:
+        if any(a <= f < b for a, b in callas) or n == 0:
             continue
         if n == 0.5:
             if pulso % 2 == 0:
@@ -287,6 +320,23 @@ def pista_musica():
     a = int((N - 24) / FPS * SR)
     g[a:] *= db(-6)
     return p * g
+
+
+def pista_fondo():
+    """Fondo sostenido (manual/08, «Mezcla»): una nota grave tenida con su quinta, sin melodía. No lleva pulso ni pausas de golpe:
+    solo calla en el silencio total (lo hace la mezcla). Sale sin nivel fijado: main() lo pone por debajo de la percusión."""
+    c = CFG["fondo"] if isinstance(CFG["fondo"], dict) else {}
+    f0 = float(c.get("nota_hz", 110.0)); n = int(DUR * SR); t = np.arange(n) / SR
+    # raíz, quinta, octava y la quinta de arriba (para que se oiga en un altavoz chico); cada una con un batido leve y un vaivén lento
+    x = sum(a * (np.sin(2 * np.pi * f0 * m * t + i) + 0.25 * np.sin(2 * np.pi * (f0 * m + 0.31 + 0.07 * i) * t)) * (1 + 0.12 * np.sin(2 * np.pi * (0.11 + 0.04 * i) * t + 2 * i))
+            for i, (m, a) in enumerate(((1, 1.0), (1.5, 0.6), (2, 0.35), (3, 0.15))))
+    g = np.ones(n)
+    for a, b, sube in CFG.get("fondo_realce", ()):      # el acorde: sube y suma su tercera mayor, con rampas de 0,15 s
+        i, j, r = int(a / FPS * SR), min(n, int(b / FPS * SR)), int(0.15 * SR)
+        e = np.zeros(n); e[i:j] = 1; e[i:i + r] = np.linspace(0, 1, len(e[i:i + r])); e[max(i, j - 4 * r):j] = np.minimum(e[max(i, j - 4 * r):j], np.linspace(1, 0, j - max(i, j - 4 * r)))
+        x = x + e * 0.5 * np.sin(2 * np.pi * f0 * 2.52 * t); g = g * (1 + (db(sube) - 1) * e)
+    r = int(0.3 * SR); g[:r] *= np.linspace(0, 1, r); g[-r:] *= np.linspace(1, 0, r)      # entra y sale en rampa: ni un clic al abrir ni al cortar
+    return x * g
 
 
 def TL_f(lid):
@@ -313,11 +363,20 @@ def medir(ruta):
 
 def main():
     ev = json.loads(Path(sys.argv[2]).read_text(encoding="utf-8"))["eventos"]
+    if callable(CFG.get("eventos")): ev = CFG["eventos"](ev)      # el video decide qué sonido lleva cada marca del motor y añade los suyos
     SAL.mkdir(parents=True, exist_ok=True)
     n = int(DUR * SR)
-    voz = leer(AUDIO / "dialogo_110.wav"); voz = np.pad(voz, (0, max(0, n - len(voz))))[:n]
+    voz = leer(AUDIO / CFG.get("voz", "dialogo_110.wav")); voz = np.pad(voz, (0, max(0, n - len(voz))))[:n]
+    if CFG.get("voz_lufs") is not None:      # la pista de voz, a un nivel fijo antes de mezclar (en coma flotante: no recorta)
+        guardar(SAL / "_v0.wav", voz * 0.25); voz = voz * db(CFG["voz_lufs"] - (medir(SAL / "_v0.wav")[0] + 12.04)); (SAL / "_v0.wav").unlink()
     efectos, usados = pista_efectos(ev)
     musica = (pista_musica_tic() if CFG.get("musica") == "tic" else pista_musica()) * db(12.0)       # ≈ −30 LUFS: por debajo de la voz y de los golpes
+    fondo_lufs = None
+    if CFG.get("fondo"):      # fondo sostenido bajo la percusión: su nivel se fija midiendo la percusión (por defecto 6 dB por debajo)
+        guardar(SAL / "_p.wav", musica); lp = medir(SAL / "_p.wav")[0]; fondo = pista_fondo(); fondo *= 0.05 / (np.abs(fondo).max() + 1e-9)
+        guardar(SAL / "_f.wav", fondo); lf = medir(SAL / "_f.wav")[0]; (SAL / "_p.wav").unlink(); (SAL / "_f.wav").unlink()
+        fondo_lufs = lp - float((CFG["fondo"] if isinstance(CFG["fondo"], dict) else {}).get("bajo_percusion_db", 6.0))
+        musica = musica + fondo * db(fondo_lufs - lf)
     # la música y los efectos largos se agachan bajo la voz (envolvente de la voz, 60 ms)
     e = np.abs(voz); k = int(0.06 * SR); e = np.convolve(e, np.ones(k) / k, mode="same")
     agacha = 1 - 0.45 * np.clip(e / 0.05, 0, 1)
@@ -332,19 +391,21 @@ def main():
     mezcla = voz + efectos * (0.55 + 0.45 * agacha) + musica * agacha
     mezcla *= total
     guardar(SAL / "efectos.wav", efectos); guardar(SAL / "musica.wav", musica)
-    guardar(SAL / "_m.wav", mezcla)
-    l, p = medir(SAL / "_m.wav")
-    mezcla *= db(-14.0 - l)
     techo = db(CFG.get("techo", -1.6))      # el AAC sube el pico real ≈ 1,2 dB: un video nuevo declara techo=-3.0
-    if np.abs(mezcla).max() > techo:             # limitador suave solo en los picos (la explosión)
-        s = np.abs(mezcla) > techo * 0.8
-        mezcla[s] = np.sign(mezcla[s]) * (techo * 0.8 + (techo * 0.2) * np.tanh((np.abs(mezcla[s]) - techo * 0.8) / (techo * 0.2)))
+    for _ in range(int(CFG.get("vueltas_de_nivel", 1))):
+        guardar(SAL / "_m.wav", mezcla * min(1.0, 0.99 / (np.abs(mezcla).max() + 1e-9)))
+        l, p = medir(SAL / "_m.wav"); l -= 20 * np.log10(min(1.0, 0.99 / (np.abs(mezcla).max() + 1e-9)))
+        mezcla *= db(-14.0 - l)
+        if np.abs(mezcla).max() > techo:             # limitador suave solo en los picos (la explosión)
+            s = np.abs(mezcla) > techo * 0.8
+            mezcla[s] = np.sign(mezcla[s]) * (techo * 0.8 + (techo * 0.2) * np.tanh((np.abs(mezcla[s]) - techo * 0.8) / (techo * 0.2)))
     guardar(SAL / "mezcla_final.wav", mezcla)
     (SAL / "_m.wav").unlink()
     l2, p2 = medir(SAL / "mezcla_final.wav")
     guardar(SAL / "_v.wav", voz); lv, pv = medir(SAL / "_v.wav"); (SAL / "_v.wav").unlink()
     lm, _ = medir(SAL / "musica.wav"); le, pe = medir(SAL / "efectos.wav")
-    i0, i1 = int((K[CFG["remate"]] - SIL_REMATE) / FPS * SR), int((K[CFG["remate"]] - 1) / FPS * SR)
+    sil_f = list(CFG["silencio_total_f"]) if CFG.get("silencio_total_f") else [K[CFG["remate"]] - SIL_REMATE, K[CFG["remate"]] - 1]
+    i0, i1 = int(sil_f[0] / FPS * SR), int(sil_f[1] / FPS * SR)
     # separación voz–música medida donde hay voz (la música ya agachada) y nivel de la música donde no la hay
     hay = np.zeros(n, bool)
     for lc in TL["lineas"]: hay[int(lc["f0"] / FPS * SR):int(lc["f1"] / FPS * SR)] = True
@@ -360,7 +421,7 @@ def main():
     cam = np.diff(np.r_[0, cal.astype(int), 0]); largo = (np.where(cam == -1)[0] - np.where(cam == 1)[0])
     callado_pct, callado_max = round(100 * float(cal.mean()), 1), round(float(largo.max()) / 50 if len(largo) else 0.0, 2)
     medidas = {"mezcla_LUFS": l2, "mezcla_pico_dBTP": p2, "voz_LUFS": lv, "musica_LUFS": lm, "efectos_LUFS": le, "efectos_pico_dBFS": pe,
-               "silencio_total_f": [K[CFG["remate"]] - SIL_REMATE, K[CFG["remate"]] - 1],
+               "silencio_total_f": sil_f, **({"fondo_LUFS": round(fondo_lufs, 1)} if fondo_lufs is not None else {}),
                "separacion_voz_musica_lu": sep, "separacion_norma_lu": list(SEPARACION_LU), "musica_sin_voz_LUFS": mus_sola, "sonido_callado_pct": callado_pct, "sonido_callado_mas_largo_s": callado_max, "sonido_callado_tope": list(CALLADO), "pico_en_el_silencio": float(np.abs(mezcla[i0:i1]).max()),
                "eventos": [{"f": f, "sonido": s, "pico_dBFS": d} for f, s, d in usados]}
     (SAL / "medidas_audio.json").write_text(json.dumps(medidas, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")

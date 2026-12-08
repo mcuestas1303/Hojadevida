@@ -1,0 +1,479 @@
+{
+ "planos": [
+  {
+   "f0": 0,
+   "nombre": "P1 portada",
+   "cx": 0.2,
+   "z": -1.0,
+   "D": 9.2,
+   "h": 61.4,
+   "tipo": "firma"
+  },
+  {
+   "f0": 2517,
+   "nombre": "P22 portada",
+   "cx": 0.2,
+   "z": -1.0,
+   "D": 9.2,
+   "h": 61.4,
+   "tipo": "firma"
+  }
+ ],
+ "post": {
+  "impacto": [],
+  "invertidos": [],
+  "radiales": [],
+  "claro": []
+ },
+ "portada": {
+  "cx": 0.2,
+  "z": -1.0,
+  "D": 9.2,
+  "h": 61.4
+ },
+ "fps": 30,
+ "N": 2517,
+ "duracion_s": 83.9,
+ "tempo": 1.0,
+ "respiro_f": 2,
+ "lineas": [
+  {
+   "id": "1",
+   "quien": "Tan",
+   "texto": "How big is everything?",
+   "es": "¿Qué tan grande es todo?",
+   "f0": 8,
+   "f1": 48,
+   "dura_f": 40,
+   "tramos_f": [
+    8
+   ],
+   "archivo": "voz_tan.wav",
+   "origen": [
+    [
+     0.5,
+     1.754
+    ]
+   ]
+  },
+  {
+   "id": "2",
+   "quien": "Tin",
+   "texto": "Start with Earth.",
+   "es": "Empecemos por la Tierra.",
+   "f0": 100,
+   "f1": 125,
+   "dura_f": 25,
+   "tramos_f": [
+    100
+   ],
+   "archivo": "voz_tin.wav",
+   "origen": [
+    [
+     0.5,
+     1.271
+    ]
+   ]
+  },
+  {
+   "id": "3",
+   "quien": "Tan",
+   "texto": "Is Jupiter bigger?",
+   "es": "¿Júpiter es más grande?",
+   "f0": 520,
+   "f1": 558,
+   "dura_f": 38,
+   "tramos_f": [
+    520
+   ],
+   "archivo": "voz_tan.wav",
+   "origen": [
+    [
+     2.254,
+     3.46
+    ]
+   ]
+  },
+  {
+   "id": "4",
+   "quien": "Tin",
+   "texto": "Jupiter is much wider than Earth.",
+   "es": "Júpiter es mucho más ancho que la Tierra.",
+   "f0": 572,
+   "f1": 620,
+   "dura_f": 48,
+   "tramos_f": [
+    572
+   ],
+   "archivo": "voz_tin.wav",
+   "origen": [
+    [
+     1.771,
+     3.288
+    ]
+   ]
+  },
+  {
+   "id": "5",
+   "quien": "Tan",
+   "texto": "And the Sun?",
+   "es": "¿Y el Sol?",
+   "f0": 628,
+   "f1": 654,
+   "dura_f": 26,
+   "tramos_f": [
+    628
+   ],
+   "archivo": "voz_tan.wav",
+   "origen": [
+    [
+     3.96,
+     4.749
+    ]
+   ]
+  },
+  {
+   "id": "6",
+   "quien": "Tin",
+   "texto": "The Sun is about 109 times wider than Earth.",
+   "es": "El Sol es unas 109 veces más ancho que la Tierra.",
+   "f0": 660,
+   "f1": 749,
+   "dura_f": 89,
+   "tramos_f": [
+    660
+   ],
+   "archivo": "voz_tin.wav",
+   "origen": [
+    [
+     3.788,
+     6.669
+    ]
+   ]
+  },
+  {
+   "id": "7",
+   "quien": "Tan",
+   "texto": "Is any star bigger?",
+   "es": "¿Hay estrellas más grandes?",
+   "f0": 760,
+   "f1": 798,
+   "dura_f": 38,
+   "tramos_f": [
+    760
+   ],
+   "archivo": "voz_tan.wav",
+   "origen": [
+    [
+     5.249,
+     6.445
+    ]
+   ]
+  },
+  {
+   "id": "8",
+   "quien": "Tin",
+   "texto": "One giant star is far wider than the Sun.",
+   "es": "Una estrella gigante es mucho más ancha que el Sol.",
+   "f0": 835,
+   "f1": 900,
+   "dura_f": 65,
+   "tramos_f": [
+    835
+   ],
+   "archivo": "voz_tin.wav",
+   "origen": [
+    [
+     7.169,
+     9.291
+    ]
+   ]
+  },
+  {
+   "id": "9",
+   "quien": "Tan",
+   "texto": "How far is the heliopause?",
+   "es": "¿Qué tan lejos está la heliopausa?",
+   "f0": 960,
+   "f1": 1008,
+   "dura_f": 48,
+   "tramos_f": [
+    960
+   ],
+   "archivo": "voz_tan.wav",
+   "origen": [
+    [
+     6.945,
+     8.483
+    ]
+   ]
+  },
+  {
+   "id": "10",
+   "quien": "Tin",
+   "texto": "Voyager 1 crossed it about 19 billion kilometers from the Sun.",
+   "es": "La Voyager 1 la cruzó a unos 19 000 millones de kilómetros del Sol.",
+   "f0": 1030,
+   "f1": 1150,
+   "dura_f": 120,
+   "tramos_f": [
+    1030
+   ],
+   "archivo": "voz_tin.wav",
+   "origen": [
+    [
+     9.791,
+     13.71
+    ]
+   ]
+  },
+  {
+   "id": "11",
+   "quien": "Tin",
+   "texto": "The Oort Cloud. Predicted, far beyond.",
+   "es": "La Nube de Oort. Predicha, mucho más allá.",
+   "f0": 1200,
+   "f1": 1264,
+   "dura_f": 64,
+   "tramos_f": [
+    1200
+   ],
+   "archivo": "voz_tin.wav",
+   "origen": [
+    [
+     14.21,
+     16.293
+    ]
+   ]
+  },
+  {
+   "id": "12",
+   "quien": "Tan",
+   "texto": "Nobody has seen it.",
+   "es": "Nadie la ha visto.",
+   "f0": 1290,
+   "f1": 1327,
+   "dura_f": 37,
+   "tramos_f": [
+    1290
+   ],
+   "archivo": "voz_tan.wav",
+   "origen": [
+    [
+     8.983,
+     10.146
+    ]
+   ]
+  },
+  {
+   "id": "13",
+   "quien": "Tan",
+   "texto": "How wide is our galaxy?",
+   "es": "¿Qué tan ancha es nuestra galaxia?",
+   "f0": 1390,
+   "f1": 1433,
+   "dura_f": 43,
+   "tramos_f": [
+    1390
+   ],
+   "archivo": "voz_tan.wav",
+   "origen": [
+    [
+     10.646,
+     12.022
+    ]
+   ]
+  },
+  {
+   "id": "14",
+   "quien": "Tin",
+   "texto": "Count the hits.",
+   "es": "Cuenta los golpes.",
+   "f0": 1452,
+   "f1": 1474,
+   "dura_f": 22,
+   "tramos_f": [
+    1452
+   ],
+   "archivo": "voz_tin.wav",
+   "origen": [
+    [
+     16.793,
+     17.487
+    ]
+   ]
+  },
+  {
+   "id": "15",
+   "quien": "Tin",
+   "texto": "The Milky Way is more than 100,000 light-years across.",
+   "es": "La Vía Láctea mide más de 100 000 años luz de ancho.",
+   "f0": 1565,
+   "f1": 1676,
+   "dura_f": 111,
+   "tramos_f": [
+    1565
+   ],
+   "archivo": "voz_tin.wav",
+   "origen": [
+    [
+     17.987,
+     21.631
+    ]
+   ]
+  },
+  {
+   "id": "16",
+   "quien": "Tan",
+   "texto": "Is our galaxy alone?",
+   "es": "¿Nuestra galaxia está sola?",
+   "f0": 1680,
+   "f1": 1720,
+   "dura_f": 40,
+   "tramos_f": [
+    1680
+   ],
+   "archivo": "voz_tan.wav",
+   "origen": [
+    [
+     12.522,
+     13.785
+    ]
+   ]
+  },
+  {
+   "id": "17",
+   "quien": "Tin",
+   "texto": "No. Andromeda is a neighbor in the Local Group.",
+   "es": "No. Andrómeda es vecina en el Grupo Local.",
+   "f0": 1740,
+   "f1": 1812,
+   "dura_f": 72,
+   "tramos_f": [
+    1740
+   ],
+   "archivo": "voz_tin.wav",
+   "origen": [
+    [
+     22.131,
+     24.492
+    ]
+   ]
+  },
+  {
+   "id": "18",
+   "quien": "Tin",
+   "texto": "Both sit in Laniakea, a supercluster mapped in 2014.",
+   "es": "Las dos están en Laniakea, un supercúmulo trazado en 2014.",
+   "f0": 1850,
+   "f1": 1965,
+   "dura_f": 115,
+   "tramos_f": [
+    1850
+   ],
+   "archivo": "voz_tin.wav",
+   "origen": [
+    [
+     24.992,
+     28.75
+    ]
+   ]
+  },
+  {
+   "id": "19",
+   "quien": "Tan",
+   "texto": "Subscribe for facts, checked.",
+   "es": "Suscríbete: aquí los datos van comprobados.",
+   "f0": 1986,
+   "f1": 2036,
+   "dura_f": 50,
+   "tramos_f": [
+    1986
+   ],
+   "archivo": "voz_tan.wav",
+   "origen": [
+    [
+     14.285,
+     15.865
+    ]
+   ]
+  },
+  {
+   "id": "20",
+   "quien": "Tan",
+   "texto": "What's the farthest light?",
+   "es": "¿Cuál es la luz más lejana?",
+   "f0": 2046,
+   "f1": 2087,
+   "dura_f": 41,
+   "tramos_f": [
+    2046
+   ],
+   "archivo": "voz_tan.wav",
+   "origen": [
+    [
+     16.365,
+     17.671
+    ]
+   ]
+  },
+  {
+   "id": "21",
+   "quien": "Tin",
+   "texto": "The oldest light in the universe.",
+   "es": "La luz más antigua del universo.",
+   "f0": 2150,
+   "f1": 2194,
+   "dura_f": 44,
+   "tramos_f": [
+    2150
+   ],
+   "archivo": "voz_tin.wav",
+   "origen": [
+    [
+     29.25,
+     30.643
+    ]
+   ]
+  },
+  {
+   "id": "22",
+   "quien": "Tin",
+   "texto": "That's as far as we can see from Earth.",
+   "es": "Hasta ahí alcanzamos a ver desde la Tierra.",
+   "f0": 2258,
+   "f1": 2308,
+   "dura_f": 50,
+   "tramos_f": [
+    2258
+   ],
+   "archivo": "voz_tin.wav",
+   "origen": [
+    [
+     31.143,
+     32.74
+    ]
+   ]
+  }
+ ],
+ "K": {
+  "toque1": 128,
+  "gancho1": 224,
+  "empuja": 522,
+  "coloca2": 622,
+  "gancho3": 692,
+  "agarre": 878,
+  "gancho5": 1160,
+  "jab1": 1476,
+  "jab2": 1486,
+  "gancho7": 1548,
+  "toque8": 1842,
+  "gancho9": 1940,
+  "remate": 2200,
+  "N": 2517,
+  "cierre": 2517,
+  "rampa": 2310,
+  "relevo": 2300,
+  "plano": 2485
+ }
+}

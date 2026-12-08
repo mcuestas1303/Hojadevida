@@ -1,87 +1,79 @@
 1
-00:00:01,000 --> 00:00:01,733
-¿Qué tan grande es todo?
+00:00:00,267 --> 00:00:04,833
+Si nuestra galaxia cupiera en tu mano, ¿qué tan grande es todo lo que podemos ver?
 
 2
-00:00:03,333 --> 00:00:04,300
-Empecemos por la Tierra.
+00:00:05,367 --> 00:00:08,700
+Ese garabato retrocede cada vez que puedes sentir un tamaño.
 
 3
-00:00:17,333 --> 00:00:18,733
-¿Júpiter es más grande?
+00:00:09,000 --> 00:00:13,633
+La Tierra en avión de pasajeros, sin escalas: casi dos días para darle la vuelta.
 
 4
-00:00:19,067 --> 00:00:20,800
-Júpiter es mucho más ancho que la Tierra.
+00:00:13,933 --> 00:00:17,767
+Mismo avión, planeta más grande: ¿días o semanas? Haz tu apuesta.
 
 5
-00:00:20,933 --> 00:00:21,933
-¿Y el Sol?
+00:00:18,133 --> 00:00:21,767
+Semanas, no días, solo para rodear Júpiter una sola vez.
 
 6
-00:00:22,000 --> 00:00:25,100
-El Sol es unas 109 veces más ancho que la Tierra.
+00:00:22,033 --> 00:00:25,500
+¿Y el Sol? Más de seis meses sin aterrizar nunca.
 
 7
-00:00:25,333 --> 00:00:26,733
-¿Hay estrellas más grandes?
+00:00:25,800 --> 00:00:29,800
+Mismo avión, una vuelta a una estrella gigante: fácil, ¿no?
 
 8
-00:00:27,833 --> 00:00:30,133
-Una estrella gigante es mucho más ancha que el Sol.
+00:00:30,400 --> 00:00:33,333
+No vivirías lo suficiente para terminar una vuelta.
 
 9
-00:00:32,000 --> 00:00:33,733
-¿Qué tan lejos está la heliopausa?
+00:00:33,633 --> 00:00:37,333
+Creció. Entonces hace falta otra regla: tu propia vida.
 
 10
-00:00:34,333 --> 00:00:38,467
-La Voyager 1 la cruzó a unos 19 000 millones de kilómetros del Sol.
+00:00:37,600 --> 00:00:41,467
+¿Naciste el día que despegó la Voyager 1? Tendrías casi treinta y cinco años cuando cruzó por aquí.
 
 11
-00:00:40,000 --> 00:00:42,267
-La Nube de Oort. Predicha, mucho más allá.
+00:00:41,767 --> 00:00:44,367
+Nadie que viva hoy verá llegar esa sonda.
 
 12
-00:00:43,000 --> 00:00:44,367
-Nadie la ha visto.
+00:00:44,633 --> 00:00:47,767
+¿Y esta nube de aquí afuera? Nadie la ha visto jamás.
 
 13
-00:00:46,333 --> 00:00:47,900
-¿Qué tan ancha es nuestra galaxia?
+00:00:48,067 --> 00:00:51,533
+Entonces olvida la sonda. Viajemos en un rayo de luz.
 
 14
-00:00:48,400 --> 00:00:49,267
-Cuenta los golpes.
+00:00:51,800 --> 00:00:55,133
+Nuestra galaxia igual te cuesta más de mil vidas.
 
 15
-00:00:52,167 --> 00:00:56,000
-La Vía Láctea mide más de 100 000 años luz de ancho.
+00:00:55,400 --> 00:01:00,667
+Más allá de nuestras vecinas, el Grupo Local; después Laniakea, el supercúmulo que nos rodea.
 
 16
-00:00:56,000 --> 00:00:57,467
-¿Nuestra galaxia está sola?
+00:01:00,933 --> 00:01:06,600
+Último salto. Suscríbete y abre la mano: esta moneda es nuestra galaxia.
 
 17
-00:00:58,000 --> 00:01:00,533
-No. Andrómeda es vecina en el Grupo Local.
+00:01:08,100 --> 00:01:12,867
+Todo lo que podemos ver: unos veinte kilómetros. Casi cuatro horas a pie.
 
 18
-00:01:01,667 --> 00:01:05,633
-Las dos están en Laniakea, un supercúmulo trazado en 2014.
+00:01:13,967 --> 00:01:15,667
+Hasta ahí alcanzamos a ver desde la Tierra.
 
 19
-00:01:06,200 --> 00:01:08,000
-Suscríbete: aquí los datos van comprobados.
+00:01:15,933 --> 00:01:18,700
+Somos pequeños. Y aun así somos parte de eso.
 
 20
-00:01:08,200 --> 00:01:09,700
-¿Cuál es la luz más lejana?
-
-21
-00:01:11,667 --> 00:01:13,267
-La luz más antigua del universo.
-
-22
-00:01:15,267 --> 00:01:17,067
-Hasta ahí alcanzamos a ver desde la Tierra.
+00:01:18,967 --> 00:01:21,300
+¿Y cuál de esos tamaños pudiste sentir de verdad?

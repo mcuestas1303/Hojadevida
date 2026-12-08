@@ -26,6 +26,9 @@ solo pedido con un estilo por línea, y nunca con una clave de pago. Con eso cam
 4. **Línea de tiempo desde la toma:** `herramientas/tiempos_de_toma.py <proyecto>` alinea la toma con el guion y deja
    `05_audio/tiempos_de_toma.json` (inicio, fin, fotogramas y pausa de cada línea). La imagen se ajusta a la voz, no al revés.
    Dato medido en la toma de prueba: una línea de 7 palabras dura ≈ 1,5 s; para llegar a 2 s hacen falta 9 o más.
+   **Voz montada (2026-12-08):** `herramientas/montar_toma.py <proyecto> --seco <carpeta de la medida en seco>` corta cada línea de la
+   toma donde hay silencio medido (margen y fundido de 8 ms, sin cambiar la velocidad salvo `velocidad_de_montaje`), la pone en su
+   `f_voz` y escribe `voz_montada.wav`, `linea_de_tiempo.json` (`"toma"`) y `medida_en_seco.json`; con eso corre `sonido_canal.py`.
 5. **Medida en seco** del motor con esos tiempos y `control_previo.py` en LISTO PARA EL RENDER; recién entonces el **render**,
    y después efectos, música, mezcla y `control_previo.py` en LISTO PARA FIRMAS.
 

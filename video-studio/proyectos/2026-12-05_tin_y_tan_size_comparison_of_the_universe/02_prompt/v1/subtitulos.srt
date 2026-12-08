@@ -1,0 +1,87 @@
+1
+00:00:01,000 --> 00:00:01,733
+How big is everything?
+
+2
+00:00:03,333 --> 00:00:04,300
+Start with Earth.
+
+3
+00:00:17,333 --> 00:00:18,733
+Is Jupiter bigger?
+
+4
+00:00:19,067 --> 00:00:20,800
+Jupiter is much wider than Earth.
+
+5
+00:00:20,933 --> 00:00:21,933
+And the Sun?
+
+6
+00:00:22,000 --> 00:00:25,100
+The Sun is about 109 times wider than Earth.
+
+7
+00:00:25,333 --> 00:00:26,733
+Is any star bigger?
+
+8
+00:00:27,833 --> 00:00:30,133
+One giant star is far wider than the Sun.
+
+9
+00:00:32,000 --> 00:00:33,733
+How far is the heliopause?
+
+10
+00:00:34,333 --> 00:00:38,467
+Voyager 1 crossed it about 19 billion kilometers from the Sun.
+
+11
+00:00:40,000 --> 00:00:42,267
+The Oort Cloud. Predicted, far beyond.
+
+12
+00:00:43,000 --> 00:00:44,367
+Nobody has seen it.
+
+13
+00:00:46,333 --> 00:00:47,900
+How wide is our galaxy?
+
+14
+00:00:48,400 --> 00:00:49,267
+Count the hits.
+
+15
+00:00:52,167 --> 00:00:56,000
+The Milky Way is more than 100,000 light-years across.
+
+16
+00:00:56,000 --> 00:00:57,467
+Is our galaxy alone?
+
+17
+00:00:58,000 --> 00:01:00,533
+No. Andromeda is a neighbor in the Local Group.
+
+18
+00:01:01,667 --> 00:01:05,633
+Both sit in Laniakea, a supercluster mapped in 2014.
+
+19
+00:01:06,200 --> 00:01:08,000
+Subscribe for facts, checked.
+
+20
+00:01:08,200 --> 00:01:09,700
+What's the farthest light?
+
+21
+00:01:11,667 --> 00:01:13,267
+The oldest light in the universe.
+
+22
+00:01:15,267 --> 00:01:17,067
+That's as far as we can see from Earth.

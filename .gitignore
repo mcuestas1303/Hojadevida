@@ -40,3 +40,8 @@ video-studio/herramientas/fuentes/
 video-studio/motor_de_accion/_externos/
 # Tomas de voz (se regeneran con voz_gemini.py; el audio no va al repo público)
 video-studio/proyectos/*/05_audio/toma_voz*.wav
+# Voz montada desde la toma, cortes por línea, pista de diálogo y audio de la versión anterior: se rehacen con montar_toma.py / linea_de_tiempo.py
+video-studio/proyectos/*/05_audio/voz_montada.wav
+video-studio/proyectos/*/05_audio/voz_[0-9][0-9]_*.wav
+video-studio/proyectos/*/05_audio/dialogo_*.wav
+video-studio/proyectos/*/05_audio/v1/*.wav

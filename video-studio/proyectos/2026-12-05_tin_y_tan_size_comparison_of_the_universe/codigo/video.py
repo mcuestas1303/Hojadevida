@@ -1,123 +1,237 @@
-"""Lo propio del piloto TIN-EN-L-001 «Size Comparison of the Universe» para las herramientas comunes. Único archivo de código del video.
+"""Lo propio del piloto TIN-EN-L-001 «Size Comparison of the Universe», VERSIÓN 2, para las herramientas comunes. Único archivo de código del video.
 
-Largo en 16:9 con la firma del lápiz hecha en el motor (FIRMA_LAPIZ_BUMERAN.md 4.4): `componer_canal.py` solo pone el texto de portada,
-las tarjetas de datos y los subtítulos en español. Textos de voz, subtítulos y tarjetas: letra por letra de `receta.json` (Generador).
-Los fotogramas de cada línea y de cada golpe son los del guion del motor (`motor_de_accion/guiones/tin_en_l_001.js`), medidos en seco.
+Aquí no hay fotogramas escritos a mano. Todo sale de cuatro archivos y, si difieren, manda la partitura:
+  02_prompt/partitura.json        tramos, voz (texto, `f_voz`, `velocidad_de_montaje`), sonido por tramo (música, fondo, efectos, silencios)
+  receta.json                     subtítulos en español (`voz[].es`), portada y `datos` (la única cifra en pantalla y los rótulos de nombre)
+  05_audio/tiempos_de_toma.json   dónde está cada línea en la toma de voz (la toma no se regenera ni se acelera)
+  05_audio/medida_en_seco.json    golpes, láminas y lápiz de la medida en seco del guion `tin_en_l_001_v2` (la copia `montar_toma.py --seco`)
+Orden de trabajo (método 2, sección 0: la voz va antes del render):
+  python herramientas/montar_toma.py <proyecto> --seco <carpeta de la medida en seco>      voz montada y línea de tiempo
+  python herramientas/sonido_canal.py <proyecto> <proyecto>/05_audio/medida_en_seco.json     efectos, música con fondo y mezcla
+  python herramientas/control_previo.py <proyecto> <carpeta de la medida en seco>
+  python herramientas/componer_canal.py <proyecto> <fotogramas del render> --video           (solo con el render largo hecho)
+La versión 1 de este archivo está en `codigo/v1/video.py`.
 """
+import json
+from pathlib import Path
+
+PROY = Path(__file__).resolve().parent.parent
+_lee = lambda p: json.loads(p.read_text(encoding="utf-8")) if p.exists() else None
+RECETA, PARTITURA = _lee(PROY / "receta.json"), _lee(PROY / "02_prompt" / "partitura.json")
+TOMA, SECO = _lee(PROY / "05_audio" / "tiempos_de_toma.json"), _lee(PROY / "05_audio" / "medida_en_seco.json")
+
 NOMBRE = "tin_en_l_001_size_comparison_of_the_universe"
-VERSION = "v1"
+VERSION = "v2"
 FORMATO = "16x9"
 FIRMA_EN_MOTOR = True
-FECHA_SELLO = "Dec 5, 2026"           # el piloto no lleva sello de fecha en pantalla; queda por si un recorte lo pide
-PORTADA_F, PORTADA_Y = (7, 54), 80    # el texto de portada entra con el lápiz (f7) y sale antes de la parada 1
-MINIATURA_F = 30
+GUION = "tin_en_l_001_v2"
+TITULO_CORTO = "piloto del universo (TIN-EN-L-001), versión 2"
+FECHA_SELLO = "Dec 8, 2026"           # el piloto no lleva sello de fecha en pantalla; queda por si un recorte lo pide
+FPS = PARTITURA.get("fps", 30)
 
-# Paleta B «Noche de tinta» en la capa fija (la misma del short 5): dato papel sobre tarjeta opaca, placa cian con letra azul noche
+TRAMO = {t["n"]: t for t in PARTITURA["tramos"]}
+_voces = lambda t: t["voz"] if isinstance(t.get("voz"), list) else [t["voz"]] if isinstance(t.get("voz"), dict) else []      # un tramo trae una línea, varias o ninguna
+VOZ = {v["linea"]: {**v, "tramo": t["n"]} for t in PARTITURA["tramos"] for v in _voces(t)}
+N = max(t["fotogramas"][1] for t in PARTITURA["tramos"])
+t0, t1 = (lambda n: TRAMO[n]["fotogramas"][0]), (lambda n: TRAMO[n]["fotogramas"][1])
+tramo_de = lambda f: next((n for n, t in TRAMO.items() if t["fotogramas"][0] <= f < t["fotogramas"][1]), None)
+
+
+def _fin(n):
+    """Fotograma en que termina la línea n en la pieza: su duración real en la toma, a la velocidad de montaje."""
+    o = next(l for l in TOMA["lineas"] if l["n"] == n)
+    return VOZ[n]["f_voz"] + round((o["t1"] - o["t0"]) / float(VOZ[n].get("velocidad_de_montaje") or 1.0) * FPS)
+
+
+v0, v1 = (lambda n: VOZ[n]["f_voz"]), _fin
+
+# Lo que la receta copia de la partitura tiene que ser letra por letra lo mismo, y la toma tiene que decir ese texto
+assert RECETA["ficha"]["version"] == PARTITURA["version"] == 2, "receta.json y partitura.json no son de la versión 2"
+for _v in RECETA["voz"]:
+    assert _v["en"] == VOZ[_v["n"]]["texto"], f"línea {_v['n']}: el texto de la receta no es el de la partitura (manda la partitura; se avisa al Generador)"
+for _l in TOMA["lineas"]:
+    assert _l["texto"] == VOZ[_l["n"]]["texto"], f"línea {_l['n']}: la toma se grabó con otro texto"
+
+# Paleta B «Noche de tinta» en la capa fija (la misma de la versión 1): dato papel sobre tarjeta opaca, placa cian con letra azul noche
 PAPEL, NOCHE, SOMBRA, CIAN = (243, 233, 210), (20, 27, 51), (11, 15, 31), (79, 227, 255)
 ESTILO = dict(texto=PAPEL, panel=SOMBRA, borde=PAPEL, sombra=SOMBRA, acento=CIAN, texto_placa=NOCHE, claro=PAPEL,
               sub_texto=PAPEL, sub_panel=SOMBRA, sub_borde=SOMBRA, subr_bajo=True, portada_tarjeta=True)
 IMPACTOS_PX = ()
+_lapiz = (SECO or {}).get("lapiz_suelto") or [{"f0": 6, "f1": 16}]          # sin medida en seco: la apertura de FIRMA_LAPIZ_BUMERAN.md 4.4
+PORTADA_F, PORTADA_Y = (_lapiz[0]["f0"] + 1, _lapiz[0]["f0"] + 48), 80      # el texto de portada entra un fotograma después del lápiz y dura lo que en la versión 1
+MINIATURA_F = 30
 
 
 def portada(R):
-    return (R(84, ("Size Comparison", "subr")), R(84, "of the Universe"))
+    a, b = RECETA["portada"]
+    return (R(84, (a, "subr")), R(84, b))
 
 
-# Golpes y momentos del guion del motor (fotograma de contacto), leídos de eventos.json de la medida en seco
-GOLPES = dict(toque1=128, gancho1=224, empuja=522, coloca2=622, gancho3=692, agarre=878, gancho5=1160, jab1=1476, jab2=1486, gancho7=1548, toque8=1842,
-              gancho9=1940, remate=2200)
-CIERRE = dict(relevo=2300, rampa=2310, plano=2485, N=2517)
-
-# Tarjetas de datos: (nombre, entra, sale, renglones). El primero es el nombre (subrayado); «placa» = la cifra que además se dice.
-T, C, M = 58, 44, 36
-TARJETAS = [
-    ("tierra", 102, 192, lambda R: (R(T, ("Earth", "subr")), R(C, "12,756 km wide"))),
-    ("jupiter", 596, 656, lambda R: (R(T, ("Jupiter", "subr")), R(C, "11 times wider than Earth"))),
-    ("sol", 694, 749, lambda R: (R(T, ("The Sun", "subr")), R(C, ("≈ 109 times wider than Earth", "placa")))),
-    ("estrella", 832, 902, lambda R: (R(T, ("WOH G64", "subr")), R(C, "roughly 2,000 times the size of our Sun"), R(M, "ESO, Nov 21, 2024"))),
-    ("heliopausa", 1076, 1150, lambda R: (R(T, ("Heliopause", "subr")), R(C, ("≈ 19 billion km from the Sun", "placa")), R(M, "where Voyager 1 crossed"))),
-    ("oort", 1204, 1370, lambda R: (R(T, ("Oort Cloud", "subr")), R(C, "predicted · never observed"))),
-    ("via_lactea", 1580, 1676, lambda R: (R(T, ("Milky Way", "subr")), R(C, ("more than 100,000 light-years across", "placa")), R(M, "illustration"))),
-    ("grupo_local", 1744, 1840, lambda R: (R(T, ("Local Group", "subr")), R(C, "nearly 10 million light-years"))),
-    ("laniakea", 1892, 1970, lambda R: (R(T, ("Laniakea", "subr")), R(C, "500 million light-years in diameter"), R(M, "as mapped in 2014"))),
-    ("observable", 2116, 2192, lambda R: (R(T, ("Observable universe", "subr")), R(C, "more than 90 billion light-years across"), R(M, "NASA says about 92"))),
-]
-TARJETA_Y = 64
-
-
-def datos(K, L, R, FECHA_SELLO):
-    return [(f0, f1, TARJETA_Y, ren(R), nombre) for nombre, f0, f1, ren in TARJETAS]
-
-
-# ====================================================================== Línea de tiempo (herramientas/linea_de_tiempo.py)
-TITULO_CORTO = "piloto del universo (TIN-EN-L-001)"
-GUION = "tin_en_l_001"
-TEMPO, RESPIRO = 1.0, 2               # Kokoro ya sale a su velocidad (Tin 1,0; Tan 0,9): no se acelera
-DURACION_F = (2400, 2640)             # 80 a 88 s
-TAN, TIN = "voz_tan.wav", "voz_tin.wav"      # las 22 líneas unidas por voz (une_voces: 0,5 s de silencio entre líneas); tramos en s
-
-# id, quién, texto (inglés), subtítulo (español), archivo, tramos [(desde, hasta, pausa)], fundido final
-LINEAS = [
-    ("1", "Tan", "How big is everything?", "¿Qué tan grande es todo?", TAN, [(0.5, 1.754, None)], None),
-    ("2", "Tin", "Start with Earth.", "Empecemos por la Tierra.", TIN, [(0.5, 1.271, None)], None),
-    ("3", "Tan", "Is Jupiter bigger?", "¿Júpiter es más grande?", TAN, [(2.254, 3.46, None)], None),
-    ("4", "Tin", "Jupiter is much wider than Earth.", "Júpiter es mucho más ancho que la Tierra.", TIN, [(1.771, 3.288, None)], None),
-    ("5", "Tan", "And the Sun?", "¿Y el Sol?", TAN, [(3.96, 4.749, None)], None),
-    ("6", "Tin", "The Sun is about 109 times wider than Earth.", "El Sol es unas 109 veces más ancho que la Tierra.", TIN, [(3.788, 6.669, None)], None),
-    ("7", "Tan", "Is any star bigger?", "¿Hay estrellas más grandes?", TAN, [(5.249, 6.445, None)], None),
-    ("8", "Tin", "One giant star is far wider than the Sun.", "Una estrella gigante es mucho más ancha que el Sol.", TIN, [(7.169, 9.291, None)], None),
-    ("9", "Tan", "How far is the heliopause?", "¿Qué tan lejos está la heliopausa?", TAN, [(6.945, 8.483, None)], None),
-    ("10", "Tin", "Voyager 1 crossed it about 19 billion kilometers from the Sun.", "La Voyager 1 la cruzó a unos 19 000 millones de kilómetros del Sol.", TIN, [(9.791, 13.71, None)], None),
-    ("11", "Tin", "The Oort Cloud. Predicted, far beyond.", "La Nube de Oort. Predicha, mucho más allá.", TIN, [(14.21, 16.293, None)], None),
-    ("12", "Tan", "Nobody has seen it.", "Nadie la ha visto.", TAN, [(8.983, 10.146, None)], None),
-    ("13", "Tan", "How wide is our galaxy?", "¿Qué tan ancha es nuestra galaxia?", TAN, [(10.646, 12.022, None)], None),
-    ("14", "Tin", "Count the hits.", "Cuenta los golpes.", TIN, [(16.793, 17.487, None)], None),
-    ("15", "Tin", "The Milky Way is more than 100,000 light-years across.", "La Vía Láctea mide más de 100 000 años luz de ancho.", TIN, [(17.987, 21.631, None)], None),
-    ("16", "Tan", "Is our galaxy alone?", "¿Nuestra galaxia está sola?", TAN, [(12.522, 13.785, None)], None),
-    ("17", "Tin", "No. Andromeda is a neighbor in the Local Group.", "No. Andrómeda es vecina en el Grupo Local.", TIN, [(22.131, 24.492, None)], None),
-    ("18", "Tin", "Both sit in Laniakea, a supercluster mapped in 2014.", "Las dos están en Laniakea, un supercúmulo trazado en 2014.", TIN, [(24.992, 28.75, None)], None),
-    ("19", "Tan", "Subscribe for facts, checked.", "Suscríbete: aquí los datos van comprobados.", TAN, [(14.285, 15.865, None)], None),
-    ("20", "Tan", "What's the farthest light?", "¿Cuál es la luz más lejana?", TAN, [(16.365, 17.671, None)], None),
-    ("21", "Tin", "The oldest light in the universe.", "La luz más antigua del universo.", TIN, [(29.25, 30.643, None)], None),
-    ("22", "Tin", "That's as far as we can see from Earth.", "Hasta ahí alcanzamos a ver desde la Tierra.", TIN, [(31.143, 32.74, None)], None),
-]
-# fotograma en que empieza cada línea (objetivos de la receta, ajustados a la acción del guion)
-INICIO = {"1": 8, "2": 100, "3": 520, "4": 572, "5": 628, "6": 660, "7": 760, "8": 835, "9": 960, "10": 1030, "11": 1200, "12": 1290, "13": 1390, "14": 1452, "15": 1565, "16": 1680, "17": 1740, "18": 1850, "19": 1986, "20": 2046, "21": 2150, "22": 2258}
-
-
-def plan(d, corte, G=RESPIRO):
-    L = dict(INICIO)
-    K = dict(GOLPES); K.update(N=CIERRE["N"], cierre=CIERRE["N"], rampa=CIERRE["rampa"], relevo=CIERRE["relevo"], plano=CIERRE["plano"])
-    assert L["22"] + d["22"] <= CIERRE["rampa"], "la línea 22 pisa la rampa final (después va silencio de voz)"
-    return L, K
-
-
-PORTADA = dict(cx=0.2, z=-1.0, D=9.2, h=61.4)
+# ====================================================================== Fotogramas con nombre (los pide montar_toma.py)
+def claves(seco, partitura):
+    """K: cada golpe medido en seco, con nombre `t<tramo>_<jugada>`; el remate; el cruce; el plano final. Sin medida, solo N."""
+    K = {"N": N, "cierre": N, "plano_final": t0(max(TRAMO))}
+    if not seco:
+        return K
+    for j in seco["jugadas"]:
+        if "k" in j:
+            nombre = f"t{tramo_de(j['k'])}_{j['jugada']}"
+            while nombre in K: nombre += "_b"
+            K[nombre] = j["k"]
+        if j.get("accion") == "cruce": K["cruce"], K["cruce_fin"] = j["f0"], j["f1"]
+    pago = next(n for n, t in TRAMO.items() if t.get("paso") == "pago")
+    remates = [j for j in seco["jugadas"] if "k" in j and tramo_de(j["k"]) == pago]
+    assert len(remates) == 1, f"el tramo de pago ({pago}) debe tener un solo golpe y tiene {len(remates)}"
+    K["remate"] = remates[0]["k"]
+    return K
 
 
 def post(K):
     return {"impacto": [], "invertidos": [], "radiales": [], "claro": []}       # el piloto no lleva cuadros de impacto ni destellos
 
 
+# ====================================================================== Capa de datos (herramientas/componer_canal.py)
+TARJETA_Y = 64
+ROTULO, CIFRA = 40, 96          # tamaños: los rótulos de nombre son pequeños (receta, datos.rotulos_de_nombre); la cifra del remate, grande
+
+
+def datos(K, L, R, FECHA_SELLO):
+    """Receta, `datos`: UNA cifra en pantalla (la del remate, cuando Tin la dice) y cuatro rótulos de nombre, sin cifra, año ni fuente."""
+    d, rot = RECETA["datos"], RECETA["datos"]["rotulos_de_nombre"]
+    linea = lambda ancla: L[ancla.split(":")[1]]
+    out = []
+    for nombre in ("heliopausa", "oort"):                              # anclados a su línea de voz: entran y salen con ella
+        l = linea(rot[nombre]["ancla"])
+        out.append((l["f0"], l["f1"], TARJETA_Y, (R(ROTULO, (rot[nombre]["renglones"][0], "subr")),), nombre))
+    a, b = TRAMO[rot["via_lactea"]["tramo"]]["fotogramas"]              # «illustration»: mientras la imagen integrada está a la vista en su tramo
+    if SECO and "via_lactea_real" in SECO["laminas"]:
+        a, b = max(a, SECO["laminas"]["via_lactea_real"][0]), min(b, SECO["laminas"]["via_lactea_real"][1] + 1)
+    out.append((a, b, TARJETA_Y, (R(36, rot["via_lactea"]["renglones"][0]),), "via_lactea"))
+    l = linea(d["cifra_protagonista"]["ancla"])                         # el nombre entra con la línea; la cifra, cuando empieza su frase
+    f_cifra = l["tramos_f"][1] if len(l.get("tramos_f", ())) > 1 else (l["f0"] + l["f1"]) // 2
+    nom = R(ROTULO, (rot["observable"]["renglones"][0], "subr"))
+    out.append((l["f0"], f_cifra, TARJETA_Y, (nom,), "tarjeta 1"))
+    out.append((f_cifra, l["f1"], TARJETA_Y, (nom, R(CIFRA, (d["cifra_protagonista"]["renglones"][0], "placa"))), "tarjeta 2"))      # sale antes de la reacción
+    return out
+
+
 def decisiones(filas, K, N, FPS=30):
-    sus = next(f for f in filas if f["id"] == "19")
+    L = {f["id"]: f for f in filas}
     return [
-        "1. **La voz no se acelera** (Kokoro local: Tin `am_fenrir` a 1,0 y Tan `af_sarah` a 0,9; receta, «voces»). Suma ≈ 39,4 s en 83,9 s.",
-        "2. **Cada línea cae en su parada** con los fotogramas objetivo de la receta, corridos solo donde la acción medida lo pidió.",
-        f"3. **La llamada (línea 19) va en f{sus['f0']}–f{sus['f1']}**, en vuelo y antes de la parada 10; nunca sobre el plano final.",
-        f"4. **Silencio de voz desde f{filas[-1]['f1']} hasta el corte (f{N})**: pedido del guion; la rampa empieza en f{K['rampa']}.",
-        "5. Las tres cifras dichas (líneas 6, 10 y 15) llevan su tarjeta con la cifra en placa; las demás cifras van solo en tarjeta.", ""]
+        "1. **La voz es una sola toma y no se acelera.** Cada línea se corta de la toma con margen de silencio y se pone en su `f_voz` de la partitura.",
+        f"2. **La línea 18 va a 0,85** (partitura, `velocidad_de_montaje`): f{L['18']['f0']}–f{L['18']['f1']}, {L['18']['dura_f'] / FPS:.2f} s. Sigue por debajo de 2,0 s: es una excepción ya decidida y `control_de_voz.py` la marca.",
+        f"3. **Silencio total f{t0(11)}–f{K.get('remate', '?')}** antes del remate (partitura, tramo 11): callan voz, efectos, percusión y fondo.",
+        f"4. **Tramo 13 (f{t0(13)}–f{N}) sin voz**: silencio de voz escrito; el fondo y la percusión siguen.",
+        "5. Los subtítulos en español van quemados (los pone `componer_canal.py`); los `.srt` de `02_prompt/` no se suben.", ""]
 
 
 # ====================================================================== Sonido (herramientas/sonido_canal.py)
+# Identificador de la partitura (manual/16, C.3) → sonido del banco de `sonido_canal.py`. Sin fila: el nombre es el final del identificador.
+BANCO = {"SFX-GOLPE-jab": "golpe", "SFX-GOLPE-gancho": "golpe_grave", "SFX-REMATE-explosion": "onda_corta", "SFX-PASOS_Y_ROCE-pasos": "paso_en_papel",
+         "SFX-FIRMA-whoosh_regreso": "firma_whoosh_regreso", "SFX-FIRMA-atrapada": "firma_atrapada", "SFX-FIRMA-chasquido": "firma_chasquido", "SFX-FIRMA-whoosh_ida": "firma_whoosh_ida"}
+LARGO_F = {"silbido": 5, "silbido_corto": 3, "silbido_sube": 7, "subida": 11, "suspiro": 15}      # lo que dura cada sonido del banco, en fotogramas: el que anticipa termina donde empieza lo anticipado
+FUEGO = ("sol", "estrella")                 # láminas con llamas: el fuego crece cuando entran
+RUPTURA = (7, 8)                            # tramo 5: la percusión se corta entre estas dos líneas; el fondo sigue (partitura, nota del tramo)
+PAUSA_DEL_GOLPE = 6                         # SFX-SIL-1: nada de efectos de K−6 a K−1 (sonido_canal.py, `pausas()`)
+
+
+def _ids(n):
+    """Efectos que la partitura pide en el tramo n, sin las notas entre paréntesis."""
+    return [e.split(" (")[0] for e in TRAMO[n]["sonido"].get("efectos", [])]
+
+
+def _banco(ident):
+    return BANCO.get(ident, ident.split("-", 2)[2])
+
+
+def eventos(del_motor):
+    """Los efectos de la pieza: lo que pide la partitura tramo por tramo, en los fotogramas de la medida en seco.
+    Del motor se conservan sus marcas (un sonido por golpe, pegado a su fotograma); la partitura decide qué sonido lleva cada una."""
+    S = SECO; golpes = sorted((j for j in S["jugadas"] if "k" in j), key=lambda j: j["k"])
+    K_remate = claves(S, PARTITURA)["remate"]
+    ev, hecho = [], {n: set() for n in TRAMO}
+
+    def pon(f, ident, n=None):
+        n = n or tramo_de(f); ev.append({"nombre": _banco(ident), "cuadro": int(f), "pide": ident}); hecho[n].add(ident)
+
+    marcas = sorted(del_motor, key=lambda e: e["cuadro"])
+    for n in TRAMO:
+        ids = _ids(n); mios = [j for j in golpes if tramo_de(j["k"]) == n]
+        # 1. golpes: en el orden de la partitura; el golpe que la partitura no nombra conserva el sonido que le puso el motor
+        de_golpe = [i for i in ids if i.startswith("SFX-GOLPE-") or i == "SFX-REMATE-remate"]
+        for i, j in enumerate(mios):
+            suya = next((e for e in marcas if e["cuadro"] in (j["k"] - 1, j["k"]) and e["nombre"] not in ("despegue",)), None)
+            if j["k"] == K_remate:
+                pon(j["k"], "SFX-REMATE-remate", n)                      # el remate suena en el contacto, al terminar el silencio escrito
+            elif i < len(de_golpe):
+                pon(suya["cuadro"] if suya else j["k"] - 1, de_golpe[i], n)
+            elif suya:
+                ev.append({"nombre": suya["nombre"], "cuadro": suya["cuadro"], "pide": "marca del motor (A7: un efecto por golpe)"})
+        # 2. silbidos de anticipación: uno por cada uno de los últimos golpes del tramo; terminan donde empieza la pausa del golpe
+        silb = [i for i in ids if i.startswith("SFX-ANTICIPA-silbido")]
+        for ident, j in zip(silb, mios[len(mios) - len(silb):]):
+            pon(j["k"] - PAUSA_DEL_GOLPE - LARGO_F[_banco(ident)], ident, n)
+    for e in marcas:                                                     # 3. las demás marcas del motor
+        n = tramo_de(e["cuadro"])
+        if e["nombre"] == "despegue":
+            pon(e["cuadro"], "SFX-CAIDA-caida" if "SFX-CAIDA-caida" in _ids(n) else "SFX-ANTICIPA-despegue", n)      # donde la partitura pide caída, lo que el motor suelta cae
+        elif e["nombre"] == "onda": pon(e["cuadro"], "SFX-REMATE-explosion", n)
+        elif e["nombre"] == "choque": pon(e["cuadro"], "SFX-MATERIAL-choque_contra_la_hoja", n)
+        elif e["nombre"] == "implosion": pon(e["cuadro"], "SFX-REMATE-implosion", n)
+    for n in TRAMO:                                                      # 4. lo que no es golpe: anclado a lo que se ve
+        ids = _ids(n); a, b = TRAMO[n]["fotogramas"]
+        if "SFX-AMBIENTE-fuego_crece" in ids:
+            for lam in FUEGO:
+                if a <= S["laminas"].get(lam, [-1])[0] < b: pon(S["laminas"][lam][0], "SFX-AMBIENTE-fuego_crece", n)
+        if "SFX-MATERIAL-trazo_de_lapiz" in ids:                         # un punto por golpe de lápiz: la misma cuenta del guion (cada 7 fotogramas dentro de la primera línea del tramo)
+            l = min(k for k, v in VOZ.items() if v["tramo"] == n)
+            for f in range(v0(l) + 12, v1(l) - 2, 7): pon(f + 4, "SFX-MATERIAL-trazo_de_lapiz", n)
+        if "SFX-MATERIAL-moneda" in ids: pon(S["laminas"]["moneda"][0], "SFX-MATERIAL-moneda", n)
+        if "SFX-SUBIDA-subida" in ids: pon(claves(S, PARTITURA)["cruce"] - LARGO_F["subida"], "SFX-SUBIDA-subida", n)
+        if "SFX-MATERIAL-doblez_de_papel" in ids: pon(claves(S, PARTITURA)["cruce"], "SFX-MATERIAL-doblez_de_papel", n)
+        if "SFX-PASOS_Y_ROCE-pasos" in ids:                              # la figura cambia de clave cada 7 fotogramas: un paso por cambio, mientras dura el tramo
+            f_a = min(S["laminas"][x][0] for x in ("caminante_1", "caminante_2"))
+            for f in range(f_a, b):
+                if f == f_a or f % 7 == 0: pon(f, "SFX-PASOS_Y_ROCE-pasos", n)
+        if "SFX-GESTO-suspiro" in ids:                                   # no cabe entero en ningún hueco de voz del tramo: termina donde empieza su primera línea
+            l = min(k for k, v in VOZ.items() if v["tramo"] == n)
+            pon(v0(l) - LARGO_F["suspiro"], "SFX-GESTO-suspiro", n)
+    # la moneda apoyada en la hoja (tramo de pago): el guion la apoya 24 fotogramas después del remate (AP0 + 6). Toque corto, antes de la voz
+    ev.append({"nombre": "moneda_apoya", "cuadro": K_remate + 24, "pide": "la moneda se apoya (guion, tramo 11); no está en la lista de la partitura"})
+    # comprobación: todo lo que la partitura pide en un tramo suena en ese tramo (firma, ambientes y silencios se declaran aparte)
+    faltan = [f"tramo {n}: {i}" for n in TRAMO for i in _ids(n)
+              if i not in hecho[n] and not i.startswith(("SFX-FIRMA-", "SFX-SIL-")) and i != "SFX-AMBIENTE-chispas"]
+    if faltan:
+        raise SystemExit("SONIDO: la partitura pide efectos que no quedaron puestos: " + "; ".join(faltan))
+    return sorted(ev, key=lambda e: e["cuadro"])
+
+
 def sonido(K, L):
-    g = [k for k in GOLPES if k != "remate"]
+    assert SECO, "falta 05_audio/medida_en_seco.json: se corre montar_toma.py con --seco"
+    lapiz = SECO["lapiz_suelto"]; relevos = [x for x in lapiz if x.get("salto") and not x.get("sale")]; lanza = next(x for x in lapiz if x.get("sale"))
+    # percusión: la intensidad de la música de cada tramo (MUS-Exx-n) da las capas (n − 1). Tras el remate, «silencio y acorde» (manual/16, C.1):
+    # la percusión espera a la voz y vuelve con una sola capa; el acorde lo sostiene el fondo. En el plano final baja a medio pulso cuando sale el lápiz.
+    capas = [(t0(n), int(TRAMO[n]["sonido"]["musica"].rsplit("-", 1)[1]) - 1) for n in TRAMO]
+    pago = next(n for n, t in TRAMO.items() if t.get("paso") == "pago")
+    capas = sorted([c for c in capas if c[0] != t0(pago)] + [(t0(pago), 1), (lanza["f0"], 0.5)])
+    crece = [j for j in SECO["jugadas"] if j.get("accion") == "crece"]
+    humo = [(j["f0"], t1(n) - 4, -40) for n in TRAMO if "SFX-AMBIENTE-chispas" in _ids(n) for j in crece if t0(n) <= j["f0"] < t1(n)]      # «muy bajo, para el humo»
+    con_pausa = [n for n in TRAMO if "SFX-SIL-1" in TRAMO[n]["sonido"].get("nota", "")]
+    nombre_de = {v: k for k, v in K.items()}
+    golpes_con_pausa = [nombre_de[max(j["k"] for j in SECO["jugadas"] if "k" in j and tramo_de(j["k"]) == n)] for n in con_pausa]
+    primera_del_pago = min(k for k, v in VOZ.items() if v["tramo"] == pago)
     return dict(
-        semilla=7001,
-        golpes=tuple(g), remate="remate",
-        firma=((6, "firma_whoosh_regreso"), (16, "firma_atrapada"), (K["relevo"] + 16, "firma_chasquido"), (K["relevo"] + 18, "firma_whoosh_ida")),
-        soplos=((290, 510, -34), (K["relevo"] + 46, K["plano"] - 31, -35)) if "plano" in K else ((290, 510, -34),),      # el aire de la estela en los dos vuelos largos; se apaga con la rampa
-        capas=[(60, 1), (286, 2), (522, 1), (750, 2), (1380, 3), (1980, 1), (2040, 2), (K["rampa"], 0.5), (K["rampa"] + 130, 0)],
-        musica_calla=(K["remate"] - 8, L["22"]),
-        tope_bajo_voz=-30, techo=-3.0,
+        semilla=7002,
+        voz="voz_montada.wav", voz_lufs=-16.0,                           # la toma de Gemini sale más baja; −16 es el nivel de voz de la versión 1 (manual/08: voz de −16 a −12)
+        vueltas_de_nivel=3,
+        eventos=eventos,
+        golpes=tuple(golpes_con_pausa), remate="remate",
+        silencio_total_f=(t0(pago), K["remate"]),                        # el silencio escrito: del inicio del tramo de pago al contacto del remate
+        firma=((lapiz[0]["f0"], "firma_whoosh_regreso"), (lapiz[0]["f1"], "firma_atrapada"), *[(x["f0"], "firma_chasquido") for x in relevos], (lanza["f0"], "firma_whoosh_ida")),
+        capas=capas,
+        musica_calla=[(v1(RUPTURA[0]), v0(RUPTURA[1])), (t0(pago), v0(primera_del_pago))],
+        fondo=True,                                                      # manual/08, «Mezcla»: excepción de esta pieza; cama sostenida bajo la percusión
+        fondo_realce=((K["remate"], t1(pago), 3.0),),                    # el acorde del remate: el fondo sube 3 dB y suma su tercera hasta el fin del tramo (MUS-E05-5)
+        ambientes=tuple(humo),
+        tope_bajo_voz=-20, techo=-4.0,                                   # la voz ocupa el 83 % de la pieza: con el tope de −30 de la versión 1 casi ningún golpe se oiría (A7). Hipótesis; se comprueba con el reconocedor sobre la mezcla
     )

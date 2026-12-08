@@ -1,0 +1,656 @@
+{
+ "nota": "Copia de la medida en seco del motor (SECO=1). La escribe montar_toma.py --seco; no se edita a mano.",
+ "guion": "tin_en_l_001_v2",
+ "cuadros": 2652,
+ "fps": 30,
+ "sha256_eventos": "b9ea0c55c1e5f7cc80a2338ce3b116598da890261ab9b7a4be7b1000e31ac38f",
+ "eventos": [
+  {
+   "nombre": "golpe",
+   "cuadro": 205
+  },
+  {
+   "nombre": "golpe_grave",
+   "cuadro": 265
+  },
+  {
+   "nombre": "despegue",
+   "cuadro": 268
+  },
+  {
+   "nombre": "empuje",
+   "cuadro": 437
+  },
+  {
+   "nombre": "golpe",
+   "cuadro": 501
+  },
+  {
+   "nombre": "empuje",
+   "cuadro": 553
+  },
+  {
+   "nombre": "golpe",
+   "cuadro": 625
+  },
+  {
+   "nombre": "golpe_grave",
+   "cuadro": 663
+  },
+  {
+   "nombre": "despegue",
+   "cuadro": 666
+  },
+  {
+   "nombre": "empuje",
+   "cuadro": 867
+  },
+  {
+   "nombre": "onda",
+   "cuadro": 896
+  },
+  {
+   "nombre": "despegue",
+   "cuadro": 990
+  },
+  {
+   "nombre": "golpe",
+   "cuadro": 1099
+  },
+  {
+   "nombre": "golpe_grave",
+   "cuadro": 1189
+  },
+  {
+   "nombre": "despegue",
+   "cuadro": 1192
+  },
+  {
+   "nombre": "golpe",
+   "cuadro": 1569
+  },
+  {
+   "nombre": "golpe",
+   "cuadro": 1579
+  },
+  {
+   "nombre": "golpe_grave",
+   "cuadro": 1613
+  },
+  {
+   "nombre": "despegue",
+   "cuadro": 1616
+  },
+  {
+   "nombre": "golpe",
+   "cuadro": 1701
+  },
+  {
+   "nombre": "golpe_grave",
+   "cuadro": 1751
+  },
+  {
+   "nombre": "despegue",
+   "cuadro": 1754
+  },
+  {
+   "nombre": "golpe_grave",
+   "cuadro": 2011
+  },
+  {
+   "nombre": "remate",
+   "cuadro": 2014
+  },
+  {
+   "nombre": "choque",
+   "cuadro": 2022
+  },
+  {
+   "nombre": "implosion",
+   "cuadro": 2023
+  },
+  {
+   "nombre": "firma_lanza",
+   "cuadro": 2491
+  }
+ ],
+ "jugadas": [
+  {
+   "jugada": "coloca",
+   "pega": "tan",
+   "recibe": "duda",
+   "k": 206,
+   "s": 1,
+   "fuerza": 1,
+   "estorba": false,
+   "estrella": true,
+   "estado_recibe": "guardia",
+   "fin": 212,
+   "finRecibe": 223
+  },
+  {
+   "jugada": "gancho_ascendente",
+   "pega": "tin",
+   "recibe": "duda",
+   "k": 266,
+   "s": 1,
+   "fuerza": 3,
+   "L": 268,
+   "estado_recibe": "guardia",
+   "fin": 298,
+   "desde": [
+    1.96,
+    61.6,
+    -1
+   ],
+   "zr": -1
+  },
+  {
+   "consecuencia": "quedaEnElAire",
+   "fin": 324,
+   "tipo": "quedaEnElAire",
+   "de": "gancho_ascendente"
+  },
+  {
+   "accion": "ciclo",
+   "q": "tan",
+   "id": "CIC-vuelo",
+   "f0": 386,
+   "f1": 412,
+   "periodo": 30,
+   "amplitud": 1
+  },
+  {
+   "jugada": "empuja",
+   "pega": "duda",
+   "recibe": "tin",
+   "k": 438,
+   "s": -1,
+   "fuerza": 1,
+   "estorba": true,
+   "estrella": false,
+   "estado_recibe": "guardia",
+   "fin": 444,
+   "finRecibe": 455
+  },
+  {
+   "jugada": "coloca",
+   "pega": "tan",
+   "recibe": "duda",
+   "k": 502,
+   "s": 1,
+   "fuerza": 1,
+   "estorba": false,
+   "estrella": true,
+   "estado_recibe": "guardia",
+   "fin": 508,
+   "finRecibe": 519
+  },
+  {
+   "jugada": "empuja",
+   "pega": "duda",
+   "recibe": "tan",
+   "k": 554,
+   "s": -1,
+   "fuerza": 1,
+   "estorba": true,
+   "estrella": false,
+   "estado_recibe": "guardia",
+   "fin": 560,
+   "finRecibe": 571
+  },
+  {
+   "jugada": "coloca",
+   "pega": "tan",
+   "recibe": "duda",
+   "k": 626,
+   "s": 1,
+   "fuerza": 1,
+   "estorba": false,
+   "estrella": true,
+   "estado_recibe": "guardia",
+   "fin": 632,
+   "finRecibe": 643
+  },
+  {
+   "jugada": "gancho_ascendente",
+   "pega": "tin",
+   "recibe": "duda",
+   "k": 664,
+   "s": 1,
+   "fuerza": 3,
+   "L": 666,
+   "estado_recibe": "guardia",
+   "fin": 696,
+   "desde": [
+    3.86,
+    61.6,
+    -1
+   ],
+   "zr": -1
+  },
+  {
+   "consecuencia": "quedaEnElAire",
+   "fin": 702,
+   "tipo": "quedaEnElAire",
+   "de": "gancho_ascendente"
+  },
+  {
+   "jugada": "agarre",
+   "pega": "tan",
+   "recibe": "duda",
+   "k": 868,
+   "s": 1,
+   "fuerza": 1,
+   "estorba": false,
+   "estrella": false,
+   "estado_recibe": "guardia",
+   "L": 990,
+   "fin": 1012,
+   "finRecibe": 1030
+  },
+  {
+   "accion": "crece",
+   "q": "duda",
+   "f0": 896,
+   "f1": 912
+  },
+  {
+   "jugada": "coloca",
+   "pega": "tan",
+   "recibe": "duda",
+   "k": 1100,
+   "s": 1,
+   "fuerza": 1,
+   "estorba": false,
+   "estrella": true,
+   "estado_recibe": "guardia",
+   "fin": 1106,
+   "finRecibe": 1117
+  },
+  {
+   "jugada": "gancho_ascendente",
+   "pega": "tin",
+   "recibe": "duda",
+   "k": 1190,
+   "s": 1,
+   "fuerza": 3,
+   "L": 1192,
+   "estado_recibe": "guardia",
+   "fin": 1222,
+   "desde": [
+    4.26,
+    61.6,
+    -1
+   ],
+   "zr": -1
+  },
+  {
+   "consecuencia": "quedaEnElAire",
+   "fin": 1248,
+   "tipo": "quedaEnElAire",
+   "de": "gancho_ascendente"
+  },
+  {
+   "accion": "crece",
+   "q": "duda",
+   "f0": 1347,
+   "f1": 1371
+  },
+  {
+   "jugada": "jab",
+   "pega": "tan",
+   "recibe": "duda",
+   "k": 1570,
+   "s": 1,
+   "fuerza": 1,
+   "aguanta": true,
+   "estado_recibe": "guardia",
+   "fin": 1572,
+   "finRecibe": 1580
+  },
+  {
+   "jugada": "jab",
+   "pega": "tan",
+   "recibe": "duda",
+   "k": 1580,
+   "s": 1,
+   "fuerza": 1,
+   "aguanta": true,
+   "estado_recibe": "guardia",
+   "fin": 1582,
+   "finRecibe": 1590
+  },
+  {
+   "jugada": "gancho_ascendente",
+   "pega": "tin",
+   "recibe": "duda",
+   "k": 1614,
+   "s": 1,
+   "fuerza": 3,
+   "L": 1616,
+   "estado_recibe": "guardia",
+   "fin": 1646,
+   "desde": [
+    6.0200000000000005,
+    61.4,
+    -1
+   ],
+   "zr": -1
+  },
+  {
+   "consecuencia": "quedaEnElAire",
+   "fin": 1652,
+   "tipo": "quedaEnElAire",
+   "de": "gancho_ascendente"
+  },
+  {
+   "accion": "crece",
+   "q": "duda",
+   "f0": 1640,
+   "f1": 1654
+  },
+  {
+   "jugada": "coloca",
+   "pega": "tan",
+   "recibe": "duda",
+   "k": 1702,
+   "s": 1,
+   "fuerza": 1,
+   "estorba": false,
+   "estrella": true,
+   "estado_recibe": "guardia",
+   "fin": 1708,
+   "finRecibe": 1719
+  },
+  {
+   "jugada": "gancho_ascendente",
+   "pega": "tin",
+   "recibe": "duda",
+   "k": 1752,
+   "s": 1,
+   "fuerza": 3,
+   "L": 1754,
+   "estado_recibe": "guardia",
+   "fin": 1784,
+   "desde": [
+    7.620000000000001,
+    61.4,
+    -1
+   ],
+   "zr": -1
+  },
+  {
+   "consecuencia": "quedaEnElAire",
+   "fin": 1788,
+   "tipo": "quedaEnElAire",
+   "de": "gancho_ascendente"
+  },
+  {
+   "accion": "crece",
+   "q": "duda",
+   "f0": 1790,
+   "f1": 1802
+  },
+  {
+   "accion": "cruce",
+   "f0": 1884,
+   "f1": 1910,
+   "pasa": {
+    "tin": 1897,
+    "tan": 1902,
+    "duda": 1891
+   }
+  },
+  {
+   "jugada": "gancho_ascendente",
+   "pega": "tin",
+   "recibe": "duda",
+   "k": 2012,
+   "s": 1,
+   "fuerza": 3,
+   "L": 2014,
+   "estado_recibe": "guardia",
+   "fin": 2044,
+   "desde": [
+    7.96,
+    61.1,
+    -1
+   ],
+   "zr": -1
+  },
+  {
+   "accion": "quedaAtras",
+   "q": "duda",
+   "f0": 2014,
+   "f1": 2044
+  },
+  {
+   "consecuencia": "quedaAtras",
+   "fin": 2044,
+   "tipo": "quedaAtras",
+   "de": "gancho_ascendente"
+  },
+  {
+   "accion": "ciclo",
+   "q": "tin",
+   "id": "CIC-espera-2",
+   "f0": 2581,
+   "f1": 2652,
+   "periodo": 75,
+   "amplitud": 1.3
+  },
+  {
+   "accion": "ciclo",
+   "q": "tan",
+   "id": "CIC-espera-2",
+   "f0": 2577,
+   "f1": 2652,
+   "periodo": 105,
+   "amplitud": 1.3
+  }
+ ],
+ "lapiz_suelto": [
+  {
+   "f0": 6,
+   "f1": 16,
+   "salto": false,
+   "sale": false,
+   "radios": 3.62,
+   "fuera": [],
+   "rival": []
+  },
+  {
+   "f0": 22,
+   "f1": 25,
+   "salto": true,
+   "sale": false,
+   "radios": 1.01,
+   "fuera": [],
+   "rival": []
+  },
+  {
+   "f0": 2304,
+   "f1": 2307,
+   "salto": true,
+   "sale": false,
+   "radios": 0.59,
+   "fuera": [],
+   "rival": []
+  },
+  {
+   "f0": 2491,
+   "f1": 2527,
+   "salto": true,
+   "sale": true,
+   "radios": 50.57,
+   "fuera": [
+    2524,
+    2525,
+    2526,
+    2527
+   ],
+   "rival": []
+  }
+ ],
+ "planos": [
+  {
+   "f0": 0,
+   "nombre": "P1"
+  },
+  {
+   "f0": 159,
+   "nombre": "P2"
+  },
+  {
+   "f0": 416,
+   "nombre": "P3"
+  },
+  {
+   "f0": 477,
+   "nombre": "P4"
+  },
+  {
+   "f0": 542,
+   "nombre": "P5"
+  },
+  {
+   "f0": 772,
+   "nombre": "P6"
+  },
+  {
+   "f0": 832,
+   "nombre": "P7"
+  },
+  {
+   "f0": 1007,
+   "nombre": "P8"
+  },
+  {
+   "f0": 1251,
+   "nombre": "P9"
+  },
+  {
+   "f0": 1440,
+   "nombre": "P10"
+  },
+  {
+   "f0": 1496,
+   "nombre": "P11"
+  },
+  {
+   "f0": 1660,
+   "nombre": "P12"
+  },
+  {
+   "f0": 1826,
+   "nombre": "P13"
+  },
+  {
+   "f0": 2000,
+   "nombre": "P14"
+  },
+  {
+   "f0": 2187,
+   "nombre": "P15"
+  }
+ ],
+ "laminas": {
+  "tierra": [
+   583,
+   694
+  ],
+  "telescopio": [
+   336,
+   420
+  ],
+  "descapotable": [
+   416,
+   476
+  ],
+  "camioneta": [
+   477,
+   541
+  ],
+  "sonda": [
+   1129,
+   1245
+  ],
+  "marte": [
+   477,
+   541
+  ],
+  "andromeda_real": [
+   1708,
+   1759
+  ],
+  "jupiter": [
+   593,
+   799
+  ],
+  "sol": [
+   686,
+   994
+  ],
+  "estrella": [
+   790,
+   1006
+  ],
+  "nube_de_oort": [
+   1259,
+   1492
+  ],
+  "grupo_local": [
+   1672,
+   1800
+  ],
+  "laniakea": [
+   1756,
+   2651
+  ],
+  "tierra_real": [
+   0,
+   301
+  ],
+  "sistema_solar_real": [
+   990,
+   1315
+  ],
+  "via_lactea_real": [
+   1460,
+   1700
+  ],
+  "webb_real": [
+   1798,
+   2651
+  ],
+  "onda_del_rival": [
+   896,
+   912
+  ],
+  "pliegue_del_doblez": [
+   1906,
+   2651
+  ],
+  "marca_del_choque": [
+   2022,
+   2651
+  ],
+  "moneda": [
+   1850,
+   2651
+  ],
+  "recorrido": [
+   2049,
+   2651
+  ],
+  "caminante_1": [
+   2063,
+   2651
+  ],
+  "caminante_2": [
+   2065,
+   2645
+  ]
+ }
+}

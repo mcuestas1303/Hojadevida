@@ -1,479 +1,739 @@
 {
- "planos": [
+ "version": 2,
+ "codigo": "TIN-EN-L-001",
+ "fps": 30,
+ "N": 2652,
+ "duracion_s": 88.4,
+ "toma": "toma_voz.wav",
+ "toma_sha256": "d597522f822caff4c143bf50872d954e15ad9c6020f322efb03bcf7b470a88d0",
+ "voz": "voz_montada.wav",
+ "fundido_ms": 8.0,
+ "ganancia_db": -3.0,
+ "voz_s": 73.0,
+ "lineas": [
   {
-   "f0": 0,
-   "nombre": "P1 portada",
-   "cx": 0.2,
-   "z": -1.0,
-   "D": 9.2,
-   "h": 61.4,
-   "tipo": "firma"
+   "id": "1",
+   "quien": "Tan",
+   "texto": "If our galaxy fit in your hand, how big is everything we can see?",
+   "es": "Si nuestra galaxia cupiera en tu mano, ¿qué tan grande es todo lo que podemos ver?",
+   "tramo": 1,
+   "estilo": "curious, leaning in",
+   "f0": 8,
+   "f1": 145,
+   "dura_f": 137,
+   "tramos_f": [
+    8,
+    89
+   ],
+   "velocidad": 1.0,
+   "archivo": "voz_01_tan.wav",
+   "toma_s": [
+    0.0,
+    4.58
+   ],
+   "corte_toma_s": [
+    0.0,
+    4.745
+   ],
+   "margen_s": [
+    0.0,
+    0.165
+   ],
+   "nivel_en_el_corte_db": [
+    -69.5,
+    -67.4
+   ]
   },
   {
-   "f0": 2517,
-   "nombre": "P22 portada",
-   "cx": 0.2,
-   "z": -1.0,
-   "D": 9.2,
-   "h": 61.4,
-   "tipo": "firma"
+   "id": "2",
+   "quien": "Tan",
+   "texto": "That scribble backs off whenever you can feel a size.",
+   "es": "Ese garabato retrocede cada vez que puedes sentir un tamaño.",
+   "tramo": 2,
+   "estilo": "playful, conspiratorial",
+   "f0": 161,
+   "f1": 261,
+   "dura_f": 100,
+   "tramos_f": [
+    161
+   ],
+   "velocidad": 1.0,
+   "archivo": "voz_02_tan.wav",
+   "toma_s": [
+    5.64,
+    8.98
+   ],
+   "corte_toma_s": [
+    5.617,
+    9.061
+   ],
+   "margen_s": [
+    0.023,
+    0.081
+   ],
+   "nivel_en_el_corte_db": [
+    -50.6,
+    -72.9
+   ]
+  },
+  {
+   "id": "3",
+   "quien": "Tin",
+   "texto": "Earth by passenger jet, nonstop: almost two days to fly around.",
+   "es": "La Tierra en avión de pasajeros, sin escalas: casi dos días para darle la vuelta.",
+   "tramo": 2,
+   "estilo": "confident, punchy",
+   "f0": 270,
+   "f1": 409,
+   "dura_f": 139,
+   "tramos_f": [
+    270,
+    289,
+    324,
+    352,
+    369
+   ],
+   "velocidad": 1.0,
+   "archivo": "voz_03_tin.wav",
+   "toma_s": [
+    9.42,
+    14.06
+   ],
+   "corte_toma_s": [
+    9.359,
+    14.157
+   ],
+   "margen_s": [
+    0.061,
+    0.097
+   ],
+   "nivel_en_el_corte_db": [
+    -95.5,
+    -73.4
+   ]
+  },
+  {
+   "id": "4",
+   "quien": "Tan",
+   "texto": "Same jet, bigger planet: days or weeks? Place your bet.",
+   "es": "Mismo avión, planeta más grande: ¿días o semanas? Haz tu apuesta.",
+   "tramo": 3,
+   "estilo": "teasing, quick",
+   "f0": 418,
+   "f1": 533,
+   "dura_f": 115,
+   "tramos_f": [
+    418,
+    442,
+    467,
+    472,
+    513
+   ],
+   "velocidad": 1.0,
+   "archivo": "voz_04_tan.wav",
+   "toma_s": [
+    14.54,
+    18.38
+   ],
+   "corte_toma_s": [
+    14.459,
+    18.445
+   ],
+   "margen_s": [
+    0.081,
+    0.065
+   ],
+   "nivel_en_el_corte_db": [
+    -68.8,
+    -64.1
+   ]
+  },
+  {
+   "id": "5",
+   "quien": "Tin",
+   "texto": "Weeks, not days, just to circle Jupiter one single time.",
+   "es": "Semanas, no días, solo para rodear Júpiter una sola vez.",
+   "tramo": 4,
+   "estilo": "dry, amused",
+   "f0": 544,
+   "f1": 653,
+   "dura_f": 109,
+   "tramos_f": [
+    544,
+    573,
+    630
+   ],
+   "velocidad": 1.0,
+   "archivo": "voz_05_tin.wav",
+   "toma_s": [
+    19.2,
+    22.82
+   ],
+   "corte_toma_s": [
+    19.139,
+    22.903
+   ],
+   "margen_s": [
+    0.061,
+    0.083
+   ],
+   "nivel_en_el_corte_db": [
+    -170.5,
+    -73.2
+   ]
+  },
+  {
+   "id": "6",
+   "quien": "Tan",
+   "texto": "And the Sun? More than six months without ever landing.",
+   "es": "¿Y el Sol? Más de seis meses sin aterrizar nunca.",
+   "tramo": 4,
+   "estilo": "impressed, rising",
+   "f0": 661,
+   "f1": 765,
+   "dura_f": 104,
+   "tramos_f": [
+    661,
+    692
+   ],
+   "velocidad": 1.0,
+   "archivo": "voz_06_tan.wav",
+   "toma_s": [
+    23.08,
+    26.56
+   ],
+   "corte_toma_s": [
+    23.019,
+    26.629
+   ],
+   "margen_s": [
+    0.061,
+    0.069
+   ],
+   "nivel_en_el_corte_db": [
+    -64.5,
+    -71.8
+   ]
+  },
+  {
+   "id": "7",
+   "quien": "Tin",
+   "texto": "Same jet, one lap around a giant star? Easy, right?",
+   "es": "Mismo avión, una vuelta a una estrella gigante: fácil, ¿no?",
+   "tramo": 5,
+   "estilo": "cocky, expecting yes",
+   "f0": 774,
+   "f1": 894,
+   "dura_f": 120,
+   "tramos_f": [
+    774,
+    832,
+    875,
+    889
+   ],
+   "velocidad": 1.0,
+   "archivo": "voz_07_tin.wav",
+   "toma_s": [
+    27.02,
+    31.02
+   ],
+   "corte_toma_s": [
+    26.935,
+    31.089
+   ],
+   "margen_s": [
+    0.085,
+    0.069
+   ],
+   "nivel_en_el_corte_db": [
+    -70.0,
+    -77.9
+   ]
+  },
+  {
+   "id": "8",
+   "quien": "Tan",
+   "texto": "You would not live long enough to finish one lap.",
+   "es": "No vivirías lo suficiente para terminar una vuelta.",
+   "tramo": 5,
+   "estilo": "slow, stunned",
+   "f0": 912,
+   "f1": 1000,
+   "dura_f": 88,
+   "tramos_f": [
+    912,
+    977
+   ],
+   "velocidad": 1.0,
+   "archivo": "voz_08_tan.wav",
+   "toma_s": [
+    31.5,
+    34.44
+   ],
+   "corte_toma_s": [
+    31.439,
+    34.519
+   ],
+   "margen_s": [
+    0.061,
+    0.079
+   ],
+   "nivel_en_el_corte_db": [
+    -75.3,
+    -71.0
+   ]
+  },
+  {
+   "id": "9",
+   "quien": "Tin",
+   "texto": "It grew. So we need a new ruler: your own lifetime.",
+   "es": "Creció. Entonces hace falta otra regla: tu propia vida.",
+   "tramo": 6,
+   "estilo": "determined, regrouping",
+   "f0": 1009,
+   "f1": 1120,
+   "dura_f": 111,
+   "tramos_f": [
+    1009,
+    1037,
+    1095
+   ],
+   "velocidad": 1.0,
+   "archivo": "voz_09_tin.wav",
+   "toma_s": [
+    35.26,
+    38.96
+   ],
+   "corte_toma_s": [
+    35.199,
+    39.039
+   ],
+   "margen_s": [
+    0.061,
+    0.079
+   ],
+   "nivel_en_el_corte_db": [
+    -74.4,
+    -65.2
+   ]
+  },
+  {
+   "id": "10",
+   "quien": "Tan",
+   "texto": "Born the day Voyager 1 launched? Almost thirty-five when it crossed here.",
+   "es": "¿Naciste el día que despegó la Voyager 1? Tendrías casi treinta y cinco años cuando cruzó por aquí.",
+   "tramo": 6,
+   "estilo": "steady, storytelling",
+   "f0": 1128,
+   "f1": 1244,
+   "dura_f": 116,
+   "tramos_f": [
+    1128,
+    1185
+   ],
+   "velocidad": 1.0,
+   "archivo": "voz_10_tan.wav",
+   "toma_s": [
+    39.38,
+    43.26
+   ],
+   "corte_toma_s": [
+    39.319,
+    43.367
+   ],
+   "margen_s": [
+    0.061,
+    0.107
+   ],
+   "nivel_en_el_corte_db": [
+    -78.0,
+    -74.8
+   ]
+  },
+  {
+   "id": "11",
+   "quien": "Tin",
+   "texto": "No one alive today will watch that probe arrive.",
+   "es": "Nadie que viva hoy verá llegar esa sonda.",
+   "tramo": 7,
+   "estilo": "quiet, sober",
+   "f0": 1253,
+   "f1": 1331,
+   "dura_f": 78,
+   "tramos_f": [
+    1253
+   ],
+   "velocidad": 1.0,
+   "archivo": "voz_11_tin.wav",
+   "toma_s": [
+    44.0,
+    46.6
+   ],
+   "corte_toma_s": [
+    43.933,
+    46.777
+   ],
+   "margen_s": [
+    0.067,
+    0.177
+   ],
+   "nivel_en_el_corte_db": [
+    -65.3,
+    -53.9
+   ]
+  },
+  {
+   "id": "12",
+   "quien": "Tan",
+   "texto": "And this cloud out here? Nobody has ever seen it.",
+   "es": "¿Y esta nube de aquí afuera? Nadie la ha visto jamás.",
+   "tramo": 7,
+   "estilo": "hushed, wondering",
+   "f0": 1339,
+   "f1": 1433,
+   "dura_f": 94,
+   "tramos_f": [
+    1339,
+    1396
+   ],
+   "velocidad": 1.0,
+   "archivo": "voz_12_tan.wav",
+   "toma_s": [
+    47.52,
+    50.66
+   ],
+   "corte_toma_s": [
+    47.433,
+    50.731
+   ],
+   "margen_s": [
+    0.087,
+    0.071
+   ],
+   "nivel_en_el_corte_db": [
+    -70.4,
+    -61.6
+   ]
+  },
+  {
+   "id": "13",
+   "quien": "Tin",
+   "texto": "Then forget the probe. Let us ride a beam of light.",
+   "es": "Entonces olvida la sonda. Viajemos en un rayo de luz.",
+   "tramo": 8,
+   "estilo": "defiant, fired up",
+   "f0": 1442,
+   "f1": 1546,
+   "dura_f": 104,
+   "tramos_f": [
+    1442,
+    1499
+   ],
+   "velocidad": 1.0,
+   "archivo": "voz_13_tin.wav",
+   "toma_s": [
+    51.86,
+    55.32
+   ],
+   "corte_toma_s": [
+    51.799,
+    55.463
+   ],
+   "margen_s": [
+    0.061,
+    0.143
+   ],
+   "nivel_en_el_corte_db": [
+    -62.2,
+    -57.9
+   ]
+  },
+  {
+   "id": "14",
+   "quien": "Tan",
+   "texto": "Our galaxy still costs you over a thousand lifetimes.",
+   "es": "Nuestra galaxia igual te cuesta más de mil vidas.",
+   "tramo": 8,
+   "estilo": "bold, landing it",
+   "f0": 1554,
+   "f1": 1654,
+   "dura_f": 100,
+   "tramos_f": [
+    1554
+   ],
+   "velocidad": 1.0,
+   "archivo": "voz_14_tan.wav",
+   "toma_s": [
+    56.3,
+    59.62
+   ],
+   "corte_toma_s": [
+    56.239,
+    59.713
+   ],
+   "margen_s": [
+    0.061,
+    0.093
+   ],
+   "nivel_en_el_corte_db": [
+    -66.5,
+    -64.4
+   ]
+  },
+  {
+   "id": "15",
+   "quien": "Tin",
+   "texto": "Past our neighbors, the Local Group; then Laniakea, the supercluster around us.",
+   "es": "Más allá de nuestras vecinas, el Grupo Local; después Laniakea, el supercúmulo que nos rodea.",
+   "tramo": 9,
+   "estilo": "fast, breathless",
+   "f0": 1662,
+   "f1": 1820,
+   "dura_f": 158,
+   "tramos_f": [
+    1662,
+    1731,
+    1751,
+    1781
+   ],
+   "velocidad": 1.0,
+   "archivo": "voz_15_tin.wav",
+   "toma_s": [
+    60.62,
+    65.88
+   ],
+   "corte_toma_s": [
+    60.549,
+    66.001
+   ],
+   "margen_s": [
+    0.071,
+    0.121
+   ],
+   "nivel_en_el_corte_db": [
+    -52.4,
+    -72.0
+   ]
+  },
+  {
+   "id": "16",
+   "quien": "Tan",
+   "texto": "Last jump. Subscribe, then hold out your hand: this coin is our galaxy.",
+   "es": "Último salto. Suscríbete y abre la mano: esta moneda es nuestra galaxia.",
+   "tramo": 10,
+   "estilo": "slow, inviting",
+   "f0": 1828,
+   "f1": 1998,
+   "dura_f": 170,
+   "tramos_f": [
+    1828,
+    1868,
+    1948,
+    1975
+   ],
+   "velocidad": 1.0,
+   "archivo": "voz_16_tan.wav",
+   "toma_s": [
+    66.66,
+    72.34
+   ],
+   "corte_toma_s": [
+    66.593,
+    72.467
+   ],
+   "margen_s": [
+    0.067,
+    0.127
+   ],
+   "nivel_en_el_corte_db": [
+    -70.4,
+    -72.6
+   ]
+  },
+  {
+   "id": "17",
+   "quien": "Tin",
+   "texto": "Everything we can see: about twenty kilometers. Almost four hours on foot.",
+   "es": "Todo lo que podemos ver: unos veinte kilómetros. Casi cuatro horas a pie.",
+   "tramo": 11,
+   "estilo": "slow, awed, quiet",
+   "f0": 2043,
+   "f1": 2186,
+   "dura_f": 143,
+   "tramos_f": [
+    2043,
+    2079,
+    2096,
+    2142
+   ],
+   "velocidad": 1.0,
+   "archivo": "voz_17_tin.wav",
+   "toma_s": [
+    73.3,
+    78.08
+   ],
+   "corte_toma_s": [
+    73.225,
+    78.145
+   ],
+   "margen_s": [
+    0.075,
+    0.065
+   ],
+   "nivel_en_el_corte_db": [
+    -60.7,
+    -67.0
+   ]
+  },
+  {
+   "id": "18",
+   "quien": "Tan",
+   "texto": "That's as far as we can see from Earth.",
+   "es": "Hasta ahí alcanzamos a ver desde la Tierra.",
+   "tramo": 12,
+   "estilo": "soft, settled",
+   "f0": 2219,
+   "f1": 2270,
+   "dura_f": 51,
+   "tramos_f": [
+    2219
+   ],
+   "velocidad": 0.85,
+   "archivo": "voz_18_tan.wav",
+   "toma_s": [
+    78.92,
+    80.36
+   ],
+   "corte_toma_s": [
+    78.835,
+    80.505
+   ],
+   "margen_s": [
+    0.1,
+    0.171
+   ],
+   "nivel_en_el_corte_db": [
+    -65.1,
+    -58.8
+   ],
+   "estirado": "atempo"
+  },
+  {
+   "id": "19",
+   "quien": "Tin",
+   "texto": "We are small. And we are still part of it.",
+   "es": "Somos pequeños. Y aun así somos parte de eso.",
+   "tramo": 12,
+   "estilo": "warm, smiling",
+   "f0": 2278,
+   "f1": 2361,
+   "dura_f": 83,
+   "tramos_f": [
+    2278,
+    2327
+   ],
+   "velocidad": 1.0,
+   "archivo": "voz_19_tin.wav",
+   "toma_s": [
+    81.3,
+    84.06
+   ],
+   "corte_toma_s": [
+    81.213,
+    84.143
+   ],
+   "margen_s": [
+    0.087,
+    0.083
+   ],
+   "nivel_en_el_corte_db": [
+    -66.8,
+    -67.7
+   ]
+  },
+  {
+   "id": "20",
+   "quien": "Tan",
+   "texto": "So which of those sizes could you actually feel?",
+   "es": "¿Y cuál de esos tamaños pudiste sentir de verdad?",
+   "tramo": 12,
+   "estilo": "bright, curious",
+   "f0": 2369,
+   "f1": 2439,
+   "dura_f": 70,
+   "tramos_f": [
+    2369
+   ],
+   "velocidad": 1.0,
+   "archivo": "voz_20_tan.wav",
+   "toma_s": [
+    85.14,
+    87.46
+   ],
+   "corte_toma_s": [
+    85.061,
+    87.627
+   ],
+   "margen_s": [
+    0.079,
+    0.167
+   ],
+   "nivel_en_el_corte_db": [
+    -64.1,
+    -72.0
+   ]
   }
  ],
+ "K": {
+  "N": 2652,
+  "cierre": 2652,
+  "plano_final": 2445,
+  "t2_coloca": 206,
+  "t2_gancho_ascendente": 266,
+  "t3_empuja": 438,
+  "t3_coloca": 502,
+  "t4_empuja": 554,
+  "t4_coloca": 626,
+  "t4_gancho_ascendente": 664,
+  "t5_agarre": 868,
+  "t6_coloca": 1100,
+  "t6_gancho_ascendente": 1190,
+  "t8_jab": 1570,
+  "t8_jab_b": 1580,
+  "t8_gancho_ascendente": 1614,
+  "t9_coloca": 1702,
+  "t9_gancho_ascendente": 1752,
+  "cruce": 1884,
+  "cruce_fin": 1910,
+  "t11_gancho_ascendente": 2012,
+  "remate": 2012
+ },
  "post": {
   "impacto": [],
   "invertidos": [],
   "radiales": [],
   "claro": []
  },
- "portada": {
-  "cx": 0.2,
-  "z": -1.0,
-  "D": 9.2,
-  "h": 61.4
- },
- "fps": 30,
- "N": 2517,
- "duracion_s": 83.9,
- "tempo": 1.0,
- "respiro_f": 2,
- "lineas": [
+ "silencios_escritos": [
   {
-   "id": "1",
-   "quien": "Tan",
-   "texto": "How big is everything?",
-   "es": "¿Qué tan grande es todo?",
-   "f0": 8,
-   "f1": 48,
-   "dura_f": 40,
-   "tramos_f": [
-    8
+   "tramo": 11,
+   "fotogramas": [
+    2000,
+    2217
    ],
-   "archivo": "voz_tan.wav",
-   "origen": [
-    [
-     0.5,
-     1.754
-    ]
-   ]
+   "silencio_s": 1.5,
+   "nota": "silencios escritos: 0,4 s de silencio total antes del remate (f2000–f2012); la voz entra en f2043, 45 fotogramas (1,5 s) después del fin de la línea anterior (f1998); tras la voz, 1,0 s de silencio de voz para la reacción (f2187–f2217); el fondo sigue debajo salvo en el silencio total"
   },
   {
-   "id": "2",
-   "quien": "Tin",
-   "texto": "Start with Earth.",
-   "es": "Empecemos por la Tierra.",
-   "f0": 100,
-   "f1": 125,
-   "dura_f": 25,
-   "tramos_f": [
-    100
+   "tramo": 13,
+   "fotogramas": [
+    2445,
+    2652
    ],
-   "archivo": "voz_tin.wav",
-   "origen": [
-    [
-     0.5,
-     1.271
-    ]
-   ]
-  },
-  {
-   "id": "3",
-   "quien": "Tan",
-   "texto": "Is Jupiter bigger?",
-   "es": "¿Júpiter es más grande?",
-   "f0": 520,
-   "f1": 558,
-   "dura_f": 38,
-   "tramos_f": [
-    520
-   ],
-   "archivo": "voz_tan.wav",
-   "origen": [
-    [
-     2.254,
-     3.46
-    ]
-   ]
-  },
-  {
-   "id": "4",
-   "quien": "Tin",
-   "texto": "Jupiter is much wider than Earth.",
-   "es": "Júpiter es mucho más ancho que la Tierra.",
-   "f0": 572,
-   "f1": 620,
-   "dura_f": 48,
-   "tramos_f": [
-    572
-   ],
-   "archivo": "voz_tin.wav",
-   "origen": [
-    [
-     1.771,
-     3.288
-    ]
-   ]
-  },
-  {
-   "id": "5",
-   "quien": "Tan",
-   "texto": "And the Sun?",
-   "es": "¿Y el Sol?",
-   "f0": 628,
-   "f1": 654,
-   "dura_f": 26,
-   "tramos_f": [
-    628
-   ],
-   "archivo": "voz_tan.wav",
-   "origen": [
-    [
-     3.96,
-     4.749
-    ]
-   ]
-  },
-  {
-   "id": "6",
-   "quien": "Tin",
-   "texto": "The Sun is about 109 times wider than Earth.",
-   "es": "El Sol es unas 109 veces más ancho que la Tierra.",
-   "f0": 660,
-   "f1": 749,
-   "dura_f": 89,
-   "tramos_f": [
-    660
-   ],
-   "archivo": "voz_tin.wav",
-   "origen": [
-    [
-     3.788,
-     6.669
-    ]
-   ]
-  },
-  {
-   "id": "7",
-   "quien": "Tan",
-   "texto": "Is any star bigger?",
-   "es": "¿Hay estrellas más grandes?",
-   "f0": 760,
-   "f1": 798,
-   "dura_f": 38,
-   "tramos_f": [
-    760
-   ],
-   "archivo": "voz_tan.wav",
-   "origen": [
-    [
-     5.249,
-     6.445
-    ]
-   ]
-  },
-  {
-   "id": "8",
-   "quien": "Tin",
-   "texto": "One giant star is far wider than the Sun.",
-   "es": "Una estrella gigante es mucho más ancha que el Sol.",
-   "f0": 835,
-   "f1": 900,
-   "dura_f": 65,
-   "tramos_f": [
-    835
-   ],
-   "archivo": "voz_tin.wav",
-   "origen": [
-    [
-     7.169,
-     9.291
-    ]
-   ]
-  },
-  {
-   "id": "9",
-   "quien": "Tan",
-   "texto": "How far is the heliopause?",
-   "es": "¿Qué tan lejos está la heliopausa?",
-   "f0": 960,
-   "f1": 1008,
-   "dura_f": 48,
-   "tramos_f": [
-    960
-   ],
-   "archivo": "voz_tan.wav",
-   "origen": [
-    [
-     6.945,
-     8.483
-    ]
-   ]
-  },
-  {
-   "id": "10",
-   "quien": "Tin",
-   "texto": "Voyager 1 crossed it about 19 billion kilometers from the Sun.",
-   "es": "La Voyager 1 la cruzó a unos 19 000 millones de kilómetros del Sol.",
-   "f0": 1030,
-   "f1": 1150,
-   "dura_f": 120,
-   "tramos_f": [
-    1030
-   ],
-   "archivo": "voz_tin.wav",
-   "origen": [
-    [
-     9.791,
-     13.71
-    ]
-   ]
-  },
-  {
-   "id": "11",
-   "quien": "Tin",
-   "texto": "The Oort Cloud. Predicted, far beyond.",
-   "es": "La Nube de Oort. Predicha, mucho más allá.",
-   "f0": 1200,
-   "f1": 1264,
-   "dura_f": 64,
-   "tramos_f": [
-    1200
-   ],
-   "archivo": "voz_tin.wav",
-   "origen": [
-    [
-     14.21,
-     16.293
-    ]
-   ]
-  },
-  {
-   "id": "12",
-   "quien": "Tan",
-   "texto": "Nobody has seen it.",
-   "es": "Nadie la ha visto.",
-   "f0": 1290,
-   "f1": 1327,
-   "dura_f": 37,
-   "tramos_f": [
-    1290
-   ],
-   "archivo": "voz_tan.wav",
-   "origen": [
-    [
-     8.983,
-     10.146
-    ]
-   ]
-  },
-  {
-   "id": "13",
-   "quien": "Tan",
-   "texto": "How wide is our galaxy?",
-   "es": "¿Qué tan ancha es nuestra galaxia?",
-   "f0": 1390,
-   "f1": 1433,
-   "dura_f": 43,
-   "tramos_f": [
-    1390
-   ],
-   "archivo": "voz_tan.wav",
-   "origen": [
-    [
-     10.646,
-     12.022
-    ]
-   ]
-  },
-  {
-   "id": "14",
-   "quien": "Tin",
-   "texto": "Count the hits.",
-   "es": "Cuenta los golpes.",
-   "f0": 1452,
-   "f1": 1474,
-   "dura_f": 22,
-   "tramos_f": [
-    1452
-   ],
-   "archivo": "voz_tin.wav",
-   "origen": [
-    [
-     16.793,
-     17.487
-    ]
-   ]
-  },
-  {
-   "id": "15",
-   "quien": "Tin",
-   "texto": "The Milky Way is more than 100,000 light-years across.",
-   "es": "La Vía Láctea mide más de 100 000 años luz de ancho.",
-   "f0": 1565,
-   "f1": 1676,
-   "dura_f": 111,
-   "tramos_f": [
-    1565
-   ],
-   "archivo": "voz_tin.wav",
-   "origen": [
-    [
-     17.987,
-     21.631
-    ]
-   ]
-  },
-  {
-   "id": "16",
-   "quien": "Tan",
-   "texto": "Is our galaxy alone?",
-   "es": "¿Nuestra galaxia está sola?",
-   "f0": 1680,
-   "f1": 1720,
-   "dura_f": 40,
-   "tramos_f": [
-    1680
-   ],
-   "archivo": "voz_tan.wav",
-   "origen": [
-    [
-     12.522,
-     13.785
-    ]
-   ]
-  },
-  {
-   "id": "17",
-   "quien": "Tin",
-   "texto": "No. Andromeda is a neighbor in the Local Group.",
-   "es": "No. Andrómeda es vecina en el Grupo Local.",
-   "f0": 1740,
-   "f1": 1812,
-   "dura_f": 72,
-   "tramos_f": [
-    1740
-   ],
-   "archivo": "voz_tin.wav",
-   "origen": [
-    [
-     22.131,
-     24.492
-    ]
-   ]
-  },
-  {
-   "id": "18",
-   "quien": "Tin",
-   "texto": "Both sit in Laniakea, a supercluster mapped in 2014.",
-   "es": "Las dos están en Laniakea, un supercúmulo trazado en 2014.",
-   "f0": 1850,
-   "f1": 1965,
-   "dura_f": 115,
-   "tramos_f": [
-    1850
-   ],
-   "archivo": "voz_tin.wav",
-   "origen": [
-    [
-     24.992,
-     28.75
-    ]
-   ]
-  },
-  {
-   "id": "19",
-   "quien": "Tan",
-   "texto": "Subscribe for facts, checked.",
-   "es": "Suscríbete: aquí los datos van comprobados.",
-   "f0": 1986,
-   "f1": 2036,
-   "dura_f": 50,
-   "tramos_f": [
-    1986
-   ],
-   "archivo": "voz_tan.wav",
-   "origen": [
-    [
-     14.285,
-     15.865
-    ]
-   ]
-  },
-  {
-   "id": "20",
-   "quien": "Tan",
-   "texto": "What's the farthest light?",
-   "es": "¿Cuál es la luz más lejana?",
-   "f0": 2046,
-   "f1": 2087,
-   "dura_f": 41,
-   "tramos_f": [
-    2046
-   ],
-   "archivo": "voz_tan.wav",
-   "origen": [
-    [
-     16.365,
-     17.671
-    ]
-   ]
-  },
-  {
-   "id": "21",
-   "quien": "Tin",
-   "texto": "The oldest light in the universe.",
-   "es": "La luz más antigua del universo.",
-   "f0": 2150,
-   "f1": 2194,
-   "dura_f": 44,
-   "tramos_f": [
-    2150
-   ],
-   "archivo": "voz_tin.wav",
-   "origen": [
-    [
-     29.25,
-     30.643
-    ]
-   ]
-  },
-  {
-   "id": "22",
-   "quien": "Tin",
-   "texto": "That's as far as we can see from Earth.",
-   "es": "Hasta ahí alcanzamos a ver desde la Tierra.",
-   "f0": 2258,
-   "f1": 2308,
-   "dura_f": 50,
-   "tramos_f": [
-    2258
-   ],
-   "archivo": "voz_tin.wav",
-   "origen": [
-    [
-     31.143,
-     32.74
-    ]
-   ]
+   "silencio_s": 6.9,
+   "nota": "silencio de voz escrito de 6,9 s (todo el plano); el sonido no calla"
   }
  ],
- "K": {
-  "toque1": 128,
-  "gancho1": 224,
-  "empuja": 522,
-  "coloca2": 622,
-  "gancho3": 692,
-  "agarre": 878,
-  "gancho5": 1160,
-  "jab1": 1476,
-  "jab2": 1486,
-  "gancho7": 1548,
-  "toque8": 1842,
-  "gancho9": 1940,
-  "remate": 2200,
-  "N": 2517,
-  "cierre": 2517,
-  "rampa": 2310,
-  "relevo": 2300,
-  "plano": 2485
- }
+ "fallas": [],
+ "avisos": []
 }

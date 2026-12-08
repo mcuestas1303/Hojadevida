@@ -47,7 +47,8 @@ cortas y repetidas.
   Motivo: la percusión sola deja cero digital entre golpes (piloto v1: 25 % del tiempo callado) y ninguna referencia medida usa
   pulso y vacío. Se activa por video en `sonido(K, L)` (`"fondo": true`); los cortos ya publicados no cambian. **Pasa a norma del
   canal** si la versión 2 cumple el tope de sonido callado y el dueño, al oírla, no la objeta; si no, se retira y se anota por
-  qué. Nadie la ha oído: es hipótesis. El código del fondo se escribe al producir la pieza, no antes.
+  qué. Nadie la ha oído: es hipótesis. El código ya está en `sonido_canal.py` (`pista_fondo()`, 2026-12-08; por defecto apagado):
+  nota de 110 Hz con quinta, octava y un armónico, nivel fijado 6 dB bajo la percusión medida; `fondo_realce` lo sube en un tramo.
 - **Voz de Tin y Tan (dueño, 2026-12-08):** Gemini `gemini-3.8-flash-tts`, nivel gratuito, Tin = Puck y Tan = Kore, con
   `herramientas/voz_gemini.py`: guion entero en un pedido, estilo por línea desde `partitura.json`, 10 pedidos al día, respaldo
   local. Sustituye a Kevin y Zelda y a las voces locales del piloto. La línea infantil no usa este servicio.

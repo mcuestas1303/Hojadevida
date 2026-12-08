@@ -1,13 +1,26 @@
 {
- "mezcla_LUFS": -14.5,
- "mezcla_pico_dBTP": -1.8,
+ "mezcla_LUFS": -14.1,
+ "mezcla_pico_dBTP": -1.9,
  "voz_LUFS": -16.0,
- "musica_LUFS": -30.0,
- "efectos_LUFS": -34.6,
- "efectos_pico_dBFS": -11.3,
+ "musica_LUFS": -29.7,
+ "efectos_LUFS": -35.2,
+ "efectos_pico_dBFS": -11.0,
  "silencio_total_f": [
-  2194,
-  2199
+  2000,
+  2012
+ ],
+ "fondo_LUFS": -35.9,
+ "separacion_voz_musica_lu": 16.6,
+ "separacion_norma_lu": [
+  13.0,
+  19.0
+ ],
+ "musica_sin_voz_LUFS": -31.7,
+ "sonido_callado_pct": 0.0,
+ "sonido_callado_mas_largo_s": 0.02,
+ "sonido_callado_tope": [
+  5.0,
+  1.5
  ],
  "pico_en_el_silencio": 0.0,
  "eventos": [
@@ -22,112 +35,377 @@
    "pico_dBFS": -12
   },
   {
-   "f": 127,
-   "sonido": "golpe",
-   "pico_dBFS": -13
-  },
-  {
-   "f": 223,
-   "sonido": "golpe_grave",
-   "pico_dBFS": -13
-  },
-  {
-   "f": 226,
-   "sonido": "despegue",
-   "pico_dBFS": -22
-  },
-  {
-   "f": 521,
-   "sonido": "empuje",
-   "pico_dBFS": -30
-  },
-  {
-   "f": 621,
-   "sonido": "golpe",
-   "pico_dBFS": -13
-  },
-  {
-   "f": 691,
-   "sonido": "golpe_grave",
-   "pico_dBFS": -30
-  },
-  {
-   "f": 694,
-   "sonido": "despegue",
-   "pico_dBFS": -30
-  },
-  {
-   "f": 877,
-   "sonido": "empuje",
-   "pico_dBFS": -30
-  },
-  {
-   "f": 896,
-   "sonido": "despegue",
-   "pico_dBFS": -30
-  },
-  {
-   "f": 1159,
-   "sonido": "golpe_grave",
-   "pico_dBFS": -13
-  },
-  {
-   "f": 1162,
-   "sonido": "despegue",
-   "pico_dBFS": -22
-  },
-  {
-   "f": 1475,
-   "sonido": "golpe",
-   "pico_dBFS": -13
-  },
-  {
-   "f": 1485,
-   "sonido": "golpe",
-   "pico_dBFS": -13
-  },
-  {
-   "f": 1547,
-   "sonido": "golpe_grave",
-   "pico_dBFS": -13
-  },
-  {
-   "f": 1550,
-   "sonido": "despegue",
-   "pico_dBFS": -22
-  },
-  {
-   "f": 1841,
-   "sonido": "golpe",
-   "pico_dBFS": -13
-  },
-  {
-   "f": 1939,
-   "sonido": "golpe_grave",
-   "pico_dBFS": -30
-  },
-  {
-   "f": 1942,
-   "sonido": "despegue",
-   "pico_dBFS": -30
-  },
-  {
-   "f": 2199,
-   "sonido": "golpe_grave",
-   "pico_dBFS": -13
-  },
-  {
-   "f": 2202,
-   "sonido": "remate",
-   "pico_dBFS": -11
-  },
-  {
-   "f": 2316,
+   "f": 22,
    "sonido": "firma_chasquido",
    "pico_dBFS": -20
   },
   {
-   "f": 2318,
+   "f": 205,
+   "sonido": "golpe",
+   "pico_dBFS": -20
+  },
+  {
+   "f": 255,
+   "sonido": "silbido",
+   "pico_dBFS": -22
+  },
+  {
+   "f": 265,
+   "sonido": "golpe_grave",
+   "pico_dBFS": -13
+  },
+  {
+   "f": 268,
+   "sonido": "despegue",
+   "pico_dBFS": -22
+  },
+  {
+   "f": 437,
+   "sonido": "empuje",
+   "pico_dBFS": -20
+  },
+  {
+   "f": 493,
+   "sonido": "silbido_corto",
+   "pico_dBFS": -24
+  },
+  {
+   "f": 501,
+   "sonido": "golpe",
+   "pico_dBFS": -20
+  },
+  {
+   "f": 553,
+   "sonido": "empuje",
+   "pico_dBFS": -20
+  },
+  {
+   "f": 625,
+   "sonido": "golpe",
+   "pico_dBFS": -20
+  },
+  {
+   "f": 651,
+   "sonido": "silbido_sube",
+   "pico_dBFS": -22
+  },
+  {
+   "f": 663,
+   "sonido": "golpe_grave",
+   "pico_dBFS": -20
+  },
+  {
+   "f": 666,
+   "sonido": "despegue",
+   "pico_dBFS": -22
+  },
+  {
+   "f": 686,
+   "sonido": "fuego_crece",
+   "pico_dBFS": -20
+  },
+  {
+   "f": 790,
+   "sonido": "fuego_crece",
+   "pico_dBFS": -20
+  },
+  {
+   "f": 867,
+   "sonido": "golpe_grave",
+   "pico_dBFS": -20
+  },
+  {
+   "f": 896,
+   "sonido": "onda_corta",
+   "pico_dBFS": -18
+  },
+  {
+   "f": 990,
+   "sonido": "caida",
+   "pico_dBFS": -24
+  },
+  {
+   "f": 1099,
+   "sonido": "golpe",
+   "pico_dBFS": -20
+  },
+  {
+   "f": 1179,
+   "sonido": "silbido",
+   "pico_dBFS": -22
+  },
+  {
+   "f": 1189,
+   "sonido": "golpe_grave",
+   "pico_dBFS": -20
+  },
+  {
+   "f": 1192,
+   "sonido": "despegue",
+   "pico_dBFS": -22
+  },
+  {
+   "f": 1269,
+   "sonido": "trazo_de_lapiz",
+   "pico_dBFS": -28
+  },
+  {
+   "f": 1276,
+   "sonido": "trazo_de_lapiz",
+   "pico_dBFS": -28
+  },
+  {
+   "f": 1283,
+   "sonido": "trazo_de_lapiz",
+   "pico_dBFS": -28
+  },
+  {
+   "f": 1290,
+   "sonido": "trazo_de_lapiz",
+   "pico_dBFS": -28
+  },
+  {
+   "f": 1297,
+   "sonido": "trazo_de_lapiz",
+   "pico_dBFS": -28
+  },
+  {
+   "f": 1304,
+   "sonido": "trazo_de_lapiz",
+   "pico_dBFS": -28
+  },
+  {
+   "f": 1311,
+   "sonido": "trazo_de_lapiz",
+   "pico_dBFS": -28
+  },
+  {
+   "f": 1318,
+   "sonido": "trazo_de_lapiz",
+   "pico_dBFS": -28
+  },
+  {
+   "f": 1325,
+   "sonido": "trazo_de_lapiz",
+   "pico_dBFS": -28
+  },
+  {
+   "f": 1332,
+   "sonido": "trazo_de_lapiz",
+   "pico_dBFS": -28
+  },
+  {
+   "f": 1569,
+   "sonido": "golpe_agudo",
+   "pico_dBFS": -20
+  },
+  {
+   "f": 1579,
+   "sonido": "golpe_doble",
+   "pico_dBFS": -20
+  },
+  {
+   "f": 1601,
+   "sonido": "silbido_sube",
+   "pico_dBFS": -22
+  },
+  {
+   "f": 1613,
+   "sonido": "golpe_grave",
+   "pico_dBFS": -20
+  },
+  {
+   "f": 1616,
+   "sonido": "despegue",
+   "pico_dBFS": -22
+  },
+  {
+   "f": 1693,
+   "sonido": "silbido_corto",
+   "pico_dBFS": -24
+  },
+  {
+   "f": 1701,
+   "sonido": "golpe",
+   "pico_dBFS": -20
+  },
+  {
+   "f": 1739,
+   "sonido": "silbido_sube",
+   "pico_dBFS": -22
+  },
+  {
+   "f": 1751,
+   "sonido": "golpe_grave",
+   "pico_dBFS": -20
+  },
+  {
+   "f": 1754,
+   "sonido": "despegue",
+   "pico_dBFS": -22
+  },
+  {
+   "f": 1850,
+   "sonido": "moneda",
+   "pico_dBFS": -22
+  },
+  {
+   "f": 1873,
+   "sonido": "subida",
+   "pico_dBFS": -20
+  },
+  {
+   "f": 1884,
+   "sonido": "doblez_de_papel",
+   "pico_dBFS": -20
+  },
+  {
+   "f": 2012,
+   "sonido": "remate",
+   "pico_dBFS": -11
+  },
+  {
+   "f": 2022,
+   "sonido": "choque_contra_la_hoja",
+   "pico_dBFS": -14
+  },
+  {
+   "f": 2023,
+   "sonido": "implosion",
+   "pico_dBFS": -13
+  },
+  {
+   "f": 2036,
+   "sonido": "moneda_apoya",
+   "pico_dBFS": -24
+  },
+  {
+   "f": 2063,
+   "sonido": "paso_en_papel",
+   "pico_dBFS": -30
+  },
+  {
+   "f": 2065,
+   "sonido": "paso_en_papel",
+   "pico_dBFS": -30
+  },
+  {
+   "f": 2072,
+   "sonido": "paso_en_papel",
+   "pico_dBFS": -30
+  },
+  {
+   "f": 2079,
+   "sonido": "paso_en_papel",
+   "pico_dBFS": -30
+  },
+  {
+   "f": 2086,
+   "sonido": "paso_en_papel",
+   "pico_dBFS": -30
+  },
+  {
+   "f": 2093,
+   "sonido": "paso_en_papel",
+   "pico_dBFS": -30
+  },
+  {
+   "f": 2100,
+   "sonido": "paso_en_papel",
+   "pico_dBFS": -30
+  },
+  {
+   "f": 2107,
+   "sonido": "paso_en_papel",
+   "pico_dBFS": -30
+  },
+  {
+   "f": 2114,
+   "sonido": "paso_en_papel",
+   "pico_dBFS": -30
+  },
+  {
+   "f": 2121,
+   "sonido": "paso_en_papel",
+   "pico_dBFS": -30
+  },
+  {
+   "f": 2128,
+   "sonido": "paso_en_papel",
+   "pico_dBFS": -30
+  },
+  {
+   "f": 2135,
+   "sonido": "paso_en_papel",
+   "pico_dBFS": -30
+  },
+  {
+   "f": 2142,
+   "sonido": "paso_en_papel",
+   "pico_dBFS": -30
+  },
+  {
+   "f": 2149,
+   "sonido": "paso_en_papel",
+   "pico_dBFS": -30
+  },
+  {
+   "f": 2156,
+   "sonido": "paso_en_papel",
+   "pico_dBFS": -30
+  },
+  {
+   "f": 2163,
+   "sonido": "paso_en_papel",
+   "pico_dBFS": -30
+  },
+  {
+   "f": 2170,
+   "sonido": "paso_en_papel",
+   "pico_dBFS": -30
+  },
+  {
+   "f": 2177,
+   "sonido": "paso_en_papel",
+   "pico_dBFS": -30
+  },
+  {
+   "f": 2184,
+   "sonido": "paso_en_papel",
+   "pico_dBFS": -30
+  },
+  {
+   "f": 2191,
+   "sonido": "paso_en_papel",
+   "pico_dBFS": -30
+  },
+  {
+   "f": 2198,
+   "sonido": "paso_en_papel",
+   "pico_dBFS": -30
+  },
+  {
+   "f": 2204,
+   "sonido": "suspiro",
+   "pico_dBFS": -28
+  },
+  {
+   "f": 2205,
+   "sonido": "paso_en_papel",
+   "pico_dBFS": -30
+  },
+  {
+   "f": 2212,
+   "sonido": "paso_en_papel",
+   "pico_dBFS": -30
+  },
+  {
+   "f": 2304,
+   "sonido": "firma_chasquido",
+   "pico_dBFS": -20
+  },
+  {
+   "f": 2491,
    "sonido": "firma_whoosh_ida",
    "pico_dBFS": -20
   }
