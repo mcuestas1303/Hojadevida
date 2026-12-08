@@ -36,3 +36,10 @@ Las lee `herramientas/control_previo.py`. Una por línea; «bloquea» frena el s
 - [ ] Sonido v1: el soplo de los vuelos (f290–f510, f2346–f2454) está a ≈ −49 dBFS, ≈ 20 dB bajo la música; puede no oírse. Decide una escucha (sonido, observación 2).
 - [ ] Sonido v1: cierre con cero digital de f2454 a f2517 (2,1 s); se mide en la curva f2310–f2517 (sonido, observación 5).
 - [ ] Sonido v1: firma del lápiz al cierre, whoosh f2318; comprobar contra la imagen en qué fotograma sale el lápiz de la mano de Tan (sonido, observación 4).
+
+## Versión 2 (2026-12-08)
+
+- [ ] bloquea · Antes del render largo: render corto del tramo 10 con su fondo real y sus láminas, y sobre él `control_de_destellos.py` y `control_empalme.py`; resultado al Motor. La prueba del cruce fue sobre el negro del espacio y sin láminas. (Motor, 2026-12-08)
+- [ ] bloquea · Visto bueno del Creador de personajes a la técnica «trazo de cuaderno» de Tin, Tan y el rival después del cruce. (Producción, 2026-12-08)
+- [ ] Tramo 13 (sujeto a 15 % del alto): animación y fotografía miran en su firma si la doble línea se lee; si no, se sube el tamaño o se engrosa el trazo, no se quita la técnica. (Motor, 2026-12-08)
+
