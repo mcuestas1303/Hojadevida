@@ -27,12 +27,12 @@ socios; todo debe girar en torno a lograr el objetivo a la mayor brevedad posibl
 | Código | `TIN-EN-L-001`, versión 2; recortes `TIN-EN-S-007` a `TIN-EN-S-010` (previstos) |
 | Canal | Tin & Tan, inglés; subtítulos en español quemados; **ningún `.srt` se sube** |
 | Título | Size Comparison of the Universe (`revisar_titulo.py`: PASA, sin avisos, 2026-12-07) |
-| Formato | 16:9, 1920×1080, 30 f/s, 80 a 88 s (objetivo 2 592 fotogramas); 13 tramos, 4 bloques; recortes 9:16 |
+| Formato | 16:9, 1920×1080, 30 f/s, 80 a 88 s (objetivo 2 607 fotogramas); 13 tramos, 4 bloques; recortes 9:16 |
 | Forma de contar | Suspenso (A16); el video anterior usó «pregunta con la respuesta delante» |
 | Elenco | `@tin`, `@tan`, `@duda` |
 | Voz | Gemini, nivel gratuito: Tin = Puck, Tan = Kore; 20 líneas, 211 palabras, todas de nueve palabras o más; un estilo por línea; un pedido (cuatro como tope) |
 | Cifra en pantalla | Una: «≈ 20 km» (tramo 11). Cinco equivalencias con número en la voz (líneas 3, 6, 10, 14 y 17), nunca seguidas |
-| Técnica | Trazo con borde de tijera hasta el cruce (tramo 10, f1740); después, trazo de cuaderno con el mismo diseño y el rival en tinta oscura `#2B2420` (visto bueno del Creador al cuerpo; hipótesis: que la doble línea se lea en movimiento). El cruce es dentro del mismo cuaderno |
+| Técnica | Trazo con borde de tijera hasta el cruce (tramo 10, f1755); después, trazo de cuaderno con el mismo diseño y el rival en tinta oscura `#2B2420` (visto bueno del Creador al cuerpo; hipótesis: que la doble línea se lea en movimiento). El cruce es dentro del mismo cuaderno |
 | Forma | 10 paradas, 8 momentos de golpe, 1 remate, plano final ≈ 207 fotogramas (objetivos, no puertas) |
 | Créditos | 0 |
 
@@ -51,7 +51,7 @@ socios; todo debe girar en torno a lograr el objetivo a la mayor brevedad posibl
 | 9 | Un solo cruce de técnica, a la vista, sin destello; los tres conservan forma y proporciones; el rival pasa de fucsia a tinta oscura | Fotografía | sí | |
 | 10 | Pedidos del canal A4 a A8 presentes donde la partitura los declara; las marcas se quedan hasta el plano final | Animación | sí | |
 | 11 | Primer y último cuadro en el tono plano medido; nunca blanco puro; 3 destellos por segundo como máximo | Fotografía | sí | |
-| 12 | Guiños: los que sigan vigentes, uno por plano, nunca nombrados, sin marca ni nombre | Continuidad | sí | |
+| 12 | Guiños: E9 en el despegue (tramo 2), E2 y E3 en el tramo 3, cada uno en su plano y 45 fotogramas o más a la vista; de fondo, nunca nombrados, sin marca ni nombre | Continuidad | sí | |
 | 13 | Subtítulos en español correctos, con las cantidades en letras, legibles en 16:9 y en 9:16 | Edición | sí | |
 | 14 | La descripción lleva cifras, supuestos, fuentes, el año del mapa de Laniakea y los créditos de imagen | Generador | sí | |
 | 15 | Cada recorte se entiende sin haber visto el resto | Continuidad | no | |
