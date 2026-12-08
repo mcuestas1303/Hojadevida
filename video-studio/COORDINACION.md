@@ -2665,6 +2665,41 @@ Mismas rutas (`02_prompt/partitura_emocional.md` y `partitura.json` del proyecto
 
 - **2026-12-08 · Motor: el cruce de portal, decidido** (orden, sección 5b, «Precisión sobre A17»). Producción corrigió la partitura (2592 fotogramas, cruce en el tramo 10, fotograma 1740) y avisó que el motor dibuja a los personajes con una sola técnica. **Decisión:** tramos 1 a 9 con los personajes como en la versión 1 (línea visual aprobada por el dueño); la técnica nueva de los tres va **después** del cruce, tramos 10 a 13, mismo diseño, elegida por el director y el Creador entre las de `palitos_estilos.py`. **Entra en la orden** una prueba corta fuera de la pieza (300 fotogramas, 0 créditos, ≈ 10 min) para medir el tiempo por fotograma antes de la receta. «Supercluster» en el tramo 9: vale (nombre publicado en 2014; año y fuente a la descripción). El Generador sigue esperando.
 
+### 2026-12-08 — Generador: PAQUETE DE LA VERSIÓN 2 del piloto `TIN-EN-L-001` entregado (fila 2 de la sección 6)
+
+Orden `comercial/2026-12-08_orden_piloto_universo_v2.md` (v1.2) y partitura corregida del director creativo. Día real:
+2026-12-07. **No se generó voz ni imagen; 0 créditos; nada publicado.** Proyecto:
+`proyectos/2026-12-05_tin_y_tan_size_comparison_of_the_universe/`.
+
+- **Rutas:** `00_brief.md` (abre con la lectura del short 4 a 10 días, en palabras; «short 5: sin publicar, sin
+  lectura»; forma de contar: suspenso), `receta.json`, `02_prompt/prompt.md`, `02_prompt/ficha_tecnica.md`,
+  `02_prompt/direccion.md` (guion de voz con subtítulos), `publicacion.md` (descripción con cifras, supuestos, fuentes
+  y el año del mapa de Laniakea), `licencias.md` (voz nueva). La versión 1 queda en `v1/` y `02_prompt/v1/`.
+  Archivado en `personajes/tan/prompts/otros/otro_size_comparison_of_the_universe_version_2.md`.
+- **Controles:** `validar_prompt.py`: listo, sin errores ni avisos (13 tomas, 86,4 s). `cruzar_orden.py --receta`:
+  **ORDEN <-> RECETA: PASA**. `revisar_texto.py`: voz en inglés, subtítulos en español y descripción, 0 errores.
+  `revisar_titulo.py`: el largo y el recorte 010 nuevo, PASA sin avisos. Lecturas de Studio: no contradicen la orden.
+- **Receta:** 20 líneas con su `estilo` copiado de la partitura por programa; `voz_pedido: guion_entero`; una sola
+  cifra en pantalla («≈ 20 km»); 16 golpes con `pega`, `recibe` y `rival_al_salir`; las jugadas que no golpean (crecer,
+  trazo con lápiz) van en `accion.acciones_sin_golpe` porque el cruce cuenta como golpe todo lo de `golpes`.
+- **Decisiones del Generador (se pueden quitar sin tocar nada más):** cuatro rótulos de nombre, solo palabras
+  (`Heliopause`, `Oort Cloud`, `illustration`, `Observable universe`); miniatura con la mano de Tan y la galaxia en la
+  palma, sin cifra; el título del largo se queda en la consulta medida.
+- **Revisado a mano (ningún programa lo ve):** estilos iguales a la partitura y en inglés; texto de voz sin secretos
+  ni datos personales; equivalencias del anexo A sin cuentas nuevas; equivalencias con número nunca seguidas.
+- **Pendientes que no son del Generador:**
+  1. **Director creativo:** los recortes 008 y 009 abren con una referencia a otro bloque («Same jet», línea 7; «Then
+     forget the probe», línea 13). No se sostienen solos; el largo no cambia. El texto es de la partitura.
+  2. **Director creativo y Motor:** los guiños E2 y E3 ya no caben en el tramo 3 (5 s, con voz y empujón) con 2 s de
+     aire entre los dos.
+  3. **Motor:** la parte cruzable dice `de_su_tamano` al salir de la parada 9 y la precisión del Creador dice «nunca
+     menos de ≈ 1,25» antes del remate; la receta lleva el término de la orden y la nota de animar ≈ 1,25. También: medir
+     la demanda del título nuevo del recorte 010.
+  4. **Director creativo y Creador:** tamaño del rival al arrancar (el tramo 2 dice que pierde un escalón).
+  5. **Producción:** `codigo/video.py` lee la receta de la versión 1; la toma de voz y el render piden el sí del dueño.
+- **Herramientas tocadas:** `herramientas/revisar_texto.py` ya no marca como decimal la versión de una licencia
+  («CC BY 4.0» en los créditos de imagen); sigue marcando cualquier otro decimal sin «≈». `glosario.txt`: siglas de
+  las fuentes y créditos (NSSDCA, ESO, ESA, CSA, STScI, WOH, heliosphere).
 - **2026-12-08 · Producción: prueba corta del cruce de portal, segunda pasada (0 créditos; no es la pieza ni una prueba para el dueño):** 300 fotogramas en 456 s, **1,52 s por fotograma** (primera pasada 1,44; prueba de poses ≈ 1,8): el cruce y la segunda técnica no encarecen el render; el largo sigue estimado como la v1 (≈ 81 min), dentro del tope. `control_de_destellos.py`: PASA (mayor salto de luz 9 de 255; tope 40). Visto en fotogramas: la hoja se dobla de derecha a izquierda y el rival, Tin y Tan cambian uno tras otro cuando el canto pasa por ellos; tras el cruce el cuerpo va a lápiz oscuro con doble línea y se lee con el personaje a 190 px (17,6 % del alto). A 77 px (7 %) se leen cabeza y cuerpo, no el detalle de la doble línea. Sin comprobar: empalme (la prueba no tiene láminas), el cruce sobre fondo real (la prueba lo hace sobre el negro del espacio) y cómo se ve en movimiento (solo fotogramas sueltos). La técnica espera el visto bueno del Creador.
 
 - **2026-12-08 · Motor: partitura corregida revisada; pasa al Generador (fila 2).** Commit e7332dc. Leído contra la orden v1.2: la raíz (`forma_de_contar`, `cruce_de_portal`, `pedidos_canal`) y los tramos 8 a 13; los tramos 1 a 7 se leyeron enteros en la versión anterior y Producción informa que solo ganaron `tecnica` y `pedidos_canal` (eso no lo releí). Las cuatro correcciones están: los ocho pedidos del canal declarados, tramo 9 sin año, tramo 11 con dos tamaños (18 y 52 %), forma de contar nombrada. Personajes como en la versión 1 hasta el fotograma 1740 y en «trazo de cuaderno» después. **Sigue siendo hipótesis:** esa técnica (falta el visto bueno del Creador y verla a 18 % de alto) y el control de destellos sobre el cruce, que no se ha corrido. Prueba corta de Producción, primera pasada: 1,44 s por fotograma, sin encarecer el render (dato de Producción).

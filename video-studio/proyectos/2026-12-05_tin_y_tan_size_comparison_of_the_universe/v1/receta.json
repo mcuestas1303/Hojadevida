@@ -1,0 +1,1047 @@
+{
+ "nota": "Hoja de video del Generador de prompts = receta de Producción (plantillas/receta_de_video.md 0.1 + bloques y recortes de plantillas/paquete_largo_por_bloques.md). El Generador llena todo menos «accion», que es de Producción. Orden: comercial/2026-12-05_orden_piloto_universo.md v1.0. Los fotogramas son objetivos a 30 f/s para ordenar el trabajo; los recalcula el motor con la voz real.",
+ "ficha": {
+  "codigo": "TIN-EN-L-001",
+  "titulo": "Size Comparison of the Universe",
+  "pregunta": "size comparison of the universe",
+  "formato": "16:9, 1920x1080, 30 f/s",
+  "duracion_s": [
+   80,
+   88
+  ],
+  "duracion_objetivo_f": 2517,
+  "tanda": "piloto (segundo peldaño de motor 9e)",
+  "cifras_dichas": [
+   "voz:6",
+   "voz:10",
+   "voz:15"
+  ],
+  "nota": "Tres cifras dichas, una por bloque y ninguna en el último. Todo lo demás va en tarjeta o solo en imagen."
+ },
+ "comun": {
+  "entorno": "espacio: fondos integrados y producidos según «piezas»",
+  "tono_de_apertura_y_cierre": "#F3E9D2 plano, sin borde, textura, rayas ni margen",
+  "voces": {
+   "tin": "am_fenrir a 1,0",
+   "tan": "af_sarah a 0,9",
+   "motor": "Kokoro, local, 0 créditos"
+  },
+  "forma": "comparación que se ve; la pelea explica (motor 9f)",
+  "subtitulos": "español, quemados; posición propia en 16:9 y en 9:16; los .srt no se suben",
+  "reparto": "personajes/JUGADAS.md: Tan abre y coloca, Tin cierra con la mano libre, el rival estorba y nunca remata; un solo remate"
+ },
+ "elenco": {
+  "tan": {
+   "nota": "pregunta; atrapa el lápiz al abrir y lo lanza al cerrar; en las fronteras de bloque hace el relevo por el aire (firma_en_recortes); durante las paradas no lleva nada hasta la llamada"
+  },
+  "tin": {
+   "nota": "responde; lleva el lápiz en vuelo y nunca golpea con él"
+  },
+  "duda": {
+   "color": "#FF2BD6 sobre negro",
+   "nota": "crecido hasta 1,5; no se borra: al final queda pequeño y atrás"
+  },
+  "objetos": [
+   "lapiz",
+   "sonda_con_disco_dorado"
+  ]
+ },
+ "voz": [
+  {
+   "n": 1,
+   "quien": "tan",
+   "en": "How big is everything?",
+   "es": "¿Qué tan grande es todo?",
+   "bloque": "apertura",
+   "nota": "empieza en f8, dentro del primer segundo"
+  },
+  {
+   "n": 2,
+   "quien": "tin",
+   "en": "Start with Earth.",
+   "es": "Empecemos por la Tierra.",
+   "bloque": "B1",
+   "parada": 1
+  },
+  {
+   "n": 3,
+   "quien": "tan",
+   "en": "Is Jupiter bigger?",
+   "es": "¿Júpiter es más grande?",
+   "bloque": "B1",
+   "parada": 2
+  },
+  {
+   "n": 4,
+   "quien": "tin",
+   "en": "Jupiter is much wider than Earth.",
+   "es": "Júpiter es mucho más ancho que la Tierra.",
+   "bloque": "B1",
+   "parada": 2,
+   "recorte": 3
+  },
+  {
+   "n": 5,
+   "quien": "tan",
+   "en": "And the Sun?",
+   "es": "¿Y el Sol?",
+   "bloque": "B1",
+   "parada": 3
+  },
+  {
+   "n": 6,
+   "quien": "tin",
+   "en": "The Sun is about 109 times wider than Earth.",
+   "es": "El Sol es unas 109 veces más ancho que la Tierra.",
+   "bloque": "B1",
+   "parada": 3,
+   "cifra": true
+  },
+  {
+   "n": 7,
+   "quien": "tan",
+   "en": "Is any star bigger?",
+   "es": "¿Hay estrellas más grandes?",
+   "bloque": "B2",
+   "parada": 4
+  },
+  {
+   "n": 8,
+   "quien": "tin",
+   "en": "One giant star is far wider than the Sun.",
+   "es": "Una estrella gigante es mucho más ancha que el Sol.",
+   "bloque": "B2",
+   "parada": 4,
+   "nota": "siempre «wider», nunca «bigger»; la cifra va solo en la tarjeta"
+  },
+  {
+   "n": 9,
+   "quien": "tan",
+   "en": "How far is the heliopause?",
+   "es": "¿Qué tan lejos está la heliopausa?",
+   "bloque": "B2",
+   "parada": 5
+  },
+  {
+   "n": 10,
+   "quien": "tin",
+   "en": "Voyager 1 crossed it about 19 billion kilometers from the Sun.",
+   "es": "La Voyager 1 la cruzó a unos 19 000 millones de kilómetros del Sol.",
+   "bloque": "B2",
+   "parada": 5,
+   "cifra": true
+  },
+  {
+   "n": 11,
+   "quien": "tin",
+   "en": "The Oort Cloud. Predicted, far beyond.",
+   "es": "La Nube de Oort. Predicha, mucho más allá.",
+   "bloque": "B2",
+   "parada": 6,
+   "recorte": 2
+  },
+  {
+   "n": 12,
+   "quien": "tan",
+   "en": "Nobody has seen it.",
+   "es": "Nadie la ha visto.",
+   "bloque": "B2",
+   "parada": 6
+  },
+  {
+   "n": 13,
+   "quien": "tan",
+   "en": "How wide is our galaxy?",
+   "es": "¿Qué tan ancha es nuestra galaxia?",
+   "bloque": "B3",
+   "parada": 7
+  },
+  {
+   "n": 14,
+   "quien": "tin",
+   "en": "Count the hits.",
+   "es": "Cuenta los golpes.",
+   "bloque": "B3",
+   "parada": 7,
+   "recorte": 1,
+   "nota": "línea de construcción durante el combo; se quita primero si la voz no cabe"
+  },
+  {
+   "n": 15,
+   "quien": "tin",
+   "en": "The Milky Way is more than 100,000 light-years across.",
+   "es": "La Vía Láctea mide más de 100 000 años luz de ancho.",
+   "bloque": "B3",
+   "parada": 7,
+   "cifra": true,
+   "nota": "nunca «this is»"
+  },
+  {
+   "n": 16,
+   "quien": "tan",
+   "en": "Is our galaxy alone?",
+   "es": "¿Nuestra galaxia está sola?",
+   "bloque": "B3",
+   "parada": 8
+  },
+  {
+   "n": 17,
+   "quien": "tin",
+   "en": "No. Andromeda is a neighbor in the Local Group.",
+   "es": "No. Andrómeda es vecina en el Grupo Local.",
+   "bloque": "B3",
+   "parada": 8
+  },
+  {
+   "n": 18,
+   "quien": "tin",
+   "en": "Both sit in Laniakea, a supercluster mapped in 2014.",
+   "es": "Las dos están en Laniakea, un supercúmulo trazado en 2014.",
+   "bloque": "B3",
+   "parada": 9
+  },
+  {
+   "n": 19,
+   "quien": "tan",
+   "en": "Subscribe for facts, checked.",
+   "es": "Suscríbete: aquí los datos van comprobados.",
+   "bloque": "llamada",
+   "nota": "en vuelo, antes de la parada 10; nunca sobre el plano final"
+  },
+  {
+   "n": 20,
+   "quien": "tan",
+   "en": "What's the farthest light?",
+   "es": "¿Cuál es la luz más lejana?",
+   "bloque": "B4",
+   "parada": 10
+  },
+  {
+   "n": 21,
+   "quien": "tin",
+   "en": "The oldest light in the universe.",
+   "es": "La luz más antigua del universo.",
+   "bloque": "B4",
+   "parada": 10,
+   "nota": "literal de NASA SVS; nunca «the edge» ni «the oldest thing»"
+  },
+  {
+   "n": 22,
+   "quien": "tin",
+   "en": "That's as far as we can see from Earth.",
+   "es": "Hasta ahí alcanzamos a ver desde la Tierra.",
+   "bloque": "B4",
+   "nota": "frase segura; después, silencio de voz hasta el corte"
+  }
+ ],
+ "datos": {
+  "nota_aproximacion": "Diferencia intencional (hoja de hechos 3.5 bis): cada tarjeta lleva la frase segura de su fuente. Júpiter va sin «≈» ni «about» porque NASA lo da tal cual («11 times wider than Earth»). El Sol va aproximado («≈» en la tarjeta, «about» en la voz) porque otra página de NASA redondea distinto. No se igualan.",
+  "tierra": {
+   "renglones": [
+    "Earth",
+    "12,756 km wide"
+   ],
+   "fuente": "NASA NSSDCA, Planetary Fact Sheet",
+   "parada": 1
+  },
+  "jupiter": {
+   "renglones": [
+    "Jupiter",
+    "11 times wider than Earth"
+   ],
+   "fuente": "NASA, Jupiter Facts",
+   "parada": 2
+  },
+  "sol": {
+   "renglones": [
+    "The Sun",
+    "[≈ 109 times wider than Earth]"
+   ],
+   "fuente": "NASA Space Place",
+   "parada": 3,
+   "cifra_dicha": true
+  },
+  "estrella": {
+   "renglones": [
+    "WOH G64",
+    "roughly 2,000 times the size of our Sun",
+    "ESO, Nov 21, 2024"
+   ],
+   "fuente": "ESO, eso2417",
+   "parada": 4,
+   "nota": "siempre con su fecha: la estrella está cambiando"
+  },
+  "heliopausa": {
+   "renglones": [
+    "Heliopause",
+    "[≈ 19 billion km from the Sun]",
+    "where Voyager 1 crossed"
+   ],
+   "fuente": "NASA, 2013-09-12",
+   "parada": 5,
+   "cifra_dicha": true
+  },
+  "oort": {
+   "renglones": [
+    "Oort Cloud",
+    "predicted · never observed"
+   ],
+   "fuente": "NASA, Oort Cloud Facts",
+   "parada": 6,
+   "estilo": "a puntos, como hipótesis"
+  },
+  "via_lactea": {
+   "renglones": [
+    "Milky Way",
+    "[more than 100,000 light-years across]",
+    "illustration"
+   ],
+   "fuente": "NASA, Galaxies",
+   "parada": 7,
+   "cifra_dicha": true
+  },
+  "grupo_local": {
+   "renglones": [
+    "Local Group",
+    "nearly 10 million light-years"
+   ],
+   "fuente": "NASA Goddard",
+   "parada": 8
+  },
+  "laniakea": {
+   "renglones": [
+    "Laniakea",
+    "about 500 million light-years across",
+    "as mapped in 2014"
+   ],
+   "fuente": "University of Hawaiʻi, 2014-09-03",
+   "parada": 9,
+   "nota": "Con «about» por decisión del Motor (2026-12-06): la fuente dice «500 million light-years in diameter», pero es una medida redonda. La voz sigue sin cifra. El video v1 ya firmado lleva la frase anterior: se cambia en la próxima pasada que toque tarjetas, antes de la entrega al Manager."
+  },
+  "observable": {
+   "renglones": [
+    "Observable universe",
+    "more than 90 billion light-years across",
+    "NASA says about 92"
+   ],
+   "fuente": "NASA, 2025-05-21",
+   "parada": 10
+  },
+  "voyager_hoy": {
+   "opcional": true,
+   "renglones": [
+    "Voyager 1 today",
+    "one light-day from Earth"
+   ],
+   "fuente": "NASA, «Voyager 1: What Is a Light-Day?»; dato leído por el Motor (2026-12-05)",
+   "parada": 5,
+   "nota": "Tarjeta pequeña, sin cifra dicha, solo en el recorte 008. Antes de usarla, el Generador relee la fuente y fija el texto letra por letra; la fuente da la distancia desde la Tierra, no desde el Sol."
+  }
+ },
+ "portada": [
+  "Size Comparison",
+  "of the Universe"
+ ],
+ "no_se_afirma": [
+  "que el universo es infinito",
+  "que tiene borde («the edge»)",
+  "que hay algo afuera",
+  "que lo que se ve al final es un lugar",
+  "«the largest star»",
+  "«one of the largest stars known» atribuido a ESO",
+  "que la Voyager 1 salió del Sistema Solar",
+  "que la heliopausa es un ancho",
+  "que la Nube de Oort se ha visto",
+  "que la imagen de la Vía Láctea es una foto",
+  "que Laniakea es definitiva",
+  "«the oldest thing»"
+ ],
+ "bloques": [
+  {
+   "bloque": "apertura",
+   "f": [
+    0,
+    89
+   ],
+   "paradas": [],
+   "que_pasa": "f0–f5: cuadro lleno del tono plano. f6: el lápiz entra volando. f7: portada. Tan lo atrapa y se lo pasa a Tin a la vista antes del primer gancho. El rival ya está en cuadro al terminar.",
+   "termina": {
+    "tin": "guardia",
+    "tan": "guardia",
+    "rival": "guardia"
+   },
+   "voz": [
+    1
+   ],
+   "guinos": []
+  },
+  {
+   "bloque": "B1",
+   "f": [
+    90,
+    749
+   ],
+   "paradas": [
+    1,
+    2,
+    3
+   ],
+   "es_recorte": true,
+   "idea_visual": "la Tierra queda abajo de un golpe; junto a Júpiter es una canica; junto al Sol, Júpiter es un punto",
+   "empieza": {
+    "tin": "guardia",
+    "tan": "guardia",
+    "rival": "guardia"
+   },
+   "termina": {
+    "tin": "en_el_aire",
+    "tan": "en_el_aire",
+    "rival": "en_el_aire"
+   },
+   "voz": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "datos": [
+    "tierra",
+    "jupiter",
+    "sol"
+   ],
+   "cifra": "voz:6",
+   "guinos": [
+    "E9",
+    "E2",
+    "E3"
+   ],
+   "tramos_objetivo": {
+    "parada_1": [
+     90,
+     269
+    ],
+    "tramo_1_a_2": [
+     270,
+     497
+    ],
+    "parada_2": [
+     498,
+     599
+    ],
+    "parada_3": [
+     600,
+     749
+    ]
+   }
+  },
+  {
+   "bloque": "B2",
+   "f": [
+    750,
+    1379
+   ],
+   "paradas": [
+    4,
+    5,
+    6
+   ],
+   "es_recorte": true,
+   "idea_visual": "el Sol se vuelve un punto junto a la estrella; la sonda cruza una línea que no se ve; lo que nadie ha visto se dibuja a puntos y el rival crece ahí",
+   "empieza": {
+    "tin": "en_el_aire",
+    "tan": "en_el_aire",
+    "rival": "en_el_aire"
+   },
+   "termina": {
+    "tin": "en_el_aire",
+    "tan": "en_el_aire",
+    "rival": "en_el_aire"
+   },
+   "voz": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "datos": [
+    "estrella",
+    "heliopausa",
+    "oort"
+   ],
+   "cifra": "voz:10",
+   "guinos": []
+  },
+  {
+   "bloque": "B3",
+   "f": [
+    1380,
+    1979
+   ],
+   "paradas": [
+    7,
+    8,
+    9
+   ],
+   "es_recorte": true,
+   "idea_visual": "el rival crecido aguanta dos toques y cae al tercero; la galaxia entera se vuelve un punto junto a su vecina y las dos, un trazo dentro de una corriente",
+   "empieza": {
+    "tin": "en_el_aire",
+    "tan": "en_el_aire",
+    "rival": "en_el_aire"
+   },
+   "termina": {
+    "tin": "en_el_aire",
+    "tan": "en_el_aire",
+    "rival": "en_el_aire"
+   },
+   "voz": [
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "datos": [
+    "via_lactea",
+    "grupo_local",
+    "laniakea"
+   ],
+   "cifra": "voz:15",
+   "guinos": []
+  },
+  {
+   "bloque": "llamada",
+   "f": [
+    1980,
+    2039
+   ],
+   "paradas": [],
+   "que_pasa": "los tres en vuelo; Tan atrapa el lápiz que él mismo lanzó al final de B3, mira a cámara y dice la línea 19; al terminar lo lanza corto y lo vuelve a atrapar al empezar B4 (firma en recortes).",
+   "voz": [
+    19
+   ],
+   "guinos": []
+  },
+  {
+   "bloque": "B4",
+   "f": [
+    2040,
+    2517
+   ],
+   "paradas": [
+    10
+   ],
+   "es_recorte": true,
+   "idea_visual": "el único remate; el rival queda diminuto dentro de lo dibujado; todo lo dibujado se queda atrás y el cuadro vuelve al tono del principio",
+   "empieza": {
+    "tin": "en_el_aire",
+    "tan": "en_el_aire",
+    "rival": "en_el_aire"
+   },
+   "termina": {
+    "tin": "en_el_aire",
+    "tan": "en_el_aire",
+    "rival": "fuera de cuadro, atrás, quieto y pequeño"
+   },
+   "voz": [
+    20,
+    21,
+    22
+   ],
+   "datos": [
+    "observable"
+   ],
+   "cifra": null,
+   "guinos": [],
+   "cierre": "f2040–f2249 parada 10 y remate. f2250–f2309 el rival termina de quedarse quieto y atrás; línea 22; silencio. Desde que la última parada sale de cuadro (objetivo f2310): alejamiento al mismo ritmo, una sola rampa lenta hacia el tono plano de la apertura, sin centro, punto ni destello, sin texto ni tarjeta. Tan lanza el lápiz dentro del plano y se pierde. Tin y Tan opacos y con sus colores hasta el último cuadro en que se ven. Corte en movimiento. Sin pantalla final."
+  }
+ ],
+ "forma": {
+  "paradas": 10,
+  "remates": 1,
+  "plano_final_f": 207,
+  "nota": "objetivos, no puertas; se miden con control_de_forma.py y se reportan"
+ },
+ "guinos": [
+  {
+   "id": "E9",
+   "que": "telescopio dorado de espejo hexagonal, lejos",
+   "clase": "real",
+   "donde": "en el despegue, dentro de la parada 1, antes del tramo 1 → 2",
+   "f_objetivo": [
+    195,
+    254
+   ],
+   "zona": "tercio superior derecho, lejos de la tarjeta «tierra»",
+   "minimo_f": 45
+  },
+  {
+   "id": "E2",
+   "que": "descapotable rojo con maniquí",
+   "clase": "real",
+   "donde": "tramo 1 → 2, primer tercio, de fondo y de paso; no está «en Marte»",
+   "f_objetivo": [
+    285,
+    344
+   ],
+   "zona": "fondo, cruza de izquierda a derecha por debajo de la línea de vuelo",
+   "minimo_f": 45
+  },
+  {
+   "id": "E3",
+   "que": "camioneta angular con banderín genérico, dibujada a lápiz en estilo cuaderno",
+   "clase": "broma",
+   "donde": "tramo 1 → 2, último tercio, al pasar un Marte pequeño; plano distinto y posterior al de E2, con al menos 2 s de aire entre los dos",
+   "f_objetivo": [
+    405,
+    464
+   ],
+   "zona": "fondo, tercio inferior izquierdo, quieta sobre el suelo del planeta que pasa",
+   "minimo_f": 45,
+   "nota": "nunca foto; sin marca, logotipo, nombre ni lema; el banderín no lleva bandera de ningún país ni texto. Decisión del dueño del 2026-12-05 («Los dos»), orden sección 5."
+  }
+ ],
+ "guinos_reglas": "Nunca en voz, subtítulos, tarjetas, título, portada ni descripción. Sin logotipo, nombre ni lema. Ninguna persona real aparece ni se nombra. No reciben golpes. Ninguno en f0–f7 ni junto a una tarjeta. Uno por plano; E2 y E3 nunca en el mismo plano ni pegados. El tramo 1 → 2 no baja de ≈ 7,6 s (228 f).",
+ "piezas": [
+  {
+   "pieza": "Tierra (parada 1)",
+   "origen": "se integra",
+   "recurso": "NASA SVS 4550",
+   "uso": "globo abajo; ellos sobre el negro"
+  },
+  {
+   "pieza": "Júpiter y Sol a escala (2 y 3)",
+   "origen": "se produce"
+  },
+  {
+   "pieza": "Estrella gigante (4)",
+   "origen": "se produce"
+  },
+  {
+   "pieza": "Sistema solar con heliopausa (5)",
+   "origen": "se integra",
+   "recurso": "NASA SVS 4790",
+   "uso": "sin el rótulo de fecha"
+  },
+  {
+   "pieza": "Sonda con disco dorado (5)",
+   "origen": "se produce",
+   "nota": "ilustración del dato; no es guiño"
+  },
+  {
+   "pieza": "Nube de Oort (6)",
+   "origen": "se produce",
+   "nota": "a puntos, en tinta, nunca fucsia"
+  },
+  {
+   "pieza": "Vía Láctea (7)",
+   "origen": "se integra",
+   "recurso": "ESO eso1339g",
+   "uso": "a medio cuadro sobre negro, transformada; crédito «illustration» y «modified»"
+  },
+  {
+   "pieza": "Grupo Local (8)",
+   "origen": "se produce",
+   "nota": "galaxias como puntos"
+  },
+  {
+   "pieza": "Andrómeda (8)",
+   "origen": "se integra",
+   "recurso": "ESA/Hubble heic2501a",
+   "uso": "inserto, sin personajes encima, nunca sola más de un instante"
+  },
+  {
+   "pieza": "Laniakea (9)",
+   "origen": "se produce",
+   "nota": "trazos de corrientes en estilo cuaderno, sin copiar la figura de la fuente"
+  },
+  {
+   "pieza": "Universo observable (10)",
+   "origen": "se integra o se produce",
+   "recurso": "ESA/Webb weic2209a reducido",
+   "nota": "lo decide la medida de contraste de Producción"
+  },
+  {
+   "pieza": "Personajes, jugadas, lápiz, tinta, tarjetas, guiños",
+   "origen": "se produce"
+  }
+ ],
+ "recortes": [
+  {
+   "codigo": "TIN-EN-S-007",
+   "bloque": "apertura + B1",
+   "f": [
+    0,
+    749
+   ],
+   "titulo": "How Big Is the Sun Compared to Earth?",
+   "portada": [
+    "Sun vs Earth",
+    "Facts, Checked"
+   ],
+   "primer_fotograma": "el tono plano y el lápiz entrando: es el único recorte con la apertura completa",
+   "primera_linea": 1,
+   "cifra": "voz:6",
+   "termina_en": "impacto: Júpiter se vuelve un punto junto al Sol",
+   "no_depende_de": "nada anterior",
+   "llamada_final": "video relacionado: el largo",
+   "firma": "apertura completa del largo; sale «dentro de la acción» en f749"
+  },
+  {
+   "codigo": "TIN-EN-S-008",
+   "bloque": "B2",
+   "f": [
+    750,
+    1379
+   ],
+   "titulo": "Voyager 1: Where It Entered Interstellar Space",
+   "portada": [
+    "Voyager 1",
+    "Where It Crossed"
+   ],
+   "primer_fotograma": "los tres en vuelo, el rival por delante; el Sol ya en cuadro",
+   "primera_linea": 7,
+   "cifra": "voz:10",
+   "termina_en": "pregunta abierta: la Nube de Oort a puntos y el rival crecido",
+   "no_depende_de": "las paradas 1 a 3: el Sol se nombra en la línea 8",
+   "llamada_final": "video relacionado: el largo",
+   "titulo_candidato": {
+    "titulo": "How Far Is Voyager 1 From the Sun?",
+    "condicion": "solo si el recorte muestra además la distancia de hoy (tarjeta opcional «voyager_hoy») y el Motor mide la demanda"
+   },
+   "firma": "dentro de la acción: en el aire en f750 y en f1379"
+  },
+  {
+   "codigo": "TIN-EN-S-009",
+   "bloque": "B3",
+   "f": [
+    1380,
+    1979
+   ],
+   "titulo": "How Big Is the Milky Way? Wider Than You Think",
+   "portada": [
+    "Milky Way",
+    "How Wide?"
+   ],
+   "primer_fotograma": "el rival crecido aguantando el primer toque de Tan",
+   "primera_linea": 13,
+   "cifra": "voz:15",
+   "termina_en": "impacto: el rival sale despedido, ya muy pequeño",
+   "no_depende_de": "la Nube de Oort: el rival crecido se entiende sin saber por qué creció",
+   "llamada_final": "video relacionado: el largo",
+   "firma": "dentro de la acción: en el aire en f1380 y en f1979"
+  },
+  {
+   "codigo": "TIN-EN-S-010",
+   "bloque": "B4",
+   "f": [
+    2040,
+    2517
+   ],
+   "titulo": "Oldest Light in the Universe: As Far as We Can See",
+   "portada": [
+    "Oldest Light",
+    "Facts, Checked"
+   ],
+   "primer_fotograma": "Tin armando el remate; el rival diminuto frente a él",
+   "primera_linea": 20,
+   "cifra": null,
+   "termina_en": "el cuadro vuelve al tono plano; corte en movimiento",
+   "no_depende_de": "nada: la línea 20 hace la pregunta entera",
+   "llamada_final": "ninguna sobre el plano final; solo el video relacionado",
+   "firma": "entra «dentro de la acción» en f2040; cierre completo del largo"
+  }
+ ],
+ "universo": {
+  "entra": [
+   "el lápiz llega volando desde el tono plano"
+  ],
+  "queda": [
+   "el rival, pequeño y quieto, dentro de lo dibujado",
+   "el lápiz se pierde en el tono plano"
+  ],
+  "nota": "No se narra. Las pistas con su código van en el registro privado, no aquí."
+ },
+ "accion": {
+  "guion": "motor_de_accion/guiones/tin_en_l_001.js (2517 f, un solo escenario; láminas para lo real y lo dibujado)",
+  "llenado_por": "Producción, 2026-12-05; fotogramas medidos en seco con control_de_personajes.py",
+  "golpes": [
+   {
+    "parada": 1,
+    "f": 128,
+    "pega": "tan",
+    "jugada": "toque coloca (Tan)"
+   },
+   {
+    "parada": 1,
+    "f": 224,
+    "pega": "tin",
+    "jugada": "gancho ascendente (Tin)"
+   },
+   {
+    "parada": 2,
+    "f": 522,
+    "pega": "rival",
+    "jugada": "empuja (rival estorba)"
+   },
+   {
+    "parada": 3,
+    "f": 622,
+    "pega": "tan",
+    "jugada": "toque coloca (Tan)"
+   },
+   {
+    "parada": 3,
+    "f": 692,
+    "pega": "tin",
+    "jugada": "gancho ascendente (Tin)"
+   },
+   {
+    "parada": 4,
+    "f": 878,
+    "pega": "tan",
+    "jugada": "agarre y suelta (Tan)",
+    "nota": "Corregido el 2026-12-06: es de Tan (orden del Motor, fila 4, y personajes/JUGADAS.md: Tin lleva el lápiz y no agarra). El rival aguanta el primer agarre y Tan lo aparta al segundo; solo aparta, no estrella. El bloque ya renderizado con Tin solo se rehace si el dueño aprueba un render nuevo."
+   },
+   {
+    "parada": 5,
+    "f": 1160,
+    "pega": "tin",
+    "jugada": "gancho ascendente (Tin)"
+   },
+   {
+    "parada": 7,
+    "f": [
+     1476,
+     1486,
+     1548
+    ],
+    "pega": [
+     "tan",
+     "tin"
+    ],
+    "jugada": "combo: jab y jab de Tan que el rival aguanta; gancho de Tin",
+    "rival_al_salir": "crecido"
+   },
+   {
+    "parada": 8,
+    "f": 1842,
+    "pega": "tan",
+    "jugada": "toque coloca (Tan): frena al rival y lo coloca entre la Vía Láctea y Andrómeda",
+    "nota": "Añadido por el Generador el 2026-12-06 al cruzar con la orden (fila 8) y con el prompt (toma 11), que lo piden. No estaba en esta lista ni tiene fotograma medido: Producción (2026-12-06): no estaba en el guion; se añadió en f1842 antes del render nuevo (Tin le deja el sitio, el rival baja en f1796 y Tan lo toca)."
+   },
+   {
+    "parada": 9,
+    "f": 1940,
+    "pega": "tin",
+    "jugada": "gancho ascendente (Tin); el rival se desinfla por pasos",
+    "rival_al_salir": "de_su_tamano"
+   },
+   {
+    "parada": 10,
+    "f": 2200,
+    "pega": "tin",
+    "jugada": "remate: gancho con corte en el impacto; el rival queda atrás, pequeño",
+    "rival_al_salir": "pequeno"
+   }
+  ],
+  "cierre": {
+   "relevo_del_lapiz": 2300,
+   "rampa_al_tono_plano": [
+    2310,
+    2485
+   ],
+   "corte": 2517
+  },
+  "fronteras_de_corte": [
+   {
+    "f": [
+     749,
+     750
+    ],
+    "relevo_del_lapiz": "pendiente (orden del Motor, 2026-12-05): marcado, no construido"
+   },
+   {
+    "f": [
+     1379,
+     1380
+    ],
+    "relevo_del_lapiz": "pendiente: marcado, no construido"
+   },
+   {
+    "f": [
+     1979,
+     1980
+    ],
+    "relevo_del_lapiz": "pendiente: marcado, no construido"
+   },
+   {
+    "f": [
+     2039,
+     2040
+    ],
+    "relevo_del_lapiz": "pendiente: marcado, no construido"
+   }
+  ],
+  "nota": "El piloto lleva la firma completa de apertura y de cierre (bloque C). En las cuatro fronteras los tres están en el aire y el cuadro empalma sin salto (fotogramas sueltos revisados); el relevo del lápiz por el aire de FIRMA_LAPIZ_BUMERAN.md 4.4 se construye cuando se saquen los recortes.",
+  "golpes_regla": "Cada golpe lleva «pega» (tin, tan, rival o lista). El Generador escribe parada, pega y jugada desde la orden; Producción añade el fotograma medido. Antes de entregar: herramientas/cruzar_orden.py <orden>.cruce.json --receta <receta.json> en PASA. Cuando el rival cambia de tamaño, el último golpe de cada momento lleva «rival_al_salir» (crecido, de_su_tamano o pequeno), igual que la parte cruzable de la orden. En el piloto: sigue crecido al salir de la parada 7 y de la 8, el gancho de la 9 lo desinfla y el remate de la 10 lo deja pequeño (orden enmendada por el Motor el 2026-12-06; vale la receta)."
+ },
+ "sonido": "LO LLENA PRODUCCIÓN. Pedido del guion: silencio de voz desde el final de la línea 22 hasta el corte. Soplo continuo y bajo mientras Tin o Tan vuelan (ver estela_de_vuelo).",
+ "real_y_dibujado": {
+  "regla": "Lo real es «donde estamos»: fondo integrado, sin personajes encima. Lo dibujado es «la comparación que se pone al lado». El paso de uno a otro es siempre un gesto a la vista, nunca un corte seco. La voz nunca dice «this is» sobre lo dibujado. Orden, sección 13.",
+  "pasos": [
+   {
+    "paso": "1 → 2",
+    "de": "Tierra real (SVS 4550)",
+    "a": "Tierra dibujada a escala junto a Júpiter",
+    "gesto": "al terminar el tramo, Tan saca la lámina con los dos discos y la coloca en el cuadro; el rival la empuja contra él (es el empujón de la parada 2)"
+   },
+   {
+    "paso": "4 → 5",
+    "de": "estrella gigante dibujada",
+    "a": "sistema solar real con heliopausa (SVS 4790)",
+    "gesto": "Tan suelta al rival a través de la lámina de la estrella: la lámina se aparta a la vista y detrás queda el fondo real"
+   },
+   {
+    "paso": "7 → 8",
+    "de": "Vía Láctea real (eso1339g, ilustración)",
+    "a": "Grupo Local dibujado, galaxias como puntos",
+    "gesto": "Tin traza con el lápiz el punto de la Vía Láctea y el de Andrómeda sobre la lámina que Tan sostiene; el inserto real de Andrómeda entra dentro de la lámina, sin personajes encima"
+   }
+  ]
+ },
+ "poses": {
+  "hoja": "canales/nostalgia-tin-y-tan/pruebas/2026-12-05_piloto_universo_creador/hoja_vuelo_y_acciones_del_rival.jpg",
+  "tin_y_tan": [
+   "vuela",
+   "vuela_sube",
+   "planea"
+  ],
+  "rival": [
+   "flota",
+   "despedido",
+   "empuja",
+   "aguanta",
+   "recibe"
+  ],
+  "rival_crece": [
+   1.25,
+   1.375,
+   1.5
+  ],
+  "por_parada": {
+   "1": "rival recibe → despedido; Tin y Tan vuela_sube",
+   "tramo 1 → 2": "rival flota; Tin y Tan vuela",
+   "2": "rival empuja",
+   "3": "rival recibe → despedido",
+   "4": "rival aguanta → despedido",
+   "5": "rival recibe → despedido",
+   "6": "rival flota y crece 1,25 → 1,375 → 1,5; Tin y Tan planea",
+   "7": "rival aguanta, aguanta, recibe → despedido",
+   "8": "rival flota; Tan lo frena y lo coloca (toque, fuerza 1): rival recibe y queda colocado, no sale despedido",
+   "9": "rival recibe → despedido",
+   "10": "rival recibe; después del remate nadie lo toca",
+   "cierre": "Tin y Tan planea"
+  },
+  "regla": "En el espacio actúan sobre el negro, nunca encima del astro (entornos_reales/README.md, regla 0.1)."
+ },
+ "firma_en_recortes": {
+  "regla": "FIRMA_LAPIZ_BUMERAN.md 4.4, variante «dentro de la acción» (dueño, 2026-12-05). No se añade ninguna toma: el largo lleva un relevo del lápiz por el aire en cada frontera que es punto de corte. Fotogramas objetivo; los fija Producción con el Creador.",
+  "fronteras": [
+   {
+    "f": [
+     749,
+     750
+    ],
+    "corta": "fin del recorte 007 / inicio del 008",
+    "gesto": "antes de f749 Tin le pasa el lápiz a Tan a la vista y Tan lo lanza hacia adelante; en f749 y f750 el lápiz está en el aire; Tan lo atrapa y se lo pasa a Tin a la vista"
+   },
+   {
+    "f": [
+     1379,
+     1380
+    ],
+    "corta": "fin del 008 / inicio del 009",
+    "gesto": "igual; el lanzamiento va después de que Tin termina de trazar la Nube de Oort y antes del primer toque del combo"
+   },
+   {
+    "f": [
+     1979,
+     1980
+    ],
+    "corta": "fin del 009 / llamada",
+    "gesto": "Tin le pasa el lápiz a Tan a la vista y Tan lo lanza; en f1979 está en el aire; en la llamada Tan lo atrapa y se lo queda (sustituye al relevo que había en la llamada)"
+   },
+   {
+    "f": [
+     2039,
+     2040
+    ],
+    "corta": "llamada / inicio del 010",
+    "gesto": "Tan lo lanza corto al terminar la llamada; en f2040 está en el aire y Tan lo atrapa. El 010 cierra con el lanzamiento completo del largo"
+   }
+  ],
+  "limites": "el lápiz no golpea a nadie ni pasa por delante de una tarjeta; el relevo no tapa una cifra dicha; en la parada 7 el lápiz ya está en la mano de Tin antes del primer toque de Tan",
+  "medidas_de_partida": {
+   "antes_del_corte_f": 24,
+   "despues_del_corte_f": 20,
+   "poses": [
+    "pasa_lapiz",
+    "lanza_vuelo_atras",
+    "lanza_vuelo",
+    "atrapa_vuelo"
+   ],
+   "fuente": "Creador, FIRMA_LAPIZ_BUMERAN.md 4.4; Producción las ajusta con el primer render",
+   "no_cae_sobre": "tarjeta, cifra dicha, golpe, ni con el rival entre los dos"
+  }
+ },
+ "estela_de_vuelo": {
+  "origen": "Ajuste del dueño tras ver el bloque B (2026-12-05): «se ve que van volando pero no hay nada que haga alusión a eso tipo como el aire q se ve salir de los cohetes». Solicitud: cambios/2026-12-05_estela_de_vuelo.md. Regla: REGLAS_CEREBRO.md.",
+  "quien": [
+   "tin",
+   "tan"
+  ],
+  "quien_no": "El rival: sale despedido o flota, no se impulsa; no lleva estela.",
+  "que_se_ve": "Bocanadas color papel que salen de los pies de quien vuela por su cuenta.",
+  "desde": "Bloque A (despegue de la parada 1) y en todo tramo con las poses vuela, vuela_sube y planea, incluidos los relevos del lápiz en vuelo.",
+  "comportamiento": "Se alarga al acelerar, se acorta al frenar y se corta al posarse o al quedar quietos.",
+  "limites": [
+   "No tapa tarjeta, subtítulo ni el punto de contacto de un golpe",
+   "Sin blanco puro y nunca en el fucsia del rival",
+   "No cuenta como destello ni como golpe",
+   "Sobre el tono plano de apertura y cierre debe seguir viéndose: el contraste lo mide Producción"
+  ],
+  "sonido": "Soplo continuo y bajo durante el vuelo; sigue a la estela, por debajo de la voz, sin tapar las cifras dichas (líneas 6, 10 y 15); se apaga con la rampa final.",
+  "forma_tamano_cadencia": "LO DEFINE PRODUCCIÓN"
+ },
+ "miniatura": {
+  "que_es": "Miniatura propia del largo. No es un fotograma del video: el fotograma 30 lleva subtítulo quemado y no sirve.",
+  "formato": "1280×720, 16:9, menos de 2 MB (manual/12, entrega). La arma Producción con capas que ya existen; 0 créditos, sin render del video.",
+  "texto": [
+   "Size Comparison",
+   "of the Universe"
+  ],
+  "texto_regla": "El mismo de la portada del video, letra por letra; mayúsculas de título, nunca todo en mayúsculas ni signos repetidos. Ningún subtítulo, tarjeta de dato, cifra, fuente ni fecha.",
+  "imagen": "El contraste de la parada 3: el borde del Sol llenando un lado del cuadro y la Tierra como una canica junto a él, a la escala de la tarjeta (≈ 109). Tin y Tan volando hacia ellos con su estela; el rival en fucsia por delante, entero y ubicable.",
+  "composicion": [
+   "Texto en la mitad izquierda, dos renglones, legible con la miniatura al 25 %",
+   "Caras y texto fuera de la esquina inferior derecha (ahí va la marca de duración)",
+   "Tin y Tan con sus colores de siempre, opacos; el fucsia solo en el rival",
+   "Sin blanco puro; fondo de espacio del propio video"
+  ],
+  "no_lleva": [
+   "subtítulo en español",
+   "guiños (telescopio, descapotable, camioneta, sonda)",
+   "personas reales, marcas, logotipos, banderas",
+   "nada que el video no muestre"
+  ],
+  "creditos": "Si entra una de las cinco imágenes reales, su crédito ya está en la descripción; no se escribe sobre la miniatura.",
+  "por_que": "El título y la miniatura fijan la expectativa y el video debe cumplirla en los primeros segundos (comercial/titulos.md, Y8 y regla 5): la miniatura muestra la comparación que el título promete y repite la portada de f7. No hay ningún largo medido en el canal: es hipótesis.",
+  "se_mide_con": "Porcentaje de clics de las impresiones del largo a 7 y 28 días; es la línea de base. Si queda bajo, lo primero que se prueba es quitar el texto y dejar solo el contraste de tamaños.",
+  "controles": "revisar_texto.py sobre el texto; legibilidad al 25 %; nada tapado ni cortado (manual/12)."
+ }
+}
