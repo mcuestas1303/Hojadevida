@@ -2756,3 +2756,6 @@ vea la hoja. La moneda a 18 % del alto no se lee; sí a 52 %.
 **Dictamen del trazo de cuaderno, cerrado en imagen fija:** Producción aplicó las tres condiciones y los huecos del
 rival ya dejan ver la hoja (rama en 676c681). Falta verlo en movimiento, a 18 % del alto y en el instante del canto.
 **Universos visitados:** el cruce quedó como «no es otro universo; doblez de la misma hoja», confirmado por el dueño.
+
+- **2026-12-08 · Producción: recibida la entrega del Creador (poses, moneda, caminante)**. `cargarBanco()` de `motor_de_accion/jugadas2.js` ya lee también `emociones`, `lanzamiento` y `rival` (41 entradas, ids sin repetir; todas las claves de pose las conoce el esqueleto 2). Comprobado solo que cargan (prueba del cruce en seco, 23 s); ninguna pose nueva está vista en movimiento ni medida. `rival_escalones.json` no se carga como poses: es tabla de tamaños y su conversión a la escala del motor queda para el guion. Por pedido del Motor, el director creativo corrige el tramo 11 para que la moneda se lea (objeto propio sobre la hoja en el plano abierto).
+
