@@ -1,0 +1,902 @@
+[
+ {
+  "id": "GES-tan-E09-3",
+  "para": [
+   "tan"
+  ],
+  "emocion": "E09",
+  "intensidad": 3,
+  "pose": {
+   "t": 8,
+   "c": -8,
+   "aF": [
+    62,
+    96
+   ],
+   "aB": [
+    -12,
+    20
+   ],
+   "lF": [
+    12,
+    2
+   ],
+   "lB": [
+    -10,
+    -4
+   ],
+   "col": 6,
+   "cad": 6,
+   "hom": 12,
+   "lar": {
+    "aF": 1.1
+   },
+   "mano": {
+    "aF": "abierta"
+   }
+  },
+  "cara": "curiosidad",
+  "ciclo": null,
+  "nota": "Pregunta con la mano abierta y vacía, palma arriba, tendida hacia quien mira; se inclina hacia delante. Es la mano donde al final cabe la moneda (GES-tan-E10-3): mismo brazo, misma altura.",
+  "estado": "visto en hoja",
+  "firmas": [],
+  "tamano_px": {
+   "minimo_del_personaje": 300,
+   "cuadro": 1080
+  },
+  "secuencia": [
+   [
+    "POS-espera-2",
+    0
+   ],
+   [
+    "GES-tan-E09-3",
+    8
+   ]
+  ],
+  "mirada": "a la mano y luego a cámara"
+ },
+ {
+  "id": "GES-tin-E09-3",
+  "para": [
+   "tin"
+  ],
+  "emocion": "E09",
+  "intensidad": 3,
+  "pose": {
+   "t": 6,
+   "c": -10,
+   "aF": [
+    14,
+    44
+   ],
+   "aB": [
+    56,
+    92
+   ],
+   "lF": [
+    12,
+    2
+   ],
+   "lB": [
+    -10,
+    -4
+   ],
+   "col": 6,
+   "cad": 4,
+   "hom": -10,
+   "lar": {
+    "aB": 1.1
+   },
+   "mano": {
+    "aB": "abierta"
+   }
+  },
+  "cara": "curiosidad",
+  "ciclo": null,
+  "nota": "La misma pregunta para Tin: abre la mano libre (la de atrás); el lápiz se queda abajo en la otra.",
+  "estado": "visto en hoja",
+  "firmas": [],
+  "tamano_px": {
+   "minimo_del_personaje": 300,
+   "cuadro": 1080
+  }
+ },
+ {
+  "id": "POS-E02-carga",
+  "para": [
+   "tin",
+   "tan"
+  ],
+  "emocion": "E02",
+  "intensidad": 4,
+  "pose": {
+   "t": 16,
+   "c": -2,
+   "aF": [
+    24,
+    86
+   ],
+   "aB": [
+    10,
+    70
+   ],
+   "lF": [
+    42,
+    -22
+   ],
+   "lB": [
+    14,
+    -46
+   ],
+   "col": 10,
+   "est": 0.95
+  },
+  "cara": "eureka",
+  "ciclo": null,
+  "nota": "Clave de carga del rebote: se agacha 3 a 4 fotogramas con los puños al pecho. Solo existe para la secuencia.",
+  "estado": "visto en hoja",
+  "firmas": [],
+  "tamano_px": {
+   "minimo_del_personaje": 150,
+   "cuadro": 1080
+  }
+ },
+ {
+  "id": "GES-tin-E02-4",
+  "para": [
+   "tin",
+   "tan"
+  ],
+  "emocion": "E02",
+  "intensidad": 4,
+  "pose": {
+   "t": 12,
+   "c": -12,
+   "aF": [
+    120,
+    130
+   ],
+   "aB": [
+    44,
+    104
+   ],
+   "lF": [
+    8,
+    4
+   ],
+   "lB": [
+    -18,
+    -30
+   ],
+   "col": -8,
+   "est": 1.05,
+   "lar": {
+    "aF": 1.5
+   },
+   "pie": {
+    "lB": 30,
+    "lF": 20
+   }
+  },
+  "cara": "eureka",
+  "ciclo": null,
+  "nota": "Arriba del rebote, torso echado hacia el objeto, un brazo arriba y el otro a media altura. Vale para los dos (el id lleva «tin» porque así lo pide la partitura). Alterna con la variante b en cada rebote.",
+  "estado": "visto en hoja",
+  "firmas": [],
+  "tamano_px": {
+   "minimo_del_personaje": 150,
+   "cuadro": 1080
+  },
+  "secuencia": [
+   [
+    "POS-E02-carga",
+    4
+   ],
+   [
+    "GES-tin-E02-4",
+    5
+   ],
+   [
+    "POS-E02-carga",
+    4
+   ],
+   [
+    "GES-tin-E02-4b",
+    5
+   ]
+  ],
+  "desplaza": {
+   "y_R": 0.35,
+   "nota": "sube ≈ 0,35 R en el rebote"
+  }
+ },
+ {
+  "id": "GES-tin-E02-4b",
+  "para": [
+   "tin",
+   "tan"
+  ],
+  "emocion": "E02",
+  "intensidad": 4,
+  "pose": {
+   "t": 14,
+   "c": -10,
+   "aF": [
+    38,
+    84
+   ],
+   "aB": [
+    122,
+    132
+   ],
+   "lF": [
+    -6,
+    -24
+   ],
+   "lB": [
+    -12,
+    2
+   ],
+   "col": -6,
+   "est": 1.05,
+   "lar": {
+    "aB": 1.5
+   },
+   "pie": {
+    "lF": 30,
+    "lB": 20
+   }
+  },
+  "cara": "eureka",
+  "ciclo": null,
+  "nota": "Variante con los brazos cambiados (arriba el de atrás). Para Tin es la que deja el lápiz más bajo.",
+  "estado": "visto en hoja",
+  "firmas": [],
+  "tamano_px": {
+   "minimo_del_personaje": 150,
+   "cuadro": 1080
+  }
+ },
+ {
+  "id": "POS-E08-carga",
+  "para": [
+   "tin",
+   "tan"
+  ],
+  "emocion": "E08",
+  "intensidad": 4,
+  "pose": {
+   "t": 12,
+   "c": 6,
+   "aF": [
+    20,
+    100
+   ],
+   "aB": [
+    16,
+    96
+   ],
+   "lF": [
+    34,
+    -14
+   ],
+   "lB": [
+    6,
+    -36
+   ],
+   "col": 12,
+   "est": 0.96
+  },
+  "cara": "concentrado",
+  "ciclo": null,
+  "nota": "Clave de carga del triunfo: 4 fotogramas recogido antes de soltar el puño.",
+  "estado": "visto en hoja",
+  "firmas": [],
+  "tamano_px": {
+   "minimo_del_personaje": 150,
+   "cuadro": 1080
+  }
+ },
+ {
+  "id": "GES-tan-E08-4",
+  "para": [
+   "tan"
+  ],
+  "emocion": "E08",
+  "intensidad": 4,
+  "pose": {
+   "t": -8,
+   "c": -16,
+   "aF": [
+    136,
+    148
+   ],
+   "aB": [
+    -34,
+    58
+   ],
+   "lF": [
+    16,
+    2
+   ],
+   "lB": [
+    -22,
+    -8
+   ],
+   "col": -14,
+   "cad": 8,
+   "hom": -8,
+   "est": 1.04,
+   "lar": {
+    "aF": 1.55
+   }
+  },
+  "cara": "eureka",
+  "ciclo": null,
+  "nota": "Puño de delante arriba y adelante (en diagonal, para que el brazo no cruce la cara), torso arqueado atrás, la otra mano a la cadera, peso en una pierna. Asimétrica a propósito (no es «celebra» con los dos brazos). Se sostiene 12 fotogramas o más.",
+  "estado": "visto en hoja",
+  "firmas": [],
+  "tamano_px": {
+   "minimo_del_personaje": 150,
+   "cuadro": 1080
+  },
+  "secuencia": [
+   [
+    "POS-E08-carga",
+    4
+   ],
+   [
+    "GES-tan-E08-4",
+    12
+   ]
+  ]
+ },
+ {
+  "id": "GES-tin-E08-4",
+  "para": [
+   "tin"
+  ],
+  "emocion": "E08",
+  "intensidad": 4,
+  "pose": {
+   "t": -8,
+   "c": -16,
+   "aF": [
+    22,
+    62
+   ],
+   "aB": [
+    136,
+    148
+   ],
+   "lF": [
+    16,
+    2
+   ],
+   "lB": [
+    -22,
+    -8
+   ],
+   "col": -14,
+   "cad": 8,
+   "hom": 10,
+   "est": 1.04,
+   "lar": {
+    "aB": 1.55
+   }
+  },
+  "cara": "eureka",
+  "ciclo": null,
+  "nota": "El triunfo de Tin: sube el puño de la mano libre (la de atrás); el lápiz baja y se queda quieto. Sirve de pie y flotando tras el combo (tramo 8).",
+  "estado": "visto en hoja",
+  "firmas": [],
+  "tamano_px": {
+   "minimo_del_personaje": 150,
+   "cuadro": 1080
+  },
+  "secuencia": [
+   [
+    "POS-E08-carga",
+    4
+   ],
+   [
+    "GES-tin-E08-4",
+    12
+   ]
+  ]
+ },
+ {
+  "id": "POS-E04-aire",
+  "para": [
+   "tin",
+   "tan"
+  ],
+  "emocion": "E04",
+  "intensidad": 4,
+  "pose": {
+   "t": -16,
+   "c": -12,
+   "aF": [
+    74,
+    112
+   ],
+   "aB": [
+    -84,
+    -124
+   ],
+   "lF": [
+    34,
+    12
+   ],
+   "lB": [
+    -4,
+    26
+   ],
+   "col": -12,
+   "est": 1.06,
+   "mano": {
+    "aB": "abierta"
+   }
+  },
+  "cara": "sorpresa",
+  "ciclo": null,
+  "nota": "Clave en el aire del salto atrás: 2 a 4 fotogramas, sin anticipación (la sorpresa no avisa).",
+  "estado": "visto en hoja",
+  "firmas": [],
+  "tamano_px": {
+   "minimo_del_personaje": 150,
+   "cuadro": 1080
+  }
+ },
+ {
+  "id": "GES-tin-E04-4",
+  "para": [
+   "tin",
+   "tan"
+  ],
+  "emocion": "E04",
+  "intensidad": 4,
+  "pose": {
+   "t": -10,
+   "c": -8,
+   "aF": [
+    62,
+    100
+   ],
+   "aB": [
+    -72,
+    -112
+   ],
+   "lF": [
+    24,
+    6
+   ],
+   "lB": [
+    -28,
+    -10
+   ],
+   "col": -8,
+   "hom": -6,
+   "mano": {
+    "aB": "abierta"
+   }
+  },
+  "cara": "sorpresa",
+  "ciclo": null,
+  "nota": "Cae atrás con los brazos abiertos y se queda quieto 8 a 12 fotogramas. Vale para los dos. En Tin el lápiz queda en la mano de delante, apuntando afuera.",
+  "estado": "visto en hoja",
+  "firmas": [],
+  "tamano_px": {
+   "minimo_del_personaje": 150,
+   "cuadro": 1080
+  },
+  "secuencia": [
+   [
+    "POS-E04-aire",
+    3
+   ],
+   [
+    "GES-tin-E04-4",
+    10
+   ]
+  ],
+  "desplaza": {
+   "x_R": -0.8,
+   "nota": "≈ 0,8 R hacia atrás en el salto"
+  }
+ },
+ {
+  "id": "GES-tin-E14-2",
+  "para": [
+   "tin"
+  ],
+  "emocion": "E14",
+  "intensidad": 2,
+  "pose": {
+   "t": 72,
+   "c": -40,
+   "aF": [
+    60,
+    64
+   ],
+   "aB": [
+    -44,
+    -62
+   ],
+   "lF": [
+    -82,
+    -88
+   ],
+   "lB": [
+    -74,
+    -84
+   ],
+   "col": -6,
+   "lar": {
+    "aF": 1.6
+   }
+  },
+  "cara": "suspenso",
+  "ciclo": null,
+  "nota": "En vuelo, casi inmóvil: el brazo del lápiz tendido marca un punto. Alterna con la clave -levanta cada 6 a 8 fotogramas, un punto por golpe; el resto del cuerpo no se mueve (solo la bufanda de Tan, si está).",
+  "estado": "visto en hoja",
+  "firmas": [],
+  "tamano_px": {
+   "minimo_del_personaje": 150,
+   "cuadro": 1080
+  },
+  "secuencia": [
+   [
+    "GES-tin-E14-2-levanta",
+    4
+   ],
+   [
+    "GES-tin-E14-2",
+    3
+   ]
+  ]
+ },
+ {
+  "id": "GES-tin-E14-2-levanta",
+  "para": [
+   "tin"
+  ],
+  "emocion": "E14",
+  "intensidad": 2,
+  "pose": {
+   "t": 72,
+   "c": -42,
+   "aF": [
+    48,
+    86
+   ],
+   "aB": [
+    -44,
+    -62
+   ],
+   "lF": [
+    -82,
+    -88
+   ],
+   "lB": [
+    -74,
+    -84
+   ],
+   "col": -6,
+   "lar": {
+    "aF": 1.35
+   }
+  },
+  "cara": "suspenso",
+  "ciclo": null,
+  "nota": "Clave del ciclo de puntos: el lápiz se levanta del aire entre punto y punto.",
+  "estado": "visto en hoja",
+  "firmas": [],
+  "tamano_px": {
+   "minimo_del_personaje": 150,
+   "cuadro": 1080
+  }
+ },
+ {
+  "id": "GES-tan-E10-3",
+  "para": [
+   "tan"
+  ],
+  "emocion": "E10",
+  "intensidad": 3,
+  "pose": {
+   "t": 6,
+   "c": 16,
+   "aF": [
+    30,
+    92
+   ],
+   "aB": [
+    18,
+    70
+   ],
+   "lF": [
+    10,
+    0
+   ],
+   "lB": [
+    -12,
+    -4
+   ],
+   "col": 8,
+   "hom": 8,
+   "mano": {
+    "aF": "abierta"
+   }
+  },
+  "cara": "curiosidad",
+  "ciclo": null,
+  "nota": "La moneda sobre la palma abierta, a la altura del pecho; cabeza inclinada hacia ella, la otra mano cerca sin taparla. Mismo brazo que la mano vacía del gancho.",
+  "estado": "visto en hoja",
+  "firmas": [],
+  "tamano_px": {
+   "minimo_del_personaje": 300,
+   "cuadro": 1080
+  },
+  "objeto": {
+   "id": "moneda",
+   "archivo": "entornos_dibujados/espacio/moneda.png",
+   "en": "aF",
+   "diametro_R": 0.62,
+   "nota": "de canto tres cuartos sobre la palma; en el plano de emoción se muestra de frente"
+  }
+ },
+ {
+  "id": "GES-tan-E10-3b",
+  "para": [
+   "tan"
+  ],
+  "emocion": "E10",
+  "intensidad": 3,
+  "pose": {
+   "t": 10,
+   "c": -2,
+   "aF": [
+    70,
+    92
+   ],
+   "aB": [
+    -14,
+    16
+   ],
+   "lF": [
+    14,
+    2
+   ],
+   "lB": [
+    -14,
+    -6
+   ],
+   "col": 4,
+   "hom": 12,
+   "lar": {
+    "aF": 1.15
+   },
+   "mano": {
+    "aF": "abierta"
+   }
+  },
+  "cara": "curiosidad",
+  "ciclo": null,
+  "nota": "Variante: tiende la palma con la moneda hacia quien mira, cabeza arriba.",
+  "estado": "visto en hoja",
+  "firmas": [],
+  "tamano_px": {
+   "minimo_del_personaje": 300,
+   "cuadro": 1080
+  },
+  "objeto": {
+   "id": "moneda",
+   "archivo": "entornos_dibujados/espacio/moneda.png",
+   "en": "aF",
+   "diametro_R": 0.62
+  }
+ },
+ {
+  "id": "GES-tin-E05-5",
+  "para": [
+   "tin"
+  ],
+  "emocion": "E05",
+  "intensidad": 5,
+  "pose": {
+   "t": -7,
+   "c": -25,
+   "aF": [
+    6,
+    12
+   ],
+   "aB": [
+    -8,
+    -4
+   ],
+   "lF": [
+    14,
+    4
+   ],
+   "lB": [
+    -18,
+    -6
+   ],
+   "col": -8
+  },
+  "cara": "sorpresa_suave",
+  "ciclo": null,
+  "nota": "Cabeza echada atrás 25°, brazos flojos, medio paso atrás lento (14 a 18 fotogramas). El lápiz cuelga. Pensada para verse pequeña (18 % del alto) y en el plano de emoción (52 %).",
+  "estado": "visto en hoja",
+  "firmas": [],
+  "tamano_px": {
+   "minimo_del_personaje": 150,
+   "cuadro": 1080
+  },
+  "secuencia": [
+   [
+    "POS-espera-1",
+    0
+   ],
+   [
+    "GES-tin-E05-5",
+    16
+   ]
+  ],
+  "desplaza": {
+   "x_R": -0.4,
+   "nota": "medio paso atrás, lento"
+  }
+ },
+ {
+  "id": "GES-tan-E05-5",
+  "para": [
+   "tan"
+  ],
+  "emocion": "E05",
+  "intensidad": 5,
+  "pose": {
+   "t": -5,
+   "c": -22,
+   "aF": [
+    10,
+    18
+   ],
+   "aB": [
+    -4,
+    4
+   ],
+   "lF": [
+    12,
+    2
+   ],
+   "lB": [
+    -16,
+    -6
+   ],
+   "col": -6,
+   "hom": 4
+  },
+  "cara": "sorpresa_suave",
+  "ciclo": null,
+  "nota": "La de Tan, casi igual pero no gemela: un poco menos echada atrás; entra 2 o 3 fotogramas después que Tin.",
+  "estado": "visto en hoja",
+  "firmas": [],
+  "tamano_px": {
+   "minimo_del_personaje": 150,
+   "cuadro": 1080
+  },
+  "secuencia": [
+   [
+    "POS-espera-2",
+    0
+   ],
+   [
+    "GES-tan-E05-5",
+    16
+   ]
+  ],
+  "desplaza": {
+   "x_R": -0.4
+  }
+ },
+ {
+  "id": "GES-tin-E31-3",
+  "para": [
+   "tin"
+  ],
+  "emocion": "E31",
+  "intensidad": 3,
+  "pose": {
+   "t": -3,
+   "c": 6,
+   "aF": [
+    8,
+    18
+   ],
+   "aB": [
+    -10,
+    6
+   ],
+   "lF": [
+    12,
+    2
+   ],
+   "lB": [
+    -6,
+    -2
+   ],
+   "col": 4,
+   "cad": 10,
+   "hom": -6
+  },
+  "cara": "calma",
+  "ciclo": null,
+  "nota": "De pie, peso en una pierna, hombros sueltos, cabeza apenas inclinada. Va hombro con hombro con Tan.",
+  "estado": "visto en hoja",
+  "firmas": [],
+  "tamano_px": {
+   "minimo_del_personaje": 150,
+   "cuadro": 1080
+  },
+  "pareja": {
+   "con": "GES-tan-E31-3",
+   "separacion_R": 1.3,
+   "desfase_f": [
+    2,
+    3
+   ],
+   "nota": "los dos miran al mismo lado; Tan un poco detrás en profundidad"
+  }
+ },
+ {
+  "id": "GES-tan-E31-3",
+  "para": [
+   "tan"
+  ],
+  "emocion": "E31",
+  "intensidad": 3,
+  "pose": {
+   "t": -2,
+   "c": 8,
+   "aF": [
+    10,
+    22
+   ],
+   "aB": [
+    -8,
+    8
+   ],
+   "lF": [
+    10,
+    2
+   ],
+   "lB": [
+    -8,
+    -2
+   ],
+   "col": 4,
+   "cad": 8,
+   "hom": -4
+  },
+  "cara": "calma",
+  "ciclo": null,
+  "nota": "La misma pose con dos o tres fotogramas de desfase respecto a Tin.",
+  "estado": "visto en hoja",
+  "firmas": [],
+  "tamano_px": {
+   "minimo_del_personaje": 150,
+   "cuadro": 1080
+  },
+  "pareja": {
+   "con": "GES-tin-E31-3",
+   "separacion_R": 1.3,
+   "desfase_f": [
+    2,
+    3
+   ]
+  }
+ }
+]

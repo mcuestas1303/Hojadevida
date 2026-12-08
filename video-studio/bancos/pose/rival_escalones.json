@@ -1,0 +1,57 @@
+{
+ "_que_es": "Escalones de tamaño del rival (personajes/JUGADAS.md, «Qué está en juego»). 'veces' = alto del rival de pie dividido entre el alto de Tin o Tan de pie. La conversión a la escala del motor es de Producción.",
+ "escalones": [
+  {
+   "id": "ESC-rival-base",
+   "veces": 1.25,
+   "cuando": "su tamaño; a él vuelve cada vez que cede antes del remate"
+  },
+  {
+   "id": "ESC-rival-crecido",
+   "veces": 1.4,
+   "cuando": "primera crecida del video (parada 4)"
+  },
+  {
+   "id": "ESC-rival-tope",
+   "veces": 1.5,
+   "cuando": "donde nadie puede responder (Nube de Oort); una sola vez por video"
+  },
+  {
+   "id": "ESC-rival-pequeno",
+   "veces": 0.35,
+   "cuando": "solo después del remate; quieto y atrás, con POS-rival-encogido"
+  }
+ ],
+ "transiciones": {
+  "crece": {
+   "fotogramas": [
+    8,
+    12
+   ],
+   "forma": "pasa un 4 % de largo y asienta",
+   "con": "onda hacia afuera y su sonido; siempre dentro del plano"
+  },
+  "cede": {
+   "fotogramas": [
+    10,
+    14
+   ],
+   "forma": "sin rebote",
+   "con": "termina justo cuando acaba la frase de la equivalencia"
+  },
+  "implosiona": {
+   "fotogramas": [
+    5,
+    7
+   ],
+   "forma": "hacia su centro, de la cabeza a los pies",
+   "con": "solo en el remate; no se borra"
+  }
+ },
+ "no_puede": [
+  "bajar de 1,25 antes del remate",
+  "cambiar de tamaño de un plano al siguiente",
+  "dar miedo al crecer"
+ ],
+ "estado": "norma de partida; sin ver en imagen"
+}
