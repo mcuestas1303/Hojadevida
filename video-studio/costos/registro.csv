@@ -71,3 +71,6 @@ fecha,tanda,video,oficio,fase,tokens,creditos,minutos,pasadas,del_banco,nota
 2026-12-08,piloto v2,TIN-EN-L-001,disenador-de-sonido,voz montada de la toma; efectos; fondo; mezcla; video.py v2; primer control previo en seco,329000,0,135,1,0,medido: 329 mil tokens y unas 2 h 15 min del agente; mezcla -14.1 LUFS; control previo NO PASA en voz y textos
 2026-12-08,piloto v2,TIN-EN-L-001,produccion,8 fotogramas sueltos para mirar el brazo levantado cerca de la cara,,0,5,1,0,medido: 266 s
 2026-12-08,piloto v2,TIN-EN-L-001,director-creativo,partitura: tiempos sobre la toma (2652 fotogramas); ventanas quietas; pliegue; tramo 7 erguido,,0,,3,0,sin medir: pasadas posteriores a la de la moneda
+2026-12-08,piloto v2,TIN-EN-L-001,produccion,guion v2 del motor (agente): cuarta pasada; encuadre subido por tramo para que portada y subtitulos no tapen manos ni pies,282000,0,75,1,0,medido: 75 min; seis medidas en seco de unos 4 min; 282 mil tokens acumulados del agente en sus cuatro pasadas
+2026-12-08,piloto v2,TIN-EN-L-001,disenador-de-sonido,control de voz: excepcion con nombre y exencion por oido en modo de una toma,13000,0,15,1,0,medido: 15 min; unos 13 mil tokens
+2026-12-08,piloto v2,TIN-EN-L-001,produccion,sonido rehecho con la medida nueva y control previo de la pieza entera en seco,,0,8,1,0,estimado: unos 8 min; LISTO PARA EL RENDER

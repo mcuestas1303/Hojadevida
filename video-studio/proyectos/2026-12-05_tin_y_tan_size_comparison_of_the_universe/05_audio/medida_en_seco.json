@@ -3,7 +3,7 @@
  "guion": "tin_en_l_001_v2",
  "cuadros": 2652,
  "fps": 30,
- "sha256_eventos": "b9ea0c55c1e5f7cc80a2338ce3b116598da890261ab9b7a4be7b1000e31ac38f",
+ "sha256_eventos": "f3542b984e33e2c5ef180930d77f1918f0cfa81b1c5c5ab5f69aadb34e2fad97",
  "eventos": [
   {
    "nombre": "golpe",
@@ -465,7 +465,7 @@
    "f1": 25,
    "salto": true,
    "sale": false,
-   "radios": 1.01,
+   "radios": 1.03,
    "fuera": [],
    "rival": []
   },
@@ -474,7 +474,7 @@
    "f1": 2307,
    "salto": true,
    "sale": false,
-   "radios": 0.59,
+   "radios": 0.62,
    "fuera": [],
    "rival": []
   },
@@ -535,7 +535,7 @@
    "nombre": "P10"
   },
   {
-   "f0": 1496,
+   "f0": 1504,
    "nombre": "P11"
   },
   {
@@ -562,7 +562,7 @@
   ],
   "telescopio": [
    336,
-   420
+   418
   ],
   "descapotable": [
    416,
@@ -574,7 +574,7 @@
   ],
   "sonda": [
    1129,
-   1245
+   1244
   ],
   "marte": [
    477,
@@ -610,7 +610,7 @@
   ],
   "tierra_real": [
    0,
-   301
+   303
   ],
   "sistema_solar_real": [
    990,

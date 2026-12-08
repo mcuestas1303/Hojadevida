@@ -15,6 +15,9 @@ const V = { 1: [8, 138], 2: [161, 101], 3: [270, 140], 4: [418, 116], 5: [544, 1
   11: [1253, 78], 12: [1339, 95], 13: [1442, 104], 14: [1554, 100], 15: [1662, 158], 16: [1828, 171], 17: [2043, 144], 18: [2219, 51], 19: [2278, 83], 20: [2369, 70] };
 const CRUCE = [1884, 1910];          // partitura.json: `cruce_de_portal_f` y `cruce_de_portal.termina_f` (doblez de 26 fotogramas)
 const GUI = { E9: [350, 410], E2: [420, 467], E3: [487, 535] };          // partitura.json: `guinos[].fotogramas_objetivo`
+// la franja de subtítulos es fija del canal: cuántos píxeles (de 1080) sube la imagen de cada tramo para que manos y pies queden sobre ella (medido con control_de_textos.py)
+const SUBE = { 2: 88, 3: 75, 4: 110, 5: 110, 6: 140, 8: 118, 9: 104, 10: 116 };
+const SUBE_GANCHO = { 6: 55, 8: 35 };          // en el gancho nadie queda abajo y el rival sube: la imagen baja un poco para no cortarle el rizo
 const t0 = n => T[n][0], t1 = n => T[n][1], v0 = n => V[n][0], v1 = n => V[n][0] + V[n][1], par = f => f + (f % 2);
 
 export async function guion(m) {
@@ -55,7 +58,8 @@ export async function guion(m) {
   const cam = (x, D, dy = 0) => B.c([x, -1.0], D, { h: Y + 2.4 + dy, ty: Y + 2.3 + dy, yP: 960, az: 0 });
   const HW = (pct, z = -1) => 171.4 / pct * (1 + (-1 - z) * pct / 227);          // medido en seco: medio ancho del cuadro, en unidades, a la profundidad z con el sujeto a `pct` %
   const KP = 251;          // medido en seco: a distancia D, Tin y Tan de pie miden ≈ 251 / D por ciento del alto del cuadro (media de los dos)
-  const camC = (x, cy, pct) => cam(x, KP / pct, cy - 2.3);          // centro del cuadro en (x, Y + cy) y sujeto a `pct` % del alto
+  let subePx = 0; const tramoCam = n => { subePx = SUBE[n] || 0; };
+  const camC = (x, cy, pct, px = subePx) => cam(x, KP / pct, cy - 2.3 - px / (5.6 * pct));          // centro del cuadro en (x, Y + cy) y sujeto a `pct` % del alto
   const car = (q, f, c) => G[q].cara.push([f, c]);
   const prep = (...qs) => { for (const q of qs) B.estados[q] = 'guardia'; };
   // dónde se para Tin para que el gancho en el aire llegue al mentón (las mismas medidas del motor, MEDIDAS2.ganchoAire)
@@ -84,6 +88,7 @@ export async function guion(m) {
   const TQ = { dy: -0.45, dist: 1.1 };          // toque de Tan al rival en su tamaño: medio cuerpo más abajo, el puño da en la cadera y las cabezas quedan lejos (medido)
 
   // ================================================================ TRAMO 1 · apertura: tono plano, el lápiz llega, Tan lo atrapa y se lo pasa a Tin; Tan pregunta con la mano abierta
+  tramoCam(1);
   const A = Y + 1.5, BJ = Y + 0.2;          // dos carriles: arriba el rival y Tan cuando lo coloca; abajo Tin, que llega por debajo para el gancho
   const RF = [7.6, A, -1.0];
   B.coloca('duda', { x: RF[0], y: RF[1], z: RF[2], mira: -1, escala: NORMAL, cara: 'duda' });
@@ -99,9 +104,10 @@ export async function guion(m) {
   ultimo.tan = 32; ultimo.tin = 32;
   ps('tan', 44, 'POS-espera-2', 10); ps('tan', v0(1) + 50, 'GES-tan-E09-3', 8); vive('tan', 'GES-tan-E09-3', v0(1) + 50, t1(1) - 6, 24);
   ps('tin', 44, 'POS-escucha-1', 10); vive('tin', 'POS-escucha-1', 44, v0(1) + 80, 20); asiente('tin', v0(1) + 84); vive('tin', 'POS-escucha-1', v0(1) + 96, v1(1) - 12, 20); asiente('tin', v1(1) - 10);
-  B.plano(0, [0, camC(-1.35, 1.0, 50)], [t1(1), camC(-1.3, 1.0, 52)]);
+  B.plano(0, [0, camC(-1.9, 1.0, 50)], [t1(1), camC(-1.9, 1.0, 52)]);          // 0,45 a la izquierda: Tin queda a la derecha de la portada
 
   // ================================================================ TRAMO 2 · parada 1: entra el rival; toque de Tan («backs off»), gancho de Tin; la Tierra queda abajo; despegue con el telescopio (E9)
+  tramoCam(2);
   const a2 = t0(2), K2a = par(v0(2) + 44), K2b = par(v0(3) - 4), DG = GUI.E9[0] - 8;          // el toque cae sobre «backs off»; el gancho, justo antes de la línea 3, que se dice sobre la consecuencia; DG: despegue
   G.duda.pos.push([a2 - 6, [...RF]], [a2 + 26, [1.3, A, -1.0], 'io']); G.duda.pose.push([a2 - 6, Z2.flota], [a2 + 26, Z2.guardia, 'io']); lugar.duda = [1.3, A, -1.0]; ultimo.duda = a2 + 26;
   mv('tan', a2 + 6, [-0.44, A + TQ.dy], 24); ps('tan', a2 + 14, 'guardia', 10);
@@ -122,6 +128,7 @@ export async function guion(m) {
   B.plano(a2, [a2, camC(0.9, 2.25, 38)], [GUI.E9[0] - 8, camC(0.9, 2.25, 38)], [GUI.E9[0] + 30, camC(0.7, 2.75, 38), 'io'], [t1(2), camC(0.7, 2.75, 38)]);
 
   // ================================================================ TRAMO 3 · paso de Marte, dos planos: el rival se cruza y empuja a Tin en vuelo (pasa E2); Tan recoloca al rival y lanza la apuesta (pasa E3)
+  tramoCam(3);
   const a3 = t0(3), K3 = par(a3 + 22), P2 = GUI.E3[0] - 10;          // P2: corte al segundo plano
   { const xT = lugar.tin[0], yT = lugar.tin[1];          // Tin frena de pie, las piernas por delante; el rival llega tendido desde abajo y sus manos dan en las piernas: las cabezas no se acercan
     G.duda.pos.push([a3 - 10, [...lugar.duda]], [K3 - 10, [xT + 2.7, yT - 0.3, -1.0], 'io']); lugar.duda = [xT + 2.7, yT - 0.3, -1.0]; ps('duda', K3 - 10, 'POS-rival-empuja-vuelo-carga', 16); ultimo.duda = K3 - 10; }
@@ -146,6 +153,7 @@ export async function guion(m) {
   B.plano(P2, [P2, camC(C3b[0], C3b[1], 35)], [t1(3), camC(C3b[0] + 0.1, C3b[1], 35)]);
 
   // ================================================================ TRAMO 4 · paradas 2 y 3: el rival empuja a Tan; Tan saca la Tierra dibujada, entra Júpiter y lo coloca; gancho de Tin y entra el Sol
+  tramoCam(4);
   const a4 = t0(4), K4 = par(v0(6) + 3);          // el gancho abre la línea del Sol: la equivalencia se dice sobre el Sol que entra
   prep('duda', 'tan'); const e4 = B.toque({ pega: 'duda', recibe: 'tan', k: par(a4 + 12), modo: 'empuja', corre: 0.4, dist: 1.36 });
   G.duda.pos.push([e4.fin + 3, [...lugar.duda]], [e4.fin + 17, [3.3, A, -1.0], 'io']); G.duda.pose.push([e4.fin + 3, Z2.empuja], [e4.fin + 11, Z2.guardia, 'io']); lugar.duda = [3.3, A, -1.0]; ultimo.duda = e4.fin + 17;
@@ -164,11 +172,12 @@ export async function guion(m) {
   B.plano(a4, [a4, camC(1.9, 2.4, 35)], [t1(4), camC(2.0, 2.4, 35)]);
 
   // ================================================================ TRAMO 5 · parada 4: el Sol es un punto junto a la estrella; Tan agarra al rival, que aguanta y crece; Tin salta atrás; Tan lo aparta
+  tramoCam(5);
   const a5 = t0(5), e0 = a5 + 18, e1f = a5 + 58, K5 = par(a5 + 96), SOS = 122, S0 = K5 + SOS, fR = v1(7) + 2;          // fR: la ruptura, entre las dos líneas
   baja(a5 - 16, [3.0, A], 28); vive('duda', 'guardia', a5 + 12, K5 - 6, 20);
   ps('tan', a5 + 40, 'POS-escucha-1', 10); car('tan', a5 + 36, 'curiosidad'); mv('tan', K5 - 40, [1.3, A - 0.3], 20);
   ps('tin', a5 + 10, 'POS-espera-2', 8); car('tin', a5 + 6, 'eureka'); mv('tin', a5 + 26, [-0.4, Y + 1.2], 20); vive('tin', 'POS-espera-2', a5 + 10, v1(7) - 30, 18); ps('tin', v1(7) - 14, 'POS-espera-2-aire', 10);
-  prep('duda'); const ag = B.agarra({ pega: 'tan', recibe: 'duda', k: K5, lanza: [3.9, A + 0.4], queda: [4.0, A + 0.1], sosten: SOS, dura: 40, dist: 1.22 });
+  prep('duda'); const ag = B.agarra({ pega: 'tan', recibe: 'duda', k: K5, lanza: [3.9, A + 0.4], queda: [4.0, A - 0.3], sosten: SOS, dura: 40, dist: 1.22 });
   B.gesto('tan', K5, S0 + 60);
   tamano(fR, [1.32 / RB, CRECIDO], 8); en(fR, () => m.marca('onda')); humo(fR + 4, S0 - 6, 6);
   mete('tan', [fR + 4, { ...Z2.agarraUna, c: -18, t: -7 }, 'out'], [fR + 34, { ...Z2.agarraUna, c: -6 }, 'io'], [S0 - 12, Z2.agarraUna, 'io']); car('tan', fR + 4, 'sorpresa');
@@ -176,9 +185,10 @@ export async function guion(m) {
     car('tin', f, 'sorpresa'); vive('tin', 'GES-tin-E04-4', f + 6, S0 - 4, 16, 0.6); ps('tin', S0 + 12, 'POS-escucha-reacciona', 10); mv('tin', S0, [lugar.tin[0] + 0.45, lugar.tin[1]], 12); }          // se arrima un paso para seguir en cuadro cuando el plano acompaña al rival
   ps('tan', S0 + 34, ESP1, 8); car('tan', S0 + 24, 'concentrado'); mv('tan', S0 + 7, [lugar.tan[0] - 0.7, lugar.tan[1]], 6);
   B.plano(a5, [a5, camC(2.4, 2.4, 38)], [e1f + 1, camC(2.3, 2.4, 38)]);          // dos segundos abiertos para ver entrar la estrella y al Sol hacerse punto
-  B.plano(e1f + 2, [e1f + 2, camC(1.5, 2.9, 50)], [S0 - 2, camC(1.5, 2.9, 52)], [S0 + 14, camC(2.9, 2.9, 49), 'io'], [t1(5), camC(2.9, 2.9, 49)]);          // plano de emoción sobre la reacción; al soltarlo acompaña al rival sin abrirse
+  B.plano(e1f + 2, [e1f + 2, camC(1.5, 2.9, 50)], [S0 - 2, camC(1.5, 2.9, 50)], [S0 + 14, camC(2.9, 2.9, 49), 'io'], [t1(5), camC(2.9, 2.9, 49)]);          // plano de emoción sobre la reacción; al soltarlo acompaña al rival sin abrirse
 
   // ================================================================ TRAMO 6 · parada 5: fondo real con la heliopausa; toque de Tan, la sonda cruza y gancho de Tin; el rival sigue crecido
+  tramoCam(6);
   const a6 = t0(6), K6a = par(v1(9) - 20), K6b = par(v0(10) + 62);
   baja(ag.finRecibe + 2, [3.6, A], 24); vive('duda', 'guardia', ag.finRecibe + 26, K6a - 6, 20);
   vuelo('tin', a6 + 6, a6 + 40, [-0.9, Y + 0.1], { pose: V1N, to: 0 }); car('tin', a6 + 2, 'concentrado'); viveP('tin', V1N, a6 + 40, K6b - 50, 14);          // Tin baja y espera tendido, a la izquierda de Tan
@@ -190,23 +200,30 @@ export async function guion(m) {
   const g5 = golpeTin(K6b, [lugar.duda[0] + 0.9, A + 0.4], [lugar.duda[0] + 1.1, A]);          // el golpe entra y el rival no se achica
   ps('tan', K6b + 18, 'POS-vuelo-mira', 14);
   L(1, 'sonda', sonda, [[v0(10) - 2, 2.6 - HW(40, -2.4) - 1.2, Y + 4.75, 1.1], [v1(10) + 2, 3.4 + HW(40, -2.4) + 1.2, Y + 4.85, 1.1], [v1(10) + 3, 3.4 + HW(40, -2.4) + 1.2, Y + 4.85, 0]], { tipo: 'objeto', lin: true });
-  B.plano(a6, [a6, camC(2.6, 2.5, 40)], [K6b - 10, camC(2.65, 2.5, 40)], [K6b + 22, camC(3.4, 2.5, 40), 'io'], [t1(6), camC(3.4, 2.5, 40)]);          // sigue al rival cuando sale despedido
+  B.plano(a6, [a6, camC(2.6, 2.5, 40, 50)], [a6 + 10, camC(2.6, 2.5, 40, 50)], [a6 + 28, camC(2.61, 2.5, 40), 'io'], [K6b - 30,          // el rival llega volando alto: la imagen sube del todo cuando Tin ya bajó
+    camC(2.63, 2.5, 40)], [K6b - 4, camC(2.67, 2.5, 40, SUBE_GANCHO[6]), 'io'], [K6b + 22, camC(3.4, 2.5, 40, SUBE_GANCHO[6]), 'io'], [t1(6), camC(3.4, 2.5, 40, SUBE_GANCHO[6])]);          // sigue al rival cuando sale despedido
 
   // ================================================================ TRAMO 7 · parada 6: Tin traza la Nube de Oort a puntos; nadie responde y el rival sube a su tope; sin golpe
+  tramoCam(7);
   const a7 = t0(7), OORT = [8.4, Y + 2.8];
   ps('tin', a7 + 10, TRAZA, 16); car('tin', a7 + 2, 'suspenso'); B.gesto('tin', a7, v1(11));
-  for (let f = v0(11) + 12; f < v1(11) - 2; f += 7) G.tin.pose.push([f, LEVANTA, 'io'], [f + 4, TRAZA, 'io']);          // un punto por golpe de lápiz
-  ps('tin', v1(11) + 12, LEVANTA, 8); viveP('tin', LEVANTA, v1(11) + 12, t1(7) - 6, 20);          // se contiene con el lápiz levantado
+  const ERG = z2('GES-tin-E14-2-erguido'), ERGL = z2('GES-tin-E14-2-erguido-levanta'), ERGA = z2('GES-tan-E14-2-erguida'), fE = 1300;          // del banco, tal cual; fE: de tendido a erguido (partitura, tramo 7, `cuerpos`)
+  for (let f = v0(11) + 12; f < fE - 18; f += 7) G.tin.pose.push([f, LEVANTA, 'io'], [f + 4, TRAZA, 'io']);          // un punto por golpe de lápiz, tendido
+  ps('tin', fE + 4, ERG, 16);          // se endereza
+  for (let f = fE + 8; f < v1(11) - 2; f += 7) G.tin.pose.push([f, ERGL, 'io'], [f + 4, ERG, 'io']);          // sigue punteando, ya erguido
+  ps('tin', v1(11) + 12, ERGL, 8); viveP('tin', ERGL, v1(11) + 12, t1(7) - 6, 20);          // se contiene con el lápiz en alto y se queda
   baja(g5.q.fin + 4, [5.9, Y + 1.3], 24); vive('duda', 'guardia', g5.q.fin + 28, v0(12) + 2, 22);
   const fT = v0(12) + 8; tamano(fT, [1.45 / RB, TOPE], 12, true); G.duda.pose.push([fT + 40, Z2.guardia, 'io']); vive('duda', 'guardia', fT + 40, t1(7) + 6, 24); humo(fT, t1(7) - 4, 9);          // humo lento, sin onda
-  car('tan', a7 + 4, 'suspenso'); vive('tan', 'POS-vuelo-mira', K6b + 18, a7 + 2, 20); ps('tan', a7 + 22, 'POS-vuelo-frena', 14); vive('tan', 'POS-vuelo-frena', a7 + 22, v0(12) + 8, 22, 0.6);          // Tan se endereza
-  ps('tan', v0(12) + 30, 'POS-vuelo-mira', 14); vive('tan', 'POS-vuelo-mira', v0(12) + 30, t1(7), 22, 0.6);          // y mira al rival
+  car('tan', a7 + 4, 'suspenso'); vive('tan', 'POS-vuelo-mira', K6b + 18, a7 + 2, 20); ps('tan', a7 + 22, 'POS-vuelo-frena', 14);          // Tan frena
+  ps('tan', fE, ERGA, 14); vive('tan', ERGA, fE, t1(7), 22, 0.5);          // y queda erguida mirando al rival; la bufanda es parte de su dibujo y cuelga con el torso vertical; aquí no hay `B.estela`
   B.plano(a7, [a7, camC(5.5, 2.6, 19)], [t1(7), camC(5.6, 2.6, 20.5)]);
 
   // ================================================================ TRAMO 8 · parada 7: Tan aparta lo dibujado y queda la Vía Láctea; combo Tan, Tan, Tin; el rival cede un escalón al acabar la frase
-  const a8 = t0(8), A8 = lugar.duda[1], C8 = a8 + 56, g8 = a8 + 4, K8a = par(v0(14) + 16), GAL = [6.6, Y + 2.9];
+  tramoCam(8);
+  const a8 = t0(8), A8 = lugar.duda[1], C8 = a8 + 64, g8 = a8 + 4, K8a = par(v0(14) + 16), GAL = [6.6, Y + 2.9];
   vuelo('tin', a8 + 2, a8 + 24, [2.3, Y - 0.1], { pose: 'POS-vuelo-brazada', ti: 12, to: 0 }); car('tin', a8, 'eureka'); ps('tin', v0(13) + 56, 'POS-vuelo-2', 12); vive('tin', 'POS-vuelo-2', v0(13) + 56, K8a + 4, 14);
-  G.tan.pose.push([g8, G.tan.pose.at(-1)[1]], [g8 + 16, Z2.saca, 'io'], [g8 + 20, Z2.saca], [g8 + 28, Z2.colocaLamina, 'io'], [g8 + 40, Z2.colocaLamina], [g8 + 48, Z2.guardia, 'io']); B.gesto('tan', g8, g8 + 60); car('tan', g8, 'concentrado');
+  G.tan.pose.push([g8, G.tan.pose.at(-1)[1]], [g8 + 5, { ...ERGA, aF: [60, 75], aB: [-45, -30] }, 'io'], [g8 + 16, Z2.saca, 'io'],          // viene erguida con los brazos abajo: los abre antes de sacar, para que las manos no se pierdan tras el cuerpo
+    [g8 + 20, Z2.saca], [g8 + 28, Z2.colocaLamina, 'io'], [g8 + 40, Z2.colocaLamina], [g8 + 48, Z2.guardia, 'io']); B.gesto('tan', g8, g8 + 60); car('tan', g8, 'concentrado');
   mv('tan', g8 + 50, [lugar.duda[0] - 1.6, A8 - 0.25], 28); vive('tan', 'guardia', g8 + 78, K8a - 12, 16);
   vive('duda', 'guardia', a8 + 6, K8a - 6, 22);
   const JAB0 = MEDIDAS2.jab; MEDIDAS2.jab = 1.0 * 1.3 / TOPE; prep('tan', 'duda');          // rival en su tope: Tan pega desde una unidad, un poco más abajo, y las cabezas no se tocan
@@ -220,9 +237,10 @@ export async function guion(m) {
   tamano(v1(14) - 14, [CRECIDO], 14);          // cede un escalón, de 1,5 a 1,4, y termina con la frase
   { const f = g7.j.fin + 6; ps('tin', f + 2, 'POS-E08-carga', 4); ps('tin', f + 7, 'GES-tin-E08-4', 5, 'out'); }
   B.plano(a8, [a8, camC(5.4, 2.6, 26)], [C8 - 1, camC(5.5, 2.6, 27)]);          // la galaxia a medio cuadro y los tres pequeños delante
-  B.plano(C8, [C8, camC(4.9, 2.4, 42)], [K8a + 30, camC(4.95, 2.4, 42)], [K8a + 62, camC(5.5, 2.4, 42), 'io'], [t1(8), camC(5.5, 2.4, 42)]);
+  B.plano(C8, [C8, camC(4.9, 2.4, 42)], [K8b - 30, camC(4.94, 2.4, 42)], [K8b - 8, camC(5.0, 2.4, 42, SUBE_GANCHO[8]), 'io'], [K8a + 62, camC(5.5, 2.4, 42, SUBE_GANCHO[8]), 'io'], [t1(8), camC(5.5, 2.4, 42, SUBE_GANCHO[8])]);
 
   // ================================================================ TRAMO 9 · paradas 8 y 9, en ráfaga: Tan coloca (Grupo Local, con Andrómeda real dentro); gancho de Tin y entra Laniakea; el rival vuelve a su tamaño
+  tramoCam(9);
   const a9 = t0(9), g9 = a9 + 2, K9a = par(v0(15) + 40), K9b = par(v0(15) + 90), W0 = K9b + 46, GRU = [8.6, Y + 2.9];
   vuelo('tin', a9 + 4, a9 + 28, [3.6, Y - 0.2], { pose: V1N, to: 0 }); viveP('tin', V1N, a9 + 28, K9b - 42, 14);
   baja(a9 + 10, [lugar.duda[0], A8], 16); vive('duda', 'guardia', a9 + 26, K9a - 6, 16);
@@ -242,6 +260,7 @@ export async function guion(m) {
   B.plano(a9, [a9, camC(5.8, 2.3, 35)], [t1(9), camC(6.1, 2.3, 35)]);
 
   // ================================================================ TRAMO 10 · la moneda y el único cruce: Tan saca la moneda y dobla la hoja; los tres pasan a trazo de cuaderno
+  tramoCam(10);
   const a10 = t0(10), fM = v0(16) + 22, XS = [10.2, 1.5];          // fM: «Last jump.» y saca la moneda; XS: de dónde a dónde viaja el canto de la hoja
   ps('tan', fM + 8, 'GES-tan-E10-3', 10); car('tan', fM, 'curiosidad');
   const DOBLA = { ...Z2['GES-tan-E10-3'], aB: [128, 134], t: Z2['GES-tan-E10-3'].t + 6, lar: { ...Z2['GES-tan-E10-3'].lar, aB: 1.5 }, mano: { ...Z2['GES-tan-E10-3'].mano, aB: 'abierta' } };          // ajuste de plano del guion (no está en el banco): la mano libre lleva la hoja
@@ -254,6 +273,7 @@ export async function guion(m) {
   B.plano(a10, [a10, camC(6.0, 2.3, 55)], [CRUCE[0] - 32, camC(6.0, 2.3, 57), 'io'], [t1(10), camC(6.0, 2.3, 58)]);          // sin cortes ni fundidos en el segundo anterior y posterior al cruce
 
   // ================================================================ TRAMO 11 · el único remate: silencio, gancho de Tin, el rival choca contra la hoja e implosiona; Tan apoya la moneda; plano abierto, cifra y caminata; reacción
+  tramoCam(11);
   const a11 = t0(11), K11 = par(a11 + 12), AP0 = K11 + 18, AP1 = v0(17), RX = v1(17);          // silencio total a11–K11; remate, choque e implosión; la moneda se apoya de AP0 a AP1; reacción desde RX
   G.tin.mira.push([a11, 1]); car('tin', a11, 'concentrado'); mv('tin', a11, sitio(XRIV, lugar.duda[1], NORMAL), 5);
   prep('tin', 'duda'); const jr = B.ganchoAscendente({ pega: 'tin', recibe: 'duda', k: K11, sinPlano: true });
@@ -273,6 +293,7 @@ export async function guion(m) {
   B.plano(a11, [a11, camC(6.6, 2.1, 40)], [AP0 + 2, camC(6.6, 2.1, 40)], [AP1 + 34, camC(ABRE[0], ABRE[1], 18), 'io'], [RX - 1, camC(ABRE[0] + 0.2, ABRE[1], 17.5)]);          // con la moneda en la hoja el plano se abre
 
   // ================================================================ TRAMO 12 · cierre con voz: los dos juntos, el relevo del lápiz de Tin a Tan a la vista y la pregunta nueva. El rival, pequeño, sigue ahí y solo al final sale flotando del cuadro
+  tramoCam(12);
   const a12 = t0(12), R = v0(19) + 22;
   ps('tin', a12 + 12, E31N, 10); car('tin', a12 + 6, 'calma'); viveP('tin', E31N, a12 + 12, R - 6, 24);
   ps('tan', a12 + 15, E31A, 10); car('tan', a12 + 9, 'calma'); viveP('tan', E31A, a12 + 15, R - 6, 26);
@@ -288,12 +309,13 @@ export async function guion(m) {
     G.duda.pos.push([f, [...REPOSO]], [f1, sale, 'io']); lugar.duda = sale; B.salida('duda', f, f1 + 2); G.duda.visible.push([f1 + 1, false]); }
 
   // ================================================================ TRAMO 13 · plano final, sin voz: Tan lanza el lápiz y los dos lo siguen con el cuerpo; una sola rampa de alejamiento
+  tramoCam(13);
   ps('tan', LZ - 4, 'POS-lanza-abierto-carga', 8); ps('tan', LZ, 'POS-lanza-abierto-suelta', 4, 'out'); car('tan', LZ - 8, 'concentrado'); car('tan', LZ + 2, 'calma');          // la mano libre se queda delante: en el latigazo no se pierden las dos manos a la vez
   B.lapizSuelto({ f0: LZ, f1: LZ + 36, de: 'tan', a: { ancla: 'tan', r: [46, 21] }, tam: [1.0, 2.2], vueltas: 3, sale: true });
   en(LZ, () => m.marca('firma_lanza'));
   ps('tin', LZ + 10, 'POS-sigue-lapiz', 8); ps('tan', LZ + 14, 'POS-sigue-lapiz', 10); vive('tin', 'POS-sigue-lapiz', LZ + 10, LZ + 74, 20, 0.7); vive('tan', 'POS-sigue-lapiz', LZ + 14, LZ + 70, 24, 0.7);
   ps('tin', LZ + 90, 'POS-espera-2', 12); B.ciclo('tin', 'CIC-espera-2', LZ + 90, N); ps('tan', LZ + 86, 'POS-espera-2', 12); B.ciclo('tan', 'CIC-espera-2', LZ + 86, N, { desfase: 14 });
-  B.plano(RX, [RX, camC(5.2, 1.45, 52)], [t1(12) - 6, camC(5.3, 1.5, 50)], [t0(13) + 81, camC(ABRE[0], ABRE[1], 15.5), 'io'], [N, camC(ABRE[0], ABRE[1], 14.8)]);
+  B.plano(RX, [RX, camC(5.65, 1.45, 52)], [t1(12) - 6, camC(5.75, 1.5, 50)], [t0(13) + 81, camC(ABRE[0], ABRE[1], 15.5), 'io'], [N, camC(ABRE[0], ABRE[1], 14.8)]);
 
   // ================================================================ LÁMINAS (lo real y lo dibujado). Antes del cruce, como en la v1: trazo de siempre sobre el negro del espacio
   const mano = () => { const p = B.personajes.tan.manoMundo; return [p.x, p.y + 0.16]; }; let suelta = null;
