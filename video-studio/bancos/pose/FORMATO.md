@@ -92,3 +92,22 @@ Archivos nuevos: `emociones.json`, `lanzamiento.json`, `rival.json` y `rival_esc
   El motor no tiene cabeza `feliz` ni `nostalgia` ni `pensando`: solo las ocho que exporta ese programa.
 - La hoja se saca con `python herramientas/hoja_de_poses.py <carpeta> --piloto-v2`.
 
+
+## Límite abierto: el motor no lee `lar`, `mano` ni `pie` del banco (hallazgo de Producción, 2026-12-08)
+
+Al cargar el banco, `jugadas2.js` arma cada pose con `pose2(e.pose)`, y `pose2` (`esqueleto2.js`, línea 17) solo toma
+`lar`, `mano` y `pie` de su segundo argumento: los que vienen dentro de la pose se pisan con los neutros. Comprobado
+por el Creador leyendo el código. Consecuencias:
+
+- **26 entradas** declaran alguno de esos campos (todas las de `vuelo.json`, casi todas las de `emociones.json` y
+  `lanzamiento.json`, `POS-escucha-reacciona`, `POS-espera-2` y `-aire`, `POS-rival-empuja-vuelo`). En pantalla salen
+  con brazos de largo 1, mano cerrada y pie neutro. **Las hojas de `hoja_de_poses.py` sí los dibujan: hoja y motor no
+  coinciden.**
+- Las entradas con estado «visto en movimiento» **se vieron sin esos campos**: lo aprobado es la pose sin ellos.
+- El guion v2 del piloto los aplica a mano solo en `POS-rival-empuja-vuelo` (sin los brazos a 2,3 el empuje no conecta).
+- Riesgo a mirar en pantalla: en `GES-*-E02-4`, `GES-*-E08-4` y `POS-lanza-abierto-carga` el largo 1,3 a 1,55 era lo que
+  sacaba el brazo levantado de delante de la cara.
+
+**No se corrige todavía:** arreglar la carga movería contactos ya medidos del piloto v2. Lo deciden el Motor y
+Producción. Hasta entonces, una pose nueva del banco se diseña para leerse **también con largo 1 y mano cerrada**, y lo
+que necesite esos campos lo dice en su `nota`.
