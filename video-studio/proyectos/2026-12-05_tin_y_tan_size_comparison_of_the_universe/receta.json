@@ -1016,7 +1016,8 @@
    "no_depende_de": "nada anterior: abre con la pregunta entera",
    "llamada_final": "video relacionado: el largo",
    "firma": "apertura completa del largo; sale «dentro de la acción» en f735",
-   "cifra_en_pantalla": null
+   "cifra_en_pantalla": null,
+   "estado": "previsto"
   },
   {
    "codigo": "TIN-EN-S-008",
@@ -1037,11 +1038,9 @@
    "llamada_final": "video relacionado: el largo",
    "firma": "dentro de la acción: en el aire en f735 y en f1335",
    "cifra_en_pantalla": null,
-   "pendiente": "Decidido por el Motor (orden v1.2, sección 5b (Motor, 2026-12-08)): manda el largo y su voz no se toca; el recorte suelto empieza una línea antes o no se corta.",
-   "suelto_empieza_en_linea": 6,
-   "suelto_inicio_f": null,
-   "suelto_inicio_nota": "El fotograma de inicio lo mide Producción con la toma de voz (inicio de la línea 6); cae dentro del bloque anterior.",
-   "suelto_aviso": "La línea 6 («And the Sun? …without ever landing») no nombra el avión: «Same jet» queda apoyado solo en «landing». El avión se nombra en la línea 3. Con una sola línea antes la regla 1 (sin referencias hacia atrás) no queda cumplida del todo: lo decide el Motor antes de cortar; si no alcanza, este recorte no se corta."
+   "pendiente": "Decisión del Motor (2026-12-08, tras el aviso del Generador): no se corta. Un recorte que necesita explicación no sirve y la voz del largo no se toca por él. Motivo: «suelto_aviso».",
+   "suelto_aviso": "La línea 6 («And the Sun? …without ever landing») no nombra el avión: «Same jet» queda apoyado solo en «landing». El avión se nombra en la línea 3. Con una sola línea antes la regla 1 (sin referencias hacia atrás) no queda cumplida del todo: lo decide el Motor antes de cortar; si no alcanza, este recorte no se corta.",
+   "estado": "no_se_corta"
   },
   {
    "codigo": "TIN-EN-S-009",
@@ -1062,11 +1061,9 @@
    "llamada_final": "video relacionado: el largo",
    "firma": "dentro de la acción: en el aire en f1335 y en f1695",
    "cifra_en_pantalla": null,
-   "pendiente": "Decidido por el Motor (orden v1.2, sección 5b (Motor, 2026-12-08)): manda el largo y su voz no se toca; el recorte suelto empieza una línea antes o no se corta.",
-   "suelto_empieza_en_linea": 12,
-   "suelto_inicio_f": null,
-   "suelto_inicio_nota": "El fotograma de inicio lo mide Producción con la toma de voz (inicio de la línea 12); cae dentro del bloque anterior.",
-   "suelto_aviso": "La línea 12 habla de la nube y no de la sonda: «Then forget the probe» sigue sin referente. La sonda se nombra en la línea 10 (tramo 6), que ya es del recorte 008. Con una sola línea antes la regla 1 (sin referencias hacia atrás) no queda cumplida del todo: lo decide el Motor antes de cortar; si no alcanza, este recorte no se corta."
+   "pendiente": "Decisión del Motor (2026-12-08, tras el aviso del Generador): no se corta. Un recorte que necesita explicación no sirve y la voz del largo no se toca por él. Motivo: «suelto_aviso».",
+   "suelto_aviso": "La línea 12 habla de la nube y no de la sonda: «Then forget the probe» sigue sin referente. La sonda se nombra en la línea 10 (tramo 6), que ya es del recorte 008. Con una sola línea antes la regla 1 (sin referencias hacia atrás) no queda cumplida del todo: lo decide el Motor antes de cortar; si no alcanza, este recorte no se corta.",
+   "estado": "no_se_corta"
   },
   {
    "codigo": "TIN-EN-S-010",
@@ -1087,7 +1084,8 @@
    "llamada_final": "ninguna sobre el plano final; solo el video relacionado",
    "firma": "entra «dentro de la acción» en f1695; cierre completo del largo",
    "cifra_en_pantalla": "≈ 20 km",
-   "titulo_nota": "Nuevo en la versión 2: el título de la v1 («Oldest Light in the Universe…») prometía algo que este bloque ya no da. Frase «how big is the universe» al inicio; revisar_titulo.py sin errores (2026-12-07). Sin demanda medida para esta redacción: la mide el Motor antes de publicar el recorte. PROVISIONAL (orden v1.2, sección 5b (Motor, 2026-12-08)): el Motor lo mide en el barrido del 2026-12-10 y los recortes no se publican antes."
+   "titulo_nota": "Nuevo en la versión 2: el título de la v1 («Oldest Light in the Universe…») prometía algo que este bloque ya no da. Frase «how big is the universe» al inicio; revisar_titulo.py sin errores (2026-12-07). Sin demanda medida para esta redacción: la mide el Motor antes de publicar el recorte. PROVISIONAL (orden v1.2, sección 5b (Motor, 2026-12-08)): el Motor lo mide en el barrido del 2026-12-10 y los recortes no se publican antes.",
+   "estado": "previsto"
   }
  ],
  "universo": {
@@ -1450,5 +1448,6 @@
   "por_que": "Título y miniatura fijan la expectativa y los primeros segundos la cumplen (comercial/titulos.md, Y8 y regla 5): la miniatura muestra la misma mano que abre el video y deja la respuesta fuera (suspenso, A16). Hipótesis: no hay ningún largo medido en el canal.",
   "se_mide_con": "Porcentaje de clics de las impresiones del largo a 7 y 28 días; es la línea de base. Si queda bajo, lo primero que se prueba es quitar el texto y dejar solo el contraste de tamaños.",
   "controles": "revisar_texto.py sobre el texto; legibilidad al 25 %; nada tapado ni cortado (manual/12)."
- }
+ },
+ "recortes_regla": "Decisión del Motor (2026-12-08): ningún recorte se corta ni se publica antes de que el largo esté terminado, medido y con su lectura; ahí se decide con dato cuáles valen. 008 y 009 no se cortan."
 }

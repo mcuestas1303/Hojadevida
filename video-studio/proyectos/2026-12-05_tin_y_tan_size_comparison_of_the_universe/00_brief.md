@@ -129,7 +129,7 @@ Las cuentas son del Motor (orden, anexo A); el Generador no calculó ninguna.
 
 | Qué | De quién |
 |---|---|
-| Recortes 008 y 009: manda el largo y su voz no se toca; sueltos empiezan una línea antes (líneas 6 y 12) o no se cortan (orden v1.2, 5b). Con una sola línea antes, «Same jet» y «the probe» siguen sin referente claro (`receta.json`, `suelto_aviso`) | Motor decide antes de cortar; Producción mide el inicio con la voz |
+| Resuelto (Motor, 2026-12-08): los recortes 008 y 009 no se cortan (no se sostienen sueltos; `receta.json`, `suelto_aviso`). Los recortes 007 y 010 no se cortan ni se publican antes de que el largo esté terminado, medido y con su lectura | — |
 | Guiños E2 y E3: se quedan los dos en el tramo 3, de fondo y de paso, 1,5 s o más cada uno y en planos distintos (orden v1.2, 5b); falta que la partitura lo escriba y, si hace falta, alargue el tramo | Director creativo; después el Generador ajusta receta y prompt |
 | Resuelto (orden v1.2, 5b): «de_su_tamano» ≈ 1,25; «crecido» ≈ 1,4 (1,5 solo en Oort); «pequeno» ≈ 0,35, solo después del remate | — |
 | Tamaño del rival al arrancar (el tramo 2 dice que pierde un escalón) | Director creativo y Creador |
