@@ -136,6 +136,16 @@ def tolerancias(aqui):
             pasa = (not ce.contraste(c, 0, None)[2]) if que == 'contraste' else (not ce.apariciones(c, 0, None)[0])
         bien = pasa == debe_pasar; ok = ok and bien; n += 1
         print(('TOLERANCIA BIEN · ' if bien else 'TOLERANCIA ROTA · ') + nombre + ('' if bien else f" (dio {'PASA' if pasa else 'NO PASA'})"))
+    # lo descontado no queda callado (Motor, 2026-12-08): el salto de pose sale como AVISO con fotograma, personaje, píxeles y %; lo no descontado no avisa
+    for nombre, k, espera in [('apariciones: el salto de pose descontado sale como AVISO (fotograma 6, tin, píxeles y % del cuadro)', tin(gira=6), True),
+                              ('apariciones: un personaje quieto no da aviso de salto (no se descontó nada)', tin(mancha=6), False)]:
+        with tempfile.TemporaryDirectory() as tmp:
+            malos, _, saltos = ce.apariciones(caso(tmp, fondos=[N] * 12, **k), 0, None)
+        lineas = [ce.texto_salto(x) for x in saltos]
+        bien = (len(saltos) == 1 and saltos[0]['f'] == 6 and saltos[0]['quien'] == 'tin' and saltos[0]['px_480'] > 14 and saltos[0]['pct'] > 0.25 and not malos
+                and lineas[0].startswith('AVISO · salto de pose descontado en f6: tin se movió ') and '% del cuadro descontado' in lineas[0]) if espera else (not saltos and bool(malos))
+        ok = ok and bien; n += 1
+        print(('TOLERANCIA BIEN · ' if bien else 'TOLERANCIA ROTA · ') + nombre + ('' if bien else f' (saltos: {saltos}; fallas: {malos})'))
     return ok, n
 
 if __name__ == '__main__':

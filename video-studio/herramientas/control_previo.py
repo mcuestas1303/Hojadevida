@@ -79,8 +79,11 @@ def main():
         r = subprocess.run([sys.executable, *map(str, orden)], capture_output=True, text=True, encoding='utf-8', errors='replace')
         malas = [l for l in r.stdout.splitlines() if l.startswith('NO PASA')]
         pasa = r.returncode == 0 and not malas; ok = ok and pasa; res[nombre] = {'pasa': pasa, 'fallas': malas}
+        avisos = [l for l in r.stdout.splitlines() if l.startswith('AVISO')] if nombre == 'empalme' else []          # lo que el empalme descuenta (saltos de pose) no queda callado: se imprime y se guarda para la firma de animación
+        if avisos: res[nombre]['avisos'] = avisos
         print(('PASA    ' if pasa else 'NO PASA ') + nombre)
         for l in malas: print('   ' + l[:600])
+        for l in avisos: print('   ' + l[:600])
         if r.returncode != 0 and not malas: print('   ' + (r.stderr or r.stdout).strip()[-600:])
     faltan = [] if con_imagen else ['empalme', 'forma']
     estado = ('LISTO PARA FIRMAS' if con_imagen else 'LISTO PARA EL RENDER (faltan los controles de imagen: ' + ', '.join(faltan) + ')') if ok else 'NO PASA: se corrige y se vuelve a medir en seco'

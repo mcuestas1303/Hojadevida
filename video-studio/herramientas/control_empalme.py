@@ -20,6 +20,9 @@ personajes/GUINOS.md):
      personaje a la vista en este fotograma y en el anterior, cuando `pistas.json` dice que alguno de sus puntos (cabeza,
      cadera, manos, pies) se movió más de esos mismos 14 px. Si el personaje no se movió, lo que se enciende a su lado apareció
      y cuenta. Lo que nace ya asomado en el borde del cuadro (Júpiter en f593 y el Sol en f686 de ese piloto) sigue contando.
+     Lo descontado no queda callado (condición del Motor, 2026-12-08): cada salto de pose descontado sale como AVISO (no
+     bloquea) con fotograma, personaje, píxeles que se movió y % del cuadro descontado; `control_previo.py` lo guarda en
+     `control_previo.json` (`empalme.avisos`) y animación firma sobre esa lista.
 Sale con 0 si todo pasa y con 1 si algo falla. No reemplaza a los oficios: no ve movimiento, lectura ni gusto.
 """
 import glob, json, pathlib, sys
@@ -94,26 +97,35 @@ def _contraste(carpeta, f0, f1, paso=4):
 def _se_mueve_un_personaje(forma, fila, fila_antes, alto, paso):
     """Zona de cada personaje que ya estaba a la vista y que se movió de un fotograma al siguiente más de `paso` px (de 480 de
     alto) en alguno de sus puntos medidos (`pistas.json`: cabeza, cadera, manos, pies). La luz nueva ahí es su cuerpo que cambió
-    de sitio, no una aparición. Un personaje quieto no da zona: lo que se enciende a su lado cuenta."""
-    fuera = np.zeros(forma, bool)
-    if not fila or not fila_antes: return fuera
+    de sitio, no una aparición. Un personaje quieto no da zona: lo que se enciende a su lado cuenta.
+    Devuelve (zona, [(personaje, píxeles de 480 que se movió su punto más rápido, su zona)])"""
+    fuera = np.zeros(forma, bool); quienes = []
+    if not fila or not fila_antes: return fuera, quienes
     k = forma[0] / alto; P = ('c', 'k', 'm', 'mb', 'pa', 'pie', 'a')
     for q, d in fila.items():
         e = fila_antes.get(q)
         if not (isinstance(d, dict) and isinstance(e, dict) and d.get('v') and e.get('v') and d.get('r') and d.get('c')): continue
-        if max([((d[p][0] - e[p][0]) ** 2 + (d[p][1] - e[p][1]) ** 2) ** 0.5 for p in P if isinstance(d.get(p), list) and isinstance(e.get(p), list)] or [0]) * k <= paso: continue
+        mov = max([((d[p][0] - e[p][0]) ** 2 + (d[p][1] - e[p][1]) ** 2) ** 0.5 for p in P if isinstance(d.get(p), list) and isinstance(e.get(p), list)] or [0]) * k
+        if mov <= paso: continue
         pts = [x[p] for x in (d, e) for p in P if isinstance(x.get(p), list)]
         r = 1.5 * max(d['r'], e.get('r') or 0)          # la cabeza mide r; el lápiz en la mano y el borde de papel caben en media cabeza más
         x0, x1 = (min(p[0] for p in pts) - r) * k, (max(p[0] for p in pts) + r) * k; y0, y1 = (min(p[1] for p in pts) - r) * k, (max(p[1] for p in pts) + r) * k
-        fuera[max(0, int(y0)):max(0, int(y1) + 1), max(0, int(x0)):max(0, int(x1) + 1)] = True
-    return fuera
+        zona = np.zeros(forma, bool); zona[max(0, int(y0)):max(0, int(y1) + 1), max(0, int(x0)):max(0, int(x1) + 1)] = True
+        fuera |= zona; quienes.append((q, mov, zona))
+    return fuera, quienes
+
+
+def texto_salto(s):
+    """La línea de AVISO de un salto de pose descontado (la misma en el control y en la prueba)."""
+    return f"AVISO · salto de pose descontado en f{s['f']}: {s['quien']} se movió {s['px_480']} px de 480 de alto (≈ {s['px']} px del cuadro) en un fotograma; {s['pct']} % del cuadro descontado de las apariciones (lo mira animación)"
 
 
 def apariciones(carpeta, f0, f1, tope=0.0025, paso=14, margen=2, salto=1):
-    """Luz nueva y aislada entre fotogramas seguidos, como fracción del cuadro. Devuelve los que pasan del tope."""
+    """Luz nueva y aislada entre fotogramas seguidos, como fracción del cuadro. Devuelve (los que pasan del tope, el peor, los
+    saltos de pose descontados: fotograma, personaje, píxeles y % del cuadro que se descontó por él)."""
     fs = sorted(glob.glob(str(carpeta / 'fotogramas' / 'f_*.jpg')))
     crece = lambda m, n: np.asarray(Image.fromarray((m * 255).astype('uint8')).filter(ImageFilter.MaxFilter(n))) > 0
-    antes, malos, peor = None, [], (0.0, None)
+    antes, malos, peor, saltos = None, [], (0.0, None), []
     exentos = set()
     try:
         import json as _j
@@ -143,12 +155,16 @@ def apariciones(carpeta, f0, f1, tope=0.0025, paso=14, margen=2, salto=1):
                 peor = (fr, i)
             if fr > tope and i not in exentos:          # la estrella de un golpe nace en el contacto: es un efecto, no una aparición
                 # antes de contarlo: el movimiento brusco de un personaje que ya estaba no es una aparición
-                nuevo &= ~_se_mueve_un_personaje(luz.shape, pistas.get(i), pistas.get(i - salto), im.height, paso)
+                zona, quienes = _se_mueve_un_personaje(luz.shape, pistas.get(i), pistas.get(i - salto), im.height, paso)
+                for q, mov, zq in quienes:
+                    quita = float((nuevo & zq).sum()) / nuevo.size
+                    if quita > 0: saltos.append({'f': i, 'quien': q, 'px_480': round(mov, 1), 'px': round(mov * im.height / luz.shape[0]), 'pct': round(quita * 100, 2)})
+                nuevo &= ~zona
                 fr = float(nuevo.sum()) / nuevo.size
                 if fr > tope: malos.append((i, round(fr * 100, 2)))
         if (i - f0) % salto == 0:
             antes = (luz, rival)
-    return malos, peor
+    return malos, peor, saltos
 
 
 def main():
@@ -172,9 +188,11 @@ def main():
     cr, donde, largos = contraste(carpeta, f0, f1)
     pasa = not largos; ok &= pasa          # falla un tramo de más de 3 fotogramas seguidos por debajo de 3:1
     print(f"{'PASA' if pasa else 'NO PASA'} · contraste mínimo rival/fondo cercano: {cr}:1 en {donde} (mínimo 3:1)")
-    malos, peor = apariciones(carpeta, f0, f1)
+    malos, peor, saltos = apariciones(carpeta, f0, f1)
     ok &= not malos
     print(f"{'PASA' if not malos else 'NO PASA'} · apariciones de golpe: {len(malos)}" + (f" (fotograma, % del cuadro: {malos[:6]})" if malos else f" (la mayor: {round(peor[0] * 100, 2)} % en f{peor[1]}; tope 0,25 %)"))
+    for s in saltos: print(texto_salto(s))
+    if saltos: print(f'AVISO · {len(saltos)} salto(s) de pose descontado(s) de las apariciones: no bloquean; animación firma sobre esta lista')
     print('CONTROL DE EMPALME: ' + ('PASA' if ok else 'NO PASA'))
     return 0 if ok else 1
 
