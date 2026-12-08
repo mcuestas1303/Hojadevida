@@ -11,7 +11,7 @@
    80,
    88
   ],
-  "duracion_objetivo_f": 2638,
+  "duracion_objetivo_f": 2652,
   "tanda": "piloto, versión 2 (motor 9b.3 y 9e)",
   "forma_de_contar": {
    "esta_pieza": "suspenso",
@@ -37,7 +37,13 @@
   },
   "titulo_nota": "Se queda la consulta medida, completa y sola: revisar_titulo.py PASA sin avisos. La variante que promete la pregunta («…: The Galaxy in Your Hand») pasa de la longitud recomendada y no tiene demanda medida: no se adopta; la promesa de la pregunta la llevan la miniatura y el primer segundo.",
   "duracion_nota": "ajustada a la toma de voz ya grabada: cada línea cabe entera en su tramo; f_voz por línea es el fotograma de inicio previsto",
-  "toma_de_voz": "medida por Producción; los f_voz de cada línea se copian de partitura.json (si difieren, manda la partitura)"
+  "toma_de_voz": "medida por Producción; los f_voz de cada línea se copian de partitura.json (si difieren, manda la partitura)",
+  "duracion_tolerancia": {
+   "min_s": 80,
+   "max_s": 90,
+   "tope_duro_f": 2700,
+   "fuente": "Motor, COORDINACION.md, «duración de la pieza y aire entre líneas» (2026-12-08); el tope de 88 s era hipótesis de la orden"
+  }
  },
  "comun": {
   "entorno": "espacio: fondos integrados y producidos según «piezas»; desde el cruce (tramo 10), cuaderno dibujado",
@@ -85,7 +91,7 @@
    "en": "If our galaxy fit in your hand, how big is everything we can see?",
    "es": "Si nuestra galaxia cupiera en tu mano, ¿qué tan grande es todo lo que podemos ver?",
    "f_voz": 8,
-   "f_voz_fin": 146,
+   "f_voz_fin": 145,
    "dura_f": 138
   },
   {
@@ -96,8 +102,8 @@
    "estilo": "playful, conspiratorial",
    "en": "That scribble backs off whenever you can feel a size.",
    "es": "Ese garabato retrocede cada vez que puedes sentir un tamaño.",
-   "f_voz": 156,
-   "f_voz_fin": 257,
+   "f_voz": 161,
+   "f_voz_fin": 261,
    "dura_f": 101
   },
   {
@@ -108,8 +114,8 @@
    "estilo": "confident, punchy",
    "en": "Earth by passenger jet, nonstop: almost two days to fly around.",
    "es": "La Tierra en avión de pasajeros, sin escalas: casi dos días para darle la vuelta.",
-   "f_voz": 265,
-   "f_voz_fin": 405,
+   "f_voz": 270,
+   "f_voz_fin": 409,
    "dura_f": 140
   },
   {
@@ -120,8 +126,8 @@
    "estilo": "teasing, quick",
    "en": "Same jet, bigger planet: days or weeks? Place your bet.",
    "es": "Mismo avión, planeta más grande: ¿días o semanas? Haz tu apuesta.",
-   "f_voz": 413,
-   "f_voz_fin": 529,
+   "f_voz": 418,
+   "f_voz_fin": 533,
    "dura_f": 116
   },
   {
@@ -132,8 +138,8 @@
    "estilo": "dry, amused",
    "en": "Weeks, not days, just to circle Jupiter one single time.",
    "es": "Semanas, no días, solo para rodear Júpiter una sola vez.",
-   "f_voz": 537,
-   "f_voz_fin": 646,
+   "f_voz": 544,
+   "f_voz_fin": 653,
    "dura_f": 109
   },
   {
@@ -144,8 +150,8 @@
    "estilo": "impressed, rising",
    "en": "And the Sun? More than six months without ever landing.",
    "es": "¿Y el Sol? Más de seis meses sin aterrizar nunca.",
-   "f_voz": 654,
-   "f_voz_fin": 759,
+   "f_voz": 661,
+   "f_voz_fin": 765,
    "dura_f": 105
   },
   {
@@ -156,8 +162,8 @@
    "estilo": "cocky, expecting yes",
    "en": "Same jet, one lap around a giant star? Easy, right?",
    "es": "Mismo avión, una vuelta a una estrella gigante: fácil, ¿no?",
-   "f_voz": 767,
-   "f_voz_fin": 887,
+   "f_voz": 774,
+   "f_voz_fin": 894,
    "dura_f": 120
   },
   {
@@ -168,8 +174,8 @@
    "estilo": "slow, stunned",
    "en": "You would not live long enough to finish one lap.",
    "es": "No vivirías lo suficiente para terminar una vuelta.",
-   "f_voz": 897,
-   "f_voz_fin": 986,
+   "f_voz": 912,
+   "f_voz_fin": 1000,
    "dura_f": 89
   },
   {
@@ -180,8 +186,8 @@
    "estilo": "determined, regrouping",
    "en": "It grew. So we need a new ruler: your own lifetime.",
    "es": "Creció. Entonces hace falta otra regla: tu propia vida.",
-   "f_voz": 994,
-   "f_voz_fin": 1105,
+   "f_voz": 1009,
+   "f_voz_fin": 1120,
    "dura_f": 111
   },
   {
@@ -192,8 +198,8 @@
    "estilo": "steady, storytelling",
    "en": "Born the day Voyager 1 launched? Almost thirty-five when it crossed here.",
    "es": "¿Naciste el día que despegó la Voyager 1? Tendrías casi treinta y cinco años cuando cruzó por aquí.",
-   "f_voz": 1113,
-   "f_voz_fin": 1230,
+   "f_voz": 1128,
+   "f_voz_fin": 1244,
    "dura_f": 117
   },
   {
@@ -204,8 +210,8 @@
    "estilo": "quiet, sober",
    "en": "No one alive today will watch that probe arrive.",
    "es": "Nadie que viva hoy verá llegar esa sonda.",
-   "f_voz": 1238,
-   "f_voz_fin": 1316,
+   "f_voz": 1253,
+   "f_voz_fin": 1331,
    "dura_f": 78
   },
   {
@@ -216,8 +222,8 @@
    "estilo": "hushed, wondering",
    "en": "And this cloud out here? Nobody has ever seen it.",
    "es": "¿Y esta nube de aquí afuera? Nadie la ha visto jamás.",
-   "f_voz": 1324,
-   "f_voz_fin": 1419,
+   "f_voz": 1339,
+   "f_voz_fin": 1433,
    "dura_f": 95
   },
   {
@@ -228,8 +234,8 @@
    "estilo": "defiant, fired up",
    "en": "Then forget the probe. Let us ride a beam of light.",
    "es": "Entonces olvida la sonda. Viajemos en un rayo de luz.",
-   "f_voz": 1427,
-   "f_voz_fin": 1531,
+   "f_voz": 1442,
+   "f_voz_fin": 1546,
    "dura_f": 104
   },
   {
@@ -240,8 +246,8 @@
    "estilo": "bold, landing it",
    "en": "Our galaxy still costs you over a thousand lifetimes.",
    "es": "Nuestra galaxia igual te cuesta más de mil vidas.",
-   "f_voz": 1539,
-   "f_voz_fin": 1639,
+   "f_voz": 1554,
+   "f_voz_fin": 1654,
    "dura_f": 100
   },
   {
@@ -252,8 +258,8 @@
    "estilo": "fast, breathless",
    "en": "Past our neighbors, the Local Group; then Laniakea, the supercluster around us.",
    "es": "Más allá de nuestras vecinas, el Grupo Local; después Laniakea, el supercúmulo que nos rodea.",
-   "f_voz": 1647,
-   "f_voz_fin": 1805,
+   "f_voz": 1662,
+   "f_voz_fin": 1820,
    "dura_f": 158
   },
   {
@@ -264,8 +270,8 @@
    "estilo": "slow, inviting",
    "en": "Last jump. Subscribe, then hold out your hand: this coin is our galaxy.",
    "es": "Último salto. Suscríbete y abre la mano: esta moneda es nuestra galaxia.",
-   "f_voz": 1813,
-   "f_voz_fin": 1984,
+   "f_voz": 1828,
+   "f_voz_fin": 1998,
    "dura_f": 171
   },
   {
@@ -276,8 +282,8 @@
    "estilo": "slow, awed, quiet",
    "en": "Everything we can see: about twenty kilometers. Almost four hours on foot.",
    "es": "Todo lo que podemos ver: unos veinte kilómetros. Casi cuatro horas a pie.",
-   "f_voz": 2029,
-   "f_voz_fin": 2173,
+   "f_voz": 2043,
+   "f_voz_fin": 2186,
    "dura_f": 144
   },
   {
@@ -288,8 +294,8 @@
    "estilo": "soft, settled",
    "en": "That's as far as we can see from Earth.",
    "es": "Hasta ahí alcanzamos a ver desde la Tierra.",
-   "f_voz": 2205,
-   "f_voz_fin": 2256,
+   "f_voz": 2219,
+   "f_voz_fin": 2270,
    "dura_f": 51,
    "velocidad_de_montaje": 0.85
   },
@@ -301,8 +307,8 @@
    "estilo": "warm, smiling",
    "en": "We are small. And we are still part of it.",
    "es": "Somos pequeños. Y aun así somos parte de eso.",
-   "f_voz": 2264,
-   "f_voz_fin": 2347,
+   "f_voz": 2278,
+   "f_voz_fin": 2361,
    "dura_f": 83
   },
   {
@@ -313,8 +319,8 @@
    "estilo": "bright, curious",
    "en": "So which of those sizes could you actually feel?",
    "es": "¿Y cuál de esos tamaños pudiste sentir de verdad?",
-   "f_voz": 2355,
-   "f_voz_fin": 2425,
+   "f_voz": 2369,
+   "f_voz_fin": 2439,
    "dura_f": 70
   }
  ],
@@ -393,7 +399,7 @@
    "bloque": "B1",
    "f": [
     0,
-    765
+    772
    ],
    "tramos": [
     1,
@@ -440,8 +446,8 @@
   {
    "bloque": "B2",
    "f": [
-    765,
-    1425
+    772,
+    1440
    ],
    "tramos": [
     5,
@@ -481,8 +487,8 @@
   {
    "bloque": "B3",
    "f": [
-    1425,
-    1811
+    1440,
+    1826
    ],
    "tramos": [
     8,
@@ -518,8 +524,8 @@
   {
    "bloque": "B4",
    "f": [
-    1811,
-    2638
+    1826,
+    2652
    ],
    "tramos": [
     10,
@@ -574,7 +580,7 @@
     "no_cambia": "el diseño de los personajes: forma y proporciones; Tin y Tan conservan sus colores",
     "como": "doblez de la hoja, sin luz ni destello",
     "dura_f": 26,
-    "termina_f": 1895,
+    "termina_f": 1910,
     "nota": "el doblez dura 26 fotogramas (medido en la prueba: a 40 el rival perdía contraste)"
    },
    "cierre": "Tramo 13: plano final de ≈ 207 fotogramas desde que la última parada sale de cuadro (objetivo, no puerta). La hoja con su daño acumulado se aleja en una sola rampa hacia el tono plano; Tan lanza el lápiz y se pierde. La imagen no queda quieta y el sonido no calla; el silencio de voz de 6,9 s es escrito. Tin y Tan opacos hasta el último cuadro en que se ven. Sin texto ni tarjeta. Corte en movimiento."
@@ -585,7 +591,7 @@
    "n": 1,
    "f": [
     0,
-    154
+    159
    ],
    "bloque": "B1",
    "parada": "apertura",
@@ -605,8 +611,8 @@
   {
    "n": 2,
    "f": [
-    154,
-    411
+    159,
+    416
    ],
    "bloque": "B1",
    "parada": "1 Tierra",
@@ -630,8 +636,8 @@
   {
    "n": 3,
    "f": [
-    411,
-    535
+    416,
+    542
    ],
    "bloque": "B1",
    "parada": "paso 1 → 2 (Marte)",
@@ -655,8 +661,8 @@
   {
    "n": 4,
    "f": [
-    535,
-    765
+    542,
+    772
    ],
    "bloque": "B1",
    "parada": "2 Júpiter y 3 Sol",
@@ -679,8 +685,8 @@
   {
    "n": 5,
    "f": [
-    765,
-    992
+    772,
+    1007
    ],
    "bloque": "B2",
    "parada": "4 estrella gigante",
@@ -704,8 +710,8 @@
   {
    "n": 6,
    "f": [
-    992,
-    1236
+    1007,
+    1251
    ],
    "bloque": "B2",
    "parada": "5 heliopausa",
@@ -727,8 +733,8 @@
   {
    "n": 7,
    "f": [
-    1236,
-    1425
+    1251,
+    1440
    ],
    "bloque": "B2",
    "parada": "6 Nube de Oort",
@@ -750,8 +756,8 @@
   {
    "n": 8,
    "f": [
-    1425,
-    1645
+    1440,
+    1660
    ],
    "bloque": "B3",
    "parada": "7 Vía Láctea",
@@ -773,8 +779,8 @@
   {
    "n": 9,
    "f": [
-    1645,
-    1811
+    1660,
+    1826
    ],
    "bloque": "B3",
    "parada": "8 Grupo Local y 9 Laniakea",
@@ -795,8 +801,8 @@
   {
    "n": 10,
    "f": [
-    1811,
-    1986
+    1826,
+    2000
    ],
    "bloque": "B4",
    "parada": "10 universo observable (antes del remate)",
@@ -816,8 +822,8 @@
   {
    "n": 11,
    "f": [
-    1986,
-    2203
+    2000,
+    2217
    ],
    "bloque": "B4",
    "parada": "10 universo observable (remate)",
@@ -845,8 +851,8 @@
   {
    "n": 12,
    "f": [
-    2203,
-    2431
+    2217,
+    2445
    ],
    "bloque": "B4",
    "parada": "cierre con voz",
@@ -869,8 +875,8 @@
   {
    "n": 13,
    "f": [
-    2431,
-    2638
+    2445,
+    2652
    ],
    "bloque": "B4",
    "parada": "plano final",
@@ -970,7 +976,7 @@
     12,
     13
    ],
-   "como": "Un solo cruce, en f1869 (tramo 10): Tan dobla la hoja y Tin, Tan y el rival cambian de técnica a la vista cuando el canto de la hoja pasa por cada uno (de derecha a izquierda: rival, Tin, Tan, o el orden que dé su posición): entran como en la versión 1 (trazo de palitos con borde de tijera) y salen en trazo de cuaderno, sin cambiar de diseño: cabezas de la hoja clara, bufanda de Tan en trazo con su mostaza, lápiz de Tin limpio y rival en tinta oscura #2B2420 (el fucsia es solo de antes del cruce). Hipótesis que queda: que la doble línea se lea en movimiento y al 15 % de alto. Cada tramo nombra la técnica del mundo y de los personajes"
+   "como": "Un solo cruce, en f1884 (tramo 10): Tan dobla la hoja y Tin, Tan y el rival cambian de técnica a la vista cuando el canto de la hoja pasa por cada uno (de derecha a izquierda: rival, Tin, Tan, o el orden que dé su posición): entran como en la versión 1 (trazo de palitos con borde de tijera) y salen en trazo de cuaderno, sin cambiar de diseño: cabezas de la hoja clara, bufanda de Tan en trazo con su mostaza, lápiz de Tin limpio y rival en tinta oscura #2B2420 (el fucsia es solo de antes del cruce). Hipótesis que queda: que la doble línea se lea en movimiento y al 15 % de alto. Cada tramo nombra la técnica del mundo y de los personajes"
   },
   "A18": {
    "tramos": [
@@ -998,8 +1004,8 @@
    "clase": "real",
    "donde": "tramo 2, el del despegue",
    "f_objetivo": [
-    345,
-    405
+    350,
+    410
    ],
    "zona": "tercio superior derecho, lejos",
    "minimo_f": 45,
@@ -1010,30 +1016,30 @@
    "id": "E2",
    "que": "descapotable rojo con maniquí",
    "clase": "real",
-   "donde": "tramo 3, primero del tramo (f411–f471): el rival empuja a Tin",
+   "donde": "tramo 3, primero del tramo (f416–f477): el rival empuja a Tin",
    "f_objetivo": [
-    415,
-    461
+    420,
+    467
    ],
    "zona": "fondo, cruza de izquierda a derecha por debajo de la línea de vuelo, detrás de la acción",
    "minimo_f": 45,
    "tramo": 3,
-   "plano": "primero del tramo (f411–f471): el rival empuja a Tin"
+   "plano": "primero del tramo (f416–f477): el rival empuja a Tin"
   },
   {
    "id": "E3",
    "que": "camioneta angular con banderín genérico, dibujada a lápiz en estilo cuaderno",
    "clase": "broma",
-   "donde": "tramo 3, segundo y posterior del tramo (f471–f535): Tan recoloca y lanza la apuesta",
+   "donde": "tramo 3, segundo y posterior del tramo (f477–f542): Tan recoloca y lanza la apuesta",
    "f_objetivo": [
-    481,
-    529
+    487,
+    535
    ],
    "zona": "fondo, tercio inferior izquierdo, quieta sobre un Marte pequeño que pasa, detrás de la acción",
    "minimo_f": 45,
    "nota": "nunca foto; sin marca, logotipo, nombre ni lema; el banderín no lleva bandera de ningún país ni texto. Decisión del dueño del 2026-12-05 («Los dos»), orden sección 5.",
    "tramo": 3,
-   "plano": "segundo y posterior del tramo (f471–f535): Tan recoloca y lanza la apuesta"
+   "plano": "segundo y posterior del tramo (f477–f542): Tan recoloca y lanza la apuesta"
   }
  ],
  "guinos_reglas": "De fondo y de paso, detrás de la acción; sin voz, subtítulo ni tarjeta; sin marca, logotipo, nombre ni lema; ninguna persona real aparece ni se nombra; no reciben golpes; uno por plano; E2 y E3 nunca en el mismo plano; cada uno 45 fotogramas (1,5 s) o más a la vista; ninguno en f0–f7. Entran los tres por decisión del dueño (2026-12-05); el Motor relee su vigencia el 2026-12-10. Nunca en título, portada ni descripción.",
@@ -1115,7 +1121,7 @@
    "bloque": "B1",
    "f": [
     0,
-    765
+    772
    ],
    "titulo": "How Big Is the Sun Compared to Earth?",
    "portada": [
@@ -1127,7 +1133,7 @@
    "termina_en": "impacto: Júpiter vuelto un punto junto al Sol",
    "no_depende_de": "nada anterior: abre con la pregunta entera",
    "llamada_final": "video relacionado: el largo",
-   "firma": "apertura completa del largo; sale «dentro de la acción» en f765",
+   "firma": "apertura completa del largo; sale «dentro de la acción» en f772",
    "cifra_en_pantalla": null,
    "estado": "previsto"
   },
@@ -1135,8 +1141,8 @@
    "codigo": "TIN-EN-S-008",
    "bloque": "B2",
    "f": [
-    765,
-    1425
+    772,
+    1440
    ],
    "titulo": "Voyager 1: Where It Entered Interstellar Space",
    "portada": [
@@ -1148,7 +1154,7 @@
    "termina_en": "pregunta abierta: la nube a puntos y el rival en su tope",
    "no_depende_de": "NO SE SOSTIENE SOLO desde su primera línea de bloque; ver «suelto_empieza_en_linea» y «suelto_aviso»",
    "llamada_final": "video relacionado: el largo",
-   "firma": "dentro de la acción: en el aire en f765 y en f1425",
+   "firma": "dentro de la acción: en el aire en f772 y en f1440",
    "cifra_en_pantalla": null,
    "pendiente": "Decisión del Motor (2026-12-08, tras el aviso del Generador): no se corta. Un recorte que necesita explicación no sirve y la voz del largo no se toca por él. Motivo: «suelto_aviso».",
    "suelto_aviso": "La línea 6 («And the Sun? …without ever landing») no nombra el avión: «Same jet» queda apoyado solo en «landing». El avión se nombra en la línea 3. Con una sola línea antes la regla 1 (sin referencias hacia atrás) no queda cumplida del todo: lo decide el Motor antes de cortar; si no alcanza, este recorte no se corta.",
@@ -1158,8 +1164,8 @@
    "codigo": "TIN-EN-S-009",
    "bloque": "B3",
    "f": [
-    1425,
-    1811
+    1440,
+    1826
    ],
    "titulo": "How Big Is the Milky Way? Wider Than You Think",
    "portada": [
@@ -1171,7 +1177,7 @@
    "termina_en": "impacto: dos saltos en ráfaga",
    "no_depende_de": "NO SE SOSTIENE SOLO desde su primera línea de bloque; ver «suelto_empieza_en_linea» y «suelto_aviso»",
    "llamada_final": "video relacionado: el largo",
-   "firma": "dentro de la acción: en el aire en f1425 y en f1811",
+   "firma": "dentro de la acción: en el aire en f1440 y en f1826",
    "cifra_en_pantalla": null,
    "pendiente": "Decisión del Motor (2026-12-08, tras el aviso del Generador): no se corta. Un recorte que necesita explicación no sirve y la voz del largo no se toca por él. Motivo: «suelto_aviso».",
    "suelto_aviso": "La línea 12 habla de la nube y no de la sonda: «Then forget the probe» sigue sin referente. La sonda se nombra en la línea 10 (tramo 6), que ya es del recorte 008. Con una sola línea antes la regla 1 (sin referencias hacia atrás) no queda cumplida del todo: lo decide el Motor antes de cortar; si no alcanza, este recorte no se corta.",
@@ -1181,8 +1187,8 @@
    "codigo": "TIN-EN-S-010",
    "bloque": "B4",
    "f": [
-    1811,
-    2638
+    1826,
+    2652
    ],
    "titulo": "How Big Is the Universe If the Galaxy Is a Coin?",
    "portada": [
@@ -1194,7 +1200,7 @@
    "termina_en": "el cuadro vuelve al tono plano; corte en movimiento",
    "no_depende_de": "la moneda y la respuesta están en el mismo bloque; «Last jump» no necesita lo anterior, pero la pregunta de la línea 1 no se oye aquí",
    "llamada_final": "ninguna sobre el plano final; solo el video relacionado",
-   "firma": "entra «dentro de la acción» en f1811; cierre completo del largo",
+   "firma": "entra «dentro de la acción» en f1826; cierre completo del largo",
    "cifra_en_pantalla": "≈ 20 km",
    "titulo_nota": "Nuevo en la versión 2: el título de la v1 («Oldest Light in the Universe…») prometía algo que este bloque ya no da. Frase «how big is the universe» al inicio; revisar_titulo.py sin errores (2026-12-07). Sin demanda medida para esta redacción: la mide el Motor antes de publicar el recorte. PROVISIONAL (orden v1.2, sección 5b (Motor, 2026-12-08)): el Motor lo mide en el barrido del 2026-12-10 y los recortes no se publican antes.",
    "estado": "previsto"
@@ -1391,27 +1397,27 @@
   "fronteras_de_corte": [
    {
     "f": [
-     764,
-     765
+     771,
+     772
     ],
     "entre": "B1 y B2"
    },
    {
     "f": [
-     1424,
-     1425
+     1439,
+     1440
     ],
     "entre": "B2 y B3"
    },
    {
     "f": [
-     1810,
-     1811
+     1825,
+     1826
     ],
     "entre": "B3 y B4"
    }
   ],
-  "cruce_de_portal_f": 1869,
+  "cruce_de_portal_f": 1884,
   "sin_definir": [
    "Tamaño del rival al arrancar: el tramo 2 dice que «pierde un escalón» cuando la Tierra se siente y la versión 1 lo arrancaba en 1. Lo fijan el director creativo y el Creador antes de la medida en seco.",
    "El tramo 9 pide ráfaga de 12 golpes de imagen o más y la orden da dos golpes de pelea: el resto sale de colocaciones y saltos de escala (animación)."
@@ -1480,24 +1486,24 @@
   "fronteras": [
    {
     "f": [
-     764,
-     765
+     771,
+     772
     ],
     "corta": "fin del recorte 007 / inicio del 008",
     "gesto": "antes del corte Tin le pasa el lápiz a Tan a la vista y Tan lo lanza hacia adelante; en los dos fotogramas del corte el lápiz está en el aire; Tan lo atrapa y se lo pasa a Tin a la vista"
    },
    {
     "f": [
-     1424,
-     1425
+     1439,
+     1440
     ],
     "corta": "fin del 008 / inicio del 009",
     "gesto": "igual; el lanzamiento va después de que Tin termina de trazar la nube y antes del primer toque del combo"
    },
    {
     "f": [
-     1810,
-     1811
+     1825,
+     1826
     ],
     "corta": "fin del 009 / inicio del 010",
     "gesto": "igual; Tan lo atrapa y se lo queda hasta sacar la moneda con la otra mano. El 010 cierra con el lanzamiento completo del largo"
