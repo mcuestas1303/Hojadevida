@@ -336,7 +336,7 @@ export function banco2(m, ids = ['tin', 'tan', 'duda']) {
     for (const q of ids) { if (!G[q].pos.length) fuera(q); for (const kk of ['pos', 'pose', 'escala']) G[q][kk].sort((a, b) => a[0] - b[0]); pos(q, [N + 1, G[q].pos.at(-1)[1]]); pose(q, [N + 1, G[q].pose.at(-1)[1]]); }
     const cruces = []; for (const q of ids) for (const kk of ['pos', 'pose', 'escala']) { const t = G[q][kk]; for (let i = 1; i < t.length; i++) if (t[i][0] < t[i - 1][0]) cruces.push(`${q}.${kk}: f${t[i - 1][0]} y f${t[i][0]}`); }
     PLANOS.sort((a, b) => a[0] - b[0]); HECHOS.sort((a, b) => a[0] - b[0]);
-    const extra = (id, f) => { for (const fn of PREVIOS) fn(); let o = null; for (const e of EXTRAS) if (e.q === id && f >= e.f0 && f <= e.f1) { o = o || {}; if (e.calcos) o.calcos = e.calcos; if (e.arco) o.arco = e.arco; if (e.giro) o.giro = e.giro(f); if (e.grueso) o.grueso = e.grueso(f); if (e.papel) { o.papel = true; o.tinta = PAPELES.reduce((mx, fn) => Math.max(mx, Math.min(1, Math.max(0, fn(f)))), 0); } if (e.lapiz) o.lapiz = e.lapiz; } return o; };
+    const extra = (id, f) => { for (const fn of PREVIOS) fn(); let o = null; for (const e of EXTRAS) if (e.q === id && f >= e.f0 && f <= e.f1) { o = o || {}; if (e.calcos) o.calcos = e.calcos; if (e.arco) o.arco = e.arco; if (e.giro) o.giro = e.giro(f); if (e.grueso) o.grueso = e.grueso(f); if (e.papel) { o.papel = true; o.tinta = PAPELES.reduce((mx, fn) => Math.max(mx, Math.min(1, Math.max(0, fn(f)))), 0); } if (e.lapiz) o.lapiz = e.lapiz; if (e.boceto) o.boceto = Math.floor(f / 3); } return o; };
     const peleaFin = Math.max(...registro.filter(r => r.k).map(r => r.k + 60), 0), k0 = Math.min(...registro.filter(r => r.k).map(r => r.k));
     const sosten = (id, f) => (f >= k0 - 16 && f <= peleaFin && !(SUELTOS[id] !== undefined && f >= SUELTOS[id])) ? Math.floor(f / 2) * 2 : f;
     const camara = (f, cam) => {
@@ -500,6 +500,22 @@ export function banco2(m, ids = ['tin', 'tan', 'duda']) {
     malla.visible = false; CADA.push(f => { const o = Math.min(1, Math.max(0, op(f))); malla.visible = o > 0.001; malla.material.opacity = o; if (mueve && z !== null) { const [dx, dy] = mueve(f); malla.position.set(dx, 60 + dy, z); } });
     return malla;
   };
+  // cruce de portal (A17, dueño 2026-12-04; orden v1.2 del piloto): la hoja del cuaderno se dobla sobre el mundo de f0 a f1, de derecha a izquierda,
+  // y cada personaje cambia de técnica en el fotograma en que el canto de la hoja pasa por él: antes, recorte con borde de tijera; después, trazo de
+  // cuaderno (doble línea de lápiz). El diseño no cambia. Sin luz ni destello: es papel. `xs`: x del canto en f0 y en f1 (unidades del mundo).
+  const cruce = (f0, f1, { xs, color = '#F3E9D2', z = -1.9, sombra = '#6B5A3E' } = {}) => {
+    const { THREE, escena } = m, canto = f => xs[0] + (xs[1] - xs[0]) * Math.min(1, Math.max(0, (f - f0) / (f1 - f0)));
+    papel({ color, z, op: f => f >= f0 ? 1 : 0, mueve: f => [f > f1 ? 0 : canto(f) + 450, 0] });          // pasado el cruce la hoja queda centrada y lo cubre todo, también en plano abierto
+    const tira = new THREE.Mesh(new THREE.PlaneGeometry(0.45, 900), new THREE.MeshBasicMaterial({ color: sombra, transparent: true, opacity: 0.38, depthWrite: false, toneMapped: false, fog: false }));
+    tira.visible = false; escena.add(tira); CADA.push(f => { tira.visible = f >= f0 && f <= f1 + 6; tira.position.set(canto(f) + 0.22, 60, z + 0.01); tira.material.opacity = 0.38 * (f <= f1 ? 1 : 1 - (f - f1) / 6); });
+    const pasa = {};
+    for (const q of ids) {
+      const tp = [...G[q].pos].sort((a, b) => a[0] - b[0]); let fq = f1; for (let f = f0; f <= f1; f++) if (canto(f) <= pista(tp, f)[0]) { fq = f; break; }
+      pasa[q] = fq; for (const e of EXTRAS) if (e.q === q && e.papel && e.f1 >= fq) e.f1 = fq - 1;
+      EXTRAS.push({ q, f0: fq, f1: 1e9, boceto: true });
+    }
+    registro.push({ accion: 'cruce', f0, f1, pasa }); return { fin: f1, pasa };
+  };
   const relevo = (f0, f1) => RELEVOS.push([f0, f1]), salida = (q, f0, f1) => SALIDAS.push({ q, f0, f1 });
   // ------------------------------------------------------------ banco de poses como datos y ciclos (espera con respiración, vuelo, escucha)
   const CICLOS = {};
@@ -517,5 +533,5 @@ export function banco2(m, ids = ['tin', 'tan', 'duda']) {
     for (let f = f0 + desfase + T / 2, i = 1; f <= f1; f += T / 2, i++) pose(q, [Math.round(f), i % 2 ? alto : a, 'io']);
     ultimo[q] = Math.max(ultimo[q], f1); fin = Math.max(fin, f1); registro.push({ accion: 'ciclo', q, id, f0, f1, periodo: T, amplitud: amp });
   };
-  return { G, Z2, coloca, fuera, jab, toque, agarra, ganchoAscendente, consecuencia, cerrar, plano, c, estados: est, lugar, ultimo, registro, avisos, MEDIDAS2, lapiz, relevo, salida, crece, lamina, gesto, espacio, estela, lapizSuelto, papel, pista, personajes, banco, ciclo };
+  return { G, Z2, coloca, fuera, jab, toque, agarra, ganchoAscendente, consecuencia, cerrar, plano, c, estados: est, lugar, ultimo, registro, avisos, MEDIDAS2, lapiz, relevo, salida, crece, lamina, gesto, espacio, estela, lapizSuelto, papel, pista, personajes, banco, ciclo, cruce };
 }

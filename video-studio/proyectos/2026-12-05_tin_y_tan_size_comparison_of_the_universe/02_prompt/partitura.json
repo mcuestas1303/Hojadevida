@@ -11,13 +11,17 @@
  "cruce_de_portal_f": 1740,
  "cruce_de_portal": {
   "tramo": 10,
-  "de": "real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón; Tin, Tan y el rival como recortes de cartón",
-  "a": "cuaderno dibujado: mundo a lápiz sobre la hoja; Tin, Tan y el rival en trazo de cuaderno, con el mismo diseño, colores y proporciones",
+  "de": "real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón que Tan saca; Tin, Tan y el rival como en la versión 1, sin tocar: trazo de palitos con borde de tijera (recorte blanco fino alrededor)",
+  "a": "cuaderno dibujado: mundo a lápiz sobre la hoja; Tin, Tan y el rival en trazo de cuaderno: la misma figura sin borde de tijera, a lápiz sobre la hoja, con doble línea que tiembla un poco; mismo diseño (forma, colores, proporciones, cabezas). Hipótesis: técnica en prueba en el motor, pendiente del visto bueno del Creador de personajes y de verla al 18 % de alto",
   "quienes_cruzan_a_la_vista": [
+   "rival",
    "tin",
-   "tan",
-   "rival"
+   "tan"
   ],
+  "orden": "el que dé su posición: la hoja se dobla de derecha a izquierda y cada uno cambia cuando el canto pasa por él",
+  "personajes_antes": "como en la versión 1, sin tocar: trazo de palitos con borde de tijera",
+  "personajes_despues": "trazo de cuaderno: sin borde de tijera, a lápiz, doble línea que tiembla un poco",
+  "estado_del_trazo_de_cuaderno": "hipótesis: en prueba en el motor; pendiente del visto bueno del Creador de personajes y de verlo al 18 % de alto",
   "cambia": "cómo están dibujados el mundo y los personajes",
   "no_cambia": "el diseño de los personajes: forma, colores y proporciones",
   "como": "doblez de la hoja, sin luz ni destello",
@@ -100,7 +104,7 @@
     12,
     13
    ],
-   "como": "Un solo cruce, en f1740 (tramo 10): Tan dobla la hoja y Tin, Tan y el rival cruzan a la vista: entran como recortes de cartón sobre fondo real y salen en trazo de cuaderno, sin cambiar de diseño. Cada tramo nombra la técnica del mundo y de los personajes"
+   "como": "Un solo cruce, en f1740 (tramo 10): Tan dobla la hoja y Tin, Tan y el rival cambian de técnica a la vista cuando el canto de la hoja pasa por cada uno (de derecha a izquierda: rival, Tin, Tan, o el orden que dé su posición): entran como en la versión 1 (trazo de palitos con borde de tijera) y salen en trazo de cuaderno, sin cambiar de diseño. El trazo de cuaderno es hipótesis pendiente del Creador. Cada tramo nombra la técnica del mundo y de los personajes"
   },
   "A18": {
    "tramos": [
@@ -263,7 +267,7 @@
     "GES-tan-E09-3 (pregunta con la mano abierta hacia cámara)"
    ],
    "sujeto_alto_pct": 50,
-   "tecnica": "real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón; Tin, Tan y el rival como recortes de cartón",
+   "tecnica": "real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón que Tan saca; Tin, Tan y el rival como en la versión 1, sin tocar: trazo de palitos con borde de tijera (recorte blanco fino alrededor)",
    "pedidos_canal": [
     "A16",
     "A17",
@@ -330,7 +334,7 @@
     "GES-tin-E02-4 (rebote y torso hacia el objeto)"
    ],
    "sujeto_alto_pct": 38,
-   "tecnica": "real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón; Tin, Tan y el rival como recortes de cartón",
+   "tecnica": "real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón que Tan saca; Tin, Tan y el rival como en la versión 1, sin tocar: trazo de palitos con borde de tijera (recorte blanco fino alrededor)",
    "pedidos_canal": [
     "A7",
     "A16",
@@ -388,7 +392,7 @@
     "rival empuja a Tin en vuelo (el banco lo tiene contra Tan y de pie)"
    ],
    "sujeto_alto_pct": 35,
-   "tecnica": "real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón; Tin, Tan y el rival como recortes de cartón",
+   "tecnica": "real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón que Tan saca; Tin, Tan y el rival como en la versión 1, sin tocar: trazo de palitos con borde de tijera (recorte blanco fino alrededor)",
    "pedidos_canal": [
     "A7",
     "A16",
@@ -458,7 +462,7 @@
     "llamas y humo del Sol sobre lámina, legibles en un celular"
    ],
    "sujeto_alto_pct": 35,
-   "tecnica": "real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón; Tin, Tan y el rival como recortes de cartón",
+   "tecnica": "real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón que Tan saca; Tin, Tan y el rival como en la versión 1, sin tocar: trazo de palitos con borde de tijera (recorte blanco fino alrededor)",
    "pedidos_canal": [
     "A4",
     "A7",
@@ -530,7 +534,7 @@
     "llamas y humo de la estrella sobre lámina"
    ],
    "sujeto_alto_pct": 50,
-   "tecnica": "real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón; Tin, Tan y el rival como recortes de cartón",
+   "tecnica": "real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón que Tan saca; Tin, Tan y el rival como en la versión 1, sin tocar: trazo de palitos con borde de tijera (recorte blanco fino alrededor)",
    "pedidos_canal": [
     "A4",
     "A6",
@@ -597,7 +601,7 @@
    ],
    "gesto_falta_en_el_banco": [],
    "sujeto_alto_pct": 40,
-   "tecnica": "real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón; Tin, Tan y el rival como recortes de cartón",
+   "tecnica": "real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón que Tan saca; Tin, Tan y el rival como en la versión 1, sin tocar: trazo de palitos con borde de tijera (recorte blanco fino alrededor)",
    "pedidos_canal": [
     "A7",
     "A16",
@@ -663,7 +667,7 @@
     "rival en 1,5"
    ],
    "sujeto_alto_pct": 20,
-   "tecnica": "real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón; Tin, Tan y el rival como recortes de cartón",
+   "tecnica": "real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón que Tan saca; Tin, Tan y el rival como en la versión 1, sin tocar: trazo de palitos con borde de tijera (recorte blanco fino alrededor)",
    "pedidos_canal": [
     "A4",
     "A16",
@@ -730,7 +734,7 @@
     "GES-tin-E08-4 (puño arriba tras el combo)"
    ],
    "sujeto_alto_pct": 42,
-   "tecnica": "real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón; Tin, Tan y el rival como recortes de cartón",
+   "tecnica": "real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón que Tan saca; Tin, Tan y el rival como en la versión 1, sin tocar: trazo de palitos con borde de tijera (recorte blanco fino alrededor)",
    "pedidos_canal": [
     "A7",
     "A16",
@@ -788,7 +792,7 @@
    ],
    "gesto_falta_en_el_banco": [],
    "sujeto_alto_pct": 35,
-   "tecnica": "real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón; Tin, Tan y el rival como recortes de cartón",
+   "tecnica": "real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón que Tan saca; Tin, Tan y el rival como en la versión 1, sin tocar: trazo de palitos con borde de tijera (recorte blanco fino alrededor)",
    "pedidos_canal": [
     "A7",
     "A16",
@@ -847,11 +851,11 @@
     "GES-tan-E10-3 con la moneda dibujada en la mano abierta",
     "rival quieto en ≈ 1,25, atrás",
     "cruce de técnica por doblez de la hoja (el portal no está construido)",
-    "Tin, Tan y el rival en dos técnicas con el mismo diseño: recorte de cartón y trazo de cuaderno",
+    "Tin, Tan y el rival en trazo de cuaderno (sin borde de tijera, doble línea que tiembla), con el mismo diseño: en prueba en el motor, falta el visto bueno del Creador y verla al 18 % de alto",
     "la transición de los tres al cruzar el doblez"
    ],
    "sujeto_alto_pct": 55,
-   "tecnica": "hasta f1740, real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón; Tin, Tan y el rival como recortes de cartón. En f1740 los tres cruzan a la vista el doblez de la hoja. Desde ahí, cuaderno dibujado: mundo a lápiz sobre la hoja; Tin, Tan y el rival en trazo de cuaderno, con el mismo diseño, colores y proporciones",
+   "tecnica": "hasta f1740, real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón que Tan saca; Tin, Tan y el rival como en la versión 1, sin tocar: trazo de palitos con borde de tijera (recorte blanco fino alrededor). En f1740 la hoja se dobla de derecha a izquierda y cada uno cambia de técnica a la vista cuando el canto pasa por él. Desde ahí, cuaderno dibujado: mundo a lápiz sobre la hoja; Tin, Tan y el rival en trazo de cuaderno: la misma figura sin borde de tijera, a lápiz sobre la hoja, con doble línea que tiembla un poco; mismo diseño (forma, colores, proporciones, cabezas). Hipótesis: técnica en prueba en el motor, pendiente del visto bueno del Creador de personajes y de verla al 18 % de alto",
    "pedidos_canal": [
     "A16",
     "A17",
@@ -916,7 +920,7 @@
     52
    ],
    "sujeto_alto_nota": "primero abierto al 18 % (el remate, la escala, la cifra y la caminata); después la reacción de Tin y Tan al 52 %, durante el silencio de voz que sigue a la cifra",
-   "tecnica": "cuaderno dibujado: mundo a lápiz sobre la hoja; Tin, Tan y el rival en trazo de cuaderno, con el mismo diseño, colores y proporciones",
+   "tecnica": "cuaderno dibujado: mundo a lápiz sobre la hoja; Tin, Tan y el rival en trazo de cuaderno: la misma figura sin borde de tijera, a lápiz sobre la hoja, con doble línea que tiembla un poco; mismo diseño (forma, colores, proporciones, cabezas). Hipótesis: técnica en prueba en el motor, pendiente del visto bueno del Creador de personajes y de verla al 18 % de alto",
    "pedidos_canal": [
     "A5",
     "A6",
@@ -991,7 +995,7 @@
     "GES-tin-E31-3 y GES-tan-E31-3 (la misma pose desfasada 2 a 3 fotogramas, hombro con hombro)"
    ],
    "sujeto_alto_pct": 50,
-   "tecnica": "cuaderno dibujado: mundo a lápiz sobre la hoja; Tin, Tan y el rival en trazo de cuaderno, con el mismo diseño, colores y proporciones",
+   "tecnica": "cuaderno dibujado: mundo a lápiz sobre la hoja; Tin, Tan y el rival en trazo de cuaderno: la misma figura sin borde de tijera, a lápiz sobre la hoja, con doble línea que tiembla un poco; mismo diseño (forma, colores, proporciones, cabezas). Hipótesis: técnica en prueba en el motor, pendiente del visto bueno del Creador de personajes y de verla al 18 % de alto",
    "pedidos_canal": [
     "A8",
     "A16",
@@ -1043,7 +1047,7 @@
     "la hoja con su daño visible durante la rampa de alejamiento"
    ],
    "sujeto_alto_pct": 15,
-   "tecnica": "cuaderno dibujado: mundo a lápiz sobre la hoja; Tin, Tan y el rival en trazo de cuaderno, con el mismo diseño, colores y proporciones",
+   "tecnica": "cuaderno dibujado: mundo a lápiz sobre la hoja; Tin, Tan y el rival en trazo de cuaderno: la misma figura sin borde de tijera, a lápiz sobre la hoja, con doble línea que tiembla un poco; mismo diseño (forma, colores, proporciones, cabezas). Hipótesis: técnica en prueba en el motor, pendiente del visto bueno del Creador de personajes y de verla al 18 % de alto",
    "pedidos_canal": [
     "A8",
     "A16",

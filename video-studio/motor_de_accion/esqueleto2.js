@@ -45,7 +45,8 @@ export function instalar({ THREE, escena, personajes, U, LIENZO, CAD, C, IMG }) 
 
     p.dibujar2 = function (pose, mira, cabeza, borron, opaco = 1, extra = null) {
       const g = this.cx, pr = this.pr, e = esqueleto2(pr, pose, mira);
-      const tinta = this.id === 'duda' ? (C.rival || C.linea) : C.linea;
+      const lapizOscuro = extra && extra.boceto !== undefined && extra.boceto !== null;          // sobre la hoja clara la línea clara de la paleta de noche no se ve (prueba del 2026-12-08): el lápiz es oscuro
+      const tinta = this.id === 'duda' ? (C.rival || C.linea) : (lapizOscuro ? '#2B2420' : C.linea);
       g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, LIENZO, LIENZO);
       const est = pose.est || 1;
       if (est !== 1) {                                             // estirar o aplastar a lo largo del eje cadera → cuello, con el pie más bajo fijo
@@ -53,8 +54,10 @@ export function instalar({ THREE, escena, personajes, U, LIENZO, CAD, C, IMG }) 
         g.translate(cx0, cy0); g.rotate(ax); g.scale(1 / Math.sqrt(est), est); g.rotate(-ax); g.translate(-cx0, -cy0);
       }
       if (pose.apl) { const cy0 = CAD[1] + e.bajo * U; g.translate(CAD[0], cy0); g.scale(1 + 0.45 * pose.apl, 1 - 0.55 * pose.apl); g.translate(-CAD[0], -cy0); }
-      const px = q => [CAD[0] + q[0] * U, CAD[1] + q[1] * U];
-      const pluma = (alfa, grosor = pr.g) => { g.globalAlpha = alfa; g.strokeStyle = tinta; g.fillStyle = tinta; g.lineWidth = grosor * U * ((extra && extra.grueso) || 1); g.lineCap = 'round'; g.lineJoin = 'round'; };
+      const boceto = extra && extra.boceto !== undefined && extra.boceto !== null;          // segunda técnica (A17): trazo de cuaderno, a lápiz, con doble línea que tiembla cada 3 fotogramas
+      let ox = 0, oy = 0, pasada = 1;
+      const px = q => [CAD[0] + q[0] * U + ox, CAD[1] + q[1] * U + oy];
+      const pluma = (alfa, grosor = pr.g) => { g.globalAlpha = alfa; g.strokeStyle = tinta; g.fillStyle = tinta; g.lineWidth = grosor * U * ((extra && extra.grueso) || 1) * (boceto ? 0.82 : 1); g.globalAlpha = alfa * pasada; g.lineCap = 'round'; g.lineJoin = 'round'; };
       const traza = (pts, alfa) => { pluma(alfa); g.beginPath(); pts.forEach((q, i) => { const w = px(q); i ? g.lineTo(w[0], w[1]) : g.moveTo(w[0], w[1]); }); g.stroke(); };
       const columna = (es, alfa) => {                              // el torso, en curva: pasa por el punto medio
         pluma(alfa); const a = px(es.cadera), m = px(es.medio), b = px(es.cuello), k = [2 * m[0] - (a[0] + b[0]) / 2, 2 * m[1] - (a[1] + b[1]) / 2];
@@ -86,6 +89,10 @@ export function instalar({ THREE, escena, personajes, U, LIENZO, CAD, C, IMG }) 
         g.quadraticCurveTo(m[0], m[1], q1[0], q1[1]); g.lineTo(c1[0], c1[1]); g.closePath(); g.fill();
         for (const u of [0.4, 0.72]) { g.globalAlpha = 0.2 + 0.2 * u; g.lineWidth = pr.g * U; g.beginPath(); g.moveTo(c0[0] + (c1[0] - c0[0]) * u, c0[1] + (c1[1] - c0[1]) * u); g.lineTo(q0[0] + (q1[0] - q0[0]) * u, q0[1] + (q1[1] - q0[1]) * u); g.stroke(); }
       };
+      if (boceto) {          // pasada de abajo: la misma figura, corrida 2–3 px y más clara (la línea repasada del lápiz)
+        const s = extra.boceto * 1.0; ox = Math.sin(s * 12.9898) * 2.6; oy = Math.cos(s * 78.233) * 2.6; pasada = 0.42;
+        for (const k of ['lB', 'aB', 'lF', 'aF']) miembro(e, k, opaco); columna(e, opaco); ox = oy = 0; pasada = 0.92;
+      }
       for (const k of ['lB', 'aB']) { arco(k); miembro(e, k, opaco); }
       columna(e, opaco);
       const im = IMG[cabeza], q = px(e.cabeza), s = pr.sprite;
