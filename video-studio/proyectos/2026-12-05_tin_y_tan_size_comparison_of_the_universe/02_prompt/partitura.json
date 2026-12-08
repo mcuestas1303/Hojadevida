@@ -720,6 +720,7 @@
     "llamas y humo de la estrella sobre lámina"
    ],
    "sujeto_alto_pct": 50,
+   "sujeto_alto_nota": "excepción aceptada por el Motor: el alto del sujeto en el tramo mide 47 % de mediana; la reacción va al 50–52 % y la apertura al 38 % es para que entre la estrella",
    "guinos": [],
    "rival_tamano": "de_su_tamano (≈ 1,25) → crecido (≈ 1,4)",
    "tecnica": "real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón que Tan saca; Tin, Tan y el rival como en la versión 1, sin tocar: trazo de palitos con borde de tijera (recorte blanco fino alrededor)",
@@ -890,8 +891,22 @@
     "ESC-rival-tope"
    ],
    "gesto_falta_en_el_banco": [
-    "humo de tinta lento del rival en su tope"
+    "humo de tinta lento del rival en su tope",
+    "Tin erguido trazando (torso 0–10°, brazo del lápiz al frente a la altura del hombro); sustituye a GES-tin-E14-2, que tiene el torso a 72°",
+    "Tin erguido con el lápiz en alto (mismo torso, brazo a unos 45° sobre la horizontal); sustituye a GES-tin-E14-2-levanta",
+    "Tan erguida mirando al rival (torso 0–5°, brazos abajo separados unos 15°, bufanda a plomo); sustituye a POS-vuelo-mira después de f1300"
    ],
+   "cuerpos": {
+    "decision": "erguidos desde f1300 hasta el fin del tramo",
+    "razon": "el cuerpo tendido es el vuelo desde el tramo 3 y se lee «siguen viajando»; el freno se lee como paso de horizontal a vertical, que es lo que se distingue con la cabeza a 35 px de radio",
+    "mientras_tanto": "Tan sostiene POS-vuelo-frena hasta f1440; POS-vuelo-mira no se usa después de f1300",
+    "poses_nuevas": [
+     "Tin erguido trazando (torso 0–10°, brazo del lápiz al frente a la altura del hombro); sustituye a GES-tin-E14-2, que tiene el torso a 72°",
+     "Tin erguido con el lápiz en alto (mismo torso, brazo a unos 45° sobre la horizontal); sustituye a GES-tin-E14-2-levanta",
+     "Tan erguida mirando al rival (torso 0–5°, brazos abajo separados unos 15°, bufanda a plomo); sustituye a POS-vuelo-mira después de f1300"
+    ],
+    "estado": "hipótesis hasta verlas en hoja"
+   },
    "sujeto_alto_pct": 20,
    "guinos": [],
    "rival_tamano": "crecido (≈ 1,4) → 1,5, su tope, solo aquí",
