@@ -76,3 +76,19 @@ Hojas redibujadas: `hoja_remate_cuaderno.jpg`, `hoja_e14_vuelo.jpg` (la última 
 **Límite medido de las caras:** `suspenso` y `sorpresa_suave` se distinguen con la cabeza a ≈ 90 px de radio y **no** a
 ≈ 35 px, que es el tamaño del tramo 7, donde se usa `suspenso`. A ese tamaño la emoción la lleva la pose, no la cara.
 No se cambió el dibujo de las caras: son las que aprobó el dueño.
+
+## Tramo 7 erguidos y triunfo retocado (2026-12-08, pedido de Producción)
+
+El director creativo decidió cuerpos erguidos de f1300 a f1440: tendidos se lee «siguen viajando» y, con la cabeza a
+≈ 35 px, lo que distingue el freno es pasar de horizontal a vertical. Hoja: `hoja_tramo7_erguidos.jpg`, dibujada **como
+las dibuja hoy el motor** (largo de brazo 1, mano cerrada), con miniatura al tamaño del tramo.
+
+| Entrada | Qué es | Límite |
+|---|---|---|
+| `GES-tin-E14-2-erguido` | Tin de pie en el aire, brazo del lápiz al frente a la altura del hombro, el otro pegado | Ninguno visto en hoja |
+| `GES-tin-E14-2-erguido-levanta` | El lápiz en alto y se queda | **No llega a los 45° pedidos:** con largo 1 el brazo cruza la cara. Sube ≈ 20° y el lápiz queda de punta hacia arriba. En miniatura la diferencia con la anterior es pequeña |
+| `GES-tan-E14-2-erguida` | Tan de pie mirando al rival, brazos abajo separados 15° | La bufanda a plomo la pone el guion, no la pose |
+| `GES-tan-E08-4`, `GES-tin-E08-4` | Brazo del puño a `[128, 128]` | Antes, con largo 1, el puño quedaba pegado al borde de la cara |
+
+Sin tocar: `GES-tin-E02-4` cruza la cara con el lápiz a largo 1 (el guion usa la `4b`, que no la cruza).
+Nada de esto está visto en movimiento.
