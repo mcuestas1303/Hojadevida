@@ -307,6 +307,7 @@
   "personajes_congelados_s": 1.5,
   "golpes_10s_rafaga": 12,
   "golpes_10s_respiro": null,
+  "golpes_definicion": "desde el 2026-12-08 partitura_medida.py cuenta cambios de imagen (golpe, corte, lámina, entrada o salida, objeto, gesto de cuerpo entero), no solo golpes de pelea; mediana 3 y ráfaga 12 son de la orden y de la definición anterior; por tramo, golpes_10s es el mínimo, como estaba; los frenos se comprueban con ventana_quieta (fotogramas seguidos sin ningún cambio de imagen) y comparando con los dos tramos vecinos",
   "golpes_10s_mediana": 3,
   "ventanas_10s_sin_golpe_pct": 50,
   "sonido_callado_pct": 5,
@@ -341,6 +342,7 @@
    "intensidad": 3,
    "ritmo": "sostiene",
    "golpes_10s": 3,
+   "golpes_10s_medido_guion_v2": 11.3,
    "voz": {
     "quien": "tan",
     "texto": "If our galaxy fit in your hand, how big is everything we can see?",
@@ -407,6 +409,7 @@
    "intensidad": 4,
    "ritmo": "acelera",
    "golpes_10s": 4,
+   "golpes_10s_medido_guion_v2": 16.3,
    "voz": [
     {
      "quien": "tan",
@@ -493,6 +496,7 @@
    "intensidad": 3,
    "ritmo": "sostiene",
    "golpes_10s": 4,
+   "golpes_10s_medido_guion_v2": 33.3,
    "voz": {
     "quien": "tan",
     "texto": "Same jet, bigger planet: days or weeks? Place your bet.",
@@ -567,6 +571,7 @@
    "intensidad": 4,
    "ritmo": "acelera",
    "golpes_10s": 4,
+   "golpes_10s_medido_guion_v2": 18.3,
    "voz": [
     {
      "quien": "tin",
@@ -655,6 +660,12 @@
    "intensidad": 4,
    "ritmo": "frena",
    "golpes_10s": 3,
+   "golpes_10s_medido_guion_v2": 30.6,
+   "ventana_quieta": [
+    930,
+    990
+   ],
+   "ventana_quieta_razon": "Sostener después de la ruptura: el rival ya creció y Tan dice que no vivirías para terminar la vuelta. Dos segundos sin nada nuevo para que la sorpresa se entienda; solo siguen el humo y la onda que se apaga. El segundo toque de Tan va después de f990",
    "voz": [
     {
      "quien": "tin",
@@ -746,6 +757,7 @@
    "intensidad": 3,
    "ritmo": "sostiene",
    "golpes_10s": 4,
+   "golpes_10s_medido_guion_v2": 14.8,
    "voz": [
     {
      "quien": "tin",
@@ -824,6 +836,12 @@
    "intensidad": 2,
    "ritmo": "frena",
    "golpes_10s": 0,
+   "golpes_10s_medido_guion_v2": 11.1,
+   "ventana_quieta": [
+    1380,
+    1440
+   ],
+   "ventana_quieta_razon": "El fondo de la curva: Tin ya levantó el lápiz, Tan ya se enderezó y el rival ya está en su tope. Dos segundos, sobre «Nobody has ever seen it», en los que nada entra ni arranca: solo el vuelo y el humo que ya estaban. Es el contraste que hace que el tramo 8 se sienta como subida",
    "voz": [
     {
      "quien": "tin",
@@ -863,7 +881,8 @@
     "POS-vuelo-mira",
     "GES-tin-E14-2",
     "GES-tin-E14-2-levanta",
-    "ESC-rival-tope"
+    "ESC-rival-tope",
+    "POS-vuelo-frena"
    ],
    "gesto_solo_visto_en_hoja": [
     "GES-tin-E14-2",
@@ -909,6 +928,7 @@
    "intensidad": 4,
    "ritmo": "acelera",
    "golpes_10s": 6,
+   "golpes_10s_medido_guion_v2": 20.5,
    "voz": [
     {
      "quien": "tin",
@@ -992,6 +1012,7 @@
    "intensidad": 4,
    "ritmo": "acelera",
    "golpes_10s": 13,
+   "golpes_10s_medido_guion_v2": 27.1,
    "voz": {
     "quien": "tin",
     "texto": "Past our neighbors, the Local Group; then Laniakea, the supercluster around us.",
@@ -1058,6 +1079,12 @@
    "intensidad": 3,
    "ritmo": "frena",
    "golpes_10s": 2,
+   "golpes_10s_medido_guion_v2": 12.1,
+   "ventana_quieta": [
+    1970,
+    2000
+   ],
+   "ventana_quieta_razon": "El segundo antes del remate: el doblez ya terminó (f1910) y la moneda ya está en la mano; mientras Tan termina «is our galaxy» nada cambia. La carga del remate arranca después, dentro del silencio total (f2000–f2012), para que el golpe tenga anticipación",
    "voz": {
     "quien": "tan",
     "texto": "Last jump. Subscribe, then hold out your hand: this coin is our galaxy.",
@@ -1101,7 +1128,17 @@
    "sujeto_alto_pct": 55,
    "guinos": [],
    "rival_tamano": "de_su_tamano (≈ 1,25)",
-   "tecnica": "hasta f1884, real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón que Tan saca; Tin, Tan y el rival como en la versión 1, sin tocar: trazo de palitos con borde de tijera (recorte blanco fino alrededor). En f1884 la hoja se dobla de derecha a izquierda y cada uno cambia de técnica a la vista cuando el canto pasa por él. Desde ahí, cuaderno dibujado: mundo a lápiz sobre la hoja; Tin, Tan y el rival en trazo de cuaderno: la misma figura sin borde de tijera, a lápiz sobre la hoja, con doble línea que tiembla un poco; mismo diseño (forma, proporciones); cabezas de la hoja clara (contorno de tinta, visera y lentes visibles), no las de noche; la bufanda de Tan también en trazo de cuaderno, con contorno de tinta y su mostaza; el lápiz de Tin queda limpio; el rival en tinta oscura #2B2420 sobre la hoja clara, como dice su ficha (el fucsia es solo de antes del cruce). El cuerpo en trazo de cuaderno tiene el visto bueno del Creador de personajes; queda como hipótesis solo que la doble línea se lea en movimiento y al 15 % de alto",
+   "tecnica": "hasta f1884, real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón que Tan saca; Tin, Tan y el rival como en la versión 1, sin tocar: trazo de palitos con borde de tijera (recorte blanco fino alrededor). En f1884 la hoja se dobla de derecha a izquierda y cada uno cambia de técnica a la vista cuando el canto pasa por él. Desde ahí, cuaderno dibujado: mundo a lápiz sobre la hoja; Tin, Tan y el rival en trazo de cuaderno: la misma figura sin borde de tijera, a lápiz sobre la hoja, con doble línea que tiembla un poco; mismo diseño (forma, proporciones); cabezas de la hoja clara (contorno de tinta, visera y lentes visibles), no las de noche; la bufanda de Tan también en trazo de cuaderno, con contorno de tinta y su mostaza; el lápiz de Tin queda limpio; el rival en tinta oscura #2B2420 sobre la hoja clara, como dice su ficha (el fucsia es solo de antes del cruce). El cuerpo en trazo de cuaderno tiene el visto bueno del Creador de personajes; queda como hipótesis solo que la doble línea se lea en movimiento y al 15 % de alto. Pliegue: raya vertical punteada y tenue al margen izquierdo, donde terminó el doblez",
+   "pliegue": {
+    "que": "raya vertical punteada, tenue, donde terminó el doblez",
+    "donde": "margen izquierdo de la hoja",
+    "comunica": "la hoja se dobló y no se vuelve atrás; daño que se queda (A8)",
+    "condiciones": [
+     "más tenue que los personajes y que la cifra",
+     "no cruza la cifra, la moneda, el recorrido ni los subtítulos",
+     "quieta después del doblez"
+    ]
+   },
    "pedidos_canal": [
     "A16",
     "A17",
@@ -1133,6 +1170,12 @@
    "intensidad": 5,
    "ritmo": "frena casi a cero",
    "golpes_10s": 2,
+   "golpes_10s_medido_guion_v2": 22.1,
+   "ventana_quieta": [
+    2130,
+    2187
+   ],
+   "ventana_quieta_razon": "El «frena casi a cero» de la partitura: la cifra ya entró y el caminante ya anda; hasta el corte al plano de reacción no entra ni arranca nada, para que la respuesta se asimile (ficha E05: pausa después de la cifra, no cortar antes de que se entienda). Los fotogramas exactos se afinan con el tiempo de la palabra «kilometers» en la toma; la ventana no baja de 45 fotogramas",
    "voz": {
     "quien": "tin",
     "texto": "Everything we can see: about twenty kilometers. Almost four hours on foot.",
@@ -1178,13 +1221,14 @@
     "la marcha del caminante en movimiento (caminante_1 a caminante_4 existen; en la práctica son dos claves)"
    ],
    "sujeto_alto_pct": [
+    40,
     18,
     52
    ],
-   "sujeto_alto_nota": "primero abierto al 18 % (el remate, la escala, la cifra y la caminata); después la reacción de Tin y Tan al 52 %, durante el silencio de voz que sigue a la cifra",
+   "sujeto_alto_nota": "en orden: 40 % en el remate (f2012, plano de acción, hasta que Tan apoya la moneda en f2034–f2043); 18 % en el plano abierto de la escala, la cifra y la caminata (durante la línea 17); 52 % en la reacción de Tin y Tan (últimos 30 fotogramas)",
    "guinos": [],
    "rival_tamano": "de_su_tamano (≈ 1,25) → pequeno (≈ 0,35), después del remate",
-   "tecnica": "cuaderno dibujado: mundo a lápiz sobre la hoja; Tin, Tan y el rival en trazo de cuaderno: la misma figura sin borde de tijera, a lápiz sobre la hoja, con doble línea que tiembla un poco; mismo diseño (forma, proporciones); cabezas de la hoja clara (contorno de tinta, visera y lentes visibles), no las de noche; la bufanda de Tan también en trazo de cuaderno, con contorno de tinta y su mostaza; el lápiz de Tin queda limpio; el rival en tinta oscura #2B2420 sobre la hoja clara, como dice su ficha (el fucsia es solo de antes del cruce). El cuerpo en trazo de cuaderno tiene el visto bueno del Creador de personajes; queda como hipótesis solo que la doble línea se lea en movimiento y al 15 % de alto. La moneda, del tramo 10 hasta el final: en la mano de Tan solo en plano cerrado (tramo 10, 55 %). Tras el remate y antes de la voz, Tan la apoya sobre la hoja a la vista, junto a la marca del choque; desde ese gesto se abre el plano y la moneda pasa a ser un objeto propio dibujado sobre la hoja (entornos_dibujados/espacio/moneda.png, sin borde de tijera) que conserva su tamaño en pantalla, 12 % del alto del cuadro como mínimo (≈ 130 px en 1080), mientras Tin y Tan bajan del 55 al 18 %: todo se achica menos la unidad de medida. Va abajo a la izquierda, al inicio del recorrido de la caminata, fuera de la franja de subtítulos y lejos de la cifra. No vuelve a la mano",
+   "tecnica": "cuaderno dibujado: mundo a lápiz sobre la hoja; Tin, Tan y el rival en trazo de cuaderno: la misma figura sin borde de tijera, a lápiz sobre la hoja, con doble línea que tiembla un poco; mismo diseño (forma, proporciones); cabezas de la hoja clara (contorno de tinta, visera y lentes visibles), no las de noche; la bufanda de Tan también en trazo de cuaderno, con contorno de tinta y su mostaza; el lápiz de Tin queda limpio; el rival en tinta oscura #2B2420 sobre la hoja clara, como dice su ficha (el fucsia es solo de antes del cruce). El cuerpo en trazo de cuaderno tiene el visto bueno del Creador de personajes; queda como hipótesis solo que la doble línea se lea en movimiento y al 15 % de alto. La moneda, del tramo 10 hasta el final: en la mano de Tan solo en plano cerrado (tramo 10, 55 %). Tras el remate y antes de la voz, Tan la apoya sobre la hoja a la vista, junto a la marca del choque; desde ese gesto se abre el plano y la moneda pasa a ser un objeto propio dibujado sobre la hoja (entornos_dibujados/espacio/moneda.png, sin borde de tijera) que conserva su tamaño en pantalla, 12 % del alto del cuadro como mínimo (≈ 130 px en 1080), mientras Tin y Tan bajan del 55 al 18 %: todo se achica menos la unidad de medida. Va abajo a la izquierda, al inicio del recorrido de la caminata, fuera de la franja de subtítulos y lejos de la cifra. No vuelve a la mano. Pliegue: raya vertical punteada y tenue al margen izquierdo, donde terminó el doblez",
    "moneda": {
     "recurso": "entornos_dibujados/espacio/moneda.png",
     "alto_minimo_pct_del_cuadro": 12,
@@ -1193,6 +1237,16 @@
     "en_la_mano": "solo en plano de 52 % o más (tramo 10)",
     "comunica": "la galaxia es esta moneda y es la unidad de medida: todo se achica menos ella",
     "hipotesis": "que mantener su tamaño mientras el plano se abre se lea como unidad de medida y no como error de escala"
+   },
+   "pliegue": {
+    "que": "raya vertical punteada, tenue, donde terminó el doblez",
+    "donde": "margen izquierdo de la hoja",
+    "comunica": "la hoja se dobló y no se vuelve atrás; daño que se queda (A8)",
+    "condiciones": [
+     "más tenue que los personajes y que la cifra",
+     "no cruza la cifra, la moneda, el recorrido ni los subtítulos",
+     "quieta después del doblez"
+    ]
    },
    "pedidos_canal": [
     "A5",
@@ -1229,6 +1283,7 @@
    "intensidad": 3,
    "ritmo": "sostiene",
    "golpes_10s": 1,
+   "golpes_10s_medido_guion_v2": 6.6,
    "voz": [
     {
      "quien": "tan",
@@ -1291,7 +1346,17 @@
    "sujeto_alto_pct": 50,
    "guinos": [],
    "rival_tamano": "pequeno (≈ 0,35)",
-   "tecnica": "cuaderno dibujado: mundo a lápiz sobre la hoja; Tin, Tan y el rival en trazo de cuaderno: la misma figura sin borde de tijera, a lápiz sobre la hoja, con doble línea que tiembla un poco; mismo diseño (forma, proporciones); cabezas de la hoja clara (contorno de tinta, visera y lentes visibles), no las de noche; la bufanda de Tan también en trazo de cuaderno, con contorno de tinta y su mostaza; el lápiz de Tin queda limpio; el rival en tinta oscura #2B2420 sobre la hoja clara, como dice su ficha (el fucsia es solo de antes del cruce). El cuerpo en trazo de cuaderno tiene el visto bueno del Creador de personajes; queda como hipótesis solo que la doble línea se lea en movimiento y al 15 % de alto",
+   "tecnica": "cuaderno dibujado: mundo a lápiz sobre la hoja; Tin, Tan y el rival en trazo de cuaderno: la misma figura sin borde de tijera, a lápiz sobre la hoja, con doble línea que tiembla un poco; mismo diseño (forma, proporciones); cabezas de la hoja clara (contorno de tinta, visera y lentes visibles), no las de noche; la bufanda de Tan también en trazo de cuaderno, con contorno de tinta y su mostaza; el lápiz de Tin queda limpio; el rival en tinta oscura #2B2420 sobre la hoja clara, como dice su ficha (el fucsia es solo de antes del cruce). El cuerpo en trazo de cuaderno tiene el visto bueno del Creador de personajes; queda como hipótesis solo que la doble línea se lea en movimiento y al 15 % de alto. Pliegue: raya vertical punteada y tenue al margen izquierdo, donde terminó el doblez",
+   "pliegue": {
+    "que": "raya vertical punteada, tenue, donde terminó el doblez",
+    "donde": "margen izquierdo de la hoja",
+    "comunica": "la hoja se dobló y no se vuelve atrás; daño que se queda (A8)",
+    "condiciones": [
+     "más tenue que los personajes y que la cifra",
+     "no cruza la cifra, la moneda, el recorrido ni los subtítulos",
+     "quieta después del doblez"
+    ]
+   },
    "pedidos_canal": [
     "A8",
     "A16",
@@ -1324,6 +1389,7 @@
    "intensidad": 3,
    "ritmo": "sostiene",
    "golpes_10s": 1,
+   "golpes_10s_medido_guion_v2": 8.7,
    "voz": null,
    "sonido": {
     "musica": "MUS-E31-3",
@@ -1352,7 +1418,17 @@
    "sujeto_alto_pct": 15,
    "guinos": [],
    "rival_tamano": null,
-   "tecnica": "cuaderno dibujado: mundo a lápiz sobre la hoja; Tin, Tan y el rival en trazo de cuaderno: la misma figura sin borde de tijera, a lápiz sobre la hoja, con doble línea que tiembla un poco; mismo diseño (forma, proporciones); cabezas de la hoja clara (contorno de tinta, visera y lentes visibles), no las de noche; la bufanda de Tan también en trazo de cuaderno, con contorno de tinta y su mostaza; el lápiz de Tin queda limpio; el rival en tinta oscura #2B2420 sobre la hoja clara, como dice su ficha (el fucsia es solo de antes del cruce). El cuerpo en trazo de cuaderno tiene el visto bueno del Creador de personajes; queda como hipótesis solo que la doble línea se lea en movimiento y al 15 % de alto",
+   "tecnica": "cuaderno dibujado: mundo a lápiz sobre la hoja; Tin, Tan y el rival en trazo de cuaderno: la misma figura sin borde de tijera, a lápiz sobre la hoja, con doble línea que tiembla un poco; mismo diseño (forma, proporciones); cabezas de la hoja clara (contorno de tinta, visera y lentes visibles), no las de noche; la bufanda de Tan también en trazo de cuaderno, con contorno de tinta y su mostaza; el lápiz de Tin queda limpio; el rival en tinta oscura #2B2420 sobre la hoja clara, como dice su ficha (el fucsia es solo de antes del cruce). El cuerpo en trazo de cuaderno tiene el visto bueno del Creador de personajes; queda como hipótesis solo que la doble línea se lea en movimiento y al 15 % de alto. Pliegue: raya vertical punteada y tenue al margen izquierdo, donde terminó el doblez",
+   "pliegue": {
+    "que": "raya vertical punteada, tenue, donde terminó el doblez",
+    "donde": "margen izquierdo de la hoja",
+    "comunica": "la hoja se dobló y no se vuelve atrás; daño que se queda (A8)",
+    "condiciones": [
+     "más tenue que los personajes y que la cifra",
+     "no cruza la cifra, la moneda, el recorrido ni los subtítulos",
+     "quieta después del doblez"
+    ]
+   },
    "pedidos_canal": [
     "A8",
     "A16",

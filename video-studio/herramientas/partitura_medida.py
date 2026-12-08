@@ -184,7 +184,17 @@ def main():
         pedido = t.get('golpes_10s') if t.get('golpes_10s') is not None else topes.get('golpes_10s_respiro')
         if pedido and fila['golpes_10s'] < FALTA_GOLPES * pedido and t.get('paso') != 'cierre':
             malas.append(f"NO PASA · tramo {t['n']} (f{f0}–f{f1}): {fila['golpes_10s']} cambios de imagen por 10 s ({', '.join(f'{k} {v}' for k, v in fila['de_que'].items() if v)}); la partitura pide {pedido}")
+        vq = t.get('ventana_quieta')          # freno escrito: fotogramas seguidos sin ningún cambio de imagen (Motor, 2026-12-08: el freno se mide por ventana, no por promedio del tramo)
+        if vq:
+            dentro = {k: [x for x in v if vq[0] <= x < vq[1]] for k, v in por_tipo.items()}; dentro = {k: v for k, v in dentro.items() if v}; fila['ventana_quieta'] = {'f': vq, 'cambios': dentro}
+            if dentro: malas.append(f"NO PASA · tramo {t['n']}: la ventana quieta f{vq[0]}–f{vq[1]} tiene cambios de imagen ({', '.join(f'{k} en f{v[0]}' for k, v in dentro.items())})")
         fila['pedido'] = {k: t[k] for k in ('emocion', 'intensidad', 'ritmo', 'golpes_10s') if k in t}; filas.append(fila)
+
+    avisos_freno = []
+    for i, f in enumerate(filas):          # contraste: un tramo de freno debería medir menos cambios que sus dos vecinos (aviso, no bloquea si la ventana quieta existe)
+        if 'ventana_quieta' in f:
+            vec = [filas[j]['golpes_10s'] for j in (i - 1, i + 1) if 0 <= j < len(filas)]
+            if any(f['golpes_10s'] >= v for v in vec): avisos_freno.append(f"AVISO · tramo {f['n']} (freno): {f['golpes_10s']} cambios por 10 s, no menos que sus vecinos ({' y '.join(str(v) for v in vec)})")
 
     # topes globales: un silencio o una imagen quieta pueden cruzar de un tramo a otro
     def rachas(marcas, tope_s, texto):
@@ -212,6 +222,7 @@ def main():
     if frac is not None: res['quieto_pct'] = round(100 * float((frac < QUIETO).mean()))
     if fijos is not None: res['congelados_pct'] = round(100 * float(fijos.mean())); res['congelados_max_s'] = round(racha(fijos)[0] / fps, 1)
     if lineas: res['voz_pct'] = round(100 * float(con_voz.mean()))
+    for x in avisos_freno: print(x)
     print(f"TOTAL: {res['golpes']} golpes ({res['golpes_10s']} por 10 s)" + (f" · imagen quieta {res['quieto_pct']} %" if 'quieto_pct' in res else ' · sin fotogramas: no se midió la imagen') + (f" · todos con la pose congelada {res['congelados_pct']} % (racha más larga {res['congelados_max_s']} s)" if 'congelados_pct' in res else '') + (f" · voz {res['voz_pct']} %" if 'voz_pct' in res else ''))
     if '--pieza' in a:          # la pieza terminada, con la vara de las referencias (solo informa)
         sal = carpeta / 'como_referencia.json'
