@@ -8,7 +8,80 @@
   "esta_pieza": "suspenso",
   "video_anterior": "short 5: pregunta con la respuesta delante"
  },
- "cruce_de_portal_f": 1740,
+ "cruce_de_portal_f": 1755,
+ "guinos": [
+  {
+   "id": "E9",
+   "que": "telescopio dorado de espejo hexagonal, lejos",
+   "tramo": 2,
+   "plano": "el del despegue",
+   "fotogramas_objetivo": [
+    305,
+    365
+   ],
+   "minimo_f": 45,
+   "zona": "tercio superior derecho, lejos"
+  },
+  {
+   "id": "E2",
+   "que": "descapotable rojo con maniquí",
+   "tramo": 3,
+   "plano": "primero del tramo (f375–f455): el rival empuja a Tin",
+   "fotogramas_objetivo": [
+    383,
+    433
+   ],
+   "minimo_f": 45,
+   "zona": "fondo, cruza de izquierda a derecha por debajo de la línea de vuelo, detrás de la acción"
+  },
+  {
+   "id": "E3",
+   "que": "camioneta angular con banderín genérico, dibujada a lápiz",
+   "tramo": 3,
+   "plano": "segundo y posterior del tramo (f455–f540): Tan recoloca y lanza la apuesta",
+   "fotogramas_objetivo": [
+    478,
+    530
+   ],
+   "minimo_f": 45,
+   "zona": "fondo, tercio inferior izquierdo, quieta sobre un Marte pequeño que pasa, detrás de la acción"
+  }
+ ],
+ "guinos_reglas": "De fondo y de paso, detrás de la acción; sin voz, subtítulo ni tarjeta; sin marca, logotipo, nombre ni lema; ninguna persona real aparece ni se nombra; no reciben golpes; uno por plano; E2 y E3 nunca en el mismo plano; cada uno 45 fotogramas (1,5 s) o más a la vista; ninguno en f0–f7. Entran los tres por decisión del dueño (2026-12-05); el Motor relee su vigencia el 2026-12-10",
+ "rival_tamanos": {
+  "de_su_tamano": 1.25,
+  "crecido": 1.4,
+  "tope_solo_en_oort": 1.5,
+  "pequeno": 0.35,
+  "unidad": "veces el alto de Tin de pie",
+  "regla": "de_su_tamano ≈ 1,25 · crecido ≈ 1,4 (1,5 solo en la Nube de Oort) · pequeno ≈ 0,35, solo después del remate; el cambio se ve dentro del plano"
+ },
+ "avisos": [
+  {
+   "para": "Generador de prompts y Motor",
+   "tema": "los recortes 008 y 009 abren con una referencia hacia atrás",
+   "que": "El recorte del bloque 2 abre con «Same jet, one lap around a giant star? Easy, right?» (tramo 5) y el del bloque 3 con «Then forget the probe. Let us ride a beam of light.» (tramo 8). Sueltos, «same jet» y «the probe» no tienen antecedente. La partitura no toca la voz: el texto es del Generador y del Motor",
+   "recomendacion": "Reescribir solo esas dos aperturas para que se sostengan solas sin cambiar lo que dicen en el largo, con 9 palabras o más y sin número: en el tramo 5 nombrar el avión en vez de «same jet» (idea: «One lap around a giant star on a passenger jet? Easy, right?»); en el tramo 8 nombrar el vehículo nuevo sin apoyarse en «then» ni en «the probe» (idea: «No probe is fast enough. Let us ride a beam of light.»). Nombrar otra vez el avión refuerza además el referente del loop 1. Si el texto no se cambia, la alternativa es que cada recorte empiece una línea antes; es peor, porque el recorte 008 abriría con la cifra del Sol y sin su avión"
+  },
+  {
+   "para": "Generador de prompts y Motor",
+   "tema": "el tramo 2 dice «shrinks» y el rival no puede achicarse todavía",
+   "que": "La voz del tramo 2 dice que el rival se achica cada vez que un tamaño se siente, pero por la regla de tamaños no baja de de_su_tamano (≈ 1,25) antes del remate. En la imagen cede terreno (sale despedido) en los tramos 2 a 4 y solo se le ve perder tamaño en los tramos 8 y 9 (de 1,5 a 1,4 y a 1,25) y en el remate (0,35)",
+   "recomendacion": "Decidir si la frase se queda como promesa que se paga en el remate, o si se cambia el verbo por uno que la imagen sí cumpla desde el principio (idea: «backs off»). La partitura no toca la voz"
+  },
+  {
+   "para": "Producción",
+   "tema": "silencio de voz en el tramo 3",
+   "que": "El tramo 3 pasó de 5,0 a 5,5 s con la misma línea de 10 palabras. Si la voz sale al ritmo de la toma de prueba (≈ 4,5 palabras por segundo) quedan más de 1,5 s sin voz",
+   "recomendacion": "Medirlo en la toma antes del render; si pasa del tope, la línea se reparte sobre el corte entre los dos planos (pausa natural tras «bigger planet») o el tramo se ajusta al largo real de la voz sin bajar de 45 fotogramas a la vista por guiño"
+  }
+ ],
+ "caras_sustitutas_en_el_motor": {
+  "sorpresa_suave": "sorpresa",
+  "suspenso": "concentrado",
+  "calma": "feliz",
+  "nota": "la partitura cita entradas GES del banco; si una pide una de estas caras, el motor usa la sustituta hasta que el dueño vea la hoja (bancos/pose/FORMATO.md)"
+ },
  "cruce_de_portal": {
   "tramo": 10,
   "de": "real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón que Tan saca; Tin, Tan y el rival como en la versión 1, sin tocar: trazo de palitos con borde de tijera (recorte blanco fino alrededor)",
@@ -44,14 +117,14 @@
    "tramos": [
     11
    ],
-   "como": "Choque: en el remate el rival choca contra la hoja del cuaderno; la hoja se arruga y lo dibujado tiembla (11)"
+   "como": "Choque: en el remate el rival choca contra la hoja del cuaderno; la hoja se arruga y lo dibujado tiembla (11). Junto a esa marca Tan apoya después la moneda"
   },
   "A6": {
    "tramos": [
     5,
     11
    ],
-   "como": "Onda hacia afuera cuando el rival crece (5); implosión del rival al ceder en el remate (11). Sin destello"
+   "como": "Onda hacia afuera cuando el rival crece (5); implosión del rival al ceder en el remate (11): queda pequeno (≈ 0,35), más chico que la moneda, que en el plano abierto mide 12 % del alto del cuadro o más. Sin destello"
   },
   "A7": {
    "tramos": [
@@ -108,7 +181,7 @@
     12,
     13
    ],
-   "como": "Un solo cruce, en f1740 (tramo 10): Tan dobla la hoja y Tin, Tan y el rival cambian de técnica a la vista cuando el canto de la hoja pasa por cada uno (de derecha a izquierda: rival, Tin, Tan, o el orden que dé su posición): entran como en la versión 1 (trazo de palitos con borde de tijera) y salen en trazo de cuaderno, sin cambiar de diseño: cabezas de la hoja clara, bufanda de Tan en trazo con su mostaza, lápiz de Tin limpio y rival en tinta oscura #2B2420 (el fucsia es solo de antes del cruce). Hipótesis que queda: que la doble línea se lea en movimiento y al 15 % de alto. Cada tramo nombra la técnica del mundo y de los personajes"
+   "como": "Un solo cruce, en f1755 (tramo 10): Tan dobla la hoja y Tin, Tan y el rival cambian de técnica a la vista cuando el canto de la hoja pasa por cada uno (de derecha a izquierda: rival, Tin, Tan, o el orden que dé su posición): entran como en la versión 1 (trazo de palitos con borde de tijera) y salen en trazo de cuaderno, sin cambiar de diseño: cabezas de la hoja clara, bufanda de Tan en trazo con su mostaza, lápiz de Tin limpio y rival en tinta oscura #2B2420 (el fucsia es solo de antes del cruce). Hipótesis que queda: que la doble línea se lea en movimiento y al 15 % de alto. Cada tramo nombra la técnica del mundo y de los personajes"
   },
   "A18": {
    "tramos": [
@@ -134,8 +207,8 @@
  "corazon": "El universo deja de ser una lista de números cuando cabe en tu mano.",
  "pago": "Una moneda en tu mano y una caminata de casi cuatro horas.",
  "duracion_objetivo": {
-  "fotogramas": 2592,
-  "segundos": 86.4,
+  "fotogramas": 2607,
+  "segundos": 86.9,
   "nota": "objetivo; los tiempos finales salen de la toma de voz, que va antes del render"
  },
  "claves": {
@@ -154,7 +227,7 @@
    ],
    "fotogramas": [
     0,
-    735
+    750
    ]
   },
   {
@@ -165,8 +238,8 @@
     7
    ],
    "fotogramas": [
-    735,
-    1335
+    750,
+    1350
    ]
   },
   {
@@ -176,8 +249,8 @@
     9
    ],
    "fotogramas": [
-    1335,
-    1695
+    1350,
+    1710
    ]
   },
   {
@@ -189,8 +262,8 @@
     13
    ],
    "fotogramas": [
-    1695,
-    2592
+    1710,
+    2607
    ]
   }
  ],
@@ -271,6 +344,8 @@
     "GES-tan-E09-3 (pregunta con la mano abierta hacia cámara)"
    ],
    "sujeto_alto_pct": 50,
+   "guinos": [],
+   "rival_tamano": null,
    "tecnica": "real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón que Tan saca; Tin, Tan y el rival como en la versión 1, sin tocar: trazo de palitos con borde de tijera (recorte blanco fino alrededor)",
    "pedidos_canal": [
     "A16",
@@ -335,9 +410,13 @@
     "POS-vuelo-brazada"
    ],
    "gesto_falta_en_el_banco": [
-    "GES-tin-E02-4 (rebote y torso hacia el objeto)"
+    "GES-tin-E02-4b (rebote y torso hacia el objeto, con el lápiz abajo; visto en hoja, falta verlo en movimiento)"
    ],
    "sujeto_alto_pct": 38,
+   "guinos": [
+    "E9"
+   ],
+   "rival_tamano": "de_su_tamano (≈ 1,25)",
    "tecnica": "real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón que Tan saca; Tin, Tan y el rival como en la versión 1, sin tocar: trazo de palitos con borde de tijera (recorte blanco fino alrededor)",
    "pedidos_canal": [
     "A7",
@@ -345,7 +424,7 @@
     "A17",
     "A18"
    ],
-   "imagen_dice": "el rival perdiendo un escalón de tamaño en el momento en que la Tierra queda abajo: la regla se ve cumplirse",
+   "imagen_dice": "el rival, de su tamaño, saliendo despedido en el momento en que la Tierra queda abajo: la regla se ve cumplirse",
    "dato": {
     "cifra": "40 075 km de contorno (solo en la descripción)",
     "equivalencia": "dar la vuelta sin parar en un avión de línea: casi dos días"
@@ -360,7 +439,7 @@
    "n": 3,
    "fotogramas": [
     375,
-    525
+    540
    ],
    "bloque": 1,
    "parada": "paso 1 → 2 (Marte)",
@@ -396,6 +475,11 @@
     "rival empuja a Tin en vuelo (el banco lo tiene contra Tan y de pie)"
    ],
    "sujeto_alto_pct": 35,
+   "guinos": [
+    "E2",
+    "E3"
+   ],
+   "rival_tamano": "de_su_tamano (≈ 1,25)",
    "tecnica": "real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón que Tan saca; Tin, Tan y el rival como en la versión 1, sin tocar: trazo de palitos con borde de tijera (recorte blanco fino alrededor)",
    "pedidos_canal": [
     "A7",
@@ -417,8 +501,8 @@
   {
    "n": 4,
    "fotogramas": [
-    525,
-    735
+    540,
+    750
    ],
    "bloque": 1,
    "parada": "2 Júpiter y 3 Sol",
@@ -466,6 +550,8 @@
     "llamas y humo del Sol sobre lámina, legibles en un celular"
    ],
    "sujeto_alto_pct": 35,
+   "guinos": [],
+   "rival_tamano": "de_su_tamano (≈ 1,25)",
    "tecnica": "real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón que Tan saca; Tin, Tan y el rival como en la versión 1, sin tocar: trazo de palitos con borde de tijera (recorte blanco fino alrededor)",
    "pedidos_canal": [
     "A4",
@@ -488,8 +574,8 @@
   {
    "n": 5,
    "fotogramas": [
-    735,
-    915
+    750,
+    930
    ],
    "bloque": 2,
    "parada": "4 estrella gigante",
@@ -538,6 +624,8 @@
     "llamas y humo de la estrella sobre lámina"
    ],
    "sujeto_alto_pct": 50,
+   "guinos": [],
+   "rival_tamano": "de_su_tamano (≈ 1,25) → crecido (≈ 1,4)",
    "tecnica": "real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón que Tan saca; Tin, Tan y el rival como en la versión 1, sin tocar: trazo de palitos con borde de tijera (recorte blanco fino alrededor)",
    "pedidos_canal": [
     "A4",
@@ -561,8 +649,8 @@
   {
    "n": 6,
    "fotogramas": [
-    915,
-    1155
+    930,
+    1170
    ],
    "bloque": 2,
    "parada": "5 heliopausa",
@@ -605,6 +693,8 @@
    ],
    "gesto_falta_en_el_banco": [],
    "sujeto_alto_pct": 40,
+   "guinos": [],
+   "rival_tamano": "crecido (≈ 1,4)",
    "tecnica": "real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón que Tan saca; Tin, Tan y el rival como en la versión 1, sin tocar: trazo de palitos con borde de tijera (recorte blanco fino alrededor)",
    "pedidos_canal": [
     "A7",
@@ -626,8 +716,8 @@
   {
    "n": 7,
    "fotogramas": [
-    1155,
-    1335
+    1170,
+    1350
    ],
    "bloque": 2,
    "parada": "6 Nube de Oort",
@@ -671,6 +761,8 @@
     "rival en 1,5"
    ],
    "sujeto_alto_pct": 20,
+   "guinos": [],
+   "rival_tamano": "crecido (≈ 1,4) → 1,5, su tope, solo aquí",
    "tecnica": "real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón que Tan saca; Tin, Tan y el rival como en la versión 1, sin tocar: trazo de palitos con borde de tijera (recorte blanco fino alrededor)",
    "pedidos_canal": [
     "A4",
@@ -692,8 +784,8 @@
   {
    "n": 8,
    "fotogramas": [
-    1335,
-    1530
+    1350,
+    1545
    ],
    "bloque": 3,
    "parada": "7 Vía Láctea",
@@ -738,6 +830,8 @@
     "GES-tin-E08-4 (puño arriba tras el combo)"
    ],
    "sujeto_alto_pct": 42,
+   "guinos": [],
+   "rival_tamano": "1,5 → crecido (≈ 1,4)",
    "tecnica": "real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón que Tan saca; Tin, Tan y el rival como en la versión 1, sin tocar: trazo de palitos con borde de tijera (recorte blanco fino alrededor)",
    "pedidos_canal": [
     "A7",
@@ -759,8 +853,8 @@
   {
    "n": 9,
    "fotogramas": [
-    1530,
-    1695
+    1545,
+    1710
    ],
    "bloque": 3,
    "parada": "8 Grupo Local y 9 Laniakea",
@@ -796,6 +890,8 @@
    ],
    "gesto_falta_en_el_banco": [],
    "sujeto_alto_pct": 35,
+   "guinos": [],
+   "rival_tamano": "crecido (≈ 1,4) → de_su_tamano (≈ 1,25)",
    "tecnica": "real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón que Tan saca; Tin, Tan y el rival como en la versión 1, sin tocar: trazo de palitos con borde de tijera (recorte blanco fino alrededor)",
    "pedidos_canal": [
     "A7",
@@ -817,8 +913,8 @@
   {
    "n": 10,
    "fotogramas": [
-    1695,
-    1860
+    1710,
+    1875
    ],
    "bloque": 4,
    "parada": "10 universo observable (antes del remate)",
@@ -859,7 +955,9 @@
     "la transición de los tres al cruzar el doblez"
    ],
    "sujeto_alto_pct": 55,
-   "tecnica": "hasta f1740, real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón que Tan saca; Tin, Tan y el rival como en la versión 1, sin tocar: trazo de palitos con borde de tijera (recorte blanco fino alrededor). En f1740 la hoja se dobla de derecha a izquierda y cada uno cambia de técnica a la vista cuando el canto pasa por él. Desde ahí, cuaderno dibujado: mundo a lápiz sobre la hoja; Tin, Tan y el rival en trazo de cuaderno: la misma figura sin borde de tijera, a lápiz sobre la hoja, con doble línea que tiembla un poco; mismo diseño (forma, proporciones); cabezas de la hoja clara (contorno de tinta, visera y lentes visibles), no las de noche; la bufanda de Tan también en trazo de cuaderno, con contorno de tinta y su mostaza; el lápiz de Tin queda limpio; el rival en tinta oscura #2B2420 sobre la hoja clara, como dice su ficha (el fucsia es solo de antes del cruce). El cuerpo en trazo de cuaderno tiene el visto bueno del Creador de personajes; queda como hipótesis solo que la doble línea se lea en movimiento y al 15 % de alto",
+   "guinos": [],
+   "rival_tamano": "de_su_tamano (≈ 1,25)",
+   "tecnica": "hasta f1755, real con cartón encima: mundo de fondo real o negro del espacio con láminas de cartón que Tan saca; Tin, Tan y el rival como en la versión 1, sin tocar: trazo de palitos con borde de tijera (recorte blanco fino alrededor). En f1755 la hoja se dobla de derecha a izquierda y cada uno cambia de técnica a la vista cuando el canto pasa por él. Desde ahí, cuaderno dibujado: mundo a lápiz sobre la hoja; Tin, Tan y el rival en trazo de cuaderno: la misma figura sin borde de tijera, a lápiz sobre la hoja, con doble línea que tiembla un poco; mismo diseño (forma, proporciones); cabezas de la hoja clara (contorno de tinta, visera y lentes visibles), no las de noche; la bufanda de Tan también en trazo de cuaderno, con contorno de tinta y su mostaza; el lápiz de Tin queda limpio; el rival en tinta oscura #2B2420 sobre la hoja clara, como dice su ficha (el fucsia es solo de antes del cruce). El cuerpo en trazo de cuaderno tiene el visto bueno del Creador de personajes; queda como hipótesis solo que la doble línea se lea en movimiento y al 15 % de alto",
    "pedidos_canal": [
     "A16",
     "A17",
@@ -879,8 +977,8 @@
   {
    "n": 11,
    "fotogramas": [
-    1860,
-    2115
+    1875,
+    2130
    ],
    "bloque": 4,
    "parada": "10 universo observable (remate)",
@@ -917,14 +1015,27 @@
     "GES-tin-E05-5 y GES-tan-E05-5 (cabeza +25°, brazos flojos, medio paso atrás lento)",
     "rival que implosiona y queda diminuto y quieto",
     "marca de choque en la hoja que se queda hasta el final",
-    "figura que camina en estilo cuaderno"
+    "figura que camina en estilo cuaderno",
+    "apertura de plano que conserva el tamaño de la moneda en pantalla (moneda.png existe; visto en hoja, no en movimiento)",
+    "Tan apoyando la moneda sobre la hoja"
    ],
    "sujeto_alto_pct": [
     18,
     52
    ],
    "sujeto_alto_nota": "primero abierto al 18 % (el remate, la escala, la cifra y la caminata); después la reacción de Tin y Tan al 52 %, durante el silencio de voz que sigue a la cifra",
-   "tecnica": "cuaderno dibujado: mundo a lápiz sobre la hoja; Tin, Tan y el rival en trazo de cuaderno: la misma figura sin borde de tijera, a lápiz sobre la hoja, con doble línea que tiembla un poco; mismo diseño (forma, proporciones); cabezas de la hoja clara (contorno de tinta, visera y lentes visibles), no las de noche; la bufanda de Tan también en trazo de cuaderno, con contorno de tinta y su mostaza; el lápiz de Tin queda limpio; el rival en tinta oscura #2B2420 sobre la hoja clara, como dice su ficha (el fucsia es solo de antes del cruce). El cuerpo en trazo de cuaderno tiene el visto bueno del Creador de personajes; queda como hipótesis solo que la doble línea se lea en movimiento y al 15 % de alto",
+   "guinos": [],
+   "rival_tamano": "de_su_tamano (≈ 1,25) → pequeno (≈ 0,35), después del remate",
+   "tecnica": "cuaderno dibujado: mundo a lápiz sobre la hoja; Tin, Tan y el rival en trazo de cuaderno: la misma figura sin borde de tijera, a lápiz sobre la hoja, con doble línea que tiembla un poco; mismo diseño (forma, proporciones); cabezas de la hoja clara (contorno de tinta, visera y lentes visibles), no las de noche; la bufanda de Tan también en trazo de cuaderno, con contorno de tinta y su mostaza; el lápiz de Tin queda limpio; el rival en tinta oscura #2B2420 sobre la hoja clara, como dice su ficha (el fucsia es solo de antes del cruce). El cuerpo en trazo de cuaderno tiene el visto bueno del Creador de personajes; queda como hipótesis solo que la doble línea se lea en movimiento y al 15 % de alto. La moneda, del tramo 10 hasta el final: en la mano de Tan solo en plano cerrado (tramo 10, 55 %). Tras el remate y antes de la voz, Tan la apoya sobre la hoja a la vista, junto a la marca del choque; desde ese gesto se abre el plano y la moneda pasa a ser un objeto propio dibujado sobre la hoja (entornos_dibujados/espacio/moneda.png, sin borde de tijera) que conserva su tamaño en pantalla, 12 % del alto del cuadro como mínimo (≈ 130 px en 1080), mientras Tin y Tan bajan del 55 al 18 %: todo se achica menos la unidad de medida. Va abajo a la izquierda, al inicio del recorrido de la caminata, fuera de la franja de subtítulos y lejos de la cifra. No vuelve a la mano",
+   "moneda": {
+    "recurso": "entornos_dibujados/espacio/moneda.png",
+    "alto_minimo_pct_del_cuadro": 12,
+    "donde": "sobre la hoja, abajo a la izquierda, al inicio del recorrido, junto a la marca del choque; fuera de la franja de subtítulos",
+    "cuando": "Tan la apoya a la vista después del remate y antes de la voz; no vuelve a la mano",
+    "en_la_mano": "solo en plano de 52 % o más (tramo 10)",
+    "comunica": "la galaxia es esta moneda y es la unidad de medida: todo se achica menos ella",
+    "hipotesis": "que mantener su tamaño mientras el plano se abre se lea como unidad de medida y no como error de escala"
+   },
    "pedidos_canal": [
     "A5",
     "A6",
@@ -934,7 +1045,7 @@
     "A17",
     "A18"
    ],
-   "imagen_dice": "la distancia dibujada a escala de la moneda y una figura a lápiz que la cruza paso a paso; el rival, implosionado, cabe detrás de la moneda",
+   "imagen_dice": "la moneda quieta y grande sobre la hoja mientras todo lo demás se achica: es la unidad de medida; una figura a lápiz recorre paso a paso lo que la cifra dice, y el rival, implosionado, queda más chico que la moneda",
    "dato": {
     "cifra": "≈ 20 km (18,4 km con 92 mil millones de años luz, moneda de 2 cm y galaxia de 100 000 años luz)",
     "equivalencia": "si toda la galaxia fuera una moneda en tu mano: casi cuatro horas caminando para cruzarlo"
@@ -948,8 +1059,8 @@
   {
    "n": 12,
    "fotogramas": [
-    2115,
-    2385
+    2130,
+    2400
    ],
    "bloque": 4,
    "parada": "cierre con voz",
@@ -999,6 +1110,8 @@
     "GES-tin-E31-3 y GES-tan-E31-3 (la misma pose desfasada 2 a 3 fotogramas, hombro con hombro)"
    ],
    "sujeto_alto_pct": 50,
+   "guinos": [],
+   "rival_tamano": "pequeno (≈ 0,35)",
    "tecnica": "cuaderno dibujado: mundo a lápiz sobre la hoja; Tin, Tan y el rival en trazo de cuaderno: la misma figura sin borde de tijera, a lápiz sobre la hoja, con doble línea que tiembla un poco; mismo diseño (forma, proporciones); cabezas de la hoja clara (contorno de tinta, visera y lentes visibles), no las de noche; la bufanda de Tan también en trazo de cuaderno, con contorno de tinta y su mostaza; el lápiz de Tin queda limpio; el rival en tinta oscura #2B2420 sobre la hoja clara, como dice su ficha (el fucsia es solo de antes del cruce). El cuerpo en trazo de cuaderno tiene el visto bueno del Creador de personajes; queda como hipótesis solo que la doble línea se lea en movimiento y al 15 % de alto",
    "pedidos_canal": [
     "A8",
@@ -1020,8 +1133,8 @@
   {
    "n": 13,
    "fotogramas": [
-    2385,
-    2592
+    2400,
+    2607
    ],
    "bloque": 4,
    "parada": "plano final",
@@ -1051,6 +1164,8 @@
     "la hoja con su daño visible durante la rampa de alejamiento"
    ],
    "sujeto_alto_pct": 15,
+   "guinos": [],
+   "rival_tamano": null,
    "tecnica": "cuaderno dibujado: mundo a lápiz sobre la hoja; Tin, Tan y el rival en trazo de cuaderno: la misma figura sin borde de tijera, a lápiz sobre la hoja, con doble línea que tiembla un poco; mismo diseño (forma, proporciones); cabezas de la hoja clara (contorno de tinta, visera y lentes visibles), no las de noche; la bufanda de Tan también en trazo de cuaderno, con contorno de tinta y su mostaza; el lápiz de Tin queda limpio; el rival en tinta oscura #2B2420 sobre la hoja clara, como dice su ficha (el fucsia es solo de antes del cruce). El cuerpo en trazo de cuaderno tiene el visto bueno del Creador de personajes; queda como hipótesis solo que la doble línea se lea en movimiento y al 15 % de alto",
    "pedidos_canal": [
     "A8",
