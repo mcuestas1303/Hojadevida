@@ -48,3 +48,10 @@ de cabeza grande, «arriba» se lee mejor como «arriba y adelante».
 8. **El trazo de cuaderno de la hoja es una imitación** del del motor (línea al 82 % y una pasada clara corrida); sirve
    para ver que las poses no se empastan, no para juzgar la técnica.
 9. Los tiempos de `secuencia` y los tamaños intermedios del rival son norma de partida.
+
+## Hoja de las tres caras nuevas (para que la vea el dueño)
+
+`hoja_caras_nuevas.jpg`: cada cara nueva al lado de la que ya existe y la sustituye mientras tanto, en Tin y en Tan,
+grande y a tamaño de teléfono. Lo que se ve: a tamaño de teléfono `sorpresa_suave` sí se distingue de `sorpresa` (boca
+cerrada en vez de «o»); `suspenso` y `calma` casi no se distinguen de sus sustitutas a ese tamaño, sí en primer plano.
+No entran a `palitos.py` ni al motor hasta que el dueño las vea; se le muestran en Producción.

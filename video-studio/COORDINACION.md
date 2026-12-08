@@ -2790,3 +2790,7 @@ rival ya dejan ver la hoja (rama en 676c681). Falta verlo en movimiento, a 18 % 
   entregada y subida (poses, rival, moneda y caminante). Al volver: esperar la medida en seco de Producción y rehacer lo
   que no alcance; pendiente que el dueño vea las tres caras nuevas (`sorpresa_suave`, `suspenso`, `calma`).
 - **2026-12-08 · Motor: pausa de todo el equipo por pedido del dueño**. Textual: «Pausa a todo el equipo porque voy a cerrar la compu». Avisados Producción, Generador y Creador: nada nuevo ni largo, se sube lo que esté a medias. **Dónde queda el piloto v2 (TIN-EN-L-001):** partitura y paquete listos y comprobados entre sí; prueba del cruce sobre fondo real en PASA (dato de Producción); el dueño dio el sí de la toma de voz al Motor («Sí, la voz») y **falta que lo confirme en la conversación de Producción**, que no genera la toma única sin oírlo ahí; la toma no está hecha. **Al retomar:** (1) confirmación del dueño en Producción y toma de voz medida; (2) guion v2 del motor, `codigo/video.py` y control en seco de la pieza entera; (3) pedir el sí del render largo; (4) barrido del jueves 2026-12-10 (guiños E9, E2, E3 y título del recorte 010).
+
+- **2026-12-08 · Creador de personajes: hoja de las tres caras nuevas, lista para mostrar al dueño en Producción:**
+  `canales/nostalgia-tin-y-tan/pruebas/2026-12-08_poses_de_emocion_piloto_v2/hoja_caras_nuevas.jpg` (cada una junto a
+  su sustituta, grande y a tamaño de teléfono; 0 créditos). A tamaño de teléfono solo `sorpresa_suave` se distingue.
