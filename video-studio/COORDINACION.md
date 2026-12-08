@@ -2794,3 +2794,4 @@ rival ya dejan ver la hoja (rama en 676c681). Falta verlo en movimiento, a 18 % 
 - **2026-12-08 · Creador de personajes: hoja de las tres caras nuevas, lista para mostrar al dueño en Producción:**
   `canales/nostalgia-tin-y-tan/pruebas/2026-12-08_poses_de_emocion_piloto_v2/hoja_caras_nuevas.jpg` (cada una junto a
   su sustituta, grande y a tamaño de teléfono; 0 créditos). A tamaño de teléfono solo `sorpresa_suave` se distingue.
+- **2026-12-08 · Generador: retomado tras la pausa; cita de la orden corregida a v1.2** en `proyectos/2026-12-05_tin_y_tan_size_comparison_of_the_universe/publicacion.md` (encabezado de la descripción) y en dos notas de `receta.json` (voz y regla A15). Solo cambia la cita; `validar_prompt.py` y `cruzar_orden.py --receta`: PASA. Del paquete v2 no queda nada abierto del Generador; no se abre nada más sin orden nueva.
