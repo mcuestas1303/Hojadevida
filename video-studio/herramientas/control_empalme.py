@@ -14,7 +14,12 @@ personajes/GUINOS.md):
   4. contraste >= 3:1 entre el rival (fucsia de la hoja oscura) y lo que tiene alrededor, medido sobre el cuadro compuesto.
   5. nada aparece de golpe: de un fotograma al siguiente, la luz nueva que queda a más de 14 px (de 480 de alto, ≈ 3 %)
      de algo ya encendido, del borde del cuadro o del rival no pasa del 0,25 % del cuadro. Lo que entra, entra por
-     movimiento desde fuera del cuadro o creciendo; no por corte ni por fundido.
+     movimiento desde fuera del cuadro o creciendo; no por corte ni por fundido. El tope no se mueve. Cuando un fotograma lo
+     pasa, antes de contarlo se descuenta lo único que NO es una aparición (piloto v2, 2026-12-08: de 13 avisos, 11 eran un
+     personaje que ya estaba y cambió de pose o se desplazó más de 14 px en un fotograma): la luz nueva dentro de la zona de un
+     personaje a la vista en este fotograma y en el anterior, cuando `pistas.json` dice que alguno de sus puntos (cabeza,
+     cadera, manos, pies) se movió más de esos mismos 14 px. Si el personaje no se movió, lo que se enciende a su lado apareció
+     y cuenta. Lo que nace ya asomado en el borde del cuadro (Júpiter en f593 y el Sol en f686 de ese piloto) sigue contando.
 Sale con 0 si todo pasa y con 1 si algo falla. No reemplaza a los oficios: no ve movimiento, lectura ni gusto.
 """
 import glob, json, pathlib, sys
@@ -86,6 +91,24 @@ def _contraste(carpeta, f0, f1, paso=4):
     return peor, bajos
 
 
+def _se_mueve_un_personaje(forma, fila, fila_antes, alto, paso):
+    """Zona de cada personaje que ya estaba a la vista y que se movió de un fotograma al siguiente más de `paso` px (de 480 de
+    alto) en alguno de sus puntos medidos (`pistas.json`: cabeza, cadera, manos, pies). La luz nueva ahí es su cuerpo que cambió
+    de sitio, no una aparición. Un personaje quieto no da zona: lo que se enciende a su lado cuenta."""
+    fuera = np.zeros(forma, bool)
+    if not fila or not fila_antes: return fuera
+    k = forma[0] / alto; P = ('c', 'k', 'm', 'mb', 'pa', 'pie', 'a')
+    for q, d in fila.items():
+        e = fila_antes.get(q)
+        if not (isinstance(d, dict) and isinstance(e, dict) and d.get('v') and e.get('v') and d.get('r') and d.get('c')): continue
+        if max([((d[p][0] - e[p][0]) ** 2 + (d[p][1] - e[p][1]) ** 2) ** 0.5 for p in P if isinstance(d.get(p), list) and isinstance(e.get(p), list)] or [0]) * k <= paso: continue
+        pts = [x[p] for x in (d, e) for p in P if isinstance(x.get(p), list)]
+        r = 1.5 * max(d['r'], e.get('r') or 0)          # la cabeza mide r; el lápiz en la mano y el borde de papel caben en media cabeza más
+        x0, x1 = (min(p[0] for p in pts) - r) * k, (max(p[0] for p in pts) + r) * k; y0, y1 = (min(p[1] for p in pts) - r) * k, (max(p[1] for p in pts) + r) * k
+        fuera[max(0, int(y0)):max(0, int(y1) + 1), max(0, int(x0)):max(0, int(x1) + 1)] = True
+    return fuera
+
+
 def apariciones(carpeta, f0, f1, tope=0.0025, paso=14, margen=2, salto=1):
     """Luz nueva y aislada entre fotogramas seguidos, como fracción del cuadro. Devuelve los que pasan del tope."""
     fs = sorted(glob.glob(str(carpeta / 'fotogramas' / 'f_*.jpg')))
@@ -101,6 +124,10 @@ def apariciones(carpeta, f0, f1, tope=0.0025, paso=14, margen=2, salto=1):
             if j.get('accion') == 'cruce': exentos.update(range(j['f0'], j['f1'] + 2))      # el cruce de portal (la hoja que se dobla, A17) es un barrido de cuadro entero y cada personaje se redibuja al pasar el canto: no es una aparición; su salto de luz lo mide el control de destellos (prueba del tramo 10, 2026-12-08)
     except Exception:
         pass
+    try:
+        pistas = {x['f']: x for x in json.load(open(carpeta / 'pistas.json', encoding='utf-8')) if isinstance(x, dict) and 'f' in x}
+    except Exception:
+        pistas = {}
     for i, f in enumerate(fs):
         if i < f0 or (f1 is not None and i > f1):
             continue
@@ -115,7 +142,10 @@ def apariciones(carpeta, f0, f1, tope=0.0025, paso=14, margen=2, salto=1):
             if fr > peor[0]:
                 peor = (fr, i)
             if fr > tope and i not in exentos:          # la estrella de un golpe nace en el contacto: es un efecto, no una aparición
-                malos.append((i, round(fr * 100, 2)))
+                # antes de contarlo: el movimiento brusco de un personaje que ya estaba no es una aparición
+                nuevo &= ~_se_mueve_un_personaje(luz.shape, pistas.get(i), pistas.get(i - salto), im.height, paso)
+                fr = float(nuevo.sum()) / nuevo.size
+                if fr > tope: malos.append((i, round(fr * 100, 2)))
         if (i - f0) % salto == 0:
             antes = (luz, rival)
     return malos, peor

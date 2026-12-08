@@ -25,7 +25,43 @@ def main():
             print(('SIGUE VIENDO · ' if visto else 'NO LO VE · ') + f"{caso.parent.name}: {texto}")
     t_ok, t_n = tolerancias(aqui); ok = ok and t_ok
     v_ok, v_n = exenciones_de_voz(aqui); ok = ok and v_ok; t_n += v_n
+    q_ok, q_n = rachas_quietas(aqui); ok = ok and q_ok; t_n += q_n
     print(f"PRUEBA DE CONTROLES: {'PASA' if ok else 'NO PASA'} ({n} casos fallidos, {t_n} casos de tolerancia)"); sys.exit(0 if ok else 1)
+
+
+def rachas_quietas(aqui):
+    """Imagen quieta de `partitura_medida.py` (Motor, 2026-12-08): ninguna racha de más del tope fuera de las ventanas de freno
+    escritas (`ventana_quieta`). El piloto v2 traía 4,8 y 5,4 s quietos en los tramos de cierre y 4,2 s en un tramo con silencio de
+    voz escrito, y el control no decía nada: el cierre y el silencio de VOZ eximían también a la IMAGEN. Las medidas se escriben
+    aquí mismo (`movimiento.json` con la parte del cuadro que cambia): nada binario y ningún fotograma."""
+    FPS, N = 30, 600
+
+    def corre(quieto, tramos):
+        """quieto: lista de (f0, f1) sin movimiento; devuelve las líneas NO PASA de imagen quieta."""
+        with tempfile.TemporaryDirectory() as tmp:
+            c = pathlib.Path(tmp); frac = [0.2] * (N - 1)
+            for a, b in quieto: frac[a:b] = [0.0] * (b - a)
+            (c / 'eventos.json').write_text(json.dumps({'fps': FPS, 'cuadros': N, 'medidas': {}}), encoding='utf-8')
+            (c / 'movimiento.json').write_text(json.dumps({'frac': frac, 'cada': 5, 'luz': [0.5] * (N // 5 + 1), 'sat': [0.5] * (N // 5 + 1)}), encoding='utf-8')
+            (c / 'partitura.json').write_text(json.dumps({'topes': {'imagen_quieta_s': 4}, 'tramos': tramos}), encoding='utf-8')
+            r = subprocess.run([sys.executable, str(aqui / 'partitura_medida.py'), tmp], capture_output=True, text=True, encoding='utf-8', errors='replace')
+        return [l for l in r.stdout.splitlines() if l.startswith('NO PASA') and 'imagen quieta' in l], r.returncode
+
+    T = lambda **k: [{'n': 1, 'fotogramas': [0, 300]}, {'n': 2, 'fotogramas': [300, N], **k}]
+    pruebas = [          # (nombre, debe pasar, rachas quietas, tramos)
+        ('imagen quieta: 3,9 s seguidos pasan (tope 4 s)', True, [(320, 437)], T()),
+        ('imagen quieta: 4,5 s seguidos fallan', False, [(320, 455)], T()),
+        ('imagen quieta: 4,5 s en un tramo de cierre fallan (el cierre no exime la imagen)', False, [(320, 455)], T(paso='cierre')),
+        ('imagen quieta: 4,5 s en un tramo con silencio de voz escrito fallan (el silencio no exime la imagen)', False, [(320, 455)], T(sonido={'silencio_s': 4.5})),
+        ('imagen quieta: 5 s con 2 s dentro de la ventana quieta escrita pasan (3 s fuera)', True, [(320, 470)], T(ventana_quieta=[410, 470])),
+        ('imagen quieta: 7 s con una ventana de 2 s en medio fallan (2,5 + 2,5 s fuera: la ventana no parte la racha)', False, [(320, 530)], T(ventana_quieta=[395, 455])),
+        ('imagen quieta: 5 s que cruzan de un tramo a otro fallan', False, [(225, 375)], T()),
+    ]
+    ok = True
+    for nombre, debe_pasar, quieto, tramos in pruebas:
+        malas, cod = corre(quieto, tramos); pasa = not malas and cod == 0; bien = pasa == debe_pasar and (cod in (0, 1)); ok = ok and bien
+        print(('TOLERANCIA BIEN · ' if bien else 'TOLERANCIA ROTA · ') + nombre + ('' if bien else f" (dio {'PASA' if pasa else 'NO PASA'}, salida {cod})"))
+    return ok, len(pruebas)
 
 
 def exenciones_de_voz(aqui):
@@ -54,25 +90,42 @@ def tolerancias(aqui):
     sys.path.insert(0, str(aqui)); import control_empalme as ce
     FUCSIA, GRIS, W, H = (236, 64, 200), (150, 144, 130), 640, 360
 
-    def caso(tmp, fondos, luz=None, planos=(0,), papel=(), z_rival=-1.0):
-        """fondos: color de fondo por fotograma; luz: fotograma desde el que aparece una mancha clara lejos del rival."""
+    def caso(tmp, fondos, luz=None, planos=(0,), papel=(), z_rival=-1.0, dibuja=None, pista=None):
+        """fondos: color de fondo por fotograma; luz: fotograma desde el que aparece una mancha clara lejos del rival;
+        dibuja(d, f): dibujo propio del caso sobre cada fotograma; pista(f): lo que `pistas.json` dice de los personajes en f."""
         c = pathlib.Path(tmp); (c / 'fotogramas').mkdir()
         for f, col in enumerate(fondos):
             im = Image.new('RGB', (W, H), col); d = ImageDraw.Draw(im); d.ellipse((140, 140, 220, 220), fill=FUCSIA)
             if luz is not None and f >= luz: d.ellipse((430, 120, 520, 210), fill=(240, 240, 240))
+            if dibuja: dibuja(d, f)
             im.save(c / 'fotogramas' / f'f_{f:04d}.jpg', quality=95, subsampling=0)
         ev = {'medidas': {'personajes': {'contactos': []}, 'planos': [{'f0': x} for x in planos], 'jugadas': [{'k': 1, 'pega': 'tin', 'recibe': 'duda'}],
                           'papel': [{'color': '#F3E9D2', 'z': -1.9, 'medios': [[f, 0.5] for f in papel]}]}}
         (c / 'eventos.json').write_text(json.dumps(ev), encoding='utf-8')
-        (c / 'pistas.json').write_text(json.dumps([{'f': f, 'duda': {'v': 1, 'pos': [0, 60, z_rival]}} for f in range(len(fondos))]), encoding='utf-8')
+        (c / 'pistas.json').write_text(json.dumps([{'f': f, 'duda': {'v': 1, 'pos': [0, 60, z_rival]}, **(pista(f) if pista else {})} for f in range(len(fondos))]), encoding='utf-8')
         return c
 
     N = (0, 0, 0); ok, n = True, 0
+    CLARO = (240, 240, 240)
+    # un disco que entra por la derecha: `asoma` px ya dentro en su primer fotograma (el 4) y `v` px más por fotograma
+    disco = lambda asoma, v: (lambda d, f: f >= 4 and d.ellipse((W - asoma - v * (f - 4), 60, W - asoma - v * (f - 4) + 240, 300), fill=CLARO))
+    # un personaje dibujado (cabeza y un brazo) con sus puntos en las pistas; el brazo baja hasta `gira` y desde ahí apunta a la derecha
+    def tin(gira=None, mancha=None):
+        mano = lambda f: [540, 178] if gira is not None and f >= gira else [400, 270]
+        def dib(d, f):
+            d.ellipse((360, 90, 440, 170), fill=CLARO); d.line((400, 178, *mano(f)), fill=CLARO, width=16)
+            if mancha is not None and f >= mancha: d.ellipse((424, 196, 456, 228), fill=CLARO)
+        return dict(dibuja=dib, pista=lambda f: {'tin': {'v': 1, 'r': 40, 'c': [400, 130], 'k': [400, 200], 'm': mano(f)}})
     pruebas = [
         ('contraste: 3 fotogramas seguidos bajo 3:1 se toleran', True, dict(fondos=[N] * 8 + [GRIS] * 3 + [N] * 9), 'contraste'),
         ('contraste: 4 fotogramas seguidos bajo 3:1 fallan', False, dict(fondos=[N] * 8 + [GRIS] * 4 + [N] * 8), 'contraste'),
         ('apariciones: luz nueva en un corte de cámara se exime', True, dict(fondos=[N] * 12, luz=6, planos=(0, 6)), 'apariciones'),
         ('apariciones: la misma luz nueva sin corte falla', False, dict(fondos=[N] * 12, luz=6), 'apariciones'),
+        ('apariciones: lo que nace ya asomado en el borde y apenas avanza falla (Júpiter y el Sol del piloto v2)', False, dict(fondos=[N] * 12, dibuja=disco(45, 1)), 'apariciones'),
+        ('apariciones: lo que nace pegado al borde y se queda quieto falla', False, dict(fondos=[N] * 12, dibuja=disco(45, 0)), 'apariciones'),
+        ('apariciones: un personaje que ya estaba y mueve el brazo de golpe no es aparición', True, dict(fondos=[N] * 12, **tin(gira=6)), 'apariciones'),
+        ('apariciones: luz nueva en la zona de un personaje que no se movió falla', False, dict(fondos=[N] * 12, **tin(mancha=6)), 'apariciones'),
+        ('apariciones: el mismo brazo sin pistas del personaje (nadie dice que ya estaba) falla', False, dict(fondos=[N] * 12, dibuja=tin(gira=6)['dibuja']), 'apariciones'),
         ('telón: rival tapado detrás del telón, dentro del plano de cierre, no cuenta', True, dict(fondos=[N] * 4 + [GRIS] * 12, planos=(0, 2), papel=range(4, 16), z_rival=-2.3), 'contraste'),
         ('telón: el mismo rival tapado fuera del plano de cierre falla', False, dict(fondos=[N] * 4 + [GRIS] * 8 + [N] * 8, planos=(0, 14), papel=range(4, 12), z_rival=-2.3), 'contraste'),
         ('telón: rival DELANTE del telón a medio fundir falla aunque sea el cierre', False, dict(fondos=[N] * 4 + [GRIS] * 12, planos=(0, 2), papel=range(4, 16), z_rival=-1.0), 'contraste'),

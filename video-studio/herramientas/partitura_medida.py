@@ -23,7 +23,11 @@ tiempo con TODOS los personajes con la pose congelada (de `pistas.json`: se mide
 porcentaje con voz y el silencio de voz más largo; luz y saturación medias (si hay fotogramas); voz frente al tramo anterior.
 Da NO PASA solo contra los topes que traiga `partitura.json` (`topes`: `silencio_voz_s`, `imagen_quieta_s`,
 `golpes_10s_respiro` como mínimo de cualquier tramo; por tramo, `golpes_10s`). Un silencio escrito a propósito
-(`sonido.silencio_s`) y el tramo de cierre (`paso: "cierre"`) no cuentan para el tope de voz ni de imagen quieta.
+(`sonido.silencio_s`) y el tramo de cierre (`paso: "cierre"`) no cuentan para el tope de voz ni de poses congeladas.
+La imagen quieta NO tiene exención por tramo (Motor, 2026-12-08: el piloto v2 traía rachas de 4,2, 4,8 y 5,4 s en los tramos 11,
+12 y 13 y `fallas` salía vacío, porque el 11 lleva `silencio_s` y el 12 y el 13 son de cierre: un silencio de VOZ escrito eximía
+también a la IMAGEN): ninguna racha quieta de más de `imagen_quieta_s` fuera de las ventanas de freno escritas (`ventana_quieta`
+de cada tramo). La parte de la racha que cae dentro de una ventana escrita no cuenta; lo de antes y lo de después sí, sumado.
 Todos los topes son hipótesis hasta medirlos en las referencias; este programa filtra errores, no dice que la pieza emocione.
 """
 import json, pathlib, subprocess, sys
@@ -158,7 +162,8 @@ def main():
             if w.exists(): x, sr, g = mv.leer(w); voz[l['id']] = mv.medir(x, sr, l['texto'], g)
 
     filas, malas, previa = [], [], None
-    exento = np.zeros(N, bool)          # cierre y silencios escritos a propósito
+    exento = np.zeros(N, bool)          # cierre y silencios escritos a propósito: eximen la voz y las poses, NO la imagen quieta
+    freno = np.zeros(N, bool)           # ventanas quietas escritas: lo único que no cuenta para la racha de imagen quieta
     for t in tramos:
         f0, f1 = t['fotogramas']; s = (f1 - f0) / fps; fila = {'n': t['n'], 'fotogramas': [f0, f1], 'segundos': round(s, 1)}
         if t.get('paso') == 'cierre' or (t.get('sonido') or {}).get('silencio_s'): exento[f0:f1] = True
@@ -186,6 +191,7 @@ def main():
             malas.append(f"NO PASA · tramo {t['n']} (f{f0}–f{f1}): {fila['golpes_10s']} cambios de imagen por 10 s ({', '.join(f'{k} {v}' for k, v in fila['de_que'].items() if v)}); la partitura pide {pedido}")
         vq = t.get('ventana_quieta')          # freno escrito: fotogramas seguidos sin ningún cambio de imagen (Motor, 2026-12-08: el freno se mide por ventana, no por promedio del tramo)
         if vq:
+            freno[max(0, vq[0]):vq[1]] = True
             dentro = {k: [x for x in v if vq[0] <= x < vq[1]] for k, v in por_tipo.items()}; dentro = {k: v for k, v in dentro.items() if v}; fila['ventana_quieta'] = {'f': vq, 'cambios': dentro}
             if dentro: malas.append(f"NO PASA · tramo {t['n']}: la ventana quieta f{vq[0]}–f{vq[1]} tiene cambios de imagen ({', '.join(f'{k} en f{v[0]}' for k, v in dentro.items())})")
         fila['pedido'] = {k: t[k] for k in ('emocion', 'intensidad', 'ritmo', 'golpes_10s') if k in t}; filas.append(fila)
@@ -206,9 +212,24 @@ def main():
             else:
                 if c / fps > tope_s: malas.append(f'NO PASA · {texto} de {c / fps:.1f} s en f{ini}–f{ini + c} (tope {tope_s} s)')
                 c = 0
+
+    def rachas_quietas(marcas, tope_s):
+        """Imagen quieta: la racha no se corta en una ventana de freno escrita, pero sus fotogramas no cuentan (lo de antes y lo de
+        después se suman: partir una quietud larga con una ventana en medio no la vuelve corta). Ningún tramo exime."""
+        c, ini, total = 0, 0, 0
+        for i, m in enumerate(list(marcas) + [False]):
+            if m:
+                if total == 0: ini = i
+                total += 1
+                if not (i < N and freno[i]): c += 1
+            else:
+                if c / fps > tope_s:
+                    resta = f', {(total - c) / fps:.1f} s dentro de una ventana quieta escrita que no cuentan' if total > c else ''
+                    malas.append(f'NO PASA · imagen quieta (menos del 2 % del cuadro en movimiento) de {c / fps:.1f} s fuera de las ventanas de freno, en f{ini}–f{ini + total} (racha de {total / fps:.1f} s{resta}; tope {tope_s} s)')
+                c = total = 0
     if 'silencio_voz_s' in topes and lineas: rachas(~con_voz, topes['silencio_voz_s'], 'silencio de voz')
     if 'personajes_congelados_s' in topes and fijos is not None: rachas(fijos, topes['personajes_congelados_s'], 'todos los personajes con la pose congelada')
-    if 'imagen_quieta_s' in topes and frac is not None: rachas(frac < QUIETO, topes['imagen_quieta_s'], 'imagen quieta (menos del 2 % del cuadro en movimiento)')
+    if 'imagen_quieta_s' in topes and frac is not None: rachas_quietas(frac < QUIETO, topes['imagen_quieta_s'])
 
     cab = '| # | Fotogramas | s | Pedido (emoción · int. · ritmo · golpes/10 s) | Golpes/10 s | Quieto % · máx. s | Poses congeladas % · máx. s | Voz % · silencio máx. s | Voz frente al tramo anterior | Luz · sat. |'
     lin = [cab, '|' + '---|' * 10]
