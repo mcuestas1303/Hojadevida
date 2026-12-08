@@ -58,23 +58,15 @@
  },
  "avisos": [
   {
-   "para": "Generador de prompts y Motor",
-   "tema": "los recortes 008 y 009 abren con una referencia hacia atrás",
-   "que": "El recorte del bloque 2 abre con «Same jet, one lap around a giant star? Easy, right?» (tramo 5) y el del bloque 3 con «Then forget the probe. Let us ride a beam of light.» (tramo 8). Sueltos, «same jet» y «the probe» no tienen antecedente. La partitura no toca la voz: el texto es del Generador y del Motor",
-   "recomendacion": "Reescribir solo esas dos aperturas para que se sostengan solas sin cambiar lo que dicen en el largo, con 9 palabras o más y sin número: en el tramo 5 nombrar el avión en vez de «same jet» (idea: «One lap around a giant star on a passenger jet? Easy, right?»); en el tramo 8 nombrar el vehículo nuevo sin apoyarse en «then» ni en «the probe» (idea: «No probe is fast enough. Let us ride a beam of light.»). Nombrar otra vez el avión refuerza además el referente del loop 1. Si el texto no se cambia, la alternativa es que cada recorte empiece una línea antes; es peor, porque el recorte 008 abriría con la cifra del Sol y sin su avión"
-  },
-  {
-   "para": "Generador de prompts y Motor",
-   "tema": "el tramo 2 dice «shrinks» y el rival no puede achicarse todavía",
-   "que": "La voz del tramo 2 dice que el rival se achica cada vez que un tamaño se siente, pero por la regla de tamaños no baja de de_su_tamano (≈ 1,25) antes del remate. En la imagen cede terreno (sale despedido) en los tramos 2 a 4 y solo se le ve perder tamaño en los tramos 8 y 9 (de 1,5 a 1,4 y a 1,25) y en el remate (0,35)",
-   "recomendacion": "Decidir si la frase se queda como promesa que se paga en el remate, o si se cambia el verbo por uno que la imagen sí cumpla desde el principio (idea: «backs off»). La partitura no toca la voz"
-  },
-  {
    "para": "Producción",
    "tema": "silencio de voz en el tramo 3",
-   "que": "El tramo 3 pasó de 5,0 a 5,5 s con la misma línea de 10 palabras. Si la voz sale al ritmo de la toma de prueba (≈ 4,5 palabras por segundo) quedan más de 1,5 s sin voz",
-   "recomendacion": "Medirlo en la toma antes del render; si pasa del tope, la línea se reparte sobre el corte entre los dos planos (pausa natural tras «bigger planet») o el tramo se ajusta al largo real de la voz sin bajar de 45 fotogramas a la vista por guiño"
+   "que": "El tramo 3 pasó de 5,0 a 5,5 s con la misma línea de 10 palabras para que quepan los dos guiños. Lo mide el control de voz sobre la toma",
+   "recomendacion": "Decisión del Motor: si el silencio de voz pasa de 1,5 s, se acorta el tramo antes del render; no se añade ninguna línea. Al acortar, cada guiño conserva 45 fotogramas o más a la vista"
   }
+ ],
+ "avisos_resueltos": [
+  "La línea del tramo 2 pasó de «shrinks» a «backs off» (decisión del Motor, propuesta del Generador): el rival retrocede con el golpe en ese mismo tramo, sin cambiar de tamaño",
+  "Los recortes 008 y 009 no se cortan (decisión del Motor): las aperturas de los tramos 5 y 8 quedan como están"
  ],
  "caras_sustitutas_en_el_motor": {
   "sorpresa_suave": "sorpresa",
@@ -338,11 +330,13 @@
    },
    "gesto": [
     "POS-espera-2",
-    "POS-escucha-1"
+    "POS-escucha-1",
+    "GES-tan-E09-3"
    ],
-   "gesto_falta_en_el_banco": [
-    "GES-tan-E09-3 (pregunta con la mano abierta hacia cámara)"
+   "gesto_solo_visto_en_hoja": [
+    "GES-tan-E09-3"
    ],
+   "gesto_falta_en_el_banco": [],
    "sujeto_alto_pct": 50,
    "guinos": [],
    "rival_tamano": null,
@@ -371,7 +365,7 @@
    ],
    "bloque": 1,
    "parada": "1 Tierra",
-   "comunica": "El rival se achica cada vez que un tamaño se puede sentir, y el primero se siente: dar la vuelta a la Tierra en avión.",
+   "comunica": "El rival retrocede cada vez que un tamaño se puede sentir, y el primero se siente: dar la vuelta a la Tierra en avión.",
    "paso": "qué está en juego",
    "va_ganando": "Tin y Tan",
    "emocion": "E02",
@@ -381,7 +375,7 @@
    "voz": [
     {
      "quien": "tan",
-     "texto": "That scribble shrinks whenever you can feel a size.",
+     "texto": "That scribble backs off whenever you can feel a size.",
      "estilo": "playful, conspiratorial",
      "banco": "VOZ-E02-4"
     },
@@ -407,11 +401,15 @@
    "gesto": [
     "POS-espera-1",
     "CIC-espera-1",
-    "POS-vuelo-brazada"
+    "POS-vuelo-brazada",
+    "POS-E02-carga",
+    "GES-tin-E02-4b"
    ],
-   "gesto_falta_en_el_banco": [
-    "GES-tin-E02-4b (rebote y torso hacia el objeto, con el lápiz abajo; visto en hoja, falta verlo en movimiento)"
+   "gesto_solo_visto_en_hoja": [
+    "POS-E02-carga",
+    "GES-tin-E02-4b"
    ],
+   "gesto_falta_en_el_banco": [],
    "sujeto_alto_pct": 38,
    "guinos": [
     "E9"
@@ -424,7 +422,7 @@
     "A17",
     "A18"
    ],
-   "imagen_dice": "el rival, de su tamaño, saliendo despedido en el momento en que la Tierra queda abajo: la regla se ve cumplirse",
+   "imagen_dice": "el rival, de su tamaño, retrocediendo con cada golpe en el momento en que la Tierra queda abajo: la regla se ve cumplirse en el mismo tramo",
    "dato": {
     "cifra": "40 075 km de contorno (solo en la descripción)",
     "equivalencia": "dar la vuelta sin parar en un avión de línea: casi dos días"
@@ -469,11 +467,17 @@
    "gesto": [
     "CIC-vuelo",
     "POS-vuelo-mira",
-    "POS-vuelo-frena"
+    "POS-vuelo-frena",
+    "POS-rival-empuja-vuelo-carga",
+    "POS-rival-empuja-vuelo",
+    "POS-recibe-empuje-vuelo"
    ],
-   "gesto_falta_en_el_banco": [
-    "rival empuja a Tin en vuelo (el banco lo tiene contra Tan y de pie)"
+   "gesto_solo_visto_en_hoja": [
+    "POS-rival-empuja-vuelo-carga",
+    "POS-rival-empuja-vuelo",
+    "POS-recibe-empuje-vuelo"
    ],
+   "gesto_falta_en_el_banco": [],
    "sujeto_alto_pct": 35,
    "guinos": [
     "E2",
@@ -543,10 +547,15 @@
    "gesto": [
     "POS-espera-1-aire",
     "CIC-escucha",
-    "POS-escucha-asiente"
+    "POS-escucha-asiente",
+    "POS-E08-carga",
+    "GES-tan-E08-4"
+   ],
+   "gesto_solo_visto_en_hoja": [
+    "POS-E08-carga",
+    "GES-tan-E08-4"
    ],
    "gesto_falta_en_el_banco": [
-    "GES-tan-E08-4 (puño arriba, 12 fotogramas sostenidos)",
     "llamas y humo del Sol sobre lámina, legibles en un celular"
    ],
    "sujeto_alto_pct": 35,
@@ -614,11 +623,17 @@
    },
    "gesto": [
     "POS-escucha-reacciona",
-    "POS-espera-2-aire"
+    "POS-espera-2-aire",
+    "POS-E04-aire",
+    "GES-tin-E04-4",
+    "ESC-rival-crecido"
+   ],
+   "gesto_solo_visto_en_hoja": [
+    "POS-E04-aire",
+    "GES-tin-E04-4",
+    "ESC-rival-crecido"
    ],
    "gesto_falta_en_el_banco": [
-    "GES-tin-E04-4 (salto atrás en 2 a 4 fotogramas)",
-    "rival crece por escalón a ≈ 1,4 dentro del plano",
     "onda hacia afuera del rival al crecer",
     "humo de tinta del rival",
     "llamas y humo de la estrella sobre lámina"
@@ -691,6 +706,7 @@
     "POS-vuelo-mira",
     "POS-vuelo-brazada"
    ],
+   "gesto_solo_visto_en_hoja": [],
    "gesto_falta_en_el_banco": [],
    "sujeto_alto_pct": 40,
    "guinos": [],
@@ -754,11 +770,18 @@
    },
    "gesto": [
     "CIC-vuelo",
-    "POS-vuelo-mira"
+    "POS-vuelo-mira",
+    "GES-tin-E14-2",
+    "GES-tin-E14-2-levanta",
+    "ESC-rival-tope"
+   ],
+   "gesto_solo_visto_en_hoja": [
+    "GES-tin-E14-2",
+    "GES-tin-E14-2-levanta",
+    "ESC-rival-tope"
    ],
    "gesto_falta_en_el_banco": [
-    "GES-tin-E14-2 (traza a puntos con el lápiz mientras vuela)",
-    "rival en 1,5"
+    "humo de tinta lento del rival en su tope"
    ],
    "sujeto_alto_pct": 20,
    "guinos": [],
@@ -824,11 +847,15 @@
    },
    "gesto": [
     "POS-vuelo-brazada",
-    "POS-vuelo-2"
+    "POS-vuelo-2",
+    "POS-E08-carga",
+    "GES-tin-E08-4"
    ],
-   "gesto_falta_en_el_banco": [
-    "GES-tin-E08-4 (puño arriba tras el combo)"
+   "gesto_solo_visto_en_hoja": [
+    "POS-E08-carga",
+    "GES-tin-E08-4"
    ],
+   "gesto_falta_en_el_banco": [],
    "sujeto_alto_pct": 42,
    "guinos": [],
    "rival_tamano": "1,5 → crecido (≈ 1,4)",
@@ -888,6 +915,7 @@
     "POS-vuelo-2",
     "POS-vuelo-brazada"
    ],
+   "gesto_solo_visto_en_hoja": [],
    "gesto_falta_en_el_banco": [],
    "sujeto_alto_pct": 35,
    "guinos": [],
@@ -945,14 +973,20 @@
    "gesto": [
     "POS-espera-2",
     "POS-escucha-1",
-    "CIC-espera-2"
+    "CIC-espera-2",
+    "GES-tan-E10-3",
+    "GES-tan-E10-3b",
+    "ESC-rival-base"
+   ],
+   "gesto_solo_visto_en_hoja": [
+    "GES-tan-E10-3",
+    "GES-tan-E10-3b",
+    "ESC-rival-base"
    ],
    "gesto_falta_en_el_banco": [
-    "GES-tan-E10-3 con la moneda dibujada en la mano abierta",
-    "rival quieto en ≈ 1,25, atrás",
     "cruce de técnica por doblez de la hoja (el portal no está construido)",
-    "Tin, Tan y el rival en trazo de cuaderno (sin borde de tijera, doble línea que tiembla), con cabezas de la hoja clara, bufanda de Tan en trazo y rival en tinta oscura #2B2420: falta comprobar que la doble línea se lea en movimiento y al 15 % de alto",
-    "la transición de los tres al cruzar el doblez"
+    "la transición de cada uno cuando el canto de la hoja pasa por él",
+    "comprobar que la doble línea del trazo de cuaderno se lee en movimiento y al 15 % de alto"
    ],
    "sujeto_alto_pct": 55,
    "guinos": [],
@@ -1009,15 +1043,24 @@
     "nota": "dos silencios escritos: 0,4 s de silencio total antes del remate (SFX-SIL-2) y hasta 1,5 s de silencio de voz después de la cifra; el fondo sigue debajo"
    },
    "gesto": [
-    "POS-espera-1-aire"
+    "POS-espera-1-aire",
+    "GES-tin-E05-5",
+    "GES-tan-E05-5",
+    "POS-rival-encogido",
+    "ESC-rival-pequeno"
+   ],
+   "gesto_solo_visto_en_hoja": [
+    "GES-tin-E05-5",
+    "GES-tan-E05-5",
+    "POS-rival-encogido",
+    "ESC-rival-pequeno"
    ],
    "gesto_falta_en_el_banco": [
-    "GES-tin-E05-5 y GES-tan-E05-5 (cabeza +25°, brazos flojos, medio paso atrás lento)",
-    "rival que implosiona y queda diminuto y quieto",
+    "implosión del rival",
     "marca de choque en la hoja que se queda hasta el final",
-    "figura que camina en estilo cuaderno",
-    "apertura de plano que conserva el tamaño de la moneda en pantalla (moneda.png existe; visto en hoja, no en movimiento)",
-    "Tan apoyando la moneda sobre la hoja"
+    "Tan apoyando la moneda sobre la hoja",
+    "apertura de plano que conserva el tamaño de la moneda en pantalla (moneda.png existe)",
+    "la marcha del caminante en movimiento (caminante_1 a caminante_4 existen; en la práctica son dos claves)"
    ],
    "sujeto_alto_pct": [
     18,
@@ -1104,11 +1147,15 @@
    "gesto": [
     "POS-escucha-asiente",
     "CIC-espera-1",
-    "CIC-escucha"
+    "CIC-escucha",
+    "GES-tin-E31-3",
+    "GES-tan-E31-3"
    ],
-   "gesto_falta_en_el_banco": [
-    "GES-tin-E31-3 y GES-tan-E31-3 (la misma pose desfasada 2 a 3 fotogramas, hombro con hombro)"
+   "gesto_solo_visto_en_hoja": [
+    "GES-tin-E31-3",
+    "GES-tan-E31-3"
    ],
+   "gesto_falta_en_el_banco": [],
    "sujeto_alto_pct": 50,
    "guinos": [],
    "rival_tamano": "pequeno (≈ 0,35)",
@@ -1157,10 +1204,17 @@
    },
    "gesto": [
     "CIC-espera-2",
-    "CIC-vuelo"
+    "CIC-vuelo",
+    "POS-lanza-abierto-carga",
+    "POS-lanza-abierto-suelta",
+    "POS-sigue-lapiz"
+   ],
+   "gesto_solo_visto_en_hoja": [
+    "POS-lanza-abierto-carga",
+    "POS-lanza-abierto-suelta",
+    "POS-sigue-lapiz"
    ],
    "gesto_falta_en_el_banco": [
-    "lanzamiento del lápiz de Tan en plano abierto",
     "la hoja con su daño visible durante la rampa de alejamiento"
    ],
    "sujeto_alto_pct": 15,
