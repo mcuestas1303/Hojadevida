@@ -17,7 +17,8 @@ Con `--pieza` mide además el mp4 terminado con `medir_referencia.py`, la misma 
 (`estudios/2026-12-07_medida_de_las_referencias.md`): golpes de imagen, cortes, racha quieta, silencio del sonido. Solo informa;
 queda en `<carpeta>/como_referencia.json` y dentro de `partitura_medida.json` (`como_referencia`).
 
-Qué mide por tramo: golpes y golpes por 10 s; tiempo con menos del 2 % del cuadro en movimiento y el tramo quieto más largo;
+Qué mide por tramo: cambios de imagen por 10 s (columna `golpes_10s`; desde el 2026-12-08 cuenta golpe de pelea, corte, lámina,
+entrada o salida, objeto y gesto de cuerpo entero, con su desglose en `de_que`: ver `eventos_de_imagen`); tiempo con menos del 2 % del cuadro en movimiento y el tramo quieto más largo;
 tiempo con TODOS los personajes con la pose congelada (de `pistas.json`: se mide en seco; tope `personajes_congelados_s`);
 porcentaje con voz y el silencio de voz más largo; luz y saturación medias (si hay fotogramas); voz frente al tramo anterior.
 Da NO PASA solo contra los topes que traiga `partitura.json` (`topes`: `silencio_voz_s`, `imagen_quieta_s`,
@@ -86,6 +87,49 @@ def racha(marcas):
     return mejor, ini
 
 
+TIPOS = ('golpe', 'corte', 'lamina', 'entra_sale', 'objeto', 'gesto')
+
+
+def eventos_de_imagen(ev, carpeta, N):
+    """Cambios de imagen por tipo (Motor, 2026-12-08): «golpes por 10 s» mide que la imagen no se quede quieta, no más pelea.
+    Cuenta: golpe de pelea; corte o cambio de plano; entrada o salida de una lámina; entrada o salida de un personaje; objeto
+    (lápiz suelto, cruce de la hoja, el rival que crece o queda atrás); y gesto de cuerpo entero (arranque de un cambio de pose,
+    visto en `pistas.json`: manos o pies se mueven respecto de la cadera más de 0,12 radios de cabeza por fotograma después de
+    15 fotogramas quietos). No cuenta parpadeos, caras, temblor del trazo ni subtítulos. Un gesto a menos de 8 fotogramas de un
+    golpe del mismo personaje es el golpe, no otro evento. La que decide sigue siendo la imagen quieta medida en el render."""
+    m = ev['medidas']; e = {k: [] for k in TIPOS}; jug = m.get('jugadas', [])
+    e['golpe'] = [j['k'] for j in jug if 'k' in j]
+    e['corte'] = [p['f0'] for p in m.get('planos', []) if p['f0'] > 0]
+    for l in m.get('laminas', []):
+        v = l.get('visto') or []
+        for i, f in enumerate(v):          # una lámina que vuelve antes de 1 s (un ciclo de dos claves, como una caminata) no entra ni sale de nuevo
+            if i == 0 or f - v[i - 1] > 30: e['lamina'].append(f)
+            if (i == len(v) - 1 or v[i + 1] - f > 30) and f < N - 1: e['lamina'].append(f)
+    e['objeto'] = [x['f0'] for x in m.get('lapiz_suelto', [])] + [j['f0'] for j in jug if j.get('accion') in ('cruce', 'crece') and 'f0' in j] + [j['f0'] for j in jug if j.get('jugada') == 'quedaAtras' and 'f0' in j]
+    try:
+        pistas = json.load(open(carpeta / 'pistas.json', encoding='utf-8'))
+    except Exception:
+        pistas = []
+    quien = sorted({k for fr in pistas[:1] + pistas[len(pistas) // 2:len(pistas) // 2 + 1] for k, v in fr.items() if isinstance(v, dict)})
+    de_golpe = {q: [j['k'] for j in jug if 'k' in j and q in (j.get('pega'), j.get('recibe'))] for q in quien}
+    for q in quien:
+        antes, quieto, visto = None, 99, None
+        for fr in pistas:
+            d = fr.get(q) or {}; f = fr['f']; v = bool(d.get('v'))
+            if visto is not None and v != visto and f > 0: e['entra_sale'].append(f)
+            visto = v
+            if not v or not d.get('r') or not d.get('k'): antes = None; quieto = 99; continue
+            rel = [(d[c][0] - d['k'][0], d[c][1] - d['k'][1]) for c in ('m', 'mb', 'pa', 'pie') if d.get(c)]
+            if antes is not None and len(antes) == len(rel):
+                paso = max(((a[0] - b[0]) ** 2 + (a[1] - b[1]) ** 2) ** 0.5 for a, b in zip(rel, antes)) / d['r']
+                if paso > 0.12:
+                    if quieto >= 15 and all(abs(f - k) >= 8 for k in de_golpe[q]): e['gesto'].append(f)
+                    quieto = 0
+                else: quieto += 1
+            antes = rel
+    return {k: sorted(v) for k, v in e.items()}
+
+
 def main():
     a = sys.argv[1:]
     if not a: sys.exit(__doc__)
@@ -94,6 +138,7 @@ def main():
     busca = lambda nombre, sub: next((p for p in [carpeta / nombre] + ([pdir / sub / nombre] if pdir else []) if p.exists()), None)
     ev = json.load(open(carpeta / 'eventos.json', encoding='utf-8')); N, fps = ev['cuadros'], ev.get('fps', 30)
     golpes = sorted(j['k'] for j in ev['medidas'].get('jugadas', []) if 'k' in j)
+    por_tipo = eventos_de_imagen(ev, carpeta, N); cambios = sorted(f for v in por_tipo.values() for f in v)
     lt = busca('linea_de_tiempo.json', '05_audio'); lineas = sorted(json.load(open(lt, encoding='utf-8'))['lineas'], key=lambda l: l['f0']) if lt else []
     pf = busca('partitura.json', '02_prompt'); par = json.load(open(pf, encoding='utf-8')) if pf else {}
     topes = {k: v for k, v in (par.get('topes') or {}).items() if v is not None}
@@ -117,7 +162,8 @@ def main():
     for t in tramos:
         f0, f1 = t['fotogramas']; s = (f1 - f0) / fps; fila = {'n': t['n'], 'fotogramas': [f0, f1], 'segundos': round(s, 1)}
         if t.get('paso') == 'cierre' or (t.get('sonido') or {}).get('silencio_s'): exento[f0:f1] = True
-        g = [k for k in golpes if f0 <= k < f1]; fila['golpes'] = len(g); fila['golpes_10s'] = round(len(g) / s * 10, 1) if s else 0
+        g = [k for k in cambios if f0 <= k < f1]; fila['golpes'] = len(g); fila['golpes_10s'] = round(len(g) / s * 10, 1) if s else 0
+        fila['de_que'] = {k: sum(1 for x in v if f0 <= x < f1) for k, v in por_tipo.items()}; fila['golpes_de_pelea'] = fila['de_que']['golpe']
         if frac is not None:
             q = frac[f0:min(f1, len(frac))] < QUIETO; r, ri = racha(q)
             fila['quieto_pct'] = round(100 * float(q.mean())) if len(q) else 0; fila['quieto_max_s'] = round(r / fps, 1); fila['quieto_desde'] = f0 + ri
@@ -137,7 +183,7 @@ def main():
             elif any(f0 <= l['f0'] < f1 for l in lineas) and voz: fila['voz_cambia'] = 'no medible (líneas de menos de 1,5 s de voz)'
         pedido = t.get('golpes_10s') if t.get('golpes_10s') is not None else topes.get('golpes_10s_respiro')
         if pedido and fila['golpes_10s'] < FALTA_GOLPES * pedido and t.get('paso') != 'cierre':
-            malas.append(f"NO PASA · tramo {t['n']} (f{f0}–f{f1}): {fila['golpes_10s']} golpes por 10 s; la partitura pide {pedido}")
+            malas.append(f"NO PASA · tramo {t['n']} (f{f0}–f{f1}): {fila['golpes_10s']} cambios de imagen por 10 s ({', '.join(f'{k} {v}' for k, v in fila['de_que'].items() if v)}); la partitura pide {pedido}")
         fila['pedido'] = {k: t[k] for k in ('emocion', 'intensidad', 'ritmo', 'golpes_10s') if k in t}; filas.append(fila)
 
     # topes globales: un silencio o una imagen quieta pueden cruzar de un tramo a otro

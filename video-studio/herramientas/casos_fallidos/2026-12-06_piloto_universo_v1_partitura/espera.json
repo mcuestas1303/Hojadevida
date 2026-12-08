@@ -4,6 +4,6 @@
  "debe_fallar": [
   "silencio de voz de 13.2 s en f125–f520",
   "imagen quieta (menos del 2 % del cuadro en movimiento) de 6.6 s",
-  "tramo 2 (f300–f600): 1.0 golpes por 10 s"
+  "tramo 2 (f300–f600): 1.0 cambios de imagen por 10 s"
  ]
 }
