@@ -41,7 +41,7 @@ absoluto: sin dato.
   anterior (short 5) usó «pregunta con la respuesta delante».
 - **Emoción:** la curva de `02_prompt/partitura_emocional.md`: dos caídas y dos subidas, asombro en el remate
   (intensidad 5) y calidez en el cierre.
-- **Plataforma y formato:** YouTube, 16:9, 1920×1080, 30 f/s, 80 a 88 s (objetivo 87,9 s); cuatro recortes 9:16.
+- **Plataforma y formato:** YouTube, 16:9, 1920×1080, 30 f/s, 80 a 90 s, tope duro 2 700 fotogramas (objetivo 88,4 s); cuatro recortes 9:16.
 - **Personajes que salen:** `@tin`, `@tan` y `@duda` (el rival; sin nombre en pantalla ni en voz).
 - **Qué NO se muestra:** personas reales, marcas, logotipos, banderas, música ajena.
 - **Generador de video:** ninguno. Voz: Gemini, nivel gratuito, Tin = Puck y Tan = Kore; la genera Producción.
@@ -81,7 +81,7 @@ Las cuentas son del Motor (orden, anexo A); el Generador no calculó ninguna.
 
 - **A qué umbral acerca:** horas de reproducción (el largo) y vistas de Shorts y suscriptores (los recortes).
 - **Qué se prueba (hipótesis del equipo):** si la misma comparación, con pregunta abierta, equivalencias que se
-  sienten, dos caídas y subidas y la voz nueva, sostiene 80 a 88 s.
+  sienten, dos caídas y subidas y la voz nueva, sostiene 80 a 90 s.
 - **Qué lo confirma y qué lo descarta:** antes de publicar, la pieza cumple los topes medidos; publicada, retención
   media, quién sigue a los 30 s y suscriptores por mil vistas, a 48 h y a 7 días. No hay línea base de largo.
 - **Lugar en la tanda:** fuera de tanda; la tanda 02 espera su lectura.
@@ -130,7 +130,7 @@ Las cuentas son del Motor (orden, anexo A); el Generador no calculó ninguna.
 | Qué | De quién |
 |---|---|
 | Resuelto (Motor, 2026-12-08): los recortes 008 y 009 no se cortan (no se sostienen sueltos; `receta.json`, `suelto_aviso`). Los recortes 007 y 010 no se cortan ni se publican antes de que el largo esté terminado, medido y con su lectura | — |
-| Resuelto (orden v1.2, 5b; partitura): los guiños E2 y E3 van en el tramo 3 (f411–f535), cada uno en su plano; el video pasa a 2 638 fotogramas y el cruce a f1869 | — |
+| Resuelto (orden v1.2, 5b; partitura): los guiños E2 y E3 van en el tramo 3 (f416–f542), cada uno en su plano; el video pasa a 2 652 fotogramas y el cruce a f1884 | — |
 | Resuelto (orden v1.2, 5b): «de_su_tamano» ≈ 1,25; «crecido» ≈ 1,4 (1,5 solo en Oort); «pequeno» ≈ 0,35, solo después del remate | — |
 | Tamaño del rival al arrancar (el tramo 2 dice que pierde un escalón) | Director creativo y Creador |
 | Que la doble línea del trazo de cuaderno se lea en movimiento y al 15 % de alto (el cuerpo ya tiene el visto bueno del Creador) | Producción (prueba corta) |
