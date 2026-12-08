@@ -33,7 +33,7 @@
     14,
     17
    ],
-   "nota": "Cinco, todas de escala humana y nunca en líneas seguidas (orden v1.1, sección 3). La voz no dice ninguna cifra astronómica ni ningún año."
+   "nota": "Cinco, todas de escala humana y nunca en líneas seguidas (orden v1.2, sección 3). La voz no dice ninguna cifra astronómica ni ningún año."
   },
   "titulo_nota": "Se queda la consulta medida, completa y sola: revisar_titulo.py PASA sin avisos. La variante que promete la pregunta («…: The Galaxy in Your Hand») pasa de la longitud recomendada y no tiene demanda medida: no se adopta; la promesa de la pregunta la llevan la miniatura y el primer segundo."
  },
@@ -256,7 +256,7 @@
   }
  ],
  "datos": {
-  "regla": "A15 (manda, orden v1.1): en pantalla se escribe UNA cifra, la del remate. Ninguna otra tarjeta lleva cifra, año ni fuente. Las cifras exactas, los supuestos y las fuentes van en la descripción (publicacion.md).",
+  "regla": "A15 (manda, orden v1.2): en pantalla se escribe UNA cifra, la del remate. Ninguna otra tarjeta lleva cifra, año ni fuente. Las cifras exactas, los supuestos y las fuentes van en la descripción (publicacion.md).",
   "cifra_protagonista": {
    "renglones": [
     "≈ 20 km"

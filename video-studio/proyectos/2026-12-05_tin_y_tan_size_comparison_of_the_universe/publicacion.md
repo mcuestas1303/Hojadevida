@@ -39,7 +39,7 @@
     expectativa y el primer segundo la cumple (`comercial/titulos.md`, Y8 y regla 5). Hipótesis: no hay largo medido.
   - **Se mide con:** porcentaje de clics de las impresiones a 7 y 28 días (línea de base).
 
-**Descripción** (lleva lo que la pantalla ya no lleva: cifras exactas, supuestos y fuentes; orden v1.1):
+**Descripción** (lleva lo que la pantalla ya no lleva: cifras exactas, supuestos y fuentes; orden v1.2):
 
 ```text
 If our whole galaxy fit in your hand, how big would everything we can see be? Tin and Tan chase the answer across ten stops, from Earth to the farthest light we can see.
