@@ -135,6 +135,22 @@ diseño**, solo en los tramos 10 a 13; la eligen el director y el Creador entre 
 `herramientas/palitos_estilos.py`. Antes de la receta, Producción hace una **prueba corta fuera de la pieza** (300
 fotogramas, 0 créditos, ≈ 10 min) para medir el tiempo por fotograma; no es una prueba para el dueño.
 
+**Tres puntos que dejó abiertos el paquete del Generador (2026-12-08):**
+
+- **Guiños E2 y E3: se quedan los dos, en el tramo 3.** El dueño decidió el 2026-12-05 que entran («Los dos») y esa
+  decisión no la cambia el Motor. Van **de fondo y de paso, detrás de la acción**, sin voz y sin tarjeta: E2 en el
+  primer plano del tramo, E3 en un plano distinto y posterior, cada uno 1,5 s o más a la vista, con las condiciones de
+  la orden anterior (sin marca, sin nombre, sin persona; E3 dibujado a lápiz). Si los 5 s del tramo no alcanzan, el
+  tramo se alarga lo justo (la pieza va en 86,4 s de 88). E9 sigue en el despegue. Su vigencia se relee el jueves
+  2026-12-10; el que haya vencido sale.
+- **Tamaños del rival, un solo número por palabra:** `de_su_tamano` = ≈ 1,25 (su tamaño de ficha, más alto que Tin y
+  Tan); `crecido` = ≈ 1,4, y 1,5 solo en la Nube de Oort; `pequeno` = ≈ 0,35, solo después del remate. Son los
+  escalones del Creador (`bancos/pose/rival_escalones.json`).
+- **Título del recorte 010:** queda **provisional**. Pasa la revisión de forma pero no tiene demanda medida, y ningún
+  título se publica sin ella: el Motor lo mide en el barrido del jueves 2026-12-10. Los recortes no se publican antes.
+- **Recortes 008 y 009** (abren con una referencia hacia atrás): manda el video largo; su voz no se toca por los
+  recortes. Si sueltos no se entienden, empiezan una línea antes o no se cortan.
+
 **Lo que el Motor contestó sobre la partitura (2026-12-08):**
 
 - **Cantidades en los subtítulos:** vale escribirlas con letras. Los subtítulos tienen que traducir la voz (regla del
