@@ -1,0 +1,177 @@
+{
+ "motor": "gemini-3.8-flash-tts",
+ "voces": {
+  "tan": "Kore",
+  "tin": "Puck"
+ },
+ "fecha": "2026-12-07 19:03",
+ "origen": "proyectos/2026-12-05_tin_y_tan_size_comparison_of_the_universe/02_prompt/partitura.json",
+ "archivo": "toma_voz.wav",
+ "sha256": "d597522f822caff4c143bf50872d954e15ad9c6020f322efb03bcf7b470a88d0",
+ "duracion_s": 87.89,
+ "palabras_por_minuto": 145,
+ "hz": 24000,
+ "consumo": {
+  "total_tokens": 2466,
+  "total_input_tokens": 268,
+  "input_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 268
+   }
+  ],
+  "total_cached_tokens": 0,
+  "total_output_tokens": 2198,
+  "output_tokens_by_modality": [
+   {
+    "modality": "audio",
+    "tokens": 2198
+   }
+  ],
+  "total_tool_use_tokens": 0,
+  "total_thought_tokens": 0,
+  "initial_input_tokens": 268
+ },
+ "turnos": [
+  {
+   "n": 1,
+   "tramo": 1,
+   "quien": "tan",
+   "texto": "If our galaxy fit in your hand, how big is everything we can see?",
+   "estilo": "curious, leaning in"
+  },
+  {
+   "n": 2,
+   "tramo": 2,
+   "quien": "tan",
+   "texto": "That scribble backs off whenever you can feel a size.",
+   "estilo": "playful, conspiratorial"
+  },
+  {
+   "n": 3,
+   "tramo": 2,
+   "quien": "tin",
+   "texto": "Earth by passenger jet, nonstop: almost two days to fly around.",
+   "estilo": "confident, punchy"
+  },
+  {
+   "n": 4,
+   "tramo": 3,
+   "quien": "tan",
+   "texto": "Same jet, bigger planet: days or weeks? Place your bet.",
+   "estilo": "teasing, quick"
+  },
+  {
+   "n": 5,
+   "tramo": 4,
+   "quien": "tin",
+   "texto": "Weeks, not days, just to circle Jupiter one single time.",
+   "estilo": "dry, amused"
+  },
+  {
+   "n": 6,
+   "tramo": 4,
+   "quien": "tan",
+   "texto": "And the Sun? More than six months without ever landing.",
+   "estilo": "impressed, rising"
+  },
+  {
+   "n": 7,
+   "tramo": 5,
+   "quien": "tin",
+   "texto": "Same jet, one lap around a giant star? Easy, right?",
+   "estilo": "cocky, expecting yes"
+  },
+  {
+   "n": 8,
+   "tramo": 5,
+   "quien": "tan",
+   "texto": "You would not live long enough to finish one lap.",
+   "estilo": "slow, stunned"
+  },
+  {
+   "n": 9,
+   "tramo": 6,
+   "quien": "tin",
+   "texto": "It grew. So we need a new ruler: your own lifetime.",
+   "estilo": "determined, regrouping"
+  },
+  {
+   "n": 10,
+   "tramo": 6,
+   "quien": "tan",
+   "texto": "Born the day Voyager 1 launched? Almost thirty-five when it crossed here.",
+   "estilo": "steady, storytelling"
+  },
+  {
+   "n": 11,
+   "tramo": 7,
+   "quien": "tin",
+   "texto": "No one alive today will watch that probe arrive.",
+   "estilo": "quiet, sober"
+  },
+  {
+   "n": 12,
+   "tramo": 7,
+   "quien": "tan",
+   "texto": "And this cloud out here? Nobody has ever seen it.",
+   "estilo": "hushed, wondering"
+  },
+  {
+   "n": 13,
+   "tramo": 8,
+   "quien": "tin",
+   "texto": "Then forget the probe. Let us ride a beam of light.",
+   "estilo": "defiant, fired up"
+  },
+  {
+   "n": 14,
+   "tramo": 8,
+   "quien": "tan",
+   "texto": "Our galaxy still costs you over a thousand lifetimes.",
+   "estilo": "bold, landing it"
+  },
+  {
+   "n": 15,
+   "tramo": 9,
+   "quien": "tin",
+   "texto": "Past our neighbors, the Local Group; then Laniakea, the supercluster around us.",
+   "estilo": "fast, breathless"
+  },
+  {
+   "n": 16,
+   "tramo": 10,
+   "quien": "tan",
+   "texto": "Last jump. Subscribe, then hold out your hand: this coin is our galaxy.",
+   "estilo": "slow, inviting"
+  },
+  {
+   "n": 17,
+   "tramo": 11,
+   "quien": "tin",
+   "texto": "Everything we can see: about twenty kilometers. Almost four hours on foot.",
+   "estilo": "slow, awed, quiet"
+  },
+  {
+   "n": 18,
+   "tramo": 12,
+   "quien": "tan",
+   "texto": "That's as far as we can see from Earth.",
+   "estilo": "soft, settled"
+  },
+  {
+   "n": 19,
+   "tramo": 12,
+   "quien": "tin",
+   "texto": "We are small. And we are still part of it.",
+   "estilo": "warm, smiling"
+  },
+  {
+   "n": 20,
+   "tramo": 12,
+   "quien": "tan",
+   "texto": "So which of those sizes could you actually feel?",
+   "estilo": "bright, curious"
+  }
+ ]
+}
