@@ -344,8 +344,8 @@ export async function guion(m) {
   L(9, 'webb_real', webbR, [[W0, 4.9, Y + 2.9, 0.3], [a10, 6.0, Y + 2.4, 8.5]], { tipo: 'real', z: -4, mascara: 0.6 });
   for (const l of LAM.sort((x, y) => x.capa - y.capa)) B.lamina({ nombre: l.nombre, imagen: l.imagen, tipo: l.o.tipo || 'dibujado', z: l.o.z ?? -2.4, mascara: l.o.mascara ?? 0.6, pos: l.o.pos || (f => { const c = kf(l.claves, f, l.o.lin) || l.claves[0]; return [c[1], c[2]]; }), tam: f => { const c = kf(l.claves, f, l.o.lin); return c ? c[3] : 0; } });
   // la onda del rival al crecer (tramo 5): un aro de tinta clara que se abre y se apaga; sin destello
-  { const aro = m.lienzo(256, 256, g => { g.strokeStyle = crema; g.lineWidth = 9; g.beginPath(); g.arc(128, 128, 112, 0, 7); g.stroke(); });
-    const l = B.lamina({ nombre: 'onda_del_rival', imagen: aro, z: -1.4, pos: () => [3.0, A + 1.3], tam: f => { if (f < fR || f > fR + 16) return 0; const u = (f - fR) / 16; l.malla.material.opacity = 1 - u * u; return mez(0.5, 4.4, Math.sqrt(u)); } }); }
+  { const aro = m.lienzo(256, 256, g => { g.strokeStyle = crema; g.lineWidth = 5; g.beginPath(); g.arc(128, 128, 112, 0, 7); g.stroke(); });          // aro fino y a 3/4 de opacidad: al pasar por la caja del rival bajaba su contraste a 3,07:1 (f900)
+    const l = B.lamina({ nombre: 'onda_del_rival', imagen: aro, z: -1.4, pos: () => [3.0, A + 1.3], tam: f => { if (f < fR || f > fR + 16) return 0; const u = (f - fR) / 16; l.malla.material.opacity = 0.75 * (1 - u * u); return mez(0.5, 4.4, Math.sqrt(u)); } }); }
 
   // ---------------------------------------------------------------- después del cruce: todo lo que se ve va por delante de la hoja (`orden`)
   const canto = f => XS[0] + (XS[1] - XS[0]) * Math.min(1, Math.max(0, (f - CRUCE[0]) / (CRUCE[1] - CRUCE[0])));
