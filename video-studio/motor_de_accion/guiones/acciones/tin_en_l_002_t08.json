@@ -1,6 +1,7 @@
 {
  "id": "t08", "voz": [13, 14], "antes_f": 24, "sujeto_pct": 35,
  "acciones": [
+  { "verbo": "profundidad", "en": "voz:13", "hasta": "voz:14.fin", "metros": 10935 },
   { "verbo": "pose", "quien": "tin", "en": "voz:13", "pose": "GES-tin-E08-4" },
   { "verbo": "pose", "quien": "tan", "en": "voz:14", "pose": "GES-tan-E31-3", "transicion": 12 },
   { "verbo": "doblar_hoja", "quien": "tan", "en": "voz:14.fin+20" },
