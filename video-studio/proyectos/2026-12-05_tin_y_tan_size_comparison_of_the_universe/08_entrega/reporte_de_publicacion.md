@@ -5,7 +5,7 @@
 > Escrito por Producción el 2026-12-09, **antes** de pedir el sí para publicar. Publicar es solo del Manager de redes y
 > el video sale público con el sí del dueño. Lo secreto del universo va en la versión del Drive.
 
-- **Código:** TIN-EN-L-001, versión 2 · **Fecha y hora de publicación:** lo completa el Manager · **Enlace:** lo completa el Manager · **Lo publicó:** lo completa el Manager
+- **Código:** TIN-EN-L-001, versión 2 · **Fecha y hora de publicación:** 2026-12-09, hacia las 16:00 (-06:00) · **Enlace:** https://youtu.be/0p2PIG5OBss · **Lo publicó:** el Manager de redes, en Studio, con el sí del dueño («b) Hoy, ya»)
 
 ## 1. Qué es
 - **Título:** «Size Comparison of the Universe» (31 caracteres; pasó el revisor de títulos sin errores ni avisos el 2026-12-07).
@@ -56,3 +56,5 @@
 5. **Etiquetas y categoría** (cuatro etiquetas; categoría 27, Educación) son propuesta del equipo.
 6. **Sin fecha.** El video no está en el calendario de publicación de diciembre: la fecha la propone el Manager y la decide el dueño. Al fijarla, se copia al Google Calendar con sus dos avisos.
 7. **No se sube ningún archivo de subtítulos:** ya van grabados en la imagen.
+8. **Salió antes de la relectura de los guiños.** El Motor los relee el 2026-12-10; si alguno venció, lo corregible sin volver a subir es la descripción. Lecturas: 48 horas (2026-12-11) y 7 días (2026-12-16), a cargo del Manager.
+9. **Cambios del Manager al empaque:** la descripción abre con la frase de búsqueda, se quitó la línea de las voces sintéticas (decisión del dueño del 2026-11-26), 9 etiquetas y dos hashtags.
