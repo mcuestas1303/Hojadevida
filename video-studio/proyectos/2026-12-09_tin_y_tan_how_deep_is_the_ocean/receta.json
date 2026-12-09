@@ -1,5 +1,5 @@
 {
- "nota": "Hoja ejecutable del paquete del Generador para TIN-EN-L-002. Va por parada: los fotogramas son estimados y los fija la toma de voz. Las acciones las escribe Producción, ancladas a los números de línea de «voz». No trae coordenadas.",
+ "nota": "Hoja ejecutable del paquete del Generador para TIN-EN-L-002. Va por parada: los fotogramas son los medidos en la toma de voz del 2026-12-09. Las acciones las escribe Producción, ancladas a los números de línea de «voz». No trae coordenadas.",
  "ficha": {
   "codigo": "TIN-EN-L-002",
   "version": 1,
@@ -10,14 +10,14 @@
   "formato": "16:9, 1920x1080, 30 f/s",
   "duracion_s": [
    80,
-   100
+   105
   ],
-  "duracion_estimada_f": 2489,
+  "duracion_f": 3138,
   "forma_de_contar": {
    "esta_pieza": "el viaje (descenso continuo) con remate de documental abierto",
    "video_anterior": "piloto TIN-EN-L-001: suspenso"
   },
-  "orden": "comercial/2026-12-09_orden_video_oceano_profundo.md (v1.0)",
+  "orden": "comercial/2026-12-09_orden_video_oceano_profundo.md (v1.2)",
   "hechos": "comercial/2026-12-09_hechos_oceano_profundo.md",
   "voces": {
    "tin": "Puck",
@@ -83,8 +83,8 @@
    "en": "How deep does the ocean actually go? Let's take the long way down.",
    "es": "¿Qué tan profundo es el océano en realidad? Bajemos por el camino largo.",
    "palabras": 13,
-   "f_voz_estimado": 8,
-   "dura_f_estimado": 88,
+   "f_voz": 8,
+   "dura_f": 154,
    "pausa_despues_f": 14
   },
   {
@@ -96,8 +96,8 @@
    "en": "Easy. I can already see the bottom from up here!",
    "es": "Fácil. ¡Desde aquí arriba ya veo el fondo!",
    "palabras": 10,
-   "f_voz_estimado": 110,
-   "dura_f_estimado": 67,
+   "f_voz": 176,
+   "dura_f": 68,
    "pausa_despues_f": null
   },
   {
@@ -109,8 +109,8 @@
    "en": "Here the sunlight fades. Below this line, nothing can grow on it.",
    "es": "Aquí la luz del sol ya no alcanza. Debajo de esta línea, nada puede crecer con ella.",
    "palabras": 12,
-   "f_voz_estimado": 262,
-   "dura_f_estimado": 81,
+   "f_voz": 329,
+   "dura_f": 108,
    "pausa_despues_f": 16
   },
   {
@@ -122,8 +122,8 @@
    "en": "Great! Then we must be almost at the bottom, right?",
    "es": "¡Genial! Entonces ya casi llegamos al fondo, ¿verdad?",
    "palabras": 10,
-   "f_voz_estimado": 359,
-   "dura_f_estimado": 67,
+   "f_voz": 452,
+   "dura_f": 78,
    "pausa_despues_f": 14
   },
   {
@@ -135,8 +135,8 @@
    "en": "Look at the ruler. That was less than two percent of the way.",
    "es": "Mira la regla. Eso fue menos del dos por ciento del camino.",
    "palabras": 13,
-   "f_voz_estimado": 440,
-   "dura_f_estimado": 88,
+   "f_voz": 544,
+   "dura_f": 79,
    "pausa_despues_f": null
   },
   {
@@ -148,8 +148,8 @@
    "en": "A whole kilometer of water over our heads, and it's pitch black.",
    "es": "Un kilómetro entero de agua sobre nuestras cabezas, y está negro del todo.",
    "palabras": 12,
-   "f_voz_estimado": 618,
-   "dura_f_estimado": 81,
+   "f_voz": 713,
+   "dura_f": 147,
    "pausa_despues_f": 18
   },
   {
@@ -161,8 +161,8 @@
    "en": "No sunlight ever reaches this deep. And the water is only a few degrees above freezing.",
    "es": "Aquí nunca llega la luz del sol. Y el agua está a unos pocos grados de congelarse.",
    "palabras": 16,
-   "f_voz_estimado": 717,
-   "dura_f_estimado": 108,
+   "f_voz": 875,
+   "dura_f": 162,
    "pausa_despues_f": null
   },
   {
@@ -174,8 +174,8 @@
    "en": "Okay, why does everything suddenly feel like it's sitting on me?",
    "es": "A ver, ¿por qué de pronto siento que todo se me sienta encima?",
    "palabras": 11,
-   "f_voz_estimado": 911,
-   "dura_f_estimado": 74,
+   "f_voz": 1123,
+   "dura_f": 126,
    "pausa_despues_f": 14
   },
   {
@@ -187,8 +187,8 @@
    "en": "Because it is. This is the abyss: the water presses about four hundred times harder than air.",
    "es": "Porque es así. Este es el abismo: el agua aprieta unas cuatrocientas veces más que el aire.",
    "palabras": 17,
-   "f_voz_estimado": 999,
-   "dura_f_estimado": 115,
+   "f_voz": 1263,
+   "dura_f": 186,
    "pausa_despues_f": null
   },
   {
@@ -200,8 +200,8 @@
    "en": "The deepest zone of all is named after Hades: the hadal zone.",
    "es": "La zona más profunda de todas lleva el nombre de Hades: la zona hadal.",
    "palabras": 12,
-   "f_voz_estimado": 1214,
-   "dura_f_estimado": 81,
+   "f_voz": 1549,
+   "dura_f": 123,
    "pausa_despues_f": 24
   },
   {
@@ -213,8 +213,8 @@
    "en": "And the ruler says we're barely past halfway. I'm done guessing.",
    "es": "Y la regla dice que apenas pasamos la mitad. Ya no adivino más.",
    "palabras": 11,
-   "f_voz_estimado": 1319,
-   "dura_f_estimado": 74,
+   "f_voz": 1687,
+   "dura_f": 134,
    "pausa_despues_f": null
   },
   {
@@ -226,8 +226,8 @@
    "en": "Challenger Deep, the deepest point ever measured: almost eleven kilometers, about two hours on foot, straight down.",
    "es": "Abismo Challenger, el punto más hondo que se ha medido: casi once kilómetros, unas dos horas a pie, derecho hacia abajo.",
    "palabras": 17,
-   "f_voz_estimado": 1654,
-   "dura_f_estimado": 115,
+   "f_voz": 2082,
+   "dura_f": 315,
    "pausa_despues_f": null
   },
   {
@@ -239,8 +239,8 @@
    "en": "So now we've seen the bottom of the ocean!",
    "es": "¡Entonces ya vimos el fondo del océano!",
    "palabras": 9,
-   "f_voz_estimado": 1903,
-   "dura_f_estimado": 61,
+   "f_voz": 2531,
+   "dura_f": 55,
    "pausa_despues_f": 20
   },
   {
@@ -252,8 +252,8 @@
    "en": "One spot of it. Less than a third of the seafloor has ever been mapped in detail.",
    "es": "Un solo punto. Menos de un tercio del fondo del mar se ha cartografiado en detalle.",
    "palabras": 17,
-   "f_voz_estimado": 1984,
-   "dura_f_estimado": 115,
+   "f_voz": 2601,
+   "dura_f": 139,
    "pausa_despues_f": null
   },
   {
@@ -265,8 +265,8 @@
    "en": "Subscribe, and we'll go look at the next part together.",
    "es": "Suscríbete, y vamos juntos a ver la parte que sigue.",
    "palabras": 10,
-   "f_voz_estimado": 2179,
-   "dura_f_estimado": 67,
+   "f_voz": 2820,
+   "dura_f": 75,
    "pausa_despues_f": null
   }
  ],
@@ -478,9 +478,9 @@
    "n": 1,
    "nombre": "Superficie: la pregunta y la apuesta de Tin",
    "parada": "0 · superficie · 0 m",
-   "fotogramas_estimados": [
+   "fotogramas": [
     0,
-    222
+    289
    ],
    "lineas": [
     1,
@@ -512,9 +512,9 @@
    "n": 2,
    "nombre": "Parada 1: donde la luz ya no alcanza",
    "parada": "1 · ≈ 200 m · se acaba la luz útil",
-   "fotogramas_estimados": [
-    222,
-    558
+   "fotogramas": [
+    289,
+    653
    ],
    "lineas": [
     3,
@@ -548,9 +548,9 @@
    "n": 3,
    "nombre": "Parada 2: negro del todo",
    "parada": "2 · ≈ 1 000 m · oscuridad total y frío",
-   "fotogramas_estimados": [
-    558,
-    861
+   "fotogramas": [
+    653,
+    1073
    ],
    "lineas": [
     6,
@@ -582,9 +582,9 @@
    "n": 4,
    "nombre": "Parada 3: el peso del agua",
    "parada": "3 · ≈ 4 000 m · empieza el abismo; presión",
-   "fotogramas_estimados": [
-    861,
-    1154
+   "fotogramas": [
+    1073,
+    1489
    ],
    "lineas": [
     8,
@@ -616,9 +616,9 @@
    "n": 5,
    "nombre": "Parada 4: la zona con nombre de Hades",
    "parada": "4 · ≈ 6 000 m · zona hadal",
-   "fotogramas_estimados": [
-    1154,
-    1429
+   "fotogramas": [
+    1489,
+    1857
    ],
    "lineas": [
     10,
@@ -648,9 +648,9 @@
    "n": 6,
    "nombre": "La caída en silencio",
    "parada": "caída · de ≈ 6 000 a ≈ 10 900 m · sin voz",
-   "fotogramas_estimados": [
-    1429,
-    1609
+   "fotogramas": [
+    1857,
+    2037
    ],
    "lineas": [],
    "silencio_de_voz_s": 6.0,
@@ -677,9 +677,9 @@
    "n": 7,
    "nombre": "Parada 5: el fondo",
    "parada": "5 · ≈ 10 935 m · Abismo Challenger",
-   "fotogramas_estimados": [
-    1609,
-    1879
+   "fotogramas": [
+    2037,
+    2507
    ],
    "lineas": [
     12
@@ -712,9 +712,9 @@
    "n": 8,
    "nombre": "Parada 6: un solo punto",
    "parada": "6 · cierre · lo que nadie ha visto así",
-   "fotogramas_estimados": [
-    1879,
-    2159
+   "fotogramas": [
+    2507,
+    2800
    ],
    "lineas": [
     13,
@@ -745,9 +745,9 @@
    "n": 9,
    "nombre": "Cierre: la parte que sigue",
    "parada": "cierre con voz",
-   "fotogramas_estimados": [
-    2159,
-    2282
+   "fotogramas": [
+    2800,
+    2931
    ],
    "lineas": [
     15
@@ -776,9 +776,9 @@
    "n": 10,
    "nombre": "Plano final: el lápiz sube",
    "parada": "plano final",
-   "fotogramas_estimados": [
-    2282,
-    2489
+   "fotogramas": [
+    2931,
+    3138
    ],
    "lineas": [],
    "silencio_de_voz_s": 6.9,

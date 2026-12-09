@@ -6,7 +6,7 @@
 - **Público objetivo:** el de las lecturas del canal: mayoría hombres de 25 a 44 años, con una parte de 13 a 17; Estados Unidos primero, después Filipinas e India; celular primero y una parte en televisor
 - **Para qué es el video:** que quien lo ve sienta lo chica que es la parte del océano con luz y lo poco que alguien ha visto del resto, y quiera seguir bajando con Tin y Tan
 - **Emoción principal:** asombro con vértigo que crece; alivio al final. Sin sustos
-- **Plataforma y formato:** YouTube, largo 16:9, 80 a 100 s; dos recortes verticales previstos, sin cortar
+- **Plataforma y formato:** YouTube, largo 16:9, 80 a 105 s (mide 104,6 s con la toma de voz); dos recortes verticales previstos, sin cortar
 - **Personajes que salen:** `@tin`, `@tan`. Nadie más
 - **Video de referencia o clip propio:** no hay
 - **Generador de video:** ninguno; render propio. Voz de Gemini en el nivel gratuito (la genera Producción)
@@ -63,7 +63,7 @@ Las cifras están en `estadisticas/datos/` y no se suben; aquí van en palabras.
 | Cruce de técnica (A17) en la parada 6, por doblez, al cuaderno del piloto | El mapa casi en blanco es el dato; reutiliza piezas aprobadas: ninguna técnica nueva |
 | A6 (implosiones) no se usa | Recordaría el accidente del sumergible de 2023, que la orden excluye |
 | Cada parada se sostiene sola; dos recortes previstos | El feed de Shorts es la única vía medida; en el piloto dos recortes no se sostenían solos |
-| Fotogramas estimados por palabras en la partitura | El validador los exige; los fija la toma de voz |
+| Fotogramas de la partitura: primero estimados por palabras, después los medidos en la toma (3 138; 104,6 s) | El validador los exige; la toma salió más lenta que el estimado (152 palabras por minuto) y el Motor subió el tope a 105 s |
 | Sin guiños de fondo | La orden no los pide |
 | «Fades» y no «gives out» en la línea 3; «about two hours on foot» en la línea 12 | Correcciones del Motor (2026-12-09): a 200 m se acaba la luz útil, no toda; el paso al caminar es un rango y «más de dos horas» no aguantaba el extremo rápido |
 | La pieza conserva 10 tramos, 7 paradas y el plano final de 207 fotogramas | Instrucción de forma del Motor (2026-12-09) |
