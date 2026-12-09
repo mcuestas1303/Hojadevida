@@ -108,11 +108,15 @@ const PROP = {
   duda: { cabeza: 1.35, cuello: 0.15, torso: 1.9, brazo: 0.95, ante: 0.9, muslo: 1.05, pierna: 1.0, g: 0.19, mano: 0.21, pie: [0.34, 0.15], sprite: 322, sube: 0.82 },
 };
 const IMG = {};
+// La cabeza se dibuja desde un LIENZO con el sprite, no desde la imagen: el navegador guarda cada imagen reducida a la escala con que
+// se la pidieron y la cambia por la de tamaño real cuando una pose la estira, hasta que la descarta a los ≈ 30 s sin uso; el mismo
+// fotograma salía con la cabeza corrida una fracción de píxel según lo pintado antes y lo que tardó (medido el 2026-12-09, Chrome 158).
+const fijo = im => { const c = document.createElement('canvas'); c.width = im.width; c.height = im.height; c.getContext('2d').drawImage(im, 0, 0); return c; };
 async function cargar(nombre) {
-  const im = new Image(); im.src = `sprites/${PALETA}/${nombre}.png`; await im.decode(); IMG[nombre] = im;
+  const im = new Image(); im.src = `sprites/${PALETA}/${nombre}.png`; await im.decode(); IMG[nombre] = fijo(im);
 }
 async function cargarClara(nombre) {          // cabezas de la hoja clara, para los personajes que ya cruzaron el portal a la hoja del cuaderno (dictamen del Creador, 2026-12-08)
-  const im = new Image(); im.src = `sprites/a_papel_con_fondo_frio/${nombre}.png`; await im.decode(); IMG['clara:' + nombre] = im;
+  const im = new Image(); im.src = `sprites/a_papel_con_fondo_frio/${nombre}.png`; await im.decode(); IMG['clara:' + nombre] = fijo(im);
   if (nombre.startsWith('duda_')) {          // los huecos del rival dejan ver la hoja: el sprite los trae con el frío de la hoja A (#C9D6DE) y aquí la hoja es crema (Creador, 2026-12-08)
     const c = document.createElement('canvas'); c.width = im.width; c.height = im.height; const x = c.getContext('2d'); x.drawImage(im, 0, 0);
     const d = x.getImageData(0, 0, c.width, c.height), o = d.data, T = [43, 36, 32], H = [243, 233, 210];
@@ -492,9 +496,9 @@ function actualizar(dS) {
   camara.position.set(cp[0] + Math.sin(cuadroN * 2.4) * estado.temblor, cp[1] + Math.cos(cuadroN * 3.1) * estado.temblor, cp[2]);
   camara.lookAt(cm[0], cm[1], cm[2]);
 }
-window.cuadro = (pintar = true) => {
+window.cuadro = (pintar = true, borde = pintar) => {          // borde: pinta el borde de papel aunque no se grabe (los 6 fotogramas anteriores a uno grabado: de ahí salen sus calcos)
   rastroF = cuadroN;
-  window.SECO = SECO_URL || !pintar;          // el fotograma que no se graba tampoco pinta el borde de papel (muestras con SOLO o DESDE: minutos en vez de una hora)
+  window.SECO = SECO_URL || !(pintar || borde);          // el fotograma que no se graba tampoco pinta el borde de papel (muestras con SOLO o DESDE: minutos en vez de una hora)
   if (GU.porFotogramas) {                                  // S = número de fotograma; el reloj de la escena solo frena la física
     S = cuadroN; const v = GU.reloj ? GU.reloj(S) : 1; actualizar(v / FPS); if (pintar) renderer.render(escena, camara); cuadroN++;
     return { S, fin: cuadroN >= FIN, cuadro: cuadroN, velocidad: v };

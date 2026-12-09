@@ -98,3 +98,4 @@ fecha,tanda,video,oficio,fase,tokens,creditos,minutos,pasadas,del_banco,nota
 2026-12-09,piloto v2,TIN-EN-L-001,produccion (render),render parcial: 1259 fotogramas en cuatro rangos con guardas; 130 de 132 guardas identicas,0,0,43,1,0,medido: 2605 s; la pieza entera eran 80 min
 2026-12-09,piloto v2,TIN-EN-L-001,produccion (herramientas),causa del defecto de SOLO (calcos y sprite de la cabeza); control_de_mezcla.py con su caso,190000,0,52,1,0,medido; la correccion del motor queda para antes del segundo video
 2026-12-09,piloto v2,TIN-EN-L-001,produccion (firmas),cinco firmas sobre la pieza armada 2fe6e91d2bd3; puerta PASA,1209000,0,20,1,0,medido: tokens de los cinco oficios (animacion dos vueltas)
+2026-12-09,guion por acciones,HERRAMIENTA,produccion (E1 motor por partes),sprite a lienzo + borde previo de calcos + lar/mano/pie del banco; probar_partes.py 15 de 15 identicos,90000,0,35,1,0,estimado en tokens; 16 min de maquina medidos + 19 de trabajo; se paga una vez

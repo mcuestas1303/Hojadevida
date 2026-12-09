@@ -14,7 +14,7 @@
 
 export const NEUTRO = { col: 0, cad: 0, hom: 0, est: 1, apl: 0, lar: { aF: 1, aB: 1, lF: 1, lB: 1 }, mano: { aF: 'punio', aB: 'punio' }, pie: { lF: 0, lB: 0 } };
 // completa una pose del esqueleto 1 para que se pueda mezclar con una del 2 (mezcla() solo recorre las claves de la primera)
-export const pose2 = (p, mas = {}) => ({ ...NEUTRO, ...p, ...mas, lar: { ...NEUTRO.lar, ...(mas.lar || {}) }, mano: { ...NEUTRO.mano, ...(mas.mano || {}) }, pie: { ...NEUTRO.pie, ...(mas.pie || {}) } });
+export const pose2 = (p, mas = {}) => ({ ...NEUTRO, ...p, ...mas, lar: { ...NEUTRO.lar, ...(p.lar || {}), ...(mas.lar || {}) }, mano: { ...NEUTRO.mano, ...(p.mano || {}), ...(mas.mano || {}) }, pie: { ...NEUTRO.pie, ...(p.pie || {}), ...(mas.pie || {}) } });   // 2026-12-09: lar, mano y pie de la pose (banco) ya no se pisan con los neutros
 
 const ANCHO_CADERA = 0.2, ANCHO_HOMBRO = 0.26, UMBRAL_ARCO = 0.85;      // en R; el arco aparece si la punta se mueve más que esto en un fotograma
 

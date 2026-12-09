@@ -25,7 +25,9 @@ const srv = http.createServer((q, r) => {
   const t0 = Date.now(); let n = 0, velocidades = [];
   for (; n < maximo; n++) {
     const guarda = process.env.SECO === '1' ? false : solo.length ? solo.includes(n) : (n >= desde && n % cada === 0);
-    const r = await p.evaluate((g) => window.cuadro(g), guarda);
+    // los calcos de un fotograma salen de las copias de los 6 anteriores (esqueleto2.js): esos llevan el borde de papel aunque no se graben
+    const borde = guarda || (process.env.SECO !== '1' && (solo.length ? solo.some(s => s > n && s - n <= 6) : (n + 6 >= desde)));
+    const r = await p.evaluate(([g, b]) => window.cuadro(g, b), [guarda, borde]);
     velocidades.push(+r.velocidad.toFixed(2));
     if (guarda) {
     const d = await p.evaluate(() => window.foto());
