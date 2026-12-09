@@ -12,8 +12,9 @@
   (`comercial/2026-12-09_temas_abiertos_y_formas.md`, 4b). Es una lectura, un país; los videos que responden duran ≈ 29
   min y son de animales: **no prueba** que un video corto de palitos rinda igual.
 - **Estadísticas del canal:** la lectura vigente sigue siendo la del 2026-12-05 (solo en local): dos Shorts medidos,
-  tráfico casi todo del feed de Shorts, ningún largo medido. El piloto v2 no está publicado. **No hay lectura más
-  nueva**; si el Generador recibe una que contradiga esta orden, la devuelve al Motor antes de escribir.
+  tráfico casi todo del feed de Shorts, ningún largo medido. Hay además una lectura por API del 2026-12-09 07:00 (solo local) que no la contradice. El
+  piloto v2 se publicó el 2026-12-09 hacia las 16:00 (Manager); sin lectura todavía (v1.1). **Si** el Generador recibe
+  otra; si el Generador recibe una que contradiga esta orden, la devuelve al Motor antes de escribir.
 - **Corrección del dueño (2026-12-09):** el contenido no se encierra en comparaciones; la forma se elige por hecho.
 - **Hechos:** `comercial/2026-12-09_hechos_oceano_profundo.md`. Solo se usan los de dos fuentes.
 
@@ -79,3 +80,13 @@ los 1.392 min y ≈ 5,96 M de tokens del piloto v2, y cuántos tipos de toma y a
 
 Con la pieza medida: si el método sirve para serie; la siguiente pieza va en **otra** forma del repertorio (candidata:
 «sin palabras»). Segundas fuentes pendientes del Motor para poder nombrar animales en una versión larga.
+
+## 8. Cambios (v1.1, 2026-12-09)
+
+- El piloto v2 ya está publicado; lecturas el 2026-12-11 y el 2026-12-16.
+- Voz: 16 líneas y 199 palabras (paquete del Generador, 877c366), con 6 s sin voz en la caída y 3 s de silencio en el
+  fondo. Dos recortes verticales previstos, sin cortar.
+- «Hadal, por Hades» tiene dos fuentes (hoja de hechos, fila 14).
+- Claves de estructura y de número (motor 9i): la pieza conserva 10 tramos, 7 paradas y un plano final de 207
+  fotogramas. Puede sumarse una instrucción más.
+- No se corrió `cruzar_orden.py` para esta orden: pendiente del Motor.
