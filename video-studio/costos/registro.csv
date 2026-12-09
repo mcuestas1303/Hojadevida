@@ -80,3 +80,10 @@ fecha,tanda,video,oficio,fase,tokens,creditos,minutos,pasadas,del_banco,nota
 2026-12-08,piloto v2,TIN-EN-L-001,director-creativo,partitura: rival siempre sobre negro; movimientos de los tramos 11 a 13,101000,0,5,1,0,medido: 5 min y 101 mil tokens acumulados del agente
 2026-12-08,piloto v2,TIN-EN-L-001,produccion,guion v2 (agente): quinta pasada tras el render; contraste; laminas; movimientos de T11 a T13; cierre en crema,204000,0,240,1,0,medido: unas 4 h del agente; siete medidas en seco y unas veinte tandas de fotogramas sueltos
 2026-12-08,piloto v2,TIN-EN-L-001,produccion,control previo en seco del guion corregido y f2000-f2651 pintado seguido para medir rachas,,0,30,1,0,medido: 829 s los 652 fotogramas; racha mas larga 3.3 s
+2026-12-08,piloto v2,TIN-EN-L-001,produccion,segundo render de la pieza entera (2652 fotogramas) y composicion,,0,85,1,0,medido: 4652 s el render; composicion unos 5 min; 0 creditos
+2026-12-08,piloto v2,TIN-EN-L-001,produccion,control previo con imagen; partitura medida; tabla al Motor,,0,35,1,0,medido: LISTO PARA FIRMAS; todos los controles en PASA
+2026-12-08,piloto v2,TIN-EN-L-001,director-de-animacion,firma v3 sobre 610700880ba1: APROBADO con observaciones,252000,0,4,1,0,medido: 17 saltos de pose mirados a tamano completo
+2026-12-08,piloto v2,TIN-EN-L-001,director-de-fotografia,firma v3 sobre 610700880ba1: APROBADO con observaciones,152000,0,3,1,0,medido
+2026-12-08,piloto v2,TIN-EN-L-001,editor-de-video,firma v3 sobre 610700880ba1: APROBADO con observaciones,132000,0,7,1,0,medido: texto letra por letra
+2026-12-08,piloto v2,TIN-EN-L-001,disenador-de-sonido,firma v3 sobre 610700880ba1: APROBADO con observaciones,138000,0,10,1,0,medido: audio del mp4 medido; nadie lo ha oido
+2026-12-08,piloto v2,TIN-EN-L-001,supervisor-de-continuidad,firma v3 sobre 610700880ba1: NO APROBADO,301000,0,10,1,0,medido: falta el fuego del pedido A4; el rotulo Heliopause tapa la sonda

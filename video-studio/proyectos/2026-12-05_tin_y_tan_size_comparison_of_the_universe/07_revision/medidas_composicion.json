@@ -16,149 +16,80 @@
    700
   ]
  },
- "fecha_sello": "Dec 5, 2026",
+ "fecha_sello": "Dec 8, 2026",
  "datos": [
   {
-   "dato": "tierra",
-   "entra": 102,
-   "quieto_desde": 107,
-   "sale": 192,
-   "quieto_f": 82,
-   "caja": [
-    100,
-    80,
-    399,
-    208
-   ]
-  },
-  {
-   "dato": "jupiter",
-   "entra": 596,
-   "quieto_desde": 601,
-   "sale": 656,
-   "quieto_f": 52,
-   "caja": [
-    100,
-    80,
-    580,
-    208
-   ]
-  },
-  {
-   "dato": "sol",
-   "entra": 694,
-   "quieto_desde": 699,
-   "sale": 749,
-   "quieto_f": 47,
-   "caja": [
-    100,
-    80,
-    656,
-    208
-   ]
-  },
-  {
-   "dato": "estrella",
-   "entra": 832,
-   "quieto_desde": 837,
-   "sale": 902,
-   "quieto_f": 62,
-   "caja": [
-    100,
-    80,
-    863,
-    259
-   ]
-  },
-  {
    "dato": "heliopausa",
-   "entra": 1076,
-   "quieto_desde": 1081,
-   "sale": 1150,
-   "quieto_f": 66,
+   "entra": 1128,
+   "quieto_desde": 1133,
+   "sale": 1244,
+   "quieto_f": 108,
    "caja": [
     100,
-    80,
-    637,
-    259
+    74,
+    298,
+    120
    ]
   },
   {
    "dato": "oort",
-   "entra": 1204,
-   "quieto_desde": 1209,
-   "sale": 1370,
-   "quieto_f": 158,
+   "entra": 1339,
+   "quieto_desde": 1344,
+   "sale": 1433,
+   "quieto_f": 86,
    "caja": [
     100,
-    80,
-    618,
-    208
+    74,
+    294,
+    120
    ]
   },
   {
    "dato": "via_lactea",
-   "entra": 1580,
-   "quieto_desde": 1585,
-   "sale": 1676,
-   "quieto_f": 88,
+   "entra": 1460,
+   "quieto_desde": 1465,
+   "sale": 1660,
+   "quieto_f": 192,
    "caja": [
     100,
-    80,
-    828,
-    259
+    73,
+    264,
+    115
    ]
   },
   {
-   "dato": "grupo_local",
-   "entra": 1744,
-   "quieto_desde": 1749,
-   "sale": 1840,
-   "quieto_f": 88,
+   "dato": "tarjeta 1",
+   "entra": 2043,
+   "quieto_desde": 2048,
+   "sale": 2079,
+   "quieto_f": 28,
    "caja": [
     100,
-    80,
-    628,
-    208
-   ]
-  },
-  {
-   "dato": "laniakea",
-   "entra": 1892,
-   "quieto_desde": 1897,
-   "sale": 1970,
-   "quieto_f": 70,
-   "caja": [
-    100,
-    80,
-    763,
-    259
-   ]
-  },
-  {
-   "dato": "observable",
-   "entra": 2116,
-   "quieto_desde": 2121,
-   "sale": 2192,
-   "quieto_f": 68,
-   "caja": [
-    100,
-    80,
-    843,
-    259
+    74,
+    463,
+    120
    ]
   }
  ],
  "destellos": {
-  "fotogramas": 2517,
-  "cambios_bruscos": 1,
+  "fotogramas": 2652,
+  "cambios_bruscos": 10,
   "fotogramas_con_cambio": [
-   7
+   7,
+   159,
+   1251,
+   1504,
+   1826,
+   2002,
+   2043,
+   2190,
+   2369,
+   2443
   ],
   "max_cambios_en_1_s": 1,
   "segundo_del_maximo": 0.23,
-  "mayor_salto_de_luminosidad": 29.8,
-  "segundo_del_mayor_salto": 0.23,
+  "mayor_salto_de_luminosidad": 38.2,
+  "segundo_del_mayor_salto": 0.27,
   "saltos_a_pantalla_completa": [],
   "limites": {
    "umbral": 10.0,
