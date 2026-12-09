@@ -90,3 +90,9 @@ Con la pieza medida: si el método sirve para serie; la siguiente pieza va en **
 - Claves de estructura y de número (motor 9i): la pieza conserva 10 tramos, 7 paradas y un plano final de 207
   fotogramas. Puede sumarse una instrucción más.
 - No se corrió `cruzar_orden.py` para esta orden: pendiente del Motor.
+
+## 9. Cambios (v1.2, 2026-12-09)
+
+- Duración: 80 a 105 s (antes 80 a 100). La toma final salió a 152 palabras por minuto (75,0 s de voz), no a las 170
+  estimadas; con los silencios escritos la pieza mide ≈ 105 s. Se recortan solo pausas entre líneas habladas; la caída
+  sin voz (180 fotogramas) y los 3 s de silencio del fondo no se tocan. La voz no se acelera.
