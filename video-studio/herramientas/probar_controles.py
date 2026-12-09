@@ -29,7 +29,25 @@ def main():
     p_ok, p_n = pedidos_dibujados(aqui); ok = ok and p_ok; t_n += p_n
     m_ok, m_n = mezcla_de_partes(aqui); ok = ok and m_ok; t_n += m_n
     g_ok, g_n = guion_por_acciones(aqui); ok = ok and g_ok; t_n += g_n
+    r_ok, r_n = regla_de_la_animatica(aqui); ok = ok and r_ok; t_n += r_n
     print(f"PRUEBA DE CONTROLES: {'PASA' if ok else 'NO PASA'} ({n} casos fallidos, {t_n} casos de tolerancia)"); sys.exit(0 if ok else 1)
+
+
+def regla_de_la_animatica(aqui):
+    """La regla de profundidad de la animática (y de la composición) es lineal: el cursor cae en la fila de su profundidad."""
+    sys.path.insert(0, str(aqui)); import animatica as an
+    from PIL import Image
+    MAX, caja = 10935, (900, 100, 912, 500); cur = {}
+    for m in (0, 200, MAX):
+        cur[m] = an.regla_de_profundidad(Image.new('RGB', (960, 540)), m, [0, 200, 1000, MAX], MAX, caja=caja)
+    pruebas = [
+        ('regla: 0 m cae en el tope y el máximo en el fondo de la barra', cur[0]['y_cursor'] == 100 and cur[MAX]['y_cursor'] == 500),
+        ('regla: 200 m cae en su fila lineal (7 px de 400) y la franja con luz ocupa menos del 2 % del alto', cur[200]['y_cursor'] == 107 and cur[200]['y_luz'] == 107 and (cur[200]['y_luz'] - 100) / 400 < 0.02),
+        ('regla: las marcas no se mueven aunque sus cifras se corran para no pisarse', [y for _, y, _ in cur[0]['marcas']] == [100, 107, 137, 500] and len({c for _, _, c in cur[0]['marcas']}) == 4),
+        ('regla: cifras con punto de millar y «≈»', an.metros_texto(10935) == '≈ 10.935 m' and an.metros_texto(1000) == '≈ 1.000 m' and an.metros_texto(0) == '0 m'),
+    ]
+    for nombre, bien in pruebas: print(('TOLERANCIA BIEN · ' if bien else 'TOLERANCIA ROTA · ') + nombre)
+    return all(b for _, b in pruebas), len(pruebas)
 
 
 def guion_por_acciones(aqui):
