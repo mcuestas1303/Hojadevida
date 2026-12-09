@@ -1,0 +1,21 @@
+{
+ "id": "t01",
+ "nota": "apertura: el lápiz llega, Tan lo atrapa y se lo pasa a Tin; Tan pregunta con la mano abierta",
+ "voz": [1],
+ "acciones": [
+  { "verbo": "colocar", "quien": "duda", "x": 7.6, "y": 1.5, "z": -1.0, "mira": -1, "veces": 1.25, "cara": "duda" },
+  { "verbo": "colocar", "quien": "tan", "x": -0.4, "z": -0.5, "cara": "curiosidad" },
+  { "verbo": "colocar", "quien": "tin", "x": -2.35, "z": -1.2, "cara": "curiosidad" },
+  { "verbo": "ausente", "quien": "duda", "desde": "escena", "hasta": "escena.fin+30" },
+  { "verbo": "firma_entrada", "id": "firma", "atrapa": "tan", "recibe": "tin" },
+  { "verbo": "pose", "quien": "tan", "en": "accion:firma.fin+12", "pose": "POS-espera-2", "transicion": 10 },
+  { "verbo": "pose", "quien": "tan", "en": "voz:1+50", "pose": "GES-tan-E09-3" },
+  { "verbo": "esperar", "quien": "tan", "pose": "GES-tan-E09-3", "desde": "voz:1+50", "hasta": "escena.fin-6", "cada": 24 },
+  { "verbo": "pose", "quien": "tin", "en": "accion:firma.fin+12", "pose": "POS-escucha-1", "transicion": 10 },
+  { "verbo": "esperar", "quien": "tin", "pose": "POS-escucha-1", "desde": "accion:firma.fin+12", "hasta": "voz:1+80", "cada": 20 },
+  { "verbo": "asentir", "quien": "tin", "en": "voz:1+84" },
+  { "verbo": "esperar", "quien": "tin", "pose": "POS-escucha-1", "desde": "voz:1+96", "hasta": "voz:1.fin-12", "cada": 20 },
+  { "verbo": "asentir", "quien": "tin", "en": "voz:1.fin-10" },
+  { "verbo": "camara", "desde": "escena", "claves": [["escena", -1.9, 1.0, 50], ["escena.fin", -1.9, 1.0, 52]] }
+ ]
+}

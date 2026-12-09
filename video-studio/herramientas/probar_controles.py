@@ -28,7 +28,40 @@ def main():
     q_ok, q_n = rachas_quietas(aqui); ok = ok and q_ok; t_n += q_n
     p_ok, p_n = pedidos_dibujados(aqui); ok = ok and p_ok; t_n += p_n
     m_ok, m_n = mezcla_de_partes(aqui); ok = ok and m_ok; t_n += m_n
+    g_ok, g_n = guion_por_acciones(aqui); ok = ok and g_ok; t_n += g_n
     print(f"PRUEBA DE CONTROLES: {'PASA' if ok else 'NO PASA'} ({n} casos fallidos, {t_n} casos de tolerancia)"); sys.exit(0 if ok else 1)
+
+
+def guion_por_acciones(aqui):
+    """`compilar_guion.mjs` (E2 y E4, 2026-12-09): el ejemplo compila; al correr una línea de voz se mueven solas las acciones
+    ancladas a ella y no las demás (sin tocar el archivo de acciones); y un verbo, un ancla o un campo desconocidos NO COMPILAN."""
+    node = shutil.which('node') or next((c for c in ['C:/Program Files/nodejs/node.exe'] if pathlib.Path(c).exists()), None)
+    if not node: print('AVISO · guion por acciones: no encuentro node; sus casos no se corrieron'); return True, 0
+    comp = aqui / 'compilar_guion.mjs'; ej = aqui.parent / 'motor_de_accion' / 'guiones' / 'acciones'; ok = True; n = 0
+    corre = lambda *a: subprocess.run([node, str(comp), *map(str, a)], capture_output=True, text=True, encoding='utf-8', errors='replace')
+    with tempfile.TemporaryDirectory() as tmp:
+        tmp = pathlib.Path(tmp)
+        toma = lambda corre2: {'lineas': [{'n': 1, 'f0': 8, 'f1': 146, 'texto': 'uno dos tres'}, {'n': 2, 'f0': 161 + corre2, 'f1': 262 + corre2, 'texto': 'cuatro cinco'}, {'n': 3, 'f0': 270 + corre2, 'f1': 410 + corre2, 'texto': 'seis'}]}
+        res = []
+        for d in (0, 10):
+            (tmp / f't{d}.json').write_text(json.dumps(toma(d)), encoding='utf-8'); r = corre(ej / 'prueba_e2_piloto_t01_t02.pieza.json', '--tiempos', tmp / f't{d}.json', '--json')
+            res.append(json.loads(r.stdout) if r.returncode == 0 else None)
+        a, b = res
+        en = lambda x, esc, i, campo: x['PIEZA']['escenas'][esc]['acciones'][i][campo]
+        pruebas = [('guion por acciones: el ejemplo (tramos 1 y 2 del piloto) compila', a is not None and b is not None)]
+        if a and b:
+            pruebas += [('guion por acciones: correr la voz 10 fotogramas mueve 10 las marcas ancladas a ella', all(b['marcas'][k] - a['marcas'][k] == 10 for k in a['marcas'])),
+                        ('guion por acciones: lo anclado a la línea 1 no se mueve', en(a, 0, 6, 'en') == en(b, 0, 6, 'en') == 58),
+                        ('guion por acciones: la escena siguiente empieza 10 fotogramas después', b['PIEZA']['escenas'][1]['f0'] - a['PIEZA']['escenas'][1]['f0'] == 10)]
+        esc = lambda acc: ((tmp / 'e.json').write_text(json.dumps({'id': 'e', 'voz': [1], 'acciones': [acc]}), encoding='utf-8'), (tmp / 'p.json').write_text(json.dumps({'id': 'p', 'escenas': ['e.json']}), encoding='utf-8'), corre(tmp / 'p.json', '--tiempos', tmp / 't0.json', '--json'))[2]
+        for nombre, acc, texto in [('un verbo desconocido', {'verbo': 'teletransportar', 'quien': 'tin'}, 'verbo desconocido «teletransportar»'),
+                                   ('un ancla a una línea que la toma no tiene', {'verbo': 'pose', 'quien': 'tin', 'en': 'voz:9+4', 'pose': 'guardia'}, 'no tiene la línea 9'),
+                                   ('un ancla mal escrita', {'verbo': 'pose', 'quien': 'tin', 'en': 'cuando quiera', 'pose': 'guardia'}, 'ancla mal escrita'),
+                                   ('un campo que el verbo no conoce', {'verbo': 'pose', 'quien': 'tin', 'en': 'voz:1', 'pose': 'guardia', 'rapidez': 3}, 'no conoce el campo «rapidez»'),
+                                   ('una pose que no está en el banco', {'verbo': 'pose', 'quien': 'tin', 'en': 'voz:1', 'pose': 'POS-no-existe'}, 'no está en el banco')]:
+            r = esc(acc); pruebas.append((f'guion por acciones: NO COMPILA con {nombre}', r.returncode == 1 and texto in r.stdout))
+    for nombre, bien in pruebas: n += 1; ok = ok and bien; print(('TOLERANCIA BIEN · ' if bien else 'TOLERANCIA ROTA · ') + nombre)
+    return ok, n
 
 
 def mezcla_de_partes(aqui):
