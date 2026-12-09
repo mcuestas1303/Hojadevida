@@ -53,8 +53,13 @@ def guion_por_acciones(aqui):
             pruebas += [('guion por acciones: correr la voz 10 fotogramas mueve 10 las marcas ancladas a ella', all(b['marcas'][k] - a['marcas'][k] == 10 for k in a['marcas'])),
                         ('guion por acciones: lo anclado a la línea 1 no se mueve', en(a, 0, 6, 'en') == en(b, 0, 6, 'en') == 58),
                         ('guion por acciones: la escena siguiente empieza 10 fotogramas después', b['PIEZA']['escenas'][1]['f0'] - a['PIEZA']['escenas'][1]['f0'] == 10)]
+        r = corre(ej / 'prueba_e2_piloto_t01_t02_v2.pieza.json', '--tiempos', tmp / 't0.json', '--json'); v2 = json.loads(r.stdout) if r.returncode == 0 else None
+        pruebas.append(('guion por acciones: la toma «entra» se expande (22 acciones escritas dan 27 al motor) y las omisiones quedan encendidas',
+                        bool(v2) and sum(len(e['acciones']) for e in v2['PIEZA']['escenas']) == 27 and v2['PIEZA']['omisiones'] is True and a is not None and a['PIEZA']['omisiones'] is False))
         esc = lambda acc: ((tmp / 'e.json').write_text(json.dumps({'id': 'e', 'voz': [1], 'acciones': [acc]}), encoding='utf-8'), (tmp / 'p.json').write_text(json.dumps({'id': 'p', 'escenas': ['e.json']}), encoding='utf-8'), corre(tmp / 'p.json', '--tiempos', tmp / 't0.json', '--json'))[2]
         for nombre, acc, texto in [('un verbo desconocido', {'verbo': 'teletransportar', 'quien': 'tin'}, 'verbo desconocido «teletransportar»'),
+                                   ('una toma desconocida', {'toma': 'persecucion', 'quien': 'tin'}, 'toma desconocida «persecucion»'),
+                                   ('un campo que la toma no conoce', {'toma': 'entra', 'quien': 'tin', 'a': [0, 0], 'prisa': 1}, 'no conoce el campo «prisa»'),
                                    ('un ancla a una línea que la toma no tiene', {'verbo': 'pose', 'quien': 'tin', 'en': 'voz:9+4', 'pose': 'guardia'}, 'no tiene la línea 9'),
                                    ('un ancla mal escrita', {'verbo': 'pose', 'quien': 'tin', 'en': 'cuando quiera', 'pose': 'guardia'}, 'ancla mal escrita'),
                                    ('un campo que el verbo no conoce', {'verbo': 'pose', 'quien': 'tin', 'en': 'voz:1', 'pose': 'guardia', 'rapidez': 3}, 'no conoce el campo «rapidez»'),

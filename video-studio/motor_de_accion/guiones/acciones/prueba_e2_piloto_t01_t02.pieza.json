@@ -3,7 +3,7 @@
  "ficha": { "entorno": "patio_tienda_de_computadoras", "paleta": "b_noche_de_tinta", "creado": "2026-12-09", "estado": "prueba de E2: tramos 1 y 2 del piloto v2 regenerados desde acciones" },
  "tiempos": "proyectos/2026-12-05_tin_y_tan_size_comparison_of_the_universe/02_prompt/partitura.json",
  "suelo_y": 60,
- "espacio": true,
+ "espacio": true, "omisiones": false,
  "elenco": ["tin", "tan", "duda"],
  "escenas": ["prueba_e2_piloto_t01.json", "prueba_e2_piloto_t02.json"]
 }

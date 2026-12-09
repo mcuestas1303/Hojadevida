@@ -64,20 +64,53 @@ donde está otro personaje en ese momento.
 |---|---|---|---|
 | `colocar` | pone a alguien al empezar | quien, x, z (y, mira, cara, escala, veces) | |
 | `ausente` | no se dibuja en el intervalo | quien, desde, hasta | |
-| `mover` | de donde está a un lugar | quien, en, a, dura (suave, pose_al_salir, pose_al_llegar) | fin |
-| `pose` | llega a una pose | quien, en, pose (transicion, suave) | |
+| `mover` | de donde está a un lugar | quien, en, a (dura, suave, pose_al_salir, pose_al_llegar) | fin |
+| `pose` | llega a una pose | quien, en, pose (transicion, suave, espera) | |
 | `poses` | secuencia de poses a mano | quien, claves `[[cuándo, pose, suave?]]` | |
 | `esperar` | espera viva, nadie congelado | quien, pose, desde, hasta (cada, fuerza, solo: "piernas") | |
 | `asentir` | asiente escuchando | quien, en (pose, pose_baja) | |
 | `cara` | cambia la cara | quien, en, cara | |
 | `ciclo` | un ciclo del banco repetido | quien, ciclo, desde, hasta | |
-| `volar` | vuela tendido a un lugar | quien, desde, hasta, a (pose, pose_final, tiende, endereza, estela) | fin |
-| `festejar` | rebote corto en el sitio | quien, en, pose (carga) | fin |
+| `volar` | vuela tendido a un lugar | quien, desde, a (hasta, pose, pose_final, tiende, endereza, estela) | fin |
+| `festejar` | rebote corto en el sitio | quien, en, pose (carga, veces, cada) | fin |
 | `tocar` | contacto sin daño (coloca o empuja) | quien, a, en (modo, corre, dist) | k, fin, finRecibe |
-| `golpear` | gancho en el aire; el otro queda flotando | quien, a, en, sube, queda (acercarse, dura, pose_despedido, pose_queda) | k, fin, cae |
+| `golpear` | gancho en el aire; el otro queda flotando | quien, a, en (sube, queda, acercarse, dura, pose_despedido, pose_queda) | k, fin, cae |
 | `lamina` | una imagen en el mundo | nombre, imagen, claves `[[cuándo, x, y, tamaño]]` (capa, tipo, z, mascara, lineal) | |
 | `camara` | el plano | desde, claves `[[cuándo, x, y, % del sujeto, suave?]]` | |
-| `firma_entrada` | lápiz bumerán de apertura (fija del canal) | atrapa, recibe (lapiz_hasta) | fin |
+| `firma_entrada` | lápiz bumerán de apertura (fija del canal) | (atrapa, recibe, lapiz_hasta) | fin |
+
+## Lo que no hace falta escribir (omisiones, 2026-12-09)
+
+Regla: una omisión no esconde una decisión; quien quiere otra cosa la escribe y manda lo escrito.
+`"omisiones": false` en la pieza apaga las dos primeras (la pieza `prueba_e2_piloto_t01_t02` las lleva apagadas: es la copia exacta del guion a mano).
+
+| Qué | Valor por omisión | Se cambia con |
+|---|---|---|
+| **Espera viva** | quien sostiene una misma pose 36 fotogramas o más (1,2 s) y no está `ausente` alterna con la pose de al lado cada 22 fotogramas (cuerpo entero), hasta 8 antes de lo siguiente | `espera_cada` en la pieza; `"espera": "piernas"` o `"no"` en la acción `pose` (va con la pose); `esperar` explícito para otra pose o ritmo |
+| **Cámara de la escena** | plano fijo que contiene a los presentes por donde pasan en la escena: centro en el medio de la caja, sujeto al mayor % que deja 1,6 unidades de aire a los lados y 1,2 arriba y abajo, tope 50 %, con el `sube_px` de la escena. No mira las láminas | una acción `camara` (cuando el plano cambia, o hay un objeto que encuadrar, o el encuadre es una decisión) |
+| `mover.dura` | par(10 + 4 × distancia), entre 12 y 40 fotogramas | `dura` |
+| `volar.hasta` | 24 fotogramas después de `desde` | `hasta` |
+| `pose.transicion` | 8 fotogramas | `transicion` |
+| `golpear` | quien pega llega volando (`acercarse: [50, 14]`); el otro sale 1,2 atrás y 0,5 arriba y queda 1,5 atrás | `acercarse` (o `false`), `sube`, `queda` |
+| `festejar` | 1 vez; con `veces`, una cada 20 fotogramas | `veces`, `cada` |
+| `tocar.modo` | `coloca` | `modo` |
+| `firma_entrada` | atrapa Tan, recibe Tin | `atrapa`, `recibe` |
+| `colocar` | mira a la derecha, cara `concentrado`, escala 1, en el suelo | sus campos |
+
+## Tomas compuestas
+
+Una toma es una función que **devuelve acciones**; el compilador la expande antes de validar, así que lo expandido pasa
+por las mismas comprobaciones y anclas. Se escribe con `"toma"` en vez de `"verbo"`. Se agregan en `TOMAS`
+(`motor_de_accion/acciones.js`): `{ pide, opc, expande: a => [acciones] }`; puede devolver otras tomas; `mas(ancla, n)` corre un ancla.
+
+| Toma | Qué hace | Campos | Se expande a |
+|---|---|---|---|
+| `entra` | entra alguien y lo reciben | quien, a (en = `escena-6`, dura = 32, pose_al_salir = `flota`, pose_al_llegar = `guardia`, reciben `[[quien, lugar, pose]]`) | `ausente` hasta que entra + `mover` + por cada uno que recibe, `mover` y `pose` escalonados (12 + 2·i y 20 + 2·i después) |
+
+```json
+{ "toma": "entra", "quien": "duda", "a": [1.3, 1.5, -1.0], "reciben": [["tan", [-0.44, 1.05], "guardia"], ["tin", [-2.1, 0.2], { "pose": "espera_mano_fuera", "espera": "piernas" }]] }
+```
+La pose de quien recibe puede ser un nombre o `{pose, espera}`.
 
 ## Agregar un verbo
 
@@ -103,8 +136,7 @@ Lo que **no** ve: si el resultado se ve bien. Eso sigue siendo la medida en seco
 ## Límites conocidos
 
 - Los textos en pantalla (tarjetas, subtítulos) no están en el guion del motor: los pone `codigo/video.py`. No hay verbo de texto.
-- El nivel de los verbos de hoy es de uno a uno con las llamadas del guion a mano: el archivo no es más corto. Lo que
-  ahorra es no llevar fotogramas a mano, no copiar las ayudas en cada guion y fallar al compilar. Bajar la escritura
-  pide verbos compuestos y valores por omisión (E3).
+- Medido en los tramos 1 y 2 del piloto (13,9 s): a mano 60 sentencias y 4.342 caracteres; con omisiones y la toma, 22 acciones
+  y 3.156 caracteres (más 7 líneas de pieza). Las láminas y la cámara con claves siguen siendo lo más largo de escribir.
 - Una escena compilada sola no da lo mismo que dentro de la pieza en dos cosas del motor (`jugadas2.js`, `cerrar`):
   el sostén «a doses» depende del último golpe de toda la pieza (`peleaFin`, `SUELTOS`). Importa para E5.

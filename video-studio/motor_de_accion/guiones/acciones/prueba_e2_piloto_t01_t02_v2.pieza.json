@@ -1,0 +1,7 @@
+{
+ "id": "prueba_e2_piloto_t01_t02_v2",
+ "ficha": { "entorno": "patio_tienda_de_computadoras", "paleta": "b_noche_de_tinta", "creado": "2026-12-09", "estado": "prueba: tramos 1 y 2 del piloto v2 con omisiones y una toma" },
+ "tiempos": "proyectos/2026-12-05_tin_y_tan_size_comparison_of_the_universe/02_prompt/partitura.json",
+ "suelo_y": 60, "espacio": true,
+ "escenas": ["prueba_e2_piloto_t01_v2.json", "prueba_e2_piloto_t02_v2.json"]
+}

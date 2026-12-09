@@ -1,0 +1,14 @@
+{
+ "id": "t01", "voz": [1],
+ "acciones": [
+  { "verbo": "colocar", "quien": "duda", "x": 7.6, "y": 1.5, "z": -1.0, "mira": -1, "veces": 1.25, "cara": "duda" },
+  { "verbo": "colocar", "quien": "tan", "x": -0.4, "z": -0.5, "cara": "curiosidad" },
+  { "verbo": "colocar", "quien": "tin", "x": -2.35, "z": -1.2, "cara": "curiosidad" },
+  { "verbo": "firma_entrada", "id": "firma" },
+  { "verbo": "pose", "quien": "tan", "en": "accion:firma.fin+12", "pose": "POS-espera-2" },
+  { "verbo": "pose", "quien": "tan", "en": "voz:1+50", "pose": "GES-tan-E09-3" },
+  { "verbo": "pose", "quien": "tin", "en": "accion:firma.fin+12", "pose": "POS-escucha-1" },
+  { "verbo": "asentir", "quien": "tin", "en": "voz:1+84" },
+  { "verbo": "asentir", "quien": "tin", "en": "voz:1.fin-10" }
+ ]
+}

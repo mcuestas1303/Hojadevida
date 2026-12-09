@@ -59,7 +59,7 @@ function resolver(v, cx) {          // → número, o {ref, campo, mas, par} si 
 }
 
 export async function compilar(archivoPieza, { tiempos = null } = {}) {
-  const { VERBOS: V } = await import('data:text/javascript;base64,' + fs.readFileSync(path.join(ESTUDIO, 'motor_de_accion', 'acciones.js')).toString('base64'));          // la tabla de verbos es la misma que usa el motor (el archivo no importa nada)
+  const { VERBOS: V, TOMAS } = await import('data:text/javascript;base64,' + fs.readFileSync(path.join(ESTUDIO, 'motor_de_accion', 'acciones.js')).toString('base64'));          // la tabla de verbos es la misma que usa el motor (el archivo no importa nada)
   const pieza = lee(archivoPieza), dir = path.dirname(archivoPieza), errores = [];
   for (const k of ['id', 'escenas']) if (!pieza[k]) throw new Error(`a la pieza le falta «${k}»`);
   const ft = tiempos || (pieza.tiempos && path.resolve(ESTUDIO, pieza.tiempos)); if (!ft) throw new Error('la pieza no dice de dónde salen los tiempos de la voz («tiempos») y no se pasó --tiempos');
@@ -76,7 +76,7 @@ export async function compilar(archivoPieza, { tiempos = null } = {}) {
     if (rangos[e.id]) errores.push(`dos escenas se llaman «${e.id}»`); rangos[e.id] = { f0: e._f0, f1: e._f1 }; });
   if (errores.length) return { errores };
   // 2. cada acción contra la tabla de verbos, y sus anclas a fotogramas
-  const cx = { t, rangos, marcas: {}, hechas: {}, V, absolutos: 0, diferidas: 0, escena: null }, poses = { ...(pieza.poses || {}) }, imagenes = { ...(pieza.imagenes || {}) }, salida = [], usados = {};
+  const cx = { t, rangos, marcas: {}, hechas: {}, V, absolutos: 0, diferidas: 0, escena: null }, poses = { ...(pieza.poses || {}) }, imagenes = { ...(pieza.imagenes || {}) }, salida = [], usados = {}, tomas = {};
   const pose = (p, donde) => { const id = p && typeof p === 'object' ? p.base : p; if (typeof id !== 'string') return errores.push(`${donde}: pose mal escrita ${JSON.stringify(p)}`); if (!(id in poses) && /^(POS|GES|CIC)-/.test(id) && !banco.has(id)) errores.push(`${donde}: la pose «${id}» no está en el banco (bancos/pose/)`); };
   const intenta = (donde, fn) => { try { return fn(); } catch (e) { errores.push(`${donde}: ${e.message}`); return 0; } };
   const marcas = (obj, donde) => { for (const [n, v] of Object.entries(obj || {})) { if (n in cx.marcas) errores.push(`${donde}: la marca «${n}» ya existe`); cx.marcas[n] = intenta(`${donde}, marca «${n}»`, () => resolver(v, cx)); } };
@@ -85,7 +85,14 @@ export async function compilar(archivoPieza, { tiempos = null } = {}) {
     for (const [n, p] of Object.entries(e.poses || {})) { pose(p, `escena ${e.id}, pose «${n}»`); poses[n] = p; }
     marcas(e.marcas, `escena ${e.id}`);
     const acciones = [];
-    (e.acciones || []).forEach((a, i) => { const donde = `escena ${e.id}, acción ${i + 1} (${a.verbo}${a.id ? ' «' + a.id + '»' : ''})`, v = V[a.verbo];
+    const lista = [], abre = (a, i, de) => { if (!a.toma) return lista.push([a, `escena ${e.id}, acción ${i + 1}${de} (${a.verbo}${a.id ? ' «' + a.id + '»' : ''})`]);
+      const T = TOMAS[a.toma], donde = `escena ${e.id}, acción ${i + 1}${de} (toma ${a.toma})`; if (!T) return errores.push(`${donde}: toma desconocida «${a.toma}». Tomas que hay: ${Object.keys(TOMAS).join(', ')}. Para agregar una: una entrada en TOMAS (motor_de_accion/acciones.js)`);
+      const sabe = new Set(['toma', 'id', 'nota', ...(T.pide || []), ...(T.opc || [])]); let mal = false;
+      for (const k of T.pide || []) if (a[k] == null) { errores.push(`${donde}: falta «${k}»`); mal = true; }
+      for (const k of Object.keys(a)) if (!sabe.has(k)) { errores.push(`${donde}: la toma «${a.toma}» no conoce el campo «${k}» (conoce: ${[...sabe].slice(3).join(', ')})`); mal = true; }
+      if (mal) return; tomas[a.toma] = (tomas[a.toma] || 0) + 1; intenta(donde, () => T.expande(a).forEach(x => abre(x, i, `${de}, toma ${a.toma}`))); };
+    (e.acciones || []).forEach((a, i) => abre(a, i, ''));
+    lista.forEach(([a, donde]) => { const v = V[a.verbo];
       if (!v) return errores.push(`${donde}: verbo desconocido «${a.verbo}». Verbos que hay: ${Object.keys(V).join(', ')}. Para agregar uno: una entrada en VERBOS (motor_de_accion/acciones.js)`);
       const sabe = new Set(['verbo', 'id', 'nota', ...(v.pide || []), ...(v.opc || [])]), r = { verbo: a.verbo };
       for (const k of v.pide || []) if (a[k] == null) errores.push(`${donde}: falta «${k}»`);
@@ -103,9 +110,9 @@ export async function compilar(archivoPieza, { tiempos = null } = {}) {
     salida.push({ id: e.id, f0: e._f0, f1: e._f1, sube_px: e.sube_px || 0, acciones }); }
   if (errores.length) return { errores };
   const caras = pieza.caras || ['concentrado', 'curiosidad', 'eureka', 'sorpresa', 'sorpresa_suave', 'suspenso', 'calma'].flatMap(c => ['tin_' + c, 'tan_' + c]);
-  const P = { id: pieza.id, N: escenas.at(-1)._f1, suelo_y: pieza.suelo_y ?? 0, espacio: !!pieza.espacio, elenco: pieza.elenco || null, imagenes, poses, caras, escenas: salida };
+  const P = { id: pieza.id, omisiones: pieza.omisiones !== false, ...(pieza.espera_cada ? { espera_cada: pieza.espera_cada } : {}), N: escenas.at(-1)._f1, suelo_y: pieza.suelo_y ?? 0, espacio: !!pieza.espacio, elenco: pieza.elenco || null, imagenes, poses, caras, escenas: salida };
   const lineasFuente = 1 + escenas.reduce((s, e) => s + fs.readFileSync(path.resolve(dir, e._archivo), 'utf8').trimEnd().split('\n').length, 0);
-  return { errores, P, ficha: pieza.ficha || {}, marcas: cx.marcas, resumen: { escenas: salida.map(e => `${e.id} f${e.f0}–f${e.f1}`), acciones: salida.reduce((s, e) => s + e.acciones.length, 0), verbos: usados, anclas_que_resuelve_el_motor: cx.diferidas, fotogramas_escritos_a_mano: cx.absolutos, tiempos: path.relative(ESTUDIO, ft).replace(/\\/g, '/'), tiempos_sha: t.sha } };
+  return { errores, P, ficha: pieza.ficha || {}, marcas: cx.marcas, resumen: { escenas: salida.map(e => `${e.id} f${e.f0}–f${e.f1}`), acciones: salida.reduce((s, e) => s + e.acciones.length, 0), verbos: usados, tomas, escritas: escenas.reduce((n, e) => n + (e.acciones || []).length, 0), anclas_que_resuelve_el_motor: cx.diferidas, fotogramas_escritos_a_mano: cx.absolutos, tiempos: path.relative(ESTUDIO, ft).replace(/\\/g, '/'), tiempos_sha: t.sha } };
 }
 
 export function escribir({ P, ficha, resumen }, archivoPieza) {
@@ -132,7 +139,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   const salida = op('--salida') ? path.resolve(op('--salida')) : path.join(ESTUDIO, 'motor_de_accion', 'guiones', r.P.id + '.js');
   if (!a.includes('--seco')) fs.writeFileSync(salida, escribir(r, archivo));
   const s = r.resumen;
-  console.log(`COMPILA · ${r.P.id}: ${s.escenas.join(' · ')}; ${s.acciones} acciones (${Object.entries(s.verbos).map(([k, n]) => k + ' ' + n).join(', ')}); N = ${r.P.N}`);
+  console.log(`COMPILA · ${r.P.id}: ${s.escenas.join(' · ')}; ${s.escritas} acciones escritas${Object.keys(s.tomas).length ? ' (tomas: ' + Object.entries(s.tomas).map(([k, n]) => k + ' ' + n).join(', ') + ')' : ''} → ${s.acciones} para el motor (${Object.entries(s.verbos).map(([k, n]) => k + ' ' + n).join(', ')}); N = ${r.P.N}`);
   console.log(`   tiempos: ${s.tiempos} (${s.tiempos_sha}); anclas que resuelve el motor al cargar: ${s.anclas_que_resuelve_el_motor}; fotogramas escritos a mano: ${s.fotogramas_escritos_a_mano}`);
   console.log(`   marcas: ${Object.entries(r.marcas).map(([k, v]) => k + '=' + (typeof v === 'number' ? 'f' + v : 'accion:' + v.ref + '.' + v.campo)).join(', ') || 'ninguna'}`);
   if (!a.includes('--seco')) console.log('   guion: ' + path.relative(ESTUDIO, salida).replace(/\\/g, '/'));
