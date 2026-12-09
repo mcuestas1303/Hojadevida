@@ -1,0 +1,49 @@
+{
+ "codigo": "TIN-EN-L-001",
+ "canal": "en",
+ "titulo": "Size Comparison of the Universe",
+ "descripcion": "If our whole galaxy fit in your hand, how big would everything we can see be? Tin and Tan chase the answer across ten stops, from Earth to the farthest light we can see.\n\nThe numbers behind each comparison (our own arithmetic on the sources named):\n1. Earth: 40,075 km around the equator (NASA NSSDCA). A passenger jet at 900 km/h would need ≈ 45 hours.\n2. Jupiter: 142,984 km wide, about 11 times wider than Earth (NASA NSSDCA). Same jet: about 21 days.\n3. The Sun: about 109 times wider than Earth (NASA). Same jet: about 202 days.\n4. WOH G64, a giant star: roughly 2,000 times the size of our Sun (ESO, Nov 21, 2024). Same jet: more than 800 years.\n5. Heliopause: Voyager 1 launched on Sept 5, 1977 and entered interstellar space on Aug 25, 2012, about 122 times the Sun-Earth distance (NASA). That is almost 35 years.\n6. Oort Cloud: predicted, never observed. NASA says Voyager 1 will not reach it for about 300 years.\n7. Milky Way: more than 100,000 light-years across (NASA). At the speed of light, that is more than 1,000 lifetimes of 100 years.\n8. Local Group: nearly 10 million light-years (NASA Goddard), about 100 Milky Ways across.\n9. Laniakea: about 500 million light-years across, as mapped in 2014 (University of Hawaii), about 50 Local Groups across.\n10. Observable universe: about 92 billion light-years across (NASA, 2025). If a galaxy 100,000 light-years wide were a 2 cm coin, that is ≈ 18 km (we round it to about twenty): almost four hours walking at 5 km/h.\n\nThe jet speed (900 km/h), the walking speed (5 km/h) and the coin size (2 cm) are our assumptions. Sizes on screen are not to scale between stops. The Milky Way image is an illustration.\n\nImage credits:\nEarth and heliosphere: NASA's Scientific Visualization Studio\nMilky Way (illustration): NASA/JPL-Caltech/ESO/R. Hurt, CC BY 4.0, modified\nAndromeda: NASA, ESA, B. Williams (University of Washington), CC BY 4.0, modified\nDeep field: NASA, ESA, CSA, and STScI, CC BY 4.0, modified\nNASA, ESO and ESA do not endorse this video.\n\nVoices are synthetic. Subtitles in Spanish are part of the video.",
+ "etiquetas": [
+  "size comparison of the universe",
+  "universe size comparison",
+  "how big is the universe",
+  "Tin & Tan"
+ ],
+ "idioma": "en",
+ "categoria_id": "27",
+ "contenido_sintetico_realista": false,
+ "para_ninos": false,
+ "objetivos": [
+  {
+   "metrica": "lecturas_de_linea_base_hechas (retención media, quién sigue a los 30 s, suscriptores por mil vistas; a 48 h y a 7 días)",
+   "meta": 2,
+   "plazo_dias": 7
+  }
+ ],
+ "fecha_sugerida": "",
+ "archivos": {
+  "video": "video.mp4",
+  "miniatura": "miniatura.png"
+ },
+ "titulo_ficha": {
+  "elegido": "Size Comparison of the Universe",
+  "caracteres": 31,
+  "idioma": "en",
+  "canal": "tin-y-tan",
+  "formato": "largo",
+  "frase_de_busqueda": "size comparison of the universe",
+  "filtro": "revisar_titulo.py --canal tin-y-tan --idioma en --formato largo: PASA, sin errores ni avisos (2026-12-07)",
+  "detalle": "publicacion.md, «Título (ficha)»"
+ },
+ "color": {
+  "neutros": [
+   "#000000",
+   "#F3EAD6"
+  ],
+  "acento": "#FF2BD1",
+  "por_que": "negro del espacio y crema de papel como neutros; el fucsia del rival es el único acento hasta el cruce; después el rival va en tinta oscura sobre la hoja crema (dirección, sección 3b)",
+  "objetivo": "Programa de socios: que el rival se lea de un vistazo en cada parada y sostener 80 a 90 s",
+  "medido": "control de empalme sobre la pieza: contraste mínimo rival/fondo 3,41:1 (mínimo 3:1); revisar_color.py no se corrió sobre esta versión"
+ },
+ "notas": "Piloto largo, versión 2, armada por partes. sha256 2fe6e91d2bd3b6b139551b8ccf363470ecb3c8844027b22f130ef20fc9f838cb; puerta de presentación PASA el 2026-12-09 con las cinco firmas. 88,4 s, 1920x1080, 30 f/s, −14,2 LUFS. Dibujo por código, 0 créditos de imagen y video; voz sintética (Gemini). NO se suben subtítulos (regla del dueño, 2026-11-26): van grabados en español. Objetivos: sin meta propia, es la línea de base del primer largo (ficha técnica, sección 1); el dueño no fijó número y no se inventa uno: lo exigible son las dos lecturas (48 h y 7 días). PENDIENTE EL DÍA DE PUBLICAR (publicacion.md, «Antes de publicar»): reabrir las fuentes, en particular la cifra de WOH G64 (ESO); el Motor relee la vigencia de los guiños el 2026-12-10. Nadie del equipo oyó la mezcla: está medida, no escuchada. Miniatura propia armada con capas del video (codigo/miniatura.py), sin firma de oficios: la galaxia sobre la palma es del tamaño de una moneda y al 25 % casi no se distingue. Etiquetas, categoría (27, Education), para_ninos y contenido_sintetico_realista: propuesta del equipo; los fija el Manager con su método y los decide el dueño. La fecha la propone el Manager y la decide el dueño. Los recortes TIN-EN-S-007 a S-010 no están producidos."
+}
