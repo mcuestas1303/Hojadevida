@@ -1,4 +1,4 @@
-# Orden de video — Tin & Tan · océano profundo («El viaje») · v1.0 · 2026-12-09
+# Orden de video — Tin & Tan · océano profundo («El viaje») · v1.2 · 2026-12-09
 
 > **Estado: autorizada por el dueño para producirse a 0 USD** («Sí, océano profundo» y «Sí, construilo», 2026-12-09).
 > Es la pieza con que se mide el guion por acciones (`comercial/2026-12-09_orden_guion_por_acciones.md`). Publicar es
@@ -24,7 +24,7 @@
 |---|---|
 | Código | TIN-EN-L-002 |
 | Forma | «El viaje»: un descenso continuo de la superficie al fondo. No es una comparación |
-| Duración | 80 a 100 s |
+| Duración | 80 a 105 s (v1.2; un tramo puede llegar a 16 s por el silencio escrito del fondo) |
 | Idioma | Voz en inglés; subtítulos en español quemados; ninguna pista .srt |
 | Formato | 16:9, 1920×1080 |
 | Elenco | Tin y Tan, nadie más. Animales solo si el Creador ya los tiene o como silueta lejana sin nombre |
