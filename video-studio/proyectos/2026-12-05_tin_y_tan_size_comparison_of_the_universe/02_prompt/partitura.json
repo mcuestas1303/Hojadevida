@@ -56,28 +56,35 @@
   "unidad": "veces el alto de Tin de pie",
   "regla": "de_su_tamano ≈ 1,25 · crecido ≈ 1,4 (1,5 solo en la Nube de Oort) · pequeno ≈ 0,35, solo después del remate; el cambio se ve dentro del plano"
  },
- "avisos": [
-  {
-   "para": "el Motor y el guion",
-   "tema": "la cifra escrita no aparece en el render",
-   "que": "En las hojas del render (f2090–f2180) no se ve «≈ 20 km», la única cifra escrita del video (A15), que es además la respuesta a la pregunta abierta",
-   "recomendacion": "que el guion la escriba a trazo entre f2100 y f2128, grande y lejos del pliegue, y que no se vuelva a renderizar sin verla en la hoja en seco"
-  },
-  {
-   "para": "el Motor y el guion",
-   "tema": "el último fotograma del render no es crema plano",
-   "que": "En f2651 siguen en cuadro Tin, Tan, la moneda, el recorrido y el pliegue",
-   "recomendacion": "la rampa única del plano final saca lo dibujado del cuadro antes de f2640 (tramo 13, movimientos)"
-  }
- ],
+ "avisos": [],
  "avisos_resueltos": [
   "La línea del tramo 2 pasó de «shrinks» a «backs off» (decisión del Motor, propuesta del Generador): el rival retrocede con el golpe en ese mismo tramo, sin cambiar de tamaño",
   "Los recortes 008 y 009 no se cortan (decisión del Motor): las aperturas de los tramos 5 y 8 quedan como están",
   "El Motor concedió aire dentro de 90 s (tope duro 2700): 0,5 s tras la pregunta del gancho (+5), ruptura del tramo 5 de 10 a 18 fotogramas (+8), 2 de margen en el tramo 3 y 1 menos en el paso al remate para que no pase de 1,5 s. El aire va donde la partitura pide cambio de emoción, no repartido",
   "La línea 18 dura 1,44 s en la toma: el Motor decidió montarla a 0,85 de velocidad (≈ 1,70 s, 51 fotogramas); el texto y la toma no se tocan",
-  "El silencio del tramo 3 se resolvió acortando el tramo a lo que dura su línea en la toma (124 fotogramas), sin añadir línea (decisión del Motor)"
+  "El silencio del tramo 3 se resolvió acortando el tramo a lo que dura su línea en la toma (124 fotogramas), sin añadir línea (decisión del Motor)",
+  "La cifra «≈ 20 km» faltaba en el segundo render: en el guion corregido entra en f2079 y se queda hasta f2184",
+  "El último fotograma del segundo render no era crema plano: en el guion corregido lo dibujado sale por abajo y desde ≈ f2625 el cuadro es crema plano"
  ],
  "contraste_rival_regla": "El rival va siempre sobre el negro: entre su contorno y el borde de cualquier lámina queda al menos un radio de cabeza del rival de fondo negro. Se elige mover al rival y no ensanchar el halo ni oscurecer la lámina: el halo cambia la línea aprobada y la lámina es el hecho que se enseña; además, separado se lee mejor lo que el rival hace (estorba el paso, no tapa el dato). No se agrega destello ni fundido; no cambian el alto del sujeto, los fotogramas de los golpes ni la franja de subtítulos",
+ "color_de_efecto": {
+  "que": "las llamas del Sol y de la estrella gigante traen rojo, naranja y amarillo",
+  "fotogramas": [
+   686,
+   990
+  ],
+  "dura_s": 10.1,
+  "es": "color de lámina y de efecto con intención, no color de paleta",
+  "por_que": "la regla de 2 neutros + 1 acento gobierna a los personajes, el texto y el trazo; las láminas del mundo real traen el color de lo que muestran (el Sol ya era amarillo y la estrella roja antes de las llamas). El fuego es un pedido del canal (A4) y comunica calor y tamaño: cosas que no se pueden rodear, que es lo que dicen las líneas de esos tramos. Va en la misma familia de color que su lámina y pegado a su borde",
+  "limites": [
+   "solo alrededor del disco del Sol y de la estrella; nunca sobre Tin, Tan, el rival, un rótulo ni un subtítulo",
+   "el fucsia sigue siendo el único acento y solo del rival",
+   "ninguna llama después del cruce de técnica",
+   "sin destello: el salto de luz medido en esos tramos es 1,1 y 0,7 de 255"
+  ],
+  "medida": "revisar_color.py sobre personajes, texto y trazo; las láminas y sus llamas se declaran aparte",
+  "para_la_direccion": "la sección 3b de la dirección debe citar esta nota; no la edité"
+ },
  "caras_sustitutas_en_el_motor": {
   "sorpresa_suave": "sorpresa",
   "suspenso": "concentrado",
@@ -115,7 +122,18 @@
     5,
     7
    ],
-   "como": "Fuego y humo: llamas y humo del Sol (4) y de la estrella gigante (5); humo de tinta del rival al crecer (5 y 7)"
+   "como": "Fuego y humo: llamas alrededor del Sol (4, desde f686) y de la estrella gigante (5, desde f772); el humo es solo del rival, de tinta (4, 5 y 7: f708, f900 y f1347). El Sol y la estrella no echan humo (orden del Motor: humo como está)",
+   "efectos": {
+    "fuego": [
+     4,
+     5
+    ],
+    "humo": [
+     4,
+     5,
+     7
+    ]
+   }
   },
   "A5": {
    "tramos": [
@@ -634,9 +652,7 @@
     "POS-E08-carga",
     "GES-tan-E08-4"
    ],
-   "gesto_falta_en_el_banco": [
-    "llamas y humo del Sol sobre lámina, legibles en un celular"
-   ],
+   "gesto_falta_en_el_banco": [],
    "contraste_rival": [
     {
      "fotogramas": [
@@ -748,11 +764,7 @@
     "GES-tin-E04-4",
     "ESC-rival-crecido"
    ],
-   "gesto_falta_en_el_banco": [
-    "onda hacia afuera del rival al crecer",
-    "humo de tinta del rival",
-    "llamas y humo de la estrella sobre lámina"
-   ],
+   "gesto_falta_en_el_banco": [],
    "contraste_rival": [
     {
      "fotogramas": [
@@ -1045,6 +1057,28 @@
      "lamina": "la Vía Láctea",
      "decision": "cambia el orden del cuadro, de izquierda a derecha: lámina de la Vía Láctea en el tercio izquierdo (puede cortarla el borde izquierdo hasta un cuarto de su ancho, con el núcleo y los brazos visibles), Tin y Tan en el centro y el rival en la mitad derecha, sobre el negro, nunca encima de la lámina. Los tres toques (f1570, f1580, f1614) lo empujan hacia la derecha, lejos de la lámina; el despedido de f1614–f1640 va en horizontal y por encima de la franja de subtítulos. Hasta f1680, ya en el tramo 9, sigue igual",
      "medida": "control_empalme.py: rival contra fondo cercano 3:1 o más en todos los fotogramas de la zona"
+    },
+    {
+     "fotogramas": [
+      1440,
+      1464
+     ],
+     "lamina": "el anillo de Oort",
+     "excepcion": "rival sobre el anillo de Oort",
+     "decision": "excepción con nombre a la regla de ir siempre sobre el negro: en la entrada del tramo el rival sigue sobre el anillo de Oort, que viene del tramo 7; el contraste medido es 4,15:1, por encima del tope de 3:1",
+     "contraste_medido": "4,15:1",
+     "medida": "control_empalme.py",
+     "decide": "Motor",
+     "fecha": "2026-12-08"
+    }
+   ],
+   "cortes_pedidos": [
+    {
+     "f": 1504,
+     "que": "corte de reencuadre a plano de acción",
+     "por_que": "el tramo abre mostrando la escala y en f1504 pasa al plano de acción para los tres toques; es un corte pedido, no un salto",
+     "decide": "Motor",
+     "fecha": "2026-12-08"
     }
    ],
    "sujeto_alto_pct": 42,
@@ -1292,46 +1326,46 @@
     "la marcha del caminante en movimiento (caminante_1 a caminante_4 existen; en la práctica son dos claves)"
    ],
    "movimientos": {
-    "por_que": "la racha de 4,2 s desde f2059 sale de que el render no trae lo que este tramo ya pedía: no se añade nada nuevo",
+    "por_que": "la partitura se ajusta a lo dibujado y no es motivo: la cifra entra en f2079, antes de lo que estaba escrito, y desde que entra la imagen tiene que sostener para que se lea (manual 14, revelación: cifra quieta, no mover la cámara mientras se lee). El movimiento va antes de la cifra; después solo anda el caminante. El asombro lo llevan el remate, la escala del plano abierto, la cifra y el plano de reacción de f2187; a este tamaño el gesto del cuerpo existe pero casi no se lee, y se acepta. Lo casi quieto mide 3,8 s (f2070–f2184), de los que 1,8 s caen en la ventana escrita: queda bajo el tope de 4 s y lo confirma partitura_medida.py sobre el render",
     "lista": [
      {
       "fotogramas": [
        2043,
-       2070
+       2064
       ],
-      "que": "Tin y Tan entran en GES-tin-E05-5 y GES-tan-E05-5 (medio paso atrás lento, cabeza arriba)",
-      "comunica": "asombro: el cuerpo cede ante el tamaño"
+      "que": "Tan apoya la moneda, Tin baja el brazo y se endereza con el lápiz a un lado (GES-tin-E05-5, GES-tan-E05-5), y el encuadre sube para que la moneda quede fuera de la franja de subtítulos",
+      "comunica": "asombro: el cuerpo cede ante el tamaño; la moneda queda como unidad de medida"
      },
      {
       "fotogramas": [
-       2043,
+       2046,
+       2079
+      ],
+      "que": "entra el rótulo «Observable universe» y el caminante arranca sobre el recorrido punteado",
+      "comunica": "lo que se va a medir tiene nombre"
+     },
+     {
+      "fotogramas": [
+       2079,
+       2079
+      ],
+      "que": "entra la cifra «≈ 20 km» en la tarjeta, arriba a la izquierda, cuando Tin la dice; se queda hasta f2184",
+      "comunica": "la respuesta a la pregunta del título"
+     },
+     {
+      "fotogramas": [
+       2079,
        2130
       ],
-      "que": "la apertura del plano sigue, lenta y continua, y llega al 18 % en f2130 (hoy se detiene hacia f2059)",
-      "comunica": "la escala se sigue descubriendo mientras se nombra"
-     },
-     {
-      "fotogramas": [
-       2070,
-       2100
-      ],
-      "que": "el recorrido punteado se dibuja de izquierda a derecha y el caminante arranca",
-      "comunica": "la cifra se vuelve algo que se camina"
-     },
-     {
-      "fotogramas": [
-       2100,
-       2128
-      ],
-      "que": "la cifra «≈ 20 km» se escribe a trazo, grande; en el render no aparece",
-      "comunica": "la respuesta a la pregunta del título"
+      "que": "sostiene: solo anda el caminante; la cámara no se mueve mientras se lee",
+      "comunica": "leer y entender"
      },
      {
       "fotogramas": [
        2130,
        2187
       ],
-      "que": "ventana quieta: la cámara ya está asentada; no entra ni arranca nada",
+      "que": "ventana quieta: no entra ni arranca nada",
       "comunica": "asimilar"
      }
     ],
@@ -1606,9 +1640,9 @@
      {
       "fotogramas": [
        2445,
-       2640
+       2625
       ],
-      "que": "un solo movimiento de cámara, lento y sin parar: se aleja del 50 % al 15 % (llega hacia f2560) mientras se desplaza hacia arriba y a la derecha, por donde se va el lápiz; Tin, Tan, la moneda, la marca y el pliegue salen por abajo a la izquierda, opacos, sin fundido",
+      "que": "un solo movimiento de cámara, lento y sin parar: se aleja del 50 % al 15 % (llega al final de la rampa; mediana del plano 23 %) mientras se desplaza hacia arriba y a la derecha, por donde se va el lápiz; Tin, Tan, el rival pequeño, la moneda, la marca y el pliegue salen por abajo, opacos, sin fundido (Tin y Tan hacia f2613–f2619)",
       "comunica": "calma y salida: seguimos al lápiz, no a ellos; empalma con el inicio, donde el lápiz vuelve"
      },
      {
@@ -1629,16 +1663,27 @@
      },
      {
       "fotogramas": [
-       2640,
+       2625,
        2652
       ],
-      "que": "solo el tono #F3E9D2 plano: último fotograma en crema",
+      "que": "desde ≈ f2625, solo el tono #F3E9D2 plano: último fotograma en crema",
       "comunica": "empalme con los seis fotogramas de tono del inicio"
      }
     ],
     "regla": "ninguna racha de imagen quieta de más de 4 s fuera de la ventana quieta escrita; se comprueba con partitura_medida.py sobre el guion en seco antes de renderizar"
    },
+   "rival_en_cuadro": {
+    "fotogramas": [
+     2445,
+     2619
+    ],
+    "como": "pequeño y quieto junto a la marca del choque; no actúa y se va con la hoja, sin corte",
+    "por_que": "lo vencido no se borra: es parte del daño que se queda",
+    "decide": "Motor",
+    "fecha": "2026-12-08"
+   },
    "sujeto_alto_pct": 15,
+   "sujeto_alto_nota": "excepción aceptada por el Motor (2026-12-08): el alto del sujeto en el plano mide 23 % de mediana en vez de 15 %, porque la rampa única parte del 50 % y llega al 15 % al final",
    "guinos": [],
    "rival_tamano": null,
    "tecnica": "cuaderno dibujado: mundo a lápiz sobre la hoja; Tin, Tan y el rival en trazo de cuaderno: la misma figura sin borde de tijera, a lápiz sobre la hoja, con doble línea que tiembla un poco; mismo diseño (forma, proporciones); cabezas de la hoja clara (contorno de tinta, visera y lentes visibles), no las de noche; la bufanda de Tan también en trazo de cuaderno, con contorno de tinta y su mostaza; el lápiz de Tin queda limpio; el rival en tinta oscura #2B2420 sobre la hoja clara, como dice su ficha (el fucsia es solo de antes del cruce). El cuerpo en trazo de cuaderno tiene el visto bueno del Creador de personajes; queda como hipótesis solo que la doble línea se lea en movimiento y al 15 % de alto. Pliegue: raya vertical punteada y tenue al margen izquierdo, donde terminó el doblez",

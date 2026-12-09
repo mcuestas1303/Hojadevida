@@ -102,10 +102,11 @@ def datos(K, L, R, FECHA_SELLO):
     out = []
     for nombre in ("heliopausa", "oort"):                              # anclados a su línea de voz: entran y salen con ella
         l = linea(rot[nombre]["ancla"])
-        out.append((l["f0"], l["f1"], TARJETA_Y, (R(ROTULO, (rot[nombre]["renglones"][0], "subr")),), nombre))
+        trazo = "punt" if "puntos" in rot[nombre].get("estilo", "") else "subr"      # receta: la Nube de Oort va «a puntos, como hipótesis»
+        out.append((l["f0"], l["f1"], TARJETA_Y, (R(ROTULO, (rot[nombre]["renglones"][0], trazo)),), nombre))
     a, b = TRAMO[rot["via_lactea"]["tramo"]]["fotogramas"]              # «illustration»: mientras la imagen integrada está a la vista en su tramo
     if SECO and "via_lactea_real" in SECO["laminas"]:
-        a, b = max(a, SECO["laminas"]["via_lactea_real"][0]), min(b, SECO["laminas"]["via_lactea_real"][1] + 1)
+        a, b = max(a, SECO["laminas"]["via_lactea_real"][0]), SECO["laminas"]["via_lactea_real"][1] + 1      # dura mientras la lámina exista, aunque pase al tramo siguiente (continuidad v3: se quitaba en f1660 con la imagen aún a la vista)
     out.append((a, b, TARJETA_Y, (R(36, rot["via_lactea"]["renglones"][0]),), "via_lactea"))
     l = linea(d["cifra_protagonista"]["ancla"])                         # el nombre entra con la línea; la cifra, cuando empieza su frase
     f_cifra = l["tramos_f"][1] if len(l.get("tramos_f", ())) > 1 else (l["f0"] + l["f1"]) // 2
@@ -233,5 +234,14 @@ def sonido(K, L):
         fondo=True,                                                      # manual/08, «Mezcla»: excepción de esta pieza; cama sostenida bajo la percusión
         fondo_realce=((K["remate"], t1(pago), 3.0),),                    # el acorde del remate: el fondo sube 3 dB y suma su tercera hasta el fin del tramo (MUS-E05-5)
         ambientes=tuple(humo),
+        # Ajuste del 2026-12-08 (orden del Motor tras la revisión de sonido v3; cifras antes/después en 07_revision). Hipótesis: nadie lo ha oído.
+        # Bajo la voz, cada efecto se fija respecto del nivel que la voz tiene en ese momento: los golpes, 3 dB por debajo (antes quedaban de 4 a 11 por
+        # debajo, o por encima en dos casos); lo que anticipa, 5; la atrapada de la firma, 4; las texturas (lápiz, papel, pasos, fuego), más abajo.
+        relativo_a_la_voz={**{g: -3.0 for g in ("golpe", "golpe_grave", "golpe_agudo", "golpe_doble", "empuje")},
+                           **{w: -5.0 for w in ("silbido", "silbido_corto", "silbido_sube", "despegue", "caida")},
+                           "firma_atrapada": -4.0, "firma_chasquido": -4.0, "trazo_de_lapiz": -6.0, "subida": -3.0, "moneda": -6.0, "doblez_de_papel": -8.0, "paso_en_papel": -9.0, "fuego_crece": -10.0},
+        niveles={"suspiro": -22, "paso_en_papel": -26, "trazo_de_lapiz": -22},                  # sin voz encima: el suspiro quedaba 4 dB bajo la música; los pasos tras la voz, a ras de ella
+        musica_tramos_db=((t0(8), t1(8), -2.0), (t0(10), t1(10), -1.0)),  # separación voz–música: el tramo 8 medía 12,5–13,2 LU y el 10, 13,3 (norma 13–19)
+        tramos=tuple((n, t0(n), t1(n)) for n in TRAMO),                 # para medir la separación voz–música tramo por tramo
         tope_bajo_voz=-20, techo=-4.0,                                   # la voz ocupa el 83 % de la pieza: con el tope de −30 de la versión 1 casi ningún golpe se oiría (A7). Hipótesis; se comprueba con el reconocedor sobre la mezcla
     )

@@ -26,7 +26,49 @@ def main():
     t_ok, t_n = tolerancias(aqui); ok = ok and t_ok
     v_ok, v_n = exenciones_de_voz(aqui); ok = ok and v_ok; t_n += v_n
     q_ok, q_n = rachas_quietas(aqui); ok = ok and q_ok; t_n += q_n
+    p_ok, p_n = pedidos_dibujados(aqui); ok = ok and p_ok; t_n += p_n
     print(f"PRUEBA DE CONTROLES: {'PASA' if ok else 'NO PASA'} ({n} casos fallidos, {t_n} casos de tolerancia)"); sys.exit(0 if ok else 1)
+
+
+def pedidos_dibujados(aqui):
+    """`control_de_pedidos.py` (Motor, 2026-12-08): lo que la partitura declara tiene que estar en lo que el motor midió, y en su
+    tramo. Medidas escritas aquí mismo; el caso real (piloto v2 sin fuego) está en `casos_fallidos/`."""
+    TR = [{'n': 1, 'fotogramas': [0, 100]}, {'n': 2, 'fotogramas': [100, 200]}, {'n': 3, 'fotogramas': [200, 300]}]
+
+    def corre(pedidos, efectos=None, laminas=(), marcas=(), golpes=(), encoge=None, sin_rastro=False):
+        with tempfile.TemporaryDirectory() as tmp:
+            c = pathlib.Path(tmp); med = {'laminas': [{'nombre': n, 'visto': list(range(a, b))} for n, a, b in laminas], 'jugadas': [{'k': k} for k in golpes]}
+            if not sin_rastro: med['efectos'] = efectos or {}
+            (c / 'eventos.json').write_text(json.dumps({'fps': 30, 'cuadros': 300, 'eventos': [{'nombre': n, 'cuadro': f} for n, f in marcas], 'medidas': med}), encoding='utf-8')
+            (c / 'pistas.json').write_text(json.dumps([{'f': f, 'duda': {'v': 1, 'esc': 0.3 if encoge is not None and f >= encoge else 1.0}} for f in range(300)]), encoding='utf-8')
+            (c / 'partitura.json').write_text(json.dumps({'codigo': 'TIN-X', 'tramos': TR, 'pedidos_canal': pedidos}), encoding='utf-8')
+            r = subprocess.run([sys.executable, str(aqui / 'control_de_pedidos.py'), tmp], capture_output=True, text=True, encoding='utf-8', errors='replace')
+        return [l for l in r.stdout.splitlines() if l.startswith('NO PASA')], r.returncode
+
+    A4 = {'A4': {'tramos': [1, 2]}}
+    pruebas = [          # (nombre, debe pasar, texto que la falla debe traer, argumentos)
+        ('pedidos: fuego y humo dibujados en sus tramos pasan', True, None, dict(pedidos=A4, efectos={'llama': [20, 21], 'humoC': [150]})),
+        ('pedidos: A4 declarado y solo humo (el piloto v2) falla diciendo que falta fuego', False, 'pedido A4 (fuego y humo): falta fuego en el guion', dict(pedidos=A4, efectos={'humoC': [20, 150]})),
+        ('pedidos: el fuego fuera de los tramos declarados no cuenta', False, 'pedido A4 (fuego y humo): falta fuego en el guion', dict(pedidos=A4, efectos={'fuego': [250], 'humoC': [20, 150]})),
+        ('pedidos: un tramo declarado sin fuego ni humo falla y dice cuál', False, 'falta en el guion en el tramo 2 (f100–f200)', dict(pedidos=A4, efectos={'fuego': [20], 'humo': [30]})),
+        ('pedidos: con detalle por efecto, el fuego se exige en el tramo que la partitura nombra', False, 'falta fuego en el guion en el tramo 2 (f100–f200)', dict(pedidos={'A4': {'tramos': [1, 2], 'efectos': {'fuego': [1, 2], 'humo': [2]}}}, efectos={'fuego': [20], 'humo': [150]})),
+        ('pedidos: una lámina de llamas a la vista en el tramo cuenta como fuego', True, None, dict(pedidos=A4, laminas=[('llamas_del_sol', 10, 60)], efectos={'humo': [150]})),
+        ('pedidos: la lámina «sonda» no es una onda (A6 sin explosión ni implosión falla)', False, 'pedido A6 (explosión e implosión): falta en el guion en el tramo 3', dict(pedidos={'A6': {'tramos': [3]}}, laminas=[('sonda', 200, 300)])),
+        ('pedidos: un personaje que se encoge de golpe en el tramo es la implosión (A6 pasa)', True, None, dict(pedidos={'A6': {'tramos': [3]}}, encoge=250)),
+        ('pedidos: choque con marca pero sin reacción del mundo falla', False, 'pedido A5 (choque): falta en el guion en el tramo 2', dict(pedidos={'A5': {'tramos': [2]}}, marcas=[('choque', 150)])),
+        ('pedidos: choque con marca y lámina de marca en el tramo pasa', True, None, dict(pedidos={'A5': {'tramos': [2]}}, marcas=[('choque', 150)], laminas=[('marca_del_choque', 150, 300)])),
+        ('pedidos: un golpe sin su marca de sonido pegada falla (A7)', False, 'golpes sin marca de sonido pegada a su fotograma (contacto en f150)', dict(pedidos={'A7': {'tramos': [1, 2]}}, golpes=[50, 150], marcas=[('golpe', 49), ('golpe', 140)])),
+        ('pedidos: el daño que se borra antes del último tramo falla (A8)', False, 'el daño no se queda hasta el último tramo 3 (f200–f300)', dict(pedidos={'A8': {'tramos': [2]}}, laminas=[('marca_del_choque', 150, 190)])),
+        ('pedidos: el daño que llega al último tramo y deja un cierre de color pasa (A8)', True, None, dict(pedidos={'A8': {'tramos': [2]}}, laminas=[('marca_del_choque', 150, 260)])),
+        ('pedidos: una grieta del suelo se queda hasta el final (A8 pasa)', True, None, dict(pedidos={'A8': {'tramos': [2, 3]}}, efectos={'grieta': [150]})),
+        ('pedidos: una medida sin rastro de efectos no se da por buena', False, 'la medida no trae «medidas.efectos»', dict(pedidos=A4, sin_rastro=True)),
+    ]
+    ok = True
+    for nombre, debe_pasar, texto, k in pruebas:
+        malas, cod = corre(**k); pasa = not malas and cod == 0
+        bien = pasa == debe_pasar and cod in (0, 1) and (texto is None or any(texto in l for l in malas)); ok = ok and bien
+        print(('TOLERANCIA BIEN · ' if bien else 'TOLERANCIA ROTA · ') + nombre + ('' if bien else f" (dio {'PASA' if pasa else 'NO PASA'}, salida {cod}: {malas[:2]})"))
+    return ok, len(pruebas)
 
 
 def rachas_quietas(aqui):

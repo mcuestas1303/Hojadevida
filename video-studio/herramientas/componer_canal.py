@@ -109,7 +109,7 @@ def ancho_seg(t, estilo, tam):
 @lru_cache(maxsize=256)
 def bloque(renglones, semilla=7):
     """renglones: tupla de (tam, ((texto, estilo), ...)); estilo: '' tinta, 'placa' franja llena, 'subr' subrayado (40 %
-    inferior, para nombres de marca), 'sello' recuadro de tinta, 'barra:ahora:final' barra de medida (fracciones del largo). Devuelve (imagen RGBA, cajas de cada renglón)."""
+    inferior, para nombres de marca), 'punt' subrayado a puntos (hipótesis), 'sello' recuadro de tinta, 'barra:ahora:final' barra de medida (fracciones del largo). Devuelve (imagen RGBA, cajas de cada renglón)."""
     rng = np.random.default_rng(semilla)
     m = 40
     anchos = [sum(ancho_seg(t, e, tam) for t, e in segs) for tam, segs in renglones]
@@ -143,6 +143,11 @@ def bloque(renglones, semilla=7):
                 p = [(x - 0.06 * tam + j(5), base - 0.36 * asc + cae + j(3)), (x + w + 0.08 * tam + j(5), base - 0.36 * asc - cae + j(3)),
                      (x + w + 0.03 * tam + j(5), base + 0.10 * tam - cae + j(3)), (x - 0.10 * tam + j(5), base + 0.10 * tam + cae + j(3))]
                 d.polygon(p, fill=ACENTO + (255,))
+            elif estilo == "punt":             # subrayado a puntos: lo que se nombra es una hipótesis, nadie lo ha visto (receta, rótulo de la Nube de Oort)
+                rp, paso = 0.055 * tam, 0.26 * tam
+                for i in range(int((w + 0.1 * tam) / paso) + 1):
+                    cx, cy = x - 0.02 * tam + i * paso, base + 0.14 * tam + j(1.5)
+                    d.ellipse([cx - rp, cy - rp, cx + rp, cy + rp], fill=ACENTO + (255,))
             elif estilo == "sello":
                 d.rounded_rectangle([x - 0.3 * tam, base - asc - 0.28 * tam, x + w + 0.3 * tam, base + 0.3 * tam], radius=int(0.2 * tam),
                                     outline=E["borde"] + (255,), width=max(3, int(0.07 * tam)), fill=PANEL + (235,))

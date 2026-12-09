@@ -1,21 +1,35 @@
 {
- "mezcla_LUFS": -14.1,
- "mezcla_pico_dBTP": -1.9,
+ "mezcla_LUFS": -14.2,
+ "mezcla_pico_dBTP": -2.0,
  "voz_LUFS": -16.0,
- "musica_LUFS": -29.7,
- "efectos_LUFS": -35.2,
+ "musica_LUFS": -29.9,
+ "efectos_LUFS": -35.1,
  "efectos_pico_dBFS": -11.0,
  "silencio_total_f": [
   2000,
   2012
  ],
  "fondo_LUFS": -35.9,
- "separacion_voz_musica_lu": 16.6,
+ "separacion_voz_musica_lu": 16.9,
  "separacion_norma_lu": [
   13.0,
   19.0
  ],
  "musica_sin_voz_LUFS": -31.7,
+ "separacion_por_tramo_lu": {
+  "1": 17.8,
+  "2": 17.3,
+  "3": 16.6,
+  "4": 18.0,
+  "5": 16.2,
+  "6": 18.1,
+  "7": 15.3,
+  "8": 15.2,
+  "9": 17.8,
+  "10": 14.3,
+  "11": 15.8,
+  "12": 15.4
+ },
  "sonido_callado_pct": 0.0,
  "sonido_callado_mas_largo_s": 0.02,
  "sonido_callado_tope": [
@@ -27,372 +41,433 @@
   {
    "f": 6,
    "sonido": "firma_whoosh_regreso",
-   "pico_dBFS": -18
+   "pico_dBFS": -18.0,
+   "frente_a_voz_db": -1.7
   },
   {
    "f": 16,
    "sonido": "firma_atrapada",
-   "pico_dBFS": -12
+   "pico_dBFS": -15.8,
+   "frente_a_voz_db": -4.0
   },
   {
    "f": 22,
    "sonido": "firma_chasquido",
-   "pico_dBFS": -20
+   "pico_dBFS": -26.1,
+   "frente_a_voz_db": -4.0
   },
   {
    "f": 205,
    "sonido": "golpe",
-   "pico_dBFS": -20
+   "pico_dBFS": -16.4,
+   "frente_a_voz_db": -3.0
   },
   {
    "f": 255,
    "sonido": "silbido",
-   "pico_dBFS": -22
+   "pico_dBFS": -26.4,
+   "frente_a_voz_db": -5.0
   },
   {
    "f": 265,
    "sonido": "golpe_grave",
-   "pico_dBFS": -13
+   "pico_dBFS": -13.0
   },
   {
    "f": 268,
    "sonido": "despegue",
-   "pico_dBFS": -22
+   "pico_dBFS": -22.0,
+   "frente_a_voz_db": -11.1
   },
   {
    "f": 437,
    "sonido": "empuje",
-   "pico_dBFS": -20
+   "pico_dBFS": -18.0,
+   "frente_a_voz_db": -4.6
   },
   {
    "f": 493,
    "sonido": "silbido_corto",
-   "pico_dBFS": -24
+   "pico_dBFS": -24.0,
+   "frente_a_voz_db": -7.4
   },
   {
    "f": 501,
    "sonido": "golpe",
-   "pico_dBFS": -20
+   "pico_dBFS": -18.3,
+   "frente_a_voz_db": -3.0
   },
   {
    "f": 553,
    "sonido": "empuje",
-   "pico_dBFS": -20
+   "pico_dBFS": -18.0,
+   "frente_a_voz_db": -5.4
   },
   {
    "f": 625,
    "sonido": "golpe",
-   "pico_dBFS": -20
+   "pico_dBFS": -17.0,
+   "frente_a_voz_db": -3.0
   },
   {
    "f": 651,
    "sonido": "silbido_sube",
-   "pico_dBFS": -22
+   "pico_dBFS": -30.0,
+   "frente_a_voz_db": -5.0
   },
   {
    "f": 663,
    "sonido": "golpe_grave",
-   "pico_dBFS": -20
+   "pico_dBFS": -13.4,
+   "frente_a_voz_db": -3.0
   },
   {
    "f": 666,
    "sonido": "despegue",
-   "pico_dBFS": -22
+   "pico_dBFS": -22.0,
+   "frente_a_voz_db": -9.6
   },
   {
    "f": 693,
    "sonido": "fuego_crece",
-   "pico_dBFS": -20
+   "pico_dBFS": -20.0,
+   "frente_a_voz_db": -12.3
   },
   {
    "f": 797,
    "sonido": "fuego_crece",
-   "pico_dBFS": -20
+   "pico_dBFS": -20.0,
+   "frente_a_voz_db": -10.7
   },
   {
    "f": 867,
    "sonido": "golpe_grave",
-   "pico_dBFS": -20
+   "pico_dBFS": -17.2,
+   "frente_a_voz_db": -3.0
   },
   {
    "f": 896,
    "sonido": "onda_corta",
-   "pico_dBFS": -18
+   "pico_dBFS": -18.0
   },
   {
    "f": 990,
    "sonido": "caida",
-   "pico_dBFS": -24
+   "pico_dBFS": -26.9,
+   "frente_a_voz_db": -5.0
   },
   {
    "f": 1099,
    "sonido": "golpe",
-   "pico_dBFS": -20
+   "pico_dBFS": -16.1,
+   "frente_a_voz_db": -3.0
   },
   {
    "f": 1179,
    "sonido": "silbido",
-   "pico_dBFS": -22
+   "pico_dBFS": -22.0,
+   "frente_a_voz_db": -9.1
   },
   {
    "f": 1189,
    "sonido": "golpe_grave",
-   "pico_dBFS": -20
+   "pico_dBFS": -13.0,
+   "frente_a_voz_db": -5.3
   },
   {
    "f": 1192,
    "sonido": "despegue",
-   "pico_dBFS": -22
+   "pico_dBFS": -22.0,
+   "frente_a_voz_db": -10.9
   },
   {
    "f": 1269,
    "sonido": "trazo_de_lapiz",
-   "pico_dBFS": -28
+   "pico_dBFS": -22.0,
+   "frente_a_voz_db": -12.3
   },
   {
    "f": 1276,
    "sonido": "trazo_de_lapiz",
-   "pico_dBFS": -28
+   "pico_dBFS": -27.9,
+   "frente_a_voz_db": -6.0
   },
   {
    "f": 1283,
    "sonido": "trazo_de_lapiz",
-   "pico_dBFS": -28
+   "pico_dBFS": -22.0,
+   "frente_a_voz_db": -10.1
   },
   {
    "f": 1290,
    "sonido": "trazo_de_lapiz",
-   "pico_dBFS": -28
+   "pico_dBFS": -26.6,
+   "frente_a_voz_db": -6.0
   },
   {
    "f": 1297,
    "sonido": "trazo_de_lapiz",
-   "pico_dBFS": -28
+   "pico_dBFS": -22.2,
+   "frente_a_voz_db": -6.0
   },
   {
    "f": 1304,
    "sonido": "trazo_de_lapiz",
-   "pico_dBFS": -28
+   "pico_dBFS": -24.4,
+   "frente_a_voz_db": -6.0
   },
   {
    "f": 1311,
    "sonido": "trazo_de_lapiz",
-   "pico_dBFS": -28
+   "pico_dBFS": -23.8,
+   "frente_a_voz_db": -6.0
   },
   {
    "f": 1318,
    "sonido": "trazo_de_lapiz",
-   "pico_dBFS": -28
+   "pico_dBFS": -22.7,
+   "frente_a_voz_db": -6.0
   },
   {
    "f": 1325,
    "sonido": "trazo_de_lapiz",
-   "pico_dBFS": -28
+   "pico_dBFS": -23.1,
+   "frente_a_voz_db": -6.0
   },
   {
    "f": 1332,
    "sonido": "trazo_de_lapiz",
-   "pico_dBFS": -28
+   "pico_dBFS": -22.0
   },
   {
    "f": 1569,
    "sonido": "golpe_agudo",
-   "pico_dBFS": -20
+   "pico_dBFS": -18.2,
+   "frente_a_voz_db": -3.0
   },
   {
    "f": 1579,
    "sonido": "golpe_doble",
-   "pico_dBFS": -20
+   "pico_dBFS": -24.0,
+   "frente_a_voz_db": -1.9
   },
   {
    "f": 1601,
    "sonido": "silbido_sube",
-   "pico_dBFS": -22
+   "pico_dBFS": -25.9,
+   "frente_a_voz_db": -5.0
   },
   {
    "f": 1613,
    "sonido": "golpe_grave",
-   "pico_dBFS": -20
+   "pico_dBFS": -22.4,
+   "frente_a_voz_db": -3.0
   },
   {
    "f": 1616,
    "sonido": "despegue",
-   "pico_dBFS": -22
+   "pico_dBFS": -27.7,
+   "frente_a_voz_db": -5.0
   },
   {
    "f": 1693,
    "sonido": "silbido_corto",
-   "pico_dBFS": -24
+   "pico_dBFS": -24.0,
+   "frente_a_voz_db": -7.7
   },
   {
    "f": 1701,
    "sonido": "golpe",
-   "pico_dBFS": -20
+   "pico_dBFS": -14.4,
+   "frente_a_voz_db": -3.0
   },
   {
    "f": 1739,
    "sonido": "silbido_sube",
-   "pico_dBFS": -22
+   "pico_dBFS": -34.0,
+   "frente_a_voz_db": -4.4
   },
   {
    "f": 1751,
    "sonido": "golpe_grave",
-   "pico_dBFS": -20
+   "pico_dBFS": -15.3,
+   "frente_a_voz_db": -3.0
   },
   {
    "f": 1754,
    "sonido": "despegue",
-   "pico_dBFS": -22
+   "pico_dBFS": -22.0,
+   "frente_a_voz_db": -14.2
   },
   {
    "f": 1850,
    "sonido": "moneda",
-   "pico_dBFS": -22
+   "pico_dBFS": -23.2,
+   "frente_a_voz_db": -6.0
   },
   {
    "f": 1873,
    "sonido": "subida",
-   "pico_dBFS": -20
+   "pico_dBFS": -20.4,
+   "frente_a_voz_db": -3.0
   },
   {
    "f": 1884,
    "sonido": "doblez_de_papel",
-   "pico_dBFS": -20
+   "pico_dBFS": -21.3,
+   "frente_a_voz_db": -8.0
   },
   {
    "f": 2012,
    "sonido": "remate",
-   "pico_dBFS": -11
+   "pico_dBFS": -11.0
   },
   {
    "f": 2022,
    "sonido": "choque_contra_la_hoja",
-   "pico_dBFS": -14
+   "pico_dBFS": -14.0
   },
   {
    "f": 2023,
    "sonido": "implosion",
-   "pico_dBFS": -13
+   "pico_dBFS": -13.0
   },
   {
    "f": 2036,
    "sonido": "moneda_apoya",
-   "pico_dBFS": -24
+   "pico_dBFS": -24.0
   },
   {
    "f": 2084,
    "sonido": "paso_en_papel",
-   "pico_dBFS": -30
+   "pico_dBFS": -26.0,
+   "frente_a_voz_db": -13.7
   },
   {
    "f": 2086,
    "sonido": "paso_en_papel",
-   "pico_dBFS": -30
+   "pico_dBFS": -26.5,
+   "frente_a_voz_db": -9.0
   },
   {
    "f": 2093,
    "sonido": "paso_en_papel",
-   "pico_dBFS": -30
+   "pico_dBFS": -26.0,
+   "frente_a_voz_db": -11.5
   },
   {
    "f": 2100,
    "sonido": "paso_en_papel",
-   "pico_dBFS": -30
+   "pico_dBFS": -27.8,
+   "frente_a_voz_db": -9.0
   },
   {
    "f": 2107,
    "sonido": "paso_en_papel",
-   "pico_dBFS": -30
+   "pico_dBFS": -26.0,
+   "frente_a_voz_db": -14.3
   },
   {
    "f": 2114,
    "sonido": "paso_en_papel",
-   "pico_dBFS": -30
+   "pico_dBFS": -26.0,
+   "frente_a_voz_db": -14.1
   },
   {
    "f": 2121,
    "sonido": "paso_en_papel",
-   "pico_dBFS": -30
+   "pico_dBFS": -29.8,
+   "frente_a_voz_db": -9.0
   },
   {
    "f": 2128,
    "sonido": "paso_en_papel",
-   "pico_dBFS": -30
+   "pico_dBFS": -38.0,
+   "frente_a_voz_db": -7.9
   },
   {
    "f": 2135,
    "sonido": "paso_en_papel",
-   "pico_dBFS": -30
+   "pico_dBFS": -26.0,
+   "frente_a_voz_db": -11.5
   },
   {
    "f": 2142,
    "sonido": "paso_en_papel",
-   "pico_dBFS": -30
+   "pico_dBFS": -27.1,
+   "frente_a_voz_db": -9.0
   },
   {
    "f": 2149,
    "sonido": "paso_en_papel",
-   "pico_dBFS": -30
+   "pico_dBFS": -38.0,
+   "frente_a_voz_db": -6.8
   },
   {
    "f": 2156,
    "sonido": "paso_en_papel",
-   "pico_dBFS": -30
+   "pico_dBFS": -26.0,
+   "frente_a_voz_db": -17.8
   },
   {
    "f": 2163,
    "sonido": "paso_en_papel",
-   "pico_dBFS": -30
+   "pico_dBFS": -26.0,
+   "frente_a_voz_db": -17.6
   },
   {
    "f": 2170,
    "sonido": "paso_en_papel",
-   "pico_dBFS": -30
+   "pico_dBFS": -26.0,
+   "frente_a_voz_db": -10.3
   },
   {
    "f": 2177,
    "sonido": "paso_en_papel",
-   "pico_dBFS": -30
+   "pico_dBFS": -32.0,
+   "frente_a_voz_db": -9.0
   },
   {
    "f": 2184,
    "sonido": "paso_en_papel",
-   "pico_dBFS": -30
+   "pico_dBFS": -26.0,
+   "frente_a_voz_db": -9.0
   },
   {
    "f": 2191,
    "sonido": "paso_en_papel",
-   "pico_dBFS": -30
+   "pico_dBFS": -26.0
   },
   {
    "f": 2198,
    "sonido": "paso_en_papel",
-   "pico_dBFS": -30
+   "pico_dBFS": -26.0
   },
   {
    "f": 2204,
    "sonido": "suspiro",
-   "pico_dBFS": -28
+   "pico_dBFS": -22.0
   },
   {
    "f": 2205,
    "sonido": "paso_en_papel",
-   "pico_dBFS": -30
+   "pico_dBFS": -26.0
   },
   {
    "f": 2212,
    "sonido": "paso_en_papel",
-   "pico_dBFS": -30
+   "pico_dBFS": -26.0
   },
   {
    "f": 2318,
    "sonido": "firma_chasquido",
-   "pico_dBFS": -20
+   "pico_dBFS": -21.5,
+   "frente_a_voz_db": -4.0
   },
   {
    "f": 2491,
    "sonido": "firma_whoosh_ida",
-   "pico_dBFS": -20
+   "pico_dBFS": -20.0
   }
  ]
 }

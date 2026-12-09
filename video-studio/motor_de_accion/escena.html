@@ -251,7 +251,7 @@ const texDano = new THREE.CanvasTexture(cvDano); texDano.colorSpace = THREE.SRGB
 const dano = new THREE.Mesh(new THREE.PlaneGeometry(16, 16), new THREE.MeshBasicMaterial({ map: texDano, transparent: true, depthWrite: false }));
 dano.rotation.x = -Math.PI / 2; dano.position.y = 0.012; escena.add(dano);
 const aDano = (x, z) => [(x + 8) / 16 * 2048, (z + 8) / 16 * 2048];
-function grieta(x, z, tam, ramas = 9) {
+function grieta(x, z, tam, ramas = 9) { rastro('grieta');
   const [cx, cy] = aDano(x, z); gDano.strokeStyle = C.linea; gDano.lineCap = 'round';
   for (let i = 0; i < ramas; i++) {
     let a = i / ramas * 6.283 + ra(-0.3, 0.3), px = cx, py = cy, l = tam * 128 * ra(0.5, 1.1);
@@ -261,21 +261,21 @@ function grieta(x, z, tam, ramas = 9) {
   }
   texDano.needsUpdate = true;
 }
-function quemadura(x, z, r) {
+function quemadura(x, z, r) { rastro('quemadura');
   const [cx, cy] = aDano(x, z), R = r * 128, gr = gDano.createRadialGradient(cx, cy, R * 0.1, cx, cy, R);
   gr.addColorStop(0, 'rgba(43,36,32,0.85)'); gr.addColorStop(0.6, 'rgba(43,36,32,0.45)'); gr.addColorStop(1, 'rgba(43,36,32,0)');
   gDano.fillStyle = gr; gDano.beginPath(); gDano.arc(cx, cy, R, 0, 7); gDano.fill(); texDano.needsUpdate = true;
 }
-function mancha(x, z, r, alfa = 0.55, color = null) {           // quemadura plana, de borde irregular y sin degradado
+function mancha(x, z, r, alfa = 0.55, color = null) { rastro('mancha');           // quemadura plana, de borde irregular y sin degradado
   const [cx, cy] = aDano(x, z); gDano.fillStyle = color || C.humo; gDano.globalAlpha = alfa; gDano.beginPath();
   for (let i = 0; i <= 28; i++) { const a = i / 28 * 6.283, R = r * 128 * (0.72 + 0.28 * Math.abs(Math.sin(i * 2.7 + r * 5))); i ? gDano.lineTo(cx + Math.cos(a) * R, cy + Math.sin(a) * R) : gDano.moveTo(cx + Math.cos(a) * R, cy + Math.sin(a) * R); }
   gDano.closePath(); gDano.fill(); gDano.globalAlpha = 1; texDano.needsUpdate = true;
 }
-function trazoSuelo(pts, grosor = 0.05) {                       // tinta sobre el suelo, en unidades del mundo
+function trazoSuelo(pts, grosor = 0.05) { rastro('trazo_suelo');                       // tinta sobre el suelo, en unidades del mundo
   gDano.strokeStyle = C.linea; gDano.lineWidth = grosor * 128; gDano.lineCap = 'round'; gDano.lineJoin = 'round'; gDano.beginPath();
   pts.forEach((p, i) => { const q = aDano(p[0], p[1]); i ? gDano.lineTo(q[0], q[1]) : gDano.moveTo(q[0], q[1]); }); gDano.stroke(); texDano.needsUpdate = true;
 }
-function garabatoResto(x, z) {
+function garabatoResto(x, z) { rastro('garabato_resto');
   const [cx, cy] = aDano(x, z); gDano.strokeStyle = C.linea; gDano.lineWidth = 9; gDano.lineCap = 'round'; gDano.beginPath();
   for (let i = 0; i < 60; i++) { const t = i / 59 * 9; const px = cx + Math.sin(t * 1.7) * 60 + Math.sin(t * 3.1) * 25, py = cy + Math.cos(t * 1.3) * 34; i ? gDano.lineTo(px, py) : gDano.moveTo(px, py); }
   gDano.stroke(); texDano.needsUpdate = true;
@@ -293,7 +293,7 @@ const { construir } = await import(`./entornos/${ENTORNO}.js`);
 const ENT = construir({ THREE, escena, caja, C, lienzo });
 const cajones = ENT.cajones || [];
 const trozos = [];
-function romperCajones(dir) {
+function romperCajones(dir) { rastro('rotura');
   for (const c of cajones) {
     escena.remove(c);
     for (let i = 0; i < 8; i++) {
@@ -315,6 +315,10 @@ const texEstrella = new THREE.CanvasTexture(lienzo(256, 256, (g) => {
   g.fillStyle = C.estrella; g.fill(); g.lineWidth = 9; g.strokeStyle = '#2B2420'; g.lineJoin = 'round'; g.stroke();
 })); texEstrella.colorSpace = THREE.SRGBColorSpace;
 function disco(color, borde = 0.12) { const t = new THREE.CanvasTexture(lienzo(128, 128, (g) => { g.fillStyle = color; g.strokeStyle = C.linea; g.lineWidth = 128 * borde; g.beginPath(); g.arc(64, 64, 56, 0, 7); g.fill(); if (borde) g.stroke(); })); t.colorSpace = THREE.SRGBColorSpace; return t; }
+// rastro de efectos (2026-12-09, control de pedidos del canal): qué efecto se dibujó y en qué fotograma. Solo anota; no cambia lo que se pinta.
+// Sale en eventos.json como medidas.efectos = { tipo: [fotogramas] } y lo lee herramientas/control_de_pedidos.py.
+const RASTRO = {}; let rastroF = 0;
+const rastro = (t, f = rastroF) => { const a = RASTRO[t] || (RASTRO[t] = []); if (a[a.length - 1] !== f) a.push(f); };
 const particulas = [];
 const TIPOS = {
   humo:   { col: [C.humo, C.humo], op: [0.42, 0], tam: [0.45, 1.9], vida: [0.7, 1.3], g: 1.6, freno: 1.2 },
@@ -330,6 +334,7 @@ const TIPOS = {
   gota:   { tex: disco(C.linea, 0), plano: true, tam: [0.15, 0.07], vida: [0.45, 0.8], g: -12, freno: 0.2 },
 };
 function soltar(tipo, pos, vel, dispersion = 1, n = 1, hacia = null) {
+  rastro(tipo);
   const T = TIPOS[tipo];
   for (let i = 0; i < n; i++) {
     const m = T.plano ? new THREE.SpriteMaterial({ map: T.tex, transparent: true, alphaTest: 0.5 }) : new THREE.SpriteMaterial({ map: texSuave, color: T.col[0], transparent: true, depthWrite: false });
@@ -356,6 +361,7 @@ function pasoParticulas(dS) {
 // ondas de choque en el suelo (hacia afuera) e implosión (hacia adentro)
 const ondas = [];
 function onda(x, z, r0, r1, vida, y = 0.03) {
+  rastro(r1 > r0 ? 'onda' : 'implosion');
   const m = new THREE.Mesh(new THREE.RingGeometry(0.88, 1, 64), new THREE.MeshBasicMaterial({ color: C.linea, transparent: true, side: THREE.DoubleSide, depthWrite: false }));
   m.rotation.x = -Math.PI / 2; m.position.set(x, y, z); escena.add(m); ondas.push({ m, r0, r1, vida, edad: 0 });
 }
@@ -407,11 +413,11 @@ const EVENTOS = []; window.EVENTOS = EVENTOS;
 let cuadroN = 0;
 const marca = nombre => EVENTOS.push({ nombre, cuadro: cuadroN });
 const V = (x, y, z) => new THREE.Vector3(x, y, z);
-window.MEDIDAS = {};
+window.MEDIDAS = {}; window.MEDIDAS.efectos = RASTRO;
 const SECO_URL = new URLSearchParams(location.search).get('seco') === '1'; window.SECO = SECO_URL;      // medida en seco: se salta la pintura que no cambia ninguna medida (borde de papel)
 window.proyecta = (x, y, z) => { camara.updateMatrixWorld(); camara.updateProjectionMatrix(); const v = new THREE.Vector3(x, y, z).project(camara); return [(v.x + 1) / 2 * W, (1 - v.y) / 2 * H]; };
 const { guion } = await import(`./guiones/${GUION}.js`);
-const GU = await guion({ THREE, P, V, C, EASE, clamp, ra, pista, escalon, mezcla, marca, grieta, quemadura, mancha, trazoSuelo, garabatoResto, onda, soltar, estrella, focos, romperCajones, empujarTrozos, trozos, estado, entorno: ENT, personajes: { tin, tan, duda }, escena, caja, camara, lienzo, disco, W, H, FPS, CICLOS, estrellas });
+const GU = await guion({ THREE, P, V, C, EASE, clamp, ra, rastro, pista, escalon, mezcla, marca, grieta, quemadura, mancha, trazoSuelo, garabatoResto, onda, soltar, estrella, focos, romperCajones, empujarTrozos, trozos, estado, entorno: ENT, personajes: { tin, tan, duda }, escena, caja, camara, lienzo, disco, W, H, FPS, CICLOS, estrellas });
 window.MEDIDAS.objetos = (GU.objetos || []).map(o => ({ nombre: o.nombre, f0: o.f0, f1: o.f1 }));      // S2: objetos clave que el control comprueba
 const { G, CAM, HECHOS, FIN } = GU, velocidad = GU.velocidad;
 if (GU.esqueleto2) (await import('./esqueleto2.js')).instalar({ THREE, escena, personajes: [tin, tan, duda], U, LIENZO, CAD, C, IMG });
@@ -487,6 +493,7 @@ function actualizar(dS) {
   camara.lookAt(cm[0], cm[1], cm[2]);
 }
 window.cuadro = (pintar = true) => {
+  rastroF = cuadroN;
   window.SECO = SECO_URL || !pintar;          // el fotograma que no se graba tampoco pinta el borde de papel (muestras con SOLO o DESDE: minutos en vez de una hora)
   if (GU.porFotogramas) {                                  // S = número de fotograma; el reloj de la escena solo frena la física
     S = cuadroN; const v = GU.reloj ? GU.reloj(S) : 1; actualizar(v / FPS); if (pintar) renderer.render(escena, camara); cuadroN++;

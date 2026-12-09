@@ -13,6 +13,11 @@ Opciones de `sonido()` que por defecto no cambian nada (nacen con el piloto TIN-
   `voz`: nombre de la pista de voz en 05_audio/ (por defecto `dialogo_110.wav`; con una sola toma, `voz_montada.wav` de `montar_toma.py`);
   `voz_lufs`: nivel al que se lleva la pista de voz antes de mezclar (una toma de otro motor puede salir más baja que las de siempre);
   `vueltas_de_nivel`: cuántas veces se ajusta el nivel final tras el limitador (por defecto 1; con una voz de picos altos, 3 deja −14 LUFS);
+  `relativo_a_la_voz`: {sonido: dB}. Un efecto de esa lista que empieza dentro de una línea no usa `tope_bajo_voz`: su pico en la mezcla
+           queda a esos dB del nivel (rms) que la voz tiene EN ESE MOMENTO (−3 = tres por debajo), sin pasar de su nivel propio ni bajar más de
+           12 dB de él. Vale también para los sonidos de la firma. Así un golpe bajo la voz se siente sin taparla, diga lo que diga la línea;
+  `musica_tramos_db`: ((desde, hasta, dB), …) sube o baja la música (percusión y fondo) en un tramo, con rampas de 0,2 s;
+  `tramos`: ((n, desde, hasta), …) para medir la separación voz–música de cada tramo (`separacion_por_tramo_lu` en medidas_audio.json);
   `eventos`: función que recibe los eventos del motor y devuelve los de la pieza (la partitura decide qué sonido lleva cada marca);
   `silencio_total_f`: (desde, hasta) del silencio total escrito, en vez de contarlo hacia atrás desde el remate;
   `musica_calla`: una pareja (desde, hasta) o una lista de parejas en que la percusión calla;
@@ -235,6 +240,33 @@ def puerta(solo_total=False):
     return g
 
 
+VOZ_PISTA = None          # la pista de voz ya a su nivel de mezcla; la pone main() antes de armar los efectos
+BAJO_VOZ_DB = 20 * np.log10(0.55 + 0.45 * 0.55)          # lo que la mezcla agacha un efecto mientras hay voz (≈ −2,5 dB)
+FRENTE_A_VOZ = {}          # (fotograma, sonido) → pico del efecto en la mezcla menos el rms de la voz en ese momento (dB)
+
+
+def voz_local(f):
+    """Nivel rms (dBFS) de la voz alrededor del fotograma f (de 30 ms antes a 150 ms después). Si ahí hay un hueco entre palabras,
+    el de la línea entera. None si f no cae dentro de una línea."""
+    l = next((l for l in TL["lineas"] if l["f0"] - 2 <= f <= l["f1"]), None)
+    if l is None or VOZ_PISTA is None:
+        return None
+    r = lambda a, b: 20 * np.log10(np.sqrt((VOZ_PISTA[max(0, int(a * SR)):int(b * SR)] ** 2).mean()) + 1e-9)
+    v = r(f / FPS - 0.03, f / FPS + 0.15)
+    return float(v if v > -45 else r(l["f0"] / FPS, l["f1"] / FPS))
+
+
+def nivel_bajo_voz(nombre, f, pico):
+    """Pico de un efecto que suena en el fotograma f: su nivel propio, o lo que mande la voz si empieza dentro de una línea."""
+    v = voz_local(f)
+    if v is not None:
+        rel = CFG.get("relativo_a_la_voz", {}).get(nombre)
+        if rel is not None: pico = min(pico, max(pico - 12.0, v + rel - BAJO_VOZ_DB))
+        elif CFG.get("tope_bajo_voz") is not None and not nombre.startswith("firma_"): pico = min(pico, CFG["tope_bajo_voz"])      # ningún efecto tapa la voz: tope si empieza dentro de una línea
+        FRENTE_A_VOZ[(f, nombre)] = round(pico + BAJO_VOZ_DB - v, 1)
+    return pico
+
+
 def pista_efectos(eventos):
     p = np.zeros(int(DUR * SR))
     usados = []
@@ -243,12 +275,10 @@ def pista_efectos(eventos):
             raise SystemExit(f"Falta el sonido «{e['nombre']}»")
         fn, pico = SONIDOS[e["nombre"]]
         pico = CFG.get("niveles", {}).get(e["nombre"], pico)                       # nivel propio del video para un sonido
-        tope = CFG.get("tope_bajo_voz")                                            # ningún efecto tapa la voz: tope si empieza dentro de una línea
-        if tope is not None and any(l["f0"] - 2 <= e["cuadro"] <= l["f1"] for l in TL["lineas"]):
-            pico = min(pico, tope)
+        pico = nivel_bajo_voz(e["nombre"], e["cuadro"], pico)
         poner(p, fn(), e["cuadro"], pico); usados.append((e["cuadro"], e["nombre"], pico))
     for f, n in CFG.get("firma", ((0, "firma_whoosh_regreso"), (10, "firma_atrapada"), (N - 17, "firma_chasquido"), (N - 15, "firma_whoosh_ida"))):      # un video con la firma en el motor declara sus fotogramas
-        fn, pico = SONIDOS[n]; poner(p, fn(), f, pico); usados.append((f, n, pico))
+        fn, pico = SONIDOS[n]; pico = nivel_bajo_voz(n, f, pico); poner(p, fn(), f, pico); usados.append((f, n, pico))
     # ambientes largos del video (crepitar, zumbido…): (desde, hasta, nivel en dBFS)
     for a, b, nivel in CFG.get("ambientes", ()):
         d = (b - a) / FPS
@@ -369,6 +399,7 @@ def main():
     voz = leer(AUDIO / CFG.get("voz", "dialogo_110.wav")); voz = np.pad(voz, (0, max(0, n - len(voz))))[:n]
     if CFG.get("voz_lufs") is not None:      # la pista de voz, a un nivel fijo antes de mezclar (en coma flotante: no recorta)
         guardar(SAL / "_v0.wav", voz * 0.25); voz = voz * db(CFG["voz_lufs"] - (medir(SAL / "_v0.wav")[0] + 12.04)); (SAL / "_v0.wav").unlink()
+    global VOZ_PISTA; VOZ_PISTA = voz
     efectos, usados = pista_efectos(ev)
     musica = (pista_musica_tic() if CFG.get("musica") == "tic" else pista_musica()) * db(12.0)       # ≈ −30 LUFS: por debajo de la voz y de los golpes
     fondo_lufs = None
@@ -377,6 +408,9 @@ def main():
         guardar(SAL / "_f.wav", fondo); lf = medir(SAL / "_f.wav")[0]; (SAL / "_p.wav").unlink(); (SAL / "_f.wav").unlink()
         fondo_lufs = lp - float((CFG["fondo"] if isinstance(CFG["fondo"], dict) else {}).get("bajo_percusion_db", 6.0))
         musica = musica + fondo * db(fondo_lufs - lf)
+    for a, b, sube in CFG.get("musica_tramos_db", ()):      # la música de un tramo, más arriba o más abajo (rampas de 0,2 s)
+        i, j, r = int(a / FPS * SR), min(n, int(b / FPS * SR)), int(0.2 * SR); e = np.zeros(n); e[i:j] = 1
+        e[i:i + r] = np.linspace(0, 1, len(e[i:i + r])); e[max(i, j - r):j] = np.linspace(1, 0, j - max(i, j - r)); musica = musica * (1 + (db(sube) - 1) * e)
     # la música y los efectos largos se agachan bajo la voz (envolvente de la voz, 60 ms)
     e = np.abs(voz); k = int(0.06 * SR); e = np.convolve(e, np.ones(k) / k, mode="same")
     agacha = 1 - 0.45 * np.clip(e / 0.05, 0, 1)
@@ -414,6 +448,10 @@ def main():
     sep = mus_sola = None
     if hay.sum() > 3 * SR and (~hay).sum() > 3 * SR:
         sep = round(tramo(voz[hay], "_sv.wav") - tramo((musica * agacha)[hay], "_sm.wav"), 1); mus_sola = tramo(musica[~hay], "_ss.wav")
+    por_tramo = {}
+    for nt, a, b in CFG.get("tramos", ()):      # la misma medida, tramo por tramo (donde hay 2 s de voz o más)
+        m_ = hay.copy(); m_[:int(a / FPS * SR)] = False; m_[int(b / FPS * SR):] = False
+        if m_.sum() > 2 * SR: por_tramo[str(nt)] = round(tramo(voz[m_], "_sv.wav") - tramo((musica * agacha)[m_], "_sm.wav"), 1)
     # sonido callado: ventanas de 20 ms de la mezcla por debajo de −60 dBFS, fuera del silencio escrito antes del remate.
     # Origen: el piloto TIN-EN-L-001 callaba el 25 % (música de pulso y vacío); las referencias medidas por el Motor, 1–9 %.
     v = SR // 50; kk = len(mezcla) // v; cal = np.sqrt((mezcla[:kk * v].reshape(kk, v) ** 2).mean(axis=1)) < db(-60.0)
@@ -422,8 +460,8 @@ def main():
     callado_pct, callado_max = round(100 * float(cal.mean()), 1), round(float(largo.max()) / 50 if len(largo) else 0.0, 2)
     medidas = {"mezcla_LUFS": l2, "mezcla_pico_dBTP": p2, "voz_LUFS": lv, "musica_LUFS": lm, "efectos_LUFS": le, "efectos_pico_dBFS": pe,
                "silencio_total_f": sil_f, **({"fondo_LUFS": round(fondo_lufs, 1)} if fondo_lufs is not None else {}),
-               "separacion_voz_musica_lu": sep, "separacion_norma_lu": list(SEPARACION_LU), "musica_sin_voz_LUFS": mus_sola, "sonido_callado_pct": callado_pct, "sonido_callado_mas_largo_s": callado_max, "sonido_callado_tope": list(CALLADO), "pico_en_el_silencio": float(np.abs(mezcla[i0:i1]).max()),
-               "eventos": [{"f": f, "sonido": s, "pico_dBFS": d} for f, s, d in usados]}
+               "separacion_voz_musica_lu": sep, "separacion_norma_lu": list(SEPARACION_LU), "musica_sin_voz_LUFS": mus_sola, **({"separacion_por_tramo_lu": por_tramo} if por_tramo else {}), "sonido_callado_pct": callado_pct, "sonido_callado_mas_largo_s": callado_max, "sonido_callado_tope": list(CALLADO), "pico_en_el_silencio": float(np.abs(mezcla[i0:i1]).max()),
+               "eventos": [{"f": f, "sonido": s, "pico_dBFS": round(float(d), 1), **({"frente_a_voz_db": FRENTE_A_VOZ[(f, s)]} if (f, s) in FRENTE_A_VOZ else {})} for f, s, d in usados]}
     (SAL / "medidas_audio.json").write_text(json.dumps(medidas, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     print({k: v for k, v in medidas.items() if k != "eventos"}, len(usados), "eventos")
     if sep is not None and not SEPARACION_LU[0] <= sep <= SEPARACION_LU[1]:

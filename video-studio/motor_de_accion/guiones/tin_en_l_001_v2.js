@@ -3,6 +3,7 @@
 // La v1 (tin_en_l_001.js) queda como está. Aquí la voz ya está grabada y la imagen se ajusta a ella: toda la acción se escribe
 // relativa a T[n] (tramo) y V[n] (línea de voz). Un cambio de tiempos es cambiar esas dos tablas, el cruce y los guiños.
 import { banco2, cargarBanco, cargarImagen, MEDIDAS2 } from '../jugadas2.js';
+import { fuegoPlano } from '../fuego_plano.js';
 
 export const FICHA = { id: 'tin_en_l_001_v2', entorno: 'patio_tienda_de_computadoras', paleta: 'b_noche_de_tinta', creado: '2026-12-07', estado: 'piloto v2, en medida' };
 
@@ -78,6 +79,7 @@ export async function guion(m) {
   const humo = (f0, f1, cada) => { for (let f = f0; f < f1; f += cada) en(f, () => { const p = B.personajes.duda.cabezaMundo.clone(); p.y += 0.3; m.soltar('humoC', p, m.V(0.12, 0.7, 0), 0.35, 1); }); };
   const ppu = (x, y, z) => Math.abs(window.proyecta(x + 1, y, z)[0] - window.proyecta(x, y, z)[0]);          // píxeles por unidad del mundo en ese punto, con la cámara de este fotograma
   const tinta = '#2B2420', crema = '#F3E9D2';
+  const dePantalla = (px, py, z, x = 3, y = Y + 3) => { const k = m.W / 1920; for (let i = 0; i < 4; i++) { const p = window.proyecta(x, y, z), a = window.proyecta(x + 1, y, z), b = window.proyecta(x, y + 1, z), j = [a[0] - p[0], b[0] - p[0], a[1] - p[1], b[1] - p[1]], det = j[0] * j[3] - j[1] * j[2], ex = px * k - p[0], ey = py * k - p[1]; x += (ex * j[3] - ey * j[1]) / det; y += (ey * j[0] - ex * j[2]) / det; } return [x, y]; };          // de píxeles de pantalla (a 1920×1080) a unidades del mundo a la profundidad z, con la cámara de este fotograma (la cámara cabecea: se resuelve por aproximaciones)
   // Poses del banco con un brazo apartado del cuerpo, para que el control vea al menos una mano (las del banco la dejan sobre la pierna o la cadera)
   const ESP1 = { ...Z2['POS-espera-1'], aF: [24, 40] };          // ajuste de plano del guion (no está en el banco)
   const E31N = z2('GES-tin-E31-3'), E31A = z2('GES-tan-E31-3');          // del banco, tal cual
@@ -146,7 +148,7 @@ export async function guion(m) {
   vive('duda', 'guardia', j3.finRecibe + 2, t0(4) - 2, 18);
   const C3a = [1.3, 2.5], C3b = [1.9, 2.5], LEJOS = 40;
   // los dos guiños ya están en el plano cuando se corta a él y siguen ahí cuando se corta al siguiente: pasan despacio, arriba y por detrás; no nacen ni se apagan a la vista
-  L(1, 'descapotable', coche, [[a3 - 3, LEJOS, Y + 4.75, 1.3], [a3 - 1, LEJOS, Y + 4.75, 1.3], [a3, 0.6, Y + 4.75, 1.3], [P2 - 1, 5.5, Y + 4.85, 1.3], [P2, LEJOS, Y + 4.85, 1.3], [P2 + 3, LEJOS, Y + 4.85, 1.3], [P2 + 4, LEJOS, Y + 4.85, 0]], { tipo: 'objeto', lin: true });
+  L(1, 'descapotable', coche, [[a3 - 3, LEJOS, Y + 4.75, 1.3], [a3 - 1, LEJOS, Y + 4.75, 1.3], [a3, 0.6, Y + 4.75, 1.3], [P2 - 1, 8.9, Y + 4.85, 1.3], [P2, LEJOS, Y + 4.85, 1.3], [P2 + 3, LEJOS, Y + 4.85, 1.3], [P2 + 4, LEJOS, Y + 4.85, 0]], { tipo: 'objeto', lin: true });
   if (marte) { const MK = [[P2 - 3, LEJOS, Y + 4.6, 1.1], [P2 - 1, LEJOS, Y + 4.6, 1.1], [P2, 6.9, Y + 4.6, 1.1], [t1(3) - 1, 5.1, Y + 4.55, 1.1], [t1(3), LEJOS, Y + 4.55, 1.1], [t1(3) + 3, LEJOS, Y + 4.55, 1.1], [t1(3) + 4, LEJOS, Y + 4.55, 0]];
     L(1, 'camioneta', camioneta, MK.map(c => [c[0], c[1], c[2] + 0.65, c[3] ? 0.47 : 0]), { tipo: 'objeto', lin: true }); L(2, 'marte', marte, MK, { tipo: 'objeto', lin: true }); }
   B.plano(a3, [a3, camC(C3a[0], C3a[1], 35)], [P2 - 1, camC(C3a[0] + 0.1, C3a[1], 35)]);
@@ -200,7 +202,7 @@ export async function guion(m) {
   vuelo('tin', K6b - 48, K6b - 8, sitio(lugar.duda[0], A, CRECIDO), { ti: 0, to: 16 });
   const g5 = golpeTin(K6b, [lugar.duda[0] + 0.9, A + 0.4], [lugar.duda[0] + 1.1, A]);          // el golpe entra y el rival no se achica
   ps('tan', K6b + 18, 'POS-vuelo-mira', 14);
-  L(1, 'sonda', sonda, [[v0(10) - 2, 2.6 - HW(40, -2.4) - 1.2, Y + 4.75, 1.1], [v1(10) + 2, 3.4 + HW(40, -2.4) + 1.2, Y + 4.85, 1.1], [v1(10) + 3, 3.4 + HW(40, -2.4) + 1.2, Y + 4.85, 0]], { tipo: 'objeto', lin: true });
+  L(1, 'sonda', sonda, [[v0(10) - 2, 0, 0, 1.1], [v1(10) + 2, 0, 0, 1.1], [v1(10) + 3, 0, 0, 0]], { tipo: 'objeto', lin: true, pos: f => { const t = u01(f, v0(10) - 2, v1(10) + 2); return dePantalla(mez(1480, 2040, t), mez(-110, 240, t), -2.4); } });          // entra por arriba, a la derecha del rival (no le pisa el rizo) y lejos del rótulo de la composición (x 60–800, y 40–340 a 1920), y sale por la derecha: nunca pasa bajo el rótulo
   B.plano(a6, [a6, camC(2.6, 2.5, 40, 50)], [a6 + 10, camC(2.6, 2.5, 40, 50)], [a6 + 28, camC(2.61, 2.5, 40), 'io'], [K6b - 30,          // el rival llega volando alto: la imagen sube del todo cuando Tin ya bajó
     camC(2.63, 2.5, 40)], [K6b - 4, camC(2.67, 2.5, 40, SUBE_GANCHO[6]), 'io'], [K6b + 22, camC(3.4, 2.5, 40, SUBE_GANCHO[6]), 'io'], [t1(6), camC(3.4, 2.5, 40, SUBE_GANCHO[6])]);          // sigue al rival cuando sale despedido
 
@@ -284,13 +286,15 @@ export async function guion(m) {
   G.duda.escala.splice(-2); G.duda.escala.push([fC, NORMAL], [fC + 6, PEQUENO, 'in']);          // llega con su tamaño e implosiona en 6 fotogramas: no se aleja encogiéndose
   G.duda.pose.push([jr.L + 56, Z2['POS-rival-encogido'], 'io']);
   en(fC, () => m.marca('choque')); en(fC + 1, () => m.marca('implosion'));
-  G.tin.pose.push([jr.fin + 4, Z2['POS-espera-1-aire'], 'io']); mv('tin', jr.fin + 2, [XTIN - 0.14, PIE], 24);          // vuelve a su sitio y cede medio paso más ps('tin', AP1 + 24, E05N, 22); car('tin', AP1 + 4, 'sorpresa_suave'); viveP('tin', E05N, AP1 + 24, t1(11) + 2, 24);
+  G.tin.pose.push([jr.fin + 4, Z2['POS-espera-1-aire'], 'io']); mv('tin', jr.fin + 2, [XTIN - 0.14, PIE], 24);          // vuelve a su sitio y cede medio paso más
+  ps('tin', AP1 + 24, E05N, 22); car('tin', AP1 + 4, 'sorpresa_suave'); viveP('tin', E05N, AP1 + 24, t1(11) + 2, 24);
   const AGACHA = { ...Z2['GES-tan-E10-3'], t: 40, col: 20, c: 14, aF: [52, 40], lar: { ...Z2['GES-tan-E10-3'].lar, aF: 1.3 } };          // ajuste de plano del guion (no está en el banco): se agacha a apoyar la moneda
   G.tan.pose.push([AP0, Z2['GES-tan-E10-3b']], [AP0 + 6, AGACHA, 'io'], [AP1, AGACHA], [AP1 + 26, E05A, 'io']); car('tan', AP1 + 8, 'sorpresa_suave'); viveP('tan', E05A, AP1 + 26, t1(11) + 2, 26);
   { const bt = lugar.tin, bn = lugar.tan;          // reacción: suben la mirada y dan medio paso atrás, Tan dos o tres fotogramas después
     G.tan.pos.push([AP1 + 8, [...bn]], [AP1 + 29, [bn[0] - 0.14, bn[1], bn[2]], 'io']); lugar.tan = [bn[0] - 0.14, bn[1], bn[2]]; }
   const ABRE = [8.6, 1.9];
-  B.plano(a11, [a11, camC(6.6, 2.1, 40)], [AP0 + 2, camC(6.6, 2.1, 40)], [2130, camC(ABRE[0], ABRE[1], 18), 'io'], [RX - 1, camC(ABRE[0], ABRE[1], 18)]);          // con la moneda en la hoja el plano se abre
+  B.plano(a11, [a11, camC(6.6, 2.1, 40)], [fC, camC(6.6, 2.1, 40)], [AP1 - 1, camC(6.6, 2.1, 40, 110), 'io'],          // tras el choque el encuadre sube 110 px: la moneda apoyada queda por encima del subtítulo
+    [2130, camC(ABRE[0], ABRE[1], 18), 'io'], [RX - 1, camC(ABRE[0], ABRE[1], 18)]);          // con la moneda en la hoja el plano se abre
 
   // ================================================================ TRAMO 12 · cierre con voz: los dos juntos, el relevo del lápiz de Tin a Tan a la vista y la pregunta nueva. El rival, pequeño, sigue ahí y solo al final sale flotando del cuadro
   tramoCam(12);
@@ -308,8 +312,7 @@ export async function guion(m) {
   // línea 20: Tan entra en E31 con la pregunta nueva; Tin reacciona
   car('tan', v0(20) + 2, 'curiosidad'); ps('tan', 2396, E31A, 12); viveP('tan', E31A, 2396, LZ - 30, 26); ps('tan', LZ - 14, 'POS-escucha-1', 10);
   ps('tin', 2402, 'POS-escucha-reacciona', 10); vive('tin', 'POS-escucha-reacciona', 2402, LZ, 20, 0.7);          // la reacción de Tin se monta sobre el final del gesto de Tan: los dos cuerpos a la vez mueven más del 2 % del cuadro y cortan la racha quieta del tramo
-  { const f = v0(20), f1 = t1(12) - 20, sale = [REPOSO[0] + 2.2, REPOSO[1] + 2.6, REPOSO[2]];          // sale flotando del cuadro antes de que el plano se abra: no entra en el plano final
-    G.duda.pos.push([f, [...REPOSO]], [f1, sale, 'io']); lugar.duda = sale; B.salida('duda', f, f1 + 2); G.duda.visible.push([f1 + 1, false]); }
+  // el rival no sale (orden del Motor, sexta pasada): queda atrás y pequeño, en la marca del choque, y se va con la hoja en el plano final
 
   // ================================================================ TRAMO 13 · plano final, sin voz: Tan lanza el lápiz y los dos lo siguen con el cuerpo; una sola rampa de alejamiento
   tramoCam(13);
@@ -319,9 +322,9 @@ export async function guion(m) {
   ps('tin', LZ + 10, 'POS-sigue-lapiz', 8); ps('tan', LZ + 14, 'POS-sigue-lapiz', 10); vive('tin', 'POS-sigue-lapiz', LZ + 10, LZ + 74, 20, 0.7); vive('tan', 'POS-sigue-lapiz', LZ + 14, LZ + 70, 24, 0.7);
   ps('tin', LZ + 90, 'POS-espera-2', 12); B.ciclo('tin', 'CIC-espera-2', LZ + 90, N); ps('tan', LZ + 86, 'POS-espera-2', 12); B.ciclo('tan', 'CIC-espera-2', LZ + 86, N, { desfase: 14 });
   B.plano(RX, [RX, camC(6.1, 1.75, 52)], [a12 - 1, camC(6.1, 1.75, 52)]);          // reacción
-  B.plano(a12, [a12, camC(5.75, 1.45, 49)], [2425, camC(5.85, 1.5, 52)], [2490, camC(6.15, 1.8, 40)], [2530, camC(6.4, 2.0, 34)], [2585, camC(9.6, 5.5, 15)], [2638, camC(11.5, 14.4, 15)], [N, camC(11.5, 14.4, 15)]);          // medido con imagen: a 15 % el dibujo mueve menos del 2 % del cuadro y el control lo cuenta como imagen quieta; por eso el alejamiento grande va al final (f2530–f2585), con los cuerpos todavía grandes
+  B.plano(a12, [a12, camC(5.75, 1.45, 49)], [2425, camC(5.85, 1.5, 52)], [2490, camC(6.15, 1.8, 40)], [2530, camC(6.4, 2.0, 34)], [2585, camC(9.6, 6.8, 15)], [N, camC(11.54, 15.9, 15), 'lin']);          // salida a velocidad constante (≈ 10,5 px por fotograma): la cabeza del rival mide 10 px y el control no admite más de 1,2 radios por fotograma          // medido con imagen: a 15 % el dibujo mueve menos del 2 % del cuadro y el control lo cuenta como imagen quieta; por eso el alejamiento grande va al final (f2530–f2585), con los cuerpos todavía grandes
            // empuje lento; después una sola rampa que se aleja y sube a la derecha, por donde se va el lápiz: lo dibujado sale por abajo a la izquierda y queda la hoja sola
-  B.salida('tin', 2566, N); B.salida('tan', 2566, N);
+  B.salida('tin', 2566, N); B.salida('tan', 2566, N); B.salida('duda', 2566, N);          // el rival, pequeño, sale con la hoja
 
   // ================================================================ LÁMINAS (lo real y lo dibujado). Antes del cruce, como en la v1: trazo de siempre sobre el negro del espacio
   const mano = () => { const p = B.personajes.tan.manoMundo; return [p.x, p.y + 0.16]; }; let suelta = null;
@@ -331,15 +334,15 @@ export async function guion(m) {
     tam: f => f < g0 + 8 ? 0 : f < tL0 ? mez(0.13, T0, u01(f, s0, s1)) : kf(tierraK, f)[3] });
   L(3, 'andromeda_real', andromedaR, [[K9a + 6, 9.9, Y + 4.0, 0.2], [K9a + 22, 9.9, Y + 4.0, 2.0], [K9b - 2, 9.9, Y + 4.0, 2.0], [K9b + 8, 9.9, Y + 4.0, 0]], { tipo: 'real', z: -2.3, mascara: 0.75 });
   L(4, 'jupiter', jupiter, [[jEntra - 8, 10.0, JP[1], J0], [jEntra + 34, JP[0], JP[1], J0], [tL0, JP[0], JP[1], J0], [tL1, PX[0], PX[1], J0 / RAZON], [e0, PX[0], PX[1], J0 / RAZON], [e0 + 12, PX[0], PX[1], 0]]);
-  L(4, 'sol', solSuave, [[tL0 + 20, 10.1, SOL[1], J0], [tL1 + 36, SOL[0], SOL[1], J0], [e0, SOL[0], SOL[1], J0], [e1f, 3.75, Y + 4.4, J0 / 7], [S0 - 4, 3.75, Y + 4.4, J0 / 7], [S0 + 6, 3.75, Y + 4.4, 0]]);
-  L(5, 'estrella', estrella, [[e0, 11.9, Y + 3.0, 6.6], [e1f, 8.8, Y + 3.0, 6.6], [fEst, 8.8, Y + 3.0, 6.6], [fEst + 8, 8.8, Y + 3.0, 0.5], [fEst + 12, 8.8, Y + 3.0, 0]]);          // la estrella queda a más de un radio de cabeza del rival; al terminar la ventana quieta (f990) se hace punto en su sitio, como antes Júpiter y el Sol, mientras Tan suelta al rival: no vuela contra el disco
+  const solK = L(4, 'sol', solSuave, [[tL0 + 20, 10.1, SOL[1], J0], [tL1 + 36, SOL[0], SOL[1], J0], [e0, SOL[0], SOL[1], J0], [e1f, 3.75, Y + 4.4, J0 / 7], [S0 - 4, 3.75, Y + 4.4, J0 / 7], [S0 + 6, 3.75, Y + 4.4, 0]]);
+  const estK = L(5, 'estrella', estrella, [[e0, 11.9, Y + 3.0, 6.6], [e1f, 8.8, Y + 3.0, 6.6], [fEst, 8.8, Y + 3.0, 6.6], [fEst + 8, 8.8, Y + 3.0, 0.5], [fEst + 12, 8.8, Y + 3.0, 0]]);          // la estrella queda a más de un radio de cabeza del rival; al terminar la ventana quieta (f990) se hace punto en su sitio, como antes Júpiter y el Sol, mientras Tan suelta al rival: no vuela contra el disco
   L(5, 'nube_de_oort', oort, [[v0(11) + 6, 4.3, Y + 2.2, 0.3], [v1(11) - 6, OORT[0], OORT[1], 9.0], [g8 + 16, OORT[0], OORT[1], 9.0], [g8 + 44, OORT[0], OORT[1], 0.4], [g8 + 50, OORT[0], OORT[1], 0]]);
   L(5, 'grupo_local', grupo, [[g9 + 10, 5.6, Y + 3.2, 0.3], [g9 + 44, GRU[0], GRU[1], 5.6], [K9b + 4, GRU[0], GRU[1], 5.6], [K9b + 40, GRU[0], GRU[1], 0.5], [K9b + 50, GRU[0], GRU[1], 0]]);
   L(6, 'laniakea', laniakea, [[K9b + 4, GRU[0], GRU[1], 0.5], [K9b + 44, GRU[0], GRU[1], 9.0], [a10 - 1, GRU[0], GRU[1], 9.0], [a10, 6.0, Y + 2.6, 2.4]]);          // en el corte al plano de la moneda queda pequeña, al fondo
   L(9, 'sistema_solar_real', sistemaR, [[S0, 2.5, Y + 3.2, 0.3], [S0 + 48, 4.4, Y + 2.6, 12], [a7 + 6, 4.4, Y + 2.6, 12], [a7 + 56, OORT[0], OORT[1], 0.6], [a7 + 66, OORT[0], OORT[1], 0]], { tipo: 'real', z: -4, mascara: 0.55 });
   L(9, 'via_lactea_real', galaxiaR, [[g8 + 16, 2.2, Y + 3.3, 0.3], [g8 + 50, GAL[0], GAL[1], 7.0], [g9 + 10, GAL[0], GAL[1], 7.0], [g9 + 26, GAL[0], GAL[1], 1.2], [g9 + 54, GRU[0], GRU[1], 0.3], [g9 + 60, GRU[0], GRU[1], 0]], { tipo: 'real', z: -4, mascara: 0.7 });
   L(9, 'webb_real', webbR, [[W0, 4.9, Y + 2.9, 0.3], [a10, 6.0, Y + 2.4, 8.5]], { tipo: 'real', z: -4, mascara: 0.6 });
-  for (const l of LAM.sort((x, y) => x.capa - y.capa)) B.lamina({ nombre: l.nombre, imagen: l.imagen, tipo: l.o.tipo || 'dibujado', z: l.o.z ?? -2.4, mascara: l.o.mascara ?? 0.6, pos: f => { const c = kf(l.claves, f, l.o.lin) || l.claves[0]; return [c[1], c[2]]; }, tam: f => { const c = kf(l.claves, f, l.o.lin); return c ? c[3] : 0; } });
+  for (const l of LAM.sort((x, y) => x.capa - y.capa)) B.lamina({ nombre: l.nombre, imagen: l.imagen, tipo: l.o.tipo || 'dibujado', z: l.o.z ?? -2.4, mascara: l.o.mascara ?? 0.6, pos: l.o.pos || (f => { const c = kf(l.claves, f, l.o.lin) || l.claves[0]; return [c[1], c[2]]; }), tam: f => { const c = kf(l.claves, f, l.o.lin); return c ? c[3] : 0; } });
   // la onda del rival al crecer (tramo 5): un aro de tinta clara que se abre y se apaga; sin destello
   { const aro = m.lienzo(256, 256, g => { g.strokeStyle = crema; g.lineWidth = 9; g.beginPath(); g.arc(128, 128, 112, 0, 7); g.stroke(); });
     const l = B.lamina({ nombre: 'onda_del_rival', imagen: aro, z: -1.4, pos: () => [3.0, A + 1.3], tam: f => { if (f < fR || f > fR + 16) return 0; const u = (f - fR) / 16; l.malla.material.opacity = 1 - u * u; return mez(0.5, 4.4, Math.sqrt(u)); } }); }
@@ -348,7 +351,7 @@ export async function guion(m) {
   const canto = f => XS[0] + (XS[1] - XS[0]) * Math.min(1, Math.max(0, (f - CRUCE[0]) / (CRUCE[1] - CRUCE[0])));
   const XPL = 2.95;          // el pliegue que deja el doblez
   { const raya = m.lienzo(8, 2048, g => { g.strokeStyle = '#6B5A3E'; g.globalAlpha = 0.55; g.lineWidth = 3; g.setLineDash([46, 9]); g.beginPath(); g.moveTo(4, 0); g.lineTo(4, 2048); g.stroke(); });
-    B.lamina({ nombre: 'pliegue_del_doblez', imagen: raya, z: -1.86, orden: 2, pos: f => { let top = Y + 6.5; if (f > AP0 + 2 && f < RX) { const p0 = window.proyecta(XPL, Y, -1.86), p1 = window.proyecta(XPL, Y + 1, -1.86); top = Math.min(top, Y + (178 * m.H / 1080 - p0[1]) / (p1[1] - p0[1])); } return [XPL, top - 0.09 * 128]; },          // no toca la tarjeta de la cifra (arriba a la izquierda, hasta y = 145 de 1080)
+    B.lamina({ nombre: 'pliegue_del_doblez', imagen: raya, z: -1.86, orden: 2, pos: f => { let top = f >= RX ? Y + 4.6 : Y + 6.5; if (f > AP0 + 2 && f < RX) { const p0 = window.proyecta(XPL, Y, -1.86), p1 = window.proyecta(XPL, Y + 1, -1.86); top = Math.min(top, Y + (380 * m.H / 1080 - p0[1]) / (p1[1] - p0[1])); } return [XPL, top - 0.09 * 128]; },          // no toca la tarjeta de la cifra (arriba a la izquierda, hasta y = 145 de 1080)
       tam: f => f >= CRUCE[0] && canto(f) <= XPL ? 0.09 : 0 }); }
   { const arr = m.lienzo(256, 256, g => { g.translate(128, 128); g.strokeStyle = tinta; g.lineCap = 'round'; for (let i = 0; i < 13; i++) { const a = i * 0.483 + (i % 3) * 0.11, r0 = 62 + (i % 4) * 7, r1 = 96 + ((i * 7) % 5) * 6; g.lineWidth = 3 + (i % 2) * 2; g.beginPath(); g.moveTo(Math.cos(a) * r0, Math.sin(a) * r0); g.lineTo(Math.cos(a + 0.09) * (r0 + r1) / 2, Math.sin(a + 0.09) * (r0 + r1) / 2); g.lineTo(Math.cos(a - 0.05) * r1, Math.sin(a - 0.05) * r1); g.stroke(); } });
     B.lamina({ nombre: 'marca_del_choque', imagen: arr, z: -1.86, orden: 3, pos: f => [REPOSO[0] + (f < fC + 8 ? Math.sin(f * 2.4) * 0.03 : 0), REPOSO[1] + 0.3], tam: f => f < fC ? 0 : mez(0.3, 1.4, u01(f, fC, fC + 4)) }); }          // la hoja se arruga donde choca y la marca se queda
@@ -370,8 +373,28 @@ export async function guion(m) {
 
   for (const q of ['tin', 'tan']) { G[q].cara.sort((x, y) => x[0] - y[0]); G[q].mira.sort((x, y) => x[0] - y[0]); }
   const caras = ['concentrado', 'curiosidad', 'eureka', 'sorpresa', 'sorpresa_suave', 'suspenso', 'calma'].flatMap(c => ['tin_' + c, 'tan_' + c]);
-  const GU = B.cerrar(N, caras), cc = GU.cadaCuadro;
+  // ---------------------------------------------------------------- fuego (pedido A4): llamas del canal en el borde del Sol y de la estrella gigante. Entran con el astro desde fuera del cuadro,
+  // van por detrás del disco (solo asoman las lenguas) y se achican con él; del lado del rival son más cortas. El humo sigue como estaba.
+  const FU = fuegoPlano(m, 7001), CORONAS = [];
+  const altoLlama = (c, f) => { const k = kf(c.claves, f); if (!k || k[3] <= 0.05 || f >= c.f1) return 0; return k[3] / 2 * c.alto * (1 + 0.1 * Math.sin(f * 0.55 + c.fase)) * (1 - u01(f, c.f1 - 30, c.f1)); };          // alto de cada lengua, en unidades: proporcional al radio del astro (0 = apagada; así el motor deja rastro solo cuando hay llama)
+  const corona = (claves, { n, a0, a1, alto, corto = null, f1 }) => { for (let i = 0; i < n; i++) { const ang = mez(a0, a1, i / n), c = { claves, ang, f1, fase: i * 1.7 }; c.o = FU.llama(0, 0, -2.41, f => altoLlama(c, f)); c.o.renderOrder = -200; CORONAS.push(Object.assign(c, { alto: alto * (0.78 + 0.44 * ((i * 7) % 5) / 4) * (corto && Math.cos(ang - corto[0]) > 0.5 ? corto[1] : 1) })); } };
+  if (sol) corona(solK, { n: 12, a0: 0.26, a1: 0.26 + 2 * Math.PI, alto: 0.5, corto: [Math.PI, 0.5], f1: e1f });
+  if (estrella) corona(estK, { n: 13, a0: Math.PI - 1.15, a1: Math.PI + 1.15 + 2.3 / 13, alto: 0.2, f1: 1e9 });
+  const coronas = f => { for (const c of CORONAS) { if (!c.o.visible) continue; const k = kf(c.claves, f), h = altoLlama(c, f), d = k[3] / 2 * 0.9 + 0.6 * h;          // `FU.cuadro` ya decidió si se ve y qué dibujo toca; aquí solo se coloca alrededor del disco
+    c.o.scale.set(h, h, 1); c.o.position.set(k[1] + Math.cos(c.ang) * d, k[2] + Math.sin(c.ang) * d, -2.41); c.o.rotation.set(0, 0, c.ang - Math.PI / 2); } };
+  // medida para el control: qué lámina pisa el rótulo de la composición (arriba a la izquierda, x 60–800, y 40–340 a 1920, con 40 px de margen) mientras hay rótulo
+  const ROTULOS = [[1128, 1244], [1339, 1433], [1440, 1720], [2043, 2186]], BAJO = {}, VIA = { entra: null, sale: null, ancho40: [null, null] };
+  const rotulos = f => { const k = m.W / 1920, R = [20 * k, 0, 840 * k, 380 * k], hay = ROTULOS.some(r => f >= r[0] && f <= r[1]);
+    for (const l of LAM) { const c = kf(l.claves, f, l.o.lin); if (!c || c[3] <= 0.03) continue; const p = l.o.pos ? l.o.pos(f) : [c[1], c[2]], z = l.o.z ?? -2.4, a = window.proyecta(p[0], p[1], z), rr = Math.abs(window.proyecta(p[0] + c[3] / 2, p[1], z)[0] - a[0]);
+      if (l.nombre === 'via_lactea_real' && a[0] + rr > 0 && a[0] - rr < m.W && a[1] + rr > 0 && a[1] - rr < m.H) { if (VIA.entra == null) VIA.entra = f; VIA.sale = f; if (2 * rr >= 40 * k) { if (VIA.ancho40[0] == null) VIA.ancho40[0] = f; VIA.ancho40[1] = f; } }
+      if (!hay) continue; const qx = Math.max(R[0], Math.min(a[0], R[2])), qy = Math.max(R[1], Math.min(a[1], R[3]));
+      if (Math.hypot(a[0] - qx, a[1] - qy) < rr) { const b = BAJO[l.nombre] = BAJO[l.nombre] || [f, f]; b[1] = f; } }
+    if (f === N - 1 && window.MEDIDAS) Object.assign(window.MEDIDAS, { bajo_rotulo: BAJO, via_lactea_en_cuadro: VIA }); };
+  // tramo 13: al alejarse, el trazo de cuaderno engorda y la segunda línea se separa para que la doble línea se siga leyendo (animación, v3)
+  const gruesoFinal = f => f < 2490 ? 1 : f < 2530 ? mez(1, 1.25, u01(f, 2490, 2530)) : mez(1.25, 2.3, u01(f, 2530, 2585));
+  const GU = B.cerrar(N, caras), cc = GU.cadaCuadro, ex = GU.extra;
+  GU.extra = (id, f) => { const o = ex(id, f); if (o && f >= 2490 && o.boceto !== undefined && o.boceto !== null) { const gf = gruesoFinal(f); o.grueso = (o.grueso || 1) * gf; o.separa = gf * 1.25; } return o; };
   HOOK.sort((x, y) => x[0] - y[0]);
-  GU.cadaCuadro = (S_, dS, f) => { cc(S_, dS, f); for (const h of HOOK) if (h[0] === f) h[1](); };
+  GU.cadaCuadro = (S_, dS, f) => { cc(S_, dS, f); FU.cuadro(f); coronas(f); rotulos(f); for (const h of HOOK) if (h[0] === f) h[1](); };
   return GU;
 }

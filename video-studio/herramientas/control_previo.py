@@ -12,7 +12,8 @@ Corre, en orden: control_de_personajes (geometría: 16 puntos), control_de_texto
 si la carpeta tiene todos los fotogramas, control_empalme --laminas (imagen: contraste y apariciones) y control_de_forma
 (tono plano de apertura y cierre, con el `forma.json` del proyecto). Deja el resultado en <carpeta>/control_previo.json.
 Con `02_prompt/partitura.json` suma los topes de la orden (`topes_de_arranque.json`, o los de la partitura): forma de la voz
-(línea mínima y silencio de voz, en `control_de_voz.py`), partitura medida (silencio de voz, racha de imagen quieta, golpes) y
+(línea mínima y silencio de voz, en `control_de_voz.py`), partitura medida (silencio de voz, racha de imagen quieta, golpes),
+pedidos del canal dibujados (`control_de_pedidos.py`: que el guion dibuje cada pedido A4 a A8 declarado, y en su tramo) y
 sonido callado de la mezcla (`05_audio/medidas_audio.json`).
 Todo fallo que una firma o el dueño encuentren y que un programa pueda ver se agrega aquí antes de corregir la pieza.
 """
@@ -29,6 +30,7 @@ def main():
     if (pdir / '05_audio' / 'linea_de_tiempo.json').exists(): pasos.insert(0, ('voz', [aqui / 'control_de_voz.py', proyecto]))          # cada línea contra su texto, antes del render (≈ 2 min)
     if (pdir / 'codigo' / 'video.py').exists(): pasos.append(('textos', [aqui / 'control_de_textos.py', proyecto, carpeta]))
     if (pdir / '02_prompt' / 'partitura.json').exists(): pasos.append(('partitura', [aqui / 'partitura_medida.py', carpeta, '--proyecto', proyecto]))          # golpes y silencio de voz en seco; imagen quieta cuando hay fotogramas
+    if (pdir / '02_prompt' / 'partitura.json').exists(): pasos.append(('pedidos', [aqui / 'control_de_pedidos.py', carpeta, '--proyecto', proyecto]))          # lo declarado (A4 a A8) contra lo que el motor midió: que el guion lo dibuje y en su tramo (piloto v2: dos renders sin fuego)
     if con_imagen:
         pasos.append(('destellos', [aqui / 'control_de_destellos.py', carpeta]))          # antes del empalme: tarda 1 min y el empalme 12
         pasos.append(('empalme', [aqui / 'control_empalme.py', carpeta, '--laminas']))

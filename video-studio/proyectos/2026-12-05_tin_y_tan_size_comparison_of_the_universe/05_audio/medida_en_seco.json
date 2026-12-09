@@ -3,7 +3,7 @@
  "guion": "tin_en_l_001_v2",
  "cuadros": 2652,
  "fps": 30,
- "sha256_eventos": "6a7cd37a66a5a5c81b6a79097605219f5e040bae4f8aa2ab674673f03a51afec",
+ "sha256_eventos": "c2ed554913c02c44fb8045f309246563657798d86639212dc5f2ffd7755e4887",
  "eventos": [
   {
    "nombre": "golpe",
@@ -589,15 +589,15 @@
   ],
   "descapotable": [
    416,
-   476
+   473
   ],
   "camioneta": [
    477,
    541
   ],
   "sonda": [
-   1129,
-   1244
+   1143,
+   1230
   ],
   "marte": [
    477,
@@ -629,7 +629,7 @@
   ],
   "laniakea": [
    1756,
-   2617
+   2619
   ],
   "tierra_real": [
    0,
@@ -645,7 +645,7 @@
   ],
   "webb_real": [
    1798,
-   2651
+   2645
   ],
   "onda_del_rival": [
    896,
@@ -657,19 +657,19 @@
   ],
   "moneda": [
    1850,
-   2601
+   2590
   ],
   "recorrido": [
    2070,
-   2633
+   2639
   ],
   "caminante_1": [
    2086,
-   2605
+   2596
   ],
   "caminante_2": [
    2084,
-   2603
+   2597
   ]
  }
 }

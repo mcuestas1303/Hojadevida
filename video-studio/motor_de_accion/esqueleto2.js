@@ -90,7 +90,7 @@ export function instalar({ THREE, escena, personajes, U, LIENZO, CAD, C, IMG }) 
         for (const u of [0.4, 0.72]) { g.globalAlpha = 0.2 + 0.2 * u; g.lineWidth = pr.g * U; g.beginPath(); g.moveTo(c0[0] + (c1[0] - c0[0]) * u, c0[1] + (c1[1] - c0[1]) * u); g.lineTo(q0[0] + (q1[0] - q0[0]) * u, q0[1] + (q1[1] - q0[1]) * u); g.stroke(); }
       };
       if (boceto) {          // pasada de abajo: la misma figura, corrida 2–3 px y más clara (la línea repasada del lápiz)
-        const s = extra.boceto * 1.0; ox = Math.sin(s * 12.9898) * 3.4; oy = Math.cos(s * 78.233) * 3.4; pasada = 0.5;
+        const s = extra.boceto * 1.0; const sp = 3.4 * (extra.separa || 1); ox = Math.sin(s * 12.9898) * sp; oy = Math.cos(s * 78.233) * sp; pasada = 0.5;          // `extra.separa` (opcional, por defecto 1): separa más la segunda línea cuando la figura es pequeña
         for (const k of ['lB', 'aB', 'lF', 'aF']) miembro(e, k, opaco); columna(e, opaco); ox = oy = 0; pasada = 0.92;
       }
       for (const k of ['lB', 'aB']) { arco(k); miembro(e, k, opaco); }

@@ -87,3 +87,7 @@ fecha,tanda,video,oficio,fase,tokens,creditos,minutos,pasadas,del_banco,nota
 2026-12-08,piloto v2,TIN-EN-L-001,editor-de-video,firma v3 sobre 610700880ba1: APROBADO con observaciones,132000,0,7,1,0,medido: texto letra por letra
 2026-12-08,piloto v2,TIN-EN-L-001,disenador-de-sonido,firma v3 sobre 610700880ba1: APROBADO con observaciones,138000,0,10,1,0,medido: audio del mp4 medido; nadie lo ha oido
 2026-12-08,piloto v2,TIN-EN-L-001,supervisor-de-continuidad,firma v3 sobre 610700880ba1: NO APROBADO,301000,0,10,1,0,medido: falta el fuego del pedido A4; el rotulo Heliopause tapa la sonda
+2026-12-08,piloto v2,TIN-EN-L-001,produccion (herramientas),control_de_pedidos.py: el guion dibuja cada pedido declarado; caso fallido del guion sin fuego,357000,0,25,1,0,medido
+2026-12-08,piloto v2,TIN-EN-L-001,disenador-de-sonido,ajuste de mezcla sin render: T8 a 15.2 LU; -14.2 LUFS,0,0,35,1,0,tokens sin dato; nadie lo ha oido
+2026-12-08,piloto v2,TIN-EN-L-001,director-creativo,partitura: corte f1504; excepciones de T13 y de contraste f1440-f1464,109000,0,15,1,0,medido
+2026-12-08,piloto v2,TIN-EN-L-001,produccion (guion),sexta pasada del guion: fuego A4; sonda; rival T12; doble linea T13; pliegue; descapotable,359000,0,96,1,0,medido; sin render entero

@@ -1,0 +1,7 @@
+{
+ "control": "control_de_pedidos.py",
+ "origen": "Piloto TIN-EN-L-001 v2 (2026-12-08): la partitura declara el pedido A4 («llamas y humo del Sol (4) y de la estrella gigante (5); humo de tinta del rival», tramos 4, 5 y 7) y el guion `tin_en_l_001_v2.js` del commit 0ebc83c solo suelta humo: pasó dos renders sin fuego porque el control previo miraba que el pedido estuviera declarado, no dibujado; lo encontró continuidad en la firma. Medida en seco de ese guion (copiado de git a una carpeta aparte) con el rastro de efectos del motor, reducida a lo que lee el control: marcas, efectos, láminas con sus fotogramas, contactos y tamaño de cada personaje. Si alguien afloja el control (da el fuego por bueno con humo, o deja de mirar el tramo), este caso deja de fallar.",
+ "debe_fallar": [
+  "pedido A4 (fuego y humo): falta fuego en el guion; la partitura lo declara en los tramos 4 (f542–f772), 5 (f772–f1007), 7 (f1251–f1440)"
+ ]
+}
