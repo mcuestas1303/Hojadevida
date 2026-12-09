@@ -1,0 +1,81 @@
+# Orden de video — Tin & Tan · océano profundo («El viaje») · v1.0 · 2026-12-09
+
+> **Estado: autorizada por el dueño para producirse a 0 USD** («Sí, océano profundo» y «Sí, construilo», 2026-12-09).
+> Es la pieza con que se mide el guion por acciones (`comercial/2026-12-09_orden_guion_por_acciones.md`). Publicar es
+> otro sí y lo hace solo el Manager de redes. **Falta el paquete del Generador de prompts** (partitura, líneas de voz,
+> receta): sin él, Producción no anima esta pieza.
+
+## 1. En qué se basa
+
+- **Demanda (2026-12-09):** oferta del mes en YouTube, US: 5,16 M, 1,75 M y 640 mil vistas en 2 a 3 semanas para videos
+  de «…the deeper you go»; Trends, búsqueda de YouTube, US, 90 días: «deep ocean» 42 de media, estable
+  (`comercial/2026-12-09_temas_abiertos_y_formas.md`, 4b). Es una lectura, un país; los videos que responden duran ≈ 29
+  min y son de animales: **no prueba** que un video corto de palitos rinda igual.
+- **Estadísticas del canal:** la lectura vigente sigue siendo la del 2026-12-05 (solo en local): dos Shorts medidos,
+  tráfico casi todo del feed de Shorts, ningún largo medido. El piloto v2 no está publicado. **No hay lectura más
+  nueva**; si el Generador recibe una que contradiga esta orden, la devuelve al Motor antes de escribir.
+- **Corrección del dueño (2026-12-09):** el contenido no se encierra en comparaciones; la forma se elige por hecho.
+- **Hechos:** `comercial/2026-12-09_hechos_oceano_profundo.md`. Solo se usan los de dos fuentes.
+
+## 2. La pieza
+
+| Qué | Valor |
+|---|---|
+| Código | TIN-EN-L-002 |
+| Forma | «El viaje»: un descenso continuo de la superficie al fondo. No es una comparación |
+| Duración | 80 a 100 s |
+| Idioma | Voz en inglés; subtítulos en español quemados; ninguna pista .srt |
+| Formato | 16:9, 1920×1080 |
+| Elenco | Tin y Tan, nadie más. Animales solo si el Creador ya los tiene o como silueta lejana sin nombre |
+| Emoción | Vértigo y asombro que crecen con la profundidad; alivio al final. **Sin sustos** ni criaturas de terror |
+| Firma | Lápiz bumerán al abrir y al cerrar |
+
+## 3. Paradas del descenso (el orden es fijo; el texto lo escribe el Generador)
+
+| # | Profundidad | Hecho (dos fuentes) | Qué cambia en pantalla |
+|---|---|---|---|
+| 0 | 0 m | Superficie: luz plena | Entran al agua |
+| 1 | ≈ 200 m | Aquí se acaba la luz útil; termina la fotosíntesis. Es menos del 2 % del camino | El azul se apaga; la regla muestra cuánto falta |
+| 2 | ≈ 1.000 m | Oscuridad total desde aquí; el agua profunda está a ≈ 4 °C | Negro; solo la luz que lleven; frío |
+| 3 | ≈ 4.000 m | Empieza el abismo; la presión es ≈ 400 veces la del aire | El peso del agua se ve en los cuerpos |
+| 4 | ≈ 6.000 m | Zona hadal, nombrada por Hades | Entran a una fosa; paredes |
+| 5 | ≈ 10.935 m | Abismo Challenger, el punto más hondo medido; más de mil veces la presión del aire | Fondo. Quietud |
+| 6 | Cierre | Solo el 28,7 % del fondo está cartografiado en detalle (NOAA, abril de 2026) | Miran alrededor: casi todo lo demás nadie lo ha visto así |
+
+- La regla de profundidad está siempre en pantalla y a escala honesta: la zona con luz se ve tan chica como es.
+- Cada parada tiene una reacción distinta de Tin y de Tan (A16: nada repetido tres veces).
+- Las presiones son cuentas del Motor a partir de «+1 atmósfera cada ≈ 10 m»: se dicen redondas y con «≈» o «más de».
+- **No se dice:** que no hay vida en el fondo; «95 % sin explorar»; cachalote, zifio, pez caracol, Titanic o Trieste
+  (una sola fuente por ahora); nada del sumergible de 2023.
+
+## 4. Voz y sonido
+
+Como quedó decidido el 2026-12-08 para el piloto v2 (voces, ritmo, voz antes de la imagen). Una toma; hasta 4 pedidos
+gratuitos. El dueño aprueba la voz al ver la animática. El sonido acompaña el descenso: cada vez menos, no más.
+
+## 5. Cómo se produce (lo nuevo)
+
+1. El Generador entrega partitura y líneas de voz con las siete paradas.
+2. Producción escribe el **archivo de acciones** (no coordenadas) anclado a las líneas de la voz.
+3. **Animática en seco** con voz y textos: se le presenta al dueño en la conversación de Producción. Sin su visto no
+   se pinta.
+4. Pintado **por escena**; firmas sobre lo nuevo y hoja de contacto; controles de pieza entera; puerta.
+5. Los pedidos del canal de la sección 5b de la orden del piloto v2 siguen vigentes en lo que apliquen.
+
+## 6. Topes y medida
+
+| Qué | Tope |
+|---|---|
+| Créditos | 0 |
+| Archivo de acciones | Menos de ≈ 2,2 líneas por segundo de video (el piloto: ≈ 4,5) |
+| Pasadas de corrección del archivo | 3 (el piloto: 7); a la cuarta se para y se avisa |
+| Pintado | Ninguna pasada de más de 45 min sin avisar |
+| Firmas | Solo escenas con algo no firmado, más hoja de contacto |
+
+Se anota por paso en `costos/registro.csv`, separado de la herramienta. Al cerrar: minutos y tokens de la pieza contra
+los 1.392 min y ≈ 5,96 M de tokens del piloto v2, y cuántos tipos de toma y acciones distintas tuvo.
+
+## 7. Qué se decide después
+
+Con la pieza medida: si el método sirve para serie; la siguiente pieza va en **otra** forma del repertorio (candidata:
+«sin palabras»). Segundas fuentes pendientes del Motor para poder nombrar animales en una versión larga.
