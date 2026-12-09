@@ -1,13 +1,169 @@
 {
-  "_que_es": "Semillas del barrido semanal del Motor (herramientas/barrido.py). Se editan aqui; el programa no las inventa.",
-  "paises": ["US", "PH", "IN"],
-  "paises_youtube": ["US"],
-  "autocompletado": {
-    "graficas": ["comparison ", "size comparison ", "richest ", "most populated ", "how many people ", "biggest ", "probability comparison", "countries by "],
-    "ingenieria": ["how are ", "how do they build ", "how does a ", "megaprojects ", "tallest ", "longest ", "why is the bridge", "how was the "],
-    "animales": ["why do cats ", "why do dogs ", "deadliest ", "fastest animal", "what animal ", "biggest animal", "how do animals ", "which animal "],
-    "ia": ["ai news", "what is agi", "is ai going to ", "chatgpt vs", "gemini vs", "what is the best ai ", "new ai ", "how does ai "],
-    "espacio": ["how big is ", "size comparison universe", "how far is ", "what is the biggest star", "how big is the sun compared to "]
-  },
-  "youtube": ["size comparison universe", "how big is the universe", "biggest star in the universe"]
+ "_que_es": "Semillas del barrido semanal del Motor (herramientas/barrido.py). Se editan aqui; el programa no las inventa.",
+ "paises": [
+  "US",
+  "PH",
+  "IN"
+ ],
+ "paises_youtube": [
+  "US"
+ ],
+ "autocompletado": {
+  "graficas": [
+   "comparison ",
+   "size comparison ",
+   "richest ",
+   "most populated ",
+   "how many people ",
+   "biggest ",
+   "probability comparison",
+   "countries by "
+  ],
+  "ingenieria": [
+   "how are ",
+   "how do they build ",
+   "how does a ",
+   "megaprojects ",
+   "tallest ",
+   "longest ",
+   "why is the bridge",
+   "how was the "
+  ],
+  "animales": [
+   "why do cats ",
+   "why do dogs ",
+   "deadliest ",
+   "fastest animal",
+   "what animal ",
+   "biggest animal",
+   "how do animals ",
+   "which animal "
+  ],
+  "ia": [
+   "ai news",
+   "what is agi",
+   "is ai going to ",
+   "chatgpt vs",
+   "gemini vs",
+   "what is the best ai ",
+   "new ai ",
+   "how does ai "
+  ],
+  "espacio": [
+   "how big is ",
+   "size comparison universe",
+   "how far is ",
+   "what is the biggest star",
+   "how big is the sun compared to "
+  ],
+  "por_que": [
+   "why is ",
+   "why do we ",
+   "why does the ",
+   "why can't we ",
+   "why did the ",
+   "why are there no ",
+   "why don't planes ",
+   "why is it called "
+  ],
+  "como_funciona": [
+   "how does ",
+   "how do they make ",
+   "how is it made ",
+   "how do you survive ",
+   "how did they ",
+   "how does the internet ",
+   "how do elevators ",
+   "what is inside a "
+  ],
+  "que_pasaria_si": [
+   "what if ",
+   "what would happen if ",
+   "what happens if you ",
+   "what if the earth ",
+   "what if everyone ",
+   "what if you fell ",
+   "can you survive "
+  ],
+  "que_paso": [
+   "what happened to ",
+   "whatever happened to ",
+   "the story of ",
+   "how did the ",
+   "who invented ",
+   "the first ever ",
+   "why did they stop "
+  ],
+  "cuerpo": [
+   "why do we yawn",
+   "why do humans ",
+   "what happens to your body ",
+   "how long can you ",
+   "why does it hurt ",
+   "what happens when you sleep"
+  ],
+  "dinero": [
+   "how much does it cost to ",
+   "how much money ",
+   "how do billionaires ",
+   "why is it so expensive ",
+   "how rich is ",
+   "what does a billion "
+  ],
+  "vida_diaria": [
+   "why are ",
+   "who decided ",
+   "why do we call ",
+   "how did people ",
+   "before the invention of ",
+   "why does every "
+  ],
+  "juegos": [
+   "gta 6 ",
+   "minecraft how ",
+   "how long to beat ",
+   "why is the game ",
+   "how big is the map ",
+   "roblox why "
+  ],
+  "mitos": [
+   "is it true that ",
+   "myths about ",
+   "you won't believe ",
+   "things you didn't know ",
+   "what they don't tell you ",
+   "the truth about "
+  ],
+  "tiempo_y_escala": [
+   "how long would it take to ",
+   "how fast is ",
+   "how deep is ",
+   "how old is ",
+   "how many ",
+   "how hot is "
+  ],
+  "sin_palabras": [
+   "stickman ",
+   "stick figure animation ",
+   "animation vs ",
+   "no words animation",
+   "funny physics ",
+   "satisfying animation "
+  ]
+ },
+ "youtube": [
+  "size comparison universe",
+  "how big is the universe",
+  "what if earth stopped spinning",
+  "how does it work animation",
+  "what happened to",
+  "why do we yawn",
+  "how long would it take to",
+  "stickman animation",
+  "animation vs",
+  "how much does it cost to",
+  "myths you still believe",
+  "gta 6 explained"
+ ],
+ "_ampliacion_2026_12_09": "Semillas abiertas a preguntas y a formas distintas de la comparacion, por correccion del dueno (REGLAS_CEREBRO, 2026-12-09). Las cinco categorias originales se conservan."
 }
