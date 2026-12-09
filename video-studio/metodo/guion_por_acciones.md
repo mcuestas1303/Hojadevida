@@ -78,6 +78,9 @@ donde está otro personaje en ese momento.
 | `lamina` | una imagen en el mundo | nombre, imagen, claves `[[cuándo, x, y, tamaño]]` (capa, tipo, z, mascara, lineal) | |
 | `camara` | el plano | desde, claves `[[cuándo, x, y, % del sujeto, suave?]]` | |
 | `firma_entrada` | lápiz bumerán de apertura (fija del canal) | (atrapa, recibe, lapiz_hasta) | fin |
+| `firma_salida` | cierre: pasa el lápiz y el otro lo tira | pasa, lanza (de, lanzador) | fin |
+| `profundidad` | una parada del descenso (la escribe la toma `parada`) | en, metros (quieto = 60, hasta) | |
+| `descender` | enciende el descenso de la pieza (la escribe la toma `descenso`) | (quienes, burbujas, color_claro, color_hondo, hunde = 0,35) | |
 
 ## Lo que no hace falta escribir (omisiones, 2026-12-09)
 
@@ -106,6 +109,18 @@ por las mismas comprobaciones y anclas. Se escribe con `"toma"` en vez de `"verb
 | Toma | Qué hace | Campos | Se expande a |
 |---|---|---|---|
 | `entra` | entra alguien y lo reciben | quien, a (en = `escena-6`, dura = 32, pose_al_salir = `flota`, pose_al_llegar = `guardia`, reciben `[[quien, lugar, pose]]`) | `ausente` hasta que entra + `mover` + por cada uno que recibe, `mover` y `pose` escalonados (12 + 2·i y 20 + 2·i después) |
+| `descenso` | coloca a los que bajan y enciende el descenso; una vez por pieza | (quienes, lugares, burbujas, color_claro, color_hondo, hunde) | `colocar` de cada uno + `descender` |
+| `parada` | se frena a una profundidad, cada uno reacciona y vuelve a bajar | en, metros, reaccion `{quien: pose}` (quieto = 60, hasta, sigue, bajando) | `profundidad` + por cada uno: `pose` de reacción (escalonadas 6 fotogramas), `cara` de la ficha de esa pose en el banco y, salvo `sigue: false`, `pose` de bajar (`POS-espera-1-aire` Tin, `POS-espera-2-aire` Tan) |
+
+**El descenso (forma «el viaje»).** Con `descenso` y las `parada`, el motor: sostiene la profundidad en cada parada y la
+interpola suave entre una y otra; entre paradas hunde un poco los cuerpos y suelta burbujas (`humoC`); apaga el agua con
+dos telones del mundo sobre el negro de `espacio` (claro: de 0 a 200 m; hondo: de 200 a 1.000 m; después, negro). Pide
+`"espacio": true` y `"suelo_y": 60`. **No dibuja la regla:** deja en `eventos.json`, `medidas.descenso`, `metros` y `luz`
+(0 a 1) por fotograma, y `paradas` y `viajes` con sus fotogramas, para que la composición la ponga.
+
+```json
+{ "toma": "parada", "en": "voz:4", "metros": 1000, "reaccion": { "tan": "GES-tan-E05-5", "tin": "POS-escucha-reacciona" } }
+```
 
 ```json
 { "toma": "entra", "quien": "duda", "a": [1.3, 1.5, -1.0], "reciben": [["tan", [-0.44, 1.05], "guardia"], ["tin", [-2.1, 0.2], { "pose": "espera_mano_fuera", "espera": "piernas" }]] }
@@ -130,7 +145,7 @@ Regla: un verbo dice **qué hace el cuerpo**, no de qué trata el video.
 
 Verbo desconocido; campo que falta o que el verbo no conoce; personaje fuera del elenco; pose `POS-`/`GES-`/`CIC-`
 que no está en `bancos/pose/`; imagen no declarada; ancla mal escrita o que apunta a una línea, palabra, marca,
-escena o acción que no existe; acción que usa el resultado de otra posterior; claves fuera de orden.
+escena o acción que no existe; pose del banco que es de otro personaje (`para`); toma desconocida; acción que usa el resultado de otra posterior; claves fuera de orden.
 Lo que **no** ve: si el resultado se ve bien. Eso sigue siendo la medida en seco y `control_previo.py`.
 
 ## Límites conocidos

@@ -1,0 +1,6 @@
+{
+ "id": "p4", "voz": [6],
+ "acciones": [
+  { "toma": "parada", "en": "voz:6", "metros": 6000, "reaccion": { "tan": "POS-E04-aire", "tin": "GES-tin-E14-2-erguido" } }
+ ]
+}

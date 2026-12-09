@@ -1,0 +1,7 @@
+{
+ "id": "p6", "voz": [9],
+ "acciones": [
+  { "toma": "parada", "en": "voz:9", "metros": 10935, "sigue": false, "reaccion": { "tan": "POS-vuelo-mira", "tin": "GES-tin-E08-4" } },
+  { "verbo": "firma_salida", "pasa": "voz:9.fin-20", "lanza": "voz:9.fin+30" }
+ ]
+}

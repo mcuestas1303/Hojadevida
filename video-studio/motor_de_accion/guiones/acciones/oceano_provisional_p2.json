@@ -1,0 +1,6 @@
+{
+ "id": "p2", "voz": [4],
+ "acciones": [
+  { "toma": "parada", "en": "voz:4", "metros": 1000, "reaccion": { "tan": "GES-tan-E05-5", "tin": "POS-escucha-reacciona" } }
+ ]
+}

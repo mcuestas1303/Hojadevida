@@ -1,0 +1,60 @@
+{
+ "PROVISIONAL": "TIEMPOS INVENTADOS para poder compilar (2026-12-09). No hay voz ni partitura de TIN-EN-L-002: 9 lineas repartidas en 2.700 fotogramas, sin texto. Se reemplaza por los tiempos de la toma real (--tiempos o el campo tiempos de la pieza).",
+ "fps": 30,
+ "lineas": [
+  {
+   "n": 1,
+   "f0": 20,
+   "f1": 250,
+   "texto": ""
+  },
+  {
+   "n": 2,
+   "f0": 315,
+   "f1": 545,
+   "texto": ""
+  },
+  {
+   "n": 3,
+   "f0": 610,
+   "f1": 840,
+   "texto": ""
+  },
+  {
+   "n": 4,
+   "f0": 905,
+   "f1": 1135,
+   "texto": ""
+  },
+  {
+   "n": 5,
+   "f0": 1200,
+   "f1": 1430,
+   "texto": ""
+  },
+  {
+   "n": 6,
+   "f0": 1495,
+   "f1": 1725,
+   "texto": ""
+  },
+  {
+   "n": 7,
+   "f0": 1790,
+   "f1": 2020,
+   "texto": ""
+  },
+  {
+   "n": 8,
+   "f0": 2085,
+   "f1": 2315,
+   "texto": ""
+  },
+  {
+   "n": 9,
+   "f0": 2380,
+   "f1": 2610,
+   "texto": ""
+  }
+ ]
+}

@@ -64,7 +64,7 @@ export async function compilar(archivoPieza, { tiempos = null } = {}) {
   for (const k of ['id', 'escenas']) if (!pieza[k]) throw new Error(`a la pieza le falta «${k}»`);
   const ft = tiempos || (pieza.tiempos && path.resolve(ESTUDIO, pieza.tiempos)); if (!ft) throw new Error('la pieza no dice de dónde salen los tiempos de la voz («tiempos») y no se pasó --tiempos');
   const t = leerTiempos(ft, pieza.desfase_f || 0), elenco = pieza.elenco || ['tin', 'tan', 'duda'], respiro = pieza.respiro_f ?? 2, cola = pieza.cola_f ?? 6;
-  const banco = new Set(); for (const f of fs.readdirSync(path.join(ESTUDIO, 'bancos', 'pose'))) if (f.endsWith('.json')) { const j = lee(path.join(ESTUDIO, 'bancos', 'pose', f)); if (Array.isArray(j)) for (const e of j) if (e.id) banco.add(e.id); }
+  const banco = new Map(); for (const f of fs.readdirSync(path.join(ESTUDIO, 'bancos', 'pose'))) if (f.endsWith('.json')) { const j = lee(path.join(ESTUDIO, 'bancos', 'pose', f)); if (Array.isArray(j)) for (const e of j) if (e.id) banco.set(e.id, e); }
   // 1. las escenas y su lugar en el tiempo: cada una empieza `respiro_f` antes de su primera línea de voz y termina donde empieza la siguiente
   const escenas = pieza.escenas.map(n => { const f = path.resolve(dir, n), e = lee(f); e._archivo = n; e.id = e.id || path.basename(n, '.json'); return e; }), rangos = {};
   escenas.forEach((e, i) => { const ls = [].concat(e.voz || []); for (const l of ls) if (!t.lineas[l]) errores.push(`escena ${e.id}: la toma de voz no tiene la línea ${l}`);
@@ -77,7 +77,8 @@ export async function compilar(archivoPieza, { tiempos = null } = {}) {
   if (errores.length) return { errores };
   // 2. cada acción contra la tabla de verbos, y sus anclas a fotogramas
   const cx = { t, rangos, marcas: {}, hechas: {}, V, absolutos: 0, diferidas: 0, escena: null }, poses = { ...(pieza.poses || {}) }, imagenes = { ...(pieza.imagenes || {}) }, salida = [], usados = {}, tomas = {};
-  const pose = (p, donde) => { const id = p && typeof p === 'object' ? p.base : p; if (typeof id !== 'string') return errores.push(`${donde}: pose mal escrita ${JSON.stringify(p)}`); if (!(id in poses) && /^(POS|GES|CIC)-/.test(id) && !banco.has(id)) errores.push(`${donde}: la pose «${id}» no está en el banco (bancos/pose/)`); };
+  const pose = (p, donde, q = null) => { const id = p && typeof p === 'object' ? p.base : p; if (typeof id !== 'string') return errores.push(`${donde}: pose mal escrita ${JSON.stringify(p)}`); if (id in poses) return; if (/^(POS|GES|CIC)-/.test(id) && !banco.has(id)) return errores.push(`${donde}: la pose «${id}» no está en el banco (bancos/pose/)`);
+    const para = banco.get(id)?.para; if (q && Array.isArray(para) && !para.includes(q)) errores.push(`${donde}: la pose «${id}» es de ${para.join(' o ')}, no de ${q}`); };
   const intenta = (donde, fn) => { try { return fn(); } catch (e) { errores.push(`${donde}: ${e.message}`); return 0; } };
   const marcas = (obj, donde) => { for (const [n, v] of Object.entries(obj || {})) { if (n in cx.marcas) errores.push(`${donde}: la marca «${n}» ya existe`); cx.marcas[n] = intenta(`${donde}, marca «${n}»`, () => resolver(v, cx)); } };
   cx.pieza = cx.escena = { f0: 0, f1: escenas.at(-1)._f1 }; marcas(pieza.marcas, 'pieza');
@@ -90,7 +91,7 @@ export async function compilar(archivoPieza, { tiempos = null } = {}) {
       const sabe = new Set(['toma', 'id', 'nota', ...(T.pide || []), ...(T.opc || [])]); let mal = false;
       for (const k of T.pide || []) if (a[k] == null) { errores.push(`${donde}: falta «${k}»`); mal = true; }
       for (const k of Object.keys(a)) if (!sabe.has(k)) { errores.push(`${donde}: la toma «${a.toma}» no conoce el campo «${k}» (conoce: ${[...sabe].slice(3).join(', ')})`); mal = true; }
-      if (mal) return; tomas[a.toma] = (tomas[a.toma] || 0) + 1; intenta(donde, () => T.expande(a).forEach(x => abre(x, i, `${de}, toma ${a.toma}`))); };
+      if (mal) return; tomas[a.toma] = (tomas[a.toma] || 0) + 1; intenta(donde, () => T.expande(a, { cara: id => banco.get(id)?.cara }).forEach(x => abre(x, i, `${de}, toma ${a.toma}`))); };
     (e.acciones || []).forEach((a, i) => abre(a, i, ''));
     lista.forEach(([a, donde]) => { const v = V[a.verbo];
       if (!v) return errores.push(`${donde}: verbo desconocido «${a.verbo}». Verbos que hay: ${Object.keys(V).join(', ')}. Para agregar uno: una entrada en VERBOS (motor_de_accion/acciones.js)`);
@@ -99,7 +100,7 @@ export async function compilar(archivoPieza, { tiempos = null } = {}) {
       for (const k of Object.keys(a)) if (!sabe.has(k)) errores.push(`${donde}: «${a.verbo}» no conoce el campo «${k}» (conoce: ${[...sabe].slice(3).join(', ')})`);
       for (const k of Object.keys(a)) if (k !== 'nota') r[k] = a[k];
       for (const k of v.quienes || []) if (a[k] != null && !elenco.includes(a[k])) errores.push(`${donde}: «${a[k]}» no está en el elenco (${elenco.join(', ')})`);
-      for (const k of v.poses || []) if (a[k] != null) pose(a[k], donde);
+      for (const k of v.poses || []) if (a[k] != null) pose(a[k], donde, typeof a.quien === 'string' ? a.quien : null);
       for (const k of v.anclas || []) if (a[k] != null) r[k] = intenta(`${donde}, «${k}»`, () => resolver(a[k], cx));
       for (const k of v.claves || []) if (a[k] != null) { if (!Array.isArray(a[k]) || !a[k].every(Array.isArray)) { errores.push(`${donde}: «${k}» debe ser una lista de claves [cuándo, …]`); continue; }
         r[k] = a[k].map((c, j) => [intenta(`${donde}, «${k}» clave ${j + 1}`, () => resolver(c[0], cx)), ...c.slice(1)]); if (a.verbo === 'poses') a[k].forEach(c => pose(c[1], donde));
