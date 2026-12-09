@@ -70,6 +70,41 @@ personajes ajenos con derechos.
 3. Hoja de hechos por tema con fuente; filtro de políticas (5b).
 4. Decisión del dueño sobre cómo se produce (`costos/2026-12-09_reinvestigacion_produccion_en_masa.md`).
 
+## 4b. Medición de los 15 (2026-12-09; visto del dueño: «Medí los 15»)
+
+Dos lecturas. **Oferta:** YouTube «este mes», US, por vistas (`comercial/barridos/2026-12-09_quince/youtube.tsv`).
+**Búsqueda:** Trends «Explorar», búsqueda de YouTube, US, 90 días, leído a mano en cuatro grupos de cinco términos
+cortos con «why do we yawn» como término común. Trends da un índice relativo dentro de cada grupo, no un número de
+búsquedas; con preguntas tan específicas casi todo queda entre 0 y 3, es decir, **por debajo de lo que Trends
+distingue**. No se puntuó con `puntuar_tema.py`: faltan M, H, P y E de cada tema.
+
+| Tema | Oferta del mes (mejores videos) | Trends (promedio 90 días) | Lectura |
+|---|---|---|---|
+| Océano profundo | 5,16 M; 1,75 M; 640 mil (2 a 3 semanas, videos de 29 min) | «deep ocean» 42, estable | **Señal fuerte y estable** |
+| Mapa de GTA 6 | Tema GTA 6: 7 a 91 M; específico del mapa 2,6 M | «gta 6 map» 11; pico 100 el 19-11, hoy 9 | **Fuerte pero cayendo**; caduca pronto |
+| Cómo funciona internet | 793 mil y 642 mil (animación 3D, 3 semanas y 8 días) | 3 | **Señal media**; la oferta animada responde |
+| Cómo funcionan los ascensores | 1,07 M (infantil, 32 s) | 0 | Media; el público que respondió es infantil |
+| Aguantar la respiración | 740 mil; 280 mil | 1 | Media |
+| Cómo se hacen los hot dogs | 0,6 a 1,7 M, pero de cocina y cata, no de fábrica | 0 | Dudosa: la oferta es otro género |
+| No dormir | 0,5 a 2,4 M, casi nada responde la pregunta | «no sleep» 77 (término genérico, no sirve) | Sin lectura limpia; además tema de salud |
+| Basureros en Japón | 80 mil | 1 | Débil |
+| Aviones en línea recta | 19 mil; 6 mil | 0 | Débil |
+| Quién inventó la escuela | 3,5 mil el específico | 0 | Débil |
+| Mil millones de latidos | 5 videos con 6 a 12 vistas | 0 | **Hay oferta y nadie la mira** |
+| Gastar un billón | 24 a 435 vistas | «trillion dollars» 3 | **Hay oferta y nadie la mira** |
+| Todos saltan a la vez | Sin videos este mes | 1 | Sin dato: nadie lo hizo este mes |
+| Antes del despertador | Sin videos este mes | 1 | Sin dato |
+| Bostezo contagioso | Sin videos este mes («why do we yawn»: 513 mil, infantil, 24 s) | 0 a 1 | Sin dato |
+
+**Orden que resulta, con lo medido:** 1) océano profundo (El viaje); 2) cómo funciona internet (El viaje); 3) mapa de
+GTA 6 (Comparación), solo si sale en días; 4) aguantar la respiración (El límite); 5) ascensores (Cómo funciona).
+Salen de la lista por ahora: latidos y gastar un billón. Los tres «sin dato» no se descartan ni se aprueban: nadie
+publicó sobre ellos este mes, así que la demanda no se puede leer por oferta.
+
+**Límites:** una sola lectura, un solo país en la oferta, sin estadísticas del canal (Studio) y sin hoja de hechos.
+Los videos que responden en «océano profundo» son largos de casi 30 minutos y con animales; no prueba que un video
+corto de palitos rinda igual.
+
 ## 5. Qué implica para la producción
 
 La biblioteca de acciones se diseña para el repertorio entero: caminar, señalar, caer, empujar, esperar, asustarse,
