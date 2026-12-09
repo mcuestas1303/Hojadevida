@@ -93,3 +93,7 @@ stsci
 woh
 # heliosfera en inglés: la burbuja del Sol; crédito «Earth and heliosphere: NASA's Scientific Visualization Studio»
 heliosphere
+# zona hadal: la más profunda del océano, desde ≈ 6 000 m (NOAA Ocean Service; WHOI). TIN-EN-L-002
+hadal
+# Abismo Challenger (Challenger Deep): el punto más profundo medido, fosa de las Marianas (NOAA Ocean Service)
+challenger
