@@ -100,12 +100,12 @@
    "pico_dBFS": -22
   },
   {
-   "f": 686,
+   "f": 693,
    "sonido": "fuego_crece",
    "pico_dBFS": -20
   },
   {
-   "f": 790,
+   "f": 797,
    "sonido": "fuego_crece",
    "pico_dBFS": -20
   },
@@ -280,22 +280,7 @@
    "pico_dBFS": -24
   },
   {
-   "f": 2063,
-   "sonido": "paso_en_papel",
-   "pico_dBFS": -30
-  },
-  {
-   "f": 2065,
-   "sonido": "paso_en_papel",
-   "pico_dBFS": -30
-  },
-  {
-   "f": 2072,
-   "sonido": "paso_en_papel",
-   "pico_dBFS": -30
-  },
-  {
-   "f": 2079,
+   "f": 2084,
    "sonido": "paso_en_papel",
    "pico_dBFS": -30
   },
@@ -400,7 +385,7 @@
    "pico_dBFS": -30
   },
   {
-   "f": 2304,
+   "f": 2318,
    "sonido": "firma_chasquido",
    "pico_dBFS": -20
   },

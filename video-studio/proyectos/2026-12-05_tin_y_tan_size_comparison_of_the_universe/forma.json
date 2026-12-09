@@ -1,4 +1,4 @@
 { "cuentas": [
   { "que": "color_plano", "fotogramas": [0, 5], "esperado": "#F3E9D2", "tolerancia": 6, "puntos": 0, "puerta": true },
-  { "que": "color_plano", "fotogramas": [2485, 2516], "esperado": "#F3E9D2", "tolerancia": 6, "puntos": 0, "puerta": true }
+  { "que": "color_plano", "fotogramas": [2632, 2651], "esperado": "#F3E9D2", "tolerancia": 6, "puntos": 0, "puerta": true }
 ] }
