@@ -68,6 +68,58 @@ it's made with a template», con «minimal variation across videos», ni conteni
 «the impression of mass production». Sí permite una serie con los mismos personajes. Producir en masa exige que cada
 video tenga dato, arco y planos propios, y medirlo.
 
+## 2b. Cómo producen en masa otros y páginas generadoras (segunda ronda, 2026-12-09)
+
+Pedido del dueño: «consideres lo de la pagina generadora de videos igual quisiera que investigues como hacen otros para
+producir en masa». Informe del experto en automatización; no se probó ninguna herramienta ni se abrió cuenta.
+
+**Casos reales**
+
+- **Sanciones:** en enero de 2026 YouTube eliminó 16 canales (≈ 35 millones de suscriptores) por spam y contenido no
+  auténtico (TNW, IBTimes). En julio de 2026 reordenó su guía en tres categorías no monetizables: genérico o repetitivo
+  («parece hecho con plantilla», presentaciones de imágenes), clips de IA pegados sin hilo, y personas de IA que se
+  presentan como expertas (Tubefilter, 2026-07-13). La sanción es al canal entero.
+- **Operadores automatizados:** no hay ningún caso auditado que diga a la vez costo por video y si lo sancionaron; casi
+  todo es material de afiliados. Uno afirma 108 videos a 45–60 min cada uno con Python y ffmpeg, sin revisión humana y sin
+  decir si monetiza.
+- **Estudios de alta cadencia:** CoComelon tarda 12 a 14 semanas por episodio y encarga animación afuera (TIME); dice no
+  usar IA generativa en los episodios. De The Infographics Show y de los canales de comparaciones 3D no hay flujo publicado.
+- **Flujos abiertos con agentes:** OpenMontage (AGPLv3) hace investigación → guion → plan de escenas → voz → subtítulos
+  por palabra → render por código, con puertas donde aprueba una persona; declara 1,33 a 5 USD por video. Es la
+  arquitectura más parecida a la que se propone aquí.
+- **Patrón de los que sobreviven** (opinión del experto): nicho concreto, guion con mirada propia, personaje reconocible,
+  variación real y una persona que aprueba. **De los que cayeron:** volumen, plantillas idénticas, imágenes fijas o clips
+  de IA sin hilo.
+
+**Páginas generadoras** (precios de terceros, por confirmar en la página oficial)
+
+| Tipo | Ejemplos | Qué hace de verdad | ¿Tin y Tan con escala exacta? | Costo |
+|---|---|---|---|---|
+| Material de archivo con voz | InVideo AI, Pictory, Fliki | Monta clips e imágenes ajenas | No | ≈ 20–40 USD al mes |
+| Palitos | Clippie, StickReel, Atlabs | Imágenes con zoom; animación parcial; personajes predefinidos | No (Clippie guarda un personaje, sin escala; sin comprobar) | ≈ 19–20 USD al mes |
+| Animación por plantilla | Vyond Go, Animaker, Powtoon | Sus propios personajes | No | Vyond ≈ 699 USD al año |
+| Avatares | HeyGen, Synthesia | Presentador sintético | No aplica | — |
+| Clips generativos | Veo, Kling, Higgsfield | 5–10 s por clip; el personaje deriva | No | ≈ 0,10–0,40 USD por segundo |
+| Pizarra | VideoScribe | Se arma a mano | — | desde 30 GBP |
+
+Sin datos de hoy: Canva, CapCut, Runway, Luma, Pika, Hedra, Syllaby, AutoShorts, Doodly.
+
+**Veredicto del experto:** ninguna página hace *mejor* lo que hoy se hace a mano, porque ninguna respeta personajes y
+escalas propios; varias lo harían *más rápido* pero con aspecto genérico, justo lo que YouTube desmonetiza. Sirven como
+**piezas**: fondos o planos de ambiente (Veo, Kling, Higgsfield), animática rápida de ritmo (StickReel, Clippie), voz con
+marcas de tiempo. Sus cifras de videos por semana (2 a 4 con motor por acciones; 5 a 10 con material de archivo) son
+estimaciones suyas, no medidas.
+
+**Falta:** la página o sistema concreto que el dueño le pasó a Keter (no identificado todavía).
+
+Fuentes de esta ronda: https://thenextweb.com/news/youtube-ai-slop-crackdown-faceless-creators-collateral-damage ·
+https://www.tubefilter.com/2026/07/13/youtube-inauthentic-content-monetization-policy-update/ ·
+https://time.com/6157797/cocomelon-success-children-entertainment ·
+https://404media.co/cocomelons-studio-tells-its-artists-to-start-experimenting-with-ai ·
+https://github.com/OpenMontageInc/OpenMontage ·
+https://dev.to/sakshi_bansal_02300624579/how-i-built-a-python-pipeline-that-publishes-youtube-videos-automatically-108-videos-proven-1536 ·
+https://clippie.ai/best-stickman-video-generators · https://www.teachfloor.com/blog/vyond-pricing
+
 ## 3. Recomendación del Motor
 
 **No cambiar de motor. Cambiar la unidad de trabajo y quitar el guion a mano.** Seis cambios, en este orden:
