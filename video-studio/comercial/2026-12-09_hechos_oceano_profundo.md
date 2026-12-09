@@ -27,6 +27,7 @@
 | 11 | Primer descenso al fondo | Batiscafo Trieste, enero de 1960 | **Una** (Wikipedia) |
 | 12 | Fondo cartografiado en alta resolución | 28,7 % (abril de 2026); 27,3 % (junio de 2025) | **Sí** (NOAA; Seabed 2030 vía Wikipedia) |
 | 13 | Fondo profundo visto por alguien | Menos del 0,001 % | **Una** (NOAA) |
+| 14 | De dónde viene «hadal» | Del nombre de Hades (el inframundo griego). Decir «named after Hades», sin precisar dios o reino | **Sí** (WHOI: «after Hades, the Greek god of the underworld»; Wikipedia, Pelagic_zone: «derived from the realm of Hades, the Greek underworld»). Añadido el 2026-12-09 a pedido del Generador: la orden lo usaba y la hoja no lo traía |
 
 ## 2. Citas (inglés, textuales) y URL
 
