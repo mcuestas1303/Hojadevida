@@ -18,7 +18,8 @@ const HW = (pct, z = -1) => 171.4 / pct * (1 + (-1 - z) * pct / 227);          /
 const KP = 251;          // a distancia D, Tin y Tan de pie miden ≈ 251 / D por ciento del alto del cuadro (medido en seco, piloto v2)
 
 // ---------------------------------------------------------------- ayudas comunes (antes vivían copiadas dentro de cada guion)
-const ps = (c, q, f, id, d = 8, e = 'io') => { const G = c.G, u = G[q].pose.at(-1); if (f <= u[0]) console.error(`GUION: pose de ${q} en f${f} detrás de f${u[0]}`); if (f - d > u[0]) G[q].pose.push([f - d, u[1]]); G[q].pose.push([f, c.Z(id), e]); };
+const ps = (c, q, f, id, d = 8, e = 'io') => { if (c.perezoso) { const k = [f, c.Z(id), e]; c.G[q].pose.push(k); c.trans.push([q, k, d]); return; }          // con omisiones, el sostén previo a la transición se resuelve al cerrar: el orden en que se escriben las acciones no importa
+  const G = c.G, u = G[q].pose.at(-1); if (f <= u[0]) console.error(`GUION: pose de ${q} en f${f} detrás de f${u[0]}`); if (f - d > u[0]) G[q].pose.push([f - d, u[1]]); G[q].pose.push([f, c.Z(id), e]); };
 const mv = (c, q, f, a, d, e = 'io') => { const { G, lugar, ultimo } = c, u = G[q].pos.at(-1); if (f < u[0]) console.error(`GUION: posición de ${q} en f${f} detrás de f${u[0]}`); G[q].pos.push([f, [...lugar[q]]], [f + d, a, e]); lugar[q] = [...a]; ultimo[q] = Math.max(ultimo[q], f + d); };
 const vuelo = (c, q, f0, f1, a, { pose = 'vuela', fin = 'guardia', ti = 16, to = 16, via = null, est = true } = {}) => {
   const { G, lugar, ultimo, B } = c, up = G[q].pos.at(-1), u = G[q].pose.at(-1); if (f0 < up[0] || f0 < u[0]) console.error(`GUION: vuelo de ${q} en f${f0} detrás de f${Math.max(up[0], u[0])}`);
@@ -85,19 +86,62 @@ export const VERBOS = {
       B.papel({ op: f => f < 6 ? 1 : 0 });
       B.papel({ z: -1.9, op: f => f >= 6 && f < 18 ? 1 : 0, mueve: f => [0, mez(3.8, -1.8, (f - 6) / 11) - 450] });
       B.lapizSuelto({ f0: 6, f1: 16, de: { ancla: t, r: [2.3, 2.8] }, bez: [{ ancla: t, r: [1.7, 3.0] }, { ancla: t, r: [0.5, 2.4] }], a: t, tam: [1.7, 1.0], vueltas: -1 });
-      G[t].pose[0][1] = Z2.atrapaLapiz; G[t].pose.push([15, Z2.atrapaLapiz], [18, Z2.guardia, 'out'], [21, Z2.recibeAtras, 'io'], [26, Z2.recibeAtras], [32, Z2.guardia, 'io']);
+      if (t === r) { G[t].pose[0][1] = Z2.atrapaLapiz; G[t].pose.push([15, Z2.atrapaLapiz], [18, Z2.guardia, 'out'], [32, Z2.guardia]); }          // quien atrapa se lo queda: no hay pase
+      else { G[t].pose[0][1] = Z2.atrapaLapiz; G[t].pose.push([15, Z2.atrapaLapiz], [18, Z2.guardia, 'out'], [21, Z2.recibeAtras, 'io'], [26, Z2.recibeAtras], [32, Z2.guardia, 'io']);
       G[r].pose.push([17, Z2.guardia], [21, Z2.pasaLapiz, 'io'], [26, Z2.pasaLapiz], [32, Z2.guardia, 'io']);
-      B.lapiz(t, 'aF', 17, 21); B.lapizSuelto({ f0: 22, f1: 25, de: t, a: r, arco: 0.5, vueltas: 0.5 });
-      c.lapizEnMano = { q: r, f0: 26, f1: a.lapiz_hasta != null ? c.F(a.lapiz_hasta) : 1e9 }; c.alCerrar.unshift(() => B.lapiz(c.lapizEnMano.q, 'aF', c.lapizEnMano.f0, c.lapizEnMano.f1)); B.relevo(0, 25);          // quien recibe lleva el lápiz hasta la firma de salida (cuando exista ese verbo, pondrá `lapiz_hasta`)
-      ultimo[t] = 32; ultimo[r] = 32; return { fin: 32 }; }, da: ['fin'] },
-  firma_salida: { pide: ['pasa', 'lanza'], opc: ['de', 'lanzador'], anclas: ['pasa', 'lanza'], quienes: ['de', 'lanzador'],          // cierre: quien lleva el lápiz se lo pasa al otro en `pasa` y este lo tira en `lanza` (sale del cuadro girando); los dos lo siguen con la mirada
-    hace: (c, a) => { const { B, G, Z2 } = c, t = a.de || 'tin', n = a.lanzador || 'tan', R = c.F(a.pasa), LZ = c.F(a.lanza);
-      if (c.lapizEnMano) c.lapizEnMano.f1 = R - 1; else B.lapiz(t, 'aF', 0, R - 1);
-      ps(c, t, R - 3, 'pasaLapiz', 8); ps(c, t, R + 14, 'guardia', 8); ps(c, n, R - 2, 'recibeAtras', 8); ps(c, n, R + 14, 'guardia', 8);
-      B.lapizSuelto({ f0: R, f1: R + 8, de: t, a: n, arco: 0.5, vueltas: 0.5 }); B.lapiz(n, 'aF', R + 9, LZ - 1); B.relevo(R, 1e9);
+      B.lapiz(t, 'aF', 17, 21); B.lapizSuelto({ f0: 22, f1: 25, de: t, a: r, arco: 0.5, vueltas: 0.5 }); }
+      c.lapizEnMano = { q: r, f0: t === r ? 17 : 26, f1: a.lapiz_hasta != null ? c.F(a.lapiz_hasta) : 1e9 }; c.alCerrar.unshift(() => B.lapiz(c.lapizEnMano.q, 'aF', c.lapizEnMano.f0, c.lapizEnMano.f1)); B.relevo(0, r === 'tin' ? 25 : 1e9);          // relevo: mientras el lápiz no lo lleva Tin (si se lo queda otro, todo el video)          // quien recibe lleva el lápiz hasta la firma de salida (cuando exista ese verbo, pondrá `lapiz_hasta`)
+      ultimo[t] = 32; if (G[r].pose.length) ultimo[r] = 32; return { fin: 32 }; }, da: ['fin'] },
+  firma_salida: { pide: ['lanza'], opc: ['pasa', 'de', 'lanzador', 'hacia', 'tono_final'], anclas: ['pasa', 'lanza'], quienes: ['de', 'lanzador'],          // cierre: quien lleva el lápiz (`de`) se lo pasa al `lanzador` en `pasa` (si son el mismo, no hay pase) y este lo tira en `lanza`; `hacia`: [dx, dy] en radios de cabeza
+    hace: (c, a) => { const { B, G } = c, n = a.lanzador || 'tan', t = a.de || (c.lapizEnMano ? c.lapizEnMano.q : 'tin'), LZ = c.F(a.lanza);
+      if (t !== n) { const R = c.F(a.pasa); if (c.lapizEnMano) c.lapizEnMano.f1 = R - 1; else B.lapiz(t, 'aF', 0, R - 1);
+        ps(c, t, R - 3, 'pasaLapiz', 8); ps(c, t, R + 14, 'guardia', 8); ps(c, n, R - 2, 'recibeAtras', 8); ps(c, n, R + 14, 'guardia', 8);
+        B.lapizSuelto({ f0: R, f1: R + 8, de: t, a: n, arco: 0.5, vueltas: 0.5 }); B.lapiz(n, 'aF', R + 9, LZ - 1); B.relevo(R, 1e9); }
+      else { if (c.lapizEnMano) c.lapizEnMano.f1 = LZ - 1; else B.lapiz(n, 'aF', 0, LZ - 1); }
       ps(c, n, LZ - 4, 'POS-lanza-abierto-carga', 8); ps(c, n, LZ, 'POS-lanza-abierto-suelta', 4, 'out'); G[n].cara.push([LZ - 8, 'concentrado'], [LZ + 2, 'calma']);
-      B.lapizSuelto({ f0: LZ, f1: LZ + 36, de: n, a: { ancla: n, r: [46, 21] }, tam: [1.0, 2.2], vueltas: 3, sale: true }); c.HOOK.push([LZ, () => c.m.marca('firma_lanza')]);
-      ps(c, t, LZ + 10, 'POS-sigue-lapiz', 8); ps(c, n, LZ + 14, 'POS-sigue-lapiz', 10); return { fin: LZ + 36 }; }, da: ['fin'] },
+      B.lapizSuelto({ f0: LZ, f1: LZ + 36, de: n, a: { ancla: n, r: a.hacia || [46, 21] }, tam: [1.0, 2.2], vueltas: 3, sale: true }); c.HOOK.push([LZ, () => c.m.marca('firma_lanza')]); c.marcas.push({ nombre: 'lanzamiento', f0: LZ, f1: LZ + 36 });
+      for (const q in G) if (G[q].pose.length) ps(c, q, LZ + (q === n ? 14 : 10), 'POS-sigue-lapiz', q === n ? 10 : 8);
+      if (a.tono_final) B.papel({ op: f => f >= c.N - 2 ? 1 : 0 }); return { fin: LZ + 36 }; }, da: ['fin'] },
+  // ---- verbos del cuerpo que pidió el océano (2026-12-09). Cada uno usa la pose del banco más cercana o un parámetro del esqueleto: ver la tabla de metodo/guion_por_acciones.md
+  hundirse: { pide: ['quien', 'desde'], opc: ['dura', 'baja', 'pose'], anclas: ['desde'], quienes: ['quien'], poses: ['pose'],          // se encoge, baja `baja` (0,6) y queda en la pose de bajar
+    hace: (c, a) => { const q = a.quien, f = c.F(a.desde), d = a.dura ?? 30, L = c.lugar[q]; ps(c, q, f + 6, 'POS-E02-carga', 6); ps(c, q, f + d, a.pose || BAJANDO[q] || 'POS-espera-1-aire', 12);
+      c.G[q].pos.push([f + 4, [...L]], [f + Math.round(d * 0.6), [L[0], L[1] - (a.baja ?? 0.6), L[2]], 'io'], [f + d + 10, [...L], 'io']); c.marcas.push({ nombre: 'zambullida_' + q, f0: f, f1: f + d }); return { fin: f + d }; }, da: ['fin'] },
+  nadar: { pide: ['quien', 'desde', 'hasta'], opc: ['cada'], anclas: ['desde', 'hasta'], quienes: ['quien'],          // brazada del banco de vuelo, alternada
+    hace: (c, a) => { const f0 = c.F(a.desde), f1 = c.F(a.hasta), per = a.cada ?? 12; for (let f = f0, i = 0; f <= f1; f += per, i++) ps(c, a.quien, f, i % 2 ? 'POS-vuelo-1' : 'POS-vuelo-brazada', Math.min(per, 10)); } },
+  senalar: { pide: ['quien', 'en'], opc: ['pose', 'dura'], anclas: ['en'], quienes: ['quien'], poses: ['pose'],
+    hace: (c, a) => { const f = c.F(a.en), z = a.pose || { tin: 'GES-tin-E09-3', tan: 'GES-tan-E10-3' }[a.quien]; ps(c, a.quien, f, z, 8); return { fin: f + (a.dura ?? 30) }; }, da: ['fin'] },
+  mirar: { pide: ['quien', 'en', 'hacia'], opc: ['pose'], anclas: ['en'], quienes: ['quien'], poses: ['pose'],          // hacia: 'arriba' | 'abajo' (inclina la cabeza 18°) | 'izquierda' | 'derecha' (gira)
+    hace: (c, a) => { const f = c.F(a.en), z = c.Z(a.pose || 'POS-vuelo-mira'), h = a.hacia; if (h === 'izquierda' || h === 'derecha') { c.G[a.quien].mira.push([f, h === 'derecha' ? 1 : -1]); return; }
+      const k = 'mira_' + h + '_' + (a.pose || ''); c.poses[k] = c.poses[k] || { ...z, c: (z.c || 0) + (h === 'arriba' ? -18 : 18) }; ps(c, a.quien, f, k, 10); } },
+  tantear: { pide: ['quien', 'desde', 'hasta'], opc: ['pose'], anclas: ['desde', 'hasta'], quienes: ['quien'], poses: ['pose'],          // los brazos buscan a ciegas: la pose con el brazo de delante más alto y más bajo, alternando
+    hace: (c, a) => { const z = c.Z(a.pose || 'POS-espera-1-aire'), A = { ...z, aF: [z.aF[0] + 30, z.aF[1] + 20] }, Bb = { ...z, aF: [z.aF[0] - 10, z.aF[1] - 15], aB: [z.aB[0] + 25, z.aB[1] + 15] }; c.modoEspera.set(A, 'no'); c.modoEspera.set(Bb, 'no');
+      for (let f = c.F(a.desde), i = 0; f <= c.F(a.hasta); f += 14, i++) ps(c, a.quien, f, i % 2 ? Bb : A, 10); } },
+  dibujar: { pide: ['quien', 'en'], opc: ['dura', 'pose'], anclas: ['en'], quienes: ['quien'], poses: ['pose'],          // traza con el lápiz: el gesto E14 erguido con la mano que sube y baja
+    hace: (c, a) => { const f = c.F(a.en), d = a.dura ?? 36, z = c.Z(a.pose || { tin: 'GES-tin-E14-2-erguido', tan: 'GES-tan-E14-2-erguida' }[a.quien]), w = { ...z, aF: [z.aF[0] + 8, z.aF[1] + 12] }; c.modoEspera.set(z, 'no'); c.modoEspera.set(w, 'no');
+      for (let g = f, i = 0; g <= f + d; g += 6, i++) ps(c, a.quien, g, i % 2 ? w : z, i ? 6 : 10); c.B.gesto(a.quien, f, f + d + 4); c.marcas.push({ nombre: 'dibuja_' + a.quien, f0: f, f1: f + d }); return { fin: f + d }; }, da: ['fin'] },
+  encender_luz: { pide: ['quien', 'en'], opc: ['nombre', 'tam', 'color'], anclas: ['en'], quienes: ['quien'],          // un farol dibujado (disco claro) que aparece junto a la mano y la sigue. La luz de verdad la pone la composición con la medida `luz_propia`
+    hace: (c, a) => { const f = c.F(a.en), q = a.quien, T = a.tam ?? 0.55; c.B.gesto(q, f - 4, f + 12); const L = c.luz = { quien: q, enciende: f, apaga: null, nombre: a.nombre || 'farol', sigue: 'mano de ' + q };
+      const im = c.m.lienzo(256, 256, g => { g.fillStyle = a.color || '#F2C14E'; g.beginPath(); g.arc(128, 128, 84, 0, 7); g.fill(); g.strokeStyle = '#2B2420'; g.lineWidth = 9; g.stroke(); g.beginPath(); g.moveTo(92, 40); g.quadraticCurveTo(128, 2, 164, 40); g.stroke(); });
+      c.B.lamina({ nombre: L.nombre, imagen: im, z: -1.5,          // tipo «dibujado»: nace en el cuadro porque lo dibujan (un «objeto» de paso tiene que entrar por el borde)
+        orden: 5, pos: () => { const p = c.B.personajes[q].manoMundo; return [p.x + 0.3, p.y + 0.3]; }, tam: g => g < f || (L.apaga != null && g >= L.apaga + 8) ? 0 : L.apaga != null && g >= L.apaga ? T * (1 - (g - L.apaga) / 8) : T * Math.min(1, (g - f + 1) / 8) }); } },
+  apagar_luz: { pide: ['en'], anclas: ['en'], hace: (c, a) => { if (!c.luz) throw new Error('GUION POR ACCIONES: «apagar_luz» sin «encender_luz» antes'); c.luz.apaga = c.F(a.en); } },
+  achatarse: { pide: ['quien', 'desde', 'hasta'], opc: ['cuanto'], anclas: ['desde', 'hasta'], quienes: ['quien'],          // el peso se ve en el cuerpo: `apl` del esqueleto (0,25) sobre la pose que tenga, sin pose nueva
+    hace: (c, a) => { c.achatados.push({ q: a.quien, f0: c.F(a.desde), f1: c.F(a.hasta), apl: a.cuanto ?? 0.25 }); } },
+  temblar: { pide: ['quien', 'desde', 'hasta'], opc: ['amplitud'], anclas: ['desde', 'hasta'], quienes: ['quien'],          // vaivén pequeño del cuerpo entero (frío): 0,03 unidades a cada lado, un lado cada 2 fotogramas
+    hace: (c, a) => { const q = a.quien, L = c.lugar[q], amp = a.amplitud ?? 0.03, f0 = c.F(a.desde), f1 = c.F(a.hasta); c.G[q].pos.push([f0, [...L]]); for (let f = f0 + 2, i = 0; f < f1; f += 2, i++) c.G[q].pos.push([f, [L[0] + (i % 2 ? amp : -amp), L[1], L[2]], 'salto']); c.G[q].pos.push([f1, [...L], 'salto']); } },
+  posarse: { pide: ['quien', 'en'], opc: ['baja', 'pose'], anclas: ['en'], quienes: ['quien'], poses: ['pose'],          // toca fondo: baja `baja` (0,5) y se queda ahí, amortigua y se levanta una nubecita (`humoC`) en los pies
+    hace: (c, a) => { const q = a.quien, f = c.F(a.en), L = c.lugar[q], d = [L[0], L[1] - (a.baja ?? 0.5), L[2]]; c.G[q].pos.push([f, [...L]], [f + 12, d, 'io']); c.lugar[q] = d;          // baja después de llegar: el viaje del descenso termina en `en`
+      ps(c, q, f + 10, 'POS-E02-carga', 8); ps(c, q, f + 24, a.pose || 'guardia', 10);
+      for (let i = 0; i < 3; i++) c.HOOK.push([f + 11 + 2 * i, () => { const p = c.B.personajes[q].pieMundo.clone(); p.x += (i - 1) * 0.25; c.m.soltar('humoC', p, c.m.V((i - 1) * 0.25, 0.25, 0), 0.3, 1); }]);
+      c.marcas.push({ nombre: 'posarse_' + q, f0: f, f1: f + 24 }); return { fin: f + 24 }; }, da: ['fin'] },
+  arrodillarse: { pide: ['quien', 'en'], anclas: ['en'], quienes: ['quien'],          // la pose agachada del motor (`aterriza`) sin aplastar, con una mano abierta al suelo
+    hace: (c, a) => { c.poses.arrodillado = c.poses.arrodillado || { ...c.Z2.aterriza, apl: 0, mano: { aF: 'abierta', aB: 'punio' } }; ps(c, a.quien, c.F(a.en), 'arrodillado', 14); } },
+  doblar_hoja: { pide: ['en'], opc: ['quien', 'dura', 'xs'], anclas: ['en'], quienes: ['quien'],          // el cruce al cuaderno del piloto (jugadas2.cruce): la hoja se dobla de derecha a izquierda y cada personaje pasa a trazo de cuaderno cuando el canto lo cruza
+    hace: (c, a) => { const f = c.F(a.en), d = a.dura ?? 26; if (a.quien) { ps(c, a.quien, f - 6, 'POS-lanza-abierto-carga', 8); ps(c, a.quien, f + d, 'guardia', 12); }
+      c.alCerrar.push(() => { for (const q in c.G) if (!c.G[q].pos.length) { c.B.fuera(q); c.fuera.add(q); }          // el cruce recorre a todo el elenco: quien no actúa queda fuera antes
+        const r = c.B.cruce(f, f + d, { xs: a.xs || [5.0, -7.5] }); c.marcas.push({ nombre: 'doblez', f0: f, f1: f + d, pasa: r.pasa }); }); return { fin: f + d }; }, da: ['fin'] },
+  marca: { pide: ['nombre', 'desde'], opc: ['hasta'], anclas: ['desde', 'hasta'],          // algo que el motor todavía no dibuja (paredes, mapa, cifra, silencio): queda en las medidas en seco con sus fotogramas, para la animática y la composición
+    hace: (c, a) => { c.marcas.push({ nombre: a.nombre, f0: c.F(a.desde), f1: a.hasta != null ? c.F(a.hasta) : null, pendiente: true }); } },
   // ---- descenso (forma «el viaje»): la profundidad por fotograma sale de las paradas; el motor no dibuja la regla, deja la medida
   profundidad: { pide: ['en', 'metros'], opc: ['quieto', 'hasta'], anclas: ['en', 'hasta'],          // una parada del descenso: se llega en `en` y no se baja durante `quieto` fotogramas (60) o hasta `hasta`
     hace: (c, a) => { const f = c.F(a.en); c.paradas.push({ f0: f, f1: a.hasta != null ? c.F(a.hasta) : f + (a.quieto ?? 60), metros: a.metros, escena: c.escena }); } },
@@ -115,7 +159,7 @@ function descenso(c, a) { const { B, G, lugar, m } = c, N = c.N, ps_ = [...c.par
   B.papel({ color: a.color_hondo || '#0B2A4A', z: -9, op: f => cl(1 - (M(f) - 200) / 800) }); B.papel({ color: a.color_claro || '#2E86C1', z: -8, op: f => cl(1 - M(f) / 200) });
   const qs = a.quienes || ['tin', 'tan'], hunde = a.hunde ?? 0.35;
   for (const v of viajes) { if (v[1] - v[0] < 40 || v[2] === v[3]) continue;          // sin cambio de profundidad no hay viaje que mostrar
-    qs.forEach((q, i) => { const L = lugar[q], md = Math.round((v[0] + v[1]) / 2) + 6 * i; G[q].pos.push([v[0], [...L]], [md, [L[0], L[1] - hunde, L[2]], 'io'], [v[1], [...L], 'io']); });
+    qs.forEach((q, i) => { const L = [...G[q].pos].sort((x, y) => x[0] - y[0]).filter(k => k[0] <= v[0]).at(-1)[1], md = Math.round((v[0] + v[1]) / 2) + 6 * i; G[q].pos.push([v[0], [...L]], [md, [L[0], L[1] - hunde, L[2]], 'io'], [v[1], [...L], 'io']); });
     if (a.burbujas !== false) for (let f = v[0] + 8, i = 0; f < v[1] - 8; f += 9, i++) c.HOOK.push([f, () => { const p = B.personajes[qs[i % qs.length]].cabezaMundo.clone(); p.y += 0.3; m.soltar('humoC', p, m.V(0.05, 0.9, 0), 0.25, 1); }]); }
   const metros = [], luces = []; for (let f = 0; f < N; f++) { const mt = M(f); metros.push(Math.round(mt)); luces.push(+luz(mt).toFixed(3)); }
   c.HOOK.push([N - 1, () => { (window.MEDIDAS = window.MEDIDAS || {}).descenso = { unidad: 'm', fondo_m: Math.max(...ps_.map(p => p.metros)), paradas: ps_.map(p => ({ escena: p.escena, metros: p.metros, f0: p.f0, f1: p.f1 })), viajes: viajes.map(v => ({ f0: v[0], f1: v[1], de_m: v[2], a_m: v[3] })), metros, luz: luces }; }]);
@@ -146,9 +190,16 @@ export const TOMAS = {
 };
 
 // ---------------------------------------------------------------- lo que nadie escribió (PIEZA.omisiones: false lo apaga)
+// Transiciones: cada pose escrita con `ps` llega en su fotograma; antes se sostiene la pose anterior EN EL TIEMPO hasta que empieza la transición.
+function transiciones(c) { for (const q in c.G) { const t = c.G[q].pose, d = new Map(c.trans.filter(x => x[0] === q).map(x => [x[1], x[2]])), o = t.map((k, i) => [k, i]).sort((x, y) => x[0][0] - y[0][0] || x[1] - y[1]).map(x => x[0]), out = [];
+  for (const k of o) { const p = out.at(-1), n = d.get(k); if (n != null && p && k[0] - n > p[0]) out.push([k[0] - n, p[1]]); out.push(k); } t.length = 0; t.push(...out); } }
+// Achatarse: las poses que caen en el intervalo pasan a su versión aplastada (`apl`), con 10 fotogramas de entrada y de salida.
+function achatar(c) { for (const a of c.achatados) { const t = c.G[a.q].pose; t.sort((x, y) => x[0] - y[0]); const memo = new Map(), ap = z => { if (!memo.has(z)) { const n = { ...z, apl: a.apl }; memo.set(z, n); if (c.modoEspera.has(z)) c.modoEspera.set(n, c.modoEspera.get(z)); } return memo.get(z); }, en = f => t.filter(k => k[0] <= f).at(-1)[1];
+  const p0 = en(a.f0), p1 = en(a.f1 - 10); for (const k of t) if (k[0] > a.f0 && k[0] < a.f1) k[1] = ap(k[1]);
+  t.push([a.f0, p0], [a.f0 + 10, ap(p0), 'io'], [a.f1 - 10, ap(p1)], [a.f1, p1, 'io']); t.sort((x, y) => x[0] - y[0]); } }
 // Espera viva: donde alguien sostiene la misma pose 36 fotogramas o más (1,2 s) y está en escena, alterna con la pose de al lado cada `espera_cada` (22).
 function esperaPorOmision(c, PIEZA) { const per = PIEZA.espera_cada ?? 22;
-  for (const q in c.G) { const t = c.G[q].pose.map((k, i) => [k, i]).sort((x, y) => x[0][0] - y[0][0] || x[1] - y[1]).map(x => x[0]), nuevas = [];
+  for (const q in c.G) { if (c.fuera.has(q)) continue; const t = c.G[q].pose.map((k, i) => [k, i]).sort((x, y) => x[0][0] - y[0][0] || x[1] - y[1]).map(x => x[0]), nuevas = [];
     for (let i = 0; i < t.length; i++) { const a = t[i], f1 = i + 1 < t.length ? t[i + 1][0] : PIEZA.N, z = a[1], modo = c.modoEspera.get(z);
       if ((i + 1 < t.length && t[i + 1][1] !== z) || f1 - a[0] < 36 || modo === 'no' || !z.aB || c.ausencias.some(s => s[0] === q && s[1] <= a[0] && s[2] >= f1)) continue;
       const b = variante(z, modo); for (let f = a[0] + per, n = 1; f <= f1 - 8; f += per, n++) nuevas.push([f, n % 2 ? b : z, 'io']); }
@@ -157,10 +208,10 @@ function esperaPorOmision(c, PIEZA) { const per = PIEZA.espera_cada ?? 22;
 // centro en el medio de la caja, sujeto al mayor % que deja 1,6 unidades de aire a cada lado y 1,2 arriba y abajo, con tope de 50 %. No mira las láminas.
 function camaraPorOmision(c, PIEZA) {
   for (const e of PIEZA.escenas) { if (c.conCamara.has(e.id)) continue; let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9;
-    for (const q in c.G) { if (!c.G[q].pos.length || c.ausencias.some(s => s[0] === q && s[1] <= e.f0 && s[2] >= e.f1)) continue; const t = [...c.G[q].pos].sort((x, y) => x[0] - y[0]);
+    for (const q in c.G) { if (!c.G[q].pos.length || c.fuera.has(q) || c.ausencias.some(s => s[0] === q && s[1] <= e.f0 && s[2] >= e.f1)) continue; const t = [...c.G[q].pos].sort((x, y) => x[0] - y[0]);
       const antes = t.filter(k => k[0] <= e.f0).at(-1), ks = [...(antes ? [antes] : []), ...t.filter(k => k[0] > e.f0 && k[0] < e.f1)];
       for (const k of ks) { x0 = Math.min(x0, k[1][0]); x1 = Math.max(x1, k[1][0]); y0 = Math.min(y0, k[1][1] - c.Y); y1 = Math.max(y1, k[1][1] - c.Y + (c.alto[q] || 2.3)); } }
-    if (x0 > x1) continue; const pct = Math.min(50, Math.floor(171.4 / ((x1 - x0) / 2 + 1.6)), Math.floor(230 / (y1 - y0 + 1.2))), cam = camC(c, +((x0 + x1) / 2).toFixed(2), +((y0 + y1) / 2).toFixed(2), pct, e.sube_px || 0);
+    if (x0 > x1) continue; const pct = e.sujeto_pct || Math.min(50, Math.floor(171.4 / ((x1 - x0) / 2 + 1.6)), Math.floor(230 / (y1 - y0 + 1.2))), cam = camC(c, +((x0 + x1) / 2).toFixed(2), +((y0 + y1) / 2).toFixed(2), pct, e.sube_px || 0);
     c.B.plano(e.f0, [e.f0, cam], [e.f1, cam]); } }
 
 // ---------------------------------------------------------------- el intérprete: de la pieza resuelta al guion que escena.html espera
@@ -169,7 +220,7 @@ function camaraPorOmision(c, PIEZA) {
 export async function interpretar(m, PIEZA, { banco2, cargarBanco, cargarImagen, MEDIDAS2 }) {
   const B = PIEZA.elenco ? banco2(m, PIEZA.elenco) : banco2(m), { G, Z2, lugar, ultimo } = B;
   B.banco(await cargarBanco());
-  const c = { m, B, G, Z2, lugar, ultimo, MEDIDAS2, Y: PIEZA.suelo_y ?? 0, escala: {}, alto: {}, img: {}, LAM: [], HOOK: [], res: {}, subePx: 0, poses: {}, modoEspera: new Map(), ausencias: [], conCamara: new Set(), escena: null, N: PIEZA.N, paradas: [], alCerrar: [], lapizEnMano: null };
+  const c = { m, B, G, Z2, lugar, ultimo, MEDIDAS2, Y: PIEZA.suelo_y ?? 0, escala: {}, alto: {}, img: {}, LAM: [], HOOK: [], res: {}, subePx: 0, poses: {}, modoEspera: new Map(), ausencias: [], conCamara: new Set(), escena: null, N: PIEZA.N, paradas: [], alCerrar: [], lapizEnMano: null, perezoso: PIEZA.omisiones !== false, trans: [], achatados: [], marcas: [], luz: null, fuera: new Set() };
   await Promise.all(Object.entries(PIEZA.imagenes || {}).map(async ([n, ruta]) => { c.img[n] = await cargarImagen(ruta).catch(() => { console.error('GUION: no carga la imagen ' + ruta); return null; }); }));
   if (PIEZA.espacio) B.espacio();
   c.Z = id => { if (id && typeof id === 'object') { const { base, ...cambios } = id; return base ? { ...c.Z(base), ...cambios } : id; } const z = c.poses[id] || Z2[id]; if (!z) throw new Error('GUION POR ACCIONES: no existe la pose «' + id + '»'); return z; };
@@ -180,6 +231,8 @@ export async function interpretar(m, PIEZA, { banco2, cargarBanco, cargarImagen,
   for (const e of PIEZA.escenas) { c.subePx = e.sube_px || 0; c.escena = e.id;
     for (const a of e.acciones) { const v = VERBOS[a.verbo]; if (!v) throw new Error(`GUION POR ACCIONES: verbo desconocido «${a.verbo}» (escena ${e.id})`); const r = v.hace(c, a); if (a.id) c.res[a.id] = r || {}; } }
   for (const fn of c.alCerrar) fn();
+  if (c.perezoso) transiciones(c); achatar(c);
+  if (c.marcas.length || c.luz) c.HOOK.push([PIEZA.N - 1, () => { const M = window.MEDIDAS = window.MEDIDAS || {}; M.marcas = c.marcas.sort((x, y) => x.f0 - y.f0); if (c.luz) M.luz_propia = c.luz; }]);
   if (PIEZA.omisiones !== false) { camaraPorOmision(c, PIEZA); esperaPorOmision(c, PIEZA); }
   for (const l of c.LAM.sort((x, y) => x.capa - y.capa)) B.lamina({ nombre: l.nombre, imagen: l.imagen, tipo: l.o.tipo || 'dibujado', z: l.o.z ?? -2.4, mascara: l.o.mascara ?? 0.6, pos: f => { const k = kf(l.claves, f, l.o.lin) || l.claves[0]; return [k[1], k[2]]; }, tam: f => { const k = kf(l.claves, f, l.o.lin); return k ? k[3] : 0; } });
   for (const q in G) { G[q].cara.sort((x, y) => x[0] - y[0]); G[q].mira.sort((x, y) => x[0] - y[0]); }

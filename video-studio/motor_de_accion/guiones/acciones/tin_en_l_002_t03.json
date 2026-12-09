@@ -1,0 +1,11 @@
+{
+ "id": "t03", "voz": [6, 7], "antes_f": 60, "sujeto_pct": 45,
+ "acciones": [
+  { "toma": "parada", "en": "voz:6-20", "hasta": "voz:7.fin", "metros": 1000, "reaccion": { "tan": "GES-tan-E05-5" } },
+  { "verbo": "tantear", "quien": "tin", "desde": "voz:6-20", "hasta": "voz:6.fin-10" },
+  { "verbo": "dibujar", "quien": "tan", "en": "voz:6.fin-36" },
+  { "verbo": "encender_luz", "quien": "tan", "en": "voz:6.fin" },
+  { "verbo": "pose", "quien": "tin", "en": "voz:6.fin+10", "pose": "GES-tin-E05-5" },
+  { "verbo": "temblar", "quien": "tin", "desde": "voz:7", "hasta": "voz:7.fin" }
+ ]
+}

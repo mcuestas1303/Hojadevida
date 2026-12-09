@@ -1,0 +1,9 @@
+{
+ "id": "t08", "voz": [13, 14], "antes_f": 24, "sujeto_pct": 35,
+ "acciones": [
+  { "verbo": "pose", "quien": "tin", "en": "voz:13", "pose": "GES-tin-E08-4" },
+  { "verbo": "pose", "quien": "tan", "en": "voz:14", "pose": "GES-tan-E31-3", "transicion": 12 },
+  { "verbo": "doblar_hoja", "quien": "tan", "en": "voz:14.fin+20" },
+  { "verbo": "marca", "nombre": "mapa_en_blanco", "desde": "voz:14.fin+46", "hasta": "pieza.fin" }
+ ]
+}

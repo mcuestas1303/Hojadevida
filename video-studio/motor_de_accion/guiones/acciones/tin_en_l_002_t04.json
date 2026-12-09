@@ -1,0 +1,9 @@
+{
+ "id": "t04", "voz": [8, 9], "antes_f": 50, "sujeto_pct": 42,
+ "acciones": [
+  { "toma": "parada", "en": "voz:8-30", "hasta": "voz:9.fin", "metros": 4000, "reaccion": { "tin": "POS-E08-carga", "tan": "GES-tan-E14-2-erguida" } },
+  { "verbo": "achatarse", "quien": "tin", "desde": "voz:8-10", "hasta": "escena.fin-6", "cuanto": 0.3 },
+  { "verbo": "achatarse", "quien": "tan", "desde": "voz:8", "hasta": "escena.fin-6", "cuanto": 0.15 },
+  { "verbo": "marca", "nombre": "farol_se_achica", "desde": "voz:8", "hasta": "escena.fin" }
+ ]
+}

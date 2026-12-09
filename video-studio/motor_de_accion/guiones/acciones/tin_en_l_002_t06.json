@@ -1,0 +1,8 @@
+{
+ "id": "t06", "dura_f": 180, "sujeto_pct": 22,
+ "acciones": [
+  { "verbo": "pose", "quien": "tin", "en": "escena+30", "pose": "POS-E04-aire", "transicion": 16 },
+  { "verbo": "mirar", "quien": "tan", "en": "escena+50", "hacia": "abajo", "pose": "POS-espera-2-aire" },
+  { "verbo": "marca", "nombre": "caida_sin_voz", "desde": "escena", "hasta": "escena.fin" }
+ ]
+}

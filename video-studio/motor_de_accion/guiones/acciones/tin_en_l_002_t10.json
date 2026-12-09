@@ -1,0 +1,6 @@
+{
+ "id": "t10", "dura_f": 207, "sujeto_pct": 15,
+ "acciones": [
+  { "verbo": "firma_salida", "lanza": "escena+24", "hacia": [6, 50], "tono_final": true }
+ ]
+}

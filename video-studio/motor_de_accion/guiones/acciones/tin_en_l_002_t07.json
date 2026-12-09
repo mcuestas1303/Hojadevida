@@ -1,0 +1,12 @@
+{
+ "id": "t07", "voz": [12], "antes_f": 45, "sujeto_pct": 30,
+ "acciones": [
+  { "toma": "parada", "en": "voz:12-30", "hasta": "voz:12.fin+90", "metros": 10935, "sigue": false, "reaccion": { "tin": "GES-tin-E31-3" } },
+  { "verbo": "posarse", "quien": "tin", "en": "voz:12-30" },
+  { "verbo": "posarse", "quien": "tan", "en": "voz:12-24" },
+  { "verbo": "arrodillarse", "quien": "tan", "en": "voz:12+20" },
+  { "verbo": "marca", "nombre": "fondo_y_sedimento", "desde": "voz:12-30", "hasta": "pieza.fin" },
+  { "verbo": "marca", "nombre": "cifra", "desde": "voz:12", "hasta": "voz:12.fin" },
+  { "verbo": "marca", "nombre": "silencio_del_fondo", "desde": "voz:12.fin", "hasta": "voz:12.fin+90" }
+ ]
+}

@@ -15,7 +15,7 @@ solo pedido con un estilo por línea, y nunca con una clave de pago. Con eso cam
 
 1. **Partitura firmada** (`02_prompt/partitura_emocional.md` y `partitura.json`): cada tramo con su línea de voz, quién la dice
    y `voz.estilo`, o con su silencio escrito. Sin esto no se abre producción (puerta de entrada del jefe de producción).
-2. **Toma de voz**, una sola: `herramientas/voz_gemini.py <proyecto>`. Antes de enviar, el programa revisa el texto
+2. **Toma de voz**, una sola, **con compuerta (regla del dueño, 2026-12-09: «si solo deja la regla clara en el proceso»):** no se pide hasta que el Generador escriba «texto final» sobre un commit y `validar_prompt.py` dé «Listo para generar» en ese commit; toda revisión del Motor al paquete termina con «texto cerrado» o «texto abierto». Sin las dos cosas, no hay toma. Una segunda toma por cambio de texto es rehacer una pieza: pide el sí del dueño aunque cueste 0. Se pide con: `herramientas/voz_gemini.py <proyecto>`. Antes de enviar, el programa revisa el texto
    (`revisar_texto.py`, estilo de 2 a 4 palabras por línea, hasta dos personajes) y la cuenta del día (tope 10 pedidos; esta
    pieza, 4 como mucho). Si el servicio no devuelve el guion entero, se pide por bloque (`--tramos a-b --sufijo _bN`), nunca por
    frase. Si falla o se acaba la cuota: `--respaldo` (voz local, pasaje entero). Nunca una factura.

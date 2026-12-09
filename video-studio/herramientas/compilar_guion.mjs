@@ -68,10 +68,10 @@ export async function compilar(archivoPieza, { tiempos = null } = {}) {
   // 1. las escenas y su lugar en el tiempo: cada una empieza `respiro_f` antes de su primera línea de voz y termina donde empieza la siguiente
   const escenas = pieza.escenas.map(n => { const f = path.resolve(dir, n), e = lee(f); e._archivo = n; e.id = e.id || path.basename(n, '.json'); return e; }), rangos = {};
   escenas.forEach((e, i) => { const ls = [].concat(e.voz || []); for (const l of ls) if (!t.lineas[l]) errores.push(`escena ${e.id}: la toma de voz no tiene la línea ${l}`);
-    e._f0 = i === 0 ? 0 : ls.length && t.lineas[ls[0]] ? t.lineas[ls[0]].f0 - respiro : null; });
+    e._f0 = i === 0 ? 0 : ls.length && t.lineas[ls[0]] ? t.lineas[ls[0]].f0 - (e.antes_f ?? respiro) : null; });
   escenas.forEach((e, i) => { if (e._f0 == null) { const p = escenas[i - 1]; if (e.dura_f == null && !(e.voz || []).length) errores.push(`escena ${e.id}: sin voz hace falta «dura_f»`); e._f0 = p._f1 ?? (p._f0 + (p.dura_f || 0)); }
     const s = escenas[i + 1], ls = [].concat(e.voz || []), ul = t.lineas[ls.at(-1)];
-    e._f1 = s && s._f0 != null ? s._f0 : e.dura_f != null ? e._f0 + e.dura_f : ul ? ul.f0 + ul.dura + cola : e._f0;
+    e._f1 = s && s._f0 != null ? s._f0 : e.dura_f != null ? e._f0 + e.dura_f : ul ? ul.f0 + ul.dura + (e.cola_f ?? cola) : e._f0;
     if (e._f1 <= e._f0) errores.push(`escena ${e.id}: termina (f${e._f1}) antes de empezar (f${e._f0}); ¿las líneas de voz están en orden?`);
     if (rangos[e.id]) errores.push(`dos escenas se llaman «${e.id}»`); rangos[e.id] = { f0: e._f0, f1: e._f1 }; });
   if (errores.length) return { errores };
@@ -108,7 +108,7 @@ export async function compilar(archivoPieza, { tiempos = null } = {}) {
       if (a.imagen != null && !(a.imagen in imagenes)) errores.push(`${donde}: la imagen «${a.imagen}» no está declarada en «imagenes»`);
       if (a.id) { if (cx.hechas[a.id]) errores.push(`${donde}: dos acciones se llaman «${a.id}»`); cx.hechas[a.id] = a.verbo; }
       usados[a.verbo] = (usados[a.verbo] || 0) + 1; acciones.push(r); });
-    salida.push({ id: e.id, f0: e._f0, f1: e._f1, sube_px: e.sube_px || 0, acciones }); }
+    salida.push({ id: e.id, f0: e._f0, f1: e._f1, sube_px: e.sube_px || 0, ...(e.sujeto_pct ? { sujeto_pct: e.sujeto_pct } : {}), acciones }); }
   if (errores.length) return { errores };
   const caras = pieza.caras || ['concentrado', 'curiosidad', 'eureka', 'sorpresa', 'sorpresa_suave', 'suspenso', 'calma'].flatMap(c => ['tin_' + c, 'tan_' + c]);
   const P = { id: pieza.id, omisiones: pieza.omisiones !== false, ...(pieza.espera_cada ? { espera_cada: pieza.espera_cada } : {}), N: escenas.at(-1)._f1, suelo_y: pieza.suelo_y ?? 0, espacio: !!pieza.espacio, elenco: pieza.elenco || null, imagenes, poses, caras, escenas: salida };

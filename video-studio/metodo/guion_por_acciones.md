@@ -32,6 +32,7 @@ pieza.json + escenas *.json  ──►  herramientas/compilar_guion.mjs  ──�
 
 | Campo | Qué es |
 |---|---|
+| `antes_f`, `cola_f`, `sujeto_pct` | cuánto antes de su primera línea empieza (si no, `respiro_f`); aire tras su última línea si la sigue una escena sin voz; tamaño del sujeto (%) para la cámara por omisión |
 | `id` | nombre corto (`t02`); otras escenas la nombran como `tramo:t02` |
 | `voz` | las líneas de voz que caen en ella. **De ahí sale su lugar en el tiempo:** empieza `respiro_f` antes de su primera línea y termina donde empieza la siguiente. Sin voz, lleva `dura_f` |
 | `sube_px` | cuánto sube la imagen por la franja de subtítulos (medido con `control_de_textos.py`) |
@@ -78,7 +79,20 @@ donde está otro personaje en ese momento.
 | `lamina` | una imagen en el mundo | nombre, imagen, claves `[[cuándo, x, y, tamaño]]` (capa, tipo, z, mascara, lineal) | |
 | `camara` | el plano | desde, claves `[[cuándo, x, y, % del sujeto, suave?]]` | |
 | `firma_entrada` | lápiz bumerán de apertura (fija del canal) | (atrapa, recibe, lapiz_hasta) | fin |
-| `firma_salida` | cierre: pasa el lápiz y el otro lo tira | pasa, lanza (de, lanzador) | fin |
+| `firma_salida` | cierre: quien lleva el lápiz lo pasa (si no es el lanzador) y el lanzador lo tira | lanza (pasa, de, lanzador = tan, hacia `[dx, dy]` en radios de cabeza, tono_final) | fin |
+| `hundirse` | se encoge, baja y queda en la pose de bajar | quien, desde (dura = 30, baja = 0,6, pose) | fin |
+| `nadar` | brazada alternada | quien, desde, hasta (cada = 12) | |
+| `senalar` | señala | quien, en (pose, dura) | fin |
+| `mirar` | inclina la cabeza 18° o gira | quien, en, hacia: arriba, abajo, izquierda, derecha (pose) | |
+| `tantear` | los brazos buscan a ciegas | quien, desde, hasta (pose) | |
+| `dibujar` | traza con el lápiz | quien, en (dura = 36, pose) | fin |
+| `encender_luz` / `apagar_luz` | farol dibujado junto a la mano, que la sigue; deja `medidas.luz_propia` | quien, en (nombre, tam, color) / en | |
+| `achatarse` | el peso en el cuerpo (`apl`) sobre la pose que tenga | quien, desde, hasta (cuanto = 0,25) | |
+| `temblar` | vaivén pequeño (frío) | quien, desde, hasta (amplitud = 0,03) | |
+| `posarse` | toca fondo, amortigua, nubecita | quien, en (baja = 0,5, pose) | fin |
+| `arrodillarse` | agachado con una mano al suelo | quien, en | |
+| `doblar_hoja` | el cruce al cuaderno del piloto (`jugadas2.cruce`) | en (quien, dura = 26, xs) | fin |
+| `marca` | lo que el motor aún no dibuja: queda en `medidas.marcas` con sus fotogramas | nombre, desde (hasta) | |
 | `profundidad` | una parada del descenso (la escribe la toma `parada`) | en, metros (quieto = 60, hasta) | |
 | `descender` | enciende el descenso de la pieza (la escribe la toma `descenso`) | (quienes, burbujas, color_claro, color_hondo, hunde = 0,35) | |
 
@@ -126,6 +140,10 @@ dos telones del mundo sobre el negro de `espacio` (claro: de 0 a 200 m; hondo: d
 { "toma": "entra", "quien": "duda", "a": [1.3, 1.5, -1.0], "reciben": [["tan", [-0.44, 1.05], "guardia"], ["tin", [-2.1, 0.2], { "pose": "espera_mano_fuera", "espera": "piernas" }]] }
 ```
 La pose de quien recibe puede ser un nombre o `{pose, espera}`.
+
+**El orden en que se escriben las acciones no importa** (con omisiones encendidas): cada pose llega en su fotograma y
+antes se sostiene la que venía en el tiempo; eso se resuelve al cerrar. `medidas.marcas` junta, además de las `marca`,
+lo que dejan los verbos (zambullida, dibuja, posarse, doblez, lanzamiento).
 
 ## Agregar un verbo
 

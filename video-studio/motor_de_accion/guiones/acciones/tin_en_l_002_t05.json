@@ -1,0 +1,9 @@
+{
+ "id": "t05", "voz": [10, 11], "antes_f": 60, "cola_f": 36, "sujeto_pct": 38,
+ "acciones": [
+  { "toma": "parada", "en": "voz:10-30", "hasta": "voz:11.fin", "metros": 6000, "reaccion": { "tan": "GES-tan-E08-4", "tin": "GES-tin-E14-2-erguido" } },
+  { "verbo": "mirar", "quien": "tin", "en": "voz:11", "hacia": "arriba" },
+  { "verbo": "marca", "nombre": "paredes_de_fosa", "desde": "escena", "hasta": "tramo:t07" },
+  { "verbo": "marca", "nombre": "mitad_de_la_regla", "desde": "voz:11" }
+ ]
+}

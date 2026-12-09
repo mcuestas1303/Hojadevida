@@ -1,0 +1,8 @@
+{
+ "id": "t09", "voz": [15], "antes_f": 20, "cola_f": 36, "sujeto_pct": 45,
+ "acciones": [
+  { "verbo": "senalar", "quien": "tin", "en": "voz:15" },
+  { "verbo": "apagar_luz", "en": "voz:15+20" },
+  { "verbo": "pose", "quien": "tan", "en": "voz:15+40", "pose": "POS-espera-2" }
+ ]
+}

@@ -4,33 +4,33 @@
   "tan": "Kore",
   "tin": "Puck"
  },
- "fecha": "2026-12-09 16:25",
+ "fecha": "2026-12-09 16:39",
  "origen": "proyectos/2026-12-09_tin_y_tan_how_deep_is_the_ocean/02_prompt/partitura.json",
  "archivo": "toma_voz.wav",
- "sha256": "e53dd6aa073c6da979846403835505db63f49457369b8c1488b20932c523599a",
- "duracion_s": 76.62,
- "palabras_por_minuto": 156,
+ "sha256": "f2f42907ecbb226193c363f1d4f29ffd1f2e19a6fc1e06327979f9ab35fe1468",
+ "duracion_s": 74.95,
+ "palabras_por_minuto": 152,
  "hz": 24000,
  "consumo": {
-  "total_tokens": 2168,
-  "total_input_tokens": 252,
+  "total_tokens": 2118,
+  "total_input_tokens": 244,
   "input_tokens_by_modality": [
    {
     "modality": "text",
-    "tokens": 252
+    "tokens": 244
    }
   ],
   "total_cached_tokens": 0,
-  "total_output_tokens": 1916,
+  "total_output_tokens": 1874,
   "output_tokens_by_modality": [
    {
     "modality": "audio",
-    "tokens": 1916
+    "tokens": 1874
    }
   ],
   "total_tool_use_tokens": 0,
   "total_thought_tokens": 0,
-  "initial_input_tokens": 252
+  "initial_input_tokens": 244
  },
  "turnos": [
   {
@@ -51,7 +51,7 @@
    "n": 3,
    "tramo": 2,
    "quien": "tan",
-   "texto": "Here the sunlight gives out. Nothing can grow on it below this line.",
+   "texto": "Here the sunlight fades. Below this line, nothing can grow on it.",
    "estilo": "clear, matter-of-fact"
   },
   {
@@ -100,7 +100,7 @@
    "n": 10,
    "tramo": 5,
    "quien": "tan",
-   "texto": "The deepest zone of all has its own name: hadal.",
+   "texto": "The deepest zone of all is named after Hades: the hadal zone.",
    "estilo": "quiet, reverent"
   },
   {
@@ -114,32 +114,25 @@
    "n": 12,
    "tramo": 7,
    "quien": "tan",
-   "texto": "Challenger Deep. Almost eleven kilometers down: the deepest point anyone has measured.",
+   "texto": "Challenger Deep, the deepest point ever measured: almost eleven kilometers, about two hours on foot, straight down.",
    "estilo": "whispered, awed"
   },
   {
    "n": 13,
-   "tramo": 7,
-   "quien": "tan",
-   "texto": "From the waves to here is a walk of more than two hours, straight down.",
-   "estilo": "soft, wondering"
-  },
-  {
-   "n": 14,
    "tramo": 8,
    "quien": "tin",
    "texto": "So now we've seen the bottom of the ocean!",
    "estilo": "proud, relieved"
   },
   {
-   "n": 15,
+   "n": 14,
    "tramo": 8,
    "quien": "tan",
    "texto": "One spot of it. Less than a third of the seafloor has ever been mapped in detail.",
    "estilo": "gentle, wondering"
   },
   {
-   "n": 16,
+   "n": 15,
    "tramo": 9,
    "quien": "tin",
    "texto": "Subscribe, and we'll go look at the next part together.",

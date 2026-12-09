@@ -1,0 +1,111 @@
+{
+ "ESTIMADO": "Tiempos ESTIMADOS, derivados de receta.json (voz[].f_voz_estimado y dura_f_estimado) del paquete 2026-12-09_tin_y_tan_how_deep_is_the_ocean. Todavia no hay toma de voz valida. Cuando llegue, se recompila con --tiempos <tiempos de la toma> o cambiando el campo tiempos de la pieza; las escenas no se tocan.",
+ "fps": 30,
+ "lineas": [
+  {
+   "n": 1,
+   "quien": "tan",
+   "f0": 8,
+   "f1": 96,
+   "texto": "How deep does the ocean actually go? Let's take the long way down."
+  },
+  {
+   "n": 2,
+   "quien": "tin",
+   "f0": 110,
+   "f1": 177,
+   "texto": "Easy. I can already see the bottom from up here!"
+  },
+  {
+   "n": 3,
+   "quien": "tan",
+   "f0": 262,
+   "f1": 343,
+   "texto": "Here the sunlight fades. Below this line, nothing can grow on it."
+  },
+  {
+   "n": 4,
+   "quien": "tin",
+   "f0": 359,
+   "f1": 426,
+   "texto": "Great! Then we must be almost at the bottom, right?"
+  },
+  {
+   "n": 5,
+   "quien": "tan",
+   "f0": 440,
+   "f1": 528,
+   "texto": "Look at the ruler. That was less than two percent of the way."
+  },
+  {
+   "n": 6,
+   "quien": "tin",
+   "f0": 618,
+   "f1": 699,
+   "texto": "A whole kilometer of water over our heads, and it's pitch black."
+  },
+  {
+   "n": 7,
+   "quien": "tan",
+   "f0": 717,
+   "f1": 825,
+   "texto": "No sunlight ever reaches this deep. And the water is only a few degrees above freezing."
+  },
+  {
+   "n": 8,
+   "quien": "tin",
+   "f0": 911,
+   "f1": 985,
+   "texto": "Okay, why does everything suddenly feel like it's sitting on me?"
+  },
+  {
+   "n": 9,
+   "quien": "tan",
+   "f0": 999,
+   "f1": 1114,
+   "texto": "Because it is. This is the abyss: the water presses about four hundred times harder than air."
+  },
+  {
+   "n": 10,
+   "quien": "tan",
+   "f0": 1214,
+   "f1": 1295,
+   "texto": "The deepest zone of all is named after Hades: the hadal zone."
+  },
+  {
+   "n": 11,
+   "quien": "tin",
+   "f0": 1319,
+   "f1": 1393,
+   "texto": "And the ruler says we're barely past halfway. I'm done guessing."
+  },
+  {
+   "n": 12,
+   "quien": "tan",
+   "f0": 1654,
+   "f1": 1769,
+   "texto": "Challenger Deep, the deepest point ever measured: almost eleven kilometers, about two hours on foot, straight down."
+  },
+  {
+   "n": 13,
+   "quien": "tin",
+   "f0": 1903,
+   "f1": 1964,
+   "texto": "So now we've seen the bottom of the ocean!"
+  },
+  {
+   "n": 14,
+   "quien": "tan",
+   "f0": 1984,
+   "f1": 2099,
+   "texto": "One spot of it. Less than a third of the seafloor has ever been mapped in detail."
+  },
+  {
+   "n": 15,
+   "quien": "tin",
+   "f0": 2179,
+   "f1": 2246,
+   "texto": "Subscribe, and we'll go look at the next part together."
+  }
+ ]
+}

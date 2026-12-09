@@ -1,0 +1,11 @@
+{
+ "id": "t01", "voz": [1, 2], "sujeto_pct": 50,
+ "acciones": [
+  { "toma": "descenso" },
+  { "verbo": "firma_entrada", "id": "firma", "recibe": "tan" },
+  { "toma": "parada", "en": "accion:firma.fin+12", "hasta": "voz:2.fin+6", "metros": 0, "reaccion": { "tan": "POS-espera-2", "tin": "GES-tin-E09-3" } },
+  { "verbo": "mirar", "quien": "tin", "en": "voz:2", "hacia": "abajo" },
+  { "verbo": "hundirse", "quien": "tin", "desde": "voz:2.fin+6" },
+  { "verbo": "hundirse", "quien": "tan", "desde": "voz:2.fin+12" }
+ ]
+}
