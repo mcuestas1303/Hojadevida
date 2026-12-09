@@ -1,0 +1,7 @@
+{
+ "id": "oceano_provisional",
+ "ficha": { "entorno": "patio_tienda_de_computadoras", "paleta": "b_noche_de_tinta", "creado": "2026-12-09", "estado": "PROVISIONAL: TIN-EN-L-002 con tiempos inventados, sin voz ni partitura" },
+ "tiempos": "motor_de_accion/guiones/acciones/oceano_provisional.tiempos.json",
+ "suelo_y": 60, "espacio": true, "cola_f": 90,
+ "escenas": ["oceano_provisional_p0.json", "oceano_provisional_p1.json", "oceano_provisional_p2.json", "oceano_provisional_p3.json", "oceano_provisional_p4.json", "oceano_provisional_p5.json", "oceano_provisional_p6.json"]
+}

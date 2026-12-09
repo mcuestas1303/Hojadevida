@@ -1,0 +1,6 @@
+{
+ "id": "p3", "voz": [5],
+ "acciones": [
+  { "toma": "parada", "en": "voz:5", "metros": 4000, "reaccion": { "tan": "GES-tan-E14-2-erguida", "tin": "GES-tin-E05-5" } }
+ ]
+}

@@ -56,6 +56,8 @@ def guion_por_acciones(aqui):
         r = corre(ej / 'prueba_e2_piloto_t01_t02_v2.pieza.json', '--tiempos', tmp / 't0.json', '--json'); v2 = json.loads(r.stdout) if r.returncode == 0 else None
         pruebas.append(('guion por acciones: la toma «entra» se expande (22 acciones escritas dan 27 al motor) y las omisiones quedan encendidas',
                         bool(v2) and sum(len(e['acciones']) for e in v2['PIEZA']['escenas']) == 27 and v2['PIEZA']['omisiones'] is True and a is not None and a['PIEZA']['omisiones'] is False))
+        r = corre(ej / 'oceano_provisional.pieza.json', '--json'); oc = json.loads(r.stdout) if r.returncode == 0 else None
+        pruebas.append(('guion por acciones: el océano provisional compila con sus 7 paradas (tomas `descenso` y `parada`)', bool(oc) and sum(x['verbo'] == 'profundidad' for e in oc['PIEZA']['escenas'] for x in e['acciones']) == 7))
         esc = lambda acc: ((tmp / 'e.json').write_text(json.dumps({'id': 'e', 'voz': [1], 'acciones': [acc]}), encoding='utf-8'), (tmp / 'p.json').write_text(json.dumps({'id': 'p', 'escenas': ['e.json']}), encoding='utf-8'), corre(tmp / 'p.json', '--tiempos', tmp / 't0.json', '--json'))[2]
         for nombre, acc, texto in [('un verbo desconocido', {'verbo': 'teletransportar', 'quien': 'tin'}, 'verbo desconocido «teletransportar»'),
                                    ('una toma desconocida', {'toma': 'persecucion', 'quien': 'tin'}, 'toma desconocida «persecucion»'),
@@ -63,6 +65,7 @@ def guion_por_acciones(aqui):
                                    ('un ancla a una línea que la toma no tiene', {'verbo': 'pose', 'quien': 'tin', 'en': 'voz:9+4', 'pose': 'guardia'}, 'no tiene la línea 9'),
                                    ('un ancla mal escrita', {'verbo': 'pose', 'quien': 'tin', 'en': 'cuando quiera', 'pose': 'guardia'}, 'ancla mal escrita'),
                                    ('un campo que el verbo no conoce', {'verbo': 'pose', 'quien': 'tin', 'en': 'voz:1', 'pose': 'guardia', 'rapidez': 3}, 'no conoce el campo «rapidez»'),
+                                   ('una pose del banco que es de otro personaje', {'verbo': 'pose', 'quien': 'tin', 'en': 'voz:1', 'pose': 'GES-tan-E09-3'}, 'es de tan, no de tin'),
                                    ('una pose que no está en el banco', {'verbo': 'pose', 'quien': 'tin', 'en': 'voz:1', 'pose': 'POS-no-existe'}, 'no está en el banco')]:
             r = esc(acc); pruebas.append((f'guion por acciones: NO COMPILA con {nombre}', r.returncode == 1 and texto in r.stdout))
     for nombre, bien in pruebas: n += 1; ok = ok and bien; print(('TOLERANCIA BIEN · ' if bien else 'TOLERANCIA ROTA · ') + nombre)

@@ -88,14 +88,55 @@ export const VERBOS = {
       G[t].pose[0][1] = Z2.atrapaLapiz; G[t].pose.push([15, Z2.atrapaLapiz], [18, Z2.guardia, 'out'], [21, Z2.recibeAtras, 'io'], [26, Z2.recibeAtras], [32, Z2.guardia, 'io']);
       G[r].pose.push([17, Z2.guardia], [21, Z2.pasaLapiz, 'io'], [26, Z2.pasaLapiz], [32, Z2.guardia, 'io']);
       B.lapiz(t, 'aF', 17, 21); B.lapizSuelto({ f0: 22, f1: 25, de: t, a: r, arco: 0.5, vueltas: 0.5 });
-      B.lapiz(r, 'aF', 26, a.lapiz_hasta != null ? c.F(a.lapiz_hasta) : 1e9); B.relevo(0, 25);          // quien recibe lleva el lápiz hasta la firma de salida (cuando exista ese verbo, pondrá `lapiz_hasta`)
+      c.lapizEnMano = { q: r, f0: 26, f1: a.lapiz_hasta != null ? c.F(a.lapiz_hasta) : 1e9 }; c.alCerrar.unshift(() => B.lapiz(c.lapizEnMano.q, 'aF', c.lapizEnMano.f0, c.lapizEnMano.f1)); B.relevo(0, 25);          // quien recibe lleva el lápiz hasta la firma de salida (cuando exista ese verbo, pondrá `lapiz_hasta`)
       ultimo[t] = 32; ultimo[r] = 32; return { fin: 32 }; }, da: ['fin'] },
+  firma_salida: { pide: ['pasa', 'lanza'], opc: ['de', 'lanzador'], anclas: ['pasa', 'lanza'], quienes: ['de', 'lanzador'],          // cierre: quien lleva el lápiz se lo pasa al otro en `pasa` y este lo tira en `lanza` (sale del cuadro girando); los dos lo siguen con la mirada
+    hace: (c, a) => { const { B, G, Z2 } = c, t = a.de || 'tin', n = a.lanzador || 'tan', R = c.F(a.pasa), LZ = c.F(a.lanza);
+      if (c.lapizEnMano) c.lapizEnMano.f1 = R - 1; else B.lapiz(t, 'aF', 0, R - 1);
+      ps(c, t, R - 3, 'pasaLapiz', 8); ps(c, t, R + 14, 'guardia', 8); ps(c, n, R - 2, 'recibeAtras', 8); ps(c, n, R + 14, 'guardia', 8);
+      B.lapizSuelto({ f0: R, f1: R + 8, de: t, a: n, arco: 0.5, vueltas: 0.5 }); B.lapiz(n, 'aF', R + 9, LZ - 1); B.relevo(R, 1e9);
+      ps(c, n, LZ - 4, 'POS-lanza-abierto-carga', 8); ps(c, n, LZ, 'POS-lanza-abierto-suelta', 4, 'out'); G[n].cara.push([LZ - 8, 'concentrado'], [LZ + 2, 'calma']);
+      B.lapizSuelto({ f0: LZ, f1: LZ + 36, de: n, a: { ancla: n, r: [46, 21] }, tam: [1.0, 2.2], vueltas: 3, sale: true }); c.HOOK.push([LZ, () => c.m.marca('firma_lanza')]);
+      ps(c, t, LZ + 10, 'POS-sigue-lapiz', 8); ps(c, n, LZ + 14, 'POS-sigue-lapiz', 10); return { fin: LZ + 36 }; }, da: ['fin'] },
+  // ---- descenso (forma «el viaje»): la profundidad por fotograma sale de las paradas; el motor no dibuja la regla, deja la medida
+  profundidad: { pide: ['en', 'metros'], opc: ['quieto', 'hasta'], anclas: ['en', 'hasta'],          // una parada del descenso: se llega en `en` y no se baja durante `quieto` fotogramas (60) o hasta `hasta`
+    hace: (c, a) => { const f = c.F(a.en); c.paradas.push({ f0: f, f1: a.hasta != null ? c.F(a.hasta) : f + (a.quieto ?? 60), metros: a.metros, escena: c.escena }); } },
+  descender: { opc: ['quienes', 'burbujas', 'color_claro', 'color_hondo', 'hunde'],          // una vez por pieza. Entre paradas: los cuerpos se hunden un poco y vuelven, sueltan burbujas y el agua se apaga con la profundidad
+    hace: (c, a) => { c.alCerrar.push(() => descenso(c, a)); } },
 };
+
+// el descenso, cuando ya se conocen todas las paradas. Luz: 1 en la superficie, 0,25 a 200 m (se acaba la luz útil), 0 desde 1.000 m (oscuridad total).
+// El agua son dos telones del mundo detrás de todo (el claro se apaga de 0 a 200 m; el hondo, de 200 a 1.000 m) sobre el negro de `espacio`.
+function descenso(c, a) { const { B, G, lugar, m } = c, N = c.N, ps_ = [...c.paradas].sort((x, y) => x.f0 - y.f0), cl = (u) => Math.min(1, Math.max(0, u)), sm_ = u => u * u * (3 - 2 * u);
+  if (!ps_.length) throw new Error('GUION POR ACCIONES: «descender» sin ninguna parada («profundidad»)');
+  const viajes = []; for (let i = 0; i + 1 < ps_.length; i++) if (ps_[i + 1].f0 > ps_[i].f1) viajes.push([ps_[i].f1, ps_[i + 1].f0, ps_[i].metros, ps_[i + 1].metros]);
+  const M = f => { if (f <= ps_[0].f0) return ps_[0].metros; for (const v of viajes) if (f > v[0] && f < v[1]) return v[2] + (v[3] - v[2]) * sm_((f - v[0]) / (v[1] - v[0])); let r = ps_[0].metros; for (const p of ps_) if (f >= p.f0) r = p.metros; return r; };
+  const luz = mt => mt <= 200 ? 1 - 0.75 * mt / 200 : mt <= 1000 ? 0.25 * (1 - (mt - 200) / 800) : 0;
+  B.papel({ color: a.color_hondo || '#0B2A4A', z: -9, op: f => cl(1 - (M(f) - 200) / 800) }); B.papel({ color: a.color_claro || '#2E86C1', z: -8, op: f => cl(1 - M(f) / 200) });
+  const qs = a.quienes || ['tin', 'tan'], hunde = a.hunde ?? 0.35;
+  for (const v of viajes) { if (v[1] - v[0] < 40 || v[2] === v[3]) continue;          // sin cambio de profundidad no hay viaje que mostrar
+    qs.forEach((q, i) => { const L = lugar[q], md = Math.round((v[0] + v[1]) / 2) + 6 * i; G[q].pos.push([v[0], [...L]], [md, [L[0], L[1] - hunde, L[2]], 'io'], [v[1], [...L], 'io']); });
+    if (a.burbujas !== false) for (let f = v[0] + 8, i = 0; f < v[1] - 8; f += 9, i++) c.HOOK.push([f, () => { const p = B.personajes[qs[i % qs.length]].cabezaMundo.clone(); p.y += 0.3; m.soltar('humoC', p, m.V(0.05, 0.9, 0), 0.25, 1); }]); }
+  const metros = [], luces = []; for (let f = 0; f < N; f++) { const mt = M(f); metros.push(Math.round(mt)); luces.push(+luz(mt).toFixed(3)); }
+  c.HOOK.push([N - 1, () => { (window.MEDIDAS = window.MEDIDAS || {}).descenso = { unidad: 'm', fondo_m: Math.max(...ps_.map(p => p.metros)), paradas: ps_.map(p => ({ escena: p.escena, metros: p.metros, f0: p.f0, f1: p.f1 })), viajes: viajes.map(v => ({ f0: v[0], f1: v[1], de_m: v[2], a_m: v[3] })), metros, luz: luces }; }]);
+}
 
 // ---------------------------------------------------------------- TOMAS: una toma = función que devuelve acciones (las expande el compilador, antes de validar)
 // AGREGAR UNA TOMA = una entrada aquí: { pide, opc, expande: a => [acciones con sus anclas en texto] }. Puede devolver otras tomas. `mas(ancla, n)` corre un ancla.
 const mas = (an, n) => { const [b, par] = String(an).split('|'), m = /^(.*?)([+-]\d+)?$/.exec(b), t = (m[2] ? parseInt(m[2], 10) : 0) + n; return m[1] + (t ? (t > 0 ? '+' : '') + t : '') + (par ? '|par' : ''); };
+const BAJANDO = { tin: 'POS-espera-1-aire', tan: 'POS-espera-2-aire' }, CARAS = ['concentrado', 'curiosidad', 'eureka', 'sorpresa', 'sorpresa_suave', 'suspenso', 'calma'];
 export const TOMAS = {
+  // «descenso»: coloca a los que bajan y enciende el descenso de la pieza (una vez). Las paradas las pone la toma `parada`.
+  descenso: { opc: ['quienes', 'lugares', 'burbujas', 'color_claro', 'color_hondo', 'hunde'],
+    expande: a => { const qs = a.quienes || ['tan', 'tin'], L = a.lugares || { tan: [-0.4, -0.5], tin: [-2.35, -1.2] }, { toma, quienes, lugares, id, nota, ...resto } = a;
+      return [...qs.map(q => ({ verbo: 'colocar', quien: q, x: L[q][0], z: L[q][1], cara: 'curiosidad' })), { verbo: 'descender', quienes: qs, ...resto }]; } },
+  // «parada»: se frena a `metros`, cada uno reacciona con su pose del banco (la cara sale de la ficha de la pose) y, salvo `sigue: false`, vuelve a la pose de bajar.
+  parada: { pide: ['en', 'metros', 'reaccion'], opc: ['quieto', 'hasta', 'sigue', 'bajando'],
+    expande: (a, x) => { const quieto = a.quieto ?? 60, fin = a.hasta || mas(a.en, quieto);
+      return [{ verbo: 'profundidad', en: a.en, metros: a.metros, ...(a.hasta ? { hasta: a.hasta } : { quieto }) },
+        ...Object.entries(a.reaccion).flatMap(([q, pose], i) => { const cara = x && x.cara(pose); return [
+          { verbo: 'pose', quien: q, en: mas(a.en, 4 + 6 * i), pose, transicion: 10 }, ...(CARAS.includes(cara) ? [{ verbo: 'cara', quien: q, en: mas(a.en, 6 * i), cara }] : []),
+          ...(a.sigue === false ? [] : [{ verbo: 'pose', quien: q, en: mas(fin, 14 + 6 * i), pose: (a.bajando || BAJANDO)[q] || 'POS-espera-1-aire', transicion: 12 }])]; })]; } },
   // «entra X y lo reciben»: X no se ve hasta que entra flotando desde donde se lo colocó; cada uno de `reciben` ([quien, lugar, pose]) se acomoda escalonado.
   entra: { pide: ['quien', 'a'], opc: ['en', 'dura', 'pose_al_salir', 'pose_al_llegar', 'reciben'],
     expande: a => { const en = a.en || 'escena-6', dura = a.dura ?? 32;
@@ -128,7 +169,7 @@ function camaraPorOmision(c, PIEZA) {
 export async function interpretar(m, PIEZA, { banco2, cargarBanco, cargarImagen, MEDIDAS2 }) {
   const B = PIEZA.elenco ? banco2(m, PIEZA.elenco) : banco2(m), { G, Z2, lugar, ultimo } = B;
   B.banco(await cargarBanco());
-  const c = { m, B, G, Z2, lugar, ultimo, MEDIDAS2, Y: PIEZA.suelo_y ?? 0, escala: {}, alto: {}, img: {}, LAM: [], HOOK: [], res: {}, subePx: 0, poses: {}, modoEspera: new Map(), ausencias: [], conCamara: new Set(), escena: null };
+  const c = { m, B, G, Z2, lugar, ultimo, MEDIDAS2, Y: PIEZA.suelo_y ?? 0, escala: {}, alto: {}, img: {}, LAM: [], HOOK: [], res: {}, subePx: 0, poses: {}, modoEspera: new Map(), ausencias: [], conCamara: new Set(), escena: null, N: PIEZA.N, paradas: [], alCerrar: [], lapizEnMano: null };
   await Promise.all(Object.entries(PIEZA.imagenes || {}).map(async ([n, ruta]) => { c.img[n] = await cargarImagen(ruta).catch(() => { console.error('GUION: no carga la imagen ' + ruta); return null; }); }));
   if (PIEZA.espacio) B.espacio();
   c.Z = id => { if (id && typeof id === 'object') { const { base, ...cambios } = id; return base ? { ...c.Z(base), ...cambios } : id; } const z = c.poses[id] || Z2[id]; if (!z) throw new Error('GUION POR ACCIONES: no existe la pose «' + id + '»'); return z; };
@@ -138,9 +179,11 @@ export async function interpretar(m, PIEZA, { banco2, cargarBanco, cargarImagen,
   for (const [n, p] of Object.entries(PIEZA.poses || {})) c.poses[n] = c.Z(p);
   for (const e of PIEZA.escenas) { c.subePx = e.sube_px || 0; c.escena = e.id;
     for (const a of e.acciones) { const v = VERBOS[a.verbo]; if (!v) throw new Error(`GUION POR ACCIONES: verbo desconocido «${a.verbo}» (escena ${e.id})`); const r = v.hace(c, a); if (a.id) c.res[a.id] = r || {}; } }
+  for (const fn of c.alCerrar) fn();
   if (PIEZA.omisiones !== false) { camaraPorOmision(c, PIEZA); esperaPorOmision(c, PIEZA); }
   for (const l of c.LAM.sort((x, y) => x.capa - y.capa)) B.lamina({ nombre: l.nombre, imagen: l.imagen, tipo: l.o.tipo || 'dibujado', z: l.o.z ?? -2.4, mascara: l.o.mascara ?? 0.6, pos: f => { const k = kf(l.claves, f, l.o.lin) || l.claves[0]; return [k[1], k[2]]; }, tam: f => { const k = kf(l.claves, f, l.o.lin); return k ? k[3] : 0; } });
   for (const q in G) { G[q].cara.sort((x, y) => x[0] - y[0]); G[q].mira.sort((x, y) => x[0] - y[0]); }
+  for (const q in G) G[q].pose.sort((x, y) => x[0] - y[0]);          // estable: lo que agregan el descenso y las omisiones entra en su sitio
   const GU = B.cerrar(PIEZA.N, PIEZA.caras || []), cc = GU.cadaCuadro;
   if (c.HOOK.length) { c.HOOK.sort((x, y) => x[0] - y[0]); GU.cadaCuadro = (S_, dS, f) => { cc(S_, dS, f); for (const h of c.HOOK) if (h[0] === f) h[1](); }; }
   return GU;

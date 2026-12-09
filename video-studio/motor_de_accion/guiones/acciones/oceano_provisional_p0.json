@@ -1,0 +1,8 @@
+{
+ "id": "p0", "voz": [1, 2],
+ "acciones": [
+  { "toma": "descenso" },
+  { "verbo": "firma_entrada", "id": "firma" },
+  { "toma": "parada", "en": "accion:firma.fin+12", "hasta": "voz:2.fin", "metros": 0, "reaccion": { "tan": "GES-tan-E09-3", "tin": "GES-tin-E02-4" } }
+ ]
+}
