@@ -95,3 +95,6 @@ fecha,tanda,video,oficio,fase,tokens,creditos,minutos,pasadas,del_banco,nota
 2026-12-08,piloto v2,TIN-EN-L-001,director-creativo,partitura ajustada a lo dibujado (T13; A4; cifra f2079; color de efecto),147000,0,8,1,0,medido
 2026-12-08,piloto v2,TIN-EN-L-001,disenador-de-sonido,el fuego entra con las llamas (f686 y f772) a 8 dB bajo la voz; -14.2 LUFS,135000,0,8,1,0,medido; nadie lo ha oido
 2026-12-09,piloto v2,TIN-EN-L-001,produccion (guion),septima pasada: aro de la onda del rival mas fino; contraste minimo de 3.07 a 4.21 en f900,104000,0,13,1,0,medido con el control mismo; sin render entero
+2026-12-09,piloto v2,TIN-EN-L-001,produccion (render),render parcial: 1259 fotogramas en cuatro rangos con guardas; 130 de 132 guardas identicas,0,0,43,1,0,medido: 2605 s; la pieza entera eran 80 min
+2026-12-09,piloto v2,TIN-EN-L-001,produccion (herramientas),causa del defecto de SOLO (calcos y sprite de la cabeza); control_de_mezcla.py con su caso,190000,0,52,1,0,medido; la correccion del motor queda para antes del segundo video
+2026-12-09,piloto v2,TIN-EN-L-001,produccion (firmas),cinco firmas sobre la pieza armada 2fe6e91d2bd3; puerta PASA,1209000,0,20,1,0,medido: tokens de los cinco oficios (animacion dos vueltas)

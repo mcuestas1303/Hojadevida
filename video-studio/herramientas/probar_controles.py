@@ -27,7 +27,59 @@ def main():
     v_ok, v_n = exenciones_de_voz(aqui); ok = ok and v_ok; t_n += v_n
     q_ok, q_n = rachas_quietas(aqui); ok = ok and q_ok; t_n += q_n
     p_ok, p_n = pedidos_dibujados(aqui); ok = ok and p_ok; t_n += p_n
+    m_ok, m_n = mezcla_de_partes(aqui); ok = ok and m_ok; t_n += m_n
     print(f"PRUEBA DE CONTROLES: {'PASA' if ok else 'NO PASA'} ({n} casos fallidos, {t_n} casos de tolerancia)"); sys.exit(0 if ok else 1)
+
+
+def mezcla_de_partes(aqui):
+    """`control_de_mezcla.py` (Motor, 2026-12-09): «parte pintada sola = misma parte dentro de la pieza entera». Un tramo repintado
+    solo se pega en el render viejo si sus guardas (24 antes, 12 después; aquí 6 y 4) son idénticas byte a byte, y, donde se pide,
+    si las cabezas no cambiaron. Los fotogramas se dibujan aquí mismo."""
+    from PIL import Image, ImageDraw
+    W, H, N, R0, R1 = 320, 180, 40, 20, 29
+
+    def cuadro(f, corre=0, nuevo=False):
+        im = Image.new('RGB', (W, H), (0, 0, 0)); d = ImageDraw.Draw(im); d.ellipse((60 + corre, 50, 100 + corre, 90), fill=(240, 232, 210)); d.rectangle((200, 20 + f, 230, 40 + f), fill=(90, 160, 150))
+        if nuevo: d.ellipse((250, 100, 300, 150), fill=(230, 120, 40))          # lo que el guion nuevo agrega, lejos de la cabeza
+        return im
+    pista = lambda f, c=(80, 70): {'f': f, 'tin': {'v': 1, 'c': list(c), 'r': 20, 'k': [80, 120]}}
+
+    def corre(rango=(R0, R1), mala=None, corrida=0, falta=None, cajas=False, cabeza=0, otra_pista=False, hasta=None):
+        """mala: fotograma de guarda que el parcial pinta con la cabeza corrida `corrida` px; cabeza: px que se corre la cabeza
+        dentro del rango; devuelve (líneas NO PASA, código, bytes del primer fotograma del rango en la mezcla: 'parcial'/'viejo')."""
+        with tempfile.TemporaryDirectory() as tmp:
+            t = pathlib.Path(tmp); v, p, m = t / 'viejo', t / 'parcial', t / 'mezcla'; (v / 'fotogramas').mkdir(parents=True); (p / 'fotogramas').mkdir(parents=True)
+            for f in range(hasta or N): cuadro(f).save(v / 'fotogramas' / f'f_{f:04d}.jpg', quality=95, subsampling=0)
+            for f in range(max(0, rango[0] - 6), min((hasta or N) - 1, rango[1] + 4) + 1):
+                if f == falta: continue
+                dentro = rango[0] <= f <= rango[1]
+                cuadro(f, corre=cabeza if dentro else (corrida if f == mala else 0), nuevo=dentro).save(p / 'fotogramas' / f'f_{f:04d}.jpg', quality=95, subsampling=0)
+            (v / 'pistas.json').write_text(json.dumps([pista(f) for f in range(N)]), encoding='utf-8')
+            (p / 'pistas.json').write_text(json.dumps([pista(f, (83, 70) if otra_pista and f == rango[0] + 2 else (80, 70)) for f in range(N)]), encoding='utf-8')
+            r = subprocess.run([sys.executable, str(aqui / 'control_de_mezcla.py'), str(v), str(p), '--rangos', f'{rango[0]}-{rango[1]}', '--entrada', '6', '--salida', '4', '--mezcla', str(m)]
+                               + (['--cajas', f'{rango[0]}-{rango[1]}'] if cajas else []), capture_output=True, text=True, encoding='utf-8', errors='replace')
+            n = f'f_{rango[0]:04d}.jpg'; b = (m / 'fotogramas' / n).read_bytes() if (m / 'fotogramas' / n).exists() else b''
+            de = 'parcial' if b == (p / 'fotogramas' / n).read_bytes() else 'viejo' if b == (v / 'fotogramas' / n).read_bytes() else 'nada'
+            entera = len(list((m / 'fotogramas').glob('f_*.jpg'))) == (hasta or N)
+        return [l for l in r.stdout.splitlines() if l.startswith('NO PASA')], r.returncode, de, entera
+
+    pruebas = [          # (nombre, debe pasar, texto de la falla, de dónde sale el rango en la mezcla, argumentos)
+        ('mezcla: guardas idénticas byte a byte → el rango se toma del parcial y la pieza queda entera', True, None, 'parcial', dict()),
+        ('mezcla: un fotograma de la guarda de entrada con la cabeza corrida 1 px → ese rango no se mezcla', False, 'guarda de entrada: 1 de 6 fotogramas no son idénticos byte a byte', 'viejo', dict(mala=17, corrida=1)),
+        ('mezcla: un fotograma de la guarda de salida distinto → ese rango no se mezcla', False, 'guarda de salida: 1 de 4 fotogramas no son idénticos byte a byte', 'viejo', dict(mala=31, corrida=1)),
+        ('mezcla: al parcial le falta un fotograma de guarda → no se da por buena', False, 'guarda de entrada: falta f15', 'viejo', dict(falta=15)),
+        ('mezcla: al parcial le falta un fotograma del rango → no se mezcla', False, 'al parcial le faltan 1 fotogramas del rango', 'viejo', dict(falta=24)),
+        ('mezcla: un rango que llega al último fotograma pasa sin guarda de salida', True, None, 'parcial', dict(rango=(30, 39))),
+        ('mezcla con cajas: lo nuevo lejos de la cabeza y la cabeza igual → pasa', True, None, 'parcial', dict(cajas=True)),
+        ('mezcla con cajas: la cabeza corrida 1 px dentro del rango → ese rango no se mezcla', False, 'la cabeza de tin difiere del render viejo', 'viejo', dict(cajas=True, cabeza=1)),
+        ('mezcla con cajas: pistas distintas a las del render viejo → no se puede comparar y no se mezcla', False, 'las pistas de tin no son las del render viejo', 'viejo', dict(cajas=True, otra_pista=True)),
+    ]
+    ok = True
+    for nombre, debe_pasar, texto, origen, k in pruebas:
+        malas, cod, de, entera = corre(**k); pasa = not malas and cod == 0
+        bien = pasa == debe_pasar and cod in (0, 1) and de == origen and entera and (texto is None or any(texto in l for l in malas)); ok = ok and bien
+        print(('TOLERANCIA BIEN · ' if bien else 'TOLERANCIA ROTA · ') + nombre + ('' if bien else f" (dio {'PASA' if pasa else 'NO PASA'}, salida {cod}, rango tomado de {de}, entera {entera}: {malas[:2]})"))
+    return ok, len(pruebas)
 
 
 def pedidos_dibujados(aqui):

@@ -3,7 +3,7 @@
  "guion": "tin_en_l_001_v2",
  "cuadros": 2652,
  "fps": 30,
- "sha256_eventos": "07f6311ff44f75e34c49332e71581a0db8d2d3343dd99eb02fc4e078dde1bacd",
+ "sha256_eventos": "1105af9921957e90951be25d65c261dc5b3f79a0b01d9c4b1d7c0062bb304b0b",
  "eventos": [
   {
    "nombre": "golpe",
