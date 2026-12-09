@@ -1,0 +1,141 @@
+{
+ "DE_LA_TOMA": "Cada línea con su duración real en la toma (05_audio/toma_voz.wav) y las pausas escritas en el paquete (receta.json). Derivado por Producción el 2026-12-09; no se edita a mano. Pausas entre líneas de un mismo tramo recortadas a 15 f donde sobraban (decisión del Motor, 2026-12-09): [(3, 4, 16, 15), (6, 7, 18, 15), (10, 11, 24, 15), (13, 14, 20, 15)]. Los silencios escritos no se tocaron.",
+ "fps": 30,
+ "lineas": [
+  {
+   "n": 1,
+   "quien": "tan",
+   "f0": 8,
+   "f1": 162,
+   "texto": "How deep does the ocean actually go? Let's take the long way down.",
+   "t0": 0.02,
+   "t1": 5.16
+  },
+  {
+   "n": 2,
+   "quien": "tin",
+   "f0": 176,
+   "f1": 244,
+   "texto": "Easy. I can already see the bottom from up here!",
+   "t0": 5.48,
+   "t1": 7.72
+  },
+  {
+   "n": 3,
+   "quien": "tan",
+   "f0": 329,
+   "f1": 437,
+   "texto": "Here the sunlight fades. Below this line, nothing can grow on it.",
+   "t0": 8.38,
+   "t1": 11.98
+  },
+  {
+   "n": 4,
+   "quien": "tin",
+   "f0": 452,
+   "f1": 530,
+   "texto": "Great! Then we must be almost at the bottom, right?",
+   "t0": 12.74,
+   "t1": 15.32
+  },
+  {
+   "n": 5,
+   "quien": "tan",
+   "f0": 544,
+   "f1": 623,
+   "texto": "Look at the ruler. That was less than two percent of the way.",
+   "t0": 15.94,
+   "t1": 18.56
+  },
+  {
+   "n": 6,
+   "quien": "tin",
+   "f0": 713,
+   "f1": 860,
+   "texto": "A whole kilometer of water over our heads, and it's pitch black.",
+   "t0": 19.16,
+   "t1": 24.08
+  },
+  {
+   "n": 7,
+   "quien": "tan",
+   "f0": 875,
+   "f1": 1037,
+   "texto": "No sunlight ever reaches this deep. And the water is only a few degrees above freezing.",
+   "t0": 24.8,
+   "t1": 30.2
+  },
+  {
+   "n": 8,
+   "quien": "tin",
+   "f0": 1123,
+   "f1": 1249,
+   "texto": "Okay, why does everything suddenly feel like it's sitting on me?",
+   "t0": 30.68,
+   "t1": 34.86
+  },
+  {
+   "n": 9,
+   "quien": "tan",
+   "f0": 1263,
+   "f1": 1449,
+   "texto": "Because it is. This is the abyss: the water presses about four hundred times harder than air.",
+   "t0": 35.42,
+   "t1": 41.64
+  },
+  {
+   "n": 10,
+   "quien": "tan",
+   "f0": 1549,
+   "f1": 1672,
+   "texto": "The deepest zone of all is named after Hades: the hadal zone.",
+   "t0": 42.68,
+   "t1": 46.78
+  },
+  {
+   "n": 11,
+   "quien": "tin",
+   "f0": 1687,
+   "f1": 1821,
+   "texto": "And the ruler says we're barely past halfway. I'm done guessing.",
+   "t0": 47.5,
+   "t1": 51.98
+  },
+  {
+   "n": 12,
+   "quien": "tan",
+   "f0": 2082,
+   "f1": 2397,
+   "texto": "Challenger Deep, the deepest point ever measured: almost eleven kilometers, about two hours on foot, straight down.",
+   "t0": 52.88,
+   "t1": 63.38
+  },
+  {
+   "n": 13,
+   "quien": "tin",
+   "f0": 2531,
+   "f1": 2586,
+   "texto": "So now we've seen the bottom of the ocean!",
+   "t0": 64.3,
+   "t1": 66.14
+  },
+  {
+   "n": 14,
+   "quien": "tan",
+   "f0": 2601,
+   "f1": 2740,
+   "texto": "One spot of it. Less than a third of the seafloor has ever been mapped in detail.",
+   "t0": 66.92,
+   "t1": 71.58
+  },
+  {
+   "n": 15,
+   "quien": "tin",
+   "f0": 2820,
+   "f1": 2895,
+   "texto": "Subscribe, and we'll go look at the next part together.",
+   "t0": 72.42,
+   "t1": 74.94
+  }
+ ]
+}
