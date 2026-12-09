@@ -55,3 +55,18 @@ visual aprobada del piloto, firma del lápiz bumerán, subtítulos en español q
 
 Al terminar cada entrega: qué quedó, minutos y tokens, qué falló y qué propone cambiar. Al final: la tabla comparada
 con el piloto y su propia lectura de si el método sirve para producir en serie.
+
+## 7. Cambios aceptados (v1.1, 2026-12-09) — propuestos por Producción con la regla de la técnica
+
+1. **E1 se prueba con una escena corta** (≈ 150 fotogramas con un estirón de pose y un calco): entera, sola y sola con
+   vecinos, las tres byte a byte iguales. ≈ 10 min de máquina en vez de ≈ 80.
+2. **E4 va dentro de E2:** el compilador lee las marcas de la voz desde el primer día. Ahorra una pasada de compilador
+   (≈ 60 min y ≈ 150 mil tokens, estimado de Producción).
+3. **E6 (animática) va antes de la firma de E3** y sale del motor en seco (`SECO=1`, ≈ 0,2 s por fotograma) más
+   `componer_canal`; no es un programa nuevo. El dueño la ve antes de que los cinco oficios firmen la biblioteca.
+4. **Aviso:** después de E1, una corrección de imagen del piloto v2 se pinta con el motor de 7c6a732 desde una copia,
+   porque el arreglo del sprite cambia el filo de las cabezas una fracción de píxel. El dueño ya vio el piloto
+   («Ya la vi, sigamos») y no pidió cambios.
+
+Orden que queda: E1 → E2 con E4 → E6 → E3 → E5 → E7. Estimados de Producción (herramienta, una vez): E1 ≈ 60 min y
+≈ 150 mil tokens; E2 con E4 ≈ 180 min y ≈ 450 mil tokens, probado regenerando el tramo 2 del piloto en seco.
