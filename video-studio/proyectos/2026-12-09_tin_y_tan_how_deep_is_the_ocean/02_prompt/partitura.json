@@ -3,14 +3,15 @@
  "version": 1,
  "fps": 30,
  "titulo_de_trabajo": "How Deep Is the Ocean, Really?",
- "orden": "comercial/2026-12-09_orden_video_oceano_profundo.md (v1.0)",
+ "orden": "comercial/2026-12-09_orden_video_oceano_profundo.md (v1.2)",
  "forma_de_contar": {
   "esta_pieza": "el viaje (descenso continuo) con remate de documental abierto",
   "video_anterior": "piloto TIN-EN-L-001: suspenso"
  },
  "tiempos": {
-  "estado": "estimados",
-  "nota": "Partitura por parada. Los fotogramas son una estimación por palabras (4,45 por segundo) más el aire escrito; los fija la toma de voz. Producción ancla las acciones a los números de línea, no a estos fotogramas.",
+  "estado": "medidos",
+  "fuente": "05_audio/tiempos_para_acciones.json",
+  "nota": "Partitura por parada. Los fotogramas son los de la toma de voz del 2026-12-09 (texto final 52597c6), medidos por Producción; la voz va a 152 palabras por minuto. Producción ancla las acciones a los números de línea.",
   "palabras": 190,
   "lineas": 15
  },
@@ -19,13 +20,13 @@
  "corazon": "El océano deja de ser un número cuando ves lo chica que es la parte con luz y lo poco que alguien ha visto del resto.",
  "pago": "Casi once kilómetros: unas dos horas a pie derecho hacia abajo, y aun así un solo punto de un mapa casi en blanco.",
  "duracion_objetivo": {
-  "fotogramas": 2489,
-  "segundos": 83.0,
+  "fotogramas": 3138,
+  "segundos": 104.6,
   "tolerancia_s": [
    80,
-   100
+   105
   ],
-  "nota": "estimada; la fija la toma"
+  "nota": "medida en la toma; tope de 105 s aceptado por el Motor (orden v1.2)"
  },
  "paradas": [
   {
@@ -105,7 +106,7 @@
  "cruce_de_tecnica": {
   "tramo": 8,
   "despues_de_linea": 14,
-  "f_estimado": 2119,
+  "f_previsto": 2760,
   "como": "doblez de la hoja de derecha a izquierda, sin luz ni destello; del mundo real con cartón al cuaderno dibujado ya aprobado en el piloto"
  },
  "regla_de_profundidad": "Siempre en pantalla, a la derecha, lineal de 0 a ≈ 10 935 m; la zona con luz mide ≈ 1,8 % del largo; un marcador muestra dónde van; el fondo está dibujado desde el primer segundo.",
@@ -133,7 +134,7 @@
   "personajes_congelados_s": 1.5,
   "tramo_s": [
    4,
-   14
+   16
   ],
   "linea_minima_s": 2.0,
   "sonido": "cada parada quita una capa; el sonido nunca calla del todo",
@@ -176,9 +177,9 @@
    "n": 1,
    "fotogramas": [
     0,
-    222
+    289
    ],
-   "fotogramas_estado": "estimado: lo fija la toma",
+   "fotogramas_estado": "medido en la toma del 2026-12-09",
    "parada": "0 · superficie · 0 m",
    "comunica": "Hay una pregunta que todos se han hecho, y Tin cree que la respuesta está cerca: dice que ya ve el fondo.",
    "paso": "Gancho y qué está en juego (Tin apuesta que el fondo está cerca)",
@@ -194,8 +195,8 @@
      "estilo": "curious, inviting",
      "banco": "VOZ-E09-3",
      "linea": 1,
-     "f_voz_estimado": 8,
-     "dura_f_estimado": 88
+     "f_voz": 8,
+     "dura_f": 154
     },
     {
      "quien": "tin",
@@ -203,8 +204,8 @@
      "estilo": "cocky, bright",
      "banco": "VOZ-E09-3",
      "linea": 2,
-     "f_voz_estimado": 110,
-     "dura_f_estimado": 67
+     "f_voz": 176,
+     "dura_f": 68
     }
    ],
    "sonido": {
@@ -240,10 +241,10 @@
   {
    "n": 2,
    "fotogramas": [
-    222,
-    558
+    289,
+    653
    ],
-   "fotogramas_estado": "estimado: lo fija la toma",
+   "fotogramas_estado": "medido en la toma del 2026-12-09",
    "parada": "1 · ≈ 200 m · se acaba la luz útil",
    "comunica": "La luz del sol que sirve para crecer se acaba muy pronto, y eso fue menos del dos por ciento del camino.",
    "paso": "Primera caída de Tin: creía que ya casi; la regla lo corrige",
@@ -259,8 +260,8 @@
      "estilo": "clear, matter-of-fact",
      "banco": "VOZ-E04-3",
      "linea": 3,
-     "f_voz_estimado": 262,
-     "dura_f_estimado": 81
+     "f_voz": 329,
+     "dura_f": 108
     },
     {
      "quien": "tin",
@@ -268,8 +269,8 @@
      "estilo": "hopeful, breezy",
      "banco": "VOZ-E04-3",
      "linea": 4,
-     "f_voz_estimado": 359,
-     "dura_f_estimado": 67
+     "f_voz": 452,
+     "dura_f": 78
     },
     {
      "quien": "tan",
@@ -277,8 +278,8 @@
      "estilo": "dry, amused",
      "banco": "VOZ-E04-3",
      "linea": 5,
-     "f_voz_estimado": 440,
-     "dura_f_estimado": 88
+     "f_voz": 544,
+     "dura_f": 79
     }
    ],
    "sonido": {
@@ -315,10 +316,10 @@
   {
    "n": 3,
    "fotogramas": [
-    558,
-    861
+    653,
+    1073
    ],
-   "fotogramas_estado": "estimado: lo fija la toma",
+   "fotogramas_estado": "medido en la toma del 2026-12-09",
    "parada": "2 · ≈ 1 000 m · oscuridad total y frío",
    "comunica": "Desde aquí no hay nada de luz del sol y el agua está a pocos grados de congelarse; solo se ve lo que ellos alumbran.",
    "paso": "El mundo cambia: ya no depende de lo que se ve sino de lo que llevan",
@@ -334,8 +335,8 @@
      "estilo": "hushed, impressed",
      "banco": "VOZ-E05-3",
      "linea": 6,
-     "f_voz_estimado": 618,
-     "dura_f_estimado": 81
+     "f_voz": 713,
+     "dura_f": 147
     },
     {
      "quien": "tan",
@@ -343,8 +344,8 @@
      "estilo": "low, steady",
      "banco": "VOZ-E05-3",
      "linea": 7,
-     "f_voz_estimado": 717,
-     "dura_f_estimado": 108
+     "f_voz": 875,
+     "dura_f": 162
     }
    ],
    "sonido": {
@@ -380,10 +381,10 @@
   {
    "n": 4,
    "fotogramas": [
-    861,
-    1154
+    1073,
+    1489
    ],
-   "fotogramas_estado": "estimado: lo fija la toma",
+   "fotogramas_estado": "medido en la toma del 2026-12-09",
    "parada": "3 · ≈ 4 000 m · empieza el abismo; presión",
    "comunica": "El agua de encima pesa: aquí aprieta unas cuatrocientas veces más que el aire.",
    "paso": "El cuerpo lo siente: el dato deja de ser un número",
@@ -399,8 +400,8 @@
      "estilo": "strained, comic",
      "banco": "VOZ-E03-3",
      "linea": 8,
-     "f_voz_estimado": 911,
-     "dura_f_estimado": 74
+     "f_voz": 1123,
+     "dura_f": 126
     },
     {
      "quien": "tan",
@@ -408,8 +409,8 @@
      "estilo": "gentle, matter-of-fact",
      "banco": "VOZ-E03-3",
      "linea": 9,
-     "f_voz_estimado": 999,
-     "dura_f_estimado": 115
+     "f_voz": 1263,
+     "dura_f": 186
     }
    ],
    "sonido": {
@@ -445,10 +446,10 @@
   {
    "n": 5,
    "fotogramas": [
-    1154,
-    1429
+    1489,
+    1857
    ],
-   "fotogramas_estado": "estimado: lo fija la toma",
+   "fotogramas_estado": "medido en la toma del 2026-12-09",
    "parada": "4 · ≈ 6 000 m · zona hadal",
    "comunica": "La zona más profunda lleva el nombre de Hades, y con todo lo bajado apenas va la mitad. Tin deja de apostar.",
    "paso": "Giro de Tin: ya no adivina; desde aquí solo mira",
@@ -464,8 +465,8 @@
      "estilo": "quiet, reverent",
      "banco": "VOZ-E10-4",
      "linea": 10,
-     "f_voz_estimado": 1214,
-     "dura_f_estimado": 81
+     "f_voz": 1549,
+     "dura_f": 123
     },
     {
      "quien": "tin",
@@ -473,8 +474,8 @@
      "estilo": "humbled, small",
      "banco": "VOZ-E10-4",
      "linea": 11,
-     "f_voz_estimado": 1319,
-     "dura_f_estimado": 74
+     "f_voz": 1687,
+     "dura_f": 134
     }
    ],
    "sonido": {
@@ -508,10 +509,10 @@
   {
    "n": 6,
    "fotogramas": [
-    1429,
-    1609
+    1857,
+    2037
    ],
-   "fotogramas_estado": "estimado: lo fija la toma",
+   "fotogramas_estado": "medido en la toma del 2026-12-09",
    "parada": "caída · de ≈ 6 000 a ≈ 10 900 m · sin voz",
    "comunica": "Lo que falta es tanto que no hace falta decirlo: se baja y se baja, y nadie habla.",
    "paso": "Silencio escrito: el hecho se cuenta solo con la regla y la caída",
@@ -552,10 +553,10 @@
   {
    "n": 7,
    "fotogramas": [
-    1609,
-    1879
+    2037,
+    2507
    ],
-   "fotogramas_estado": "estimado: lo fija la toma",
+   "fotogramas_estado": "medido en la toma del 2026-12-09",
    "parada": "5 · ≈ 10 935 m · Abismo Challenger",
    "comunica": "Este es el punto más hondo que alguien ha medido: casi once kilómetros; de las olas hasta aquí hay unas dos horas a pie, derecho hacia abajo.",
    "paso": "Se contesta la pregunta abierta; quietud",
@@ -571,8 +572,8 @@
      "estilo": "whispered, awed",
      "banco": "VOZ-E05-5",
      "linea": 12,
-     "f_voz_estimado": 1654,
-     "dura_f_estimado": 115
+     "f_voz": 2082,
+     "dura_f": 315
     }
    ],
    "sonido": {
@@ -610,10 +611,10 @@
   {
    "n": 8,
    "fotogramas": [
-    1879,
-    2159
+    2507,
+    2800
    ],
-   "fotogramas_estado": "estimado: lo fija la toma",
+   "fotogramas_estado": "medido en la toma del 2026-12-09",
    "parada": "6 · cierre · lo que nadie ha visto así",
    "comunica": "Vieron un solo punto: menos de un tercio del fondo del mar está cartografiado en detalle.",
    "paso": "Remate: la última certeza de Tin se corrige con ternura; cruce de técnica",
@@ -629,8 +630,8 @@
      "estilo": "proud, relieved",
      "banco": "VOZ-E05-4",
      "linea": 13,
-     "f_voz_estimado": 1903,
-     "dura_f_estimado": 61
+     "f_voz": 2531,
+     "dura_f": 55
     },
     {
      "quien": "tan",
@@ -638,8 +639,8 @@
      "estilo": "gentle, wondering",
      "banco": "VOZ-E05-4",
      "linea": 14,
-     "f_voz_estimado": 1984,
-     "dura_f_estimado": 115
+     "f_voz": 2601,
+     "dura_f": 139
     }
    ],
    "sonido": {
@@ -674,10 +675,10 @@
   {
    "n": 9,
    "fotogramas": [
-    2159,
-    2282
+    2800,
+    2931
    ],
-   "fotogramas_estado": "estimado: lo fija la toma",
+   "fotogramas_estado": "medido en la toma del 2026-12-09",
    "parada": "cierre con voz",
    "comunica": "Queda casi todo por ver, y se puede ir juntos.",
    "paso": "Invitación a suscribirse, una sola",
@@ -693,8 +694,8 @@
      "estilo": "warm, eager",
      "banco": "VOZ-E33-3",
      "linea": 15,
-     "f_voz_estimado": 2179,
-     "dura_f_estimado": 67
+     "f_voz": 2820,
+     "dura_f": 75
     }
    ],
    "sonido": {
@@ -728,10 +729,10 @@
   {
    "n": 10,
    "fotogramas": [
-    2282,
-    2489
+    2931,
+    3138
    ],
-   "fotogramas_estado": "estimado: lo fija la toma",
+   "fotogramas_estado": "medido en la toma del 2026-12-09",
    "parada": "plano final",
    "comunica": "El viaje no terminó: el lápiz vuelve a subir y ellos lo siguen con la mirada.",
    "paso": "Firma de cierre y empalme con la apertura",

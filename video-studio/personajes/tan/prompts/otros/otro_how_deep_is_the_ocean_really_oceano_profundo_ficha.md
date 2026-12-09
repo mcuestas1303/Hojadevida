@@ -17,7 +17,7 @@ socios; todo debe girar en torno a lograr el objetivo a la mayor brevedad posibl
 | Qué aporta este video | El largo: horas de reproducción. Los dos recortes previstos: vistas de Shorts y suscriptores |
 | Métrica | Publicada: retención media, quién sigue a los 30 s, retención del tramo 6 (sin voz) y suscriptores por mil vistas, a 48 h y a 7 días |
 | Meta | **Sin meta propia:** no hay ningún largo medido en el canal. Esta pieza crea la línea base |
-| Lo que prueba (hipótesis) | Si «El viaje», con menos voz y un tramo sin palabras, sostiene 80 a 100 s; y si el guion por acciones baja minutos y tokens contra el piloto |
+| Lo que prueba (hipótesis) | Si «El viaje», con menos voz y un tramo sin palabras, sostiene 80 a 105 s; y si el guion por acciones baja minutos y tokens contra el piloto |
 
 ## 2. Identificación y formato
 
@@ -26,7 +26,7 @@ socios; todo debe girar en torno a lograr el objetivo a la mayor brevedad posibl
 | Código | `TIN-EN-L-002`; dos recortes previstos, sin código |
 | Canal | Tin & Tan, inglés; subtítulos en español quemados; **ningún `.srt` se sube** |
 | Título | How Deep Is the Ocean, Really? (`revisar_titulo.py`: PASA, sin errores ni avisos, 2026-12-09; provisional hasta que el Motor lo mida) |
-| Formato | 16:9, 1920×1080, 30 f/s, 80 a 100 s (estimado: 2 489 fotogramas, ≈ 83 s); 10 tramos, 7 paradas |
+| Formato | 16:9, 1920×1080, 30 f/s, 80 a 105 s (medido con la toma: 3 138 fotogramas, ≈ 105 s); 10 tramos, 7 paradas |
 | Forma de contar | «El viaje», con remate de documental abierto (A16); el piloto usó suspenso |
 | Elenco | `@tin`, `@tan` |
 | Voz | Gemini, nivel gratuito: Tin = Puck, Tan = Kore; 15 líneas, 190 palabras, todas de nueve palabras o más; un estilo por línea; un pedido |
