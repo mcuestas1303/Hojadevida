@@ -131,7 +131,7 @@ def decisiones(filas, K, N, FPS=30):
 BANCO = {"SFX-GOLPE-jab": "golpe", "SFX-GOLPE-gancho": "golpe_grave", "SFX-REMATE-explosion": "onda_corta", "SFX-PASOS_Y_ROCE-pasos": "paso_en_papel",
          "SFX-FIRMA-whoosh_regreso": "firma_whoosh_regreso", "SFX-FIRMA-atrapada": "firma_atrapada", "SFX-FIRMA-chasquido": "firma_chasquido", "SFX-FIRMA-whoosh_ida": "firma_whoosh_ida"}
 LARGO_F = {"silbido": 5, "silbido_corto": 3, "silbido_sube": 7, "subida": 11, "suspiro": 15}      # lo que dura cada sonido del banco, en fotogramas: el que anticipa termina donde empieza lo anticipado
-FUEGO = ("sol", "estrella")                 # láminas con llamas: el fuego crece cuando entran
+FUEGO = ("sol", "estrella")                 # láminas con llamas: el fuego crece cuando se ven sus llamas (asoman antes que el disco)
 RUPTURA = (7, 8)                            # tramo 5: la percusión se corta entre estas dos líneas; el fondo sigue (partitura, nota del tramo)
 PAUSA_DEL_GOLPE = 6                         # SFX-SIL-1: nada de efectos de K−6 a K−1 (sonido_canal.py, `pausas()`)
 
@@ -143,6 +143,15 @@ def _ids(n):
 
 def _banco(ident):
     return BANCO.get(ident, ident.split("-", 2)[2])
+
+
+def _llamas_desde(entra):
+    """Fotograma en que suena el fuego de un astro que entra en cuadro en `entra`: donde empiezan a verse sus llamas, que asoman antes que el disco.
+    Es el inicio de la racha de llamas que el motor dejó en su rastro, o el inicio del plano si la racha viene de antes. Sin rastro: la entrada del disco."""
+    racha = next((r for r in SECO.get("efectos", {}).get("llama", []) if r[0] <= entra <= r[1]), None)
+    if racha is None: return entra
+    plano = max((p["f0"] for p in SECO.get("planos", []) if p["f0"] <= entra), default=0)
+    return max(racha[0], plano)
 
 
 def eventos(del_motor):
@@ -183,7 +192,7 @@ def eventos(del_motor):
         ids = _ids(n); a, b = TRAMO[n]["fotogramas"]
         if "SFX-AMBIENTE-fuego_crece" in ids:
             for lam in FUEGO:
-                if a <= S["laminas"].get(lam, [-1])[0] < b: pon(S["laminas"][lam][0], "SFX-AMBIENTE-fuego_crece", n)
+                if a <= S["laminas"].get(lam, [-1])[0] < b: pon(_llamas_desde(S["laminas"][lam][0]), "SFX-AMBIENTE-fuego_crece", n)
         if "SFX-MATERIAL-trazo_de_lapiz" in ids:                         # un punto por golpe de lápiz: la misma cuenta del guion (cada 7 fotogramas dentro de la primera línea del tramo)
             l = min(k for k, v in VOZ.items() if v["tramo"] == n)
             for f in range(v0(l) + 12, v1(l) - 2, 7): pon(f + 4, "SFX-MATERIAL-trazo_de_lapiz", n)
@@ -239,8 +248,8 @@ def sonido(K, L):
         # debajo, o por encima en dos casos); lo que anticipa, 5; la atrapada de la firma, 4; las texturas (lápiz, papel, pasos, fuego), más abajo.
         relativo_a_la_voz={**{g: -3.0 for g in ("golpe", "golpe_grave", "golpe_agudo", "golpe_doble", "empuje")},
                            **{w: -5.0 for w in ("silbido", "silbido_corto", "silbido_sube", "despegue", "caida")},
-                           "firma_atrapada": -4.0, "firma_chasquido": -4.0, "trazo_de_lapiz": -6.0, "subida": -3.0, "moneda": -6.0, "doblez_de_papel": -8.0, "paso_en_papel": -9.0, "fuego_crece": -10.0},
-        niveles={"suspiro": -22, "paso_en_papel": -26, "trazo_de_lapiz": -22},                  # sin voz encima: el suspiro quedaba 4 dB bajo la música; los pasos tras la voz, a ras de ella
+                           "firma_atrapada": -4.0, "firma_chasquido": -4.0, "trazo_de_lapiz": -6.0, "subida": -3.0, "moneda": -6.0, "doblez_de_papel": -8.0, "paso_en_papel": -9.0, "fuego_crece": -8.0},
+        niveles={"suspiro": -22, "paso_en_papel": -26, "trazo_de_lapiz": -22, "fuego_crece": -16},                  # sin voz encima: el suspiro quedaba 4 dB bajo la música; los pasos tras la voz, a ras de ella
         musica_tramos_db=((t0(8), t1(8), -2.0), (t0(10), t1(10), -1.0)),  # separación voz–música: el tramo 8 medía 12,5–13,2 LU y el 10, 13,3 (norma 13–19)
         tramos=tuple((n, t0(n), t1(n)) for n in TRAMO),                 # para medir la separación voz–música tramo por tramo
         tope_bajo_voz=-20, techo=-4.0,                                   # la voz ocupa el 83 % de la pieza: con el tope de −30 de la versión 1 casi ningún golpe se oiría (A7). Hipótesis; se comprueba con el reconocedor sobre la mezcla

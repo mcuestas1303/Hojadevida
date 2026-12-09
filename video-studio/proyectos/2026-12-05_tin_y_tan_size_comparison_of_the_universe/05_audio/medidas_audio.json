@@ -3,7 +3,7 @@
  "mezcla_pico_dBTP": -2.0,
  "voz_LUFS": -16.0,
  "musica_LUFS": -29.9,
- "efectos_LUFS": -35.1,
+ "efectos_LUFS": -35.2,
  "efectos_pico_dBFS": -11.0,
  "silencio_total_f": [
   2000,
@@ -128,16 +128,16 @@
    "frente_a_voz_db": -9.6
   },
   {
-   "f": 693,
+   "f": 686,
    "sonido": "fuego_crece",
-   "pico_dBFS": -20.0,
-   "frente_a_voz_db": -12.3
+   "pico_dBFS": -20.3,
+   "frente_a_voz_db": -8.0
   },
   {
-   "f": 797,
+   "f": 772,
    "sonido": "fuego_crece",
-   "pico_dBFS": -20.0,
-   "frente_a_voz_db": -10.7
+   "pico_dBFS": -21.4,
+   "frente_a_voz_db": -8.0
   },
   {
    "f": 867,

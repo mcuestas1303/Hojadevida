@@ -91,3 +91,6 @@ fecha,tanda,video,oficio,fase,tokens,creditos,minutos,pasadas,del_banco,nota
 2026-12-08,piloto v2,TIN-EN-L-001,disenador-de-sonido,ajuste de mezcla sin render: T8 a 15.2 LU; -14.2 LUFS,0,0,35,1,0,tokens sin dato; nadie lo ha oido
 2026-12-08,piloto v2,TIN-EN-L-001,director-creativo,partitura: corte f1504; excepciones de T13 y de contraste f1440-f1464,109000,0,15,1,0,medido
 2026-12-08,piloto v2,TIN-EN-L-001,produccion (guion),sexta pasada del guion: fuego A4; sonda; rival T12; doble linea T13; pliegue; descapotable,359000,0,96,1,0,medido; sin render entero
+2026-12-08,piloto v2,TIN-EN-L-001,cinco oficios,firmas en seco sobre 327 fotogramas compuestos del guion corregido: ninguno ve motivo de NO APRUEBA,1062000,0,11,1,0,medido; no es la firma de la pieza
+2026-12-08,piloto v2,TIN-EN-L-001,director-creativo,partitura ajustada a lo dibujado (T13; A4; cifra f2079; color de efecto),147000,0,8,1,0,medido
+2026-12-08,piloto v2,TIN-EN-L-001,disenador-de-sonido,el fuego entra con las llamas (f686 y f772) a 8 dB bajo la voz; -14.2 LUFS,135000,0,8,1,0,medido; nadie lo ha oido

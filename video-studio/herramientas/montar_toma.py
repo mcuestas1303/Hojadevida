@@ -105,6 +105,15 @@ def srt(filas, campo, fps):
     return "\n".join(f"{i}\n{h(l['f0'])} --> {h(l['f1'])}\n{l[campo]}\n" for i, l in enumerate(filas, 1))
 
 
+def rachas(fotogramas):
+    """[686, 687, …, 1000, 1200, 1201] → [[686, 1000], [1200, 1201]]. El rastro de estelas va cada 3 fotogramas: un hueco de hasta 3 no corta la racha."""
+    r = []
+    for f in sorted(fotogramas):
+        if r and f - r[-1][1] <= 3: r[-1][1] = f
+        else: r.append([f, f])
+    return r
+
+
 def main():
     a = sys.argv[1:]
     if not a: sys.exit(__doc__)
@@ -182,7 +191,8 @@ def main():
                 "guion": None, "cuadros": ev["cuadros"], "fps": ev.get("fps", 30),
                 "sha256_eventos": hashlib.sha256((carpeta / "eventos.json").read_bytes()).hexdigest(),
                 "eventos": ev["eventos"], "jugadas": m.get("jugadas", []), "lapiz_suelto": m.get("lapiz_suelto", []), "planos": m.get("planos", []),
-                "laminas": {l["nombre"]: [l["visto"][0], l["visto"][-1]] for l in m.get("laminas", []) if l.get("visto")}}
+                "laminas": {l["nombre"]: [l["visto"][0], l["visto"][-1]] for l in m.get("laminas", []) if l.get("visto")},
+                "efectos": {k: rachas(v) for k, v in m.get("efectos", {}).items()}}          # rastro del motor: [desde, hasta] de cada racha en que el efecto se dibuja (el sonido del fuego entra con las llamas)
         if seco["cuadros"] != N: fallas.append(f"la medida en seco tiene {seco['cuadros']} fotogramas y la partitura {N}")
     elif (audio / "medida_en_seco.json").exists():
         seco = lee(audio / "medida_en_seco.json")
