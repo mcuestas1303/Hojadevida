@@ -97,3 +97,5 @@ heliosphere
 hadal
 # Abismo Challenger (Challenger Deep): el punto más profundo medido, fosa de las Marianas (NOAA Ocean Service)
 challenger
+# Hades: de ahí viene «hadal» (WHOI; Wikipedia, Pelagic_zone; fila 14 de la hoja de hechos del océano)
+hades

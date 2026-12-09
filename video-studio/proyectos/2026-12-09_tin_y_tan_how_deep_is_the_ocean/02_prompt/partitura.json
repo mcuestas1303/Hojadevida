@@ -11,16 +11,16 @@
  "tiempos": {
   "estado": "estimados",
   "nota": "Partitura por parada. Los fotogramas son una estimación por palabras (4,45 por segundo) más el aire escrito; los fija la toma de voz. Producción ancla las acciones a los números de línea, no a estos fotogramas.",
-  "palabras": 199,
-  "lineas": 16
+  "palabras": 190,
+  "lineas": 15
  },
  "pregunta_abierta": "How deep does the ocean actually go?",
  "en_juego": "Tin apuesta en cada parada que el fondo ya está cerca; la regla de profundidad lo corrige, hasta que deja de apostar.",
  "corazon": "El océano deja de ser un número cuando ves lo chica que es la parte con luz y lo poco que alguien ha visto del resto.",
  "pago": "Casi once kilómetros: una caminata de más de dos horas derecho hacia abajo, y aun así un solo punto de un mapa casi en blanco.",
  "duracion_objetivo": {
-  "fotogramas": 2574,
-  "segundos": 85.8,
+  "fotogramas": 2489,
+  "segundos": 83.0,
   "tolerancia_s": [
    80,
    100
@@ -78,23 +78,22 @@
    "parada": "5 · ≈ 10 935 m · Abismo Challenger",
    "tramo": 7,
    "lineas": [
-    12,
-    13
+    12
    ]
   },
   {
    "parada": "6 · cierre · lo que nadie ha visto así",
    "tramo": 8,
    "lineas": [
-    14,
-    15
+    13,
+    14
    ]
   },
   {
    "parada": "cierre con voz",
    "tramo": 9,
    "lineas": [
-    16
+    15
    ]
   },
   {
@@ -105,8 +104,8 @@
  ],
  "cruce_de_tecnica": {
   "tramo": 8,
-  "despues_de_linea": 15,
-  "f_estimado": 2204,
+  "despues_de_linea": 14,
+  "f_estimado": 2119,
   "como": "doblez de la hoja de derecha a izquierda, sin luz ni destello; del mundo real con cartón al cuaderno dibujado ya aprobado en el piloto"
  },
  "regla_de_profundidad": "Siempre en pantalla, a la derecha, lineal de 0 a ≈ 10 935 m; la zona con luz mide ≈ 1,8 % del largo; un marcador muestra dónde van; el fondo está dibujado desde el primer segundo.",
@@ -166,7 +165,7 @@
    ],
    "lineas": [
     12,
-    16
+    15
    ],
    "estado": "previsto",
    "se_sostiene_solo": "sí: nombra el lugar, da la equivalencia y remata sin apoyarse en nada anterior"
@@ -447,11 +446,11 @@
    "n": 5,
    "fotogramas": [
     1161,
-    1422
+    1436
    ],
    "fotogramas_estado": "estimado: lo fija la toma",
    "parada": "4 · ≈ 6 000 m · zona hadal",
-   "comunica": "La zona más profunda tiene nombre propio, y con todo lo bajado apenas va la mitad. Tin deja de apostar.",
+   "comunica": "La zona más profunda lleva el nombre de Hades, y con todo lo bajado apenas va la mitad. Tin deja de apostar.",
    "paso": "Giro de Tin: ya no adivina; desde aquí solo mira",
    "va_ganando": "el océano",
    "emocion": "E10",
@@ -461,12 +460,12 @@
    "voz": [
     {
      "quien": "tan",
-     "texto": "The deepest zone of all has its own name: hadal.",
+     "texto": "The deepest zone of all is named after Hades: the hadal zone.",
      "estilo": "quiet, reverent",
      "banco": "VOZ-E10-4",
      "linea": 10,
      "f_voz_estimado": 1221,
-     "dura_f_estimado": 67
+     "dura_f_estimado": 81
     },
     {
      "quien": "tin",
@@ -474,7 +473,7 @@
      "estilo": "humbled, small",
      "banco": "VOZ-E10-4",
      "linea": 11,
-     "f_voz_estimado": 1312,
+     "f_voz_estimado": 1326,
      "dura_f_estimado": 74
     }
    ],
@@ -504,13 +503,13 @@
     "produccion": "el marcador de la regla está entre el 54 y el 56 % del largo; las paredes entran en cuadro dentro del plano",
     "publico": "retención del tramo"
    },
-   "fundamento": "E10 (manual/15): la meta ya se sabe lejos y se la deja esperar. Hecho 3. La etimología de «hadal» no se dice: no tiene dos fuentes en la hoja. Hipótesis."
+   "fundamento": "E10 (manual/15): la meta ya se sabe lejos y se la deja esperar. Hechos 3 y 14 (el nombre viene de Hades: WHOI y Wikipedia; se dice «named after Hades», sin precisar dios o reino). Hipótesis."
   },
   {
    "n": 6,
    "fotogramas": [
-    1422,
-    1602
+    1436,
+    1616
    ],
    "fotogramas_estado": "estimado: lo fija la toma",
    "parada": "caída · de ≈ 6 000 a ≈ 10 900 m · sin voz",
@@ -553,8 +552,8 @@
   {
    "n": 7,
    "fotogramas": [
-    1602,
-    1964
+    1616,
+    1879
    ],
    "fotogramas_estado": "estimado: lo fija la toma",
    "parada": "5 · ≈ 10 935 m · Abismo Challenger",
@@ -568,21 +567,12 @@
    "voz": [
     {
      "quien": "tan",
-     "texto": "Challenger Deep. Almost eleven kilometers down: the deepest point anyone has measured.",
+     "texto": "Challenger Deep, the deepest point ever measured: almost eleven kilometers, over two hours' walk straight down.",
      "estilo": "whispered, awed",
      "banco": "VOZ-E05-5",
      "linea": 12,
-     "f_voz_estimado": 1647,
-     "dura_f_estimado": 81
-    },
-    {
-     "quien": "tan",
-     "texto": "From the waves to here is a walk of more than two hours, straight down.",
-     "estilo": "soft, wondering",
-     "banco": "VOZ-E05-5",
-     "linea": 13,
-     "f_voz_estimado": 1818,
-     "dura_f_estimado": 101
+     "f_voz_estimado": 1661,
+     "dura_f_estimado": 108
     }
    ],
    "sonido": {
@@ -612,7 +602,7 @@
     "equivalencia": "una caminata de más de dos horas, derecho hacia abajo (a paso de 5 km/h, el mismo del piloto)"
    },
    "medida": {
-    "produccion": "3 s de silencio de voz escritos entre las dos líneas; la cifra entra con la línea 12 y es la única fuera de la regla; el sedimento no tapa a nadie",
+    "produccion": "una sola línea y después 3 s de silencio de voz escritos; la cifra entra con la línea 12 y es la única fuera de la regla; el sedimento no tapa a nadie",
     "publico": "retención del tramo y repeticiones"
    },
    "fundamento": "E05, intensidad 5, precedida de un tramo que frena (manual/15). Hecho 5; la caminata es cuenta del Generador (10,935 km ÷ 5 km/h ≈ 2,2 h). La presión del fondo va solo en la descripción. Hipótesis."
@@ -620,8 +610,8 @@
   {
    "n": 8,
    "fotogramas": [
-    1964,
-    2244
+    1879,
+    2159
    ],
    "fotogramas_estado": "estimado: lo fija la toma",
    "parada": "6 · cierre · lo que nadie ha visto así",
@@ -638,8 +628,8 @@
      "texto": "So now we've seen the bottom of the ocean!",
      "estilo": "proud, relieved",
      "banco": "VOZ-E05-4",
-     "linea": 14,
-     "f_voz_estimado": 1988,
+     "linea": 13,
+     "f_voz_estimado": 1903,
      "dura_f_estimado": 61
     },
     {
@@ -647,8 +637,8 @@
      "texto": "One spot of it. Less than a third of the seafloor has ever been mapped in detail.",
      "estilo": "gentle, wondering",
      "banco": "VOZ-E05-4",
-     "linea": 15,
-     "f_voz_estimado": 2069,
+     "linea": 14,
+     "f_voz_estimado": 1984,
      "dura_f_estimado": 115
     }
    ],
@@ -684,8 +674,8 @@
   {
    "n": 9,
    "fotogramas": [
-    2244,
-    2367
+    2159,
+    2282
    ],
    "fotogramas_estado": "estimado: lo fija la toma",
    "parada": "cierre con voz",
@@ -702,8 +692,8 @@
      "texto": "Subscribe, and we'll go look at the next part together.",
      "estilo": "warm, eager",
      "banco": "VOZ-E33-3",
-     "linea": 16,
-     "f_voz_estimado": 2264,
+     "linea": 15,
+     "f_voz_estimado": 2179,
      "dura_f_estimado": 67
     }
    ],
@@ -738,8 +728,8 @@
   {
    "n": 10,
    "fotogramas": [
-    2367,
-    2574
+    2282,
+    2489
    ],
    "fotogramas_estado": "estimado: lo fija la toma",
    "parada": "plano final",

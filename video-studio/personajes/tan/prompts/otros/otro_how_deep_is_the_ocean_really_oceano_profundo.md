@@ -17,7 +17,7 @@ pinte nada, y ahí aprueba la voz.
 - **Objetivo de aprendizaje:** no aplica
 - **Generador:** ninguno: dibujo por código con el motor de acción (`motor_de_accion/`, `FORMATO=16x9`) y el guion por acciones, y voz de Gemini en el nivel gratuito (Tin = Puck, Tan = Kore), generada por Producción
 - **Aspecto:** 16:9
-- **Duración total:** 85,8 s (estimada: 2574 fotogramas a 30 f/s; la orden pide 80 a 100 s; se recalcula con la toma de voz)
+- **Duración total:** 83,0 s (estimada: 2489 fotogramas a 30 f/s; la orden pide 80 a 100 s; se recalcula con la toma de voz)
 - **Resolución de borrador:** 960x540 a 30 f/s
 - **Resolución final:** 1920x1080 a 30 f/s, H.264
 - **Precio por segundo:** 0 (render propio y voz gratuita; 0 créditos)
@@ -29,7 +29,7 @@ pinte nada, y ahí aprueba la voz.
 
 | Personaje | Papel en este video | Vestuario | Referencia que se sube |
 |---|---|---|---|
-| @tan | Sabe y guía (9 líneas). Atrapa el lápiz al abrir, dibuja el farol en la parada 2, dobla la hoja en la parada 6 y lanza el lápiz al cerrar | Base | personajes/tan/referencias/ |
+| @tan | Sabe y guía (8 líneas). Atrapa el lápiz al abrir, dibuja el farol en la parada 2, dobla la hoja en la parada 6 y lanza el lápiz al cerrar | Base | personajes/tan/referencias/ |
 | @tin | Apuesta que el fondo está cerca (7 líneas); siente el peso del agua; deja de apostar en la parada 4; pide la suscripción | Base | personajes/tin/referencias/principal_tin_y_tan.png |
 
 Nadie más: sin rival y sin secundarios (orden, sección 2). Ninguna criatura. Objetos: `lapiz` (herramienta, nunca arma;
@@ -87,7 +87,7 @@ largo; un marcador muestra dónde van; el fondo está dibujado desde el primer s
 
 ## 6. Tomas
 
-Una toma por tramo de la partitura. Las líneas van numeradas de 1 a 16; en cada toma se dice qué líneas caen en ella.
+Una toma por tramo de la partitura. Las líneas van numeradas de 1 a 15; en cada toma se dice qué líneas caen en ella.
 
 ### Toma 1 — Superficie: la pregunta y la apuesta de Tin
 
@@ -137,16 +137,16 @@ Una toma por tramo de la partitura. Las líneas van numeradas de 1 a 16; en cada
 - **Audio:** Tin, línea 8 (strained, comic): "Okay, why does everything suddenly feel like it's sitting on me?" / Tan, línea 9 (gentle, matter-of-fact): "Because it is. This is the abyss: the water presses about four hundred times harder than air." Música y efectos: MUS-E03-2: la capa grave baja medio paso; un crujido suave de papel al aplastarse.
 - **Referencia:** —
 
-### Toma 5 — Parada 4: la zona que tiene nombre propio
+### Toma 5 — Parada 4: la zona con nombre de Hades
 
-- **Duración:** 8,7 s
+- **Duración:** 9,2 s
 - **Personajes:** @tan, @tin
 - **Método:** edición
 - **Escenario:** fosa
-- **Encuadre:** sujeto al 38 % del alto del cuadro; la regla de profundidad en cuadro, a la derecha; fotogramas estimados 1161 a 1422 (los fija la toma de voz)
+- **Encuadre:** sujeto al 38 % del alto del cuadro; la regla de profundidad en cuadro, a la derecha; fotogramas estimados 1161 a 1436 (los fija la toma de voz)
 - **Cámara:** baja con ellos, sin cortes bruscos (ritmo: frena; intensidad 4 de 5; objetivo de 2 cambios de imagen por 10 s)
-- **Acción:** La zona más profunda tiene nombre propio, y con todo lo bajado apenas va la mitad. Tin deja de apostar. Entran a la fosa: Tan apoya la palma en la pared; Tin abraza el farol y mira hacia arriba, de donde vinieron, y no hay nada que ver. La imagen dice lo que la voz no: Paredes de la fosa a los dos lados, apenas tocadas por la luz. En la regla, el marcador acaba de pasar la mitad. Rótulo pequeño: Hadal. Técnica: real con cartón encima. Pedidos del canal: A16, A18.
-- **Audio:** Tan, línea 10 (quiet, reverent): "The deepest zone of all has its own name: hadal." / Tin, línea 11 (humbled, small): "And the ruler says we're barely past halfway. I'm done guessing." Música y efectos: MUS-E10-4: una nota grave que no resuelve; nada más.
+- **Acción:** La zona más profunda lleva el nombre de Hades, y con todo lo bajado apenas va la mitad. Tin deja de apostar. Entran a la fosa: Tan apoya la palma en la pared; Tin abraza el farol y mira hacia arriba, de donde vinieron, y no hay nada que ver. La imagen dice lo que la voz no: Paredes de la fosa a los dos lados, apenas tocadas por la luz. En la regla, el marcador acaba de pasar la mitad. Rótulo pequeño: Hadal. Técnica: real con cartón encima. Pedidos del canal: A16, A18.
+- **Audio:** Tan, línea 10 (quiet, reverent): "The deepest zone of all is named after Hades: the hadal zone." / Tin, línea 11 (humbled, small): "And the ruler says we're barely past halfway. I'm done guessing." Música y efectos: MUS-E10-4: una nota grave que no resuelve; nada más.
 - **Referencia:** —
 
 ### Toma 6 — La caída en silencio
@@ -155,7 +155,7 @@ Una toma por tramo de la partitura. Las líneas van numeradas de 1 a 16; en cada
 - **Personajes:** @tan, @tin
 - **Método:** edición
 - **Escenario:** fosa
-- **Encuadre:** sujeto al 22 % del alto del cuadro; la regla de profundidad en cuadro, a la derecha; fotogramas estimados 1422 a 1602 (los fija la toma de voz)
+- **Encuadre:** sujeto al 22 % del alto del cuadro; la regla de profundidad en cuadro, a la derecha; fotogramas estimados 1436 a 1616 (los fija la toma de voz)
 - **Cámara:** baja con ellos, sin cortes bruscos (ritmo: sostiene; intensidad 4 de 5; objetivo de 1 cambios de imagen por 10 s)
 - **Acción:** Lo que falta es tanto que no hace falta decirlo: se baja y se baja, y nadie habla. Los dos se dejan caer despacio, espalda con espalda, con el farol entre ambos; Tin mira la regla, Tan mira hacia abajo. Siguen vivos: respiran, giran lento. La imagen dice lo que la voz no: Plano abierto: dos figuras chicas y un punto de luz bajando entre paredes que no terminan. El marcador de la regla recorre de un tirón el tramo más largo del video. Técnica: real con cartón encima. Pedidos del canal: A16, A18.
 - **Audio:** sin voz: silencio de voz escrito de 6,0 s; el sonido no calla. Música y efectos: MUS-E14-2: casi nada; la nota grave y el roce del agua.
@@ -163,14 +163,14 @@ Una toma por tramo de la partitura. Las líneas van numeradas de 1 a 16; en cada
 
 ### Toma 7 — Parada 5: el fondo
 
-- **Duración:** 12,1 s
+- **Duración:** 8,8 s
 - **Personajes:** @tan, @tin
 - **Método:** edición
 - **Escenario:** fondo
-- **Encuadre:** sujeto al 30 % del alto del cuadro; la regla de profundidad en cuadro, a la derecha; fotogramas estimados 1602 a 1964 (los fija la toma de voz)
+- **Encuadre:** sujeto al 30 % del alto del cuadro; la regla de profundidad en cuadro, a la derecha; fotogramas estimados 1616 a 1879 (los fija la toma de voz)
 - **Cámara:** baja con ellos, sin cortes bruscos (ritmo: frena; intensidad 5 de 5; objetivo de 1 cambios de imagen por 10 s)
 - **Acción:** Este es el punto más hondo que alguien ha medido: casi once kilómetros; de las olas hasta aquí hay más de dos horas de caminata derecho hacia abajo. Se posan sin ruido y se levanta una nubecita de sedimento. Tin, por primera vez, se queda quieto de verdad (respira, parpadea); Tan se arrodilla y toca el suelo con la mano. La imagen dice lo que la voz no: Fondo plano, el círculo de luz y nada más. La cifra protagonista aparece una sola vez: ≈ 10 935 m. En la regla, la rayita de luz de arriba se ve desde aquí tan lejos como está. Técnica: real con cartón encima. Pedidos del canal: A4, A5, A7, A15, A16, A18.
-- **Audio:** Tan, línea 12 (whispered, awed): "Challenger Deep. Almost eleven kilometers down: the deepest point anyone has measured." / Tan, línea 13 (soft, wondering): "From the waves to here is a walk of more than two hours, straight down." Entre las dos líneas, 3,0 s de silencio de voz escrito. Música y efectos: MUS-E05-5: la nota grave resuelve al tocar fondo y se queda sola.
+- **Audio:** Tan, línea 12 (whispered, awed): "Challenger Deep, the deepest point ever measured: almost eleven kilometers, over two hours' walk straight down." Después de la línea, 3,0 s de silencio de voz escrito. Música y efectos: MUS-E05-5: la nota grave resuelve al tocar fondo y se queda sola.
 - **Referencia:** —
 
 ### Toma 8 — Parada 6: un solo punto
@@ -179,10 +179,10 @@ Una toma por tramo de la partitura. Las líneas van numeradas de 1 a 16; en cada
 - **Personajes:** @tan, @tin
 - **Método:** edición
 - **Escenario:** fondo y cuaderno
-- **Encuadre:** sujeto al 35 % del alto del cuadro; la regla de profundidad en cuadro, a la derecha; fotogramas estimados 1964 a 2244 (los fija la toma de voz)
+- **Encuadre:** sujeto al 35 % del alto del cuadro; la regla de profundidad en cuadro, a la derecha; fotogramas estimados 1879 a 2159 (los fija la toma de voz)
 - **Cámara:** baja con ellos, sin cortes bruscos (ritmo: sostiene; intensidad 4 de 5; objetivo de 3 cambios de imagen por 10 s)
 - **Acción:** Vieron un solo punto: menos de un tercio del fondo del mar está cartografiado en detalle. Tin se planta con los brazos en jarra, orgulloso. Tan levanta el farol: alumbra un círculo de suelo y todo lo demás sigue oscuro. Después Tan dobla la hoja, de derecha a izquierda. La imagen dice lo que la voz no: El círculo de luz, chico, contra todo lo que no se ve. Al doblarse la hoja el mundo pasa al cuaderno: un mapa del fondo casi todo en blanco, con una sola mancha dibujada donde ellos están. El blanco de la hoja es el dato. Técnica: real con cartón encima hasta el doblez; desde ahí, cuaderno dibujado. Pedidos del canal: A16, A17, A18.
-- **Audio:** Tin, línea 14 (proud, relieved): "So now we've seen the bottom of the ocean!" / Tan, línea 15 (gentle, wondering): "One spot of it. Less than a third of the seafloor has ever been mapped in detail." Música y efectos: MUS-E05-4: entra una capa cálida al doblarse la hoja.
+- **Audio:** Tin, línea 13 (proud, relieved): "So now we've seen the bottom of the ocean!" / Tan, línea 14 (gentle, wondering): "One spot of it. Less than a third of the seafloor has ever been mapped in detail." Música y efectos: MUS-E05-4: entra una capa cálida al doblarse la hoja.
 - **Referencia:** —
 
 ### Toma 9 — Cierre: la parte que sigue
@@ -191,10 +191,10 @@ Una toma por tramo de la partitura. Las líneas van numeradas de 1 a 16; en cada
 - **Personajes:** @tan, @tin
 - **Método:** edición
 - **Escenario:** cuaderno
-- **Encuadre:** sujeto al 45 % del alto del cuadro; la regla de profundidad en cuadro, a la derecha; fotogramas estimados 2244 a 2367 (los fija la toma de voz)
+- **Encuadre:** sujeto al 45 % del alto del cuadro; la regla de profundidad en cuadro, a la derecha; fotogramas estimados 2159 a 2282 (los fija la toma de voz)
 - **Cámara:** baja con ellos, sin cortes bruscos (ritmo: acelera; intensidad 3 de 5; objetivo de 3 cambios de imagen por 10 s)
 - **Acción:** Queda casi todo por ver, y se puede ir juntos. Tin, ya en trazo de cuaderno, señala la parte en blanco del mapa y llama al público con la mano. Tan guarda el farol y prepara el lápiz. La imagen dice lo que la voz no: Los dos sobre la hoja clara, grandes otra vez; el mapa en blanco detrás. Vuelve la luz sin un solo blanco puro. Técnica: cuaderno dibujado. Pedidos del canal: A16, A18.
-- **Audio:** Tin, línea 16 (warm, eager): "Subscribe, and we'll go look at the next part together." Música y efectos: MUS-E33-3: vuelve la percusión del canal, baja.
+- **Audio:** Tin, línea 15 (warm, eager): "Subscribe, and we'll go look at the next part together." Música y efectos: MUS-E33-3: vuelve la percusión del canal, baja.
 - **Referencia:** —
 
 ### Toma 10 — Plano final: el lápiz sube
@@ -203,7 +203,7 @@ Una toma por tramo de la partitura. Las líneas van numeradas de 1 a 16; en cada
 - **Personajes:** @tan, @tin
 - **Método:** edición
 - **Escenario:** cuaderno y tono_plano
-- **Encuadre:** sujeto al 15 % del alto del cuadro; la regla de profundidad en cuadro, a la derecha; fotogramas estimados 2367 a 2574 (los fija la toma de voz)
+- **Encuadre:** sujeto al 15 % del alto del cuadro; la regla de profundidad en cuadro, a la derecha; fotogramas estimados 2282 a 2489 (los fija la toma de voz)
 - **Cámara:** baja con ellos, sin cortes bruscos (ritmo: sostiene; intensidad 3 de 5; objetivo de 1 cambios de imagen por 10 s)
 - **Acción:** El viaje no terminó: el lápiz vuelve a subir y ellos lo siguen con la mirada. Tan lanza el lápiz hacia arriba; el lápiz sube pegado a la regla dibujada, de abajo hacia la rayita de luz. Los dos lo siguen con el cuerpo. La imagen dice lo que la voz no: La hoja se aleja: los dos pequeños abajo, la regla entera y el lápiz subiendo. Último fotograma en el tono de papel del canal; empalma con el lápiz que baja en el fotograma 0. Técnica: cuaderno dibujado. Pedidos del canal: A16, A18.
 - **Audio:** sin voz: silencio de voz escrito de 6,9 s; el sonido no calla. Música y efectos: MUS-E35-2: la percusión se abre y queda sonando.
@@ -211,14 +211,14 @@ Una toma por tramo de la partitura. Las líneas van numeradas de 1 a 16; en cada
 
 ## 7. Audio
 
-- **Voz:** Gemini, nivel gratuito; Tin = Puck, Tan = Kore. Las 16 líneas (199 palabras) en **un solo pedido**, los dos juntos y en orden, cada una con su estilo. Una toma; hasta 4 pedidos gratuitos. Cada línea dura 2 s o más. El dueño aprueba la voz al ver la animática. El texto no lleva secretos del universo ni datos personales.
+- **Voz:** Gemini, nivel gratuito; Tin = Puck, Tan = Kore. Las 15 líneas (190 palabras) en **un solo pedido**, los dos juntos y en orden, cada una con su estilo. Una toma; hasta 4 pedidos gratuitos. Cada línea dura 2 s o más. El dueño aprueba la voz al ver la animática. El texto no lleva secretos del universo ni datos personales.
 - **Música:** la del canal, por capas: cada parada quita una; en el fondo queda una nota sola; al doblarse la hoja vuelve una capa cálida (Producción; 0 créditos).
 - **Efectos:** un sonido por contacto, pegado a su fotograma; lista por tramo en `partitura.json`. Ningún golpe de sonido.
 
 ## 8. Montaje
 
 Un descenso continuo: sin cortes bruscos; cada parada llega dentro del plano. Se produce por partes (una escena por
-tramo). Dos recortes 9:16 previstos y sin cortar: A (tramos 1 y 2, líneas 1 a 5) y B (tramos 7 a 10, líneas 12 a 16);
+tramo). Dos recortes 9:16 previstos y sin cortar: A (tramos 1 y 2, líneas 1 a 5) y B (tramos 7 a 10, líneas 12 a 15);
 los dos se sostienen solos. Se vuelven a renderizar con su cámara y con la regla; no se sacan del centro del 16:9.
 
 ## 9. Presupuesto
@@ -227,7 +227,7 @@ los dos se sostienen solos. Se vuelven a renderizar con su cámara y con la regl
 |---|---|---|
 | Segundos generados (tomas × intentos) | 0 | 0 créditos |
 | Keyframes | 0 | 0 créditos |
-| Voz gratuita | 16 líneas, 1 a 4 pedidos | 0 créditos |
+| Voz gratuita | 15 líneas, 1 a 4 pedidos | 0 créditos |
 | **Total estimado** | | 0 créditos; el costo es de tokens y tiempo (orden, sección 6) |
 
 ## 10. Restricciones críticas
@@ -249,7 +249,7 @@ CRITICAL: nothing about the 2023 submersible; no shipwrecks; no named animals.
 
 - **Gancho (0 a 5 s):** la pregunta, dicha por Tan dentro del primer segundo, con la regla entera ya en cuadro y la apuesta de Tin enseguida.
 - **Ritmo:** el de la partitura. Empieza ágil y se va quedando quieto con la profundidad; las líneas se espacian; el tramo 6 no tiene voz.
-- **Pico (tramo 7):** el fondo; 3 s de silencio de voz entre el nombre del lugar y la equivalencia.
+- **Pico (tramo 7):** el fondo; una sola línea y 3 s de silencio de voz después.
 - **Remate (tramo 8):** «One spot of it»: el mapa casi en blanco.
 - **Cierre (tramos 9 y 10):** una sola petición de suscripción y el lápiz que sube; empalma con el lápiz que baja en el fotograma 0.
 

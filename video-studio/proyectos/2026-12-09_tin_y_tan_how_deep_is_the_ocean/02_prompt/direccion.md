@@ -23,7 +23,7 @@ está en `partitura_emocional.md`; aquí va lo que la justifica. Las secciones d
 | Cierre | 9 y 10 | Esperanza y alivio | Suscripción y el lápiz que sube |
 
 - **Cierre que empalma con el inicio:** el lápiz sube al final y baja al principio.
-- **Llamado a la acción:** uno, en la línea 16.
+- **Llamado a la acción:** uno, en la línea 15.
 
 ## 3. Fotografía (intención; la baja el director de fotografía)
 

@@ -54,12 +54,12 @@ Las cifras están en `estadisticas/datos/` y no se suben; aquí van en palabras.
 
 | Decisión | Por qué |
 |---|---|
-| 16 líneas y 199 palabras (el piloto: 20 y 211), espaciadas al bajar; el tramo 6 sin voz | Orden, sección 4 («cada vez menos»); regla del dueño del 2026-12-09 («a veces ni hay que hablar»); menos líneas son menos anclas para Producción |
+| 15 líneas y 190 palabras (el piloto: 20 y 211), espaciadas al bajar; el tramo 6 sin voz y una sola línea en el fondo, con 3 s de silencio después. El Motor aceptó 130 a 150 palabras: bajar más quita una apuesta de Tin o un hecho de parada, y se le consultó | Orden, sección 4 («cada vez menos»); regla del dueño del 2026-12-09 («a veces ni hay que hablar»); menos líneas son menos anclas para Producción |
 | La voz no repite las profundidades: las muestra la regla | A15 (una cifra protagonista: ≈ 10,935 m) y la orden (regla siempre en pantalla) |
-| No se dice la etimología de «hadal» | No tiene dos fuentes en la hoja de hechos |
-| «Menos de un tercio» en vez de 28,7 % | Aguanta las dos fuentes (28,7 % y 27,3 %, en fechas distintas); la cifra exacta va en la descripción |
+| Se dice «named after Hades», sin precisar dios o reino | El Motor sumó la fila 14 a la hoja de hechos con dos fuentes (2026-12-09) |
+| «Menos de un tercio» en vez de 28,7 % | Aguanta las dos fuentes (28,7 % y 27,3 %, en fechas distintas); la cifra exacta va en la descripción y no en pantalla, por A15 (una cifra; ni año ni fuente en pantalla). El Motor la había aceptado en pantalla: se le avisó |
 | «Pocos grados sobre el punto de congelación» en vez de 4 °C | ≈ 4 °C es la media del agua profunda, no la temperatura de una parada; la cifra va en la descripción |
-| La presión del fondo va solo en la descripción | En el fondo manda la quietud: una línea, silencio, y la equivalencia |
+| La presión del fondo va solo en la descripción | En el fondo manda la quietud: una sola línea, con la equivalencia, y silencio |
 | Cruce de técnica (A17) en la parada 6, por doblez, al cuaderno del piloto | El mapa casi en blanco es el dato; reutiliza piezas aprobadas: ninguna técnica nueva |
 | A6 (implosiones) no se usa | Recordaría el accidente del sumergible de 2023, que la orden excluye |
 | Cada parada se sostiene sola; dos recortes previstos | El feed de Shorts es la única vía medida; en el piloto dos recortes no se sostenían solos |

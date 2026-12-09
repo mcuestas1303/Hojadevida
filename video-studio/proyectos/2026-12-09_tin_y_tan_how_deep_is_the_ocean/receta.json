@@ -12,7 +12,7 @@
    80,
    100
   ],
-  "duracion_estimada_f": 2574,
+  "duracion_estimada_f": 2489,
   "forma_de_contar": {
    "esta_pieza": "el viaje (descenso continuo) con remate de documental abierto",
    "video_anterior": "piloto TIN-EN-L-001: suspenso"
@@ -24,7 +24,7 @@
    "tan": "Kore"
   },
   "voz_pedido": "guion_entero",
-  "voz_pedido_nota": "Las 16 líneas en un solo pedido, los dos personajes juntos y en orden, cada una con su estilo. Una toma; hasta 4 pedidos gratuitos (orden, sección 4). El dueño aprueba la voz al ver la animática. La toma no se recorta al ras ni se reordena.",
+  "voz_pedido_nota": "Las 15 líneas en un solo pedido, los dos personajes juntos y en orden, cada una con su estilo. Una toma; hasta 4 pedidos gratuitos (orden, sección 4). El dueño aprueba la voz al ver la animática. La toma no se recorta al ras ni se reordena.",
   "creditos": 0
  },
  "comun": {
@@ -60,7 +60,7 @@
   "sin_sustos": "ninguna criatura; siluetas lejanas sin nombre solo si el Creador ya las tiene; ningún sobresalto de imagen ni de sonido; el negro llega dentro del plano",
   "cruce": {
    "tramo": 8,
-   "despues_de_linea": 15,
+   "despues_de_linea": 14,
    "como": "doblez de la hoja de derecha a izquierda, sin luz ni destello; del mundo real con cartón al cuaderno dibujado ya aprobado en el piloto"
   }
  },
@@ -197,11 +197,11 @@
    "parada": "4 · ≈ 6 000 m · zona hadal",
    "quien": "tan",
    "estilo": "quiet, reverent",
-   "en": "The deepest zone of all has its own name: hadal.",
-   "es": "La zona más profunda de todas tiene nombre propio: hadal.",
-   "palabras": 10,
+   "en": "The deepest zone of all is named after Hades: the hadal zone.",
+   "es": "La zona más profunda de todas lleva el nombre de Hades: la zona hadal.",
+   "palabras": 12,
    "f_voz_estimado": 1221,
-   "dura_f_estimado": 67,
+   "dura_f_estimado": 81,
    "pausa_despues_f": 24
   },
   {
@@ -213,7 +213,7 @@
    "en": "And the ruler says we're barely past halfway. I'm done guessing.",
    "es": "Y la regla dice que apenas pasamos la mitad. Ya no adivino más.",
    "palabras": 11,
-   "f_voz_estimado": 1312,
+   "f_voz_estimado": 1326,
    "dura_f_estimado": 74,
    "pausa_despues_f": null
   },
@@ -223,28 +223,15 @@
    "parada": "5 · ≈ 10 935 m · Abismo Challenger",
    "quien": "tan",
    "estilo": "whispered, awed",
-   "en": "Challenger Deep. Almost eleven kilometers down: the deepest point anyone has measured.",
-   "es": "Abismo Challenger. Casi once kilómetros hacia abajo: el punto más hondo que alguien ha medido.",
-   "palabras": 12,
-   "f_voz_estimado": 1647,
-   "dura_f_estimado": 81,
-   "pausa_despues_f": 90
-  },
-  {
-   "n": 13,
-   "tramo": 7,
-   "parada": "5 · ≈ 10 935 m · Abismo Challenger",
-   "quien": "tan",
-   "estilo": "soft, wondering",
-   "en": "From the waves to here is a walk of more than two hours, straight down.",
-   "es": "De las olas hasta aquí hay una caminata de más de dos horas, derecho hacia abajo.",
-   "palabras": 15,
-   "f_voz_estimado": 1818,
-   "dura_f_estimado": 101,
+   "en": "Challenger Deep, the deepest point ever measured: almost eleven kilometers, over two hours' walk straight down.",
+   "es": "Abismo Challenger, el punto más hondo que se ha medido: casi once kilómetros, más de dos horas de caminata derecho hacia abajo.",
+   "palabras": 16,
+   "f_voz_estimado": 1661,
+   "dura_f_estimado": 108,
    "pausa_despues_f": null
   },
   {
-   "n": 14,
+   "n": 13,
    "tramo": 8,
    "parada": "6 · cierre · lo que nadie ha visto así",
    "quien": "tin",
@@ -252,12 +239,12 @@
    "en": "So now we've seen the bottom of the ocean!",
    "es": "¡Entonces ya vimos el fondo del océano!",
    "palabras": 9,
-   "f_voz_estimado": 1988,
+   "f_voz_estimado": 1903,
    "dura_f_estimado": 61,
    "pausa_despues_f": 20
   },
   {
-   "n": 15,
+   "n": 14,
    "tramo": 8,
    "parada": "6 · cierre · lo que nadie ha visto así",
    "quien": "tan",
@@ -265,12 +252,12 @@
    "en": "One spot of it. Less than a third of the seafloor has ever been mapped in detail.",
    "es": "Un solo punto. Menos de un tercio del fondo del mar se ha cartografiado en detalle.",
    "palabras": 17,
-   "f_voz_estimado": 2069,
+   "f_voz_estimado": 1984,
    "dura_f_estimado": 115,
    "pausa_despues_f": null
   },
   {
-   "n": 16,
+   "n": 15,
    "tramo": 9,
    "parada": "cierre con voz",
    "quien": "tin",
@@ -278,7 +265,7 @@
    "en": "Subscribe, and we'll go look at the next part together.",
    "es": "Suscríbete, y vamos juntos a ver la parte que sigue.",
    "palabras": 10,
-   "f_voz_estimado": 2264,
+   "f_voz_estimado": 2179,
    "dura_f_estimado": 67,
    "pausa_despues_f": null
   }
@@ -334,23 +321,22 @@
    "parada": "5 · ≈ 10 935 m · Abismo Challenger",
    "tramo": 7,
    "lineas": [
-    12,
-    13
+    12
    ]
   },
   {
    "parada": "6 · cierre · lo que nadie ha visto así",
    "tramo": 8,
    "lineas": [
-    14,
-    15
+    13,
+    14
    ]
   },
   {
    "parada": "cierre con voz",
    "tramo": 9,
    "lineas": [
-    16
+    15
    ]
   },
   {
@@ -367,8 +353,8 @@
    "mitad": "voz:11",
    "posarse": "voz:12-30",
    "cifra": "voz:12",
-   "silencio_del_fondo": "voz:12.fin a voz:13",
-   "doblez": "voz:15.fin+20",
+   "silencio_del_fondo": "voz:12.fin a voz:12.fin+90",
+   "doblez": "voz:14.fin+20",
    "lanzamiento": "tramo 10, inicio"
   },
   "verbos_que_pide_la_pieza": [
@@ -456,7 +442,7 @@
    "hecho": "10,935 km a 5 km/h ≈ 2,2 h de caminata",
    "fuentes": "cuenta del Generador; mismo paso que el piloto",
    "lineas": [
-    13
+    12
    ]
   },
   {
@@ -464,7 +450,15 @@
    "hecho": "28,7 % del fondo cartografiado en alta resolución (abril de 2026); 27,3 % en junio de 2025",
    "fuentes": "NOAA Ocean Service; Seabed 2030",
    "lineas": [
-    15
+    14
+   ]
+  },
+  {
+   "n": 10,
+   "hecho": "«Hadal» viene de Hades",
+   "fuentes": "WHOI; Wikipedia (Pelagic_zone); fila 14 de la hoja de hechos",
+   "lineas": [
+    10
    ]
   }
  ],
@@ -474,7 +468,7 @@
   "que la temperatura baja siempre con la profundidad",
   "cachalote, zifio, pez caracol, Titanic o Trieste",
   "nada del sumergible de 2023",
-  "la etimología de «hadal» (sin dos fuentes en la hoja)",
+  "qué es Hades (dios o reino): solo «named after Hades»",
   "la profundidad media del océano (una sola fuente)",
   "«menos del 0,001 % visto» (una sola fuente)",
   "comparaciones con montañas o edificios (sin fuente en la hoja)"
@@ -620,11 +614,11 @@
   },
   {
    "n": 5,
-   "nombre": "Parada 4: la zona que tiene nombre propio",
+   "nombre": "Parada 4: la zona con nombre de Hades",
    "parada": "4 · ≈ 6 000 m · zona hadal",
    "fotogramas_estimados": [
     1161,
-    1422
+    1436
    ],
    "lineas": [
     10,
@@ -655,8 +649,8 @@
    "nombre": "La caída en silencio",
    "parada": "caída · de ≈ 6 000 a ≈ 10 900 m · sin voz",
    "fotogramas_estimados": [
-    1422,
-    1602
+    1436,
+    1616
    ],
    "lineas": [],
    "silencio_de_voz_s": 6.0,
@@ -684,12 +678,11 @@
    "nombre": "Parada 5: el fondo",
    "parada": "5 · ≈ 10 935 m · Abismo Challenger",
    "fotogramas_estimados": [
-    1602,
-    1964
+    1616,
+    1879
    ],
    "lineas": [
-    12,
-    13
+    12
    ],
    "silencio_de_voz_s": 3.0,
    "sujeto_alto_pct": 30,
@@ -720,12 +713,12 @@
    "nombre": "Parada 6: un solo punto",
    "parada": "6 · cierre · lo que nadie ha visto así",
    "fotogramas_estimados": [
-    1964,
-    2244
+    1879,
+    2159
    ],
    "lineas": [
-    14,
-    15
+    13,
+    14
    ],
    "silencio_de_voz_s": 0,
    "sujeto_alto_pct": 35,
@@ -753,11 +746,11 @@
    "nombre": "Cierre: la parte que sigue",
    "parada": "cierre con voz",
    "fotogramas_estimados": [
-    2244,
-    2367
+    2159,
+    2282
    ],
    "lineas": [
-    16
+    15
    ],
    "silencio_de_voz_s": 0,
    "sujeto_alto_pct": 45,
@@ -784,8 +777,8 @@
    "nombre": "Plano final: el lápiz sube",
    "parada": "plano final",
    "fotogramas_estimados": [
-    2367,
-    2574
+    2282,
+    2489
    ],
    "lineas": [],
    "silencio_de_voz_s": 6.9,
@@ -901,7 +894,7 @@
    ],
    "lineas": [
     12,
-    16
+    15
    ],
    "estado": "previsto",
    "se_sostiene_solo": "sí: nombra el lugar, da la equivalencia y remata sin apoyarse en nada anterior"
@@ -928,6 +921,6 @@
  "pendientes_del_motor": [
   "medir el título",
   "asignar código a los recortes",
-  "segunda fuente si se quiere decir la etimología de «hadal» o «pocos grados de congelarse» como «frío de refrigerador»"
+  "segunda fuente si se quiere decir «pocos grados de congelarse» como «frío de refrigerador»"
  ]
 }

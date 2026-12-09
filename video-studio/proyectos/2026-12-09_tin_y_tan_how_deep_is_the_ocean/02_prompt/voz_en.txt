@@ -7,10 +7,9 @@
 07 · Tan (low, steady): No sunlight ever reaches this deep. And the water is only a few degrees above freezing.
 08 · Tin (strained, comic): Okay, why does everything suddenly feel like it's sitting on me?
 09 · Tan (gentle, matter-of-fact): Because it is. This is the abyss: the water presses about four hundred times harder than air.
-10 · Tan (quiet, reverent): The deepest zone of all has its own name: hadal.
+10 · Tan (quiet, reverent): The deepest zone of all is named after Hades: the hadal zone.
 11 · Tin (humbled, small): And the ruler says we're barely past halfway. I'm done guessing.
-12 · Tan (whispered, awed): Challenger Deep. Almost eleven kilometers down: the deepest point anyone has measured.
-13 · Tan (soft, wondering): From the waves to here is a walk of more than two hours, straight down.
-14 · Tin (proud, relieved): So now we've seen the bottom of the ocean!
-15 · Tan (gentle, wondering): One spot of it. Less than a third of the seafloor has ever been mapped in detail.
-16 · Tin (warm, eager): Subscribe, and we'll go look at the next part together.
+12 · Tan (whispered, awed): Challenger Deep, the deepest point ever measured: almost eleven kilometers, over two hours' walk straight down.
+13 · Tin (proud, relieved): So now we've seen the bottom of the ocean!
+14 · Tan (gentle, wondering): One spot of it. Less than a third of the seafloor has ever been mapped in detail.
+15 · Tin (warm, eager): Subscribe, and we'll go look at the next part together.
