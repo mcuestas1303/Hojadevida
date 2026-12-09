@@ -120,7 +120,34 @@ https://github.com/OpenMontageInc/OpenMontage ·
 https://dev.to/sakshi_bansal_02300624579/how-i-built-a-python-pipeline-that-publishes-youtube-videos-automatically-108-videos-proven-1536 ·
 https://clippie.ai/best-stickman-video-generators · https://www.teachfloor.com/blog/vyond-pricing
 
+## 2c. Lectura de Keter: la página que el dueño señaló (2026-12-09)
+
+Fuente: Drive, «Canal YouTube - Entregas / 2026-12-09 Producción en masa y tanda del 9-12 (Keter)». Nada se probó.
+
+- **La página es FacelessReels** (https://www.facelessreels.com/). Nota del dueño en el reel: «Revisa como funciona esta
+  pagina porq es el nivel q necesito del motor generador de contenido».
+- **Qué promete** (textual del anuncio): «Puedes subir 60 YouTube Shorts al mes», «te hace los videos y te los sube
+  automáticamente», hasta dos al día; la página dice «less than 5 minutes» por video.
+- **Visto:** un asistente de 8 pasos (nicho, estilo, voz, conectar la cuenta). **Solo afirmado:** usuarios y resultados.
+  No publica precio, no reembolsa, y sus preguntas frecuentes enseñan a «calentar» cuentas para imitar a una persona.
+- **Lectura del Motor:** el «nivel» que pide el dueño es la **forma del proceso**: la serie se define una vez, los videos
+  se generan en lote, entran a una cola y salen con calendario, sin armar cada uno a mano. Eso se adopta. El servicio en
+  sí no: publica sin el sí del dueño (contra su regla), produce contenido de plantilla que YouTube no monetiza y enseña a
+  disimular la automatización, que es justo el patrón de los 16 canales eliminados (sección 2b).
+- **Segment Zero** (misma tanda): vende una skill de Claude Code que hace Shorts 3D con código, con un personaje de
+  palitos con volumen; declara 57.181.632 vistas en 44 videos («My results, not a promise»). No se ve el precio ni el
+  programa. Nota del dueño: «No seria mala idea darle cuerpo a tin y tan». Confirma la ruta: escena por código que se
+  vuelve a pintar sin créditos. Saber qué trae exige comprarla: necesita el sí del dueño.
+- **Otras ideas:** storyboard escena por escena antes de producir (akisa_studio), que es la animática del punto 5; la
+  skill de video programático con Remotion, sin instalar.
+
 ## 3. Recomendación del Motor
+
+**Con la lectura de Keter, la recomendación se amplía a una línea de producción:** serie definida una vez → lote de
+guiones por acciones → animática de cada uno → pintado por escenas → controles → cola de piezas listas → aprobación del
+dueño por lote → subida programada por el Manager de redes. Los seis cambios de abajo son la mitad «hacer el video»; la
+cola y el calendario son la mitad «sacarlo» (fase 2 de `PLAN_SISTEMA_PROPIO.md`). «Darle cuerpo a Tin y Tan» es un
+cambio de personaje: va al Creador de personajes como solicitud aparte y no se mezcla con la medición del segundo video.
 
 **No cambiar de motor. Cambiar la unidad de trabajo y quitar el guion a mano.** Seis cambios, en este orden:
 
@@ -155,7 +182,6 @@ Spine o Rive ahora (solo si el movimiento por código se ve rígido, y eso neces
 
 ## 5. Pendiente
 
-- Lectura de Keter del sistema de producción acelerada que el dueño le pasó; se evalúa contra esta propuesta.
 - El sí del dueño a construir la capa de acciones (0 USD; tiempo de Producción) y a usar el segundo video como medida.
 
 ## Anexo: fuentes (consultadas el 2026-12-09)
