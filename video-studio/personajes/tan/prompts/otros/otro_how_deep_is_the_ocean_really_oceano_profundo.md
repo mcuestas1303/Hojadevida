@@ -101,16 +101,16 @@ Una toma por tramo de la partitura. Las líneas van numeradas de 1 a 15; en cada
 - **Audio:** Tan, línea 1 (curious, inviting): "How deep does the ocean actually go? Let's take the long way down." / Tin, línea 2 (cocky, bright): "Easy. I can already see the bottom from up here!" Música y efectos: MUS-E09-3: percusión del canal, abierta y sin resolver; agua en superficie.
 - **Referencia:** —
 
-### Toma 2 — Parada 1: donde se rinde la luz
+### Toma 2 — Parada 1: donde la luz ya no alcanza
 
-- **Duración:** 11,4 s
+- **Duración:** 11,2 s
 - **Personajes:** @tan, @tin
 - **Método:** edición
 - **Escenario:** zona_con_luz
-- **Encuadre:** sujeto al 40 % del alto del cuadro; la regla de profundidad en cuadro, a la derecha; fotogramas estimados 222 a 565 (los fija la toma de voz)
+- **Encuadre:** sujeto al 40 % del alto del cuadro; la regla de profundidad en cuadro, a la derecha; fotogramas estimados 222 a 558 (los fija la toma de voz)
 - **Cámara:** baja con ellos, sin cortes bruscos (ritmo: acelera; intensidad 3 de 5; objetivo de 4 cambios de imagen por 10 s)
-- **Acción:** La luz del sol que sirve para crecer se acaba muy pronto, y eso fue menos del dos por ciento del camino. Tin nada hacia abajo con ganas y frena contento; al mirar la regla se le caen los hombros. Tan da un toque con el lápiz sobre la marca de la regla. La imagen dice lo que la voz no: El azul se apaga a la vista dentro del plano. En la regla, la zona con luz es una rayita arriba: tan chica como es. El marcador de Tin y Tan casi no se ha movido. Técnica: real con cartón encima. Pedidos del canal: A4, A7, A16, A18.
-- **Audio:** Tan, línea 3 (clear, matter-of-fact): "Here the sunlight gives out. Nothing can grow on it below this line." / Tin, línea 4 (hopeful, breezy): "Great! Then we must be almost at the bottom, right?" / Tan, línea 5 (dry, amused): "Look at the ruler. That was less than two percent of the way." Música y efectos: MUS-E04-3: la percusión pierde una capa; el agua se oye más lejos.
+- **Acción:** La luz del sol que sirve para crecer se acaba muy pronto, y eso fue menos del dos por ciento del camino. Tin nada hacia abajo con ganas y frena contento; al mirar la regla se le caen los hombros. Tan da un toque con el lápiz sobre la marca de la regla. La imagen dice lo que la voz no: El azul se apaga a la vista dentro del plano. En la regla, la zona con luz útil es una rayita arriba: tan chica como es. El marcador de Tin y Tan casi no se ha movido. Técnica: real con cartón encima. Pedidos del canal: A4, A7, A16, A18.
+- **Audio:** Tan, línea 3 (clear, matter-of-fact): "Here the sunlight fades. Below this line, nothing can grow on it." / Tin, línea 4 (hopeful, breezy): "Great! Then we must be almost at the bottom, right?" / Tan, línea 5 (dry, amused): "Look at the ruler. That was less than two percent of the way." Música y efectos: MUS-E04-3: la percusión pierde una capa; el agua se oye más lejos.
 - **Referencia:** —
 
 ### Toma 3 — Parada 2: negro del todo
@@ -119,7 +119,7 @@ Una toma por tramo de la partitura. Las líneas van numeradas de 1 a 15; en cada
 - **Personajes:** @tan, @tin
 - **Método:** edición
 - **Escenario:** oscuridad
-- **Encuadre:** sujeto al 45 % del alto del cuadro; la regla de profundidad en cuadro, a la derecha; fotogramas estimados 565 a 868 (los fija la toma de voz)
+- **Encuadre:** sujeto al 45 % del alto del cuadro; la regla de profundidad en cuadro, a la derecha; fotogramas estimados 558 a 861 (los fija la toma de voz)
 - **Cámara:** baja con ellos, sin cortes bruscos (ritmo: frena; intensidad 3 de 5; objetivo de 3 cambios de imagen por 10 s)
 - **Acción:** Desde aquí no hay nada de luz del sol y el agua está a pocos grados de congelarse; solo se ve lo que ellos alumbran. Tin tantea a oscuras y tropieza con Tan. Tan dibuja con el lápiz un farol pequeño, que se enciende; Tin se frota los brazos por el frío. La imagen dice lo que la voz no: El cuadro llega a negro y lo único que se ve es el círculo de luz del farol dibujado: el acento del video nace aquí. La regla sigue legible con su propia tinta clara. Técnica: real con cartón encima. Pedidos del canal: A7, A16, A18.
 - **Audio:** Tin, línea 6 (hushed, impressed): "A whole kilometer of water over our heads, and it's pitch black." / Tan, línea 7 (low, steady): "No sunlight ever reaches this deep. And the water is only a few degrees above freezing." Música y efectos: MUS-E05-3: queda una sola capa grave y sostenida; sin percusión.
@@ -131,7 +131,7 @@ Una toma por tramo de la partitura. Las líneas van numeradas de 1 a 15; en cada
 - **Personajes:** @tan, @tin
 - **Método:** edición
 - **Escenario:** abismo
-- **Encuadre:** sujeto al 42 % del alto del cuadro; la regla de profundidad en cuadro, a la derecha; fotogramas estimados 868 a 1161 (los fija la toma de voz)
+- **Encuadre:** sujeto al 42 % del alto del cuadro; la regla de profundidad en cuadro, a la derecha; fotogramas estimados 861 a 1154 (los fija la toma de voz)
 - **Cámara:** baja con ellos, sin cortes bruscos (ritmo: sostiene; intensidad 3 de 5; objetivo de 3 cambios de imagen por 10 s)
 - **Acción:** El agua de encima pesa: aquí aprieta unas cuatrocientas veces más que el aire. Tin queda más bajo y ancho, con las rodillas dobladas, como si cargara algo invisible; Tan también se aplasta un poco, pero aguanta la pose y se acomoda los lentes. La imagen dice lo que la voz no: El peso se ve en los cuerpos de cartón (se achatan, sin daño ni dolor) y en el farol, que se achica. Rótulo pequeño en la regla: Abyss. Técnica: real con cartón encima. Pedidos del canal: A7, A16, A18.
 - **Audio:** Tin, línea 8 (strained, comic): "Okay, why does everything suddenly feel like it's sitting on me?" / Tan, línea 9 (gentle, matter-of-fact): "Because it is. This is the abyss: the water presses about four hundred times harder than air." Música y efectos: MUS-E03-2: la capa grave baja medio paso; un crujido suave de papel al aplastarse.
@@ -143,7 +143,7 @@ Una toma por tramo de la partitura. Las líneas van numeradas de 1 a 15; en cada
 - **Personajes:** @tan, @tin
 - **Método:** edición
 - **Escenario:** fosa
-- **Encuadre:** sujeto al 38 % del alto del cuadro; la regla de profundidad en cuadro, a la derecha; fotogramas estimados 1161 a 1436 (los fija la toma de voz)
+- **Encuadre:** sujeto al 38 % del alto del cuadro; la regla de profundidad en cuadro, a la derecha; fotogramas estimados 1154 a 1429 (los fija la toma de voz)
 - **Cámara:** baja con ellos, sin cortes bruscos (ritmo: frena; intensidad 4 de 5; objetivo de 2 cambios de imagen por 10 s)
 - **Acción:** La zona más profunda lleva el nombre de Hades, y con todo lo bajado apenas va la mitad. Tin deja de apostar. Entran a la fosa: Tan apoya la palma en la pared; Tin abraza el farol y mira hacia arriba, de donde vinieron, y no hay nada que ver. La imagen dice lo que la voz no: Paredes de la fosa a los dos lados, apenas tocadas por la luz. En la regla, el marcador acaba de pasar la mitad. Rótulo pequeño: Hadal. Técnica: real con cartón encima. Pedidos del canal: A16, A18.
 - **Audio:** Tan, línea 10 (quiet, reverent): "The deepest zone of all is named after Hades: the hadal zone." / Tin, línea 11 (humbled, small): "And the ruler says we're barely past halfway. I'm done guessing." Música y efectos: MUS-E10-4: una nota grave que no resuelve; nada más.
@@ -155,7 +155,7 @@ Una toma por tramo de la partitura. Las líneas van numeradas de 1 a 15; en cada
 - **Personajes:** @tan, @tin
 - **Método:** edición
 - **Escenario:** fosa
-- **Encuadre:** sujeto al 22 % del alto del cuadro; la regla de profundidad en cuadro, a la derecha; fotogramas estimados 1436 a 1616 (los fija la toma de voz)
+- **Encuadre:** sujeto al 22 % del alto del cuadro; la regla de profundidad en cuadro, a la derecha; fotogramas estimados 1429 a 1609 (los fija la toma de voz)
 - **Cámara:** baja con ellos, sin cortes bruscos (ritmo: sostiene; intensidad 4 de 5; objetivo de 1 cambios de imagen por 10 s)
 - **Acción:** Lo que falta es tanto que no hace falta decirlo: se baja y se baja, y nadie habla. Los dos se dejan caer despacio, espalda con espalda, con el farol entre ambos; Tin mira la regla, Tan mira hacia abajo. Siguen vivos: respiran, giran lento. La imagen dice lo que la voz no: Plano abierto: dos figuras chicas y un punto de luz bajando entre paredes que no terminan. El marcador de la regla recorre de un tirón el tramo más largo del video. Técnica: real con cartón encima. Pedidos del canal: A16, A18.
 - **Audio:** sin voz: silencio de voz escrito de 6,0 s; el sonido no calla. Música y efectos: MUS-E14-2: casi nada; la nota grave y el roce del agua.
@@ -163,14 +163,14 @@ Una toma por tramo de la partitura. Las líneas van numeradas de 1 a 15; en cada
 
 ### Toma 7 — Parada 5: el fondo
 
-- **Duración:** 8,8 s
+- **Duración:** 9,0 s
 - **Personajes:** @tan, @tin
 - **Método:** edición
 - **Escenario:** fondo
-- **Encuadre:** sujeto al 30 % del alto del cuadro; la regla de profundidad en cuadro, a la derecha; fotogramas estimados 1616 a 1879 (los fija la toma de voz)
+- **Encuadre:** sujeto al 30 % del alto del cuadro; la regla de profundidad en cuadro, a la derecha; fotogramas estimados 1609 a 1879 (los fija la toma de voz)
 - **Cámara:** baja con ellos, sin cortes bruscos (ritmo: frena; intensidad 5 de 5; objetivo de 1 cambios de imagen por 10 s)
-- **Acción:** Este es el punto más hondo que alguien ha medido: casi once kilómetros; de las olas hasta aquí hay más de dos horas de caminata derecho hacia abajo. Se posan sin ruido y se levanta una nubecita de sedimento. Tin, por primera vez, se queda quieto de verdad (respira, parpadea); Tan se arrodilla y toca el suelo con la mano. La imagen dice lo que la voz no: Fondo plano, el círculo de luz y nada más. La cifra protagonista aparece una sola vez: ≈ 10 935 m. En la regla, la rayita de luz de arriba se ve desde aquí tan lejos como está. Técnica: real con cartón encima. Pedidos del canal: A4, A5, A7, A15, A16, A18.
-- **Audio:** Tan, línea 12 (whispered, awed): "Challenger Deep, the deepest point ever measured: almost eleven kilometers, over two hours' walk straight down." Después de la línea, 3,0 s de silencio de voz escrito. Música y efectos: MUS-E05-5: la nota grave resuelve al tocar fondo y se queda sola.
+- **Acción:** Este es el punto más hondo que alguien ha medido: casi once kilómetros; de las olas hasta aquí hay unas dos horas a pie, derecho hacia abajo. Se posan sin ruido y se levanta una nubecita de sedimento. Tin, por primera vez, se queda quieto de verdad (respira, parpadea); Tan se arrodilla y toca el suelo con la mano. La imagen dice lo que la voz no: Fondo plano, el círculo de luz y nada más. La cifra protagonista aparece una sola vez: ≈ 10 935 m. En la regla, la rayita de luz de arriba se ve desde aquí tan lejos como está. Técnica: real con cartón encima. Pedidos del canal: A4, A5, A7, A15, A16, A18.
+- **Audio:** Tan, línea 12 (whispered, awed): "Challenger Deep, the deepest point ever measured: almost eleven kilometers, about two hours on foot, straight down." Después de la línea, 3,0 s de silencio de voz escrito. Música y efectos: MUS-E05-5: la nota grave resuelve al tocar fondo y se queda sola.
 - **Referencia:** —
 
 ### Toma 8 — Parada 6: un solo punto

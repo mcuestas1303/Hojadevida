@@ -1,6 +1,6 @@
 01 · Tan (curious, inviting): How deep does the ocean actually go? Let's take the long way down.
 02 · Tin (cocky, bright): Easy. I can already see the bottom from up here!
-03 · Tan (clear, matter-of-fact): Here the sunlight gives out. Nothing can grow on it below this line.
+03 · Tan (clear, matter-of-fact): Here the sunlight fades. Below this line, nothing can grow on it.
 04 · Tin (hopeful, breezy): Great! Then we must be almost at the bottom, right?
 05 · Tan (dry, amused): Look at the ruler. That was less than two percent of the way.
 06 · Tin (hushed, impressed): A whole kilometer of water over our heads, and it's pitch black.
@@ -9,7 +9,7 @@
 09 · Tan (gentle, matter-of-fact): Because it is. This is the abyss: the water presses about four hundred times harder than air.
 10 · Tan (quiet, reverent): The deepest zone of all is named after Hades: the hadal zone.
 11 · Tin (humbled, small): And the ruler says we're barely past halfway. I'm done guessing.
-12 · Tan (whispered, awed): Challenger Deep, the deepest point ever measured: almost eleven kilometers, over two hours' walk straight down.
+12 · Tan (whispered, awed): Challenger Deep, the deepest point ever measured: almost eleven kilometers, about two hours on foot, straight down.
 13 · Tin (proud, relieved): So now we've seen the bottom of the ocean!
 14 · Tan (gentle, wondering): One spot of it. Less than a third of the seafloor has ever been mapped in detail.
 15 · Tin (warm, eager): Subscribe, and we'll go look at the next part together.

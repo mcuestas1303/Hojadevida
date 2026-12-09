@@ -106,11 +106,11 @@
    "parada": "1 · ≈ 200 m · se acaba la luz útil",
    "quien": "tan",
    "estilo": "clear, matter-of-fact",
-   "en": "Here the sunlight gives out. Nothing can grow on it below this line.",
-   "es": "Aquí la luz del sol se rinde. Debajo de esta línea, nada puede crecer con ella.",
-   "palabras": 13,
+   "en": "Here the sunlight fades. Below this line, nothing can grow on it.",
+   "es": "Aquí la luz del sol ya no alcanza. Debajo de esta línea, nada puede crecer con ella.",
+   "palabras": 12,
    "f_voz_estimado": 262,
-   "dura_f_estimado": 88,
+   "dura_f_estimado": 81,
    "pausa_despues_f": 16
   },
   {
@@ -122,7 +122,7 @@
    "en": "Great! Then we must be almost at the bottom, right?",
    "es": "¡Genial! Entonces ya casi llegamos al fondo, ¿verdad?",
    "palabras": 10,
-   "f_voz_estimado": 366,
+   "f_voz_estimado": 359,
    "dura_f_estimado": 67,
    "pausa_despues_f": 14
   },
@@ -135,7 +135,7 @@
    "en": "Look at the ruler. That was less than two percent of the way.",
    "es": "Mira la regla. Eso fue menos del dos por ciento del camino.",
    "palabras": 13,
-   "f_voz_estimado": 447,
+   "f_voz_estimado": 440,
    "dura_f_estimado": 88,
    "pausa_despues_f": null
   },
@@ -148,7 +148,7 @@
    "en": "A whole kilometer of water over our heads, and it's pitch black.",
    "es": "Un kilómetro entero de agua sobre nuestras cabezas, y está negro del todo.",
    "palabras": 12,
-   "f_voz_estimado": 625,
+   "f_voz_estimado": 618,
    "dura_f_estimado": 81,
    "pausa_despues_f": 18
   },
@@ -161,7 +161,7 @@
    "en": "No sunlight ever reaches this deep. And the water is only a few degrees above freezing.",
    "es": "Aquí nunca llega la luz del sol. Y el agua está a unos pocos grados de congelarse.",
    "palabras": 16,
-   "f_voz_estimado": 724,
+   "f_voz_estimado": 717,
    "dura_f_estimado": 108,
    "pausa_despues_f": null
   },
@@ -174,7 +174,7 @@
    "en": "Okay, why does everything suddenly feel like it's sitting on me?",
    "es": "A ver, ¿por qué de pronto siento que todo se me sienta encima?",
    "palabras": 11,
-   "f_voz_estimado": 918,
+   "f_voz_estimado": 911,
    "dura_f_estimado": 74,
    "pausa_despues_f": 14
   },
@@ -187,7 +187,7 @@
    "en": "Because it is. This is the abyss: the water presses about four hundred times harder than air.",
    "es": "Porque es así. Este es el abismo: el agua aprieta unas cuatrocientas veces más que el aire.",
    "palabras": 17,
-   "f_voz_estimado": 1006,
+   "f_voz_estimado": 999,
    "dura_f_estimado": 115,
    "pausa_despues_f": null
   },
@@ -200,7 +200,7 @@
    "en": "The deepest zone of all is named after Hades: the hadal zone.",
    "es": "La zona más profunda de todas lleva el nombre de Hades: la zona hadal.",
    "palabras": 12,
-   "f_voz_estimado": 1221,
+   "f_voz_estimado": 1214,
    "dura_f_estimado": 81,
    "pausa_despues_f": 24
   },
@@ -213,7 +213,7 @@
    "en": "And the ruler says we're barely past halfway. I'm done guessing.",
    "es": "Y la regla dice que apenas pasamos la mitad. Ya no adivino más.",
    "palabras": 11,
-   "f_voz_estimado": 1326,
+   "f_voz_estimado": 1319,
    "dura_f_estimado": 74,
    "pausa_despues_f": null
   },
@@ -223,11 +223,11 @@
    "parada": "5 · ≈ 10 935 m · Abismo Challenger",
    "quien": "tan",
    "estilo": "whispered, awed",
-   "en": "Challenger Deep, the deepest point ever measured: almost eleven kilometers, over two hours' walk straight down.",
-   "es": "Abismo Challenger, el punto más hondo que se ha medido: casi once kilómetros, más de dos horas de caminata derecho hacia abajo.",
-   "palabras": 16,
-   "f_voz_estimado": 1661,
-   "dura_f_estimado": 108,
+   "en": "Challenger Deep, the deepest point ever measured: almost eleven kilometers, about two hours on foot, straight down.",
+   "es": "Abismo Challenger, el punto más hondo que se ha medido: casi once kilómetros, unas dos horas a pie, derecho hacia abajo.",
+   "palabras": 17,
+   "f_voz_estimado": 1654,
+   "dura_f_estimado": 115,
    "pausa_despues_f": null
   },
   {
@@ -439,8 +439,8 @@
   },
   {
    "n": 8,
-   "hecho": "10,935 km a 5 km/h ≈ 2,2 h de caminata",
-   "fuentes": "cuenta del Generador; mismo paso que el piloto",
+   "hecho": "10,935 km a pie: entre ≈ 1,9 y ≈ 2,7 h (paso de 4,0 a 5,9 km/h); se dice «about two hours»",
+   "fuentes": "cuenta del Generador corregida por el Motor; el paso al caminar tiene una sola fuente y es un rango",
    "lineas": [
     12
    ]
@@ -510,11 +510,11 @@
   },
   {
    "n": 2,
-   "nombre": "Parada 1: donde se rinde la luz",
+   "nombre": "Parada 1: donde la luz ya no alcanza",
    "parada": "1 · ≈ 200 m · se acaba la luz útil",
    "fotogramas_estimados": [
     222,
-    565
+    558
    ],
    "lineas": [
     3,
@@ -525,7 +525,7 @@
    "sujeto_alto_pct": 40,
    "tecnica": "real con cartón encima",
    "accion": "Tin nada hacia abajo con ganas y frena contento; al mirar la regla se le caen los hombros. Tan da un toque con el lápiz sobre la marca de la regla.",
-   "imagen_dice": "El azul se apaga a la vista dentro del plano. En la regla, la zona con luz es una rayita arriba: tan chica como es. El marcador de Tin y Tan casi no se ha movido.",
+   "imagen_dice": "El azul se apaga a la vista dentro del plano. En la regla, la zona con luz útil es una rayita arriba: tan chica como es. El marcador de Tin y Tan casi no se ha movido.",
    "sonido": {
     "musica": "MUS-E04-3: la percusión pierde una capa; el agua se oye más lejos",
     "efectos": [
@@ -549,8 +549,8 @@
    "nombre": "Parada 2: negro del todo",
    "parada": "2 · ≈ 1 000 m · oscuridad total y frío",
    "fotogramas_estimados": [
-    565,
-    868
+    558,
+    861
    ],
    "lineas": [
     6,
@@ -583,8 +583,8 @@
    "nombre": "Parada 3: el peso del agua",
    "parada": "3 · ≈ 4 000 m · empieza el abismo; presión",
    "fotogramas_estimados": [
-    868,
-    1161
+    861,
+    1154
    ],
    "lineas": [
     8,
@@ -617,8 +617,8 @@
    "nombre": "Parada 4: la zona con nombre de Hades",
    "parada": "4 · ≈ 6 000 m · zona hadal",
    "fotogramas_estimados": [
-    1161,
-    1436
+    1154,
+    1429
    ],
    "lineas": [
     10,
@@ -649,8 +649,8 @@
    "nombre": "La caída en silencio",
    "parada": "caída · de ≈ 6 000 a ≈ 10 900 m · sin voz",
    "fotogramas_estimados": [
-    1436,
-    1616
+    1429,
+    1609
    ],
    "lineas": [],
    "silencio_de_voz_s": 6.0,
@@ -678,7 +678,7 @@
    "nombre": "Parada 5: el fondo",
    "parada": "5 · ≈ 10 935 m · Abismo Challenger",
    "fotogramas_estimados": [
-    1616,
+    1609,
     1879
    ],
    "lineas": [
@@ -705,7 +705,7 @@
    ],
    "dato": {
     "cifra": "≈ 10 935 m (la única cifra protagonista, en pantalla y dicha como «almost eleven kilometers»)",
-    "equivalencia": "una caminata de más de dos horas, derecho hacia abajo (a paso de 5 km/h, el mismo del piloto)"
+    "equivalencia": "unas dos horas a pie, derecho hacia abajo (a paso de 4,0 a 5,9 km/h da entre ≈ 1,9 y ≈ 2,7 h)"
    }
   },
   {

@@ -17,7 +17,7 @@
  "pregunta_abierta": "How deep does the ocean actually go?",
  "en_juego": "Tin apuesta en cada parada que el fondo ya está cerca; la regla de profundidad lo corrige, hasta que deja de apostar.",
  "corazon": "El océano deja de ser un número cuando ves lo chica que es la parte con luz y lo poco que alguien ha visto del resto.",
- "pago": "Casi once kilómetros: una caminata de más de dos horas derecho hacia abajo, y aun así un solo punto de un mapa casi en blanco.",
+ "pago": "Casi once kilómetros: unas dos horas a pie derecho hacia abajo, y aun así un solo punto de un mapa casi en blanco.",
  "duracion_objetivo": {
   "fotogramas": 2489,
   "segundos": 83.0,
@@ -241,7 +241,7 @@
    "n": 2,
    "fotogramas": [
     222,
-    565
+    558
    ],
    "fotogramas_estado": "estimado: lo fija la toma",
    "parada": "1 · ≈ 200 m · se acaba la luz útil",
@@ -255,12 +255,12 @@
    "voz": [
     {
      "quien": "tan",
-     "texto": "Here the sunlight gives out. Nothing can grow on it below this line.",
+     "texto": "Here the sunlight fades. Below this line, nothing can grow on it.",
      "estilo": "clear, matter-of-fact",
      "banco": "VOZ-E04-3",
      "linea": 3,
      "f_voz_estimado": 262,
-     "dura_f_estimado": 88
+     "dura_f_estimado": 81
     },
     {
      "quien": "tin",
@@ -268,7 +268,7 @@
      "estilo": "hopeful, breezy",
      "banco": "VOZ-E04-3",
      "linea": 4,
-     "f_voz_estimado": 366,
+     "f_voz_estimado": 359,
      "dura_f_estimado": 67
     },
     {
@@ -277,7 +277,7 @@
      "estilo": "dry, amused",
      "banco": "VOZ-E04-3",
      "linea": 5,
-     "f_voz_estimado": 447,
+     "f_voz_estimado": 440,
      "dura_f_estimado": 88
     }
    ],
@@ -301,7 +301,7 @@
     "A16",
     "A18"
    ],
-   "imagen_dice": "El azul se apaga a la vista dentro del plano. En la regla, la zona con luz es una rayita arriba: tan chica como es. El marcador de Tin y Tan casi no se ha movido.",
+   "imagen_dice": "El azul se apaga a la vista dentro del plano. En la regla, la zona con luz útil es una rayita arriba: tan chica como es. El marcador de Tin y Tan casi no se ha movido.",
    "dato": {
     "cifra": "≈ 200 m (marca de la regla)",
     "equivalencia": "menos del dos por ciento del camino hasta el fondo: una rayita en la regla"
@@ -315,8 +315,8 @@
   {
    "n": 3,
    "fotogramas": [
-    565,
-    868
+    558,
+    861
    ],
    "fotogramas_estado": "estimado: lo fija la toma",
    "parada": "2 · ≈ 1 000 m · oscuridad total y frío",
@@ -334,7 +334,7 @@
      "estilo": "hushed, impressed",
      "banco": "VOZ-E05-3",
      "linea": 6,
-     "f_voz_estimado": 625,
+     "f_voz_estimado": 618,
      "dura_f_estimado": 81
     },
     {
@@ -343,7 +343,7 @@
      "estilo": "low, steady",
      "banco": "VOZ-E05-3",
      "linea": 7,
-     "f_voz_estimado": 724,
+     "f_voz_estimado": 717,
      "dura_f_estimado": 108
     }
    ],
@@ -380,8 +380,8 @@
   {
    "n": 4,
    "fotogramas": [
-    868,
-    1161
+    861,
+    1154
    ],
    "fotogramas_estado": "estimado: lo fija la toma",
    "parada": "3 · ≈ 4 000 m · empieza el abismo; presión",
@@ -399,7 +399,7 @@
      "estilo": "strained, comic",
      "banco": "VOZ-E03-3",
      "linea": 8,
-     "f_voz_estimado": 918,
+     "f_voz_estimado": 911,
      "dura_f_estimado": 74
     },
     {
@@ -408,7 +408,7 @@
      "estilo": "gentle, matter-of-fact",
      "banco": "VOZ-E03-3",
      "linea": 9,
-     "f_voz_estimado": 1006,
+     "f_voz_estimado": 999,
      "dura_f_estimado": 115
     }
    ],
@@ -445,8 +445,8 @@
   {
    "n": 5,
    "fotogramas": [
-    1161,
-    1436
+    1154,
+    1429
    ],
    "fotogramas_estado": "estimado: lo fija la toma",
    "parada": "4 · ≈ 6 000 m · zona hadal",
@@ -464,7 +464,7 @@
      "estilo": "quiet, reverent",
      "banco": "VOZ-E10-4",
      "linea": 10,
-     "f_voz_estimado": 1221,
+     "f_voz_estimado": 1214,
      "dura_f_estimado": 81
     },
     {
@@ -473,7 +473,7 @@
      "estilo": "humbled, small",
      "banco": "VOZ-E10-4",
      "linea": 11,
-     "f_voz_estimado": 1326,
+     "f_voz_estimado": 1319,
      "dura_f_estimado": 74
     }
    ],
@@ -508,8 +508,8 @@
   {
    "n": 6,
    "fotogramas": [
-    1436,
-    1616
+    1429,
+    1609
    ],
    "fotogramas_estado": "estimado: lo fija la toma",
    "parada": "caída · de ≈ 6 000 a ≈ 10 900 m · sin voz",
@@ -552,12 +552,12 @@
   {
    "n": 7,
    "fotogramas": [
-    1616,
+    1609,
     1879
    ],
    "fotogramas_estado": "estimado: lo fija la toma",
    "parada": "5 · ≈ 10 935 m · Abismo Challenger",
-   "comunica": "Este es el punto más hondo que alguien ha medido: casi once kilómetros; de las olas hasta aquí hay más de dos horas de caminata derecho hacia abajo.",
+   "comunica": "Este es el punto más hondo que alguien ha medido: casi once kilómetros; de las olas hasta aquí hay unas dos horas a pie, derecho hacia abajo.",
    "paso": "Se contesta la pregunta abierta; quietud",
    "va_ganando": "los dos y el público",
    "emocion": "E05",
@@ -567,12 +567,12 @@
    "voz": [
     {
      "quien": "tan",
-     "texto": "Challenger Deep, the deepest point ever measured: almost eleven kilometers, over two hours' walk straight down.",
+     "texto": "Challenger Deep, the deepest point ever measured: almost eleven kilometers, about two hours on foot, straight down.",
      "estilo": "whispered, awed",
      "banco": "VOZ-E05-5",
      "linea": 12,
-     "f_voz_estimado": 1661,
-     "dura_f_estimado": 108
+     "f_voz_estimado": 1654,
+     "dura_f_estimado": 115
     }
    ],
    "sonido": {
@@ -599,13 +599,13 @@
    "imagen_dice": "Fondo plano, el círculo de luz y nada más. La cifra protagonista aparece una sola vez: ≈ 10 935 m. En la regla, la rayita de luz de arriba se ve desde aquí tan lejos como está.",
    "dato": {
     "cifra": "≈ 10 935 m (la única cifra protagonista, en pantalla y dicha como «almost eleven kilometers»)",
-    "equivalencia": "una caminata de más de dos horas, derecho hacia abajo (a paso de 5 km/h, el mismo del piloto)"
+    "equivalencia": "unas dos horas a pie, derecho hacia abajo (a paso de 4,0 a 5,9 km/h da entre ≈ 1,9 y ≈ 2,7 h)"
    },
    "medida": {
     "produccion": "una sola línea y después 3 s de silencio de voz escritos; la cifra entra con la línea 12 y es la única fuera de la regla; el sedimento no tapa a nadie",
     "publico": "retención del tramo y repeticiones"
    },
-   "fundamento": "E05, intensidad 5, precedida de un tramo que frena (manual/15). Hecho 5; la caminata es cuenta del Generador (10,935 km ÷ 5 km/h ≈ 2,2 h). La presión del fondo va solo en la descripción. Hipótesis."
+   "fundamento": "E05, intensidad 5, precedida de un tramo que frena (manual/15). Hecho 5; la caminata es cuenta del Generador y del Motor (10,935 km a 4,0–5,9 km/h: ≈ 1,9 a ≈ 2,7 h; se dice «about two hours»). La presión del fondo va solo en la descripción. Hipótesis."
   },
   {
    "n": 8,

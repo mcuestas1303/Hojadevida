@@ -65,8 +65,10 @@ Las cifras están en `estadisticas/datos/` y no se suben; aquí van en palabras.
 | Cada parada se sostiene sola; dos recortes previstos | El feed de Shorts es la única vía medida; en el piloto dos recortes no se sostenían solos |
 | Fotogramas estimados por palabras en la partitura | El validador los exige; los fija la toma de voz |
 | Sin guiños de fondo | La orden no los pide |
+| «Fades» y no «gives out» en la línea 3; «about two hours on foot» en la línea 12 | Correcciones del Motor (2026-12-09): a 200 m se acaba la luz útil, no toda; el paso al caminar es un rango y «más de dos horas» no aguantaba el extremo rápido |
+| La pieza conserva 10 tramos, 7 paradas y el plano final de 207 fotogramas | Instrucción de forma del Motor (2026-12-09) |
 
 ## Pendiente de otros
 
-- Motor: medir el título; asignar código a los recortes; decir si la orden suma alguna instrucción de forma para esta pieza.
+- Motor: leer Trends para el título (la oferta ya la midió: provisional); asignar código a los recortes.
 - Producción: archivo de acciones, voz, animática para el visto del dueño, pintado y controles.
