@@ -1,17 +1,15 @@
 01 · Tin (cocky, bright): How deep can the ocean be? I can see the bottom from here!
-02 · Tan (absorbed, dry): Then show me. I'm trying to map it.
-03 · Tin (eager, loud): Right down there! Just follow my finger, it's...
-04 · Tan (flat, stunned): That was my only pencil, Tin.
-05 · Tin (hopeful, breezy): It's getting dark. So this is the bottom, right?
-06 · Tan (dry, patient): That's just where the sunlight fades. Less than two percent of the way.
-07 · Tin (panicked whisper): I lost it! It's pitch black down here.
-08 · Tan (low, steady): No sunlight ever reaches this deep. Lucky I drew a lantern.
-09 · Tin (strained, comic): Why does it feel like the whole ocean is sitting on me?
-10 · Tan (squeezed, matter-of-fact): Because it is. It presses about four hundred times harder than air.
-11 · Tan (quiet, wry): This zone is named after Hades. Of course it fell in here.
-12 · Tin (humbled, small): And we're barely past halfway. I'm done guessing.
-13 · Tin (breathless, thrilled): There! Standing straight up, at the very bottom!
-14 · Tan (whispered, awed): It found the deepest point ever measured. Almost eleven kilometers, about two hours on foot, straight down.
-15 · Tin (quiet, honest): That's all we can see? One little spot?
-16 · Tan (soft, wondering): One spot. Less than a third of the seafloor has ever been mapped in detail.
-17 · Tan (warm, resolved): Subscribe. There's a whole lot of map left to draw.
+02 · Tan (flat, stunned): My pencil! I was mapping the seafloor with that, Tin.
+03 · Tin (hopeful, breezy): It's getting dark. So this is the bottom, right?
+04 · Tan (dry, patient): That's just where the sunlight fades. Less than two percent of the way.
+05 · Tin (panicked whisper): I lost it! It's pitch black down here.
+06 · Tan (low, steady): No sunlight ever reaches this deep. Lucky I drew a lantern.
+07 · Tin (strained, comic): Why does it feel like the whole ocean is sitting on me?
+08 · Tan (squeezed, matter-of-fact): Because it is. It presses about four hundred times harder than air.
+09 · Tan (quiet, wry): This zone is named after Hades. Of course it fell in here.
+10 · Tin (humbled, small): And we're barely past halfway. I'm done guessing.
+11 · Tin (breathless, thrilled): There! Standing straight up, at the very bottom!
+12 · Tan (whispered, awed): It found the deepest point ever measured. Almost eleven kilometers, about two hours on foot, straight down.
+13 · Tin (quiet, honest): That's all we can see? One little spot?
+14 · Tan (soft, wondering): One spot. Less than a third of the seafloor has ever been mapped in detail.
+15 · Tan (warm, resolved): Subscribe. There's a whole lot of map left to draw.

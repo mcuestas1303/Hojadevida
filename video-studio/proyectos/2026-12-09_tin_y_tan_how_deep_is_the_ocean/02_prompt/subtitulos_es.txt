@@ -1,17 +1,15 @@
 01 · ¿Qué tan hondo puede ser el océano? ¡Desde aquí veo el fondo!
-02 · Muéstrame, entonces. Estoy tratando de dibujar su mapa.
-03 · ¡Ahí abajo! Solo sigue mi dedo, está…
-04 · Ese era mi único lápiz, Tin.
-05 · Está oscureciendo. Entonces este es el fondo, ¿verdad?
-06 · Aquí apenas se apaga la luz del sol. Menos del dos por ciento del camino.
-07 · ¡Lo perdí! Aquí abajo está negro del todo.
-08 · La luz del sol nunca llega hasta aquí. Qué suerte que dibujé un farol.
-09 · ¿Por qué siento que el océano entero se me sienta encima?
-10 · Porque es así. Aprieta unas cuatrocientas veces más que el aire.
-11 · Esta zona lleva el nombre de Hades. Claro que tenía que caer aquí.
-12 · Y apenas pasamos la mitad. Ya no adivino más.
-13 · ¡Ahí! ¡Parado derechito, en el fondo de todo!
-14 · Encontró el punto más hondo que se ha medido. Casi once kilómetros, unas dos horas a pie, derecho hacia abajo.
-15 · ¿Eso es todo lo que se ve? ¿Un solo puntito?
-16 · Un solo punto. Menos de un tercio del fondo del mar se ha cartografiado en detalle.
-17 · Suscríbete. Queda muchísimo mapa por dibujar.
+02 · ¡Mi lápiz! Con eso estaba dibujando el mapa del fondo, Tin.
+03 · Está oscureciendo. Entonces este es el fondo, ¿verdad?
+04 · Aquí apenas se apaga la luz del sol. Menos del dos por ciento del camino.
+05 · ¡Lo perdí! Aquí abajo está negro del todo.
+06 · La luz del sol nunca llega hasta aquí. Qué suerte que dibujé un farol.
+07 · ¿Por qué siento que el océano entero se me sienta encima?
+08 · Porque es así. Aprieta unas cuatrocientas veces más que el aire.
+09 · Esta zona lleva el nombre de Hades. Claro que tenía que caer aquí.
+10 · Y apenas pasamos la mitad. Ya no adivino más.
+11 · ¡Ahí! ¡Parado derechito, en el fondo de todo!
+12 · Encontró el punto más hondo que se ha medido. Casi once kilómetros, unas dos horas a pie, derecho hacia abajo.
+13 · ¿Eso es todo lo que se ve? ¿Un solo puntito?
+14 · Un solo punto. Menos de un tercio del fondo del mar se ha cartografiado en detalle.
+15 · Suscríbete. Queda muchísimo mapa por dibujar.

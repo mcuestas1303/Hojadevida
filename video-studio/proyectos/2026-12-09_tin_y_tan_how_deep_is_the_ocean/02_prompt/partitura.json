@@ -11,9 +11,9 @@
  "tiempos": {
   "estado": "estimados",
   "fuente": "estimación del Generador a 3,0 palabras por segundo dentro de la línea, el paso medido en la toma 2",
-  "nota": "Partitura por parada y por paso del círculo. TEXTO EN REVISIÓN: los fotogramas son estimados y los fija la toma nueva, que necesita el sí del dueño y la pide el Motor. Producción ancla las acciones a los números de línea.",
-  "palabras": 178,
-  "lineas": 17
+  "nota": "Partitura por parada y por paso del círculo. TEXTO FINAL: los fotogramas son estimados y los fija la toma nueva, que necesita el sí del dueño y la pide el Motor. Producción ancla las acciones a los números de línea.",
+  "palabras": 166,
+  "lineas": 15
  },
  "metodo_de_historia": "comercial/2026-12-10_metodo_circulo_de_historias.md",
  "circulo": [
@@ -79,8 +79,8 @@
  "corazon": "El océano deja de ser un número cuando ves lo chica que es la parte con luz y lo poco que alguien ha visto del resto.",
  "pago": "El lápiz aparece en el punto más hondo que se ha medido, y con él en la mano el mapa de Tan sale casi en blanco.",
  "duracion_objetivo": {
-  "fotogramas": 3020,
-  "segundos": 100.7,
+  "fotogramas": 2842,
+  "segundos": 94.7,
   "tolerancia_s": [
    80,
    105
@@ -92,45 +92,51 @@
    "parada": "0 · superficie · 0 m",
    "tramo": 1,
    "lineas": [
-    1,
-    2
+    1
    ]
   },
   {
    "parada": "0 · superficie · 0 m",
    "tramo": 2,
    "lineas": [
-    3,
-    4
+    2
    ]
   },
   {
    "parada": "1 · ≈ 200 m · se acaba la luz útil",
    "tramo": 3,
    "lineas": [
-    5,
-    6
+    3,
+    4
    ]
   },
   {
    "parada": "2 · ≈ 1 000 m · oscuridad total y frío",
    "tramo": 4,
    "lineas": [
-    7,
-    8
+    5,
+    6
    ]
   },
   {
    "parada": "3 · ≈ 4 000 m · empieza el abismo; presión",
    "tramo": 5,
    "lineas": [
-    9,
-    10
+    7,
+    8
    ]
   },
   {
    "parada": "4 · ≈ 6 000 m · zona hadal",
    "tramo": 6,
+   "lineas": [
+    9,
+    10
+   ]
+  },
+  {
+   "parada": "5 · ≈ 10 935 m · Abismo Challenger",
+   "tramo": 7,
    "lineas": [
     11,
     12
@@ -138,7 +144,7 @@
   },
   {
    "parada": "5 · ≈ 10 935 m · Abismo Challenger",
-   "tramo": 7,
+   "tramo": 8,
    "lineas": [
     13,
     14
@@ -146,17 +152,9 @@
   },
   {
    "parada": "5 · ≈ 10 935 m · Abismo Challenger",
-   "tramo": 8,
-   "lineas": [
-    15,
-    16
-   ]
-  },
-  {
-   "parada": "5 · ≈ 10 935 m · Abismo Challenger",
    "tramo": 9,
    "lineas": [
-    17
+    15
    ]
   },
   {
@@ -167,8 +165,8 @@
  ],
  "cruce_de_tecnica": {
   "tramo": 8,
-  "despues_de_linea": 16,
-  "f_previsto": 2603,
+  "despues_de_linea": 14,
+  "f_previsto": 2425,
   "como": "doblez de la hoja de derecha a izquierda, sin luz ni destello; del mundo real con cartón al cuaderno dibujado ya aprobado en el piloto"
  },
  "regla_de_profundidad": "Siempre en pantalla, a la derecha, lineal de 0 a ≈ 10 935 m; la zona con luz mide ≈ 1,8 % del largo; un marcador muestra dónde van ellos y otro, más abajo, dónde va el lápiz; el fondo está dibujado desde el primer segundo.",
@@ -215,7 +213,7 @@
    ],
    "lineas": [
     1,
-    6
+    4
    ],
    "estado": "previsto",
    "se_sostiene_solo": "sí: presume, pierde el lápiz y cierra con «menos del dos por ciento del camino»; deja abierto si lo alcanzan"
@@ -229,8 +227,8 @@
     10
    ],
    "lineas": [
-    13,
-    17
+    11,
+    15
    ],
    "estado": "previsto",
    "se_sostiene_solo": "sí con la imagen: se ve el lápiz clavado, se nombra el lugar y remata el mapa casi vacío"
@@ -241,17 +239,17 @@
    "n": 1,
    "fotogramas": [
     0,
-    268
+    150
    ],
    "fotogramas_estado": "estimado; lo fija la toma nueva",
    "paso_del_circulo": "1 · Tú",
    "parada": "0 · superficie · 0 m",
-   "comunica": "Cada uno en su sitio: Tan empieza un mapa del fondo del mar y Tin asegura que el fondo se ve desde arriba.",
-   "paso": "Paso 1 del círculo (Tú): se ve cómo es cada uno antes de que pase nada",
+   "comunica": "Cada uno en su sitio: Tan dibuja un mapa del fondo del mar y Tin asegura que el fondo se ve desde arriba.",
+   "paso": "Paso 1 del círculo (Tú): se ve cómo es cada uno, en una sola línea",
    "va_ganando": "Tin (cree)",
    "emocion": "E09",
    "intensidad": 3,
-   "ritmo": "sostiene",
+   "ritmo": "acelera",
    "golpes_10s": 4,
    "voz": [
     {
@@ -262,15 +260,6 @@
      "linea": 1,
      "f_voz": 14,
      "dura_f": 130
-    },
-    {
-     "quien": "tan",
-     "texto": "Then show me. I'm trying to map it.",
-     "estilo": "absorbed, dry",
-     "banco": "VOZ-E09-3",
-     "linea": 2,
-     "f_voz": 158,
-     "dura_f": 80
     }
    ],
    "sonido": {
@@ -284,7 +273,7 @@
     "silencio_s": 0,
     "nota": "percusión del canal, abierta y sin resolver; agua en superficie"
    },
-   "gesto": "El lápiz bumerán baja del cielo y Tan lo atrapa; sin levantar la vista se pone a dibujar en su hoja, sentado al borde del agua. Tin, de pie, hace visera con la mano y mira hacia abajo, hinchado de seguridad.",
+   "gesto": "El lápiz bumerán baja del cielo y Tan lo atrapa; sin levantar la vista se pone a dibujar en su hoja, sentado al borde del agua. Tin, de pie, hace visera con la mano, mira hacia abajo hinchado de seguridad y, al decir «from here», arranca a señalar con todo el brazo.",
    "gesto_banco": "lo elige Producción del banco de poses y de la biblioteca de acciones (E3); aquí va la intención",
    "sujeto_alto_pct": 50,
    "tecnica": "real con cartón encima",
@@ -292,28 +281,28 @@
     "A16",
     "A18"
    ],
-   "imagen_dice": "Plano medio sobre la línea del agua, luz plena: ESTE ENCUADRE VUELVE EN EL TRAMO 10. En la hoja de Tan se ve el arranque de un mapa y, en una esquina, un farolito ya dibujado. La regla de profundidad está entera a la derecha desde el primer segundo, con el fondo dibujado abajo y lejísimos: el público ve lo que Tin no.",
+   "imagen_dice": "Plano medio sobre la línea del agua, luz plena: ESTE ENCUADRE VUELVE EN EL TRAMO 10. La hoja de Tan se lee de un vistazo como un mapa del fondo recién empezado (la voz no lo dice: lo dice la imagen), con un farolito ya dibujado en una esquina. La regla de profundidad está entera a la derecha desde el primer segundo, con el fondo dibujado abajo y lejísimos: el público ve lo que Tin no.",
    "dato": {
     "cifra": "0 m",
     "equivalencia": "la regla entera a la vista: todo el camino cabe en la pantalla y la superficie es el borde de arriba"
    },
    "medida": {
-    "produccion": "la pregunta se oye antes del segundo 5; la regla está en cuadro desde el fotograma 8; el farolito de la hoja se distingue",
-    "publico": "quién sigue a los 5 s y a los 30 s"
+    "produccion": "la pregunta se oye antes del segundo 5; la regla está en cuadro desde el fotograma 8; la hoja se reconoce como mapa sin texto y el farolito se distingue",
+    "publico": "quién sigue a los 5 s"
    },
    "fundamento": "E09 (manual/15): la pregunta que el público ya se hizo, dicha por quien cree tener la respuesta; el público ve en la regla que se equivoca. Hipótesis."
   },
   {
    "n": 2,
    "fotogramas": [
-    268,
-    528
+    150,
+    350
    ],
    "fotogramas_estado": "estimado; lo fija la toma nueva",
    "paso_del_circulo": "2 · Necesidad",
    "parada": "0 · superficie · 0 m",
-   "comunica": "Por demostrar que ve el fondo, Tin le tumba el lápiz a Tan. El lápiz se hunde: hay que ir por él.",
-   "paso": "Paso 2 (Necesidad): se pierde algo concreto, a la vista",
+   "comunica": "Por señalar el fondo, Tin le tumba el lápiz a Tan. El lápiz se hunde antes del segundo 5: hay que ir por él.",
+   "paso": "Paso 2 (Necesidad): se pierde algo concreto, a la vista, en el arranque",
    "va_ganando": "el océano",
    "emocion": "E04",
    "intensidad": 4,
@@ -321,22 +310,13 @@
    "golpes_10s": 5,
    "voz": [
     {
-     "quien": "tin",
-     "texto": "Right down there! Just follow my finger, it's...",
-     "estilo": "eager, loud",
-     "banco": "VOZ-E04-4",
-     "linea": 3,
-     "f_voz": 288,
-     "dura_f": 80
-    },
-    {
      "quien": "tan",
-     "texto": "That was my only pencil, Tin.",
+     "texto": "My pencil! I was mapping the seafloor with that, Tin.",
      "estilo": "flat, stunned",
      "banco": "VOZ-E04-4",
-     "linea": 4,
-     "f_voz": 428,
-     "dura_f": 60
+     "linea": 2,
+     "f_voz": 210,
+     "dura_f": 100
     }
    ],
    "sonido": {
@@ -350,7 +330,7 @@
     "silencio_s": 2.0,
     "nota": "la percusión se corta en seco al caer el lápiz; queda el agua"
    },
-   "gesto": "Tin señala hacia abajo con todo el brazo y, sin querer, le pega en el codo a Tan: el lápiz salta de su mano y cae al agua (Tin nunca lo agarra). Los dos lo miran hundirse. Tan mira su mano vacía y después a Tin. Tin traga saliva y se tira primero; Tan guarda la hoja y se tira detrás.",
+   "gesto": "El brazo de Tin, al señalar, le pega en el codo a Tan: el lápiz salta de su mano y cae al agua (Tin nunca lo agarra). Los dos lo miran hundirse. Tan mira su mano vacía, la hoja a medio dibujar y después a Tin. Tin traga saliva y se tira primero; Tan guarda la hoja y se tira detrás.",
    "gesto_banco": "lo elige Producción del banco de poses y de la biblioteca de acciones (E3); aquí va la intención",
    "sujeto_alto_pct": 45,
    "tecnica": "real con cartón encima",
@@ -360,22 +340,22 @@
     "A16",
     "A18"
    ],
-   "imagen_dice": "El lápiz cruza la línea del agua y baja derecho, pegado a la regla: desde aquí el lápiz es el marcador de la regla, siempre más abajo que ellos. La mano vacía de Tan, en primer plano un instante.",
+   "imagen_dice": "El lápiz cruza la línea del agua en el corte de tramo (segundo 5) y baja derecho, pegado a la regla: desde aquí el lápiz es el segundo marcador de la regla, siempre más abajo que ellos. La mano vacía de Tan y el mapa sin terminar, en primer plano un instante.",
    "dato": {
     "cifra": "0 m",
     "equivalencia": "el lápiz empieza a bajar por la regla y ellos se quedan arriba"
    },
    "medida": {
-    "produccion": "el golpe es de codo, sin daño; el lápiz no pasa por la mano de Tin; se le ve hundirse 2 s completos antes de la línea 4",
+    "produccion": "el lápiz toca el agua antes del segundo 5,5; el golpe es de codo, sin daño; el lápiz no pasa por la mano de Tin; se le ve hundirse 2 s completos antes de la línea 2",
     "publico": "quién sigue a los 15 s"
    },
-   "fundamento": "E04 (manual/15): lo que se esperaba (que Tin señalara) termina en otra cosa, a la vista. Regla 2 del método del círculo: la necesidad es un objeto. Hipótesis."
+   "fundamento": "E04 (manual/15): lo que se esperaba (que Tin señalara) termina en otra cosa, a la vista. Regla 2 del método del círculo: la necesidad es un objeto; el Motor pidió que se vea en el arranque. Hipótesis."
   },
   {
    "n": 3,
    "fotogramas": [
-    528,
-    832
+    350,
+    654
    ],
    "fotogramas_estado": "estimado; lo fija la toma nueva",
    "paso_del_circulo": "3 · Ir",
@@ -393,8 +373,8 @@
      "texto": "It's getting dark. So this is the bottom, right?",
      "estilo": "hopeful, breezy",
      "banco": "VOZ-E04-3",
-     "linea": 5,
-     "f_voz": 568,
+     "linea": 3,
+     "f_voz": 390,
      "dura_f": 90
     },
     {
@@ -402,8 +382,8 @@
      "texto": "That's just where the sunlight fades. Less than two percent of the way.",
      "estilo": "dry, patient",
      "banco": "VOZ-E04-3",
-     "linea": 6,
-     "f_voz": 672,
+     "linea": 4,
+     "f_voz": 494,
      "dura_f": 130
     }
    ],
@@ -441,8 +421,8 @@
   {
    "n": 4,
    "fotogramas": [
-    832,
-    1121
+    654,
+    943
    ],
    "fotogramas_estado": "estimado; lo fija la toma nueva",
    "paso_del_circulo": "4 · Buscar",
@@ -460,8 +440,8 @@
      "texto": "I lost it! It's pitch black down here.",
      "estilo": "panicked whisper",
      "banco": "VOZ-E05-3",
-     "linea": 7,
-     "f_voz": 877,
+     "linea": 5,
+     "f_voz": 699,
      "dura_f": 80
     },
     {
@@ -469,8 +449,8 @@
      "texto": "No sunlight ever reaches this deep. Lucky I drew a lantern.",
      "estilo": "low, steady",
      "banco": "VOZ-E05-3",
-     "linea": 8,
-     "f_voz": 975,
+     "linea": 6,
+     "f_voz": 797,
      "dura_f": 110
     }
    ],
@@ -507,8 +487,8 @@
   {
    "n": 5,
    "fotogramas": [
-    1121,
-    1455
+    943,
+    1277
    ],
    "fotogramas_estado": "estimado; lo fija la toma nueva",
    "paso_del_circulo": "4 · Buscar",
@@ -526,8 +506,8 @@
      "texto": "Why does it feel like the whole ocean is sitting on me?",
      "estilo": "strained, comic",
      "banco": "VOZ-E03-3",
-     "linea": 9,
-     "f_voz": 1161,
+     "linea": 7,
+     "f_voz": 983,
      "dura_f": 120
     },
     {
@@ -535,8 +515,8 @@
      "texto": "Because it is. It presses about four hundred times harder than air.",
      "estilo": "squeezed, matter-of-fact",
      "banco": "VOZ-E03-3",
-     "linea": 10,
-     "f_voz": 1295,
+     "linea": 8,
+     "f_voz": 1117,
      "dura_f": 120
     }
    ],
@@ -573,8 +553,8 @@
   {
    "n": 6,
    "fotogramas": [
-    1455,
-    1756
+    1277,
+    1578
    ],
    "fotogramas_estado": "estimado; lo fija la toma nueva",
    "paso_del_circulo": "4 · Buscar",
@@ -592,8 +572,8 @@
      "texto": "This zone is named after Hades. Of course it fell in here.",
      "estilo": "quiet, wry",
      "banco": "VOZ-E10-4",
-     "linea": 11,
-     "f_voz": 1500,
+     "linea": 9,
+     "f_voz": 1322,
      "dura_f": 120
     },
     {
@@ -601,8 +581,8 @@
      "texto": "And we're barely past halfway. I'm done guessing.",
      "estilo": "humbled, small",
      "banco": "VOZ-E10-4",
-     "linea": 12,
-     "f_voz": 1640,
+     "linea": 10,
+     "f_voz": 1462,
      "dura_f": 80
     }
    ],
@@ -637,8 +617,8 @@
   {
    "n": 7,
    "fotogramas": [
-    1756,
-    2218
+    1578,
+    2040
    ],
    "fotogramas_estado": "estimado; lo fija la toma nueva",
    "paso_del_circulo": "5 · Encontrar",
@@ -656,8 +636,8 @@
      "texto": "There! Standing straight up, at the very bottom!",
      "estilo": "breathless, thrilled",
      "banco": "VOZ-E05-5",
-     "linea": 13,
-     "f_voz": 1936,
+     "linea": 11,
+     "f_voz": 1758,
      "dura_f": 80
     },
     {
@@ -665,8 +645,8 @@
      "texto": "It found the deepest point ever measured. Almost eleven kilometers, about two hours on foot, straight down.",
      "estilo": "whispered, awed",
      "banco": "VOZ-E05-5",
-     "linea": 14,
-     "f_voz": 2028,
+     "linea": 12,
+     "f_voz": 1850,
      "dura_f": 170
     }
    ],
@@ -698,7 +678,7 @@
     "equivalencia": "unas dos horas a pie, derecho hacia abajo (a paso de 4,0 a 5,9 km/h da entre ≈ 1,9 y ≈ 2,7 h)"
    },
    "medida": {
-    "produccion": "6 s sin voz al entrar; ninguna criatura, ningún sobresalto, ningún golpe de sonido; la cifra entra con la línea 14 y es la única fuera de la regla; el sedimento no tapa a nadie",
+    "produccion": "6 s sin voz al entrar; ninguna criatura, ningún sobresalto, ningún golpe de sonido; la cifra entra con la línea 12 y es la única fuera de la regla; el sedimento no tapa a nadie",
     "publico": "retención del tramo: es la apuesta del video"
    },
    "fundamento": "Regla del dueño (2026-12-09): «a veces ni hay que hablar». E14 sin amenaza y E05 intensidad 5, precedida de un tramo que frena (manual/15). Hecho 5; la caminata es cuenta del Generador y del Motor («about two hours»). El dato es el hallazgo (regla 1 del método). Hipótesis."
@@ -706,8 +686,8 @@
   {
    "n": 8,
    "fotogramas": [
-    2218,
-    2623
+    2040,
+    2445
    ],
    "fotogramas_estado": "estimado; lo fija la toma nueva",
    "paso_del_circulo": "6 · Pagar el precio",
@@ -725,8 +705,8 @@
      "texto": "That's all we can see? One little spot?",
      "estilo": "quiet, honest",
      "banco": "VOZ-E05-4",
-     "linea": 15,
-     "f_voz": 2263,
+     "linea": 13,
+     "f_voz": 2085,
      "dura_f": 80
     },
     {
@@ -734,8 +714,8 @@
      "texto": "One spot. Less than a third of the seafloor has ever been mapped in detail.",
      "estilo": "soft, wondering",
      "banco": "VOZ-E05-4",
-     "linea": 16,
-     "f_voz": 2363,
+     "linea": 14,
+     "f_voz": 2185,
      "dura_f": 150
     }
    ],
@@ -772,8 +752,8 @@
   {
    "n": 9,
    "fotogramas": [
-    2623,
-    2813
+    2445,
+    2635
    ],
    "fotogramas_estado": "estimado; lo fija la toma nueva",
    "paso_del_circulo": "7 · Volver",
@@ -791,8 +771,8 @@
      "texto": "Subscribe. There's a whole lot of map left to draw.",
      "estilo": "warm, resolved",
      "banco": "VOZ-E33-3",
-     "linea": 17,
-     "f_voz": 2653,
+     "linea": 15,
+     "f_voz": 2475,
      "dura_f": 100
     }
    ],
@@ -828,8 +808,8 @@
   {
    "n": 10,
    "fotogramas": [
-    2813,
-    3020
+    2635,
+    2842
    ],
    "fotogramas_estado": "estimado; lo fija la toma nueva",
    "paso_del_circulo": "8 · Cambiar",

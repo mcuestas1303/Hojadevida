@@ -25,7 +25,7 @@ está en `partitura_emocional.md`; aquí va lo que la justifica. Las secciones d
 | Paso 8 · Cambiar | 10 | Asombro sereno | El encuadre del principio; Tin mira hacia abajo y calla |
 
 - **Cierre que empalma con el inicio:** el lápiz sube al final y baja al principio.
-- **Llamado a la acción:** uno, en la línea 17 (Tan).
+- **Llamado a la acción:** uno, en la línea 15 (Tan).
 
 ## 3. Fotografía (intención; la baja el director de fotografía)
 
