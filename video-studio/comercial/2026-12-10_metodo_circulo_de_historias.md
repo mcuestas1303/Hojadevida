@@ -1,0 +1,51 @@
+# Método de historia: el círculo de ocho pasos · v1.0 · 2026-12-10
+
+**De dónde sale.** Nota del dueño a Keter (2026-12-10), textual: «Necesito que el creador tenga este método en la
+creación de historias tanto de reel como de posicionamiento como de videos de youtube». Y al Motor: «cada parte del
+metodo podria ser parte del metodo por capitulo o por partes del video para producirlo». El método es el círculo de
+historias de Dan Harmon. Lo que sigue es **lectura del Motor (interpretación, no cita)**; no está probado en el canal.
+
+**Por qué hace falta.** La animática de TIN-EN-L-002 tenía datos correctos, buena voz y un costo bajo, y el dueño la
+encontró aburrida. Era una lista que baja: nadie quería nada, nada costaba nada y nadie cambiaba.
+
+## 1. Los ocho pasos
+
+| Paso | Nombre | Qué tiene que pasar en pantalla | Mitad |
+|---|---|---|---|
+| 1 | Tú | Alguien en su sitio cómodo, y se ve cómo es | Orden |
+| 2 | Necesidad | Quiere o pierde algo concreto, que se ve | Orden |
+| 3 | Ir | Cruza a un lugar que no conoce | Cruce |
+| 4 | Buscar | Se adapta: prueba, falla, aprende las reglas del lugar | Caos |
+| 5 | Encontrar | Consigue lo que quería | Caos |
+| 6 | Pagar el precio | Conseguirlo le cuesta algo | Caos |
+| 7 | Volver | Regresa al sitio del principio | Cruce |
+| 8 | Cambiar | Ya no es el mismo: se ve la diferencia con el paso 1 | Orden |
+
+## 2. Reglas de uso en el estudio
+
+1. **El hecho es el obstáculo o el hallazgo, nunca el relleno.** Cada dato verificado entra porque le estorba al
+   personaje, lo ayuda o lo cambia. Un dato que solo se dice, se quita o va a la descripción.
+2. **La necesidad se ve.** Es un objeto, un lugar o una apuesta con consecuencia; no una curiosidad («¿qué tan hondo
+   es?» no es una necesidad).
+3. **El precio es real dentro del cuento** y no asusta: se pierde algo, se rompe algo, se queda algo atrás.
+4. **El paso 8 se compara con el paso 1 con la misma imagen** (mismo encuadre, otra actitud). Ahí está el cierre.
+5. **No es otra plantilla.** El círculo ordena la historia; la forma del video (el viaje, sin palabras, la apuesta…)
+   se sigue eligiendo por el hecho. Hay pasos que duran dos segundos y pasos sin voz.
+6. **Cada paso es una parte de producción:** tiene su tramo o tramos, su animática y su pintado. Se revisa y se
+   aprueba por pasos; lo ya aprobado no se rehace.
+7. **Prueba de interés antes de la animática**, que el Motor contesta por escrito en la orden: ¿quién quiere qué?,
+   ¿qué se lo impide?, ¿qué le cuesta?, ¿qué cambió? Si una queda en blanco, no se ordena.
+
+## 3. Tamaños
+
+| Pieza | Cómo entra el círculo |
+|---|---|
+| Reel o Short (15 a 40 s) | Los ocho pasos comprimidos: 1 y 2 en el gancho (≤ 3 s), 3 a 6 en el cuerpo, 7 y 8 en un solo gesto final |
+| Video de posicionamiento | Los ocho pasos, con el paso 4 corto y el 8 enlazado a la marca |
+| YouTube largo | Los ocho pasos como capítulos; el paso 4 es el más largo y puede tener varias paradas |
+
+## 4. Quién hace qué
+
+- **Motor:** escribe en la orden el círculo de la pieza (un renglón por paso) y la prueba de interés.
+- **Generador:** escribe partitura y voz sobre ese círculo; puede objetarlo antes de escribir.
+- **Producción:** produce por pasos y presenta la animática marcando dónde empieza cada uno.

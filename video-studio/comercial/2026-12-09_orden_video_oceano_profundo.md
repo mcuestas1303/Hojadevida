@@ -1,4 +1,4 @@
-# Orden de video — Tin & Tan · océano profundo («El viaje») · v1.2 · 2026-12-09
+# Orden de video — Tin & Tan · océano profundo («El viaje») · v2.0 · 2026-12-10
 
 > **Estado: autorizada por el dueño para producirse a 0 USD** («Sí, océano profundo» y «Sí, construilo», 2026-12-09).
 > Es la pieza con que se mide el guion por acciones (`comercial/2026-12-09_orden_guion_por_acciones.md`). Publicar es
@@ -96,3 +96,33 @@ Con la pieza medida: si el método sirve para serie; la siguiente pieza va en **
 - Duración: 80 a 105 s (antes 80 a 100). La toma final salió a 152 palabras por minuto (75,0 s de voz), no a las 170
   estimadas; con los silencios escritos la pieza mide ≈ 105 s. Se recortan solo pausas entre líneas habladas; la caída
   sin voz (180 fotogramas) y los 3 s de silencio del fondo no se tocan. La voz no se acelera.
+
+## 10. Historia nueva sobre el círculo de ocho pasos (v2.0, 2026-12-10)
+
+**Por qué.** El dueño vio la animática: «Me parece la voz, la animatica no sigue siendo aburrida». Método:
+`comercial/2026-12-10_metodo_circulo_de_historias.md`. La sección 3 (siete paradas con un dato) queda como lista de
+hechos disponibles; la historia es esta.
+
+**Prueba de interés.** ¿Quién quiere qué? Tan quiere su lápiz, que Tin dejó caer al mar por presumir. ¿Qué se lo
+impide? El océano: se acaba la luz, el frío, el peso del agua, y el lápiz sigue cayendo. ¿Qué le cuesta? A Tin, su
+seguridad: deja de apostar; y al llegar, el lápiz ya no puede dibujar lo que ven. ¿Qué cambió? Tin empezó seguro de
+ver el fondo desde arriba y termina sabiendo que casi nadie lo ha visto.
+
+| Paso | Qué pasa | Hecho que trabaja | Profundidad |
+|---|---|---|---|
+| 1 Tú | Los dos en la superficie; Tan dibuja, Tin presume que ve el fondo | — | 0 m |
+| 2 Necesidad | Tin, por demostrarlo, hace caer el lápiz de Tan. Se hunde. Hay que ir por él | — | 0 m |
+| 3 Ir | Se tiran detrás. El lápiz cae más rápido que ellos | Se acaba la luz útil; menos del 2 % del camino | ≈ 200 m |
+| 4 Buscar | Lo pierden de vista en lo oscuro; Tin deja de adivinar; lo siguen con una luz | Oscuridad total y frío; el peso del agua; la zona con nombre de Hades | ≈ 1.000 a 6.000 m |
+| 5 Encontrar | La caída larga sin voz. El lápiz está clavado en el fondo | El punto más hondo medido; unas dos horas a pie hacia abajo | ≈ 10.935 m |
+| 6 Pagar el precio | Tan lo recoge y quiere dibujar lo que hay alrededor: el mapa sale casi en blanco. Silencio | Menos de un tercio del fondo está cartografiado | fondo |
+| 7 Volver | Tan lanza el lápiz hacia arriba y lo siguen | — | fondo → arriba |
+| 8 Cambiar | Mismo encuadre del paso 1: Tin ya no dice que ve el fondo; mira hacia abajo y calla | — | cierre |
+
+**Se conserva:** hechos y cifras de la hoja de hechos, lo que no se puede decir, sin sustos, voz EN con subtítulos ES,
+80 a 105 s, regla de profundidad en pantalla, exactamente 10 tramos y 7 paradas, plano final de 207 fotogramas y último
+movimiento hacia arriba. **Cambia:** el motivo de bajar, quién lleva cada línea y qué hace cada dato. Las líneas que
+solo dicen un dato se quitan o se vuelven reacción.
+
+**Costo previsto.** Texto nuevo del Generador; una toma de voz nueva, que **necesita el sí del dueño** antes de
+pedirse; animática por pasos. Nada se pinta sin su visto.
