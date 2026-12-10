@@ -1,15 +1,17 @@
-01 · Tan (curious, inviting): How deep does the ocean actually go? Let's take the long way down.
-02 · Tin (cocky, bright): Easy. I can already see the bottom from up here!
-03 · Tan (clear, matter-of-fact): Here the sunlight fades. Below this line, nothing can grow on it.
-04 · Tin (hopeful, breezy): Great! Then we must be almost at the bottom, right?
-05 · Tan (dry, amused): Look at the ruler. That was less than two percent of the way.
-06 · Tin (hushed, impressed): A whole kilometer of water over our heads, and it's pitch black.
-07 · Tan (low, steady): No sunlight ever reaches this deep. And the water is only a few degrees above freezing.
-08 · Tin (strained, comic): Okay, why does everything suddenly feel like it's sitting on me?
-09 · Tan (gentle, matter-of-fact): Because it is. This is the abyss: the water presses about four hundred times harder than air.
-10 · Tan (quiet, reverent): The deepest zone of all is named after Hades: the hadal zone.
-11 · Tin (humbled, small): And the ruler says we're barely past halfway. I'm done guessing.
-12 · Tan (whispered, awed): Challenger Deep, the deepest point ever measured: almost eleven kilometers, about two hours on foot, straight down.
-13 · Tin (proud, relieved): So now we've seen the bottom of the ocean!
-14 · Tan (gentle, wondering): One spot of it. Less than a third of the seafloor has ever been mapped in detail.
-15 · Tin (warm, eager): Subscribe, and we'll go look at the next part together.
+01 · Tin (cocky, bright): How deep can the ocean be? I can see the bottom from here!
+02 · Tan (absorbed, dry): Then show me. I'm trying to map it.
+03 · Tin (eager, loud): Right down there! Just follow my finger, it's...
+04 · Tan (flat, stunned): That was my only pencil, Tin.
+05 · Tin (hopeful, breezy): It's getting dark. So this is the bottom, right?
+06 · Tan (dry, patient): That's just where the sunlight fades. Less than two percent of the way.
+07 · Tin (panicked whisper): I lost it! It's pitch black down here.
+08 · Tan (low, steady): No sunlight ever reaches this deep. Lucky I drew a lantern.
+09 · Tin (strained, comic): Why does it feel like the whole ocean is sitting on me?
+10 · Tan (squeezed, matter-of-fact): Because it is. It presses about four hundred times harder than air.
+11 · Tan (quiet, wry): This zone is named after Hades. Of course it fell in here.
+12 · Tin (humbled, small): And we're barely past halfway. I'm done guessing.
+13 · Tin (breathless, thrilled): There! Standing straight up, at the very bottom!
+14 · Tan (whispered, awed): It found the deepest point ever measured. Almost eleven kilometers, about two hours on foot, straight down.
+15 · Tin (quiet, honest): That's all we can see? One little spot?
+16 · Tan (soft, wondering): One spot. Less than a third of the seafloor has ever been mapped in detail.
+17 · Tan (warm, resolved): Subscribe. There's a whole lot of map left to draw.

@@ -40,14 +40,14 @@ Las cifras están en `estadisticas/datos/` y no se suben; aquí van en palabras.
 ## Estrategia
 
 - A qué umbral del objetivo acerca: horas de reproducción (el largo) y, si se cortan, vistas de Shorts y suscriptores (los recortes).
-- El único cambio grande que se prueba: la forma «El viaje», con menos voz y un tramo sin palabras, contra el piloto (suspenso, voz casi continua). Además mide el guion por acciones.
-- Qué lo confirma: que la retención no caiga en el tramo 6 más que en los vecinos. Qué lo descarta: una caída marcada ahí.
+- El único cambio grande que se prueba (versión 2): la historia ordenada por el círculo de ocho pasos (alguien quiere algo, le cuesta y cambia), sobre la forma «El viaje», contra el piloto (suspenso, voz casi continua). Además mide el guion por acciones.
+- Qué lo confirma: que la retención no caiga en la caída sin voz (arranque del tramo 7) más que en los tramos vecinos. Qué lo descarta: una caída marcada ahí.
 - Lugar en la tanda: segunda pieza; la siguiente va en otra forma del repertorio.
 
 ## Universo
 
 - Hoja y paleta: Tin y Tan como en el piloto; entorno nuevo (océano) y el cuaderno ya aprobado.
-- Conexión que cobra: la caminata como medida y el mismo doblez de hoja. Conexión que siembra: la parte en blanco del mapa (tramo 9, centro de la hoja).
+- Conexión que cobra: la caminata como medida y el mismo doblez de hoja. Conexión que siembra: el mapa casi en blanco que Tan le pasa a Tin en el tramo 10.
 - Control «se entiende solo»: quien no vio el piloto entiende todo; nada depende de él.
 
 ## Decisiones del equipo (Generador, 2026-12-09; se informan, no se preguntan)
@@ -72,3 +72,28 @@ Las cifras están en `estadisticas/datos/` y no se suben; aquí van en palabras.
 
 - Motor: leer Trends para el título (la oferta ya la midió: provisional); asignar código a los recortes.
 - Producción: archivo de acciones, voz, animática para el visto del dueño, pintado y controles.
+
+## Versión 2 (2026-12-10): la historia sobre el círculo de ocho pasos · texto en revisión
+
+**Por qué.** El dueño vio la animática de la versión 1: la voz le parece, la historia le sigue pareciendo aburrida. Pidió
+que las historias se armen con el círculo de ocho pasos (`comercial/2026-12-10_metodo_circulo_de_historias.md`). El
+Motor escribió el círculo de esta pieza en la orden, sección 10 (v2.0). Las estadísticas y la demanda en que se basa
+la pieza son las mismas de arriba: no hay lectura nueva del canal entre una versión y otra.
+
+| Decisión (versión 2) | Por qué |
+|---|---|
+| Se acepta el círculo del Motor sin cambiar el objeto ni el precio | El lápiz es la firma del canal y es la herramienta del mapa: perderlo se ve (regla 2 del método) y recuperarlo no alcanza (regla 3). Otro objeto pediría piezas nuevas |
+| Paso 1 = tramo 1 · 2 = tramo 2 · 3 = tramo 3 · 4 = tramos 4, 5 y 6 · 5 = tramo 7 · 6 = tramo 8 · 7 = tramo 9 · 8 = tramo 10 | Conserva 10 tramos y 7 paradas (superficie, cuatro marcas, fondo y cierre); el paso 4 es el más largo, como pide el método para un largo |
+| 17 líneas y 178 palabras (versión 1: 15 y 190); siete líneas de 6 a 8 palabras | El círculo pide más réplicas cortas (reacciones) y menos texto por línea. A 3,0 palabras por segundo, el paso medido en la toma 2, cada una dura 2 s o más; el validador avisa y no da error. Lo mide Producción en la toma |
+| Tan está dibujando un mapa desde el tramo 1 | Hace que el lápiz importe y que el precio (el mapa casi en blanco) se entienda sin explicarlo |
+| El farol ya está dibujado en la hoja y Tan lo despega en el tramo 4 | Sin lápiz no puede dibujarlo abajo; conserva la pieza y el acento de color de la versión 1 |
+| El lápiz es el segundo marcador de la regla, siempre más abajo que ellos | La persecución se lee en el instrumento que la orden pide tener siempre en pantalla |
+| El lápiz nunca pasa por la mano de Tin: lo tumba de un codazo al señalar | El lápiz es de Tan (firma del canal); el accidente retrata a Tin sin volverlo torpe a propósito |
+| El frío no se dice: Tin tirita; «pocos grados sobre el punto de congelación» sale de la voz | Regla 1 del método: la línea que solo dice un dato se quita. La cifra sigue en la descripción |
+| Sale de la voz «nothing can grow on it» y la cuenta de la caminata queda | Lo primero solo informaba; la caminata es la equivalencia de la única cifra protagonista |
+| La invitación a suscribirse la dice Tan y nace del mapa en blanco | En el paso 8 Tin calla: es su cambio. Sigue siendo una sola invitación |
+| El cruce de técnica sigue siendo uno, por doblez, en el tramo 8; el tramo 10 repite el encuadre del tramo 1 dibujado en cuaderno | A17 pide un cambio de técnica y el método pide la misma imagen al principio y al final: misma composición, otra técnica y otro Tin |
+| Silencios de voz escritos: 2 s (se hunde el lápiz), 6 s (la caída), 3 s (ante el mapa) y el plano final de 207 fotogramas | Orden, sección 10 («la caída larga sin voz», «silencio»); regla del dueño («a veces ni hay que hablar») |
+| Duración estimada ≈ 101 s, con el paso de la toma 2 | Dentro de 80 a 105 s, con poco margen: si la toma nueva sale más lenta se recortan pausas entre líneas, no silencios escritos |
+| No se dice de qué es el suelo del fondo ni se discute si un lápiz flota | Lo primero no está en la hoja de hechos; lo segundo es parte del cuento (es el lápiz bumerán) |
+| Recortes previstos: A (tramos 1 a 3) y B (tramos 7 a 10) | A cierra en «menos del dos por ciento» con el lápiz perdido; B abre con el hallazgo |
