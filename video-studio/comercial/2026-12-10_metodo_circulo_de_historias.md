@@ -49,3 +49,11 @@ encontró aburrida. Era una lista que baja: nadie quería nada, nada costaba nad
 - **Motor:** escribe en la orden el círculo de la pieza (un renglón por paso) y la prueba de interés.
 - **Generador:** escribe partitura y voz sobre ese círculo; puede objetarlo antes de escribir.
 - **Producción:** produce por pasos y presenta la animática marcando dónde empieza cada uno.
+
+## 5. Aportes de Keter (2026-12-10, propuesta suya, sin probar)
+
+- **Prueba rápida:** si al quitar el paso 2 o el paso 6 la historia sigue igual, le falta deseo o le falta costo.
+- **En el paso 4, cada obstáculo termina empujando al siguiente** (una pregunta, un fallo, algo que se escapa).
+- **Reparto del tiempo en un largo, como guía y no como cuenta fija:** pasos 1 y 2, ≈ 10 %; paso 3, ≈ 5 %; paso 4,
+  ≈ 50 %; paso 5, ≈ 10 %; paso 6, ≈ 10 %; pasos 7 y 8, ≈ 15 %. El gancho (paso 2) cae en los primeros 3 s.
+- **En una serie:** cada capítulo es un círculo entero cuyo paso 8 abre el siguiente.
