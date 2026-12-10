@@ -1,9 +1,16 @@
 {
- "id": "t04", "voz": [8, 9], "antes_f": 50, "sujeto_pct": 42,
+ "id": "t04", "voz": [5, 6], "antes_f": 45, "sujeto_pct": 45,
  "acciones": [
-  { "toma": "parada", "en": "voz:8-30", "hasta": "voz:9.fin", "metros": 4000, "reaccion": { "tin": "POS-E08-carga", "tan": "GES-tan-E14-2-erguida" } },
-  { "verbo": "achatarse", "quien": "tin", "desde": "voz:8-10", "hasta": "escena.fin-6", "cuanto": 0.3 },
-  { "verbo": "achatarse", "quien": "tan", "desde": "voz:8", "hasta": "escena.fin-6", "cuanto": 0.15 },
-  { "verbo": "marca", "nombre": "farol_se_achica", "desde": "voz:8", "hasta": "escena.fin" }
+  {"verbo": "marca", "nombre": "paso_4", "desde": "escena", "hasta": "tramo:t07"},
+  {"toma": "parada", "en": "voz:5-20", "hasta": "voz:6.fin", "metros": 1000, "reaccion": {"tan": "GES-tan-E05-5"}},
+  {"verbo": "tantear", "quien": "tin", "desde": "voz:5-20", "hasta": "voz:5.fin"},
+  {"verbo": "temblar", "quien": "tin", "desde": "voz:5+20", "hasta": "voz:5.fin+10"},
+  {"verbo": "marca", "nombre": "lo_pierden_de_vista", "desde": "voz:5-20", "hasta": "voz:6-20"},
+  {"verbo": "pose", "quien": "tan", "en": "voz:6-30", "pose": "GES-tan-E14-2-erguida"},
+  {"verbo": "marca", "nombre": "despega_farol", "desde": "voz:6-36", "hasta": "voz:6-20"},
+  {"verbo": "encender_luz", "quien": "tin", "en": "voz:6-20"},
+  {"verbo": "pose", "quien": "tin", "en": "voz:6", "pose": "GES-tin-E05-5"},
+  {"verbo": "mirar", "quien": "tin", "en": "voz:6+40", "hacia": "abajo", "pose": "GES-tin-E05-5"},
+  {"verbo": "marca", "nombre": "brillo_lejano", "desde": "voz:6+40", "hasta": "escena.fin"}
  ]
 }

@@ -142,6 +142,30 @@ export const VERBOS = {
         const r = c.B.cruce(f, f + d, { xs: a.xs || [5.0, -7.5] }); c.marcas.push({ nombre: 'doblez', f0: f, f1: f + d, pasa: r.pasa }); }); return { fin: f + d }; }, da: ['fin'] },
   marca: { pide: ['nombre', 'desde'], opc: ['hasta'], anclas: ['desde', 'hasta'],          // algo que el motor todavía no dibuja (paredes, mapa, cifra, silencio): queda en las medidas en seco con sus fotogramas, para la animática y la composición
     hace: (c, a) => { c.marcas.push({ nombre: a.nombre, f0: c.F(a.desde), f1: a.hasta != null ? c.F(a.hasta) : null, pendiente: true }); } },
+  // ---- el lápiz suelto (océano v2, 2026-12-10): se le va de la mano a `quien` en `suelta`, toca el agua en `agua` y desde ahí anda por su cuenta.
+  // claves: [[cuándo, metros, y], …]: su profundidad (para la regla) y su altura dibujada desde el suelo; y = null: no se dibuja hasta la clave siguiente.
+  // `recoge`: `quien` lo vuelve a tener en la mano desde ahí (hasta la firma de salida). Deja `medidas.lapiz_cae` (metros por fotograma).
+  lapiz_cae: { pide: ['quien', 'suelta', 'agua', 'claves'], opc: ['recoge', 'x', 'y_agua', 'largo'], anclas: ['suelta', 'agua', 'recoge'], claves: ['claves'], quienes: ['quien'],
+    hace: (c, a) => { const { B } = c, q = a.quien, S = c.F(a.suelta), A = c.F(a.agua), R = a.recoge != null ? c.F(a.recoge) : null, X = a.x ?? 0.5, ya = a.y_agua ?? -0.3, LARGO = a.largo ?? 0.62, v = c.lapizEnMano;
+      if (!v) throw new Error('GUION POR ACCIONES: «lapiz_cae» sin «firma_entrada» antes (nadie lleva el lápiz)');
+      B.lapiz(v.q, 'aF', v.f0, S - 1); c.lapizEnMano = { q, f0: R ?? 1e9, f1: 1e9 };          // la mano lo lleva hasta el golpe; desde `recoge`, otra vez (la firma de salida le pone el final)
+      const K = [[A, 0, ya], ...a.claves.map(k => [c.F(k[0]), k[1], k[2]])]; if (R != null) K.push([R, null, null]); K.sort((x, y) => x[0] - y[0]);
+      K.forEach((k, i) => { if (k[1] == null) k[1] = K[i - 1][1]; });
+      const tramo = f => { let i = -1; K.forEach((k, j) => { if (f >= k[0]) i = j; }); return i; }, mezcla = (i, f, n) => { const p = K[i], s = K[i + 1]; return !s || s[n] == null ? p[n] : p[n] + (s[n] - p[n]) * (f - p[0]) / Math.max(1, s[0] - p[0]); };
+      const yDe = f => { const i = tramo(f); return i < 0 || K[i][2] == null ? null : mezcla(i, f, 2); }, mDe = f => f < S ? null : f < A ? 0 : Math.round(mezcla(tramo(f), f, 1));
+      // de la mano al agua: el mismo lápiz suelto de la firma, que «sale» (se pierde): desde aquí el control no lo pide en ninguna mano
+      const rel = (x, y) => ({ ancla: q, get r() { const h = B.personajes[q].manoMundo; return [(x - h.x) / 0.36, (y - h.y) / 0.36]; } });          // punto fijo del mundo, medido como lo pide lapizSuelto (radios desde la mano; `quien` mira a la derecha)
+      B.lapizSuelto({ f0: S, f1: A, de: q, bez: [{ ancla: q, r: [0.8, 2.4] }, rel(X, c.Y + ya + 1.3)], a: rel(X, c.Y + ya), vueltas: 1.607, sale: true });
+      const im = c.m.lienzo(24, 96, g => { const U = 56, L = 0.95 * U; g.translate(12, 38.4); g.rotate(Math.PI / 2); g.lineCap = 'butt';          // el lápiz de la firma, de punta hacia abajo
+        g.strokeStyle = '#2B2420'; g.lineWidth = 0.26 * U; g.beginPath(); g.moveTo(-0.5 * L, 0); g.lineTo(0.62 * L, 0); g.stroke();
+        g.strokeStyle = '#E8B33B'; g.lineWidth = 0.16 * U; g.beginPath(); g.moveTo(-0.42 * L, 0); g.lineTo(0.5 * L, 0); g.stroke();
+        g.strokeStyle = '#D9583B'; g.beginPath(); g.moveTo(-0.5 * L + 3, 0); g.lineTo(-0.36 * L, 0); g.stroke();
+        g.fillStyle = '#2B2420'; g.beginPath(); g.moveTo(0.5 * L, -0.13 * U); g.lineTo(0.78 * L, 0); g.lineTo(0.5 * L, 0.13 * U); g.closePath(); g.fill(); });
+      B.lamina({ nombre: 'lapiz_suelto', imagen: im, z: -0.3, orden: 6, pos: f => [X, c.Y + (yDe(f) ?? 0)], tam: f => f > A && yDe(f) != null ? LARGO / 4 : 0 });
+      B.gesto(q, S - 4, A + 12); K.forEach((k, i) => { if (i && k[2] != null && K[i - 1][2] == null) B.gesto(q, k[0] - 4, (K[i + 1] || k)[0] + 4); });          // el golpe es el gesto; cada vez que vuelve a verse, lo siguen con la cabeza
+      c.marcas.push({ nombre: 'lapiz_suelta', f0: S, f1: A }, { nombre: 'lapiz_toca_agua', f0: A, f1: A }); if (R != null) c.marcas.push({ nombre: 'lapiz_recoge', f0: R, f1: R });
+      c.alCerrar.push(() => c.HOOK.push([c.N - 1, () => { const metros = []; for (let f = 0; f < c.N; f++) metros.push(mDe(f)); (window.MEDIDAS = window.MEDIDAS || {}).lapiz_cae = { unidad: 'm', quien: q, suelta: S, agua: A, recoge: R, claves: K, metros }; }]));
+      return { agua: A }; }, da: ['agua'] },
   // ---- descenso (forma «el viaje»): la profundidad por fotograma sale de las paradas; el motor no dibuja la regla, deja la medida
   profundidad: { pide: ['en', 'metros'], opc: ['quieto', 'hasta'], anclas: ['en', 'hasta'],          // una parada del descenso: se llega en `en` y no se baja durante `quieto` fotogramas (60) o hasta `hasta`
     hace: (c, a) => { const f = c.F(a.en); c.paradas.push({ f0: f, f1: a.hasta != null ? c.F(a.hasta) : f + (a.quieto ?? 60), metros: a.metros, escena: c.escena }); } },

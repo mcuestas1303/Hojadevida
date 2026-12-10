@@ -1,8 +1,10 @@
 {
- "id": "t06", "dura_f": 180, "sujeto_pct": 22,
+ "id": "t06", "voz": [9, 10], "antes_f": 45, "sujeto_pct": 38,
  "acciones": [
-  { "verbo": "pose", "quien": "tin", "en": "escena+30", "pose": "POS-E04-aire", "transicion": 16 },
-  { "verbo": "mirar", "quien": "tan", "en": "escena+50", "hacia": "abajo", "pose": "POS-espera-2-aire" },
-  { "verbo": "marca", "nombre": "caida_sin_voz", "desde": "escena", "hasta": "escena.fin" }
+  {"toma": "parada", "en": "voz:9-30", "hasta": "voz:10.fin", "metros": 6000, "reaccion": {"tan": "GES-tan-E08-4", "tin": "GES-tin-E14-2-erguido"}},
+  {"verbo": "mirar", "quien": "tan", "en": "voz:9+60", "hacia": "abajo", "pose": "GES-tan-E08-4"},
+  {"verbo": "pose", "quien": "tin", "en": "voz:10", "pose": "POS-escucha-reacciona", "transicion": 12},
+  {"verbo": "marca", "nombre": "paredes_de_fosa", "desde": "escena", "hasta": "voz:11-30"},
+  {"verbo": "marca", "nombre": "mitad_de_la_regla", "desde": "voz:10", "hasta": "voz:10.fin"}
  ]
 }

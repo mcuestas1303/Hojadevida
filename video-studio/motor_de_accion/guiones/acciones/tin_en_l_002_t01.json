@@ -1,11 +1,16 @@
 {
- "id": "t01", "voz": [1, 2], "sujeto_pct": 50,
+ "id": "t01", "voz": [1], "antes_f": 14, "sujeto_pct": 50,
  "acciones": [
-  { "toma": "descenso" },
-  { "verbo": "firma_entrada", "id": "firma", "recibe": "tan" },
-  { "toma": "parada", "en": "accion:firma.fin+12", "hasta": "voz:2.fin+6", "metros": 0, "reaccion": { "tan": "POS-espera-2", "tin": "GES-tin-E09-3" } },
-  { "verbo": "mirar", "quien": "tin", "en": "voz:2", "hacia": "abajo" },
-  { "verbo": "hundirse", "quien": "tin", "desde": "voz:2.fin+6" },
-  { "verbo": "hundirse", "quien": "tan", "desde": "voz:2.fin+12" }
+  {"toma": "descenso"},
+  {"verbo": "firma_entrada", "id": "firma", "recibe": "tan"},
+  {"verbo": "profundidad", "en": "escena", "hasta": "voz:2.fin+6", "metros": 0},
+  {"verbo": "marca", "nombre": "paso_1", "desde": "escena", "hasta": "tramo:t02"},
+  {"verbo": "dibujar", "quien": "tan", "en": "accion:firma.fin+6", "dura": 60},
+  {"verbo": "mirar", "quien": "tin", "en": "voz:1+24", "hacia": "abajo", "pose": "GES-tin-E02-4"},
+  {"verbo": "senalar", "quien": "tin", "en": "voz:1@from"},
+  {"verbo": "mover", "quien": "tin", "en": "voz:1.fin-22", "a": [-1.95, 0], "dura": 12},
+  {"verbo": "marca", "nombre": "codazo", "desde": "voz:1.fin-10", "hasta": "tramo:t02"},
+  {"verbo": "lapiz_cae", "quien": "tan", "suelta": "voz:1.fin-10", "agua": "tramo:t02", "recoge": "tramo:t08+10", "x": 0.4, "claves": [["voz:2", 40, -2.0], ["voz:2.fin", 120, null], ["voz:3", 500, null], ["voz:5", 1800, null], ["tramo:t05", 4060, -5], ["voz:7+10", 4080, -0.4], ["voz:8", 4300, -0.9], ["voz:8.fin", 5200, -5.5], ["tramo:t06", 6500, null], ["voz:10.fin", 9000, null], ["voz:11-90", 10935, -7], ["voz:11-20", 10935, -0.19], ["voz:15.fin", 10935, null], ["tramo:t10+30", 300, -5], ["tramo:t10+90", 0, -0.3], ["pieza.fin-6", 0, 3.6]]},
+  {"verbo": "pose", "quien": "tan", "en": "voz:1.fin-4", "pose": "GES-tan-E05-5", "transicion": 6}
  ]
 }

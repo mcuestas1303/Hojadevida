@@ -92,6 +92,7 @@ donde está otro personaje en ese momento.
 | `posarse` | toca fondo, amortigua, nubecita | quien, en (baja = 0,5, pose) | fin |
 | `arrodillarse` | agachado con una mano al suelo | quien, en | |
 | `doblar_hoja` | el cruce al cuaderno del piloto (`jugadas2.cruce`) | en (quien, dura = 26, xs) | fin |
+| `lapiz_cae` | el lápiz se le va de la mano a `quien`, toca el agua y anda suelto con su propia profundidad (lámina dibujada); deja `medidas.lapiz_cae.metros` por fotograma. Pide `firma_entrada` antes (2026-12-10) | quien, suelta, agua, claves `[[cuándo, metros, y]]` (y = null: no se dibuja) (recoge, x, y_agua, largo) | agua |
 | `marca` | lo que el motor aún no dibuja: queda en `medidas.marcas` con sus fotogramas | nombre, desde (hasta) | |
 | `profundidad` | una parada del descenso (la escribe la toma `parada`) | en, metros (quieto = 60, hasta) | |
 | `descender` | enciende el descenso de la pieza (la escribe la toma `descenso`) | (quienes, burbujas, color_claro, color_hondo, hunde = 0,35) | |

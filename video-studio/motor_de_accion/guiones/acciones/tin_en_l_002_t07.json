@@ -1,12 +1,17 @@
 {
- "id": "t07", "voz": [12], "antes_f": 45, "sujeto_pct": 30,
+ "id": "t07", "voz": [11, 12], "antes_f": 180, "sujeto_pct": 26,
  "acciones": [
-  { "toma": "parada", "en": "voz:12-30", "hasta": "voz:12.fin+90", "metros": 10935, "sigue": false, "reaccion": { "tin": "GES-tin-E31-3" } },
-  { "verbo": "posarse", "quien": "tin", "en": "voz:12-30" },
-  { "verbo": "posarse", "quien": "tan", "en": "voz:12-24" },
-  { "verbo": "arrodillarse", "quien": "tan", "en": "voz:12+20" },
-  { "verbo": "marca", "nombre": "fondo_y_sedimento", "desde": "voz:12-30", "hasta": "pieza.fin" },
-  { "verbo": "marca", "nombre": "cifra", "desde": "voz:12", "hasta": "voz:12.fin" },
-  { "verbo": "marca", "nombre": "silencio_del_fondo", "desde": "voz:12.fin", "hasta": "voz:12.fin+90" }
+  {"verbo": "marca", "nombre": "paso_5", "desde": "escena", "hasta": "tramo:t08"},
+  {"verbo": "marca", "nombre": "caida_sin_voz", "desde": "escena", "hasta": "escena+180"},
+  {"verbo": "pose", "quien": "tin", "en": "escena+40", "pose": "POS-E04-aire", "transicion": 16},
+  {"verbo": "mirar", "quien": "tan", "en": "escena+60", "hacia": "abajo", "pose": "POS-espera-2-aire"},
+  {"toma": "parada", "en": "voz:11-30", "hasta": "voz:15.fin+30", "metros": 10935, "sigue": false, "reaccion": {"tin": "GES-tin-E31-3"}},
+  {"verbo": "posarse", "quien": "tin", "en": "voz:11-30"},
+  {"verbo": "posarse", "quien": "tan", "en": "voz:11-24"},
+  {"verbo": "marca", "nombre": "encuentro", "desde": "voz:11-20", "hasta": "voz:11"},
+  {"verbo": "senalar", "quien": "tin", "en": "voz:11+6"},
+  {"verbo": "arrodillarse", "quien": "tan", "en": "voz:11+30"},
+  {"verbo": "marca", "nombre": "fondo_y_sedimento", "desde": "voz:11-30", "hasta": "voz:14.fin+90"},
+  {"verbo": "marca", "nombre": "cifra", "desde": "voz:12", "hasta": "voz:12.fin"}
  ]
 }

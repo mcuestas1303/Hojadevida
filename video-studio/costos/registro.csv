@@ -107,3 +107,4 @@ fecha,tanda,video,oficio,fase,tokens,creditos,minutos,pasadas,del_banco,nota
 2026-12-09,oceano,TIN-EN-L-002,produccion (voz),toma 1 pedida antes del texto final: vieja y sin usar,5000,0,3,1,0,0 USD; pedido 1 de 4 gratuitos gastado; pieza
 2026-12-09,oceano,TIN-EN-L-002,produccion (acciones reales + verbos del oceano),10 escenas; 1.19 lineas/s; 3 pasadas,60000,0,40,3,0,medido: aumento de tokens del agente; parte es HERRAMIENTA (14 verbos nuevos)
 2026-12-09,oceano,TIN-EN-L-002,produccion (voz toma 2 + animatica),toma con texto final; 3 medidas en seco y 2 animaticas,40000,0,22,1,0,estimado en tokens; 0 USD; pedido 2 de hoy
+2026-12-10,oceano,TIN-EN-L-002,produccion (acciones v2: historia del lapiz),10 escenas; 1.51 lineas/s; 1 pasada; verbo lapiz_cae,196000,0,40,1,0,medido: tokens del agente; tope del Motor 100000 superado; causa: agente nuevo leyo el formato desde cero
