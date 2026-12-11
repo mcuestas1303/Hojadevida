@@ -1,9 +1,9 @@
 {
- "nota": "Hoja ejecutable del paquete del Generador para TIN-EN-L-002. Versión 2, TEXTO FINAL: historia sobre el círculo de ocho pasos. Va por parada y por paso: los fotogramas son estimados y los fija la toma nueva. Las acciones las escribe Producción, ancladas a los números de línea de «voz». No trae coordenadas.",
+ "nota": "Hoja ejecutable del paquete del Generador para TIN-EN-L-002. Versión 2, TEXTO EN REVISIÓN (2.1: línea 16 en el paso 8): historia sobre el círculo de ocho pasos. Va por parada y por paso: los fotogramas son estimados y los fija la toma nueva. Las acciones las escribe Producción, ancladas a los números de línea de «voz». No trae coordenadas.",
  "ficha": {
   "codigo": "TIN-EN-L-002",
   "version": 2,
-  "texto": "final (método 1, paso G11): cerrado por el Motor con un cambio, aplicado",
+  "texto": "en revisión (método 1, paso G11): versión 2.1, el paso 8 lleva la línea 16 de Tin; lo cierra el Motor",
   "titulo": "How Deep Is the Ocean, Really?",
   "titulo_estado": "provisional: lo mide el Motor",
   "pregunta": "how deep is the ocean",
@@ -18,14 +18,14 @@
    "esta_pieza": "el viaje (descenso continuo) ordenado por el círculo de ocho pasos, con remate de documental abierto",
    "video_anterior": "piloto TIN-EN-L-001: suspenso"
   },
-  "orden": "comercial/2026-12-09_orden_video_oceano_profundo.md (v2.0, sección 10)",
+  "orden": "comercial/2026-12-09_orden_video_oceano_profundo.md (v2.1, secciones 10 y 11)",
   "hechos": "comercial/2026-12-09_hechos_oceano_profundo.md",
   "voces": {
    "tin": "Puck",
    "tan": "Kore"
   },
   "voz_pedido": "guion_entero",
-  "voz_pedido_nota": "Las 15 líneas en un solo pedido, los dos personajes juntos y en orden, cada una con su estilo. TEXTO FINAL. La toma nueva necesita el sí del dueño y la pide el Motor. Las voces (Puck y Kore) ya las aprobó el dueño. La toma no se recorta al ras ni se reordena.",
+  "voz_pedido_nota": "Las 16 líneas en un solo pedido, los dos personajes juntos y en orden, cada una con su estilo. TEXTO EN REVISIÓN: la voz no se graba hasta que el Motor lo cierre. La toma nueva necesita el sí del dueño y la pide el Motor. Las voces (Puck y Kore) ya las aprobó el dueño. La toma no se recorta al ras ni se reordena.",
   "creditos": 0
  },
  "comun": {
@@ -70,7 +70,7 @@
    "nota": "dibuja su mapa; pierde el lápiz por el codazo de Tin (tramo 2); despega de su hoja el farol ya dibujado (4); recoge el lápiz (7), dibuja y dobla la hoja (8) y lanza el lápiz (9). Dice la única invitación a suscribirse"
   },
   "tin": {
-   "nota": "presume que ve el fondo (1), tumba el lápiz sin agarrarlo (2), apuesta una vez más (3), lo pierde de vista (4), siente el peso (5), deja de adivinar (6), lo encuentra (7) y en el tramo 10 calla. El lápiz nunca pasa por su mano"
+   "nota": "presume que ve el fondo (1), tumba el lápiz sin agarrarlo (2), apuesta una vez más (3), lo pierde de vista (4), siente el peso (5), deja de adivinar (6), lo encuentra (7) y en el tramo 10 dice, seco, lo único que sí ve desde ahí (línea 16). El lápiz nunca pasa por su mano"
   },
   "nadie_mas": "sin rival y sin secundarios (orden, sección 2)"
  },
@@ -269,6 +269,19 @@
    "f_voz": 2475,
    "dura_f": 100,
    "pausa_despues_f": null
+  },
+  {
+   "n": 16,
+   "tramo": 10,
+   "parada": "6 · cierre · otra vez arriba",
+   "quien": "tin",
+   "estilo": "dry, sheepish",
+   "en": "Okay. I can see the top of it from here.",
+   "es": "Bueno. Desde aquí veo la parte de arriba.",
+   "palabras": 10,
+   "f_voz": 2665,
+   "dura_f": 100,
+   "pausa_despues_f": null
   }
  ],
  "paradas": [
@@ -344,11 +357,13 @@
   {
    "parada": "6 · cierre · otra vez arriba",
    "tramo": 10,
-   "lineas": []
+   "lineas": [
+    16
+   ]
   }
  ],
  "guion_por_acciones": {
-  "anclas": "cada escena es un tramo; su lugar sale de sus líneas (voz:N). El tramo 10 no tiene voz: lleva dura_f (207). El tramo 7 abre con 180 f sin voz.",
+  "anclas": "cada escena es un tramo; su lugar sale de sus líneas (voz:N). El tramo 10 dura 207 f fijos y lleva la línea 16, que empieza dentro de sus primeros 90 f. El tramo 7 abre con 180 f sin voz.",
   "marcas_sugeridas": {
    "codazo": "voz:1.fin-10",
    "lapiz_al_agua": "tramo 2, inicio (antes del segundo 5,5)",
@@ -363,7 +378,9 @@
    "silencio_del_mapa": "voz:14.fin a voz:14.fin+90",
    "doblez": "voz:14.fin+90",
    "lanzamiento": "voz:15.fin",
-   "lapiz_sale_del_agua": "tramo 10, f 90"
+   "lapiz_sale_del_agua": "voz:16.fin+30 (último movimiento, hacia arriba)",
+   "visera_baja": "voz:16-15",
+   "se_sienta": "voz:16.fin"
   },
   "verbos_que_pide_la_pieza": [
    "dibujar sentado",
@@ -494,7 +511,7 @@
  "tramos": [
   {
    "n": 1,
-   "nombre": "Paso 1 · Tú: Tan dibuja, Tin presume",
+   "nombre": "Paso 1 · You (Tú): Tan dibuja, Tin presume",
    "parada": "0 · superficie · 0 m",
    "fotogramas": [
     0,
@@ -527,7 +544,7 @@
   },
   {
    "n": 2,
-   "nombre": "Paso 2 · Necesidad: el lápiz se va al agua",
+   "nombre": "Paso 2 · Need (Necesidad): el lápiz se va al agua",
    "parada": "0 · superficie · 0 m",
    "fotogramas": [
     150,
@@ -562,7 +579,7 @@
   },
   {
    "n": 3,
-   "nombre": "Paso 3 · Ir: detrás del lápiz, donde la luz se apaga",
+   "nombre": "Paso 3 · Go (Ir): detrás del lápiz, donde la luz se apaga",
    "parada": "1 · ≈ 200 m · se acaba la luz útil",
    "fotogramas": [
     350,
@@ -597,7 +614,7 @@
   },
   {
    "n": 4,
-   "nombre": "Paso 4 · Buscar (1): lo pierden de vista",
+   "nombre": "Paso 4 · Search (Buscar) (1): lo pierden de vista",
    "parada": "2 · ≈ 1 000 m · oscuridad total y frío",
    "fotogramas": [
     654,
@@ -631,7 +648,7 @@
   },
   {
    "n": 5,
-   "nombre": "Paso 4 · Buscar (2): el peso del agua",
+   "nombre": "Paso 4 · Search (Buscar) (2): el peso del agua",
    "parada": "3 · ≈ 4 000 m · empieza el abismo; presión",
    "fotogramas": [
     943,
@@ -665,7 +682,7 @@
   },
   {
    "n": 6,
-   "nombre": "Paso 4 · Buscar (3): la zona con nombre de Hades",
+   "nombre": "Paso 4 · Search (Buscar) (3): la zona con nombre de Hades",
    "parada": "4 · ≈ 6 000 m · zona hadal",
    "fotogramas": [
     1277,
@@ -697,7 +714,7 @@
   },
   {
    "n": 7,
-   "nombre": "Paso 5 · Encontrar: la caída sin voz y el lápiz en el fondo",
+   "nombre": "Paso 5 · Find (Encontrar): la caída sin voz y el lápiz en el fondo",
    "parada": "5 · ≈ 10 935 m · Abismo Challenger",
    "fotogramas": [
     1578,
@@ -734,7 +751,7 @@
   },
   {
    "n": 8,
-   "nombre": "Paso 6 · Pagar el precio: el mapa sale casi en blanco",
+   "nombre": "Paso 6 · Take (Tomar): el mapa sale casi en blanco",
    "parada": "5 · ≈ 10 935 m · Abismo Challenger",
    "fotogramas": [
     2040,
@@ -768,7 +785,7 @@
   },
   {
    "n": 9,
-   "nombre": "Paso 7 · Volver: el lápiz sale hacia arriba",
+   "nombre": "Paso 7 · Return (Volver): el lápiz sale hacia arriba",
    "parada": "5 · ≈ 10 935 m · Abismo Challenger",
    "fotogramas": [
     2445,
@@ -800,17 +817,19 @@
   },
   {
    "n": 10,
-   "nombre": "Paso 8 · Cambiar: el mismo encuadre, otro Tin",
+   "nombre": "Paso 8 · Change (Cambiar): el mismo encuadre, otro Tin",
    "parada": "6 · cierre · otra vez arriba",
    "fotogramas": [
     2635,
     2842
    ],
-   "lineas": [],
-   "silencio_de_voz_s": 6.9,
+   "lineas": [
+    16
+   ],
+   "silencio_de_voz_s": 2.6,
    "sujeto_alto_pct": 50,
    "tecnica": "cuaderno dibujado",
-   "accion": "Mismos lugares que en el tramo 1: Tan sentado con su hoja, Tin de pie al borde. Tin empieza a hacer visera con la mano, la baja y se queda mirando el agua, callado; se sienta junto a Tan. Tan le pasa la hoja casi en blanco. El lápiz sale del agua y sigue subiendo; los dos lo siguen con la cabeza.",
+   "accion": "Mismos lugares que en el tramo 1: Tan sentado con su hoja, Tin de pie al borde. Tin empieza a hacer visera con la mano, la baja y, mirando el agua, dice la línea 16 (empieza dentro de los primeros 3 s del tramo). Después se sienta junto a Tan, que le pasa la hoja casi en blanco. El lápiz sale del agua y sigue subiendo; los dos lo siguen con la cabeza: es lo último que se mueve.",
    "imagen_dice": "EL ENCUADRE DEL TRAMO 1, ahora en trazo de cuaderno: misma línea del agua, mismas posiciones, la regla entera a la derecha. Lo único distinto es Tin. El último movimiento es el lápiz subiendo hasta salir por arriba; último fotograma en el tono de papel del canal, que empalma con el lápiz que baja en el fotograma 0.",
    "sonido": {
     "musica": "MUS-E35-2: la percusión se abre y queda sonando",
@@ -929,7 +948,7 @@
    ],
    "lineas": [
     11,
-    15
+    16
    ],
    "estado": "previsto",
    "se_sostiene_solo": "sí con la imagen: se ve el lápiz clavado, se nombra el lugar y remata el mapa casi vacío"
@@ -946,7 +965,7 @@
    "2": 2.0,
    "7": 6.0,
    "8": 3.0,
-   "10": 6.9
+   "10": 2.6
   },
   "nunca": "silencio total, golpe de sonido o subida brusca"
  },

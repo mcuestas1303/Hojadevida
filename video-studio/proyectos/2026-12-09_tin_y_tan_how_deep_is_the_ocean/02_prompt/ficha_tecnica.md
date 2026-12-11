@@ -26,10 +26,10 @@ socios; todo debe girar en torno a lograr el objetivo a la mayor brevedad posibl
 | Código | `TIN-EN-L-002`; dos recortes previstos, sin código |
 | Canal | Tin & Tan, inglés; subtítulos en español quemados; **ningún `.srt` se sube** |
 | Título | How Deep Is the Ocean, Really? (`revisar_titulo.py`: PASA, sin errores ni avisos, 2026-12-09; provisional hasta que el Motor lo mida) |
-| Formato | 16:9, 1920×1080, 30 f/s, 80 a 105 s (versión 2, texto final: ≈ 95 s estimados; los fija la toma nueva); 10 tramos, 7 paradas |
+| Formato | 16:9, 1920×1080, 30 f/s, 80 a 105 s (versión 2.1, texto en revisión: ≈ 95 s estimados; los fija la toma nueva); 10 tramos, 7 paradas |
 | Forma de contar | «El viaje», ordenado por el círculo de ocho pasos (orden, sección 10), con remate de documental abierto (A16); el piloto usó suspenso |
 | Elenco | `@tin`, `@tan` |
-| Voz | Gemini, nivel gratuito: Tin = Puck, Tan = Kore; 15 líneas, 166 palabras (versión 2), todas de ocho palabras o más; un estilo por línea; un pedido |
+| Voz | Gemini, nivel gratuito: Tin = Puck, Tan = Kore; 16 líneas, 176 palabras (versión 2.1), todas de ocho palabras o más; un estilo por línea; un pedido |
 | Cifra en pantalla | Una protagonista: «≈ 10,935 m» (tramo 7). Las marcas de la regla son el instrumento |
 | Técnica | Trazo con borde de tijera hasta el doblez (tramo 8, después de la línea 14); después, trazo de cuaderno |
 | Color | Neutros `#06121F` y `#F3E9D2`; acento `#FFC83D` (la luz que llevan) |
@@ -43,7 +43,7 @@ socios; todo debe girar en torno a lograr el objetivo a la mayor brevedad posibl
 | 2 | La regla es lineal y la zona con luz mide ≈ 1,8 % de su largo | Fotografía | |
 | 3 | Ningún susto: ni criatura, ni corte brusco a negro, ni golpe de sonido | Continuidad | |
 | 4 | Cada parada tiene una reacción distinta de Tin y de Tan; nadie congelado más de 1,5 s | Animación | |
-| 5 | El sonido pierde una capa por parada y nunca calla del todo; los tres silencios de voz son los escritos | Sonido | |
+| 5 | El sonido pierde una capa por parada y nunca calla del todo; los cuatro silencios de voz son los escritos | Sonido | |
 | 6 | Un solo cruce de técnica, por doblez, sin luz ni destello | Animación | |
 | 7 | Lo que se afirma coincide con `receta.json`, `datos`; nada de `no_se_afirma` | Continuidad | |
 | 8 | Subtítulos en español correctos y legibles en un celular | Edición | |

@@ -98,3 +98,18 @@ la pieza son las mismas de arriba: no hay lectura nueva del canal entre una vers
 | Duración estimada ≈ 95 s, con el paso de la toma 2 | Dentro de 80 a 105 s, con 10 s de margen: si la toma nueva sale más lenta se recortan pausas entre líneas, no silencios escritos |
 | No se dice de qué es el suelo del fondo ni se discute si un lápiz flota | Lo primero no está en la hoja de hechos; lo segundo es parte del cuento (es el lápiz bumerán) |
 | Recortes previstos: A (tramos 1 a 3) y B (tramos 7 a 10) | A cierra en «menos del dos por ciento» con el lápiz perdido; B abre con el hallazgo |
+
+## Versión 2.1 (2026-12-10): el paso 8 lleva una línea de Tin · texto en revisión
+
+Pedido del dueño, por el Motor (orden v2.1, sección 11): «El punto 8 no debería ser lo que se repite en cada video; podría
+ser una frase de aprendizaje, o un sarcasmo que evoque el aprendizaje, etc., siempre y cuando no sea monótono».
+
+| Decisión | Porqué |
+|---|---|
+| Línea 16, Tin, en el tramo 10: «Okay. I can see the top of it from here.» (dry, sheepish). Subtítulo: «Bueno. Desde aquí veo la parte de arriba.» | Es la línea 1 con una sola palabra cambiada: el cambio de Tin se oye sin explicarlo, sin moraleja, sin dato ni cifra. No sirve pegada a otro video. La eligió el Motor entre tres candidatas del Generador |
+| La línea empieza dentro de los primeros 3 s del tramo; después quedan ≈ 2,6 s de silencio de voz escrito | El lápiz saliendo hacia arriba sigue siendo lo último que se mueve |
+| No cambian: la suscripción (Tan, línea 15, una sola vez), el encuadre del tramo 1, la visera que Tin empieza y baja, 10 tramos, 7 paradas, 207 fotogramas del plano final, ≈ 95 s | Orden v2.1, «qué se conserva» |
+| 16 líneas y 176 palabras; el recorte B pasa a líneas 11 a 16 | Una línea más, de 10 palabras |
+| Para las próximas piezas: el paso 8 se escribe por pieza y su forma no se repite en dos piezas seguidas | Regla del dueño; queda en el generador de paquetes |
+
+Estado: texto en revisión. Lo cierra el Motor; la voz no se graba con texto abierto.

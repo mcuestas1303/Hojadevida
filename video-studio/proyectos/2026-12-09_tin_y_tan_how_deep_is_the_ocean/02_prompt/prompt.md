@@ -1,9 +1,9 @@
 # Prompt de video para redes — How Deep Is the Ocean, Really? (océano profundo)
 
-Paquete del Generador de prompts para TIN-EN-L-002, el segundo largo de Tin & Tan. La orden es `comercial/2026-12-09_orden_video_oceano_profundo.md (v2.0, sección 10)`; los hechos,
+Paquete del Generador de prompts para TIN-EN-L-002, el segundo largo de Tin & Tan. La orden es `comercial/2026-12-09_orden_video_oceano_profundo.md (v2.1, secciones 10 y 11)`; los hechos,
 `comercial/2026-12-09_hechos_oceano_profundo.md`; la curva es `partitura_emocional.md` y `partitura.json`; la hoja ejecutable es `../receta.json`. Este prompt
 dice lo mismo en prosa, tramo por tramo. **Si este texto no coincide con la partitura o con la receta, mandan ellas y se
-avisa al Generador.** **Versión 2, texto final:** la historia va sobre el círculo de ocho pasos (orden, sección 10) y cada toma dice
+avisa al Generador.** **Versión 2.1, texto en revisión (el paso 8 lleva la línea 16 de Tin):** la historia va sobre el círculo de ocho pasos (orden, sección 10) y cada toma dice
 qué paso es. Los fotogramas son estimados y los fija la toma nueva; Producción
 ancla las acciones a los números de línea (`metodo/guion_por_acciones.md`). El dueño ve una animática antes de que se
 pinte nada; las voces ya las aprobó. La toma nueva necesita su sí y la pide el Motor.
@@ -30,7 +30,7 @@ pinte nada; las voces ya las aprobó. La toma nueva necesita su sí y la pide el
 | Personaje | Papel en este video | Vestuario | Referencia que se sube |
 |---|---|---|---|
 | @tan | Dibuja su mapa (8 líneas). Pierde el lápiz en el tramo 2, despega el farol de su hoja en el 4, recoge el lápiz en el 7, dibuja y dobla la hoja en el 8, lanza el lápiz en el 9 y dice la única invitación a suscribirse | Base | personajes/tan/referencias/ |
-| @tin | Presume que ve el fondo (7 líneas); tumba el lápiz sin agarrarlo; apuesta una vez más; deja de adivinar en el tramo 6; encuentra el lápiz; en el tramo 10 calla | Base | personajes/tin/referencias/principal_tin_y_tan.png |
+| @tin | Presume que ve el fondo (8 líneas); tumba el lápiz sin agarrarlo; apuesta una vez más; deja de adivinar en el tramo 6; encuentra el lápiz; en el tramo 10 dice, seco, lo único que sí ve desde ahí (línea 16) | Base | personajes/tin/referencias/principal_tin_y_tan.png |
 
 Nadie más: sin rival y sin secundarios (orden, sección 2). Ninguna criatura. Objetos: `lapiz` (herramienta, nunca arma;
 es de Tan: cae al agua en el tramo 2 y vuelve a su mano en el 7; nunca pasa por la mano de Tin), `hoja_de_tan` (el mapa),
@@ -107,7 +107,7 @@ Las etapas del círculo de ocho pasos, nombradas tal cual, y las tomas de cada u
 
 En cada toma, «Etapa del círculo» es el nombre y la frase tal cual; «Qué representa aquí» es la explicación para esta pieza.
 
-Una toma por tramo de la partitura. Las líneas van numeradas de 1 a 15; en cada toma se dice qué líneas caen en ella.
+Una toma por tramo de la partitura. Las líneas van numeradas de 1 a 16; en cada toma se dice qué líneas caen en ella.
 
 ### Toma 1 — Paso 1 · You (Tú): Tan dibuja, Tin presume
 
@@ -245,20 +245,20 @@ Una toma por tramo de la partitura. Las líneas van numeradas de 1 a 15; en cada
 - **Cámara:** fija, encuadre del tramo 1, sin cortes bruscos (ritmo: sostiene; intensidad 3 de 5; objetivo de 1 cambios de imagen por 10 s)
 - **Etapa del círculo:** 8 · Change (Cambiar): habiendo cambiado
 - **Qué representa aquí:** el mismo lugar del inicio; Tin ya no dice que ve el fondo
-- **Acción:** Están donde empezaron, y Tin ya no dice que ve el fondo: mira hacia abajo y calla. Mismos lugares que en el tramo 1: Tan sentado con su hoja, Tin de pie al borde. Tin empieza a hacer visera con la mano, la baja y se queda mirando el agua, callado; se sienta junto a Tan. Tan le pasa la hoja casi en blanco. El lápiz sale del agua y sigue subiendo; los dos lo siguen con la cabeza. La imagen dice lo que la voz no: EL ENCUADRE DEL TRAMO 1, ahora en trazo de cuaderno: misma línea del agua, mismas posiciones, la regla entera a la derecha. Lo único distinto es Tin. El último movimiento es el lápiz subiendo hasta salir por arriba; último fotograma en el tono de papel del canal, que empalma con el lápiz que baja en el fotograma 0. Técnica: cuaderno dibujado. Pedidos del canal: A16, A18.
-- **Audio:** sin voz: silencio de voz escrito de 6,9 s; el sonido no calla. Música y efectos: MUS-E35-2: la percusión se abre y queda sonando.
+- **Acción:** Están donde empezaron, y Tin ya no dice que ve el fondo: dice, seco, que desde ahí ve la parte de arriba. Mismos lugares que en el tramo 1: Tan sentado con su hoja, Tin de pie al borde. Tin empieza a hacer visera con la mano, la baja y, mirando el agua, dice la línea 16 (empieza dentro de los primeros 3 s del tramo). Después se sienta junto a Tan, que le pasa la hoja casi en blanco. El lápiz sale del agua y sigue subiendo; los dos lo siguen con la cabeza: es lo último que se mueve. La imagen dice lo que la voz no: EL ENCUADRE DEL TRAMO 1, ahora en trazo de cuaderno: misma línea del agua, mismas posiciones, la regla entera a la derecha. Lo único distinto es Tin. El último movimiento es el lápiz subiendo hasta salir por arriba; último fotograma en el tono de papel del canal, que empalma con el lápiz que baja en el fotograma 0. Técnica: cuaderno dibujado. Pedidos del canal: A16, A18.
+- **Audio:** Tin, línea 16 (dry, sheepish): "Okay. I can see the top of it from here." La línea empieza dentro de los primeros 3 s; después, 2,6 s de silencio de voz escrito hasta el final; el sonido no calla. Música y efectos: MUS-E35-2: la percusión se abre y queda sonando.
 - **Referencia:** —
 
 ## 7. Audio
 
-- **Voz:** Gemini, nivel gratuito; Tin = Puck, Tan = Kore. Las 15 líneas (166 palabras) en **un solo pedido**, los dos juntos y en orden, cada una con su estilo. Una toma; hasta 4 pedidos gratuitos. Cada línea dura 2 s o más. **Texto final**; la toma nueva necesita el sí del dueño y la pide el Motor. El texto no lleva secretos del universo ni datos personales.
+- **Voz:** Gemini, nivel gratuito; Tin = Puck, Tan = Kore. Las 16 líneas (176 palabras) en **un solo pedido**, los dos juntos y en orden, cada una con su estilo. Una toma; hasta 4 pedidos gratuitos. Cada línea dura 2 s o más. **Texto en revisión** (lo cierra el Motor; la voz no se graba con texto abierto); la toma nueva necesita el sí del dueño y la pide el Motor. El texto no lleva secretos del universo ni datos personales.
 - **Música:** la del canal, por capas: cada parada quita una; en el fondo queda una nota sola; al doblarse la hoja vuelve una capa cálida (Producción; 0 créditos).
 - **Efectos:** un sonido por contacto, pegado a su fotograma; lista por tramo en `partitura.json`. Ningún golpe de sonido.
 
 ## 8. Montaje
 
 Un descenso continuo: sin cortes bruscos; cada parada llega dentro del plano. Se produce por partes (una escena por
-tramo). Dos recortes 9:16 previstos y sin cortar: A (tramos 1 a 3, líneas 1 a 4) y B (tramos 7 a 10, líneas 11 a 15);
+tramo). Dos recortes 9:16 previstos y sin cortar: A (tramos 1 a 3, líneas 1 a 4) y B (tramos 7 a 10, líneas 11 a 16);
 los dos se sostienen solos. Se vuelven a renderizar con su cámara y con la regla; no se sacan del centro del 16:9.
 
 ## 9. Presupuesto
@@ -267,7 +267,7 @@ los dos se sostienen solos. Se vuelven a renderizar con su cámara y con la regl
 |---|---|---|
 | Segundos generados (tomas × intentos) | 0 | 0 créditos |
 | Keyframes | 0 | 0 créditos |
-| Voz gratuita | 15 líneas, 1 a 4 pedidos | 0 créditos |
+| Voz gratuita | 16 líneas, 1 a 4 pedidos | 0 créditos |
 | **Total estimado** | | 0 créditos; el costo es de tokens y tiempo (orden, sección 6) |
 
 ## 10. Restricciones críticas
@@ -293,7 +293,7 @@ CRITICAL: nothing about the 2023 submersible; no shipwrecks; no named animals.
 - **Ritmo:** el de la partitura. Empieza ágil y se va quedando quieto con la profundidad; el tramo 7 abre con 6 s sin voz.
 - **Pico (tramo 7):** el lápiz clavado en el fondo.
 - **Precio (tramo 8):** «One spot»: el mapa casi en blanco y 3 s de silencio de voz.
-- **Cierre (tramos 9 y 10):** una sola petición de suscripción, el lápiz que sube y el encuadre del principio con Tin callado; empalma con el lápiz que baja en el fotograma 0.
+- **Cierre (tramos 9 y 10):** una sola petición de suscripción, el lápiz que sube y el encuadre del principio con la línea 16 de Tin, eco de la línea 1 con una palabra cambiada; lo último que se mueve es el lápiz, hacia arriba; empalma con el lápiz que baja en el fotograma 0.
 
 ## 12. Texto en pantalla y sistema de diseño
 
@@ -315,7 +315,7 @@ no están en esta tabla (≈ 4 °C, ≈ 400 y más de 1 000 atmósferas, 28,7 %)
 ## 13. Sonido
 
 Lo llena Producción con la partitura. El sonido acompaña el descenso: cada vez menos, no más. Silencios de voz escritos:
-2 s (tramo 2), 6 s (tramo 7), 3 s (tramo 8) y el plano final; fuera de ellos, 1,5 s o menos. El sonido nunca calla del todo.
+2 s (tramo 2), 6 s (tramo 7), 3 s (tramo 8) y 2,6 s al cierre, después de la línea 16 (tramo 10); fuera de ellos, 1,5 s o menos. El sonido nunca calla del todo.
 
 ## 14. Motor y revisión
 

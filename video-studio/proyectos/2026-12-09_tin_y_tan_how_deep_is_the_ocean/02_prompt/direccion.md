@@ -22,7 +22,7 @@ está en `partitura_emocional.md`; aquí va lo que la justifica. Las secciones d
 | Paso 5 · Encontrar | 7 | Suspenso sin amenaza y asombro | La caída sin una palabra; el lápiz clavado en el fondo |
 | Paso 6 · Take (Tomar) | 8 | Asombro | El mapa sale casi en blanco; silencio; doblez |
 | Paso 7 · Volver | 9 | Esperanza | Suscripción y el lápiz hacia arriba |
-| Paso 8 · Cambiar | 10 | Asombro sereno | El encuadre del principio; Tin mira hacia abajo y calla |
+| Paso 8 · Cambiar | 10 | Asombro sereno | El encuadre del principio; Tin dice, seco, que desde ahí ve la parte de arriba (línea 16) |
 
 - **Cierre que empalma con el inicio:** el lápiz sube al final y baja al principio.
 - **Llamado a la acción:** uno, en la línea 15 (Tan).
@@ -58,7 +58,7 @@ Cada efecto comunica un hecho y provoca una emoción (`manual/14_efectos_y_emoci
 
 ## 5. Sonido (intención; lo diseña el diseñador de sonido)
 
-Cada parada quita una capa. En el fondo, una nota sola. Cuatro silencios de voz escritos (2 s, 6 s, 3 s y el plano final). Ningún golpe de sonido.
+Cada parada quita una capa. En el fondo, una nota sola. Cuatro silencios de voz escritos (2 s, 6 s, 3 s y 2,6 s al cierre, después de la línea 16 de Tin). Ningún golpe de sonido.
 
 ## 6. Continuidad
 

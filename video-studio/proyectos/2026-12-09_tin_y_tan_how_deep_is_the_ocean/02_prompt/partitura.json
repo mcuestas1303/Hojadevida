@@ -3,7 +3,7 @@
  "version": 2,
  "fps": 30,
  "titulo_de_trabajo": "How Deep Is the Ocean, Really?",
- "orden": "comercial/2026-12-09_orden_video_oceano_profundo.md (v2.0, sección 10)",
+ "orden": "comercial/2026-12-09_orden_video_oceano_profundo.md (v2.1, secciones 10 y 11)",
  "forma_de_contar": {
   "esta_pieza": "el viaje (descenso continuo) ordenado por el círculo de ocho pasos, con remate de documental abierto",
   "video_anterior": "piloto TIN-EN-L-001: suspenso"
@@ -11,9 +11,9 @@
  "tiempos": {
   "estado": "estimados",
   "fuente": "estimación del Generador a 3,0 palabras por segundo dentro de la línea, el paso medido en la toma 2",
-  "nota": "Partitura por parada y por paso del círculo. TEXTO FINAL: los fotogramas son estimados y los fija la toma nueva, que necesita el sí del dueño y la pide el Motor. Producción ancla las acciones a los números de línea.",
-  "palabras": 166,
-  "lineas": 15
+  "nota": "Partitura por parada y por paso del círculo. TEXTO EN REVISIÓN (versión 2.1: el paso 8 lleva la línea 16 de Tin): los fotogramas son estimados y los fija la toma nueva, que necesita el sí del dueño y la pide el Motor. Producción ancla las acciones a los números de línea.",
+  "palabras": 176,
+  "lineas": 16
  },
  "metodo_de_historia": "comercial/2026-12-10_metodo_circulo_de_historias.md",
  "circulo": [
@@ -80,7 +80,7 @@
   "quien_quiere_que": "Tan quiere su lápiz, que Tin hizo caer al mar por presumir",
   "que_se_lo_impide": "el océano: se acaba la luz, el peso del agua, y el lápiz sigue cayendo",
   "que_le_cuesta": "a Tin, su seguridad (deja de adivinar); a Tan, el mapa: con el lápiz en la mano solo puede dibujar un punto",
-  "que_cambio": "Tin empezó seguro de ver el fondo desde arriba y termina callado, mirando hacia abajo"
+  "que_cambio": "Tin empezó seguro de ver el fondo desde arriba y termina diciendo, con humor seco, lo único que sí ve desde ahí: la parte de arriba"
  },
  "pregunta_abierta": "How deep can the ocean be?",
  "en_juego": "El lápiz de Tan, que Tin hizo caer por presumir: hay que alcanzarlo, y cae más rápido que ellos.",
@@ -197,7 +197,7 @@
    "2": 2.0,
    "7": 6.0,
    "8": 3.0,
-   "10": 6.9
+   "10": 2.6
   },
   "imagen_quieta_s": 4,
   "personajes_congelados_s": 1.5,
@@ -236,7 +236,7 @@
    ],
    "lineas": [
     11,
-    15
+    16
    ],
    "estado": "previsto",
    "se_sostiene_solo": "sí con la imagen: se ve el lápiz clavado, se nombra el lugar y remata el mapa casi vacío"
@@ -882,14 +882,24 @@
    },
    "representa_aqui": "el mismo lugar del inicio; Tin ya no dice que ve el fondo",
    "parada": "6 · cierre · otra vez arriba",
-   "comunica": "Están donde empezaron, y Tin ya no dice que ve el fondo: mira hacia abajo y calla.",
-   "paso": "Paso 8 (Cambiar): mismo encuadre del tramo 1, otra actitud; firma de cierre y empalme con la apertura",
+   "comunica": "Están donde empezaron, y Tin ya no dice que ve el fondo: dice, seco, que desde ahí ve la parte de arriba.",
+   "paso": "Paso 8 (Change · Cambiar): mismo encuadre del tramo 1 y una línea de Tin que es eco de la línea 1 con una palabra cambiada; firma de cierre y empalme con la apertura",
    "va_ganando": "los dos",
    "emocion": "E05",
    "intensidad": 3,
    "ritmo": "sostiene",
    "golpes_10s": 1,
-   "voz": [],
+   "voz": [
+    {
+     "quien": "tin",
+     "texto": "Okay. I can see the top of it from here.",
+     "estilo": "dry, sheepish",
+     "banco": "VOZ-E05-3",
+     "linea": 16,
+     "f_voz": 2665,
+     "dura_f": 100
+    }
+   ],
    "sonido": {
     "musica": "MUS-E35-2",
     "fondo": true,
@@ -897,10 +907,10 @@
      "SFX-AGUA-salida",
      "SFX-FIRMA-whoosh_ida"
     ],
-    "silencio_s": 6.9,
+    "silencio_s": 2.6,
     "nota": "la percusión se abre y queda sonando"
    },
-   "gesto": "Mismos lugares que en el tramo 1: Tan sentado con su hoja, Tin de pie al borde. Tin empieza a hacer visera con la mano, la baja y se queda mirando el agua, callado; se sienta junto a Tan. Tan le pasa la hoja casi en blanco. El lápiz sale del agua y sigue subiendo; los dos lo siguen con la cabeza.",
+   "gesto": "Mismos lugares que en el tramo 1: Tan sentado con su hoja, Tin de pie al borde. Tin empieza a hacer visera con la mano, la baja y, mirando el agua, dice la línea 16 (empieza dentro de los primeros 3 s del tramo). Después se sienta junto a Tan, que le pasa la hoja casi en blanco. El lápiz sale del agua y sigue subiendo; los dos lo siguen con la cabeza: es lo último que se mueve.",
    "gesto_banco": "lo elige Producción del banco de poses y de la biblioteca de acciones (E3); aquí va la intención",
    "sujeto_alto_pct": 50,
    "tecnica": "cuaderno dibujado",
@@ -914,10 +924,10 @@
     "equivalencia": "la misma imagen del principio: se compara a Tin con Tin"
    },
    "medida": {
-    "produccion": "207 fotogramas; composición igual a la del tramo 1 (posiciones y línea del agua); el plano no se queda quieto; el sonido no calla; el último movimiento va hacia arriba; último fotograma en #F3E9D2 plano",
+    "produccion": "207 fotogramas; composición igual a la del tramo 1 (posiciones y línea del agua); la línea 16 empieza dentro de los primeros 3 s del tramo y termina antes de que el lápiz salga del agua; el plano no se queda quieto; el sonido no calla; el último movimiento va hacia arriba; último fotograma en #F3E9D2 plano",
     "publico": "repeticiones (bucle) y comentarios"
    },
-   "fundamento": "Regla 4 del método: el paso 8 se compara con el paso 1 con la misma imagen. Firma del lápiz bumerán (FIRMA_LAPIZ_BUMERAN.md). Hipótesis."
+   "fundamento": "Regla 4 del método: el paso 8 se compara con el paso 1 con la misma imagen. Orden v2.1, sección 11: el paso 8 lleva el aprendizaje de esta historia, dicho por humor seco y sin moraleja; se escribe por pieza y su forma no se repite en dos piezas seguidas. Firma del lápiz bumerán (FIRMA_LAPIZ_BUMERAN.md). Hipótesis."
   }
  ]
 }
