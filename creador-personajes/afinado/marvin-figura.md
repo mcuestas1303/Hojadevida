@@ -306,3 +306,38 @@ freno de pérdidas: no se insiste y se vuelve al prompt.
 - **Tatuaje del cuello: fuera.** Queda solo el del antebrazo (`No va`: tatuaje en el cuello).
 - **Siguiente objetivo: consistencia total** de la cara (y, en el look 2, de sus distintivos) en cualquier escena.
 - **Pendientes:** diseño final de los tatuajes y de las demás vestimentas.
+
+### v4 · 2026-12-11 · completar la hoja del look 1 (pedido del dueño; SIN GENERAR, espera su sí)
+
+- **Pedido del dueño, dicho a Producción sobre el baile de «M»**, textual: «Se perdió demasiado de mi cara en varios puntos no me
+  parezco complementa el sheet que tenias porque no me gusta».
+- **Qué falló en la hoja de hoy** (lectura de Producción): la referencia de cuerpo (`dac065d4-…`) trae casco y equipo a los pies,
+  el cuerpo salió más robusto que «delgado a medio» y las colas de la bandana casi no se vieron; de la cara solo hay una vista
+  de frente (`deb79874-…`), así que cuando el baile gira la cabeza el modelo inventa el perfil.
+- **Camino elegido por el Creador:** dos imágenes nuevas hechas desde el retrato oficial, no desde fotos reales. Es lo más
+  barato que ataca la causa (faltan ángulos de la cara y un cuerpo limpio). Soul ID con fotos reales queda como segundo
+  escalón, solo si esto no alcanza y solo si el dueño lo decide: usa su imagen real.
+- **Modelo:** Nano Banana 2, el mismo del retrato oficial aprobado. **Cotizado el 2026-12-11: 1,5 créditos por imagen; total 3.**
+  Una sola generación por pieza.
+
+| Pieza | Formato | Referencias | Qué debe verse |
+|---|---|---|---|
+| 1 · Hoja de cara | 16:9 | `deb79874-…` | La misma cabeza tres veces, misma luz pareja: de frente, tres cuartos y perfil. Barba del retrato oficial, bandana puesta, expresión neutra con la boca cerrada |
+| 2 · Cuerpo entero limpio | 9:16 | `deb79874-…` (cara) y `dac065d4-…` (traje) | De pie, de frente, brazos algo separados del cuerpo, manos vacías. Sin casco, sin equipo, nada en el suelo. Complexión delgada a media. Las dos colas de la bandana caen sobre un hombro, a la vista. Fondo gris liso |
+
+**Prompt pieza 1**
+
+```
+Character face reference sheet, cinematic realistic photo, real person, even soft studio lighting, plain light grey background. The exact same man as in reference image 1, identical face, shown three times side by side at the same scale, head and shoulders: front view, three-quarter view, and full side profile. Same face in all three: same nose, jawline, eyebrows, warm brown eyes, warm tan skin, the same short dark beard and mustache as in the reference, dark messy hair in upward tufts. He wears a cobalt blue tube headband with turquoise swirls on the forehead, tied at the back with two long tails visible in the profile view. Neutral relaxed expression, mouth closed, looking straight ahead in each view. Plain black crew neck top. No text, no labels, no extra people.
+```
+
+**Prompt pieza 2**
+
+```
+Cinematic realistic full-body photo, real person, real fabrics, even soft studio lighting, plain light grey seamless background, empty floor. The exact same man as in reference image 1, identical face, wearing the outfit of reference image 2: matte black softshell action suit with thin red piping on the chest and shoulders, sleeves pushed up to the elbows, a tiny turquoise volcano emblem on the chest, black boots. Lean, slim-to-medium athletic build, narrow waist, not bulky, not muscular. Standing straight facing the camera, arms relaxed and slightly away from the body, empty open hands, feet shoulder width apart, whole body visible from head to boots with margin. Cobalt blue tube headband with turquoise swirls on the forehead, its two long tails, each as long as his forearm, draped forward over his right shoulder and clearly visible. Short dark beard and mustache as in reference image 1, dark messy hair in upward tufts, calm friendly expression. No helmet, no gear, no props, no objects on the floor, no text.
+```
+
+- **Cómo se revisa (gratis):** la cara de las tres vistas contra el retrato oficial; en el cuerpo, que no haya casco ni equipo,
+  que se vean las dos colas y que la complexión sea delgada a media. Si una pieza sale mal se informa y no se rehace sin su sí.
+- **Después:** los IDs se pasan a Producción para el nuevo intento del baile (modelo de dos imágenes, 98 créditos, que cotiza
+  y pide Producción aparte).

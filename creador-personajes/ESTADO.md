@@ -92,6 +92,10 @@ Punto de entrada para retomar el proyecto de personajes, influencers y avatares 
 
 ## Pendiente
 
+**2026-12-11 · «M», look 1:** el dueño pidió completar la hoja porque en un baile se le perdió la cara. Definidas dos
+imágenes (hoja de cara con tres vistas y cuerpo entero limpio), Nano Banana 2, 3 créditos en total; **esperan su sí**.
+Detalle: `afinado/marvin-figura.md`, v4.
+
 **Próximo paso con «M»:**
 1. El dueño elige el retrato del look calvo (A o B).
 2. Regenerar el look 2 de cuerpo entero con esa cara, tatuaje del antebrazo y **sin** tatuaje en el cuello (≈1,5).
