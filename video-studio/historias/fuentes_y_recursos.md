@@ -93,7 +93,20 @@ usan los siete cortos del estudio del 6 de diciembre y los barridos.
 
 ## 6. Recurso a prueba: copiar el movimiento de una referencia a un personaje nuestro
 
-Estado al 2026-12-11: **no validado.** Primera prueba (Spike con el baile de un reel), sin resultado todavía.
+Estado al 2026-12-11: **sirve con condiciones** (juicio de Producción sobre una toma de 3 s; el dueño todavía no lo
+juzgó aquí).
+
+**Receta que funcionó:** transferencia de movimiento de Higgsfield (`hf_mult_motion_control`), 720p, una imagen del
+personaje y un recorte de la referencia de 3 s o más, sin audio. **28 créditos por 3 s**, unos 12 minutos. Aceptó un
+bailarín no humano y conservó la proporción del personaje (no lo deformó hacia el cuerpo de la referencia).
+
+**Condiciones:** el modelo copia también el escenario de la referencia (para publicar hay que darle otro fondo o
+reemplazarlo); puede cambiar detalles del vestuario (a Spike le cambió las plataformas por zapatillas bajas): se
+revisa contra la ficha en cada toma. A ese precio, 14 s cuestan del orden de 130 créditos.
+
+**Sin probar, para personajes de palitos:** sacar el esqueleto del movimiento de una referencia con una herramienta
+local y pasarlo a poses del motor por código, a 0 USD. No sirve para Spike (es fotorrealista) y depende de que la PC
+pueda correr la extracción.
 
 Lo aprendido hasta ahora, sin gastar créditos:
 
