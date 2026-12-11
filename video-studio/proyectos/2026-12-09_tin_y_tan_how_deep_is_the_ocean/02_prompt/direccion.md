@@ -30,7 +30,8 @@ está en `partitura_emocional.md`; aquí va lo que la justifica. Las secciones d
 ## 3. Fotografía (intención; la baja el director de fotografía)
 
 El plano se abre con la profundidad: sujeto al 50 % en la superficie y al 22 % en la caída; vuelve a crecer en el
-cuaderno. La cámara baja con ellos. El negro llega dentro del plano, nunca por corte.
+cuaderno. La cámara está fija en la superficie (tramos 1 y 2), baja con ellos (3 a 7), se queda quieta en el fondo (8), sube con
+ellos (9) y vuelve fija al encuadre del tramo 1 (10). El negro llega dentro del plano, nunca por corte.
 
 ## 3b. Color
 
