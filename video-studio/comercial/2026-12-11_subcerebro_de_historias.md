@@ -1,6 +1,6 @@
 # Sub-cerebro de creación de historias · borrador v0.1 · 2026-12-11
 
-> **Estado: BORRADOR para que el dueño lo revise.** No se le ha ordenado a nadie. Nada de esto rige todavía.
+> **Estado: SUPERADO el 2026-12-11 por `video-studio/historias/` tras la respuesta del dueño. Queda como registro.**
 
 ## 1. De dónde sale
 

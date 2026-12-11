@@ -1,0 +1,80 @@
+# La expectativa del dueño sobre las historias
+
+Sus palabras, con fecha. Debajo de cada cita, qué obliga a hacer. La lectura es del Motor (interpretación, no cita).
+Se agrega al final; no se borra.
+
+## 2026-12-10 · La animática no puede aburrir
+
+«la animática no sigue siendo aburrida […] cada parte del método podría ser parte del método por capítulo o por partes
+del video para producirlo».
+
+- La historia va sobre el círculo de ocho pasos y cada paso es una parte de la producción.
+
+## 2026-12-10 · El paso 8 no es una fórmula
+
+«El punto 8 no debería ser lo que se repite en cada video; podría ser una frase de aprendizaje, o un sarcasmo que
+evoque el aprendizaje, etc., siempre y cuando no sea monótono».
+
+- El cierre es propio de cada historia y su forma cambia de una pieza a otra.
+
+## 2026-12-11 · Las leyes básicas se respetan sin que él lo pida
+
+«hay acciones y leyes básicas que no estás respetando; por ejemplo, si alguien se tira al agua usualmente es con un
+clavado, el agua salpica; si alguien se tira lo hace desde una superficie, no de la nada. Pero ya me estoy cansando de
+hacerte ver este tipo de cosas porque en realidad considero que son básicas».
+
+- Toda acción tiene apoyo, gesto reconocible y consecuencia en el medio. No se espera a que él lo señale.
+
+## 2026-12-11 · El detalle va en la descripción
+
+«La idea es que la descripción sea lo suficientemente detallada de manera que no exista duda al producir […] Yo ya sé
+que si me tiro al agua hay diferentes posturas para tirarse, pero eso ya lo deberías saber».
+
+- La manera de hacer cada acción se escribe, y dice quién es el personaje.
+
+## 2026-12-11 · Por un mal prompt no se obtiene el máximo nivel
+
+«por un mal prompt no estamos obteniendo el máximo nivel de lo que podés generar».
+
+- El techo de la pieza lo pone el texto. Antes de culpar a la herramienta se revisa lo que se pidió.
+
+## 2026-12-11 · El creativo tiene que ser creativo
+
+«has creado una masa de tierra y está bien, pero el creativo no está siendo creativo; por ejemplo me imagino un puerto
+o un acantilado o incluso una imagen real empalmada al cartoon; me da la sensación que el creativo no sabe escribir
+considerando leyes físicas, descripción de entorno, descripción de detalles de cómo se comportan, qué hacen, qué
+sienten, qué dicen […] el creativo debe saber escribir un buen prompt que cuenta una excelente historia que provoque
+emociones y sepa decirte a ti y a las herramientas cómo se va a producir un video».
+
+- El lugar se imagina: nunca «una orilla», siempre un sitio con nombre y con cosas propias.
+- Un buen texto hace tres cosas a la vez: cuenta una historia, provoca una emoción y dice cómo se produce.
+- Mezclar imagen real con el dibujo es una opción válida.
+
+## 2026-12-11 · La escena la define el equipo
+
+«cada vez te doy indicaciones sobre la escena que estamos creando y eso deberías poder definirlo vos o el generador de
+prompts; para mí es prioritario crear el sub cerebro y aumentar las habilidades de escritura de prompts con base a lo
+que te describo como expectativa. Podría parecerse a cortos tipo Disney, o como Pixar, como algún video de referencia
+en los trends de YouTube, o en las ideas de YouTube, con base a los videos que te he pasado como referencia; todas esas
+son fuentes de animación, siguiendo con la estructura que te pasé de los 8 pasos, y la historia podría ser montada en
+cualquiera de esos escenarios […] no considero que el problema sea la herramienta, porque he visto el buen nivel de
+videos que se pueden generar contigo; el problema es cómo el prompt lo está pidiendo».
+
+- No se le pregunta por el escenario ni por detalles de escena: los decide el equipo y se le informa.
+- La vara: cortos de Disney y de Pixar, lo que es tendencia en YouTube y las referencias que él pasó.
+- No se le pide que apruebe fotogramas sueltos: lo que quiere es que el texto esté bien escrito.
+
+## 2026-12-11 · El equipo está desconectado
+
+«siento que está desconectado el equipo; hay que considerar dejar en un solo lugar los agentes que investigan y en
+otro solo los agentes que crean, o lo que consideres más adecuado; también investigá eso» y «hay agentes de
+audiovisual que deben colaborar en la generación del prompt».
+
+- Animación y fotografía escriben con el Generador. La organización del equipo está en estudio.
+
+## 2026-12-11 · Ya se gastó mucho en intentos
+
+«ya gastamos mucho haciendo intentos y seguimos sin crear lo que busco».
+
+- Antes de pintar o animar se comprueba el texto contra esta hoja. Un intento que falla por algo escrito aquí es un
+  fallo del equipo, no una prueba.
