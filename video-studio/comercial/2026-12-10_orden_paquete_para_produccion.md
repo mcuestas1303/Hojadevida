@@ -141,7 +141,11 @@ No cambian lo aprobado por el dueño; cambian cómo se cumple. Mandan sobre las 
   inventa ningún nombre.
 - **Costo estimado por el Generador (no medido):** ≈ 80 a 120 mil tokens, una sola vez; después, ≈ 30 a 40 % más de
   escritura suya por pieza (hipótesis).
-- **Pendiente del dueño:** que el programa del Generador y su control automático vivan en `video-studio/herramientas/`.
+- **Aprobado por el dueño (2026-12-10):** a las preguntas del Motor «1. ¿Arranca el Generador con ese costo de 80 a
+  120 mil tokens? 2. ¿Guarda su programa y el control en el repositorio? 3. ¿Autorizás la toma de voz nueva, gratuita,
+  del océano?» respondió, textual: «Si a todo». El programa y su control viven en `video-studio/herramientas/`. Tope:
+  120 mil tokens; con la sección 6c el Generador estima ≈ 90 a 135 mil: si llega al tope, para y avisa, y lo primero
+  que deja afuera es la prosa de la partitura armada por programa.
 
 ## 6c. Leyes básicas en cada acción (v1.2, 2026-12-11)
 
