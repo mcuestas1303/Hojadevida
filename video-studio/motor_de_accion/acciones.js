@@ -145,8 +145,13 @@ export const VERBOS = {
   // ---- el lápiz suelto (océano v2, 2026-12-10): se le va de la mano a `quien` en `suelta`, toca el agua en `agua` y desde ahí anda por su cuenta.
   // claves: [[cuándo, metros, y], …]: su profundidad (para la regla) y su altura dibujada desde el suelo; y = null: no se dibuja hasta la clave siguiente.
   // `recoge`: `quien` lo vuelve a tener en la mano desde ahí (hasta la firma de salida). Deja `medidas.lapiz_cae` (metros por fotograma).
+  // ---- agua con orilla (agua.js; física en manual/18). Va ANTES de lo que cae o se tira. `nivel`: superficie medida desde el suelo; `orilla_x`: canto de la orilla
+  agua: { opc: ['nivel', 'orilla_x', 'cielo', 'agua_arriba', 'agua_medio', 'agua_fondo', 'tierra'],
+    hace: (c, a) => { if (c.agua) throw new Error('GUION POR ACCIONES: «agua» va una sola vez por pieza'); c.agua = crearAgua(c, a); } },
+  salpicar: { pide: ['en', 'x'], opc: ['fuerza', 'ancho'], anclas: ['en'],          // fuerza: 0,35 un objeto chico · 1 clavado limpio · 1,5 de pie · 2 bomba (manual/18, 5.1)
+    hace: (c, a) => { if (!c.agua) throw new Error('GUION POR ACCIONES: «salpicar» sin «agua» antes'); c.agua.salpica(c.F(a.en), a.x, a.fuerza ?? 1, a.ancho ?? 0.1); } },
   lapiz_cae: { pide: ['quien', 'suelta', 'agua', 'claves'], opc: ['recoge', 'x', 'y_agua', 'largo'], anclas: ['suelta', 'agua', 'recoge'], claves: ['claves'], quienes: ['quien'],
-    hace: (c, a) => { const { B } = c, q = a.quien, S = c.F(a.suelta), A = c.F(a.agua), R = a.recoge != null ? c.F(a.recoge) : null, X = a.x ?? 0.5, ya = a.y_agua ?? -0.3, LARGO = a.largo ?? 0.62, v = c.lapizEnMano;
+    hace: (c, a) => { const { B } = c, q = a.quien, S = c.F(a.suelta), A = c.F(a.agua), R = a.recoge != null ? c.F(a.recoge) : null, X = a.x ?? 0.5, ya = a.y_agua ?? (c.agua ? c.agua.nivelRel : -0.3), LARGO = a.largo ?? 0.62, v = c.lapizEnMano;
       if (!v) throw new Error('GUION POR ACCIONES: «lapiz_cae» sin «firma_entrada» antes (nadie lleva el lápiz)');
       B.lapiz(v.q, 'aF', v.f0, S - 1); c.lapizEnMano = { q, f0: R ?? 1e9, f1: 1e9 };          // la mano lo lleva hasta el golpe; desde `recoge`, otra vez (la firma de salida le pone el final)
       const K = [[A, 0, ya], ...a.claves.map(k => [c.F(k[0]), k[1], k[2]])]; if (R != null) K.push([R, null, null]); K.sort((x, y) => x[0] - y[0]);
@@ -162,6 +167,7 @@ export const VERBOS = {
         g.strokeStyle = '#D9583B'; g.beginPath(); g.moveTo(-0.5 * L + 3, 0); g.lineTo(-0.36 * L, 0); g.stroke();
         g.fillStyle = '#2B2420'; g.beginPath(); g.moveTo(0.5 * L, -0.13 * U); g.lineTo(0.78 * L, 0); g.lineTo(0.5 * L, 0.13 * U); g.closePath(); g.fill(); });
       B.lamina({ nombre: 'lapiz_suelto', imagen: im, z: -0.3, orden: 6, pos: f => [X, c.Y + (yDe(f) ?? 0)], tam: f => f > A && yDe(f) != null ? LARGO / 4 : 0 });
+      if (c.agua) { c.agua.salpica(A, X, 0.35, 0.04); c.agua.burbujas(A + 3, A + 70, f => { const y = yDe(f); return y == null ? null : [X, c.Y + y]; }, 7, 0.06); }          // el «plop»: corona chica, chorrito, anillos y un hilo de burbujas mientras se frena
       B.gesto(q, S - 4, A + 12); K.forEach((k, i) => { if (i && k[2] != null && K[i - 1][2] == null) B.gesto(q, k[0] - 4, (K[i + 1] || k)[0] + 4); });          // el golpe es el gesto; cada vez que vuelve a verse, lo siguen con la cabeza
       c.marcas.push({ nombre: 'lapiz_suelta', f0: S, f1: A }, { nombre: 'lapiz_toca_agua', f0: A, f1: A }); if (R != null) c.marcas.push({ nombre: 'lapiz_recoge', f0: R, f1: R });
       c.alCerrar.push(() => c.HOOK.push([c.N - 1, () => { const metros = []; for (let f = 0; f < c.N; f++) metros.push(mDe(f)); (window.MEDIDAS = window.MEDIDAS || {}).lapiz_cae = { unidad: 'm', quien: q, suelta: S, agua: A, recoge: R, claves: K, metros }; }]));
@@ -187,6 +193,97 @@ function descenso(c, a) { const { B, G, lugar, m } = c, N = c.N, ps_ = [...c.par
     if (a.burbujas !== false) for (let f = v[0] + 8, i = 0; f < v[1] - 8; f += 9, i++) c.HOOK.push([f, () => { const p = B.personajes[qs[i % qs.length]].cabezaMundo.clone(); p.y += 0.3; m.soltar('humoC', p, m.V(0.05, 0.9, 0), 0.25, 1); }]); }
   const metros = [], luces = []; for (let f = 0; f < N; f++) { const mt = M(f); metros.push(Math.round(mt)); luces.push(+luz(mt).toFixed(3)); }
   c.HOOK.push([N - 1, () => { (window.MEDIDAS = window.MEDIDAS || {}).descenso = { unidad: 'm', fondo_m: Math.max(...ps_.map(p => p.metros)), paradas: ps_.map(p => ({ escena: p.escena, metros: p.metros, f0: p.f0, f1: p.f1 })), viajes: viajes.map(v => ({ f0: v[0], f1: v[1], de_m: v[2], a_m: v[3] })), metros, luz: luces }; }]);
+}
+
+// ---------------------------------------------------------------- AGUA CON ORILLA
+// Agua con orilla para el guion por acciones (prueba del 2026-12-11; dueño: «si alguien se tira al agua […] el agua salpica;
+// si alguien se tira lo hace desde una superficie, no de la nada»). Física y ficha de cada acción: manual/18.
+// Qué dibuja, todo dentro del mundo (no es postproducción):
+//   - cielo y agua de fondo (se oscurece hacia abajo), una tapa de agua vista desde arriba y una orilla con canto (caja con borde de tinta)
+//   - el agua de DELANTE: una lámina translúcida por delante de los cuerpos; lo que queda bajo la línea se ve a través del agua
+//   - la línea de la superficie, que ondula sola y con cada golpe (hundimiento, chorro central y anillos que se abren)
+//   - gotas (partícula `gota` del motor) en corona y en chorro; burbujas propias que suben meciéndose y revientan arriba
+// Uso desde un verbo: const A = crearAgua(c, { nivel, orilla_x }); A.salpica(f, x, fuerza); A.burbujas(f, () => [x, y], n, cada).
+// `nivel`: altura de la superficie medida desde el suelo de la pieza (negativa: el agua queda por debajo de la orilla).
+function crearAgua(c, a = {}) {
+  const m = c.m, { THREE, escena, lienzo } = m, Y = c.Y, NIV = Y + (a.nivel ?? -0.9), OX = a.orilla_x ?? 0.6, X1 = OX + 60, ZF = 0.55, ZB = -8, NX = 240, FPS = 30;
+  const col = { cielo: a.cielo || '#2E86C1', arriba: a.agua_arriba || '#1F6FA8', medio: a.agua_medio || '#0B2A4A', fondo: a.agua_fondo || '#06121F', tierra: a.tierra || '#7A5A3C', tinta: m.C.linea };
+  const basico = (o) => new THREE.MeshBasicMaterial({ toneMapped: false, fog: false, ...o });
+  const tex = cv => { const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; return t; };
+  // cielo
+  const cielo0 = new THREE.Mesh(new THREE.PlaneGeometry(900, 900), basico({ color: col.cielo, depthWrite: false })); cielo0.position.set(0, Y, ZB - 2); cielo0.renderOrder = -30; escena.add(cielo0);
+  const cvC = lienzo(2048, 1024, (g, w, h) => { const gr = g.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#1C5F9A'); gr.addColorStop(0.55, col.cielo); gr.addColorStop(1, '#7FC0E6'); g.fillStyle = gr; g.fillRect(0, 0, w, h);
+    g.fillStyle = 'rgba(243,233,210,0.92)'; g.beginPath(); g.arc(w * 0.61, h * 0.66, 44, 0, 7); g.fill();          // sol plano
+    const nube = (x, y, k) => { g.fillStyle = 'rgba(243,233,210,0.86)'; g.beginPath(); for (const [dx, dy, r] of [[0, 0, 40], [48, -18, 52], [104, -4, 44], [150, 8, 30], [60, 16, 46]]) { g.moveTo(x + dx * k + r * k, y + dy * k); g.arc(x + dx * k, y + dy * k, r * k, 0, 7); } g.fill(); g.fillRect(x - 30 * k, y + 20 * k, 200 * k, 26 * k); g.clearRect(x - 60 * k, y + 44 * k, 280 * k, 40 * k); };
+    g.save(); nube(w * 0.50, h * 0.80, 0.8); nube(w * 0.585, h * 0.70, 0.5); nube(w * 0.40, h * 0.72, 0.6); g.restore();
+    const gr2 = g.createLinearGradient(0, 0, 0, h); gr2.addColorStop(0, '#1C5F9A'); gr2.addColorStop(0.55, col.cielo); gr2.addColorStop(1, '#7FC0E6'); g.globalCompositeOperation = 'destination-over'; g.fillStyle = gr2; g.fillRect(0, 0, w, h); });
+  const cielo = new THREE.Mesh(new THREE.PlaneGeometry(56, 14), basico({ map: tex(cvC), depthWrite: false })); cielo.position.set(OX + 2, NIV + 7 + 2.6, ZB - 1); cielo.renderOrder = -29; escena.add(cielo);
+  // orilla lejana: una franja de tierra en el horizonte, para que el agua tenga dónde acabar
+  const lejos = new THREE.Mesh(new THREE.PlaneGeometry(160, 0.7), basico({ color: '#184E7C', depthWrite: false })); lejos.position.set(OX + 40, NIV + 2.6 + 0.3, ZB - 0.5); lejos.renderOrder = -28; escena.add(lejos);
+  // agua de fondo: degradado por profundidad con haces de luz que entran desde la superficie
+  const HONDO = 60, cvB = lienzo(256, 1024, (g, w, h) => { const gr = g.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, col.arriba); gr.addColorStop(0.1, col.medio); gr.addColorStop(0.3, col.fondo); gr.addColorStop(1, col.fondo); g.fillStyle = gr; g.fillRect(0, 0, w, h);
+    for (const [x0, an] of [[20, 26], [92, 14], [150, 34], [222, 18]]) { const l = g.createLinearGradient(0, 0, 0, h * 0.16); l.addColorStop(0, 'rgba(160,215,245,0.20)'); l.addColorStop(1, 'rgba(160,215,245,0)'); g.fillStyle = l; g.beginPath(); g.moveTo(x0, 0); g.lineTo(x0 + an, 0); g.lineTo(x0 + an - 60, h * 0.16); g.lineTo(x0 - 60, h * 0.16); g.closePath(); g.fill(); } });
+  const tB = tex(cvB); tB.wrapS = THREE.RepeatWrapping; tB.repeat.set(6, 1);
+  const fondo = new THREE.Mesh(new THREE.PlaneGeometry(160, HONDO), basico({ map: tB, depthWrite: false })); fondo.position.set(OX + 40, NIV - HONDO / 2, ZB); fondo.renderOrder = -28; escena.add(fondo);
+  // tapa del agua (la superficie vista desde arriba, de la línea de delante a la del fondo)
+  const tapa = new THREE.Mesh(new THREE.PlaneGeometry(160, ZF - ZB), basico({ color: col.arriba, transparent: true, opacity: 0.92, side: THREE.DoubleSide, depthWrite: false })); tapa.rotation.x = -Math.PI / 2; tapa.position.set(OX + 40, NIV - 0.02, (ZF + ZB) / 2); tapa.renderOrder = -27; escena.add(tapa);
+  // orilla: bloque con canto, de la izquierda hasta OX; la cara de arriba es el suelo donde pisan
+  const orilla = m.caja(40, 30, ZF - ZB + 0.1, col.tierra, 0.07); orilla.position.set(OX - 20, Y - 15, (ZF + ZB) / 2 + 0.05); escena.add(orilla);
+  orilla.traverse(o => { if (o.isMesh) { o.castShadow = false; if (o.material.isMeshLambertMaterial) o.material = basico({ color: col.tierra }); } });
+  // cara de delante de la orilla, dibujada: pasto arriba, capas de tierra, piedras y raíces en tinta; el canto que da al agua queda marcado
+  const AN = 16, AL = 12, cvO = lienzo(2048, 1536, (g, w, h) => { const u = w / AN; g.fillStyle = col.tierra; g.fillRect(0, 0, w, h);
+    for (const [y0, c2] of [[0.9, '#6B4E33'], [2.4, '#5C422B'], [4.6, '#4C3724'], [7.5, '#3B2B1D']]) { g.fillStyle = c2; g.beginPath(); g.moveTo(0, y0 * u); for (let x = 0; x <= w; x += 64) g.lineTo(x, y0 * u + Math.sin(x * 0.011 + y0 * 3) * 14 + Math.sin(x * 0.031 + y0) * 6); g.lineTo(w, h); g.lineTo(0, h); g.closePath(); g.fill(); }
+    g.strokeStyle = 'rgba(243,233,210,0.5)'; g.lineWidth = 5; g.lineCap = 'round';
+    for (let i = 0; i < 46; i++) { const x = (i * 397 % 2048), y = (0.5 + (i * 211 % 1000) / 1000 * 9) * u, r = 10 + (i * 73 % 30); g.beginPath(); g.ellipse(x, y, r * 1.4, r, (i % 5) * 0.3, 0, 7); g.stroke(); }          // piedras
+    g.strokeStyle = 'rgba(243,233,210,0.38)'; g.lineWidth = 4; for (let i = 0; i < 14; i++) { let x = (i * 151 + 60) % 2048, y = 0.38 * u; g.beginPath(); g.moveTo(x, y); for (let k = 0; k < 5; k++) { x += ((i * 7 + k * 13) % 40) - 20; y += 22 + (k * 9 + i) % 16; g.lineTo(x, y); } g.stroke(); }          // raíces
+    g.fillStyle = '#2F6B4F'; g.beginPath(); g.moveTo(0, 0); g.lineTo(w, 0); g.lineTo(w, 0.3 * u); for (let x = w; x >= 0; x -= 26) g.lineTo(x, (0.3 + ((x * 37) % 23) / 110) * u); g.closePath(); g.fill();          // pasto que cuelga
+    g.strokeStyle = col.tinta; g.lineWidth = 9; g.beginPath(); g.moveTo(0, 5); g.lineTo(w - 5, 5); g.lineTo(w - 5, h); g.stroke(); });
+  const cara = new THREE.Mesh(new THREE.PlaneGeometry(AN, AL), basico({ map: tex(cvO) })); cara.position.set(OX - AN / 2, Y - AL / 2, ZF + 0.12); cara.renderOrder = 1; escena.add(cara);
+  // la cara de arriba: pasto, con matas en tinta que se asoman sobre el canto
+  const arriba = new THREE.Mesh(new THREE.PlaneGeometry(40, ZF - ZB), basico({ color: '#3A7D5C' })); arriba.rotation.x = -Math.PI / 2; arriba.position.set(OX - 20, Y + 0.012, (ZF + ZB) / 2 + 0.1); escena.add(arriba);
+  const cvM = lienzo(1024, 64, (g, w, h) => { g.strokeStyle = col.tinta; g.lineWidth = 4; g.lineCap = 'round'; for (let i = 0; i < 40; i++) { const x = 12 + i * 25 + (i * 17 % 9), al = 14 + (i * 29 % 30); for (const d of [-7, 0, 8]) { g.beginPath(); g.moveTo(x, h); g.quadraticCurveTo(x + d * 0.4, h - al * 0.6, x + d, h - al); g.stroke(); } } });
+  const matas = new THREE.Mesh(new THREE.PlaneGeometry(8, 0.5), basico({ map: tex(cvM), transparent: true, depthWrite: false })); matas.position.set(OX - 4, Y + 0.25, ZF + 0.13); matas.renderOrder = 2; escena.add(matas);
+  // agua de delante: tira cuyo borde de arriba sigue la ola; alfa que crece con la profundidad
+  const cvF = lienzo(8, 512, (g, w, h) => { const gr = g.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, 'rgba(46,134,193,0.34)'); gr.addColorStop(0.12, 'rgba(20,74,122,0.52)'); gr.addColorStop(0.45, 'rgba(8,26,46,0.80)'); gr.addColorStop(1, 'rgba(6,18,31,0.93)'); g.fillStyle = gr; g.fillRect(0, 0, w, h); });
+  const PROF = 40, gF = new THREE.BufferGeometry(), pos = new Float32Array((NX + 1) * 2 * 3), uv = new Float32Array((NX + 1) * 2 * 2), idx = [];
+  for (let i = 0; i <= NX; i++) { const x = OX + (X1 - OX) * i / NX; pos.set([x, NIV, ZF, x, NIV - PROF, ZF], i * 6); uv.set([i / NX, 1, i / NX, 0], i * 4); if (i < NX) { const k = i * 2; idx.push(k, k + 1, k + 2, k + 1, k + 3, k + 2); } }
+  gF.setAttribute('position', new THREE.BufferAttribute(pos, 3)); gF.setAttribute('uv', new THREE.BufferAttribute(uv, 2)); gF.setIndex(idx);
+  const frente = new THREE.Mesh(gF, basico({ map: tex(cvF), transparent: true, depthWrite: false, depthTest: false, side: THREE.DoubleSide })); frente.renderOrder = 20; frente.frustumCulled = false; escena.add(frente);
+  // línea de la superficie (tinta clara), misma ola
+  const gL = new THREE.BufferGeometry(), posL = new Float32Array((NX + 1) * 2 * 3); gL.setAttribute('position', new THREE.BufferAttribute(posL, 3)); gL.setIndex(idx);
+  const linea = new THREE.Mesh(gL, basico({ color: col.tinta, transparent: true, opacity: 0.95, depthTest: false, side: THREE.DoubleSide })); linea.renderOrder = 21; linea.frustumCulled = false; escena.add(linea);
+  // la ola: fondo suave + lo que dejó cada golpe (hundimiento ≈ 4 f, chorro central ≈ 9 f después, anillos que viajan a 2,2 u/s y se apagan)
+  const golpes = [];
+  const ola = (x, f) => { const t = f / FPS; let y = 0.03 * Math.sin(1.7 * x - 2.1 * t) + 0.018 * Math.sin(3.3 * x + 1.5 * t + 1);
+    for (const G of golpes) { const s = (f - G.f) / FPS; if (s < 0 || s > 4) continue; const d = Math.abs(x - G.x), an = 0.2 + 0.12 * G.k;
+      y += G.k * 0.16 * Math.exp(-(((d - 2.2 * s) / 0.5) ** 2)) * Math.exp(-s / 1.1) * Math.cos(8 * (d - 2.2 * s));
+      y -= G.k * 0.26 * Math.exp(-((d / an) ** 2)) * Math.exp(-s / 0.1);
+      if (s > 0.1 && s < 0.55) y += G.k * 0.3 * Math.exp(-((d / (an * 0.6)) ** 2)) * Math.sin(Math.PI * (s - 0.1) / 0.45); }
+    return x < OX + 0.25 ? y * Math.max(0, (x - OX) / 0.25) : y; };          // contra la orilla la ola se queda quieta
+  const nivelEn = (x, f) => NIV + ola(x, f);
+  // burbujas propias: aro claro que sube meciéndose y revienta al llegar arriba
+  const tBur = tex(lienzo(64, 64, g => { g.fillStyle = 'rgba(190,225,245,0.16)'; g.beginPath(); g.arc(32, 32, 25, 0, 7); g.fill(); g.strokeStyle = col.tinta; g.lineWidth = 5; g.stroke(); g.lineWidth = 4; g.beginPath(); g.arc(32, 32, 16, 3.5, 4.6); g.stroke(); }));
+  const burb = [], cola = [];          // cola: [fotograma, fn] de lo que nace más tarde
+  const nace = (x, y, r) => { const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: tBur, transparent: true, depthTest: false, toneMapped: false, fog: false })); s.renderOrder = 22; s.scale.set(r, r, 1); s.position.set(x, y, ZF + 0.05); escena.add(s); burb.push({ s, vy: 1.1 + 2.4 * r + m.ra(0, 0.5), ph: m.ra(0, 6.28), r }); };
+  const A = { nivel: NIV, nivelRel: a.nivel ?? -0.9, orilla_x: OX, golpes, nivelEn,
+    // salpicadura en (x) al fotograma f; k = fuerza (0,35 un lápiz; 1 un clavado limpio; 2 una bomba). ancho: medio ancho de lo que entra
+    salpica(f, x, k = 1, ancho = 0.1) { golpes.push({ f, x, k }); const n = Math.round(5 + 9 * k), V = m.V;
+      cola.push([f, () => { for (let i = 0; i < n; i++) { const u = n === 1 ? 0 : i / (n - 1) * 2 - 1, lado = u < 0 ? -1 : 1, ab = 0.35 + 0.65 * Math.abs(u);          // corona: las de fuera salen más tendidas
+        m.soltar('gota', V(x + u * (ancho + 0.08), NIV + 0.05, ZF + 0.1), V(lado * (0.5 + 1.7 * ab) * (0.6 + 0.5 * k), (3.6 - 1.5 * ab) * (0.75 + 0.35 * k), 0), 0.12, 1); } }]);
+      cola.push([f + 5, () => { for (let i = 0; i < Math.round(1 + 2 * k); i++) m.soltar('gota', V(x, NIV + 0.1, ZF + 0.1), V(m.ra(-0.15, 0.15), (4.2 + 1.3 * i) * (0.7 + 0.3 * k), 0), 0.05, 1); }]);          // chorro central, un momento después
+      const nb = Math.round(4 + 8 * k); for (let i = 0; i < nb; i++) cola.push([f + 1 + Math.round(i * 22 / nb), () => nace(x + m.ra(-1, 1) * (ancho + 0.12), NIV - m.ra(0.25, 0.5 + 0.9 * k), m.ra(0.07, 0.11 + 0.07 * k))]);
+      c.marcas.push({ nombre: 'salpicadura', f0: f, f1: f + 30 }); },
+    // hilo de burbujas que sale de un punto que se mueve bajo el agua (un cuerpo, un lápiz)
+    burbujas(f0, f1, donde, cada = 5, r = 0.07) { for (let f = f0; f <= f1; f += cada) cola.push([f, () => { const p = donde(f); if (p && p[1] < NIV - 0.15) nace(p[0] + m.ra(-0.05, 0.05), p[1] + 0.1, r * m.ra(0.7, 1.3)); }]); },
+    paso(f) {
+      for (const q of cola) if (q[0] === f) q[1]();
+      for (let i = 0; i <= NX; i++) { const x = OX + (X1 - OX) * i / NX, y = nivelEn(x, f); pos[i * 6 + 1] = y; posL[i * 6] = x; posL[i * 6 + 1] = y + 0.03; posL[i * 6 + 2] = ZF + 0.01; posL[i * 6 + 3] = x; posL[i * 6 + 4] = y - 0.03; posL[i * 6 + 5] = ZF + 0.01; }
+      gF.attributes.position.needsUpdate = true; gL.attributes.position.needsUpdate = true;
+      for (let i = burb.length - 1; i >= 0; i--) { const b = burb[i], p = b.s.position; p.y += b.vy / FPS; p.x += Math.sin(f * 0.35 + b.ph) * 0.012;
+        if (p.y >= nivelEn(p.x, f) - b.r * 0.4) { escena.remove(b.s); b.s.material.dispose(); burb.splice(i, 1); golpes.push({ f, x: p.x, k: 0.05 }); } } } };
+  c.CADA.push(f => A.paso(f));
+  c.marcas.push({ nombre: 'orilla_y_agua', f0: 0, f1: c.N });
+  return A;
 }
 
 // ---------------------------------------------------------------- TOMAS: una toma = función que devuelve acciones (las expande el compilador, antes de validar)
@@ -244,7 +341,7 @@ function camaraPorOmision(c, PIEZA) {
 export async function interpretar(m, PIEZA, { banco2, cargarBanco, cargarImagen, MEDIDAS2 }) {
   const B = PIEZA.elenco ? banco2(m, PIEZA.elenco) : banco2(m), { G, Z2, lugar, ultimo } = B;
   B.banco(await cargarBanco());
-  const c = { m, B, G, Z2, lugar, ultimo, MEDIDAS2, Y: PIEZA.suelo_y ?? 0, escala: {}, alto: {}, img: {}, LAM: [], HOOK: [], res: {}, subePx: 0, poses: {}, modoEspera: new Map(), ausencias: [], conCamara: new Set(), escena: null, N: PIEZA.N, paradas: [], alCerrar: [], lapizEnMano: null, perezoso: PIEZA.omisiones !== false, trans: [], achatados: [], marcas: [], luz: null, fuera: new Set() };
+  const c = { m, B, G, Z2, lugar, ultimo, MEDIDAS2, Y: PIEZA.suelo_y ?? 0, escala: {}, alto: {}, img: {}, LAM: [], HOOK: [], res: {}, subePx: 0, poses: {}, modoEspera: new Map(), ausencias: [], conCamara: new Set(), escena: null, N: PIEZA.N, paradas: [], alCerrar: [], lapizEnMano: null, perezoso: PIEZA.omisiones !== false, trans: [], achatados: [], marcas: [], luz: null, fuera: new Set(), CADA: [], agua: null };
   await Promise.all(Object.entries(PIEZA.imagenes || {}).map(async ([n, ruta]) => { c.img[n] = await cargarImagen(ruta).catch(() => { console.error('GUION: no carga la imagen ' + ruta); return null; }); }));
   if (PIEZA.espacio) B.espacio();
   c.Z = id => { if (id && typeof id === 'object') { const { base, ...cambios } = id; return base ? { ...c.Z(base), ...cambios } : id; } const z = c.poses[id] || Z2[id]; if (!z) throw new Error('GUION POR ACCIONES: no existe la pose «' + id + '»'); return z; };
@@ -262,6 +359,6 @@ export async function interpretar(m, PIEZA, { banco2, cargarBanco, cargarImagen,
   for (const q in G) { G[q].cara.sort((x, y) => x[0] - y[0]); G[q].mira.sort((x, y) => x[0] - y[0]); }
   for (const q in G) G[q].pose.sort((x, y) => x[0] - y[0]);          // estable: lo que agregan el descenso y las omisiones entra en su sitio
   const GU = B.cerrar(PIEZA.N, PIEZA.caras || []), cc = GU.cadaCuadro;
-  if (c.HOOK.length) { c.HOOK.sort((x, y) => x[0] - y[0]); GU.cadaCuadro = (S_, dS, f) => { cc(S_, dS, f); for (const h of c.HOOK) if (h[0] === f) h[1](); }; }
+  if (c.HOOK.length || c.CADA.length) { c.HOOK.sort((x, y) => x[0] - y[0]); GU.cadaCuadro = (S_, dS, f) => { cc(S_, dS, f); for (const h of c.HOOK) if (h[0] === f) h[1](); for (const fn of c.CADA) fn(f); }; }
   return GU;
 }

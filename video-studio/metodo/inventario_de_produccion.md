@@ -6,7 +6,7 @@ aquí, o dice «no existe: pedir» con su tipo (verbo, pose, superficie, partíc
 acción cumple están en `metodo/2_produccion_audiovisual.md`, sección 0e, y la física de cada acción (ficha de seis
 tiempos y ejemplos) en `manual/18_fisica_basica_de_las_acciones.md`.
 
-Resumen: 34 verbos · 45 poses · 24 efectos del motor · 3 entornos · 21 cosas que NO existen todavía.
+Resumen: 36 verbos · 45 poses · 24 efectos del motor · 3 entornos · 18 cosas que NO existen todavía.
 
 ## 1. Lo que NO existe todavía (leer primero)
 
@@ -14,10 +14,7 @@ Si una acción necesita algo de esta lista, no se escribe como si existiera: se 
 
 | Qué | Tipo | A quién se pide | Dónde se vio la falta |
 |---|---|---|---|
-| Orilla, borde o muelle con canto (algo desde donde tirarse o sentarse) | superficie | Producción (motor), con costo al Motor | TIN-EN-L-002, animática v2, 2026-12-11 |
-| Línea de agua que tape lo que queda debajo (hoy el muñeco se dibuja encima del agua, no se mete) | superficie | Producción (motor), con costo al Motor | TIN-EN-L-002, animática v2 |
-| Agua con volumen: ondulación de la superficie, hundimiento donde algo entra, luz que se apaga hacia abajo dentro del plano | deformación y luz | Producción (motor), con costo al Motor | TIN-EN-L-002, animática v1 y v2 |
-| Salpicadura, ondas en la superficie y burbujas que suben. Las partículas `gota`, `polvo` y `onda` existen en el motor, pero ningún verbo las usa ni están hechas para agua | partícula (conectar a un verbo) | Producción (motor), con costo al Motor | TIN-EN-L-002, animática v2 |
+| Fondo del mar, paredes y agua de gran profundidad con el verbo `agua` (hoy `agua` da orilla, superficie y los primeros metros; el descenso largo sigue con telones planos) | entorno | Producción (motor), con costo al Motor | prueba de orilla y agua, 2026-12-11 |
 | Sedimento que se levanta al posarse en el fondo (hoy `posarse` solo deja una marca) | partícula (conectar a un verbo) | Producción (motor), con costo al Motor | TIN-EN-L-002, animática v2 |
 | Clavado: anticipación (agacharse, brazos atrás), vuelo estirado, entrada al agua, cuerpo ya bajo el agua | pose y verbo | Creador de personajes (poses) y Producción (verbo) | TIN-EN-L-002, animática v2 |
 | Nadar hacia abajo y hacia arriba con brazada (hoy `nadar` mueve una pose de pie) | pose | Creador de personajes | TIN-EN-L-002 |
@@ -71,6 +68,8 @@ Si una acción necesita algo de esta lista, no se escribe como si existiera: se 
 | `arrodillarse` | quien, en | — |
 | `doblar_hoja` | en | quien, dura, xs |
 | `marca` | nombre, desde | hasta |
+| `agua` | — | nivel, orilla_x, cielo, agua_arriba, agua_medio, agua_fondo, tierra |
+| `salpicar` | en, x | fuerza, ancho |
 | `lapiz_cae` | quien, suelta, agua, claves | recoge, x, y_agua, largo |
 | `profundidad` | en, metros | quieto, hasta |
 | `descender` | — | quienes, burbujas, color_claro, color_hondo, hunde |

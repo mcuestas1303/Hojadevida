@@ -74,25 +74,32 @@ def arma():
           '«Con verbo» = se puede pedir desde el guion por acciones. «Sin verbo» = existe en el motor pero ningún verbo lo usa:',
           'conectarlo es trabajo de Producción (más barato que hacerlo nuevo) y se le dice al Motor con su costo.', '',
           '| Efecto | Tipo | ¿Con verbo? |', '|---|---|---|']
+    EF = []
     for e in cat['efectos']['lista']:
         ids = [s.strip() for s in re.split(r'[,(]+', e['id'].split(':')[0]) if re.fullmatch(r'[A-Za-z_]\w{3,}', s.strip())]
         usa = any(re.search(r'\b' + re.escape(s) + r'\s*\(', codigo) for s in ids)          # solo cuenta si un verbo lo LLAMA
-        L.append(f'| {e["id"]} | {e["tipo"]} | {"sí" if usa else "sin verbo"} |')
+        L.append(f'| {e["id"]} | {e["tipo"]} | {"sí" if usa else "sin verbo"} |'); EF.append({'id': e['id'], 'tipo': e['tipo'], 'con_verbo': usa})
     L += ['', '## 5. Entornos, paletas, cámara y sonidos', '']
     for e in cat['entornos']:
         L.append(f'- Entorno `{e["id"]}`: {", ".join(e.get("temas") or [])}. {corta(e.get("nota") or "", 200)}')
     L.append('- Paletas: ' + ', '.join(f'`{p["id"]}`' for p in cat['paletas']) + '.')
     L.append(f'- Cámara: {corta(cat["camara"]["que_es"], 260)} Verbo `camara`: {"sí" if "camara" in V else "no"}.')
     L.append('- Sonidos hechos por programa: ' + ', '.join(cat['sonidos']['lista']) + '.')
-    return '\n'.join(L) + '\n'
+    datos = {'que_es': 'Copia en datos de metodo/inventario_de_produccion.md; la escribe herramientas/inventario_de_produccion.py. No se edita a mano.',
+             'no_existe': falta, 'verbos': V,
+             'poses': [{'grupo': g, 'id': i, 'para': [x for x in para.split(', ') if x], 'estado': est, 'que_es': nota} for g, i, para, est, nota in P],
+             'efectos': EF, 'entornos': [e['id'] for e in cat['entornos']], 'paletas': [p['id'] for p in cat['paletas']], 'sonidos': cat['sonidos']['lista']}
+    return '\n'.join(L) + '\n', json.dumps(datos, ensure_ascii=False, indent=1) + '\n'
 
 
 if __name__ == '__main__':
-    texto = arma()
+    texto, datos = arma()
+    SALIDA_J = SALIDA.with_suffix('.json')
     if '--comprobar' in sys.argv:
         viejo = SALIDA.read_text(encoding='utf-8') if SALIDA.exists() else ''
-        ok = viejo == texto
+        ok = viejo == texto and SALIDA_J.exists() and SALIDA_J.read_text(encoding='utf-8') == datos
         print('INVENTARIO: al día' if ok else 'INVENTARIO: viejo; correr herramientas/inventario_de_produccion.py')
         sys.exit(0 if ok else 1)
     SALIDA.write_text(texto, encoding='utf-8', newline='\n')
+    SALIDA_J.write_text(datos, encoding='utf-8', newline='\n')
     print(f'INVENTARIO: {SALIDA.relative_to(RAIZ)} · {texto.count(chr(10))} renglones')

@@ -1,0 +1,19 @@
+{
+ "id": "e1", "dura_f": 200, "sujeto_pct": 38,
+ "acciones": [
+  {"verbo": "colocar", "quien": "tan", "x": -0.9, "z": -0.5, "cara": "curiosidad"},
+  {"verbo": "colocar", "quien": "tin", "x": -3.0, "z": -1.2, "cara": "curiosidad"},
+  {"verbo": "agua", "nivel": -0.9, "orilla_x": 0.2},
+  {"verbo": "firma_entrada", "id": "firma", "recibe": "tan"},
+  {"verbo": "camara", "desde": "escena", "claves": [["escena", 0.5, 0.6, 38], ["escena+92", 0.5, 0.6, 38], ["escena+196", 1.0, -3.0, 38]]},
+  {"verbo": "mirar", "quien": "tin", "en": "escena+34", "hacia": "abajo", "pose": "GES-tin-E02-4"},
+  {"verbo": "mover", "quien": "tin", "en": "escena+50", "a": [-2.35, 0], "dura": 14},
+  {"verbo": "senalar", "quien": "tin", "en": "escena+56"},
+  {"verbo": "marca", "nombre": "codazo", "desde": "escena+64", "hasta": "escena+68"},
+  {"verbo": "lapiz_cae", "quien": "tan", "suelta": "escena+66", "agua": "escena+86", "x": 1.2, "claves": [["escena+100", 1, -1.7], ["escena+140", 3, -2.7], ["escena+199", 8, -4.2]]},
+  {"verbo": "pose", "quien": "tan", "en": "escena+68", "pose": "GES-tan-E05-5", "transicion": 5},
+  {"verbo": "cara", "quien": "tan", "en": "escena+66", "cara": "sorpresa"},
+  {"verbo": "cara", "quien": "tin", "en": "escena+72", "cara": "sorpresa_suave"},
+  {"verbo": "mirar", "quien": "tan", "en": "escena+96", "hacia": "abajo"}
+ ]
+}

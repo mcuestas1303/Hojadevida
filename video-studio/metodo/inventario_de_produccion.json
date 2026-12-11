@@ -1,0 +1,1086 @@
+{
+ "que_es": "Copia en datos de metodo/inventario_de_produccion.md; la escribe herramientas/inventario_de_produccion.py. No se edita a mano.",
+ "no_existe": [
+  {
+   "que": "Fondo del mar, paredes y agua de gran profundidad con el verbo `agua` (hoy `agua` da orilla, superficie y los primeros metros; el descenso largo sigue con telones planos)",
+   "tipo": "entorno",
+   "a_quien": "Producción (motor), con costo al Motor",
+   "visto_en": "prueba de orilla y agua, 2026-12-11"
+  },
+  {
+   "que": "Sedimento que se levanta al posarse en el fondo (hoy `posarse` solo deja una marca)",
+   "tipo": "partícula (conectar a un verbo)",
+   "a_quien": "Producción (motor), con costo al Motor",
+   "visto_en": "TIN-EN-L-002, animática v2"
+  },
+  {
+   "que": "Clavado: anticipación (agacharse, brazos atrás), vuelo estirado, entrada al agua, cuerpo ya bajo el agua",
+   "tipo": "pose y verbo",
+   "a_quien": "Creador de personajes (poses) y Producción (verbo)",
+   "visto_en": "TIN-EN-L-002, animática v2"
+  },
+  {
+   "que": "Nadar hacia abajo y hacia arriba con brazada (hoy `nadar` mueve una pose de pie)",
+   "tipo": "pose",
+   "a_quien": "Creador de personajes",
+   "visto_en": "TIN-EN-L-002"
+  },
+  {
+   "que": "Sentado, y sentado dibujando",
+   "tipo": "pose",
+   "a_quien": "Creador de personajes",
+   "visto_en": "TIN-EN-L-002, tramos 1 y 10"
+  },
+  {
+   "que": "Visera con la mano (subirla y bajarla)",
+   "tipo": "pose",
+   "a_quien": "Creador de personajes",
+   "visto_en": "TIN-EN-L-002, tramos 1 y 10"
+  },
+  {
+   "que": "Codazo y brazo golpeado que suelta lo que lleva",
+   "tipo": "pose",
+   "a_quien": "Creador de personajes",
+   "visto_en": "TIN-EN-L-002, tramo 1"
+  },
+  {
+   "que": "Mirarse la mano vacía",
+   "tipo": "pose",
+   "a_quien": "Creador de personajes",
+   "visto_en": "TIN-EN-L-002, tramo 2"
+  },
+  {
+   "que": "Agacharse a recoger algo del suelo",
+   "tipo": "pose",
+   "a_quien": "Creador de personajes",
+   "visto_en": "TIN-EN-L-002, tramo 8"
+  },
+  {
+   "que": "Sostener o abrazar un objeto que alumbra y apuntarlo hacia abajo",
+   "tipo": "pose",
+   "a_quien": "Creador de personajes",
+   "visto_en": "TIN-EN-L-002, tramos 4 a 7"
+  },
+  {
+   "que": "Tantear a ciegas, tiritar de frío y encogerse por la presión, con el cuerpo y no solo con un temblor",
+   "tipo": "pose",
+   "a_quien": "Creador de personajes",
+   "visto_en": "TIN-EN-L-002, tramos 4 a 6"
+  },
+  {
+   "que": "Apoyar la palma en una pared",
+   "tipo": "pose",
+   "a_quien": "Creador de personajes",
+   "visto_en": "TIN-EN-L-002, tramo 6"
+  },
+  {
+   "que": "Pasar y recibir una hoja; doblar una hoja con las dos manos",
+   "tipo": "pose",
+   "a_quien": "Creador de personajes",
+   "visto_en": "TIN-EN-L-002, tramos 8 y 10"
+  },
+  {
+   "que": "Lanzar hacia arriba (el lanzamiento del banco es hacia delante)",
+   "tipo": "pose",
+   "a_quien": "Creador de personajes",
+   "visto_en": "TIN-EN-L-002, tramo 9"
+  },
+  {
+   "que": "Espera de Tin sin lápiz con la mano a la vista (`POS-espera-1` se la esconde)",
+   "tipo": "pose",
+   "a_quien": "Creador de personajes",
+   "visto_en": "TIN-EN-L-002, control de personajes"
+  },
+  {
+   "que": "Objetos dibujados que se ven: hoja de Tan, farol, mapa, paredes de fosa, fondo del mar (hoy son solo marcas en la medida)",
+   "tipo": "pieza de entorno",
+   "a_quien": "Producción (piezas), tras el visto del dueño",
+   "visto_en": "TIN-EN-L-002, animática v2"
+  },
+  {
+   "que": "Entorno de océano: los tres entornos del motor son de ciudad y tienda",
+   "tipo": "entorno",
+   "a_quien": "Producción (motor), con costo al Motor",
+   "visto_en": "TIN-EN-L-002"
+  },
+  {
+   "que": "Cámara que viaja con profundidad (acercarse, paralaje entre capas). Existe cámara por planos, usada en un short; el guion por acciones no la ha usado en un largo",
+   "tipo": "cámara",
+   "a_quien": "Producción (motor), con costo al Motor",
+   "visto_en": "crítica del dueño al nivel de animación, 2026-12-10"
+  }
+ ],
+ "verbos": {
+  "colocar": {
+   "pide": [
+    "quien",
+    "x",
+    "z"
+   ],
+   "opc": [
+    "y",
+    "mira",
+    "cara",
+    "escala",
+    "veces"
+   ]
+  },
+  "ausente": {
+   "pide": [
+    "quien",
+    "desde",
+    "hasta"
+   ],
+   "opc": []
+  },
+  "mover": {
+   "pide": [
+    "quien",
+    "en",
+    "a"
+   ],
+   "opc": [
+    "dura",
+    "suave",
+    "pose_al_salir",
+    "pose_al_llegar"
+   ]
+  },
+  "pose": {
+   "pide": [
+    "quien",
+    "en",
+    "pose"
+   ],
+   "opc": [
+    "transicion",
+    "suave",
+    "espera"
+   ]
+  },
+  "poses": {
+   "pide": [
+    "quien",
+    "claves"
+   ],
+   "opc": []
+  },
+  "esperar": {
+   "pide": [
+    "quien",
+    "pose",
+    "desde",
+    "hasta"
+   ],
+   "opc": [
+    "cada",
+    "fuerza",
+    "solo"
+   ]
+  },
+  "asentir": {
+   "pide": [
+    "quien",
+    "en"
+   ],
+   "opc": [
+    "pose",
+    "pose_baja"
+   ]
+  },
+  "cara": {
+   "pide": [
+    "quien",
+    "en",
+    "cara"
+   ],
+   "opc": []
+  },
+  "ciclo": {
+   "pide": [
+    "quien",
+    "ciclo",
+    "desde",
+    "hasta"
+   ],
+   "opc": []
+  },
+  "volar": {
+   "pide": [
+    "quien",
+    "desde",
+    "a"
+   ],
+   "opc": [
+    "hasta",
+    "pose",
+    "pose_final",
+    "tiende",
+    "endereza",
+    "estela"
+   ]
+  },
+  "festejar": {
+   "pide": [
+    "quien",
+    "en",
+    "pose"
+   ],
+   "opc": [
+    "carga",
+    "veces",
+    "cada"
+   ]
+  },
+  "tocar": {
+   "pide": [
+    "quien",
+    "a",
+    "en"
+   ],
+   "opc": [
+    "modo",
+    "corre",
+    "dist"
+   ]
+  },
+  "golpear": {
+   "pide": [
+    "quien",
+    "a",
+    "en"
+   ],
+   "opc": [
+    "sube",
+    "queda",
+    "acercarse",
+    "dura",
+    "pose_despedido",
+    "pose_queda"
+   ]
+  },
+  "lamina": {
+   "pide": [
+    "nombre",
+    "imagen",
+    "claves"
+   ],
+   "opc": [
+    "capa",
+    "tipo",
+    "z",
+    "mascara",
+    "lineal"
+   ]
+  },
+  "camara": {
+   "pide": [
+    "desde",
+    "claves"
+   ],
+   "opc": []
+  },
+  "firma_entrada": {
+   "pide": [],
+   "opc": [
+    "atrapa",
+    "recibe",
+    "lapiz_hasta"
+   ]
+  },
+  "firma_salida": {
+   "pide": [
+    "lanza"
+   ],
+   "opc": [
+    "pasa",
+    "de",
+    "lanzador",
+    "hacia",
+    "tono_final"
+   ]
+  },
+  "hundirse": {
+   "pide": [
+    "quien",
+    "desde"
+   ],
+   "opc": [
+    "dura",
+    "baja",
+    "pose"
+   ]
+  },
+  "nadar": {
+   "pide": [
+    "quien",
+    "desde",
+    "hasta"
+   ],
+   "opc": [
+    "cada"
+   ]
+  },
+  "senalar": {
+   "pide": [
+    "quien",
+    "en"
+   ],
+   "opc": [
+    "pose",
+    "dura"
+   ]
+  },
+  "mirar": {
+   "pide": [
+    "quien",
+    "en",
+    "hacia"
+   ],
+   "opc": [
+    "pose"
+   ]
+  },
+  "tantear": {
+   "pide": [
+    "quien",
+    "desde",
+    "hasta"
+   ],
+   "opc": [
+    "pose"
+   ]
+  },
+  "dibujar": {
+   "pide": [
+    "quien",
+    "en"
+   ],
+   "opc": [
+    "dura",
+    "pose"
+   ]
+  },
+  "encender_luz": {
+   "pide": [
+    "quien",
+    "en"
+   ],
+   "opc": [
+    "nombre",
+    "tam",
+    "color"
+   ]
+  },
+  "apagar_luz": {
+   "pide": [
+    "en"
+   ],
+   "opc": []
+  },
+  "achatarse": {
+   "pide": [
+    "quien",
+    "desde",
+    "hasta"
+   ],
+   "opc": [
+    "cuanto"
+   ]
+  },
+  "temblar": {
+   "pide": [
+    "quien",
+    "desde",
+    "hasta"
+   ],
+   "opc": [
+    "amplitud"
+   ]
+  },
+  "posarse": {
+   "pide": [
+    "quien",
+    "en"
+   ],
+   "opc": [
+    "baja",
+    "pose"
+   ]
+  },
+  "arrodillarse": {
+   "pide": [
+    "quien",
+    "en"
+   ],
+   "opc": []
+  },
+  "doblar_hoja": {
+   "pide": [
+    "en"
+   ],
+   "opc": [
+    "quien",
+    "dura",
+    "xs"
+   ]
+  },
+  "marca": {
+   "pide": [
+    "nombre",
+    "desde"
+   ],
+   "opc": [
+    "hasta"
+   ]
+  },
+  "agua": {
+   "pide": [],
+   "opc": [
+    "nivel",
+    "orilla_x",
+    "cielo",
+    "agua_arriba",
+    "agua_medio",
+    "agua_fondo",
+    "tierra"
+   ]
+  },
+  "salpicar": {
+   "pide": [
+    "en",
+    "x"
+   ],
+   "opc": [
+    "fuerza",
+    "ancho"
+   ]
+  },
+  "lapiz_cae": {
+   "pide": [
+    "quien",
+    "suelta",
+    "agua",
+    "claves"
+   ],
+   "opc": [
+    "recoge",
+    "x",
+    "y_agua",
+    "largo"
+   ]
+  },
+  "profundidad": {
+   "pide": [
+    "en",
+    "metros"
+   ],
+   "opc": [
+    "quieto",
+    "hasta"
+   ]
+  },
+  "descender": {
+   "pide": [],
+   "opc": [
+    "quienes",
+    "burbujas",
+    "color_claro",
+    "color_hondo",
+    "hunde"
+   ]
+  }
+ },
+ "poses": [
+  {
+   "grupo": "emociones",
+   "id": "GES-tan-E09-3",
+   "para": [
+    "tan"
+   ],
+   "estado": "visto en hoja",
+   "que_es": "Pregunta con la mano abierta y vacía, palma arriba, tendida hacia quien mira; se inclina hacia delante. Es la mano donde al final cabe la moneda (GES-tan-E10-3): mismo brazo, misma altura."
+  },
+  {
+   "grupo": "emociones",
+   "id": "GES-tin-E09-3",
+   "para": [
+    "tin"
+   ],
+   "estado": "visto en hoja",
+   "que_es": "La misma pregunta para Tin: abre la mano libre (la de atrás); el lápiz se queda abajo en la otra."
+  },
+  {
+   "grupo": "emociones",
+   "id": "POS-E02-carga",
+   "para": [
+    "tin",
+    "tan"
+   ],
+   "estado": "visto en hoja",
+   "que_es": "Clave de carga del rebote: se agacha 3 a 4 fotogramas con los puños al pecho. Solo existe para la secuencia."
+  },
+  {
+   "grupo": "emociones",
+   "id": "GES-tin-E02-4",
+   "para": [
+    "tin",
+    "tan"
+   ],
+   "estado": "visto en hoja",
+   "que_es": "Arriba del rebote, torso echado hacia el objeto, un brazo arriba y el otro a media altura. Vale para los dos (el id lleva «tin» porque así lo pide la partitura). Alterna con la variante b en cada rebote."
+  },
+  {
+   "grupo": "emociones",
+   "id": "GES-tin-E02-4b",
+   "para": [
+    "tin",
+    "tan"
+   ],
+   "estado": "visto en hoja",
+   "que_es": "Variante con los brazos cambiados (arriba el de atrás). Para Tin es la que deja el lápiz más bajo."
+  },
+  {
+   "grupo": "emociones",
+   "id": "POS-E08-carga",
+   "para": [
+    "tin",
+    "tan"
+   ],
+   "estado": "visto en hoja",
+   "que_es": "Clave de carga del triunfo: 4 fotogramas recogido antes de soltar el puño."
+  },
+  {
+   "grupo": "emociones",
+   "id": "GES-tan-E08-4",
+   "para": [
+    "tan"
+   ],
+   "estado": "visto en hoja",
+   "que_es": "Puño de delante arriba y adelante (en diagonal, para que el brazo no cruce la cara), torso arqueado atrás, la otra mano a la cadera, peso en una pierna. Asimétrica a propósito (no es «celebra» con los dos brazos). Se sostiene 12 fotogramas o más. Retoque del 2026-12-08: brazo del puño a [128, 128]; con el largo 1 que hoy dibuja el motor, a [136, 148] el puño quedaba pegado al borde de la cara (lo vio Producción en f730 y f750)."
+  },
+  {
+   "grupo": "emociones",
+   "id": "GES-tin-E08-4",
+   "para": [
+    "tin"
+   ],
+   "estado": "visto en hoja",
+   "que_es": "El triunfo de Tin: sube el puño de la mano libre (la de atrás); el lápiz baja y se queda quieto. Sirve de pie y flotando tras el combo (tramo 8). Retoque del 2026-12-08: brazo del puño a [128, 128]; con el largo 1 que hoy dibuja el motor, a [136, 148] el puño quedaba pegado al borde de la cara (lo vio Producción en f730 y f750)."
+  },
+  {
+   "grupo": "emociones",
+   "id": "POS-E04-aire",
+   "para": [
+    "tin",
+    "tan"
+   ],
+   "estado": "visto en hoja",
+   "que_es": "Clave en el aire del salto atrás: 2 a 4 fotogramas, sin anticipación (la sorpresa no avisa)."
+  },
+  {
+   "grupo": "emociones",
+   "id": "GES-tin-E04-4",
+   "para": [
+    "tin",
+    "tan"
+   ],
+   "estado": "visto en hoja",
+   "que_es": "Cae atrás con los brazos abiertos y se queda quieto 8 a 12 fotogramas. Vale para los dos. En Tin el lápiz queda en la mano de delante, apuntando afuera."
+  },
+  {
+   "grupo": "emociones",
+   "id": "GES-tin-E14-2",
+   "para": [
+    "tin"
+   ],
+   "estado": "visto en hoja",
+   "que_es": "En vuelo, casi inmóvil: el brazo del lápiz tendido marca un punto. Alterna con la clave -levanta cada 6 a 8 fotogramas, un punto por golpe; el resto del cuerpo no se mueve (solo la bufanda de Tan, si está). Medida de Producción en el guion v2 (2026-12-08, en seco y en 60 fotogramas sueltos): la mano del lápiz baja para no tapar la cara."
+  },
+  {
+   "grupo": "emociones",
+   "id": "GES-tin-E14-2-levanta",
+   "para": [
+    "tin"
+   ],
+   "estado": "visto en hoja",
+   "que_es": "Clave del ciclo de puntos: el lápiz se levanta del aire entre punto y punto. Medida de Producción en el guion v2 (2026-12-08, en seco y en 60 fotogramas sueltos): misma corrección de la mano del lápiz."
+  },
+  {
+   "grupo": "emociones",
+   "id": "GES-tan-E10-3",
+   "para": [
+    "tan"
+   ],
+   "estado": "visto en hoja",
+   "que_es": "La moneda sobre la palma abierta, a la altura del pecho; cabeza inclinada hacia ella, la otra mano cerca sin taparla. Mismo brazo que la mano vacía del gancho."
+  },
+  {
+   "grupo": "emociones",
+   "id": "GES-tan-E10-3b",
+   "para": [
+    "tan"
+   ],
+   "estado": "visto en hoja",
+   "que_es": "Variante: tiende la palma con la moneda hacia quien mira, cabeza arriba."
+  },
+  {
+   "grupo": "emociones",
+   "id": "GES-tin-E05-5",
+   "para": [
+    "tin"
+   ],
+   "estado": "visto en hoja",
+   "que_es": "Cabeza echada atrás 25°, brazos flojos, medio paso atrás lento (14 a 18 fotogramas). El lápiz cuelga. Pensada para verse pequeña (18 % del alto) y en el plano de emoción (52 %). Medida de Producción en el guion v2 (2026-12-08, en seco y en 60 fotogramas sueltos): los brazos flojos se perdían contra el cuerpo; cuelgan abiertos a cada lado."
+  },
+  {
+   "grupo": "emociones",
+   "id": "GES-tan-E05-5",
+   "para": [
+    "tan"
+   ],
+   "estado": "visto en hoja",
+   "que_es": "La de Tan, casi igual pero no gemela: un poco menos echada atrás; entra 2 o 3 fotogramas después que Tin. Medida de Producción en el guion v2 (2026-12-08, en seco y en 60 fotogramas sueltos): los brazos flojos se perdían contra el cuerpo; cuelgan abiertos a cada lado."
+  },
+  {
+   "grupo": "emociones",
+   "id": "GES-tin-E31-3",
+   "para": [
+    "tin"
+   ],
+   "estado": "visto en hoja",
+   "que_es": "De pie, peso en una pierna, hombros sueltos, cabeza apenas inclinada. Va hombro con hombro con Tan. Medida de Producción en el guion v2 (2026-12-08, en seco y en 60 fotogramas sueltos): con los brazos pegados al cuerpo no se leían las manos; se abren un poco a cada lado."
+  },
+  {
+   "grupo": "emociones",
+   "id": "GES-tan-E31-3",
+   "para": [
+    "tan"
+   ],
+   "estado": "visto en hoja",
+   "que_es": "La misma pose con dos o tres fotogramas de desfase respecto a Tin. Medida de Producción en el guion v2 (2026-12-08, en seco y en 60 fotogramas sueltos): con los brazos pegados al cuerpo no se leían las manos; se abren un poco a cada lado."
+  },
+  {
+   "grupo": "emociones",
+   "id": "GES-tin-E14-2-erguido",
+   "para": [
+    "tin"
+   ],
+   "estado": "visto en hoja",
+   "que_es": "Flotando de pie, quieto: torso casi vertical hacia el rival, piernas juntas colgando, brazo del lápiz tendido al frente a la altura del hombro, el otro pegado al cuerpo. Sustituye a GES-tin-E14-2 cuando el cuerpo va erguido. Pedida por Producción para el tramo 7 del piloto v2 (f1300–f1440): el director quiere cuerpos erguidos, porque tendido se lee «siguen viajando». Diseñada para leerse con largo 1 y mano cerrada."
+  },
+  {
+   "grupo": "emociones",
+   "id": "GES-tin-E14-2-erguido-levanta",
+   "para": [
+    "tin"
+   ],
+   "estado": "visto en hoja",
+   "que_es": "El lápiz en alto y se queda: la mano sube unos 20° sobre el hombro y el lápiz queda de punta hacia arriba, delante de la cara sin tocarla. Con largo 1 no se puede subir a 45°: el brazo cruza la cara (probado en hoja). Cuando el motor lea `lar`, puede ir a [135, 135] con largo 1,5. Sustituye a GES-tin-E14-2-levanta. Pedida por Producción para el tramo 7 del piloto v2 (f1300–f1440): el director quiere cuerpos erguidos, porque tendido se lee «siguen viajando». Diseñada para leerse con largo 1 y mano cerrada."
+  },
+  {
+   "grupo": "emociones",
+   "id": "GES-tan-E14-2-erguida",
+   "para": [
+    "tan"
+   ],
+   "estado": "visto en hoja",
+   "que_es": "Flotando de pie, mirando al rival: torso vertical, brazos abajo separados 15° del cuerpo, piernas juntas. La bufanda va a plomo, sin estela: eso lo pone el guion, la pose no lo lleva. Pedida por Producción para el tramo 7 del piloto v2 (f1300–f1440): el director quiere cuerpos erguidos, porque tendido se lee «siguen viajando». Diseñada para leerse con largo 1 y mano cerrada."
+  },
+  {
+   "grupo": "escucha",
+   "id": "POS-escucha-1",
+   "para": [
+    "tin",
+    "tan"
+   ],
+   "estado": "visto en hoja",
+   "que_es": "Vuelto hacia quien habla, inclinado un poco hacia él, manos juntas delante: atiende."
+  },
+  {
+   "grupo": "escucha",
+   "id": "POS-escucha-asiente",
+   "para": [
+    "tin",
+    "tan"
+   ],
+   "estado": "visto en hoja",
+   "que_es": "Asiente con el cuerpo: se inclina hacia quien habla, la cabeza baja hasta el tope de la ficha (25°) y las manos suben un poco. Un asentimiento por idea, no continuo."
+  },
+  {
+   "grupo": "escucha",
+   "id": "POS-escucha-reacciona",
+   "para": [
+    "tin",
+    "tan"
+   ],
+   "estado": "visto en movimiento",
+   "que_es": "Se echa atrás y levanta la palma de la mano libre: lo que oyó no se lo esperaba. Entra una sola vez, sobre el dato."
+  },
+  {
+   "grupo": "escucha",
+   "id": "CIC-escucha",
+   "para": [
+    "tin",
+    "tan"
+   ],
+   "estado": "visto en hoja",
+   "que_es": "Asentir mientras el otro habla. El periodo es la duración de un asentimiento; entre uno y otro, la respiración de la espera."
+  },
+  {
+   "grupo": "espera",
+   "id": "POS-espera-1",
+   "para": [
+    "tin",
+    "tan"
+   ],
+   "estado": "visto en movimiento",
+   "que_es": "Peso en la pierna de atrás, una mano a la cadera y la otra suelta: espera tranquilo, no en guardia."
+  },
+  {
+   "grupo": "espera",
+   "id": "POS-espera-1-aire",
+   "para": [
+    "tin",
+    "tan"
+   ],
+   "estado": "visto en hoja",
+   "que_es": "Segunda clave de la espera 1: toma aire, se endereza, el peso pasa a la pierna de delante y el brazo suelto se adelanta. Es respirar y mecerse a la vez, para que se vea con el cuerpo entero."
+  },
+  {
+   "grupo": "espera",
+   "id": "POS-espera-2",
+   "para": [
+    "tin",
+    "tan"
+   ],
+   "estado": "visto en hoja",
+   "que_es": "Peso adelante, talón de atrás levantado y una mano tras la espalda: espera con ganas de que pase algo."
+  },
+  {
+   "grupo": "espera",
+   "id": "POS-espera-2-aire",
+   "para": [
+    "tin",
+    "tan"
+   ],
+   "estado": "visto en hoja",
+   "que_es": "Segunda clave de la espera 2: se mece hacia atrás, apoya el talón y el brazo de delante cae junto al cuerpo."
+  },
+  {
+   "grupo": "espera",
+   "id": "CIC-espera-1",
+   "para": [
+    "tin",
+    "tan"
+   ],
+   "estado": "visto en hoja",
+   "que_es": "Respirar y mecerse en la espera 1. Tin más corto que Tan (cadencia como carácter): él hacia el mínimo del periodo, ella hacia el máximo. En Tan la bufanda acompaña con retraso."
+  },
+  {
+   "grupo": "espera",
+   "id": "CIC-espera-2",
+   "para": [
+    "tin",
+    "tan"
+   ],
+   "estado": "visto en hoja",
+   "que_es": "Mecerse adelante y atrás en la espera 2, con el talón que sube y baja."
+  },
+  {
+   "grupo": "lanzamiento",
+   "id": "POS-lanza-abierto-carga",
+   "para": [
+    "tan"
+   ],
+   "estado": "visto en hoja",
+   "que_es": "Lanzamiento del lápiz en plano abierto (cierre): brazo del lápiz atrás y arriba, el otro apunta adelante. Gesto grande para leerse al 15 % del alto."
+  },
+  {
+   "grupo": "lanzamiento",
+   "id": "POS-lanza-abierto-suelta",
+   "para": [
+    "tan"
+   ],
+   "estado": "visto en hoja",
+   "que_es": "Suelta: todo el cuerpo va detrás del brazo, mano abierta. El lápiz ya no está en la mano. Medida de Producción en el guion v2 (2026-12-08, en seco y en 60 fotogramas sueltos): la mano libre se queda delante: en el latigazo no se pierden las dos manos a la vez. Cara: calma (el motor no tiene «feliz»)."
+  },
+  {
+   "grupo": "lanzamiento",
+   "id": "POS-sigue-lapiz",
+   "para": [
+    "tin",
+    "tan"
+   ],
+   "estado": "visto en hoja",
+   "que_es": "Los dos siguen el lápiz con el cuerpo: cabeza arriba, la mano de atrás a medio alzar. Tin va sin lápiz (lo tiene Tan o ya voló)."
+  },
+  {
+   "grupo": "rival",
+   "id": "POS-rival-empuja-vuelo-carga",
+   "para": [
+    "duda"
+   ],
+   "estado": "visto en hoja",
+   "que_es": "El rival estorba en pleno vuelo (paso de Marte): recoge los dos brazos. Es el empujaCarga del motor tendido."
+  },
+  {
+   "grupo": "rival",
+   "id": "POS-rival-empuja-vuelo",
+   "para": [
+    "duda"
+   ],
+   "estado": "visto en hoja",
+   "que_es": "Empuja con las dos manos abiertas, sin estrella ni gotas. Empuja a Tin en el cuerpo, nunca en el lápiz. Medida de Producción en el guion v2 (2026-12-08, en seco y en 60 fotogramas sueltos): brazos a 2,3 de largo: las manos llegan a Tin y la cabeza del rival ya no lo tapa. Se usa con el rival 0,3 más abajo y a 1,6 de distancia."
+  },
+  {
+   "grupo": "rival",
+   "id": "POS-recibe-empuje-vuelo",
+   "para": [
+    "tin"
+   ],
+   "estado": "visto en hoja",
+   "que_es": "Tin, sacado de su línea de vuelo: se encoge un poco y gira; el lápiz no se suelta. Lo recoloca Tan."
+  },
+  {
+   "grupo": "rival",
+   "id": "POS-rival-encogido",
+   "para": [
+    "duda"
+   ],
+   "estado": "visto en hoja",
+   "que_es": "Tras el remate: recogido sobre sí mismo, quieto. Es la pose del estado pequeño."
+  },
+  {
+   "grupo": "vuelo",
+   "id": "POS-vuelo-1",
+   "para": [
+    "tin",
+    "tan"
+   ],
+   "estado": "visto en movimiento",
+   "que_es": "Tendido, un brazo largo al frente por debajo de la cabeza y el otro bajo el pecho. Ningún brazo cruza la cara."
+  },
+  {
+   "grupo": "vuelo",
+   "id": "POS-vuelo-1-lapiz",
+   "para": [
+    "tin"
+   ],
+   "estado": "visto en fotogramas sueltos",
+   "que_es": "POS-vuelo-1 para Tin con el lápiz en la mano: el brazo del frente va más bajo para que el lápiz no cruce la cara. Medida de Producción en el guion v2 (2026-12-08, en seco y en 60 fotogramas sueltos): sale del retoque que hizo el guion."
+  },
+  {
+   "grupo": "vuelo",
+   "id": "POS-vuelo-2",
+   "para": [
+    "tin",
+    "tan"
+   ],
+   "estado": "visto en movimiento",
+   "que_es": "Segunda clave del vuelo: la columna ondula al otro lado y las piernas se cruzan."
+  },
+  {
+   "grupo": "vuelo",
+   "id": "POS-vuelo-brazada",
+   "para": [
+    "tin",
+    "tan"
+   ],
+   "estado": "visto en movimiento",
+   "que_es": "Brazada: un brazo se estira al frente y el otro barre hacia atrás. Para ganar velocidad a la vista."
+  },
+  {
+   "grupo": "vuelo",
+   "id": "POS-vuelo-mira",
+   "para": [
+    "tin",
+    "tan"
+   ],
+   "estado": "visto en movimiento",
+   "que_es": "Planea más erguido y levanta la cara para mirar algo que pasa arriba: para los datos y los guiños del camino."
+  },
+  {
+   "grupo": "vuelo",
+   "id": "POS-vuelo-frena",
+   "para": [
+    "tin",
+    "tan"
+   ],
+   "estado": "visto en movimiento",
+   "que_es": "Frena en el aire: el cuerpo se pone de pie, las palmas al frente a la altura del hombro (por debajo de la cara) y las piernas adelantadas."
+  },
+  {
+   "grupo": "vuelo",
+   "id": "CIC-vuelo",
+   "para": [
+    "tin",
+    "tan"
+   ],
+   "estado": "visto en hoja",
+   "que_es": "Vuelo de crucero: alterna las dos claves; la brazada entra como acento cada dos o tres vueltas, no en cada una."
+  }
+ ],
+ "efectos": [
+  {
+   "id": "humo",
+   "tipo": "partícula",
+   "con_verbo": false
+  },
+  {
+   "id": "polvo",
+   "tipo": "partícula",
+   "con_verbo": false
+  },
+  {
+   "id": "fuego",
+   "tipo": "partícula",
+   "con_verbo": false
+  },
+  {
+   "id": "chispa",
+   "tipo": "partícula",
+   "con_verbo": false
+  },
+  {
+   "id": "tinta",
+   "tipo": "partícula",
+   "con_verbo": false
+  },
+  {
+   "id": "onda",
+   "tipo": "onda de choque o de implosión en el suelo",
+   "con_verbo": false
+  },
+  {
+   "id": "estrella",
+   "tipo": "estrella de impacto",
+   "con_verbo": false
+  },
+  {
+   "id": "grieta",
+   "tipo": "daño que se queda",
+   "con_verbo": false
+  },
+  {
+   "id": "quemadura",
+   "tipo": "daño que se queda",
+   "con_verbo": false
+  },
+  {
+   "id": "garabatoResto",
+   "tipo": "daño que se queda",
+   "con_verbo": false
+  },
+  {
+   "id": "romperCajones",
+   "tipo": "rotura con trozos",
+   "con_verbo": false
+  },
+  {
+   "id": "temblor",
+   "tipo": "cámara",
+   "con_verbo": false
+  },
+  {
+   "id": "velocidad(S)",
+   "tipo": "cámara lenta y acelerones",
+   "con_verbo": false
+  },
+  {
+   "id": "humoC, polvoC, chispaC, gota",
+   "tipo": "partículas planas con contorno (sin degradado)",
+   "con_verbo": false
+  },
+  {
+   "id": "mancha, trazoSuelo",
+   "tipo": "daño que se queda",
+   "con_verbo": false
+  },
+  {
+   "id": "llama plana (2 tonos, 3 dibujos de 2 f)",
+   "tipo": "fuego por fases; en el guion",
+   "con_verbo": false
+  },
+  {
+   "id": "bola de fuego plana",
+   "tipo": "explosión; en el guion",
+   "con_verbo": false
+  },
+  {
+   "id": "calcos",
+   "tipo": "3 copias en los lanzamientos; en el guion",
+   "con_verbo": false
+  },
+  {
+   "id": "armas de tinta: baston, mazo, espada",
+   "tipo": "Personaje.arma()",
+   "con_verbo": false
+  },
+  {
+   "id": "asterisco y salida por la grieta",
+   "tipo": "marca final; en el guion",
+   "con_verbo": false
+  },
+  {
+   "id": "cuadros de impacto, invertidos con máscara, radiales, claro",
+   "tipo": "postproducción 2D (codigo/componer.py del proyecto)",
+   "con_verbo": false
+  },
+  {
+   "id": "contacto(nombre, quién, parte, dónde)",
+   "tipo": "estrella y gotas en el punto real del golpe de ese fotograma, con su medida; en el guion",
+   "con_verbo": false
+  },
+  {
+   "id": "respira",
+   "tipo": "vaivén leve de Tin y Tan para que ninguna pausa sea un congelado; en el motor",
+   "con_verbo": false
+  },
+  {
+   "id": "tarjeta del dato y estallido claro plano",
+   "tipo": "postproducción 2D (codigo/componer.py del proyecto, v3)",
+   "con_verbo": false
+  }
+ ],
+ "entornos": [
+  "ciudad_de_carton",
+  "tienda_de_videojuegos",
+  "patio_tienda_de_computadoras"
+ ],
+ "paletas": [
+  "a_papel_con_fondo_frio",
+  "b_noche_de_tinta",
+  "c_alto_voltaje"
+ ],
+ "sonidos": [
+  "silbido_caida",
+  "choque_suelo",
+  "silbido",
+  "golpe",
+  "choque_madera",
+  "fuego_enciende",
+  "explosion",
+  "choque_pilar",
+  "golpe_doble",
+  "implosion",
+  "estallido_final",
+  "trazo_de_tinta",
+  "cajas_caen",
+  "roce_suelo",
+  "postes_caen",
+  "bloqueo_tinta",
+  "vidrio_grieta",
+  "chispas",
+  "baston_golpe",
+  "mazo_golpe",
+  "campanilla_caja",
+  "subida",
+  "cola_explosion",
+  "asterisco_tic",
+  "escurre",
+  "gotas",
+  "atrapa",
+  "percusión a 120 pulsos"
+ ]
+}
