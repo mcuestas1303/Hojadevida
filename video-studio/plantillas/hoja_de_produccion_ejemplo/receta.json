@@ -1,0 +1,879 @@
+{
+ "_nota": "EJEMPLO: solo las cuatro primeras líneas de voz del océano, con tiempos estimados.",
+ "voz": [
+  {
+   "n": 1,
+   "tramo": 1,
+   "parada": "0 · superficie · 0 m",
+   "quien": "tin",
+   "estilo": "cocky, bright",
+   "en": "How deep can the ocean be? I can see the bottom from here!",
+   "es": "¿Qué tan hondo puede ser el océano? ¡Desde aquí veo el fondo!",
+   "palabras": 13,
+   "f_voz": 14,
+   "dura_f": 130,
+   "pausa_despues_f": null
+  },
+  {
+   "n": 2,
+   "tramo": 2,
+   "parada": "0 · superficie · 0 m",
+   "quien": "tan",
+   "estilo": "flat, stunned",
+   "en": "My pencil! I was mapping the seafloor with that, Tin.",
+   "es": "¡Mi lápiz! Con eso estaba dibujando el mapa del fondo, Tin.",
+   "palabras": 10,
+   "f_voz": 210,
+   "dura_f": 100,
+   "pausa_despues_f": null
+  },
+  {
+   "n": 3,
+   "tramo": 3,
+   "parada": "1 · ≈ 200 m · se acaba la luz útil",
+   "quien": "tin",
+   "estilo": "hopeful, breezy",
+   "en": "It's getting dark. So this is the bottom, right?",
+   "es": "Está oscureciendo. Entonces este es el fondo, ¿verdad?",
+   "palabras": 9,
+   "f_voz": 390,
+   "dura_f": 90,
+   "pausa_despues_f": 14
+  },
+  {
+   "n": 4,
+   "tramo": 3,
+   "parada": "1 · ≈ 200 m · se acaba la luz útil",
+   "quien": "tan",
+   "estilo": "dry, patient",
+   "en": "That's just where the sunlight fades. Less than two percent of the way.",
+   "es": "Aquí apenas se apaga la luz del sol. Menos del dos por ciento del camino.",
+   "palabras": 13,
+   "f_voz": 494,
+   "dura_f": 130,
+   "pausa_despues_f": null
+  }
+ ],
+ "hoja_de_produccion": {
+  "estado_de_fotogramas": "estimado",
+  "que_cambio": [
+   "Primera versión de la hoja."
+  ],
+  "tramos": [
+   {
+    "n": 1,
+    "etapa": "1 · You (Tú): un personaje está en su zona de comodidad",
+    "aqui": "el mundo conocido de los dos: Tan dibuja su mapa y Tin está seguro de que ve el fondo.",
+    "fotogramas": [
+     0,
+     150
+    ],
+    "escenario": "superficie",
+    "empieza": {
+     "personajes": {
+      "tan": {
+       "lado": "izquierda, a 35 % del ancho",
+       "postura": "sentado, piernas colgando hacia el agua",
+       "apoyo": "borde de la orilla",
+       "altura_pct": 50,
+       "mira": "su hoja",
+       "mano_izq": "hoja",
+       "mano_der": "vacía"
+      },
+      "tin": {
+       "lado": "centro, a 55 % del ancho, a un brazo de Tan",
+       "postura": "de pie, en la punta del borde",
+       "apoyo": "borde de la orilla",
+       "altura_pct": 50,
+       "mira": "el agua, hacia abajo",
+       "mano_izq": "vacía",
+       "mano_der": "vacía"
+      }
+     },
+     "objetos": {
+      "lápiz": "bajando del cielo, girando, todavía fuera de cuadro por arriba",
+      "hoja": "en la mano izquierda de Tan, apoyada en sus rodillas; mapa recién empezado, con un farolito dibujado en una esquina"
+     }
+    },
+    "termina": {
+     "personajes": {
+      "tan": {
+       "lado": "izquierda, a 35 % del ancho",
+       "postura": "sentado, piernas colgando hacia el agua",
+       "apoyo": "borde de la orilla",
+       "altura_pct": 50,
+       "mira": "su hoja",
+       "mano_izq": "hoja",
+       "mano_der": "lápiz"
+      },
+      "tin": {
+       "lado": "centro, a 55 % del ancho, a un brazo de Tan",
+       "postura": "de pie, inclinado desde la cintura, brazo derecho estirado hacia el agua",
+       "apoyo": "borde de la orilla",
+       "altura_pct": 50,
+       "mira": "el agua, hacia abajo",
+       "mano_izq": "vacía",
+       "mano_der": "vacía"
+      }
+     },
+     "objetos": {
+      "lápiz": "en la mano derecha de Tan, sobre la hoja",
+      "hoja": "en la mano izquierda de Tan, apoyada en sus rodillas; el mapa creció un poco"
+     }
+    },
+    "acciones": [
+     {
+      "id": "t1-atrapa",
+      "quien": "tan",
+      "verbo": "firma_entrada",
+      "pose": "POS-sigue-lapiz",
+      "ancla": "escena",
+      "dura_f": 14,
+      "apoyo": "borde de la orilla",
+      "desde": "arriba, fuera de cuadro",
+      "hacia": "la mano derecha de Tan",
+      "gesto": "levanta la mano derecha sin mirar y atrapa el lápiz que baja girando; la mano cede un poco al recibirlo",
+      "reaccion": "Tin no se entera: mira el agua",
+      "objeto": {
+       "nombre": "lápiz",
+       "de": "cielo",
+       "a": "tan.der"
+      },
+      "consecuencia": "el lápiz deja una estela corta en el aire y un golpecito seco en la mano",
+      "manera": "sin mirar: Tan lo hace de memoria",
+      "anticipacion": "levanta la mano derecha abierta un instante antes, sin subir la cabeza",
+      "contacto_ancla": "accion:t1-atrapa.fin-2",
+      "contacto_con": "la palma derecha de Tan",
+      "contacto_en": "la altura de su hombro",
+      "efecto": "ninguno: el lápiz solo deja su estela dibujada",
+      "consecuencia_sonido": "silbido corto y golpecito seco",
+      "recuperacion": "la mano cede hacia abajo con el peso y baja el lápiz a la hoja",
+      "f0": 0,
+      "f_contacto": 12,
+      "f0_estado": "estimado"
+     },
+     {
+      "id": "t1-dibuja",
+      "quien": "tan",
+      "verbo": "dibujar",
+      "pose": "no existe: pedir (pose: sentado dibujando)",
+      "ancla": "accion:t1-atrapa.fin",
+      "dura_f": 110,
+      "apoyo": "borde de la orilla",
+      "desde": "la hoja en sus rodillas",
+      "hacia": "la misma hoja",
+      "gesto": "trazos cortos, cabeza inclinada, sin levantar la vista",
+      "reaccion": "Tin no mira la hoja",
+      "consecuencia": "cada trazo queda en la hoja: el mapa crece a la vista",
+      "manera": "concentrado, de trazo corto: Tan no levanta la vista",
+      "anticipacion": "acerca la punta a la hoja y la deja quieta un momento",
+      "contacto_ancla": "accion:t1-dibuja+4",
+      "contacto_con": "la punta del lápiz",
+      "contacto_en": "la hoja, sobre sus rodillas",
+      "efecto": "ninguno: el trazo queda dibujado en la hoja",
+      "consecuencia_sonido": "rasgueo del lápiz sobre el papel",
+      "recuperacion": "sigue dibujando; la mano no se separa de la hoja",
+      "f0": 14,
+      "f_contacto": 18,
+      "f0_estado": "estimado"
+     },
+     {
+      "id": "t1-visera",
+      "quien": "tin",
+      "verbo": "mirar",
+      "pose": "no existe: pedir (pose: visera con la mano, subirla y bajarla)",
+      "ancla": "voz:1-10",
+      "dura_f": 60,
+      "apoyo": "borde de la orilla",
+      "desde": "de pie, derecho",
+      "hacia": "inclinado sobre el agua",
+      "gesto": "mano izquierda de visera sobre los ojos; se inclina desde la cintura, pecho afuera",
+      "reaccion": "Tan sigue dibujando",
+      "consecuencia": "su reflejo se mueve en el agua, bajo el borde",
+      "manera": "hinchado de seguridad: Tin se inclina de más",
+      "anticipacion": "se endereza y saca pecho antes de inclinarse",
+      "contacto_ancla": "accion:t1-visera+8",
+      "contacto_con": "el canto de la mano izquierda",
+      "contacto_en": "su frente",
+      "efecto": "ninguno: solo cambia su reflejo en el agua",
+      "consecuencia_sonido": "ninguno",
+      "recuperacion": "se queda inclinado, balanceándose apenas sobre la punta de los pies",
+      "f0": 4,
+      "f_contacto": 12,
+      "f0_estado": "estimado"
+     },
+     {
+      "id": "t1-senala",
+      "quien": "tin",
+      "verbo": "senalar",
+      "pose": "no existe: pedir (pose: codazo, brazo estirado de golpe)",
+      "ancla": "voz:1.fin-25",
+      "dura_f": 25,
+      "apoyo": "borde de la orilla",
+      "desde": "brazo derecho junto al cuerpo",
+      "hacia": "estirado hacia el agua, pasando junto al codo de Tan",
+      "gesto": "estira todo el brazo de golpe, con el cuerpo entero",
+      "reaccion": "Tan sigue dibujando hasta el golpe",
+      "consecuencia": "el aire: el brazo pasa rozando el codo derecho de Tan",
+      "manera": "de golpe y con todo el cuerpo: Tin no mide",
+      "anticipacion": "recoge el brazo derecho hacia el pecho antes de lanzarlo",
+      "contacto_ancla": "accion:t1-senala.fin",
+      "contacto_con": "el antebrazo derecho de Tin",
+      "contacto_en": "el codo derecho de Tan",
+      "efecto": "ninguno: el golpe se resuelve en la acción siguiente",
+      "consecuencia_sonido": "ninguno hasta el golpe",
+      "recuperacion": "el brazo queda estirado hacia el agua",
+      "f0": 119,
+      "f_contacto": 144,
+      "f0_estado": "estimado"
+     }
+    ],
+    "pausas": [],
+    "camara": {
+     "empieza": "plano medio de los dos sobre la línea del agua",
+     "termina": "el mismo plano",
+     "movimiento": "fija",
+     "velocidad": "0"
+    },
+    "fondo_y_luz": {
+     "oscuridad_inicio": "0 %: luz plena de día",
+     "oscuridad_fin": "0 %",
+     "circulo_de_luz": "no hay"
+    },
+    "instrumentos": [
+     {
+      "nombre": "regla de profundidad, a la derecha",
+      "inicio": "entera en cuadro; marcador de ellos en 0 m; sin marcador de lápiz",
+      "fin": "igual"
+     }
+    ],
+    "texto": [],
+    "sonido": [
+     {
+      "que": "silbido corto del lápiz al bajar",
+      "ancla": "escena",
+      "f": 0
+     },
+     {
+      "que": "golpecito seco del lápiz en la mano",
+      "ancla": "accion:t1-atrapa.fin",
+      "f": 14
+     },
+     {
+      "que": "rasgueo del lápiz sobre el papel, mientras dibuja",
+      "ancla": "accion:t1-dibuja",
+      "f": 14
+     }
+    ],
+    "musica": "percusión del canal, abierta; agua de orilla debajo",
+    "no_puede_pasar": [
+     "Tin no mira ni toca la hoja.",
+     "El lápiz no pasa por la mano de Tin."
+    ]
+   },
+   {
+    "n": 2,
+    "etapa": "2 · Need (Necesidad): pero quiere algo",
+    "aqui": "Tan pierde el lápiz con el que dibujaba; ya no pueden quedarse arriba.",
+    "fotogramas": [
+     150,
+     350
+    ],
+    "escenario": "superficie",
+    "empieza": {
+     "personajes": {
+      "tan": {
+       "lado": "izquierda, a 35 % del ancho",
+       "postura": "sentado, piernas colgando hacia el agua",
+       "apoyo": "borde de la orilla",
+       "altura_pct": 50,
+       "mira": "su hoja",
+       "mano_izq": "hoja",
+       "mano_der": "lápiz"
+      },
+      "tin": {
+       "lado": "centro, a 55 % del ancho, a un brazo de Tan",
+       "postura": "de pie, inclinado desde la cintura, brazo derecho estirado hacia el agua",
+       "apoyo": "borde de la orilla",
+       "altura_pct": 50,
+       "mira": "el agua, hacia abajo",
+       "mano_izq": "vacía",
+       "mano_der": "vacía"
+      }
+     },
+     "objetos": {
+      "lápiz": "en la mano derecha de Tan, sobre la hoja",
+      "hoja": "en la mano izquierda de Tan, apoyada en sus rodillas; el mapa creció un poco"
+     }
+    },
+    "termina": {
+     "personajes": {
+      "tan": {
+       "lado": "izquierda, a 35 % del ancho",
+       "postura": "cabeza abajo, cuerpo estirado, recién entrado al agua",
+       "apoyo": "el agua (nadando)",
+       "altura_pct": 45,
+       "mira": "hacia abajo, al lápiz",
+       "mano_izq": "vacía",
+       "mano_der": "vacía"
+      },
+      "tin": {
+       "lado": "centro, a 55 % del ancho, un cuerpo más abajo que Tan",
+       "postura": "cabeza abajo, cuerpo estirado, brazos adelante",
+       "apoyo": "el agua (nadando)",
+       "altura_pct": 45,
+       "mira": "hacia abajo, al lápiz",
+       "mano_izq": "vacía",
+       "mano_der": "vacía"
+      }
+     },
+     "objetos": {
+      "lápiz": "bajo el agua, cayendo derecho y de punta, pegado a la regla; ya va más abajo que ellos",
+      "hoja": "doblada y guardada, sujeta bajo el brazo izquierdo de Tan"
+     }
+    },
+    "acciones": [
+     {
+      "id": "t2-codazo",
+      "quien": "tin",
+      "verbo": "golpear",
+      "pose": "no existe: pedir (pose: codazo, brazo estirado de golpe)",
+      "ancla": "escena",
+      "dura_f": 6,
+      "apoyo": "borde de la orilla",
+      "desde": "el brazo derecho de Tin, estirado",
+      "hacia": "el codo derecho de Tan",
+      "gesto": "el brazo que señala choca de costado con el codo de Tan, sin intención",
+      "reaccion": "Tan abre la mano y levanta la vista por primera vez",
+      "consecuencia": "el brazo de Tan salta hacia arriba y la mano se le abre",
+      "manera": "sin querer: Tin ni se da cuenta",
+      "anticipacion": "ninguna propia: es el final del gesto de señalar",
+      "contacto_ancla": "accion:t2-codazo+2",
+      "contacto_con": "el antebrazo de Tin",
+      "contacto_en": "el codo derecho de Tan",
+      "efecto": "estrella",
+      "consecuencia_sonido": "golpe sordo y corto",
+      "recuperacion": "Tin retira el brazo medio cuerpo y mira a Tan",
+      "f0": 150,
+      "f_contacto": 152,
+      "f0_estado": "estimado"
+     },
+     {
+      "id": "t2-lapiz-cae",
+      "quien": "tan",
+      "verbo": "lapiz_cae",
+      "pose": "no existe: pedir (pose: brazo golpeado que suelta lo que lleva)",
+      "ancla": "accion:t2-codazo.fin",
+      "dura_f": 40,
+      "apoyo": "borde de la orilla",
+      "desde": "la mano derecha de Tan",
+      "hacia": "bajo la línea del agua, junto a la regla",
+      "gesto": "el lápiz salta de la mano, da media vuelta en el aire y entra al agua de punta",
+      "reaccion": "los dos lo siguen con la cabeza, del aire al agua",
+      "objeto": {
+       "nombre": "lápiz",
+       "de": "tan.der",
+       "a": "agua"
+      },
+      "consecuencia": "salpicadura chica al cruzar la línea del agua, un anillo de ondas que se abre y una fila de burbujas detrás",
+      "manera": "el lápiz cae solo: entra de punta, derecho, sin flotar",
+      "anticipacion": "la mano de Tan se abre con el golpe y el lápiz sube un palmo antes de caer",
+      "contacto_ancla": "accion:t2-lapiz-cae.fin-12",
+      "contacto_con": "la punta del lápiz",
+      "contacto_en": "la línea del agua, junto a la regla",
+      "efecto": "salpicar",
+      "consecuencia_sonido": "«plop» corto",
+      "recuperacion": "el lápiz sigue bajando bajo el agua; los anillos se abren arriba",
+      "f0": 156,
+      "f_contacto": 184,
+      "f0_estado": "estimado"
+     },
+     {
+      "id": "t2-mano-vacia",
+      "quien": "tan",
+      "verbo": "mirar",
+      "pose": "no existe: pedir (pose: mirarse la mano vacía)",
+      "ancla": "voz:2",
+      "dura_f": 70,
+      "apoyo": "borde de la orilla",
+      "desde": "su mano derecha vacía",
+      "hacia": "la hoja a medio dibujar y después Tin",
+      "gesto": "se mira la mano abierta, mira la hoja, gira la cabeza despacio hacia Tin",
+      "reaccion": "Tin traga saliva y encoge los hombros",
+      "consecuencia": "las ondas del lápiz siguen abriéndose bajo sus pies",
+      "manera": "seco, sin aspaviento: Tan no grita",
+      "anticipacion": "se queda un instante con la mano en el aire, donde estaba el lápiz",
+      "contacto_ancla": "accion:t2-mano-vacia+40",
+      "contacto_con": "su mirada",
+      "contacto_en": "la cara de Tin",
+      "efecto": "ninguno: las ondas del lápiz ya están en el agua",
+      "consecuencia_sonido": "ninguno",
+      "recuperacion": "baja la mano a la hoja",
+      "f0": 210,
+      "f_contacto": 250,
+      "f0_estado": "estimado"
+     },
+     {
+      "id": "t2-tin-clavado",
+      "quien": "tin",
+      "verbo": "no existe: pedir (verbo: clavado de cabeza desde el borde)",
+      "pose": "no existe: pedir (pose: clavado, con anticipación, vuelo estirado y entrada)",
+      "ancla": "voz:2.fin-20",
+      "dura_f": 30,
+      "apoyo": "borde de la orilla",
+      "desde": "de pie en la punta del borde",
+      "hacia": "bajo la línea del agua, un cuerpo adentro",
+      "gesto": "clavado: dobla las rodillas, lleva los brazos adelante, salta y entra de cabeza",
+      "reaccion": "Tan tapa la hoja con el cuerpo para que no se moje",
+      "consecuencia": "salpicadura grande al entrar, ondas que llegan hasta el borde y una columna de burbujas detrás de los pies",
+      "manera": "clavado de cabeza, apurado y con ganas de arreglarlo: Tin se tira primero",
+      "anticipacion": "se agacha, lleva los brazos atrás y mira el punto donde cayó el lápiz",
+      "contacto_ancla": "accion:t2-tin-clavado.fin-8",
+      "contacto_con": "las manos y después la cabeza",
+      "contacto_en": "la línea del agua, donde entró el lápiz",
+      "efecto": "salpicar",
+      "consecuencia_sonido": "chapuzón lleno",
+      "recuperacion": "el cuerpo sigue estirado hacia abajo; burbujas detrás de los pies",
+      "f0": 290,
+      "f_contacto": 312,
+      "f0_estado": "estimado"
+     },
+     {
+      "id": "t2-guarda-hoja",
+      "quien": "tan",
+      "verbo": "no existe: pedir (verbo: doblar y guardar la hoja bajo el brazo)",
+      "pose": "no existe: pedir (pose: hoja apretada bajo el brazo)",
+      "ancla": "accion:t2-tin-clavado+4",
+      "dura_f": 14,
+      "apoyo": "borde de la orilla",
+      "desde": "la mano izquierda de Tan",
+      "hacia": "bajo su brazo izquierdo, doblada",
+      "gesto": "dobla la hoja en dos de un solo movimiento y la aprieta bajo el brazo",
+      "reaccion": "Tin ya está bajo el agua",
+      "objeto": {
+       "nombre": "hoja",
+       "de": "tan.izq",
+       "a": "bajo el brazo de Tan"
+      },
+      "consecuencia": "el papel se pliega y suena",
+      "manera": "rápido pero cuidando el papel: Tan protege su mapa",
+      "anticipacion": "levanta la hoja de las rodillas con las dos manos",
+      "contacto_ancla": "accion:t2-guarda-hoja.fin",
+      "contacto_con": "la hoja doblada",
+      "contacto_en": "su costado izquierdo, bajo el brazo",
+      "efecto": "ninguno: el papel solo se pliega",
+      "consecuencia_sonido": "papel que se dobla",
+      "recuperacion": "el brazo izquierdo queda pegado al cuerpo",
+      "f0": 294,
+      "f_contacto": 308,
+      "f0_estado": "estimado"
+     },
+     {
+      "id": "t2-tan-clavado",
+      "quien": "tan",
+      "verbo": "no existe: pedir (verbo: tirarse al agua desde sentado)",
+      "pose": "no existe: pedir (pose: sentado y deslizarse, entrando de cabeza)",
+      "ancla": "accion:t2-guarda-hoja.fin",
+      "dura_f": 30,
+      "apoyo": "borde de la orilla",
+      "desde": "sentado en el borde",
+      "hacia": "bajo la línea del agua, detrás de Tin",
+      "gesto": "se empuja con las dos manos desde el borde, se echa adelante y entra de cabeza",
+      "reaccion": "Tin, ya abajo, gira la cabeza para ver si viene",
+      "consecuencia": "segunda salpicadura, más chica; las ondas se cruzan con las de Tin",
+      "manera": "desde sentado y con cuidado, más prolijo que Tin: Tan no salta, se echa",
+      "anticipacion": "apoya las dos manos en el borde y toma aire",
+      "contacto_ancla": "accion:t2-tan-clavado.fin-8",
+      "contacto_con": "las manos y después la cabeza",
+      "contacto_en": "la línea del agua, un cuerpo detrás de Tin",
+      "efecto": "salpicar",
+      "consecuencia_sonido": "chapuzón corto",
+      "recuperacion": "entra con el brazo izquierdo pegado, cuidando la hoja",
+      "f0": 308,
+      "f_contacto": 330,
+      "f0_estado": "estimado"
+     }
+    ],
+    "pausas": [
+     {
+      "ancla_desde": "escena",
+      "ancla_hasta": "voz:2",
+      "se_ve": "el codazo, el lápiz en el aire, la salpicadura y el lápiz hundiéndose; los dos lo siguen con la cabeza"
+     }
+    ],
+    "camara": {
+     "empieza": "plano medio de los dos sobre la línea del agua",
+     "termina": "el mismo plano, inclinado hacia el agua: la línea del agua queda a 35 % del alto",
+     "movimiento": "fija hasta el clavado de Tin; después baja tras ellos",
+     "velocidad": "25 puntos del alto en 64 fotogramas, con arranque suave"
+    },
+    "fondo_y_luz": {
+     "oscuridad_inicio": "0 %: luz plena de día",
+     "oscuridad_fin": "5 %: azul claro de superficie",
+     "circulo_de_luz": "no hay"
+    },
+    "instrumentos": [
+     {
+      "nombre": "regla de profundidad, a la derecha",
+      "inicio": "marcador de ellos en 0 m; sin marcador de lápiz",
+      "fin": "marcador de ellos en 0 m; el marcador del lápiz aparece al tocar el agua y ya bajó a ≈ 20 m"
+     }
+    ],
+    "texto": [],
+    "sonido": [
+     {
+      "que": "golpe sordo del codazo",
+      "ancla": "escena",
+      "f": 150
+     },
+     {
+      "que": "«plop» del lápiz al entrar al agua",
+      "ancla": "accion:t2-lapiz-cae.fin-12",
+      "f": 184
+     },
+     {
+      "que": "chapuzón de Tin",
+      "ancla": "accion:t2-tin-clavado.fin-8",
+      "f": 312
+     },
+     {
+      "que": "papel que se dobla",
+      "ancla": "accion:t2-guarda-hoja",
+      "f": 294
+     },
+     {
+      "que": "chapuzón de Tan, más corto",
+      "ancla": "accion:t2-tan-clavado.fin-8",
+      "f": 330
+     }
+    ],
+    "musica": "la percusión se corta en seco con el codazo; queda el agua",
+    "no_puede_pasar": [
+     "Tin no agarra el lápiz: lo tumba con el brazo.",
+     "Nadie aparece dentro del agua sin haber saltado desde el borde.",
+     "El lápiz no flota: entra de punta y baja derecho."
+    ]
+   },
+   {
+    "n": 3,
+    "etapa": "3 · Go (Ir): entra en una situación desconocida",
+    "aqui": "cruzan el umbral: ya están en el agua y la luz se apaga; abajo las reglas son otras.",
+    "fotogramas": [
+     350,
+     654
+    ],
+    "escenario": "zona_con_luz",
+    "empieza": {
+     "personajes": {
+      "tan": {
+       "lado": "izquierda, a 35 % del ancho",
+       "postura": "cabeza abajo, cuerpo estirado, recién entrado al agua",
+       "apoyo": "el agua (nadando)",
+       "altura_pct": 45,
+       "mira": "hacia abajo, al lápiz",
+       "mano_izq": "vacía",
+       "mano_der": "vacía"
+      },
+      "tin": {
+       "lado": "centro, a 55 % del ancho, un cuerpo más abajo que Tan",
+       "postura": "cabeza abajo, cuerpo estirado, brazos adelante",
+       "apoyo": "el agua (nadando)",
+       "altura_pct": 45,
+       "mira": "hacia abajo, al lápiz",
+       "mano_izq": "vacía",
+       "mano_der": "vacía"
+      }
+     },
+     "objetos": {
+      "lápiz": "bajo el agua, cayendo derecho y de punta, pegado a la regla; ya va más abajo que ellos",
+      "hoja": "doblada y guardada, sujeta bajo el brazo izquierdo de Tan"
+     }
+    },
+    "termina": {
+     "personajes": {
+      "tan": {
+       "lado": "izquierda, a 40 % del ancho",
+       "postura": "vertical, flotando, brazo derecho hacia la regla",
+       "apoyo": "el agua (nadando)",
+       "altura_pct": 40,
+       "mira": "la regla y después Tin",
+       "mano_izq": "vacía",
+       "mano_der": "vacía"
+      },
+      "tin": {
+       "lado": "centro, a 55 % del ancho, a la misma altura que Tan",
+       "postura": "vertical, flotando, hombros caídos",
+       "apoyo": "el agua (nadando)",
+       "altura_pct": 40,
+       "mira": "la regla",
+       "mano_izq": "vacía",
+       "mano_der": "vacía"
+      }
+     },
+     "objetos": {
+      "lápiz": "muy por debajo de ellos, un trazo chico que sigue bajando junto a la regla",
+      "hoja": "doblada y guardada, sujeta bajo el brazo izquierdo de Tan"
+     }
+    },
+    "acciones": [
+     {
+      "id": "t3-tin-nada",
+      "quien": "tin",
+      "verbo": "nadar",
+      "pose": "no existe: pedir (pose: nadar hacia abajo con brazada)",
+      "ancla": "escena",
+      "dura_f": 110,
+      "apoyo": "el agua (nadando)",
+      "desde": "justo bajo la línea del agua",
+      "hacia": "la marca de ≈ 200 m de la regla",
+      "gesto": "brazadas largas y patada, cabeza abajo, con ganas",
+      "reaccion": "Tan lo sigue un cuerpo atrás, más despacio",
+      "consecuencia": "burbujas chicas detrás de cada patada; el agua se oscurece a su paso",
+      "manera": "brazadas largas y desparejas, a toda marcha: Tin gasta de más",
+      "anticipacion": "junta las manos adelante antes de la primera brazada",
+      "contacto_ancla": "accion:t3-tin-nada+6",
+      "contacto_con": "las manos",
+      "contacto_en": "el agua, delante de su cabeza",
+      "efecto": "no existe: pedir (partícula: burbujas que suben detrás de cada patada)",
+      "consecuencia_sonido": "roce del agua y burbujas",
+      "recuperacion": "el cuerpo sigue deslizándose un momento después de cada brazada",
+      "f0": 350,
+      "f_contacto": 356,
+      "f0_estado": "estimado"
+     },
+     {
+      "id": "t3-tan-nada",
+      "quien": "tan",
+      "verbo": "nadar",
+      "pose": "no existe: pedir (pose: nadar hacia abajo con un solo brazo)",
+      "ancla": "escena+6",
+      "dura_f": 120,
+      "apoyo": "el agua (nadando)",
+      "desde": "justo bajo la línea del agua",
+      "hacia": "al lado de Tin, en la marca de ≈ 200 m",
+      "gesto": "brazadas cortas con un solo brazo; el otro aprieta la hoja contra el cuerpo",
+      "reaccion": "Tin no mira atrás",
+      "consecuencia": "burbujas chicas; la hoja no se suelta",
+      "manera": "brazadas cortas y parejas con un solo brazo: Tan cuida la hoja",
+      "anticipacion": "aprieta la hoja contra el cuerpo antes de avanzar",
+      "contacto_ancla": "accion:t3-tan-nada+6",
+      "contacto_con": "la mano derecha",
+      "contacto_en": "el agua, delante de su cabeza",
+      "efecto": "no existe: pedir (partícula: burbujas que suben detrás de cada patada)",
+      "consecuencia_sonido": "roce del agua, más suave que el de Tin",
+      "recuperacion": "se desliza entre brazada y brazada",
+      "f0": 356,
+      "f_contacto": 362,
+      "f0_estado": "estimado"
+     },
+     {
+      "id": "t3-tin-frena",
+      "quien": "tin",
+      "verbo": "tantear",
+      "pose": "POS-vuelo-frena",
+      "ancla": "voz:3-15",
+      "dura_f": 60,
+      "apoyo": "el agua (nadando)",
+      "desde": "cabeza abajo",
+      "hacia": "vertical, buscando con los pies y las manos un suelo que no está",
+      "gesto": "frena abriendo brazos y piernas, se endereza y pisa en el vacío, contento",
+      "reaccion": "Tan llega a su lado y niega con la cabeza",
+      "consecuencia": "un remolino corto de burbujas al frenar; nada bajo sus pies",
+      "manera": "contento antes de tiempo: Tin festeja sin mirar",
+      "anticipacion": "deja de patear y abre brazos y piernas",
+      "contacto_ancla": "accion:t3-tin-frena+20",
+      "contacto_con": "la planta de los pies",
+      "contacto_en": "el vacío: no hay suelo",
+      "efecto": "no existe: pedir (partícula: remolino corto de burbujas al frenar)",
+      "consecuencia_sonido": "burbujeo corto",
+      "recuperacion": "queda vertical, flotando, pataleando despacio para no hundirse",
+      "f0": 375,
+      "f_contacto": 395,
+      "f0_estado": "estimado"
+     },
+     {
+      "id": "t3-tan-senala",
+      "quien": "tan",
+      "verbo": "senalar",
+      "pose": "GES-tan-E10-3",
+      "ancla": "voz:4",
+      "dura_f": 50,
+      "apoyo": "el agua (nadando)",
+      "desde": "el brazo derecho junto al cuerpo",
+      "hacia": "la rayita de arriba de la regla",
+      "gesto": "señala la regla con el dedo índice, sin apuro",
+      "reaccion": "Tin mira la regla y se le caen los hombros",
+      "consecuencia": "el brazo corta el agua despacio; dos burbujas suben",
+      "manera": "sin apuro y sin burla: Tan muestra, no reta",
+      "anticipacion": "mira la regla antes de levantar el brazo",
+      "contacto_ancla": "accion:t3-tan-senala+12",
+      "contacto_con": "la punta del dedo índice derecho",
+      "contacto_en": "la rayita de arriba de la regla, sin tocarla",
+      "efecto": "ninguno: el brazo solo corta el agua",
+      "consecuencia_sonido": "ninguno",
+      "recuperacion": "baja el brazo despacio y mira a Tin",
+      "f0": 494,
+      "f_contacto": 506,
+      "f0_estado": "estimado"
+     }
+    ],
+    "pausas": [],
+    "camara": {
+     "empieza": "la línea del agua a 35 % del alto",
+     "termina": "agua abierta, la superficie ya fuera de cuadro por arriba",
+     "movimiento": "baja con ellos, sin cortes",
+     "velocidad": "pareja: la regla recorre de 0 a ≈ 200 m en 304 fotogramas"
+    },
+    "fondo_y_luz": {
+     "oscuridad_inicio": "5 %: azul claro",
+     "oscuridad_fin": "55 %: azul apagado; la oscuridad llega dentro del plano, nunca por corte",
+     "circulo_de_luz": "no hay"
+    },
+    "instrumentos": [
+     {
+      "nombre": "regla de profundidad, a la derecha",
+      "inicio": "marcador de ellos en 0 m; marcador del lápiz en ≈ 20 m",
+      "fin": "marcador de ellos en ≈ 200 m; marcador del lápiz en ≈ 600 m y bajando"
+     }
+    ],
+    "texto": [
+     {
+      "rotulo": "≈ 200 m",
+      "donde": "junto a la regla, a la altura del marcador de ellos",
+      "ancla_entra": "voz:4",
+      "ancla_sale": "escena.fin",
+      "f_entra": 494,
+      "f_sale": 654
+     }
+    ],
+    "sonido": [
+     {
+      "que": "burbujas y roce del agua al nadar",
+      "ancla": "escena",
+      "f": 350
+     },
+     {
+      "que": "el sonido de la superficie se apaga del todo",
+      "ancla": "voz:3",
+      "f": 390
+     }
+    ],
+    "musica": "vuelve la percusión con una capa menos",
+    "no_puede_pasar": [
+     "No hay suelo ni pared en este tramo: nadie se para sobre nada.",
+     "El lápiz nunca queda a la altura de ellos ni por encima."
+    ]
+   }
+  ],
+  "pieza": {
+   "codigo": "EJEMPLO-OCEANO",
+   "version": "1",
+   "formato": "16:9, 1920×1080",
+   "fps": 30,
+   "duracion_f": 654,
+   "quienes": [
+    "tan",
+    "tin"
+   ]
+  },
+  "objetos": [
+   {
+    "nombre": "lápiz",
+    "dueno": "Tan",
+    "puede_tocarlo": [
+     "tan"
+    ],
+    "nunca": [
+     "tin"
+    ]
+   },
+   {
+    "nombre": "hoja",
+    "dueno": "Tan",
+    "puede_tocarlo": [
+     "tan",
+     "tin"
+    ],
+    "nunca": []
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "neutro oscuro",
+    "codigo": "#06121F",
+    "uso": "agua profunda; arriba, este mismo tono aclarado"
+   },
+   {
+    "nombre": "neutro claro",
+    "codigo": "#F3E9D2",
+    "uso": "tinta clara, regla de profundidad y hoja"
+   },
+   {
+    "nombre": "acento",
+    "codigo": "#FFC83D",
+    "uso": "solo la luz del farol; no aparece en estos tramos"
+   }
+  ],
+  "prohibiciones": [
+   "Tin nunca agarra el lápiz.",
+   "Ningún personaje sostiene una pose más de 1,5 s.",
+   "Ninguna criatura, ningún sobresalto de imagen ni de sonido.",
+   "Nadie entra al agua sin salir de una superficie y sin salpicadura."
+  ],
+  "escenarios": {
+   "superficie": {
+    "superficies": [
+     {
+      "nombre": "borde de la orilla",
+      "que_es": "franja plana de suelo a la izquierda y al centro, a 55 % del alto; cae a pico sobre el agua",
+      "existe": "sí"
+     },
+     {
+      "nombre": "línea del agua",
+      "que_es": "horizontal a 60 % del alto, cinco puntos por debajo del borde",
+      "existe": "sí"
+     },
+     {
+      "nombre": "el agua (nadando)",
+      "que_es": "todo lo que queda bajo la línea del agua; ahí el cuerpo flota y se mueve nadando",
+      "existe": "sí"
+     }
+    ]
+   },
+   "zona_con_luz": {
+    "superficies": [
+     {
+      "nombre": "el agua (nadando)",
+      "que_es": "agua abierta, sin suelo ni paredes a la vista; el cuerpo flota y se mueve nadando",
+      "existe": "sí"
+     }
+    ]
+   }
+  },
+  "dudas_resueltas": [
+   {
+    "pregunta": "En la subida, ¿el lápiz va por delante o por detrás de ellos?",
+    "respuesta": "Siempre por delante (menos hondo), y sale del cuadro por arriba."
+   }
+  ],
+  "por_pedir": [
+   "tramo 1, acción «t1-dibuja»: no existe: pedir (pose: sentado dibujando)",
+   "tramo 1, acción «t1-visera»: no existe: pedir (pose: visera con la mano, subirla y bajarla)",
+   "tramo 1, acción «t1-senala»: no existe: pedir (pose: codazo, brazo estirado de golpe)",
+   "tramo 2, acción «t2-codazo»: no existe: pedir (pose: codazo, brazo estirado de golpe)",
+   "tramo 2, acción «t2-lapiz-cae»: no existe: pedir (pose: brazo golpeado que suelta lo que lleva)",
+   "tramo 2, acción «t2-mano-vacia»: no existe: pedir (pose: mirarse la mano vacía)",
+   "tramo 2, acción «t2-tin-clavado»: no existe: pedir (verbo: clavado de cabeza desde el borde)",
+   "tramo 2, acción «t2-tin-clavado»: no existe: pedir (pose: clavado, con anticipación, vuelo estirado y entrada)",
+   "tramo 2, acción «t2-guarda-hoja»: no existe: pedir (verbo: doblar y guardar la hoja bajo el brazo)",
+   "tramo 2, acción «t2-guarda-hoja»: no existe: pedir (pose: hoja apretada bajo el brazo)",
+   "tramo 2, acción «t2-tan-clavado»: no existe: pedir (verbo: tirarse al agua desde sentado)",
+   "tramo 2, acción «t2-tan-clavado»: no existe: pedir (pose: sentado y deslizarse, entrando de cabeza)",
+   "tramo 3, acción «t3-tin-nada»: no existe: pedir (pose: nadar hacia abajo con brazada)",
+   "tramo 3, acción «t3-tin-nada»: no existe: pedir (partícula: burbujas que suben detrás de cada patada)",
+   "tramo 3, acción «t3-tan-nada»: no existe: pedir (pose: nadar hacia abajo con un solo brazo)",
+   "tramo 3, acción «t3-tan-nada»: no existe: pedir (partícula: burbujas que suben detrás de cada patada)",
+   "tramo 3, acción «t3-tin-frena»: no existe: pedir (partícula: remolino corto de burbujas al frenar)"
+  ]
+ }
+}

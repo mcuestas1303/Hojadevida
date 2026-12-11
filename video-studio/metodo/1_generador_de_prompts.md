@@ -30,6 +30,9 @@ El Generador no empieza sin estas seis cosas. Si falta una, la pide; no la supon
 | G5 | **Fichas:** técnica (objetivos y requisitos uno por uno), **partitura emocional** (reemplaza al perfil emocional; dueño, 2026-12-07: se copia `plantillas/partitura_emocional.md`, la sección 1 es la curva pedida de la orden del Motor, la sección 2 la escribe el director creativo —en infantil decide la psicóloga— y se deja su copia `partitura.json`; quién llena qué: `MOTOR_DE_CONTENIDO.md`, 9b.3), publicación con título y fuentes | `director-creativo`, `comercial-inteligencia-digital` | `ficha_tecnica.md`, `partitura_emocional.md`, `partitura.json`, `publicacion.md`, `ficha.json` |
 | G6 | **Universo:** escribir la conexión que cobra y la que siembra (segundo y zona de pantalla) y anotar la fila en el registro de pistas | Generador, `supervisor-de-continuidad` | Sección del brief; registro (privado) |
 | G7 | **Prompt:** el texto de producción, con elenco, entorno, paleta, tiempos y lo que no debe verse | `director-de-prompts` | `02_prompt/prompt.md` |
+| G7b | **Datos de la hoja de producción (orden «paquete para Producción», 2026-12-10):** se escribe `02_prompt/datos_de_hoja.json`: escenarios con sus superficies (y si existen en el motor), y por tramo cómo empieza y termina cada personaje, la cámara y cada acción con su ficha de seis tiempos (`manual/18`), su manera, su ancla y su verbo, pose y efecto del inventario de Producción o «no existe: pedir (tipo: qué)». Ningún fotograma se escribe a mano | Generador | `02_prompt/datos_de_hoja.json` |
+| G7c | **Animación y fotografía llenan lo suyo** (dueño, 2026-12-11): `director-de-animacion` (manera, anticipación, contacto, recuperación) y `director-de-fotografia` (cámara y luz por tramo), con encargo acotado: leen solo los datos de la hoja, el inventario y su capítulo del manual, y devuelven un archivo corto de aportes que se une por programa. Una pasada; las dudas vuelven como lista. **En espera:** no se ejecuta hasta que el dueño diga el costo y cuál regla manda frente a la del 2026-12-09 | Los dos directores | Aportes unidos en `datos_de_hoja.json` |
+| G7d | **Control y armado de la hoja:** `control_de_hoja.py <proyecto>` con 0 errores y `hoja_de_produccion.py <proyecto>`, que escribe `hoja_de_produccion.md` y suma la clave `hoja_de_produccion` a `receta.json` (solo agrega). La lista «hay que pedir» va arriba de la hoja y se le pasa al Motor con el texto en revisión | Generador | `hoja_de_produccion.md` |
 | G8 | **Controles:** `validar_prompt.py` (incluye `voz.estilo`, líneas cortas y cifra sin equivalencia en `partitura.json`), `revisar_texto.py` sobre el texto de voz **antes** de que nadie genere, `revisar_titulo.py`, filtro de políticas otra vez sobre el guion final, repaso a mano del texto de voz contra secretos y datos personales (2c, punto 6), control «se entiende solo» | `director-de-prompts`, `supervisor-de-continuidad` | 0 errores, firmas |
 | G9 | **Informar al dueño** del paquete: qué decidió el equipo y con qué dato o investigación. No se le pide que elija ni que apruebe el paquete (dueño, 2026-12-05: «no debo elegir nada yo; solo intervengo. Quien elige son las estadísticas y las investigaciones»). Él interviene si quiere, por `cambios/` | Generador | Informe en la conversación; sus ajustes, si los hay |
 | G8b | **Cruce con la orden (paso fijo desde el 2026-12-06; no se entrega sin él):** en `receta.json`, cada golpe de `accion.golpes` lleva `parada`, `pega` (`tin`, `tan`, `rival`, o lista si son varios) y `jugada`, escritos desde la orden; el fotograma lo añade Producción. Cuando el rival cambia de tamaño, el último golpe de cada momento lleva además `rival_al_salir` (`crecido`, `de_su_tamano` o `pequeno`), igual que la parte cruzable de la orden (añadido el 2026-12-06: en el piloto la orden lo devolvía a su tamaño en la parada 7 y la receta lo desinflaba en la 9; se vio con el video armado). Un aviso «sin comprobar» del cruce cuenta como falta: se llena el campo. Se corre `python video-studio/herramientas/cruzar_orden.py <orden>.cruce.json --receta <receta.json>` y debe decir PASA. Si la orden no trae su `.cruce.json`, se le pide al Motor y el paquete no sale. Si el cruce falla, manda la orden: se corrige la receta y el prompt, o se le devuelve al Motor con el porqué; nunca se entrega con el reparto cambiado | Generador | `ORDEN <-> RECETA: PASA`, anotado en `COORDINACION.md` con la entrega |
@@ -172,6 +175,27 @@ Lo que sí comprueba un programa: la forma de la partitura, `voz.estilo` (que ex
 sin acento, distinto del de la línea anterior), líneas de cinco palabras o menos (aviso con seis a ocho), tramo sin voz ni silencio escrito y
 cifra sin equivalencia (`validar_prompt.py`; sus casos: `python herramientas/probar_validar_prompt.py`, que se corre
 cada vez que se toca el validador) y el reparto de golpes (`cruzar_orden.py`).
+
+## 3b. La hoja de producción: lo único que lee Producción (orden del 2026-12-10)
+
+Producción lee tres archivos: `hoja_de_produccion.md`, `receta.json` y `voz_en.txt`. Lo demás del paquete (`02_prompt/`)
+queda como registro: no se borra y no se le pide que lo lea. La hoja no lleva porqués, fuentes ni cifras de respaldo.
+
+- **Fuente:** `02_prompt/datos_de_hoja.json`. La hoja se arma por programa; no se corrige a mano.
+- **Anclas, no fotogramas:** cada acción se ata a `voz:N`, `voz:N.fin`, `escena`, `escena.fin`, `pieza.fin`, `marca:x` o
+  `accion:id` (con `.fin` y ±k). El programa calcula el fotograma y lo marca «estimado»; con las duraciones medidas de la
+  voz (`--tiempos`) lo marca «medido».
+- **Ficha de seis tiempos por acción** (`manual/18_fisica_basica_de_las_acciones.md`): apoyo antes, anticipación, acción,
+  contacto, consecuencia en el medio, recuperación y reacción; más la **manera**, que es de ese personaje.
+- **Inventario:** verbo, pose y efecto salen de `metodo/inventario_de_produccion.json`. Lo que falta se escribe
+  «no existe: pedir (tipo: qué)», con tipo verbo, pose, superficie, partícula o cámara, y sale listado arriba de la hoja.
+- **Lo que el control comprueba:** campos fijos por tramo; que cada tramo empiece como terminó el anterior; que ningún
+  objeto cambie de mano sin una acción que lo diga; apoyo en una superficie declarada; salpicadura al entrar al agua y
+  sedimento al posarse; anclas válidas; nada de porqués.
+- **Lo que ningún programa comprueba:** que la manera sea de verdad la del personaje y que la escena sea interesante. Se lee.
+- **Ejemplo:** `plantillas/hoja_de_produccion_ejemplo/` (tres tramos; no es el texto de ninguna pieza).
+- **Pendiente, acordado con el Motor:** lugar con nombre propio, conducta, emoción visible y «qué se mira»
+  (`historias/manual_de_escritura.md`), y la hoja partida por tramo. Todavía no están en el programa.
 
 ## Dónde termina este método (dueño, 2026-11-26)
 
