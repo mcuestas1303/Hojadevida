@@ -195,6 +195,26 @@ Generador llama a dos oficios del equipo audiovisual, que ya existen como agente
 - **Costo:** dos agentes por pieza. El Generador lo estima antes de la primera pieza y se le informa al dueño; se mide
   contra lo que hoy cuesta rehacer (tres pasadas de corrección y una animática sin visto en TIN-EN-L-002).
 
+## 6e. Animación escribe con el inventario de Producción a la vista (v1.4, 2026-12-11)
+
+Dueño, textual (relatado por Producción, citando la propuesta de ella): «Lo más barato y con más efecto es conectar la
+1 y la 2 juntas: que animación escriba las acciones con el inventario de producción a la vista. Con eso la 3 sale sola,
+porque la lista de posturas faltantes queda hecha en el mismo paso./ hagamos esto entonces».
+
+- **Inventario (Producción):** un archivo armado por programa con los verbos, las poses y los entornos que existen y,
+  aparte, lo que el motor no sabe dibujar. Lo leen el Motor antes de ordenar, y el Generador y animación al escribir.
+- **Cómo trabajan los dos agentes (acordado con el Generador):** leen solo los datos de la hoja, el inventario y su
+  capítulo del manual; una sola pasada; devuelven un archivo corto de aportes que el Generador une por programa; las
+  dudas vuelven como lista. Trabajan **antes** de que el Motor cierre el texto: datos de hoja → animación y fotografía
+  → unir, control y hoja → «texto en revisión» con la lista «hay que pedir» → el Motor cierra → «texto final».
+- **Costo estimado por el Generador (no medido):** largo, ≈ 85 a 110 mil tokens por pieza; short, ≈ 30 a 40 mil.
+- **Las definiciones de los agentes** (`.claude/agents/`) no se tocan sin el sí del dueño; manda el encargo de cada
+  llamada.
+- **Choque por resolver con el dueño:** su regla del 2026-12-09 al Generador («sin ayudantes, pasadas únicas» con la
+  semana por encima del 50 % del límite) contra estas dos llamadas por pieza.
+- Las otras conexiones que Producción le listó al dueño (referencias como vara escrita, animación con sonido,
+  continuidad antes de la animática, registro de fallos al abrir cada pieza) no están ordenadas todavía.
+
 ## 7. Dudas del Motor
 
 - La lista de lo que Producción usa es lo que Producción recuerda, no una medición.
