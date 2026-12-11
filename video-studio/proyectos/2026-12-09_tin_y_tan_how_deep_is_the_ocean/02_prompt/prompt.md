@@ -92,6 +92,19 @@ el primer segundo. Es el hecho principal de la pieza.
 
 ## 6. Tomas
 
+Qué etapa del círculo de ocho pasos es cada toma (`comercial/2026-12-10_metodo_circulo_de_historias.md`):
+
+| Paso | Etapa | Qué representa | Mitad del círculo | Tomas |
+|---|---|---|---|---|
+| 1 | Tú | El personaje en su mundo conocido, cómodo | Arriba: lo conocido | 1 |
+| 2 | Necesidad | Algo le falta o lo pierde; ya no puede quedarse | Arriba: lo conocido | 2 |
+| 3 | Ir | Cruza el umbral: entra a lo desconocido | Cruce hacia abajo | 3 |
+| 4 | Buscar | Se adapta; cada obstáculo lo empuja al siguiente | Abajo: lo desconocido | 4, 5, 6 |
+| 5 | Encontrar | Consigue lo que fue a buscar | Abajo: el punto más lejano | 7 |
+| 6 | Pagar el precio | Lo que consiguió le cuesta algo | Abajo: lo desconocido | 8 |
+| 7 | Volver | Cruza de regreso con lo que ganó | Cruce hacia arriba | 9 |
+| 8 | Cambiar | El mismo lugar del inicio; él ya no es el mismo | Arriba: lo conocido | 10 |
+
 Una toma por tramo de la partitura. Las líneas van numeradas de 1 a 15; en cada toma se dice qué líneas caen en ella.
 
 ### Toma 1 — Paso 1 · Tú: Tan dibuja, Tin presume
@@ -102,7 +115,7 @@ Una toma por tramo de la partitura. Las líneas van numeradas de 1 a 15; en cada
 - **Escenario:** superficie
 - **Encuadre:** sujeto al 50 % del alto del cuadro; la regla de profundidad en cuadro, a la derecha; fotogramas 0 a 150 (estimados)
 - **Cámara:** fija en la superficie; es el encuadre que vuelve en la toma 10, sin cortes bruscos (ritmo: acelera; intensidad 3 de 5; objetivo de 4 cambios de imagen por 10 s)
-- **Paso del círculo:** 1 · Tú
+- **Paso del círculo:** 1 · Tú — el personaje en su mundo conocido, cómodo (mitad de arriba: lo conocido). Aquí: Tan dibuja su mapa del fondo y Tin presume que lo ve desde arriba
 - **Acción:** Cada uno en su sitio: Tan dibuja un mapa del fondo del mar y Tin asegura que el fondo se ve desde arriba. El lápiz bumerán baja del cielo y Tan lo atrapa; sin levantar la vista se pone a dibujar en su hoja, sentado al borde del agua. Tin, de pie, hace visera con la mano, mira hacia abajo hinchado de seguridad y, al decir «from here», arranca a señalar con todo el brazo. La imagen dice lo que la voz no: Plano medio sobre la línea del agua, luz plena: ESTE ENCUADRE VUELVE EN EL TRAMO 10. La hoja de Tan se lee de un vistazo como un mapa del fondo recién empezado (la voz no lo dice: lo dice la imagen), con un farolito ya dibujado en una esquina. La regla de profundidad está entera a la derecha desde el primer segundo, con el fondo dibujado abajo y lejísimos: el público ve lo que Tin no. Técnica: real con cartón encima. Pedidos del canal: A16, A18.
 - **Audio:** Tin, línea 1 (cocky, bright): "How deep can the ocean be? I can see the bottom from here!" Música y efectos: MUS-E09-3: percusión del canal, abierta y sin resolver; agua en superficie.
 - **Referencia:** —
@@ -115,7 +128,7 @@ Una toma por tramo de la partitura. Las líneas van numeradas de 1 a 15; en cada
 - **Escenario:** superficie
 - **Encuadre:** sujeto al 45 % del alto del cuadro; la regla de profundidad en cuadro, a la derecha; fotogramas 150 a 350 (estimados)
 - **Cámara:** fija en la superficie; solo al final se inclina hacia el agua, tras el lápiz, sin cortes bruscos (ritmo: acelera; intensidad 4 de 5; objetivo de 5 cambios de imagen por 10 s)
-- **Paso del círculo:** 2 · Necesidad
+- **Paso del círculo:** 2 · Necesidad — algo le falta o lo pierde; ya no puede quedarse (mitad de arriba: lo conocido). Aquí: Tan pierde el lápiz con el que dibujaba su mapa
 - **Acción:** Por señalar el fondo, Tin le tumba el lápiz a Tan. El lápiz se hunde antes del segundo 5: hay que ir por él. El brazo de Tin, al señalar, le pega en el codo a Tan: el lápiz salta de su mano y cae al agua (Tin nunca lo agarra). Los dos lo miran hundirse. Tan mira su mano vacía, la hoja a medio dibujar y después a Tin. Tin traga saliva y se tira primero; Tan guarda la hoja y se tira detrás. La imagen dice lo que la voz no: El lápiz cruza la línea del agua en el corte de tramo (segundo 5) y baja derecho, pegado a la regla: desde aquí el lápiz es el segundo marcador de la regla, siempre más abajo que ellos. La mano vacía de Tan y el mapa sin terminar, en primer plano un instante. Técnica: real con cartón encima. Pedidos del canal: A5, A7, A16, A18.
 - **Audio:** Tan, línea 2 (flat, stunned): "My pencil! I was mapping the seafloor with that, Tin." Los primeros 2 s del tramo van sin voz: se ve hundirse el lápiz. Música y efectos: MUS-E04-4: la percusión se corta en seco al caer el lápiz; queda el agua.
 - **Referencia:** —
@@ -128,7 +141,7 @@ Una toma por tramo de la partitura. Las líneas van numeradas de 1 a 15; en cada
 - **Escenario:** zona_con_luz
 - **Encuadre:** sujeto al 40 % del alto del cuadro; la regla de profundidad en cuadro, a la derecha; fotogramas 350 a 654 (estimados)
 - **Cámara:** baja con ellos, sin cortes bruscos (ritmo: acelera; intensidad 3 de 5; objetivo de 4 cambios de imagen por 10 s)
-- **Paso del círculo:** 3 · Ir
+- **Paso del círculo:** 3 · Ir — cruza el umbral: entra a lo desconocido (cruce hacia abajo). Aquí: se tiran detrás del lápiz y dejan atrás la luz
 - **Acción:** Se tiran detrás del lápiz, que cae más rápido que ellos. Donde se apaga la luz Tin cree que ya llegaron: va menos del dos por ciento del camino. Tin nada hacia abajo con ganas y frena contento, buscando el lápiz en el suelo que no hay; al mirar la regla se le caen los hombros. Tan señala la marca de la regla con el dedo (ya no tiene lápiz con qué señalar). La imagen dice lo que la voz no: El azul se apaga a la vista dentro del plano. En la regla, la zona con luz es una rayita arriba; el lápiz ya va muy por debajo de ellos y se sigue alejando. Técnica: real con cartón encima. Pedidos del canal: A4, A7, A16, A18.
 - **Audio:** Tin, línea 3 (hopeful, breezy): "It's getting dark. So this is the bottom, right?" / Tan, línea 4 (dry, patient): "That's just where the sunlight fades. Less than two percent of the way." Música y efectos: MUS-E04-3: la percusión vuelve con una capa menos; el agua se oye más lejos.
 - **Referencia:** —
@@ -141,7 +154,7 @@ Una toma por tramo de la partitura. Las líneas van numeradas de 1 a 15; en cada
 - **Escenario:** oscuridad
 - **Encuadre:** sujeto al 45 % del alto del cuadro; la regla de profundidad en cuadro, a la derecha; fotogramas 654 a 943 (estimados)
 - **Cámara:** baja con ellos, sin cortes bruscos (ritmo: frena; intensidad 3 de 5; objetivo de 3 cambios de imagen por 10 s)
-- **Paso del círculo:** 4 · Buscar
+- **Paso del círculo:** 4 · Buscar — se adapta; cada obstáculo lo empuja al siguiente (mitad de abajo: lo desconocido). Aquí: obstáculo 1 de 3, la oscuridad: pierden de vista el lápiz y lo siguen con el farol dibujado
 - **Acción:** En lo negro pierden de vista el lápiz. La única luz que hay es la que Tan ya había dibujado. Tin tantea a oscuras, tirita y tropieza con Tan. Tan saca la hoja, despega de la esquina el farolito dibujado y este se enciende. Tin lo agarra y alumbra hacia abajo: lejos, un brillo chico que sigue cayendo. La imagen dice lo que la voz no: El cuadro llega a negro y lo único que se ve es el círculo de luz del farol: el acento del video nace aquí. Muy abajo, el lápiz es un punto que devuelve la luz. El frío se ve en el cuerpo de Tin, no se dice. La regla sigue legible con su tinta clara. Técnica: real con cartón encima. Pedidos del canal: A7, A16, A18.
 - **Audio:** Tin, línea 5 (panicked whisper): "I lost it! It's pitch black down here." / Tan, línea 6 (low, steady): "No sunlight ever reaches this deep. Lucky I drew a lantern." Música y efectos: MUS-E05-3: queda una sola capa grave y sostenida; sin percusión.
 - **Referencia:** —
@@ -154,7 +167,7 @@ Una toma por tramo de la partitura. Las líneas van numeradas de 1 a 15; en cada
 - **Escenario:** abismo
 - **Encuadre:** sujeto al 42 % del alto del cuadro; la regla de profundidad en cuadro, a la derecha; fotogramas 943 a 1277 (estimados)
 - **Cámara:** baja con ellos, sin cortes bruscos (ritmo: sostiene; intensidad 3 de 5; objetivo de 3 cambios de imagen por 10 s)
-- **Paso del círculo:** 4 · Buscar
+- **Paso del círculo:** 4 · Buscar — se adapta; cada obstáculo lo empuja al siguiente (mitad de abajo: lo desconocido). Aquí: obstáculo 2 de 3, el peso del agua: los frena y el lápiz se les va
 - **Acción:** El agua de encima pesa y los frena; el lápiz, flaco, sigue de largo. Tin queda más bajo y ancho, con las rodillas dobladas, y estira la mano hacia el lápiz sin alcanzarlo; Tan también se aplasta un poco, aguanta la pose y se acomoda los lentes. La imagen dice lo que la voz no: El peso se ve en los cuerpos de cartón (se achatan, sin daño ni dolor) y en el farol, que se achica. El lápiz, delgado, baja sin achatarse y se les va. Rótulo pequeño en la regla: Abyss. Técnica: real con cartón encima. Pedidos del canal: A7, A16, A18.
 - **Audio:** Tin, línea 7 (strained, comic): "Why does it feel like the whole ocean is sitting on me?" / Tan, línea 8 (squeezed, matter-of-fact): "Because it is. It presses about four hundred times harder than air." Música y efectos: MUS-E03-2: la capa grave baja medio paso; un crujido suave de papel al aplastarse.
 - **Referencia:** —
@@ -167,7 +180,7 @@ Una toma por tramo de la partitura. Las líneas van numeradas de 1 a 15; en cada
 - **Escenario:** fosa
 - **Encuadre:** sujeto al 38 % del alto del cuadro; la regla de profundidad en cuadro, a la derecha; fotogramas 1277 a 1578 (estimados)
 - **Cámara:** baja con ellos, sin cortes bruscos (ritmo: frena; intensidad 4 de 5; objetivo de 2 cambios de imagen por 10 s)
-- **Paso del círculo:** 4 · Buscar
+- **Paso del círculo:** 4 · Buscar — se adapta; cada obstáculo lo empuja al siguiente (mitad de abajo: lo desconocido). Aquí: obstáculo 3 de 3, la fosa a mitad de camino: el lápiz cayó en la zona más honda y Tin deja de adivinar
 - **Acción:** El lápiz se metió en la zona más profunda, la que lleva el nombre de Hades, y apenas va la mitad. Tin deja de adivinar. Entran a la fosa: Tan apoya la palma en la pared y mira hacia abajo, por donde se fue el lápiz; Tin abraza el farol, mira la regla y baja el brazo con el que señalaba. La imagen dice lo que la voz no: Paredes de la fosa a los dos lados, apenas tocadas por la luz. En la regla, ellos acaban de pasar la mitad y el lápiz ya no se ve. Rótulo pequeño: Hadal. Técnica: real con cartón encima. Pedidos del canal: A16, A18.
 - **Audio:** Tan, línea 9 (quiet, wry): "This zone is named after Hades. Of course it fell in here." / Tin, línea 10 (humbled, small): "And we're barely past halfway. I'm done guessing." Música y efectos: MUS-E10-4: una nota grave que no resuelve; nada más.
 - **Referencia:** —
@@ -180,7 +193,7 @@ Una toma por tramo de la partitura. Las líneas van numeradas de 1 a 15; en cada
 - **Escenario:** fosa y fondo
 - **Encuadre:** sujeto al 26 % del alto del cuadro; la regla de profundidad en cuadro, a la derecha; fotogramas 1578 a 2040 (estimados)
 - **Cámara:** baja con ellos y se detiene al tocar fondo, sin cortes bruscos (ritmo: frena; intensidad 5 de 5; objetivo de 1 cambios de imagen por 10 s)
-- **Paso del círculo:** 5 · Encontrar
+- **Paso del círculo:** 5 · Encontrar — consigue lo que fue a buscar (mitad de abajo: el punto más lejano). Aquí: encuentran el lápiz clavado en el punto más hondo que se ha medido
 - **Acción:** Bajan y bajan sin decir nada. Y ahí está el lápiz, clavado en el punto más hondo que alguien ha medido. Se dejan caer despacio, espalda con espalda, con el farol entre ambos; siguen vivos: respiran, giran lento. Al final el círculo de luz toca suelo y encuentra el lápiz, clavado de punta. Tin lo señala sin tocarlo; Tan se posa, se arrodilla y lo mira antes de agarrarlo. La imagen dice lo que la voz no: Plano abierto: dos figuras chicas y un punto de luz bajando entre paredes que no terminan; la regla se recorre de un tirón en su tramo más largo. Después, fondo plano, el círculo de luz y el lápiz de pie. La cifra protagonista aparece una sola vez: ≈ 10 935 m. Técnica: real con cartón encima. Pedidos del canal: A4, A5, A7, A15, A16, A18.
 - **Audio:** Tin, línea 11 (breathless, thrilled): "There! Standing straight up, at the very bottom!" / Tan, línea 12 (whispered, awed): "It found the deepest point ever measured. Almost eleven kilometers, about two hours on foot, straight down." Los primeros 6 s del tramo van sin voz (la caída); el sonido no calla. Música y efectos: MUS-E14-2 en la caída (casi nada: la nota grave y el roce del agua); MUS-E05-5 al tocar fondo (la nota resuelve y se queda sola).
 - **Referencia:** —
@@ -193,7 +206,7 @@ Una toma por tramo de la partitura. Las líneas van numeradas de 1 a 15; en cada
 - **Escenario:** fondo y cuaderno
 - **Encuadre:** sujeto al 35 % del alto del cuadro; la regla de profundidad en cuadro, a la derecha; fotogramas 2040 a 2445 (estimados)
 - **Cámara:** quieta en el fondo; el paso al cuaderno lo hace el doblez de la hoja, no la cámara, sin cortes bruscos (ritmo: sostiene; intensidad 4 de 5; objetivo de 2 cambios de imagen por 10 s)
-- **Paso del círculo:** 6 · Pagar el precio
+- **Paso del círculo:** 6 · Pagar el precio — lo que consiguió le cuesta algo (mitad de abajo: lo desconocido). Aquí: Tan por fin dibuja y el mapa le sale casi en blanco
 - **Acción:** Tan por fin puede dibujar su mapa, y lo único que puede poner es el puntito que alumbra el farol. Casi nadie ha visto el resto. Tan recoge el lápiz, saca la hoja y dibuja con ganas lo que ve; Tin le alumbra. El trazo se acaba enseguida: Tan levanta la hoja, la gira, busca qué más poner y baja el lápiz. Los dos miran la hoja, callados. Después Tan dobla la hoja, de derecha a izquierda. La imagen dice lo que la voz no: El círculo de luz, chico, contra todo lo que no se ve; en la hoja, una sola mancha dibujada. Al doblarse la hoja el mundo pasa al cuaderno: el mapa del fondo casi todo en blanco, con la mancha donde ellos están. El blanco de la hoja es el dato y es el precio. Técnica: real con cartón encima hasta el doblez; desde ahí, cuaderno dibujado. Pedidos del canal: A16, A17, A18.
 - **Audio:** Tin, línea 13 (quiet, honest): "That's all we can see? One little spot?" / Tan, línea 14 (soft, wondering): "One spot. Less than a third of the seafloor has ever been mapped in detail." Después de la línea 14, 3 s de silencio de voz escrito: Tan mira su mapa. Música y efectos: MUS-E05-4: la nota sola; al doblarse la hoja entra una capa cálida.
 - **Referencia:** —
@@ -206,7 +219,7 @@ Una toma por tramo de la partitura. Las líneas van numeradas de 1 a 15; en cada
 - **Escenario:** cuaderno
 - **Encuadre:** sujeto al 45 % del alto del cuadro; la regla de profundidad en cuadro, a la derecha; fotogramas 2445 a 2635 (estimados)
 - **Cámara:** sube con ellos, sin cortes bruscos (ritmo: acelera; intensidad 3 de 5; objetivo de 3 cambios de imagen por 10 s)
-- **Paso del círculo:** 7 · Volver
+- **Paso del círculo:** 7 · Volver — cruza de regreso con lo que ganó (cruce hacia arriba). Aquí: Tan lanza el lápiz hacia arriba y los dos suben detrás
 - **Acción:** Queda casi todo el mapa por dibujar. Tan lanza el lápiz hacia arriba y los dos van detrás. Ya en trazo de cuaderno, Tan guarda la hoja, toma impulso y lanza el lápiz hacia arriba (la firma del canal); el lápiz sube pegado a la regla. Tin apaga el farol y sale detrás; Tan lo sigue. La imagen dice lo que la voz no: Los dos sobre la hoja clara; el mapa en blanco detrás. El lápiz recorre la regla dibujada de abajo hacia la rayita de luz, y ellos más despacio: ahora suben lo que bajaron. Técnica: cuaderno dibujado. Pedidos del canal: A16, A18.
 - **Audio:** Tan, línea 15 (warm, resolved): "Subscribe. There's a whole lot of map left to draw." Música y efectos: MUS-E33-3: vuelve la percusión del canal, baja.
 - **Referencia:** —
@@ -219,7 +232,7 @@ Una toma por tramo de la partitura. Las líneas van numeradas de 1 a 15; en cada
 - **Escenario:** superficie_en_cuaderno y tono_plano
 - **Encuadre:** sujeto al 50 % del alto del cuadro; la regla de profundidad en cuadro, a la derecha; fotogramas 2635 a 2842 (estimados)
 - **Cámara:** fija, encuadre del tramo 1, sin cortes bruscos (ritmo: sostiene; intensidad 3 de 5; objetivo de 1 cambios de imagen por 10 s)
-- **Paso del círculo:** 8 · Cambiar
+- **Paso del círculo:** 8 · Cambiar — el mismo lugar del inicio; él ya no es el mismo (mitad de arriba: lo conocido). Aquí: el encuadre del tramo 1, y Tin ya no presume: mira el agua y calla
 - **Acción:** Están donde empezaron, y Tin ya no dice que ve el fondo: mira hacia abajo y calla. Mismos lugares que en el tramo 1: Tan sentado con su hoja, Tin de pie al borde. Tin empieza a hacer visera con la mano, la baja y se queda mirando el agua, callado; se sienta junto a Tan. Tan le pasa la hoja casi en blanco. El lápiz sale del agua y sigue subiendo; los dos lo siguen con la cabeza. La imagen dice lo que la voz no: EL ENCUADRE DEL TRAMO 1, ahora en trazo de cuaderno: misma línea del agua, mismas posiciones, la regla entera a la derecha. Lo único distinto es Tin. El último movimiento es el lápiz subiendo hasta salir por arriba; último fotograma en el tono de papel del canal, que empalma con el lápiz que baja en el fotograma 0. Técnica: cuaderno dibujado. Pedidos del canal: A16, A18.
 - **Audio:** sin voz: silencio de voz escrito de 6,9 s; el sonido no calla. Música y efectos: MUS-E35-2: la percusión se abre y queda sonando.
 - **Referencia:** —
