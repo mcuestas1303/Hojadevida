@@ -201,3 +201,12 @@ sobre fondo liso para componer el escenario por código.
 - Puede cambiar la complexión del personaje respecto de su ficha y perder detalles finos del vestuario.
 - **Regla de elección:** si lo que se quiere es el mismo escenario de la referencia, va el modelo caro (98 créditos los
   14 s); si alcanza con el movimiento en un escenario cualquiera o en el fondo de la imagen, va el barato (23).
+
+### Personaje de aspecto real con hoja de dos imágenes (medido el 2026-12-11, personaje «M»)
+
+- Modelo que copia el escenario, con **dos imágenes del personaje (cara en tres vistas + cuerpo entero limpio)** y el
+  video guía entero: 98 créditos los 14 s, una generación. Conservó el escenario, el público y los dos cortes de cámara.
+- Según la revisión de Producción contra la hoja, la cara se sostuvo en los acercamientos, incluidos giro y perfil, y
+  la complexión quedó en la de la ficha. Falta el juicio del dueño sobre el parecido.
+- La hoja (dos imágenes, 3 créditos) se hace **antes** del video: con una sola imagen de cuerpo entero la cara se perdió.
+- Detalles finos del vestuario (colas de una bandana) siguen saliendo distintos.
