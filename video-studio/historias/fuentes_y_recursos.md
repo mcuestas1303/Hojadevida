@@ -104,9 +104,15 @@ bailarín no humano y conservó la proporción del personaje (no lo deformó hac
 reemplazarlo); puede cambiar detalles del vestuario (a Spike le cambió las plataformas por zapatillas bajas): se
 revisa contra la ficha en cada toma. A ese precio, 14 s cuestan del orden de 130 créditos.
 
-**Sin probar, para personajes de palitos:** sacar el esqueleto del movimiento de una referencia con una herramienta
-local y pasarlo a poses del motor por código, a 0 USD. No sirve para Spike (es fotorrealista) y depende de que la PC
-pueda correr la extracción.
+**Esqueleto del movimiento en la PC (probado el 2026-12-11, 0 créditos):** `herramientas/extraer_esqueleto.py` saca
+el esqueleto de un cuerpo en un video, fotograma por fotograma. Con una persona sale limpio; con un animal, impreciso.
+Sirve como referencia de movimiento gratis para Tin y Tan: gestos, caminatas y bailes tomados de un video de una
+persona. No mueve a Spike ni a nadie de aspecto real. **Falta** el verbo del motor que convierta esos puntos en poses
+de Tin y Tan; sin eso todavía no entra en una pieza.
+
+**Por qué importa para las historias:** lo que quedó corto en las dos pruebas de imagen fue la actuación (gestos que
+no existen en el banco de poses). Si el esqueleto de una persona haciendo el gesto se puede pasar a Tin y Tan, una
+pose que falta dejaría de ser un pedido caro y pasaría a ser un video corto de referencia.
 
 Lo aprendido hasta ahora, sin gastar créditos:
 
