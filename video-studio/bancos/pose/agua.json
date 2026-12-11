@@ -1,0 +1,236 @@
+[
+ {
+  "id": "POS-agua-baja-A",
+  "para": [
+   "tin",
+   "tan"
+  ],
+  "emocion": null,
+  "intensidad": null,
+  "pose": {
+   "t": 140,
+   "c": -34,
+   "aF": [
+    130,
+    122
+   ],
+   "aB": [
+    -50,
+    -42
+   ],
+   "lF": [
+    -128,
+    -140
+   ],
+   "lB": [
+    -150,
+    -158
+   ],
+   "col": -8
+  },
+  "cara": "concentrado",
+  "ciclo": "POS-agua-baja-B",
+  "nota": "Baja de cabeza, brazada A: cuerpo a ≈ 50° bajo la horizontal, brazos abiertos en cruz, piernas juntas atrás. Con el largo 1 del motor los brazos no pueden ir por delante de la cabeza sin taparla (el brazo mide 1,5 R y la cabeza 1 R de radio): por eso la brazada abre a los lados.",
+  "estado": "visto en hoja",
+  "firmas": [],
+  "tamano_px": {
+   "minimo_del_personaje": 90,
+   "cuadro": 1080
+  }
+ },
+ {
+  "id": "POS-agua-baja-B",
+  "para": [
+   "tin",
+   "tan"
+  ],
+  "emocion": null,
+  "intensidad": null,
+  "pose": {
+   "t": 134,
+   "c": -30,
+   "aF": [
+    -100,
+    -112
+   ],
+   "aB": [
+    -84,
+    -96
+   ],
+   "lF": [
+    -116,
+    -152
+   ],
+   "lB": [
+    -160,
+    -128
+   ],
+   "col": 8
+  },
+  "cara": "concentrado",
+  "ciclo": "POS-agua-baja-A",
+  "nota": "Baja de cabeza, brazada B: los brazos barren hacia atrás, las piernas en patada (una doblada, la otra estirada). Hace ciclo con la A.",
+  "estado": "visto en hoja",
+  "firmas": [],
+  "tamano_px": {
+   "minimo_del_personaje": 90,
+   "cuadro": 1080
+  }
+ },
+ {
+  "id": "POS-agua-flota",
+  "para": [
+   "tin",
+   "tan"
+  ],
+  "emocion": null,
+  "intensidad": null,
+  "pose": {
+   "t": -24,
+   "c": 10,
+   "aF": [
+    66,
+    96
+   ],
+   "aB": [
+    -62,
+    -88
+   ],
+   "lF": [
+    50,
+    18
+   ],
+   "lB": [
+    22,
+    -14
+   ],
+   "col": -6
+  },
+  "cara": "curiosidad",
+  "ciclo": null,
+  "nota": "Flota quieto, echado atrás, brazos abiertos remando y piernas sueltas al frente. Para hablar.",
+  "estado": "visto en hoja",
+  "firmas": [],
+  "tamano_px": {
+   "minimo_del_personaje": 90,
+   "cuadro": 1080
+  }
+ },
+ {
+  "id": "POS-agua-flota-senala",
+  "para": [
+   "tin",
+   "tan"
+  ],
+  "emocion": null,
+  "intensidad": null,
+  "pose": {
+   "t": -22,
+   "c": 6,
+   "aF": [
+    104,
+    98
+   ],
+   "aB": [
+    -58,
+    -84
+   ],
+   "lF": [
+    46,
+    16
+   ],
+   "lB": [
+    20,
+    -16
+   ],
+   "col": -6
+  },
+  "cara": "sorpresa_suave",
+  "ciclo": null,
+  "nota": "La de flotar con el brazo de delante que señala o acompaña la mirada. El brazo pasa por debajo de la cara, no la cruza.",
+  "estado": "visto en hoja",
+  "firmas": [],
+  "tamano_px": {
+   "minimo_del_personaje": 90,
+   "cuadro": 1080
+  }
+ },
+ {
+  "id": "POS-agua-sube",
+  "para": [
+   "tin",
+   "tan"
+  ],
+  "emocion": null,
+  "intensidad": null,
+  "pose": {
+   "t": 6,
+   "c": -14,
+   "aF": [
+    112,
+    128
+   ],
+   "aB": [
+    -112,
+    -128
+   ],
+   "lF": [
+    24,
+    -14
+   ],
+   "lB": [
+    -26,
+    -58
+   ],
+   "col": 4
+  },
+  "cara": "calma",
+  "ciclo": null,
+  "nota": "Sube: cuerpo vertical, cabeza hacia arriba, brazos en V y patada. Los brazos van en diagonal porque rectos hacia arriba cruzan la cabeza.",
+  "estado": "visto en hoja",
+  "firmas": [],
+  "tamano_px": {
+   "minimo_del_personaje": 90,
+   "cuadro": 1080
+  }
+ },
+ {
+  "id": "POS-agua-muro",
+  "para": [
+   "tin",
+   "tan"
+  ],
+  "emocion": null,
+  "intensidad": null,
+  "pose": {
+   "t": 14,
+   "c": 2,
+   "aF": [
+    98,
+    84
+   ],
+   "aB": [
+    -12,
+    8
+   ],
+   "lF": [
+    -6,
+    -20
+   ],
+   "lB": [
+    -22,
+    -44
+   ],
+   "col": 0
+  },
+  "cara": "suspenso",
+  "ciclo": null,
+  "nota": "Agarrado del muro con la mano de delante, el otro brazo suelto, piernas colgando y llevadas atrás por el agua. El muro queda delante del personaje: con el muro a la izquierda del cuadro va espejada (mira = -1).",
+  "estado": "visto en hoja",
+  "firmas": [],
+  "tamano_px": {
+   "minimo_del_personaje": 90,
+   "cuadro": 1080
+  }
+ }
+]
