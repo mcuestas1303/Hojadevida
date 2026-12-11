@@ -1,0 +1,12 @@
+{
+ "id": "e1", "dura_f": 140, "sujeto_pct": 38,
+ "acciones": [
+  {"verbo": "colocar", "quien": "tan", "x": -16, "z": -0.5, "cara": "curiosidad"},
+  {"verbo": "colocar", "quien": "tin", "x": -18, "z": -1.2, "cara": "curiosidad"},
+  {"verbo": "agua", "lugar": "espigon", "nivel": -1.42, "orilla_x": 0.2, "metro": 0.95},
+  {"verbo": "firma_entrada", "id": "firma", "recibe": "tan"},
+  {"verbo": "camara", "desde": "escena", "claves": [["escena", 0.75, -0.95, 38], ["escena+31", 0.75, -1.1, 38], ["escena+49", 0.75, -2.6, 38], ["escena+67", 0.75, -3.7, 38], ["escena+92", 0.75, -4.55, 38, "io"], ["escena+133", 0.75, -4.6, 38], ["escena+134", -1.4, 0.5, 19], ["escena+139", -1.4, 0.5, 19]]},
+  {"verbo": "lapiz_cae", "quien": "tan", "suelta": "escena+10", "agua": "escena+31", "x": 0.85, "de_arriba": 2.3, "achica": [57, 97],
+   "claves": [["escena+49", 1, -2.37], ["escena+67", 2, -3.32], ["escena+85", 3, -4.27], ["escena+139", 6, -7.1]]}
+ ]
+}

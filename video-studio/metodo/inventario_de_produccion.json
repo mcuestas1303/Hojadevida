@@ -443,7 +443,9 @@
     "agua_arriba",
     "agua_medio",
     "agua_fondo",
-    "tierra"
+    "tierra",
+    "lugar",
+    "metro"
    ]
   },
   "salpicar": {
@@ -467,7 +469,9 @@
     "recoge",
     "x",
     "y_agua",
-    "largo"
+    "largo",
+    "de_arriba",
+    "achica"
    ]
   },
   "profundidad": {

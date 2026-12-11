@@ -68,9 +68,9 @@ Si una acción necesita algo de esta lista, no se escribe como si existiera: se 
 | `arrodillarse` | quien, en | — |
 | `doblar_hoja` | en | quien, dura, xs |
 | `marca` | nombre, desde | hasta |
-| `agua` | — | nivel, orilla_x, cielo, agua_arriba, agua_medio, agua_fondo, tierra |
+| `agua` | — | nivel, orilla_x, cielo, agua_arriba, agua_medio, agua_fondo, tierra, lugar, metro |
 | `salpicar` | en, x | fuerza, ancho |
-| `lapiz_cae` | quien, suelta, agua, claves | recoge, x, y_agua, largo |
+| `lapiz_cae` | quien, suelta, agua, claves | recoge, x, y_agua, largo, de_arriba, achica |
 | `profundidad` | en, metros | quieto, hasta |
 | `descender` | — | quienes, burbujas, color_claro, color_hondo, hunde |
 
