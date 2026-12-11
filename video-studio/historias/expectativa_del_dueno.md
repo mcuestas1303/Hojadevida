@@ -91,3 +91,12 @@ poderes para esta en el espacio y al fonde del mar o dentro de un volcan activo 
 - El lugar se nota en el lugar y en cómo actúan (flotan, se achatan, tiritan), no en la ropa.
 - No se explica por qué aguantan: es parte de quiénes son.
 - La escena de internet («Tin espera el internet») le pareció bien; la observación fue el traje.
+
+## 2026-12-11 · Solo la protección; el brillo angosto; lápiz y cuerpos con su forma
+
+«2. Los trajes de protección, si repinta y asegurate que glow al rededor de los cuerpos no sea tan ancho el lapiz  y los
+cuerpos tienden a perder su forma eso tambien se debe cuidar».
+
+- Se quitan solo los trajes de protección. Las prendas de época o de ambientación de cada universo se quedan.
+- El brillo alrededor de los cuerpos va angosto: acompaña la silueta, no la agranda ni la vuelve un aro.
+- El lápiz y los cuerpos conservan su forma en todos los fotogramas, también al moverse, girar o achicarse.
