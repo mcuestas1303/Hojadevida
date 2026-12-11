@@ -24,7 +24,7 @@ export const cargarImagen = url => new Promise((ok, no) => { const i = new Image
 
 // Banco de poses como datos (video-studio/bancos/pose/<grupo>.json, formato en bancos/pose/FORMATO.md). El guion lo carga antes de usarlo:
 //   const datos = await cargarBanco(); B.banco(datos);  →  Z2['POS-espera-1'] y B.ciclo('tin', 'CIC-espera-1', f0, f1)
-export const cargarBanco = async (grupos = ['espera', 'vuelo', 'escucha', 'emociones', 'lanzamiento', 'rival']) => (await Promise.all(grupos.map(async g => { const r = await fetch(`/bancos/pose/${g}.json`); if (!r.ok) throw new Error('no carga el banco de poses «' + g + '»'); return r.json(); }))).flat();
+export const cargarBanco = async (grupos = ['espera', 'vuelo', 'escucha', 'emociones', 'lanzamiento', 'rival', 'agua']) => (await Promise.all(grupos.map(async g => { const r = await fetch(`/bancos/pose/${g}.json`); if (!r.ok) throw new Error('no carga el banco de poses «' + g + '»'); return r.json(); }))).flat();
 
 export function banco2(m, ids = ['tin', 'tan', 'duda']) {
   const { P, V, pista, marca, estrella, soltar, onda, mancha, grieta, personajes } = m;
