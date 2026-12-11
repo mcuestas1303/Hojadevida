@@ -42,12 +42,17 @@ nadie ve para recuperarlo.
   3. **Una argolla de amarre** oxidada, clavada en la piedra, con un cabo viejo enrollado. *Es con lo que tropieza Tin.*
 - **Superficies.** Se pisa sobre los bloques. El borde está a un metro y medio del agua. El agua empieza al pie del
   muro; ahí mismo ya es honda.
+- **Desde dónde se mira (fijo para toda la escena).** De costado y en corte, como en la prueba de agua: el espigón a
+  la izquierda, la cara del muro con la escala mirando a la cámara, el agua a la derecha. Tin y Tan se ven siempre de
+  perfil y la escala se ve siempre.
+- **La escala.** Cada raya es un metro. El borde está a un metro y medio del agua, así que el «3» queda a unas dos
+  alturas de Tin bajo la superficie. Debajo del 3 ya no se lee nada.
 - **Cómo se hace.** El espigón, el farol y la argolla, dibujados con la tinta del canal, porque ahí hay contacto. El
-  cielo y el mar del fondo, una fotografía real desenfocada, porque ahí solo se mira.
+  cielo y el mar del fondo, una fotografía real desenfocada, porque ahí solo se mira. Si no hay fotografía, ese fondo se pinta desenfocado; no detiene nada.
 
 ## La acción, plano por plano
 
-### Plano 1 · You (Tú) · 0,0 a 2,5 s
+### Plano 1 · You (Tú) · 0,0 a 2,0 s
 
 **Qué se mira:** el lápiz.
 Plano general del espigón. El lápiz entra girando desde arriba a la derecha. **Tan**, sentada en el borde con las
@@ -59,28 +64,29 @@ Empieza a hablar antes de llegar:
 
 > 01 · Tin: «How deep can the ocean be? I can see the bottom from here!»
 
-**Lo que el público entiende solo:** detrás de Tin, la escala del muro se pierde en lo negro a los tres metros. Él
+**Lo que el público entiende solo:** debajo de sus pies, la escala del muro se pierde en lo negro a los tres metros. Él
 dice que ve el fondo; nosotros vemos que no.
 
-### Plano 2 · You (Tú) → Need (Necesidad) · 2,5 a 3,9 s
+### Plano 2 · You (Tú) → Need (Necesidad) · 2,0 a 3,9 s
 
 **Qué se mira:** el brazo de Tin.
-Plano medio de los dos, desde el lado del agua. *Por eso* (porque quiere mostrarle el fondo a Tan):
+Plano medio de los dos, de perfil. *Por eso* (porque quiere mostrarle el fondo a Tan):
 
 1. **Apoyo.** Tin llega al borde; el pie izquierdo pisa el cabo enrollado.
 2. **Anticipación.** Echa el hombro atrás y toma aire, inflado.
 3. **Acción.** Señala hacia abajo con todo el brazo. El cabo rueda bajo el pie y el cuerpo se le va de costado.
 4. **Contacto.** El codo de Tin choca el codo de Tan. Golpe seco y chico.
-5. **Consecuencia.** El lápiz salta de los dedos de Tan, da dos vueltas en el aire, pasa delante de la escala y entra
-   de punta: «plop», corona chica de gotas, tres anillos.
+5. **Consecuencia.** El lápiz salta de los dedos de Tan, da dos vueltas en el aire, y cae de punta por delante del
+   muro. Sale del cuadro por abajo; la entrada al agua abre el plano 3.
 6. **Recuperación y reacción.** Tin recupera el equilibrio agitando los brazos, con un pie en el aire. Tan no se
    movió: tiene la mano abierta donde estaba el lápiz.
 
 ### Plano 3 · Need (Necesidad) · 3,9 a 7,5 s
 
 **Qué se mira:** el lápiz que baja.
-La cámara baja con el lápiz, pegada al muro. Pasa la raya del 1, la del 2, la del 3. El agua se oscurece. El lápiz no
-frena: se achica hasta ser un punto y se pierde. Queda una fila de burbujas que sube. **Silencio**, solo el agua.
+El lápiz entra de punta: «plop», corona chica de gotas, tres anillos. La cámara baja con él, pegada al muro: pasa la
+raya del 1, la del 2, la del 3. **En el 3 la cámara frena y el lápiz sigue solo:** se achica hasta ser un punto y se
+pierde en lo negro. Queda una fila de burbujas que sube. **Silencio**, solo el agua.
 
 **Lo que el público entiende solo:** no hay fondo a la vista. Nadie lo dice.
 
@@ -115,8 +121,8 @@ entró Tan. Y el mapa queda arriba, enganchado y mojado: es lo que Tin verá «f
 | Plano | Cámara | Sonido de cada contacto |
 |---|---|---|
 | 1 | General, fija, a la altura de los ojos de Tan | Silbido del lápiz; palmada al atraparlo; pasos de Tin sobre piedra |
-| 2 | Media, fija, desde el agua | Cabo que rueda; golpe seco de codos; «plop» |
-| 3 | Baja pegada al muro, a la velocidad del lápiz | El sonido de arriba se apaga; burbujas |
+| 2 | Media, fija, de perfil | Cabo que rueda; golpe seco de codos; «plop» |
+| 3 | Baja pegada al muro con el lápiz y frena en la raya del 3 | El sonido de arriba se apaga; burbujas |
 | 4 | Media corta de Tan; Tin entra por el borde del cuadro | Gaviotas, cadena; el papel al levantarlo |
 | 5 | General para Tin; media que baja para Tan | Carrera; chapuzón grande y lluvia sobre la piedra; chapuzón corto |
 
@@ -145,6 +151,12 @@ entró Tan. Y el mapa queda arriba, enganchado y mojado: es lo que Tin verá «f
 | ¿Cada cosa tiene recurso o pedido? | Sí; falta el costo de cada pedido |
 | ¿Sirve al paso del círculo y a la estadística? | Sí |
 | ¿La pieza se cuenta en una frase? | Sí |
+
+## Correcciones tras la lectura de Producción (2026-12-11)
+
+Producción leyó la escena como quien la produce y encontró cuatro cosas que tendría que inventar: dónde está la cámara
+respecto del muro, una contradicción en el plano 3, un plano 2 demasiado corto y la medida de la escala. Las cuatro
+están cerradas arriba. Los dos saltos siguen sin ficha completa y no entran en la primera prueba de imagen.
 
 ## Lo que esta prueba no resuelve
 
