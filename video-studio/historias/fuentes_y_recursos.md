@@ -164,3 +164,15 @@ sobre fondo liso para componer el escenario por código.
 - Camino combinado completo (el primero y después el barato para fondo liso y vestuario): ≈ 121 créditos.
 - Una toma de menos de 3 s no entra sola. Un video guía con cortes de cámara adentro es un riesgo sin forma gratuita
   de comprobarlo.
+
+### Resultado del video completo de Spike (generado el 2026-12-11, con el sí del dueño)
+
+- 14,04 s en una sola pasada: **98 créditos reales**, igual a lo cotizado. 720×1280, 24 fps, sin audio.
+- **El modelo siguió los dos cortes de cámara del video guía sin deformar al personaje.** Un video guía con cortes se
+  puede pasar entero.
+- El personaje se sostuvo en todo el largo (púas, buzo, boa). Reservas iguales a la prueba corta: cambia el calzado y
+  copia el escenario y el público de la referencia.
+- Una prueba corta no se reutiliza en la pasada completa: lo que se paga en probar se paga de nuevo. Se prueba corto
+  solo lo que de verdad está en duda.
+- Segunda pasada para fondo propio y vestuario (modelo barato, con este resultado como guía): cotizada en 23 créditos;
+  sin generar.
