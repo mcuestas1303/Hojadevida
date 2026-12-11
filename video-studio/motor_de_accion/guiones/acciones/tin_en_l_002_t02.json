@@ -1,9 +1,14 @@
 {
- "id": "t02", "voz": [3, 4, 5], "antes_f": 40, "sujeto_pct": 40,
+ "id": "t02", "voz": [2], "antes_f": 60, "sujeto_pct": 45,
  "acciones": [
-  { "verbo": "nadar", "quien": "tin", "desde": "escena-4", "hasta": "voz:3-12" },
-  { "toma": "parada", "en": "voz:3", "hasta": "voz:5.fin", "metros": 200, "reaccion": { "tin": "GES-tin-E02-4", "tan": "GES-tan-E10-3" } },
-  { "verbo": "senalar", "quien": "tan", "en": "voz:5", "pose": "GES-tan-E09-3" },
-  { "verbo": "pose", "quien": "tin", "en": "voz:5+30", "pose": "POS-escucha-reacciona", "transicion": 12 }
+  {"verbo": "marca", "nombre": "paso_2", "desde": "escena", "hasta": "tramo:t03"},
+  {"verbo": "mirar", "quien": "tin", "en": "escena+10", "hacia": "abajo", "pose": "POS-escucha-reacciona"},
+  {"verbo": "mirar", "quien": "tan", "en": "escena+14", "hacia": "abajo", "pose": "POS-espera-2"},
+  {"verbo": "mover", "quien": "tin", "en": "voz:2-24", "a": [-2.35, 0], "dura": 14},
+  {"verbo": "marca", "nombre": "mano_vacia_y_mapa", "desde": "voz:2-30", "hasta": "voz:2"},
+  {"verbo": "pose", "quien": "tan", "en": "voz:2", "pose": "GES-tan-E10-3"},
+  {"verbo": "pose", "quien": "tin", "en": "voz:2+30", "pose": "GES-tin-E05-5", "transicion": 12},
+  {"verbo": "hundirse", "quien": "tin", "desde": "voz:2.fin+6"},
+  {"verbo": "hundirse", "quien": "tan", "desde": "voz:2.fin+12"}
  ]
 }

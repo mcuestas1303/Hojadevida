@@ -1,11 +1,11 @@
 {
- "id": "t03", "voz": [6, 7], "antes_f": 60, "sujeto_pct": 45,
+ "id": "t03", "voz": [3, 4], "antes_f": 40, "sujeto_pct": 40,
  "acciones": [
-  { "toma": "parada", "en": "voz:6-20", "hasta": "voz:7.fin", "metros": 1000, "reaccion": { "tan": "GES-tan-E05-5" } },
-  { "verbo": "tantear", "quien": "tin", "desde": "voz:6-20", "hasta": "voz:6.fin-10" },
-  { "verbo": "dibujar", "quien": "tan", "en": "voz:6.fin-36" },
-  { "verbo": "encender_luz", "quien": "tan", "en": "voz:6.fin" },
-  { "verbo": "pose", "quien": "tin", "en": "voz:6.fin+10", "pose": "GES-tin-E05-5" },
-  { "verbo": "temblar", "quien": "tin", "desde": "voz:7", "hasta": "voz:7.fin" }
+  {"verbo": "marca", "nombre": "paso_3", "desde": "escena", "hasta": "tramo:t04"},
+  {"verbo": "nadar", "quien": "tin", "desde": "escena+2", "hasta": "voz:3-12"},
+  {"toma": "parada", "en": "voz:3", "hasta": "voz:4.fin", "metros": 200, "reaccion": {"tin": "GES-tin-E02-4", "tan": "GES-tan-E10-3"}},
+  {"verbo": "senalar", "quien": "tan", "en": "voz:4", "pose": "GES-tan-E09-3"},
+  {"verbo": "pose", "quien": "tin", "en": "voz:4+30", "pose": "POS-escucha-reacciona", "transicion": 12},
+  {"verbo": "marca", "nombre": "lapiz_muy_abajo", "desde": "voz:3", "hasta": "escena.fin"}
  ]
 }

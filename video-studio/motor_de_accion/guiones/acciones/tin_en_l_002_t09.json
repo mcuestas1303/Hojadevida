@@ -1,8 +1,11 @@
 {
- "id": "t09", "voz": [15], "antes_f": 20, "cola_f": 36, "sujeto_pct": 45,
+ "id": "t09", "voz": [15], "antes_f": 30, "cola_f": 60, "sujeto_pct": 45,
  "acciones": [
-  { "verbo": "senalar", "quien": "tin", "en": "voz:15" },
-  { "verbo": "apagar_luz", "en": "voz:15+20" },
-  { "verbo": "pose", "quien": "tan", "en": "voz:15+40", "pose": "POS-espera-2" }
+  {"verbo": "marca", "nombre": "paso_7", "desde": "escena", "hasta": "tramo:t10"},
+  {"verbo": "pose", "quien": "tan", "en": "voz:15", "pose": "GES-tan-E10-3"},
+  {"verbo": "firma_salida", "lanza": "voz:15.fin", "de": "tan", "lanzador": "tan", "hacia": [3, 50], "tono_final": true},
+  {"verbo": "apagar_luz", "en": "voz:15.fin+16"},
+  {"verbo": "mover", "quien": "tin", "en": "voz:15.fin+34", "a": [-2.35, 0], "dura": 24},
+  {"verbo": "mover", "quien": "tan", "en": "voz:15.fin+38", "a": [-0.4, 0], "dura": 20}
  ]
 }

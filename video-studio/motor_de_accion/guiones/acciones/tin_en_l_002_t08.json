@@ -1,10 +1,14 @@
 {
- "id": "t08", "voz": [13, 14], "antes_f": 24, "sujeto_pct": 35,
+ "id": "t08", "voz": [13, 14], "antes_f": 45, "sujeto_pct": 35,
  "acciones": [
-  { "verbo": "profundidad", "en": "voz:13", "hasta": "voz:14.fin", "metros": 10935 },
-  { "verbo": "pose", "quien": "tin", "en": "voz:13", "pose": "GES-tin-E08-4" },
-  { "verbo": "pose", "quien": "tan", "en": "voz:14", "pose": "GES-tan-E31-3", "transicion": 12 },
-  { "verbo": "doblar_hoja", "quien": "tan", "en": "voz:14.fin+20" },
-  { "verbo": "marca", "nombre": "mapa_en_blanco", "desde": "voz:14.fin+46", "hasta": "pieza.fin" }
+  {"verbo": "marca", "nombre": "paso_6", "desde": "escena", "hasta": "tramo:t09"},
+  {"verbo": "dibujar", "quien": "tan", "en": "escena+24", "dura": 40},
+  {"verbo": "pose", "quien": "tin", "en": "voz:13", "pose": "GES-tin-E08-4"},
+  {"verbo": "pose", "quien": "tan", "en": "voz:14", "pose": "GES-tan-E31-3", "transicion": 12},
+  {"verbo": "marca", "nombre": "silencio_del_mapa", "desde": "voz:14.fin", "hasta": "voz:14.fin+90"},
+  {"verbo": "mirar", "quien": "tin", "en": "voz:14.fin+20", "hacia": "abajo", "pose": "GES-tin-E08-4"},
+  {"verbo": "pose", "quien": "tan", "en": "voz:14.fin+30", "pose": "POS-espera-2", "transicion": 12},
+  {"verbo": "doblar_hoja", "quien": "tan", "en": "voz:14.fin+90", "dura": 18},
+  {"verbo": "marca", "nombre": "mapa_en_blanco", "desde": "voz:14.fin+90", "hasta": "pieza.fin"}
  ]
 }
