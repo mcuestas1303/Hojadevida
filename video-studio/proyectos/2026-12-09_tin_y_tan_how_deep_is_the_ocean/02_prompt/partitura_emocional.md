@@ -1,6 +1,6 @@
 # Partitura emocional — TIN-EN-L-002 «How Deep Is the Ocean, Really?» (océano profundo)
 
-> **Versión 2 (2026-12-10), TEXTO EN REVISIÓN (versión 2.1: el paso 8 lleva la línea 16 de Tin; orden v2.1, sección 11).** Reescrita sobre el círculo de ocho pasos (`comercial/2026-12-10_metodo_circulo_de_historias.md`)
+> **Versión 2 (2026-12-10), TEXTO FINAL (versión 2.1: el paso 8 lleva la línea 16 de Tin; orden v2.1, sección 11).** Reescrita sobre el círculo de ocho pasos (`comercial/2026-12-10_metodo_circulo_de_historias.md`)
 > después de que el dueño viera la animática de la versión 1 («la voz sí, la historia no»).
 > Escrita por el Generador de prompts, en una sola pasada y sin agentes (aviso del dueño sobre el límite
 > semanal), contra la orden `comercial/2026-12-09_orden_video_oceano_profundo.md (v2.1, secciones 10 y 11)` y la hoja de hechos `comercial/2026-12-09_hechos_oceano_profundo.md`. Forma: `plantillas/partitura_emocional.md`.

@@ -4,7 +4,7 @@
 Paquete del Generador de prompts para TIN-EN-L-002, el segundo largo de Tin & Tan. La orden es `comercial/2026-12-09_orden_video_oceano_profundo.md (v2.1, secciones 10 y 11)`; los hechos,
 `comercial/2026-12-09_hechos_oceano_profundo.md`; la curva es `partitura_emocional.md` y `partitura.json`; la hoja ejecutable es `../receta.json`. Este prompt
 dice lo mismo en prosa, tramo por tramo. **Si este texto no coincide con la partitura o con la receta, mandan ellas y se
-avisa al Generador.** **Versión 2.1, texto en revisión (el paso 8 lleva la línea 16 de Tin):** la historia va sobre el círculo de ocho pasos (orden, sección 10) y cada toma dice
+avisa al Generador.** **Versión 2.1, texto final (el paso 8 lleva la línea 16 de Tin):** la historia va sobre el círculo de ocho pasos (orden, sección 10) y cada toma dice
 qué paso es. Los fotogramas son estimados y los fija la toma nueva; Producción
 ancla las acciones a los números de línea (`metodo/guion_por_acciones.md`). El dueño ve una animática antes de que se
 pinte nada; las voces ya las aprobó. La toma nueva necesita su sí y la pide el Motor.
@@ -252,7 +252,7 @@ Una toma por tramo de la partitura. Las líneas van numeradas de 1 a 16; en cada
 
 ## 7. Audio
 
-- **Voz:** Gemini, nivel gratuito; Tin = Puck, Tan = Kore. Las 16 líneas (176 palabras) en **un solo pedido**, los dos juntos y en orden, cada una con su estilo. Una toma; hasta 4 pedidos gratuitos. Cada línea dura 2 s o más. **Texto en revisión** (lo cierra el Motor; la voz no se graba con texto abierto); la toma nueva necesita el sí del dueño y la pide el Motor. El texto no lleva secretos del universo ni datos personales.
+- **Voz:** Gemini, nivel gratuito; Tin = Puck, Tan = Kore. Las 16 líneas (176 palabras) en **un solo pedido**, los dos juntos y en orden, cada una con su estilo. Una toma; hasta 4 pedidos gratuitos. Cada línea dura 2 s o más. **Texto final**; la toma nueva necesita el sí del dueño y la pide el Motor. El texto no lleva secretos del universo ni datos personales.
 - **Música:** la del canal, por capas: cada parada quita una; en el fondo queda una nota sola; al doblarse la hoja vuelve una capa cálida (Producción; 0 créditos).
 - **Efectos:** un sonido por contacto, pegado a su fotograma; lista por tramo en `partitura.json`. Ningún golpe de sonido.
 

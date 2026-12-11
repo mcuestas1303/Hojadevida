@@ -1,9 +1,9 @@
 {
- "nota": "Hoja ejecutable del paquete del Generador para TIN-EN-L-002. Versión 2, TEXTO EN REVISIÓN (2.1: línea 16 en el paso 8): historia sobre el círculo de ocho pasos. Va por parada y por paso: los fotogramas son estimados y los fija la toma nueva. Las acciones las escribe Producción, ancladas a los números de línea de «voz». No trae coordenadas.",
+ "nota": "Hoja ejecutable del paquete del Generador para TIN-EN-L-002. Versión 2, TEXTO FINAL (2.1: línea 16 en el paso 8): historia sobre el círculo de ocho pasos. Va por parada y por paso: los fotogramas son estimados y los fija la toma nueva. Las acciones las escribe Producción, ancladas a los números de línea de «voz». No trae coordenadas.",
  "ficha": {
   "codigo": "TIN-EN-L-002",
   "version": 2,
-  "texto": "en revisión (método 1, paso G11): versión 2.1, el paso 8 lleva la línea 16 de Tin; lo cierra el Motor",
+  "texto": "final (método 1, paso G11): versión 2.1, el paso 8 lleva la línea 16 de Tin; cerrado por el Motor",
   "titulo": "How Deep Is the Ocean, Really?",
   "titulo_estado": "provisional: lo mide el Motor",
   "pregunta": "how deep is the ocean",
@@ -25,7 +25,7 @@
    "tan": "Kore"
   },
   "voz_pedido": "guion_entero",
-  "voz_pedido_nota": "Las 16 líneas en un solo pedido, los dos personajes juntos y en orden, cada una con su estilo. TEXTO EN REVISIÓN: la voz no se graba hasta que el Motor lo cierre. La toma nueva necesita el sí del dueño y la pide el Motor. Las voces (Puck y Kore) ya las aprobó el dueño. La toma no se recorta al ras ni se reordena.",
+  "voz_pedido_nota": "Las 16 líneas en un solo pedido, los dos personajes juntos y en orden, cada una con su estilo. TEXTO FINAL. La toma nueva necesita el sí del dueño y la pide el Motor. Las voces (Puck y Kore) ya las aprobó el dueño. La toma no se recorta al ras ni se reordena.",
   "creditos": 0
  },
  "comun": {

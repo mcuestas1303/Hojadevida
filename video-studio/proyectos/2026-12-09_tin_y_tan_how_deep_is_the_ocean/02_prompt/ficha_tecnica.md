@@ -26,7 +26,7 @@ socios; todo debe girar en torno a lograr el objetivo a la mayor brevedad posibl
 | Código | `TIN-EN-L-002`; dos recortes previstos, sin código |
 | Canal | Tin & Tan, inglés; subtítulos en español quemados; **ningún `.srt` se sube** |
 | Título | How Deep Is the Ocean, Really? (`revisar_titulo.py`: PASA, sin errores ni avisos, 2026-12-09; provisional hasta que el Motor lo mida) |
-| Formato | 16:9, 1920×1080, 30 f/s, 80 a 105 s (versión 2.1, texto en revisión: ≈ 95 s estimados; los fija la toma nueva); 10 tramos, 7 paradas |
+| Formato | 16:9, 1920×1080, 30 f/s, 80 a 105 s (versión 2.1, texto final: ≈ 95 s estimados; los fija la toma nueva); 10 tramos, 7 paradas |
 | Forma de contar | «El viaje», ordenado por el círculo de ocho pasos (orden, sección 10), con remate de documental abierto (A16); el piloto usó suspenso |
 | Elenco | `@tin`, `@tan` |
 | Voz | Gemini, nivel gratuito: Tin = Puck, Tan = Kore; 16 líneas, 176 palabras (versión 2.1), todas de ocho palabras o más; un estilo por línea; un pedido |

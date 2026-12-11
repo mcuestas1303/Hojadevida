@@ -99,7 +99,7 @@ la pieza son las mismas de arriba: no hay lectura nueva del canal entre una vers
 | No se dice de qué es el suelo del fondo ni se discute si un lápiz flota | Lo primero no está en la hoja de hechos; lo segundo es parte del cuento (es el lápiz bumerán) |
 | Recortes previstos: A (tramos 1 a 3) y B (tramos 7 a 10) | A cierra en «menos del dos por ciento» con el lápiz perdido; B abre con el hallazgo |
 
-## Versión 2.1 (2026-12-10): el paso 8 lleva una línea de Tin · texto en revisión
+## Versión 2.1 (2026-12-10): el paso 8 lleva una línea de Tin · texto final
 
 Pedido del dueño, por el Motor (orden v2.1, sección 11): «El punto 8 no debería ser lo que se repite en cada video; podría
 ser una frase de aprendizaje, o un sarcasmo que evoque el aprendizaje, etc., siempre y cuando no sea monótono».
@@ -112,4 +112,4 @@ ser una frase de aprendizaje, o un sarcasmo que evoque el aprendizaje, etc., sie
 | 16 líneas y 176 palabras; el recorte B pasa a líneas 11 a 16 | Una línea más, de 10 palabras |
 | Para las próximas piezas: el paso 8 se escribe por pieza y su forma no se repite en dos piezas seguidas | Regla del dueño; queda en el generador de paquetes |
 
-Estado: texto en revisión. Lo cierra el Motor; la voz no se graba con texto abierto.
+Estado: texto final. El Motor lo cerró sobre 60325ab (líneas 1 a 15 sin cambio respecto de ee0e524; la 16 no lleva hecho ni cifra). La toma de voz nueva necesita el sí del dueño y la pide el Motor.

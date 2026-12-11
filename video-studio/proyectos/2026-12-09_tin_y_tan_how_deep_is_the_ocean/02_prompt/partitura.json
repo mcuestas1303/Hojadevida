@@ -11,7 +11,7 @@
  "tiempos": {
   "estado": "estimados",
   "fuente": "estimación del Generador a 3,0 palabras por segundo dentro de la línea, el paso medido en la toma 2",
-  "nota": "Partitura por parada y por paso del círculo. TEXTO EN REVISIÓN (versión 2.1: el paso 8 lleva la línea 16 de Tin): los fotogramas son estimados y los fija la toma nueva, que necesita el sí del dueño y la pide el Motor. Producción ancla las acciones a los números de línea.",
+  "nota": "Partitura por parada y por paso del círculo. TEXTO FINAL (versión 2.1: el paso 8 lleva la línea 16 de Tin): los fotogramas son estimados y los fija la toma nueva, que necesita el sí del dueño y la pide el Motor. Producción ancla las acciones a los números de línea.",
   "palabras": 176,
   "lineas": 16
  },
