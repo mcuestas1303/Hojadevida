@@ -176,3 +176,17 @@ sobre fondo liso para componer el escenario por código.
   solo lo que de verdad está en duda.
 - Segunda pasada para fondo propio y vestuario (modelo barato, con este resultado como guía): cotizada en 23 créditos;
   sin generar.
+
+### Antes de publicar un movimiento copiado (lectura del Manager de redes, 2026-12-11; sin verificar hoy en la documentación oficial)
+
+- **La música es el riesgo mayor.** Subida dentro del archivo, la plataforma la muestra como audio propio de la cuenta
+  y los sistemas de detección la pueden reclamar, silenciar o bloquear. Más seguro: subir mudo y elegir en la
+  aplicación el audio del video original (se hace desde el celular). En Shorts no hay forma de elegir un audio de otra
+  red.
+- **Copiar el baile es de bajo riesgo; copiar el escenario y el público se acerca a copiar la grabación.** Con mismo
+  escenario y misma música la pieza se parece mucho al original, y las redes bajan el alcance del contenido poco
+  original.
+- **Dar crédito no protege**, pero conviene.
+- Un personaje de aspecto real generado con IA puede necesitar la etiqueta de IA de la plataforma.
+- Para el próximo recurso de este tipo: decidir antes de generar si el escenario será propio, porque cambiarlo después
+  cuesta otra pasada.
