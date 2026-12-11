@@ -125,6 +125,9 @@ que no se sube) y en el Drive.
 - **Voz.** Cambiar tono, velocidad o espacio de la misma grabación en edición: 0 créditos por universo. Una voz nueva
   generada por universo cuesta créditos por frase y hay que firmarla; choca con el pedido del dueño de abaratar la voz.
   Se decide junto con la prueba de voces locales que lleva el Motor.
+- **Aviso (2026-12-11): el borde blanco de recorte quedó bajo candado.** La ficha de Tin fija «sin halo ni borde añadido»;
+  la regla de partida de abajo (collage con borde blanco sobre foto real) no se aplica sin `traje_autorizado` del dueño.
+  Mientras tanto el contraste se busca en el fondo (oscurecer, desenfocar o elegir la zona donde actúan).
 - **Contraste sobre fondo real.** Ya no se mide contra un color plano. Regla de partida: sobre foto o video real las
   figuras van **en collage, con su borde blanco de recorte**, que las separa de cualquier fondo; aun así se mide ≥ 3:1
   en la zona donde actúan, fondo por fondo, antes de la animática.

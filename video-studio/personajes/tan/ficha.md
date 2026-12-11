@@ -64,6 +64,8 @@ en un plano de los dos se dibujan con el mismo `alto`.
   **Dibujados en `palitos.py` 1.2** (2026-11-21; `objeto="control"`, `objeto="calendario"`). El calendario se dibujó con cabecera **marrón**, como pide el prompt del short 2 (aquí arriba dice tomate: falta que el dueño o el director creativo digan cuál vale).
 - **Medidas fijas del lápiz (2026-12-11):** cuando Tan lo sostiene, lo lanza o lo atrapa, es el mismo lápiz con las mismas
   medidas, que no cambian de largo ni de grosor ni se doblan. Están en `personajes/tin/ficha.md` («Medidas fijas del lápiz»).
+- **Sin halo ni borde añadido (2026-12-11):** vale igual para Tan. Ancho máximo cero; el único contorno es el de la ficha
+  y cualquier borde extra necesita `traje_autorizado` del dueño. Detalle en `personajes/tin/ficha.md`.
 - **Variaciones permitidas: inclinación de cabeza para mirar arriba o abajo, hasta ±25°** (añadido el 2026-11-23,
   `palitos.py` 1.3: `cabeza_giro` en `dibujar`). La cabeza gira como un bloque (cara, rodete) alrededor de la
   base del cuello; el cuerpo y la bufanda no. No cambia ningún rasgo; con 0 se dibuja igual que siempre. Primer uso: la portada

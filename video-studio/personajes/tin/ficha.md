@@ -86,6 +86,15 @@ en un plano de los dos se dibujan con el mismo `alto`.
     y con el ancho intacto. Hoy no está permitido.)
   - Cómo se comprueba: en cualquier fotograma sin escorzo, largo del cuerpo ÷ ancho ≈ 5,9 (0,95 ÷ 0,16) y goma a punta ÷
     ancho ≈ 7,9; si el cociente cambia, el lápiz perdió su forma.
+- **Sin halo ni borde añadido (2026-12-11; el dueño pidió que el brillo alrededor de los cuerpos no sea tan ancho; orden del
+  Motor: el ancho máximo es cero).** Alrededor del cuerpo y del lápiz no va ningún halo, brillo ni borde extra.
+  - El único contorno es el de esta ficha: línea del cuerpo 0,15 R, contorno de cabeza y accesorios 0,075 R, contorno del
+    lápiz 0,04 R. Nada más engorda la silueta.
+  - El contraste con un fondo oscuro se resuelve **en el fondo o con la luz de la escena**, nunca engordando la silueta.
+  - Cualquier borde extra (el contorno blanco que el motor llamaba «traje», el borde de tijera) necesita `traje_autorizado`
+    del dueño, con quién y fecha; lo comprueban `herramientas/compilar_guion.mjs` y `herramientas/control_de_traje.py`.
+  - De dónde vino: el «brillo» era el contorno del traje del espacio (12 copias blancas de la silueta corridas 5 px en
+    `motor_de_accion/jugadas2.js`), que además engordaba el lápiz y los miembros. Lo halló Producción.
 - **Variaciones permitidas: inclinación de cabeza para mirar arriba o abajo, hasta ±25°** (añadido el 2026-11-23,
   `palitos.py` 1.3: `cabeza_giro` en `dibujar`). La cabeza gira como un bloque (cara, gorra y lentes) alrededor de la
   base del cuello; el cuerpo no. No cambia ningún rasgo; con 0 se dibuja igual que siempre. Primer uso: la portada
