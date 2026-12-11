@@ -1,4 +1,4 @@
-# Orden de video — Tin & Tan · océano profundo («El viaje») · v2.0 · 2026-12-10
+# Orden de video — Tin & Tan · océano profundo («El viaje») · v2.1 · 2026-12-10
 
 > **Estado: autorizada por el dueño para producirse a 0 USD** («Sí, océano profundo» y «Sí, construilo», 2026-12-09).
 > Es la pieza con que se mide el guion por acciones (`comercial/2026-12-09_orden_guion_por_acciones.md`). Publicar es
@@ -126,3 +126,14 @@ solo dicen un dato se quitan o se vuelven reacción.
 
 **Costo previsto.** Texto nuevo del Generador; una toma de voz nueva, que **necesita el sí del dueño** antes de
 pedirse; animática por pasos. Nada se pinta sin su visto.
+
+## 11. Cambio v2.1 (2026-12-10): el paso 8 lleva el aprendizaje, no un cierre repetido
+
+Dueño, textual: «El punto 8 no debería ser lo que se repite en cada video; podría ser una frase de aprendizaje, o un
+sarcasmo que evoque el aprendizaje, etc., siempre y cuando no sea monótono, pero bajo esa lógica».
+
+Decisión del Motor para esta pieza: el paso 8 (Change) deja de ser mudo. Tin, que abrió diciendo que veía el fondo, dice
+**una sola línea corta** que deja ver lo que aprendió, por el lado del humor seco y haciendo eco de su línea 1, sin
+moraleja dicha ni dato nuevo. La escribe el Generador. La invitación a suscribirse sigue en el paso 7 y no se repite.
+Se conserva todo lo de la sección 10: mismo encuadre del paso 1, 10 tramos, 7 paradas, plano final de 207 fotogramas,
+último movimiento hacia arriba, 80 a 105 s. El texto vuelve a estar **abierto** hasta que el Motor lo cierre.

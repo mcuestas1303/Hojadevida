@@ -83,3 +83,18 @@ El paso 6 se llama «Take (Tomar)» en el círculo; en los papeles anteriores de
 que es su frase y no su nombre. Desde hoy se escribe con el nombre del círculo.
 
 Si un paso ocupa varias tomas (el 4 casi siempre), cada toma repite la etapa y dice qué obstáculo es dentro de ella.
+
+## 7. El paso 8 lleva el aprendizaje de esa historia (dueño, 2026-12-10)
+
+Textual: «El punto 8 no debería ser lo que se repite en cada video; podría ser una frase de aprendizaje, o un sarcasmo
+que evoque el aprendizaje, etc., siempre y cuando no sea monótono, pero bajo esa lógica».
+
+Lectura del Motor (interpretación, no cita):
+
+- El paso 8 es propio de cada historia: muestra qué cambió en el personaje por lo que vivió en esa pieza. No es el lugar
+  de lo fijo del canal (la invitación a suscribirse, la firma del lápiz): eso va en el paso 7 o después del 8.
+- La forma del paso 8 cambia de una pieza a otra. Repertorio, abierto: una frase de aprendizaje; un sarcasmo que lo
+  deje ver; una pregunta nueva que antes no se habría hecho; un gesto que contradiga al del paso 1; un eco torcido de su
+  primera línea. Dos piezas seguidas no usan la misma forma; la orden dice cuál lleva y cuál llevó la anterior.
+- Sin moraleja dicha al público y sin dato nuevo: el aprendizaje se nota en el personaje.
+- Prueba: si la línea o el gesto del paso 8 se pudiera pegar al final de otro video sin cambiar nada, no sirve.
