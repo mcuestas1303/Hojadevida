@@ -1,7 +1,8 @@
-# Orden al Generador de prompts — lo que recibe Producción · v0.2 · 2026-12-10
+# Orden al Generador de prompts — lo que recibe Producción · v1.0 · 2026-12-10
 
-> **Estado: BORRADOR. Espera el visto del dueño.** No se le ha enviado al Generador ni a Producción. Nada de lo que
-> dice aquí rige hasta que el dueño lo apruebe.
+> **Estado: APROBADA por el dueño (2026-12-10).** A la pregunta «¿Aprobás este borrador para enviárselo al Generador, o
+> tenés cambios?» respondió, textual: «Si». Rige desde la próxima pieza. **Sigue sin decidir** el punto 2 de la
+> sección 6 (dónde vive el programa del Generador): ese sí es aparte y no está dado.
 
 ## 1. De dónde sale
 
