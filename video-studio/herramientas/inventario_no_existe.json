@@ -1,0 +1,23 @@
+[
+ {"que": "Orilla, borde o muelle con canto (algo desde donde tirarse o sentarse)", "tipo": "superficie", "a_quien": "Producción (motor), con costo al Motor", "visto_en": "TIN-EN-L-002, animática v2, 2026-12-11"},
+ {"que": "Línea de agua que tape lo que queda debajo (hoy el muñeco se dibuja encima del agua, no se mete)", "tipo": "superficie", "a_quien": "Producción (motor), con costo al Motor", "visto_en": "TIN-EN-L-002, animática v2"},
+ {"que": "Agua con volumen: ondulación de la superficie, hundimiento donde algo entra, luz que se apaga hacia abajo dentro del plano", "tipo": "deformación y luz", "a_quien": "Producción (motor), con costo al Motor", "visto_en": "TIN-EN-L-002, animática v1 y v2"},
+ {"que": "Salpicadura, ondas en la superficie y burbujas que suben. Las partículas `gota`, `polvo` y `onda` existen en el motor, pero ningún verbo las usa ni están hechas para agua", "tipo": "partícula (conectar a un verbo)", "a_quien": "Producción (motor), con costo al Motor", "visto_en": "TIN-EN-L-002, animática v2"},
+ {"que": "Sedimento que se levanta al posarse en el fondo (hoy `posarse` solo deja una marca)", "tipo": "partícula (conectar a un verbo)", "a_quien": "Producción (motor), con costo al Motor", "visto_en": "TIN-EN-L-002, animática v2"},
+ {"que": "Clavado: anticipación (agacharse, brazos atrás), vuelo estirado, entrada al agua, cuerpo ya bajo el agua", "tipo": "pose y verbo", "a_quien": "Creador de personajes (poses) y Producción (verbo)", "visto_en": "TIN-EN-L-002, animática v2"},
+ {"que": "Nadar hacia abajo y hacia arriba con brazada (hoy `nadar` mueve una pose de pie)", "tipo": "pose", "a_quien": "Creador de personajes", "visto_en": "TIN-EN-L-002"},
+ {"que": "Sentado, y sentado dibujando", "tipo": "pose", "a_quien": "Creador de personajes", "visto_en": "TIN-EN-L-002, tramos 1 y 10"},
+ {"que": "Visera con la mano (subirla y bajarla)", "tipo": "pose", "a_quien": "Creador de personajes", "visto_en": "TIN-EN-L-002, tramos 1 y 10"},
+ {"que": "Codazo y brazo golpeado que suelta lo que lleva", "tipo": "pose", "a_quien": "Creador de personajes", "visto_en": "TIN-EN-L-002, tramo 1"},
+ {"que": "Mirarse la mano vacía", "tipo": "pose", "a_quien": "Creador de personajes", "visto_en": "TIN-EN-L-002, tramo 2"},
+ {"que": "Agacharse a recoger algo del suelo", "tipo": "pose", "a_quien": "Creador de personajes", "visto_en": "TIN-EN-L-002, tramo 8"},
+ {"que": "Sostener o abrazar un objeto que alumbra y apuntarlo hacia abajo", "tipo": "pose", "a_quien": "Creador de personajes", "visto_en": "TIN-EN-L-002, tramos 4 a 7"},
+ {"que": "Tantear a ciegas, tiritar de frío y encogerse por la presión, con el cuerpo y no solo con un temblor", "tipo": "pose", "a_quien": "Creador de personajes", "visto_en": "TIN-EN-L-002, tramos 4 a 6"},
+ {"que": "Apoyar la palma en una pared", "tipo": "pose", "a_quien": "Creador de personajes", "visto_en": "TIN-EN-L-002, tramo 6"},
+ {"que": "Pasar y recibir una hoja; doblar una hoja con las dos manos", "tipo": "pose", "a_quien": "Creador de personajes", "visto_en": "TIN-EN-L-002, tramos 8 y 10"},
+ {"que": "Lanzar hacia arriba (el lanzamiento del banco es hacia delante)", "tipo": "pose", "a_quien": "Creador de personajes", "visto_en": "TIN-EN-L-002, tramo 9"},
+ {"que": "Espera de Tin sin lápiz con la mano a la vista (`POS-espera-1` se la esconde)", "tipo": "pose", "a_quien": "Creador de personajes", "visto_en": "TIN-EN-L-002, control de personajes"},
+ {"que": "Objetos dibujados que se ven: hoja de Tan, farol, mapa, paredes de fosa, fondo del mar (hoy son solo marcas en la medida)", "tipo": "pieza de entorno", "a_quien": "Producción (piezas), tras el visto del dueño", "visto_en": "TIN-EN-L-002, animática v2"},
+ {"que": "Entorno de océano: los tres entornos del motor son de ciudad y tienda", "tipo": "entorno", "a_quien": "Producción (motor), con costo al Motor", "visto_en": "TIN-EN-L-002"},
+ {"que": "Cámara que viaja con profundidad (acercarse, paralaje entre capas). Existe cámara por planos, usada en un short; el guion por acciones no la ha usado en un largo", "tipo": "cámara", "a_quien": "Producción (motor), con costo al Motor", "visto_en": "crítica del dueño al nivel de animación, 2026-12-10"}
+]

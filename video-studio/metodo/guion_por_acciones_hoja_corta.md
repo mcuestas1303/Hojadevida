@@ -30,6 +30,9 @@ Motivo (2026-12-10): un agente nuevo gastó ≈ 196 mil tokens en una pieza por 
 5. **El rival no actúa:** si la pieza no lo usa, las funciones que recorren el elenco deben saltarlo (`doblar_hoja` ya lo hace).
 6. **Paradas contables:** una parada sin viaje (misma profundidad) se declara con `profundidad`.
 
+## Inventario (qué existe y qué no)
+`metodo/inventario_de_produccion.md`: verbos con sus campos, poses del banco, efectos del motor y, primero, la lista de lo que NO existe todavía. Lo escribe `herramientas/inventario_de_produccion.py`; se corre al agregar un verbo, al recibir poses del Creador y al cerrar cada pieza. Una falta nueva se anota en `herramientas/inventario_no_existe.json`. Lo leen el Motor antes de ordenar y el Generador con animación y fotografía antes del «texto final» (dueño, 2026-12-11).
+
 ## Leyes básicas (antes de entregar las escenas)
 Cada acción responde, con algo dibujado: apoyo (sobre qué está), de dónde y hacia dónde, el gesto que haría un cuerpo (al agua, de clavado), qué le pasa al medio (salpica, burbujas, sedimento) y cómo reaccionan los demás. Detalle: `metodo/2_produccion_audiovisual.md`, sección 0e. Lo que no exista se lista como bloqueo, no como «falta».
 
