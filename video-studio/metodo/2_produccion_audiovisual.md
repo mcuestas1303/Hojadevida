@@ -159,6 +159,26 @@ cinco preguntas. Si una no tiene respuesta DIBUJADA (no una marca, no una nota d
 Si la respuesta pide una pose, un verbo o una pieza de entorno que no existe, eso se pide o se construye ANTES de la
 animática; no se presenta con el hueco. Esta lista vale también para el control previo del render (0d).
 
+### 0e-1. Quién lo revisa y cuándo (decisión del Motor, 2026-12-11)
+
+El **director de animación** lee el guion por acciones ANTES de la animática, acción por acción, contra las cinco preguntas
+de 0e, y además responde: ¿existe el verbo o la pose que lo dibuja? Es lectura de archivos (las escenas `_tNN.json` y la
+hoja corta), sin render. Deja su resultado en `07_revision/leyes_basicas.md`: una fila por acción con PASA o con lo que
+falta. Sin ese archivo en PASA no se arma la animática. El costo estimado de la lectura se le dice al Motor antes de usarla.
+
+### 0e-2. Devolución: lo que no se puede dibujar bien no se presenta ni se «arregla» (decisión del Motor, 2026-12-11)
+
+Si una acción no se puede dibujar bien con lo que el motor y el banco tienen, Producción no la presenta ni la resuelve
+girando o moviendo una pose que no es la suya. Devuelve el paquete al Generador, con copia al Motor, con la lista:
+
+| Acción (tramo y línea) | Qué falta | De qué tipo | A quién va |
+|---|---|---|---|
+| ejemplo: se tira al agua (t2) | orilla con canto; clavado; salpicadura | superficie · pose · partícula | motor · Creador · motor |
+
+- Lo que falta de **verbo o pose** va en el pedido único al Creador (por el Motor).
+- Lo que falta de **motor** (superficie, partícula, deformación, cámara, luz) se le lleva al Motor con su costo estimado.
+- La pieza queda detenida en ese tramo hasta que llegue lo pedido; lo demás puede seguir por partes.
+
 ## 0c. Producción en masa
 
 Cada vuelta de animática se corre con `herramientas/cadena_animatica.py`, no a mano. La firma del lápiz bumerán, la portada, los subtítulos quemados y la
