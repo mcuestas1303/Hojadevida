@@ -57,3 +57,29 @@ encontró aburrida. Era una lista que baja: nadie quería nada, nada costaba nad
 - **Reparto del tiempo en un largo, como guía y no como cuenta fija:** pasos 1 y 2, ≈ 10 %; paso 3, ≈ 5 %; paso 4,
   ≈ 50 %; paso 5, ≈ 10 %; paso 6, ≈ 10 %; pasos 7 y 8, ≈ 15 %. El gancho (paso 2) cae en los primeros 3 s.
 - **En una serie:** cada capítulo es un círculo entero cuyo paso 8 abre el siguiente.
+
+## 6. Cada paso dice qué etapa del círculo representa (dueño, 2026-12-10)
+
+Textual: «Necesito que incluyas en cada paso qué etapa del círculo representa».
+
+Y después: «Nombralo con la etapa tal cual el círculo y luego tu explicación de lo que representa».
+
+Lectura del Motor (interpretación, no cita): en la orden, en el prompt, en la partitura y en la animática, cada paso se
+nombra primero con la etapa tal como la da el círculo (nombre original y su frase) y, aparte, lleva la explicación del
+Motor de lo que representa en esa pieza. Las dos cosas no se mezclan: la primera es del círculo, la segunda es nuestra.
+
+| Paso | Etapa, tal cual el círculo | Explicación del Motor: qué representa |
+|---|---|---|
+| 1 | **You (Tú):** un personaje está en su zona de comodidad | Su mundo conocido, antes de que pase nada; lo que se va a comparar al final |
+| 2 | **Need (Necesidad):** pero quiere algo | Algo le falta o lo pierde; ya no puede quedarse donde está |
+| 3 | **Go (Ir):** entra en una situación desconocida | Cruza el umbral; de aquí en adelante las reglas son otras |
+| 4 | **Search (Buscar):** se adapta a ella | Prueba y falla; cada obstáculo lo empuja al siguiente |
+| 5 | **Find (Encontrar):** consigue lo que quería | El punto más lejano del inicio; tiene lo que fue a buscar |
+| 6 | **Take (Tomar):** paga un precio alto por ello | Lo que consiguió le cuesta algo que no esperaba |
+| 7 | **Return (Volver):** regresa a su situación conocida | Cruza de vuelta trayendo lo que ganó |
+| 8 | **Change (Cambiar):** habiendo cambiado | El mismo lugar del inicio; él ya no es el mismo |
+
+El paso 6 se llama «Take (Tomar)» en el círculo; en los papeles anteriores del estudio aparece como «Pagar el precio»,
+que es su frase y no su nombre. Desde hoy se escribe con el nombre del círculo.
+
+Si un paso ocupa varias tomas (el 4 casi siempre), cada toma repite la etapa y dice qué obstáculo es dentro de ella.
