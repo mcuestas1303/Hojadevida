@@ -142,6 +142,19 @@ acción plano por plano, una acción por plano, con sus seis tiempos y su «por 
 **Mesa de crítica:** un lector que no escribió el texto lo pasa por las diez preguntas de sí o no de ese estudio
 (sección 7). Pasa solo con todo en sí. Reemplaza a la lista de la sección 5 cuando la orden lo adopte.
 
+## 5c. Lo que enseñó la primera prueba de imagen (espigón, paso A, 2026-12-11)
+
+Producción dibujó el lugar y un plano a partir del texto. No tuvo que inventar nada de historia, pero sí diez cosas de
+**medida, posición y tiempo**. Dos reglas nuevas:
+
+- **Cada plano cierra con una línea de «medidas y tiempos»:** tamaño en pantalla de lo que se mira (nunca menos del
+  15 % del alto si se ve en celular; un objeto chico se sigue con la cámara cerca), dónde está cada cosa en el cuadro,
+  a qué velocidad se mueve, cuánto dura cada parte y con qué fotograma empieza y termina el plano.
+- **El punto de vista se escribe con lo que tapa y lo que deja ver:** en una vista en corte, qué queda delante y qué
+  detrás (el agua delante del muro o el muro delante del agua).
+
+Detalle de la prueba: `metodo/pruebas/2026-12-11_prueba_espigon_paso_a.md`.
+
 ## 6. Lo que este manual todavía no tiene
 
 - El estudio del 6 de diciembre ya trae siete cortos casi sin diálogo como casos (su sección 4). Faltan las fichas de
