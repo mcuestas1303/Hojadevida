@@ -154,3 +154,13 @@ sobre fondo liso para componer el escenario por código.
   movimiento y dárselo al modelo barato como guía.
 - Separar al personaje de un fondo blanco en la PC, sin instalar nada, solo se puede por color, y se come lo blanco del
   personaje. Hacerlo bien pide una herramienta de recorte (instalar, con el sí del dueño) o un modelo de pago.
+
+### Precios medidos del video completo de Spike (cotizado el 2026-12-11, sin generar)
+
+- Transferencia de movimiento que acepta guía no humana: **98 créditos los 14 s** en una pasada (≈ 7 por segundo). La
+  toma de 3 s costó 28: el modelo tiene un piso, y en largo sale más barato por segundo. **No conviene probar por
+  tomas cortas lo que después se va a generar entero.**
+- El modelo barato, con fondo de la imagen: 23 créditos por 14 s, solo con guía humana.
+- Camino combinado completo (el primero y después el barato para fondo liso y vestuario): ≈ 121 créditos.
+- Una toma de menos de 3 s no entra sola. Un video guía con cortes de cámara adentro es un riesgo sin forma gratuita
+  de comprobarlo.
