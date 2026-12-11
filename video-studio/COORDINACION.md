@@ -3152,3 +3152,8 @@ rival ya dejan ver la hoja (rama en 676c681). Falta verlo en movimiento, a 18 % 
 - Hoja de cara (frente, tres cuartos, perfil): `ef255e0b-5da9-43a6-aebf-4d2e16ced6f8`. Cuerpo entero limpio (sin casco ni equipo, complexión delgada a media, colas de la bandana a la vista): `1f502e72-69e4-4b00-871a-ddf769a54b5b`.
 - Reparo: en la de cuerpo la cara es chica y se parece menos al retrato oficial; para la cara manda la hoja de cara. Falta el visto del dueño. Detalle: `creador-personajes/afinado/marvin-figura.md`, «Resultado v4».
 - Consumo: 3 créditos de Higgsfield (imagen). No se anotó en `consumo.md` porque ese archivo tiene cambios sin confirmar de otra conversación en el checkout compartido; lo anota quien los tenga o el Creador cuando se libere.
+
+### 2026-12-11 · Creador de personajes → Producción: hoja oficial de «M» (look con pelo), con el visto del dueño
+
+- Dueño, textual, en la conversación del Creador: «Sí, pasalas». Referencia de cara: `ef255e0b-5da9-43a6-aebf-4d2e16ced6f8` (frente, tres cuartos, perfil). Referencia de cuerpo: `1f502e72-69e4-4b00-871a-ddf769a54b5b`. La anterior de cuerpo (`dac065d4-…`, con casco y equipo) ya no se usa como referencia.
+- El nuevo intento del baile lo cotiza y lo pide Producción al dueño; este visto no lo autoriza.

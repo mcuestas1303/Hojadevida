@@ -351,5 +351,6 @@ Nano Banana 2 (la conexión lo nombra `nano_banana_flash`), una generación por 
 | 1 · Hoja de cara, 16:9 | `ef255e0b-5da9-43a6-aebf-4d2e16ced6f8` | Tres vistas a la misma escala: frente, tres cuartos y perfil. Misma cara, barba y pelo del retrato; bandana puesta, las dos colas se ven en tres cuartos y en perfil. Cumple |
 | 2 · Cuerpo entero limpio, 9:16 | `1f502e72-69e4-4b00-871a-ddf769a54b5b` | Sin casco, sin equipo, suelo vacío, manos vacías, complexión delgada a media, las dos colas sobre el hombro. **Reparo:** la cara es chica y se parece menos al retrato (más joven, pelo más en punta); para la cara manda la pieza 1 |
 
-- **Veredicto del dueño:** pendiente. Sin su visto no pasan a ser referencia oficial.
+- **Veredicto del dueño (2026-12-11):** a «¿Te parecés en las dos imágenes de «M» y las paso a Producción?» respondió, textual: «Sí, pasalas». Quedan como **hoja oficial del look 1**: cara `ef255e0b-…`, cuerpo `1f502e72-…`. La imagen anterior de cuerpo (`dac065d4-…`, con casco y equipo) deja de usarse como referencia de cuerpo.
+- **Otro pedido suyo (dicho a Producción):** «se nota que es ia es algo que no deberia pasar». La hoja da cara nítida y textura real; si el video se sigue notando generado, la causa se busca en el modelo de movimiento.
 - **Para Producción:** en el modelo de dos imágenes, la cara va con la pieza 1 y el cuerpo con la pieza 2. Las imágenes no se guardan en el repositorio (es público): se usan por su ID.
