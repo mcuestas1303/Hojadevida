@@ -45,6 +45,11 @@ Tres principios de animación que se escriben, no se dejan al animador (Thomas y
 - **Puesta en escena:** en cada momento hay una sola cosa que mirar. Se escribe cuál.
 - **Acción continuada:** nada frena de golpe; el pelo, el brazo, el agua siguen un instante. Se escribe qué sigue.
 
+**Vestuario (regla del dueño, 2026-12-11):** Tin y Tan no llevan trajes especiales en ningún lugar: ni en el espacio,
+ni en el fondo del mar, ni dentro de un volcán. Aguantan como si tuvieran superpoderes y nadie lo explica. El lugar se
+escribe en el entorno y en el cuerpo, nunca en la ropa. Al escribir una escena se comprueba que el dibujo de los
+personajes no arrastre nada de una pieza anterior.
+
 ### Capa 3 — La conducta
 
 Para cada personaje, en cada escena: **qué quiere ahora, qué hace para conseguirlo y qué esconde.** Tin quiere tener

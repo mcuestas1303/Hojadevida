@@ -78,3 +78,16 @@ audiovisual que deben colaborar en la generación del prompt».
 
 - Antes de pintar o animar se comprueba el texto contra esta hoja. Un intento que falla por algo escrito aquí es un
   fallo del equipo, no una prueba.
+
+## 2026-12-11 · Tin y Tan sin trajes especiales
+
+«Lo de tin y tan lo veo bien solo mi pregunta es porque siguen usando los trajes del espacio […] tin y tan se adecua al
+escenario o historia que se esta trabajando de hecho evita que tengan trajes especiales es como si tuvieran super
+poderes para esta en el espacio y al fonde del mar o dentro de un volcan activo sin trajes».
+
+- Tin y Tan salen siempre como son: sin traje espacial, sin escafandra, sin traje de buzo ni protección de ningún tipo,
+  en cualquier lugar (espacio, fondo del mar, un volcán activo).
+- Ningún vestuario de una historia pasa a la siguiente. Lo que quedó de una pieza anterior no se arrastra.
+- El lugar se nota en el lugar y en cómo actúan (flotan, se achatan, tiritan), no en la ropa.
+- No se explica por qué aguantan: es parte de quiénes son.
+- La escena de internet («Tin espera el internet») le pareció bien; la observación fue el traje.

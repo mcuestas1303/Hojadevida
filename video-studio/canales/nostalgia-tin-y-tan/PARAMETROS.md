@@ -214,3 +214,12 @@ Alternativas de producción, con lo que cada una cumple y lo que cuesta:
    (un remake es rehacer una pieza: se le presenta con su costo).
 5. Esto corrige una lectura del equipo: «ningún video depende del anterior» (criterio de la investigación) no es un
    límite a la conexión, es un caso más que el universo sabe resolver cuando un eslabón falla.
+
+## Regla del dueño (2026-12-11): Tin y Tan sin trajes especiales
+
+«tin y tan se adecua al escenario o historia que se esta trabajando de hecho evita que tengan trajes especiales es como
+si tuvieran super poderes para esta en el espacio y al fonde del mar o dentro de un volcan activo sin trajes».
+
+No se mueve: Tin y Tan salen siempre con su aspecto de base, sin traje espacial, escafandra, traje de buzo ni
+protección, en cualquier escenario. Ningún vestuario de una pieza pasa a la siguiente. No se explica por qué aguantan.
+Medida: ningún fotograma de una pieza nueva muestra un traje; se revisa en el control de personajes.
