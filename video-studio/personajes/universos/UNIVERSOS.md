@@ -39,6 +39,8 @@ es como si tuvieran super poderes para esta en el espacio y al fonde del mar o d
 - **Ningún universo ni escenario les pone equipo de protección o de supervivencia:** casco, mochila de aire, escafandra,
   máscara, traje ignífugo. En el espacio, bajo el mar o dentro de un volcán van con su aspecto de base. Vale también para el rival.
 - Aplicado el 2026-12-11 al universo «espacio» de `universos.json`: fuera casco de burbuja, mochila de aire, antena y cinturón.
+- **La voz del espacio va sin radio** (orden del Motor, 2026-12-11): la radio era la del traje. Tin, la de origen sin filtro y con
+  la misma energía; Tan, la de origen sin filtro y más pausada. En el espacio la voz deja de ser un cambio del universo.
 - **Pendiente del dueño (lo pregunta el Motor):** si las prendas de época o de ambientación (taparrabo, faldellín, túnica,
   yelmo, capa) también se quitan. Hasta su respuesta, prehistoria, Egipto y Edad Media quedan como están y siguen siendo candidatos.
 - La biblioteca de `herramientas/fabrica.py` conserva las piezas `casco_burbuja`, `mochila` y `antena`; no se usan en Tin, Tan ni el rival.

@@ -38,10 +38,10 @@
    "entorno": "Cubierta de nave, superficie de una luna. Foto o video real: NASA (dominio público en casi todo su material).",
    "tin": {"accesorios": [{"tipo": "gorra", "color": "#7A4B2A", "color2": "#9C6A44"}],
            "texto": "Igual que en la hoja de origen: su gorra de siempre. Sin casco, sin mochila de aire y sin traje (regla del dueño, 2026-12-11).",
-           "voz": "La de origen pasada por radio: banda estrecha, un pitido corto al terminar cada frase. Misma energía."},
+           "voz": "La de origen, sin filtro: misma energía. Sin radio ni pitido: no hay traje (regla del dueño, 2026-12-11)."},
    "tan": {"accesorios": [{"tipo": "rodete", "color": "#23615D"}, {"tipo": "bufanda", "color": "#E8B33B", "color2": "#C9932A"}],
            "texto": "Igual que en la hoja de origen: rodete y bufanda mostaza. Sin casco, sin mochila, sin antena y sin traje (regla del dueño, 2026-12-11).",
-           "voz": "La de origen pasada por radio, más pausada: es la que lee los instrumentos."},
+           "voz": "La de origen, sin filtro y más pausada: es la que lee los instrumentos. Sin radio: no hay traje."},
    "duda": {"accesorios": [],
             "texto": "El mismo rival, sin nada puesto: tampoco lleva casco ni protección (regla del dueño, 2026-12-11).",
             "voz": "Sin voz. Su entrada es silencio y luego un golpe sordo: en el vacío no hay sonido."}}
