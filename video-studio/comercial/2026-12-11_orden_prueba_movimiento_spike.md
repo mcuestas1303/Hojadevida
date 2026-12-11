@@ -23,6 +23,11 @@ sub-cerebro: «tomar el movimiento de una referencia y ponérselo a un personaje
 
 ## 3. Decisiones del Motor
 
+> Los puntos 2 y 3 **no están decididos**: el dueño pidió «el video del perrito pero con spike y la misma musica». Son
+> recomendación del Motor y van a él como pregunta. Opciones para la música (planteadas por Keter): a) el video sale
+> sin música y al publicar en Instagram o TikTok se le pone el audio desde la propia aplicación; b) el audio va dentro
+> del archivo, con riesgo de reclamos en YouTube. Opciones para el escenario: el de la referencia o uno nuestro.
+
 1. **Primero una sola toma, no las cuatro.** La toma 2 (de frente, balanceo de brazos, ≈ 2,5 s), a 720p. Spike es alto
    y flaco y el perro es bajo y ancho: si el cuerpo se deforma, se sabe gastando lo mínimo.
 2. **Del video ajeno se toma el movimiento, no el escenario.** La pasarela, el público y la luz del reel son obra de
