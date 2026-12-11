@@ -90,3 +90,17 @@ usan los siete cortos del estudio del 6 de diciembre y los barridos.
 3. **La vara de calidad son mundos en 3D hechos con código y cortos hechos con modelos de video.** Nuestra línea de
    hoy dibuja en 2D por código. Qué parte de ese nivel se alcanza con 2D, cuál pide 3D por código (0 USD) y cuál pide
    generar con créditos es una decisión de costo que se le lleva al dueño; no la decide el creativo.
+
+## 6. Recurso a prueba: copiar el movimiento de una referencia a un personaje nuestro
+
+Estado al 2026-12-11: **no validado.** Primera prueba (Spike con el baile de un reel), sin resultado todavía.
+
+Lo aprendido hasta ahora, sin gastar créditos:
+
+- El control de movimiento más barato (7 créditos por 3 s) **pide un video de referencia de al menos 3 s** y rechazó la
+  entrada sin decir por qué. Hipótesis de Producción, sin comprobar: necesita reconocer un cuerpo humano en la
+  referencia (el bailarín era un perro de pie), o no acepta la imagen del personaje en pose agachada.
+- **La cotización no avisa de esos requisitos.** Una cotización no garantiza que la generación entre.
+- Los rechazos no cobraron.
+- Por código no se puede hacer con un personaje fotorrealista como Spike.
+- Antes de cotizar: medir la duración del recorte y mirar si el que se mueve en la referencia es una persona.
