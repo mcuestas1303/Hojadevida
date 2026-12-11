@@ -93,7 +93,7 @@ Punto de entrada para retomar el proyecto de personajes, influencers y avatares 
 ## Pendiente
 
 **2026-12-11 · «M», look 1:** el dueño pidió completar la hoja porque en un baile se le perdió la cara. Definidas dos
-imágenes (hoja de cara con tres vistas y cuerpo entero limpio), Nano Banana 2, 3 créditos en total; **esperan su sí**.
+imágenes (hoja de cara con tres vistas y cuerpo entero limpio), Nano Banana 2, 3 créditos en total; **generadas el 2026-12-11 con su sí** (`ef255e0b-…` cara, `1f502e72-…` cuerpo); falta su visto.
 Detalle: `afinado/marvin-figura.md`, v4.
 
 **Próximo paso con «M»:**

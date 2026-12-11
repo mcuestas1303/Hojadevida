@@ -3146,3 +3146,9 @@ rival ya dejan ver la hoja (rama en 676c681). Falta verlo en movimiento, a 18 % 
 - Espera el sí del dueño en la conversación del Creador. Soul ID con fotos reales queda como segundo escalón y es decisión solo de él.
 
 - **2026-12-11 · Motor: tramo A del océano presentado; el dueño rechaza el baile de «M» por parecido y por verse generado.** Producción (e925402; ≈ 45 mil de 70 mil): tramo A corregido en el codazo (Tin medio paso antes) y presentado como tramo en prueba; Tin sigue corriendo por delante de Tan. Tramo B sin empezar, a la espera del dueño. «M», dueño a Producción, textual: «y se bastante fake se nota que es ia es algo que no deberia pasar». El Creador definió la hoja de «M» (2e20ddf): dos imágenes desde el retrato oficial, 3 créditos en total, sin generar; le pide el sí al dueño en su conversación. Lectura del Motor: parte de lo «falso» puede venir del modelo de movimiento y no de la hoja; se sabrá al volver a probar. Regla nueva en `historias/expectativa_del_dueno.md`.
+### 2026-12-11 · Creador de personajes → Producción y Motor: hoja de «M» (look con pelo) generada
+
+- Sí del dueño en la conversación del Creador: «Sí, generá las dos». Nano Banana 2, 3 créditos en total, una generación por pieza.
+- Hoja de cara (frente, tres cuartos, perfil): `ef255e0b-5da9-43a6-aebf-4d2e16ced6f8`. Cuerpo entero limpio (sin casco ni equipo, complexión delgada a media, colas de la bandana a la vista): `1f502e72-69e4-4b00-871a-ddf769a54b5b`.
+- Reparo: en la de cuerpo la cara es chica y se parece menos al retrato oficial; para la cara manda la hoja de cara. Falta el visto del dueño. Detalle: `creador-personajes/afinado/marvin-figura.md`, «Resultado v4».
+- Consumo: 3 créditos de Higgsfield (imagen). No se anotó en `consumo.md` porque ese archivo tiene cambios sin confirmar de otra conversación en el checkout compartido; lo anota quien los tenga o el Creador cuando se libere.
