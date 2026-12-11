@@ -18,70 +18,62 @@
  "metodo_de_historia": "comercial/2026-12-10_metodo_circulo_de_historias.md",
  "circulo": [
   {
-   "paso": "1 · Tú",
+   "paso": "1 · You (Tú)",
+   "frase": "un personaje está en su zona de comodidad",
    "tramos": [
     1
-   ],
-   "representa": "El personaje en su mundo conocido, cómodo",
-   "mitad": "Arriba: lo conocido"
+   ]
   },
   {
-   "paso": "2 · Necesidad",
+   "paso": "2 · Need (Necesidad)",
+   "frase": "pero quiere algo",
    "tramos": [
     2
-   ],
-   "representa": "Algo le falta o lo pierde; ya no puede quedarse",
-   "mitad": "Arriba: lo conocido"
+   ]
   },
   {
-   "paso": "3 · Ir",
+   "paso": "3 · Go (Ir)",
+   "frase": "entra en una situación desconocida",
    "tramos": [
     3
-   ],
-   "representa": "Cruza el umbral: entra a lo desconocido",
-   "mitad": "Cruce hacia abajo"
+   ]
   },
   {
-   "paso": "4 · Buscar",
+   "paso": "4 · Search (Buscar)",
+   "frase": "se adapta a ella",
    "tramos": [
     4,
     5,
     6
-   ],
-   "representa": "Se adapta; cada obstáculo lo empuja al siguiente",
-   "mitad": "Abajo: lo desconocido"
+   ]
   },
   {
-   "paso": "5 · Encontrar",
+   "paso": "5 · Find (Encontrar)",
+   "frase": "consigue lo que quería",
    "tramos": [
     7
-   ],
-   "representa": "Consigue lo que fue a buscar",
-   "mitad": "Abajo: el punto más lejano"
+   ]
   },
   {
-   "paso": "6 · Pagar el precio",
+   "paso": "6 · Take (Tomar)",
+   "frase": "paga un precio alto por ello",
    "tramos": [
     8
-   ],
-   "representa": "Lo que consiguió le cuesta algo",
-   "mitad": "Abajo: lo desconocido"
+   ]
   },
   {
-   "paso": "7 · Volver",
+   "paso": "7 · Return (Volver)",
+   "frase": "regresa a su situación conocida",
    "tramos": [
     9
-   ],
-   "representa": "Cruza de regreso con lo que ganó",
-   "mitad": "Cruce hacia arriba"
+   ]
   },
   {
-   "paso": "8 · Cambiar",
+   "paso": "8 · Change (Cambiar)",
+   "frase": "habiendo cambiado",
    "tramos": [
     10
-   ],
-   "representa": "El mismo lugar del inicio; él ya no es el mismo",
-   "mitad": "Arriba: lo conocido"
+   ]
   }
  ],
  "prueba_de_interes": {
@@ -258,14 +250,13 @@
     150
    ],
    "fotogramas_estado": "estimado; lo fija la toma nueva",
-   "paso_del_circulo": "1 · Tú",
+   "paso_del_circulo": "1 · You (Tú)",
    "etapa_del_circulo": {
     "paso": 1,
-    "etapa": "Tú",
-    "representa": "El personaje en su mundo conocido, cómodo",
-    "mitad": "Arriba: lo conocido",
-    "aqui": "Tan dibuja su mapa del fondo y Tin presume que lo ve desde arriba"
+    "etapa": "You (Tú)",
+    "frase": "un personaje está en su zona de comodidad"
    },
+   "representa_aqui": "el mundo conocido de los dos: Tan dibuja su mapa y Tin está seguro de que ve el fondo; es lo que se compara al final",
    "parada": "0 · superficie · 0 m",
    "comunica": "Cada uno en su sitio: Tan dibuja un mapa del fondo del mar y Tin asegura que el fondo se ve desde arriba.",
    "paso": "Paso 1 del círculo (Tú): se ve cómo es cada uno, en una sola línea",
@@ -322,14 +313,13 @@
     350
    ],
    "fotogramas_estado": "estimado; lo fija la toma nueva",
-   "paso_del_circulo": "2 · Necesidad",
+   "paso_del_circulo": "2 · Need (Necesidad)",
    "etapa_del_circulo": {
     "paso": 2,
-    "etapa": "Necesidad",
-    "representa": "Algo le falta o lo pierde; ya no puede quedarse",
-    "mitad": "Arriba: lo conocido",
-    "aqui": "Tan pierde el lápiz con el que dibujaba su mapa"
+    "etapa": "Need (Necesidad)",
+    "frase": "pero quiere algo"
    },
+   "representa_aqui": "Tan pierde el lápiz con el que dibujaba; ya no pueden quedarse arriba",
    "parada": "0 · superficie · 0 m",
    "comunica": "Por señalar el fondo, Tin le tumba el lápiz a Tan. El lápiz se hunde antes del segundo 5: hay que ir por él.",
    "paso": "Paso 2 (Necesidad): se pierde algo concreto, a la vista, en el arranque",
@@ -388,14 +378,13 @@
     654
    ],
    "fotogramas_estado": "estimado; lo fija la toma nueva",
-   "paso_del_circulo": "3 · Ir",
+   "paso_del_circulo": "3 · Go (Ir)",
    "etapa_del_circulo": {
     "paso": 3,
-    "etapa": "Ir",
-    "representa": "Cruza el umbral: entra a lo desconocido",
-    "mitad": "Cruce hacia abajo",
-    "aqui": "se tiran detrás del lápiz y dejan atrás la luz"
+    "etapa": "Go (Ir)",
+    "frase": "entra en una situación desconocida"
    },
+   "representa_aqui": "cruzan el umbral: se tiran al agua y la luz se apaga; abajo las reglas son otras",
    "parada": "1 · ≈ 200 m · se acaba la luz útil",
    "comunica": "Se tiran detrás del lápiz, que cae más rápido que ellos. Donde se apaga la luz Tin cree que ya llegaron: va menos del dos por ciento del camino.",
    "paso": "Paso 3 (Ir): cruzan a un lugar que no conocen; primera vez que la regla corrige a Tin",
@@ -462,14 +451,13 @@
     943
    ],
    "fotogramas_estado": "estimado; lo fija la toma nueva",
-   "paso_del_circulo": "4 · Buscar",
+   "paso_del_circulo": "4 · Search (Buscar)",
    "etapa_del_circulo": {
     "paso": 4,
-    "etapa": "Buscar",
-    "representa": "Se adapta; cada obstáculo lo empuja al siguiente",
-    "mitad": "Abajo: lo desconocido",
-    "aqui": "obstáculo 1 de 3, la oscuridad: pierden de vista el lápiz y lo siguen con el farol dibujado"
+    "etapa": "Search (Buscar)",
+    "frase": "se adapta a ella"
    },
+   "representa_aqui": "primer obstáculo, la oscuridad: pierden de vista el lápiz; los empuja a usar el farol dibujado",
    "parada": "2 · ≈ 1 000 m · oscuridad total y frío",
    "comunica": "En lo negro pierden de vista el lápiz. La única luz que hay es la que Tan ya había dibujado.",
    "paso": "Paso 4 (Buscar), primera prueba: la oscuridad les quita el lápiz de la vista y aprenden a seguirlo con luz propia",
@@ -535,14 +523,13 @@
     1277
    ],
    "fotogramas_estado": "estimado; lo fija la toma nueva",
-   "paso_del_circulo": "4 · Buscar",
+   "paso_del_circulo": "4 · Search (Buscar)",
    "etapa_del_circulo": {
     "paso": 4,
-    "etapa": "Buscar",
-    "representa": "Se adapta; cada obstáculo lo empuja al siguiente",
-    "mitad": "Abajo: lo desconocido",
-    "aqui": "obstáculo 2 de 3, el peso del agua: los frena y el lápiz se les va"
+    "etapa": "Search (Buscar)",
+    "frase": "se adapta a ella"
    },
+   "representa_aqui": "segundo obstáculo, el peso del agua: los frena y el lápiz se les va; los empuja más hondo",
    "parada": "3 · ≈ 4 000 m · empieza el abismo; presión",
    "comunica": "El agua de encima pesa y los frena; el lápiz, flaco, sigue de largo.",
    "paso": "Paso 4 (Buscar), segunda prueba: el cuerpo lo siente y el lápiz se les adelanta",
@@ -608,14 +595,13 @@
     1578
    ],
    "fotogramas_estado": "estimado; lo fija la toma nueva",
-   "paso_del_circulo": "4 · Buscar",
+   "paso_del_circulo": "4 · Search (Buscar)",
    "etapa_del_circulo": {
     "paso": 4,
-    "etapa": "Buscar",
-    "representa": "Se adapta; cada obstáculo lo empuja al siguiente",
-    "mitad": "Abajo: lo desconocido",
-    "aqui": "obstáculo 3 de 3, la fosa a mitad de camino: el lápiz cayó en la zona más honda y Tin deja de adivinar"
+    "etapa": "Search (Buscar)",
+    "frase": "se adapta a ella"
    },
+   "representa_aqui": "tercer obstáculo, la fosa a mitad de camino: Tin deja de adivinar",
    "parada": "4 · ≈ 6 000 m · zona hadal",
    "comunica": "El lápiz se metió en la zona más profunda, la que lleva el nombre de Hades, y apenas va la mitad. Tin deja de adivinar.",
    "paso": "Paso 4 (Buscar), tercera prueba y giro de Tin: aprende la regla del lugar y deja de apostar",
@@ -679,14 +665,13 @@
     2040
    ],
    "fotogramas_estado": "estimado; lo fija la toma nueva",
-   "paso_del_circulo": "5 · Encontrar",
+   "paso_del_circulo": "5 · Find (Encontrar)",
    "etapa_del_circulo": {
     "paso": 5,
-    "etapa": "Encontrar",
-    "representa": "Consigue lo que fue a buscar",
-    "mitad": "Abajo: el punto más lejano",
-    "aqui": "encuentran el lápiz clavado en el punto más hondo que se ha medido"
+    "etapa": "Find (Encontrar)",
+    "frase": "consigue lo que quería"
    },
+   "representa_aqui": "tienen lo que fueron a buscar: el lápiz, en el punto más lejano del inicio",
    "parada": "5 · ≈ 10 935 m · Abismo Challenger",
    "comunica": "Bajan y bajan sin decir nada. Y ahí está el lápiz, clavado en el punto más hondo que alguien ha medido.",
    "paso": "Paso 5 (Encontrar): silencio escrito de la caída y hallazgo; se contesta la pregunta",
@@ -755,14 +740,13 @@
     2445
    ],
    "fotogramas_estado": "estimado; lo fija la toma nueva",
-   "paso_del_circulo": "6 · Pagar el precio",
+   "paso_del_circulo": "6 · Take (Tomar)",
    "etapa_del_circulo": {
     "paso": 6,
-    "etapa": "Pagar el precio",
-    "representa": "Lo que consiguió le cuesta algo",
-    "mitad": "Abajo: lo desconocido",
-    "aqui": "Tan por fin dibuja y el mapa le sale casi en blanco"
+    "etapa": "Take (Tomar)",
+    "frase": "paga un precio alto por ello"
    },
+   "representa_aqui": "el precio: con el lápiz en la mano, el mapa sale casi en blanco",
    "parada": "5 · ≈ 10 935 m · Abismo Challenger",
    "comunica": "Tan por fin puede dibujar su mapa, y lo único que puede poner es el puntito que alumbra el farol. Casi nadie ha visto el resto.",
    "paso": "Paso 6 (Pagar el precio): tener el lápiz no alcanza; el mapa de Tan queda casi vacío. Cruce de técnica",
@@ -828,14 +812,13 @@
     2635
    ],
    "fotogramas_estado": "estimado; lo fija la toma nueva",
-   "paso_del_circulo": "7 · Volver",
+   "paso_del_circulo": "7 · Return (Volver)",
    "etapa_del_circulo": {
     "paso": 7,
-    "etapa": "Volver",
-    "representa": "Cruza de regreso con lo que ganó",
-    "mitad": "Cruce hacia arriba",
-    "aqui": "Tan lanza el lápiz hacia arriba y los dos suben detrás"
+    "etapa": "Return (Volver)",
+    "frase": "regresa a su situación conocida"
    },
+   "representa_aqui": "cruzan de vuelta con lo que ganaron: el lápiz y saber cuánto falta por dibujar",
    "parada": "5 · ≈ 10 935 m · Abismo Challenger",
    "comunica": "Queda casi todo el mapa por dibujar. Tan lanza el lápiz hacia arriba y los dos van detrás.",
    "paso": "Paso 7 (Volver): regreso; la única invitación a suscribirse nace del mapa en blanco",
@@ -891,14 +874,13 @@
     2842
    ],
    "fotogramas_estado": "estimado; lo fija la toma nueva",
-   "paso_del_circulo": "8 · Cambiar",
+   "paso_del_circulo": "8 · Change (Cambiar)",
    "etapa_del_circulo": {
     "paso": 8,
-    "etapa": "Cambiar",
-    "representa": "El mismo lugar del inicio; él ya no es el mismo",
-    "mitad": "Arriba: lo conocido",
-    "aqui": "el encuadre del tramo 1, y Tin ya no presume: mira el agua y calla"
+    "etapa": "Change (Cambiar)",
+    "frase": "habiendo cambiado"
    },
+   "representa_aqui": "el mismo lugar del inicio; Tin ya no dice que ve el fondo",
    "parada": "6 · cierre · otra vez arriba",
    "comunica": "Están donde empezaron, y Tin ya no dice que ve el fondo: mira hacia abajo y calla.",
    "paso": "Paso 8 (Cambiar): mismo encuadre del tramo 1, otra actitud; firma de cierre y empalme con la apertura",
