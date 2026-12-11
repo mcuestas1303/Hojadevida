@@ -58,3 +58,29 @@ créditos reales, y un juicio: sirve como método, sirve con condiciones o no si
 | Gastar los créditos de la toma 2, con el número a la vista | Regla de créditos |
 | Qué hacer con la música | Él pidió «la misma música»; el Motor recomienda no usarla en nada publicado |
 | Si esto es solo prueba de método o va a ser una pieza para publicar | Cambia el lugar, la música y el formato |
+
+## 6. Segunda prueba: el mismo video, combinando lo gratuito con Higgsfield (dueño, 2026-12-11)
+
+Dueño, textual: «La variante gratuita la veo tambien para combinar trabajo fuera de las herramientas para abaratar y
+luego usar higgsfield por ejemplo» y «aplicalo para lo que estamos haciendo de spike y vemos si funciona».
+
+La primera prueba (toma de 3 s, 28 créditos) quedó aprobada por el dueño: «Aprobado me gusta como se vé».
+
+**Qué se prueba ahora:** si partiendo el trabajo se paga menos y se resuelven las dos reservas (zapatillas en vez de
+plataformas; escenario copiado de la referencia).
+
+| Paso | Dónde | Costo |
+|---|---|---|
+| 1. Recortar las tres tomas del reel y dejarlas en la duración que el modelo acepta | Local (ffmpeg) | 0 |
+| 2. Elegir o preparar una imagen de Spike de cuerpo entero donde se vean las plataformas, de las ya aprobadas | Local | 0 |
+| 3. Transferir el movimiento **con el fondo de la imagen de Spike** (estudio liso), no con el del reel | Higgsfield | Créditos: los cotiza Producción |
+| 4. Separar a Spike del fondo liso y ponerle un escenario | Local o por código | 0, si se puede; se comprueba |
+| 5. Unir las tomas y poner el audio que decidió el dueño | Local (ffmpeg) | 0 |
+
+**Orden de la prueba:** primero una sola toma por los pasos 2 a 4, para saber si el recorte del fondo sale limpio en
+la PC (púas, boa de plumas y plataformas blancas sobre fondo claro son lo difícil). Si sale, se cotiza el resto.
+
+**Qué se compara al final:** créditos y resultado de este camino contra hacer todo dentro de Higgsfield.
+
+**Necesita el sí del dueño:** los créditos del paso 3, con el número a la vista. El escenario propio (paso 4) lo
+escribe el sub-cerebro si la prueba pasa.
