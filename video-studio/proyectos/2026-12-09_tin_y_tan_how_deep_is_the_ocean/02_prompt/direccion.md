@@ -20,7 +20,7 @@ está en `partitura_emocional.md`; aquí va lo que la justifica. Las secciones d
 | Paso 3 · Ir | 3 | Sorpresa | Se tiran detrás; se apaga la luz y va menos del dos por ciento |
 | Paso 4 · Buscar | 4 a 6 | Asombro, risa breve, anticipación | Lo pierden en lo negro, pesa el agua, Tin deja de adivinar |
 | Paso 5 · Encontrar | 7 | Suspenso sin amenaza y asombro | La caída sin una palabra; el lápiz clavado en el fondo |
-| Paso 6 · Pagar el precio | 8 | Asombro | El mapa sale casi en blanco; silencio; doblez |
+| Paso 6 · Take (Tomar) | 8 | Asombro | El mapa sale casi en blanco; silencio; doblez |
 | Paso 7 · Volver | 9 | Esperanza | Suscripción y el lápiz hacia arriba |
 | Paso 8 · Cambiar | 10 | Asombro sereno | El encuadre del principio; Tin mira hacia abajo y calla |
 
