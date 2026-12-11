@@ -143,6 +143,33 @@ No cambian lo aprobado por el dueño; cambian cómo se cumple. Mandan sobre las 
   escritura suya por pieza (hipótesis).
 - **Pendiente del dueño:** que el programa del Generador y su control automático vivan en `video-studio/herramientas/`.
 
+## 6c. Leyes básicas en cada acción (v1.2, 2026-12-11)
+
+Dueño, textual, al ver la animática v2 de TIN-EN-L-002 (relatado por Producción): «hay acciones y leyes básicas que no
+estás respetando; por ejemplo, si alguien se tira al agua usualmente es con un clavado, el agua salpica; si alguien se
+tira lo hace desde una superficie, no de la nada. Pero ya me estoy cansando de hacerte ver este tipo de cosas porque en
+realidad considero que son básicas».
+
+Lectura del Motor (interpretación, no cita): el fallo empieza en la orden y en el paquete, que decían «se tiran» y no
+decían desde dónde, cómo ni qué le pasa al agua. Desde hoy, cada acción de la hoja lleva cinco datos más, y sin ellos
+la hoja no se entrega:
+
+| Dato | Pregunta que contesta | Ejemplo (tirarse al agua) |
+|---|---|---|
+| Apoyo | ¿Sobre qué está parado, sentado o agarrado? | El borde de la orilla |
+| Desde dónde y hacia dónde | ¿De qué punto sale y a cuál llega? | Del borde, por el aire, a la superficie del agua |
+| Gesto reconocible | ¿Cómo lo hace una persona de verdad? | Clavado: toma impulso, brazos adelante, entra de cabeza |
+| Qué le pasa al medio | ¿Qué deja la acción en el agua, el suelo, el aire, el papel? | Salpicadura al entrar, ondas, burbujas detrás |
+| Reacción de los demás | ¿Qué hace quien lo ve? | Tan se cubre de la salpicadura y se tira detrás |
+
+Lo mismo para todo: caminar (hay suelo y hay pasos), posarse (hay fondo y se levanta sedimento), lanzar (hay impulso y
+el brazo sigue de largo), caer un objeto (rebota, se hunde o se clava; algo suena). El escenario de cada tramo nombra
+sus superficies: dónde está el suelo, el borde, la línea del agua.
+
+Control automático (lo propone Producción; se hace si el costo lo permite): sobre los eventos de la pieza, toda
+zambullida tiene superficie de salida y salpicadura, todo posarse tiene suelo y sedimento, ningún personaje está sin
+apoyo fuera del agua. **Si una acción no cumple sus leyes básicas en imagen, la animática no se presenta.**
+
 ## 7. Dudas del Motor
 
 - La lista de lo que Producción usa es lo que Producción recuerda, no una medición.
