@@ -1,5 +1,5 @@
 {
- "nota": "Versiones de Tin, Tan y el rival al cruzar un portal. Regla y porqué: personajes/universos/UNIVERSOS.md. Son candidatos hasta el sí del dueño. Las láminas salen con: python herramientas/fabrica.py universo <carpeta> personajes/universos/universos.json",
+ "nota": "Versiones de Tin, Tan y el rival al cruzar un portal. Regla y porqué: personajes/universos/UNIVERSOS.md. Son candidatos hasta el sí del dueño. Regla del dueño (2026-12-11): sin trajes especiales ni equipo de protección en ningún universo (casco, mochila de aire, escafandra, máscara, traje ignífugo). Las láminas salen con: python herramientas/fabrica.py universo <carpeta> personajes/universos/universos.json",
  "universos": [
   {"id": "prehistoria", "nombre": "El cuaderno de piedra (estética de la prehistoria)",
    "entorno": "Cueva, llanura con volcán al fondo. Foto o video real: cuevas, glaciares y sabana de un banco libre.",
@@ -36,14 +36,14 @@
             "voz": "Sin voz. Su entrada suena a cadena que se arrastra."}},
   {"id": "espacio", "nombre": "El cuaderno del vacío (estética del espacio)",
    "entorno": "Cubierta de nave, superficie de una luna. Foto o video real: NASA (dominio público en casi todo su material).",
-   "tin": {"accesorios": [{"tipo": "mochila", "color": "#D9DDE3", "color2": "#8D9096"}, {"tipo": "gorra", "color": "#D9DDE3", "color2": "#3FA7D6"}, {"tipo": "casco_burbuja", "color": "#BFD9EA", "color2": "#D9DDE3"}, {"tipo": "cinturon", "color": "#8D9096", "color2": "#3FA7D6"}],
-           "texto": "La gorra es blanca con visera azul y va dentro de un casco de burbuja. Mochila de aire y cinturón.",
+   "tin": {"accesorios": [{"tipo": "gorra", "color": "#7A4B2A", "color2": "#9C6A44"}],
+           "texto": "Igual que en la hoja de origen: su gorra de siempre. Sin casco, sin mochila de aire y sin traje (regla del dueño, 2026-12-11).",
            "voz": "La de origen pasada por radio: banda estrecha, un pitido corto al terminar cada frase. Misma energía."},
-   "tan": {"accesorios": [{"tipo": "mochila", "color": "#D9DDE3", "color2": "#8D9096"}, {"tipo": "rodete", "color": "#23615D"}, {"tipo": "antena", "color": "#8D9096", "color2": "#E8B33B"}, {"tipo": "casco_burbuja", "color": "#BFD9EA", "color2": "#E8B33B"}, {"tipo": "cinturon", "color": "#8D9096", "color2": "#E8B33B"}],
-           "texto": "El rodete lleva una antena con bola mostaza. La bufanda se vuelve el aro mostaza del casco de burbuja. Mochila y cinturón.",
+   "tan": {"accesorios": [{"tipo": "rodete", "color": "#23615D"}, {"tipo": "bufanda", "color": "#E8B33B", "color2": "#C9932A"}],
+           "texto": "Igual que en la hoja de origen: rodete y bufanda mostaza. Sin casco, sin mochila, sin antena y sin traje (regla del dueño, 2026-12-11).",
            "voz": "La de origen pasada por radio, más pausada: es la que lee los instrumentos."},
-   "duda": {"accesorios": [{"tipo": "casco_burbuja", "color": "#BFD9EA", "color2": "#6E5A46"}],
-            "texto": "El mismo rival dentro de un casco de burbuja que le queda chico: el rizo sale por arriba.",
+   "duda": {"accesorios": [],
+            "texto": "El mismo rival, sin nada puesto: tampoco lleva casco ni protección (regla del dueño, 2026-12-11).",
             "voz": "Sin voz. Su entrada es silencio y luego un golpe sordo: en el vacío no hay sonido."}}
  ]
 }

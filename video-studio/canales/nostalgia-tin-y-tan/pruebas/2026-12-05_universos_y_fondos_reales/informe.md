@@ -16,7 +16,7 @@ A la izquierda está el de origen; a su derecha, el de ese universo en frente, p
 | El cuaderno de piedra | Gorra de piel con visera de hueso, collar de colmillos, taparrabo | Rodete atravesado por un hueso, collar en vez de bufanda, taparrabo mostaza | Un hueso bajo la madeja y una piel a la cintura |
 | El cuaderno de arena | Tocado de tela con caída, visera dorada, collar ancho azul, faldellín | Rodete con banda dorada, collar ancho mostaza, faldellín | Una banda dorada y un collar que no le cierra |
 | El cuaderno de hierro | Yelmo con cresta y visera de hierro, capa roja, cinturón | Rodete con aro de puntas, capa mostaza con broche, túnica azul | Una corona de hierro y un cinturón |
-| El cuaderno del vacío | Gorra blanca dentro de un casco de burbuja, mochila | Rodete con antena, aro mostaza del casco, mochila | Un casco de burbuja que le queda chico |
+| El cuaderno del vacío (cambiado el 2026-12-11: regla del dueño «sin trajes especiales») | Su gorra de siempre; sin casco ni mochila | Rodete y bufanda de siempre; sin casco, antena ni mochila | Nada: sin casco |
 
 ## Las mezclas sobre foto real
 

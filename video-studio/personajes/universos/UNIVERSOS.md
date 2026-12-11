@@ -1,6 +1,6 @@
 # Tin, Tan y el rival en otros universos
 
-> **Versión 0.3 · 2026-12-05 · regla vista por el dueño con los cuatro universos de ejemplo: «Sí, van bien».**
+> **Versión 0.4 · 2026-12-11 · sin trajes especiales (regla del dueño). Versión 0.3 · 2026-12-05 · regla vista por el dueño con los cuatro universos de ejemplo: «Sí, van bien».**
 > Lo lleva el Creador de personajes, que desde hoy **vela por la secuencia de la historia** en lo que toca a los personajes.
 
 ## Pedido del dueño (2026-12-05), textual
@@ -31,6 +31,18 @@ tambien darle ese tinte que no es solo cartoon es como generar cierta sensación
   indirecto y lo que le da al video la sensación de que no es solo caricatura.
 - Qué universo se visita en cada video lo decide el equipo con el tema y las estadísticas; al dueño se le muestra.
 
+## Sin trajes especiales (regla del dueño, 2026-12-11)
+
+Textual: «tin y tan se adecua al escenario o historia que se esta trabajando de hecho evita que tengan trajes especiales
+es como si tuvieran super poderes para esta en el espacio y al fonde del mar o dentro de un volcan activo sin trajes».
+
+- **Ningún universo ni escenario les pone equipo de protección o de supervivencia:** casco, mochila de aire, escafandra,
+  máscara, traje ignífugo. En el espacio, bajo el mar o dentro de un volcán van con su aspecto de base. Vale también para el rival.
+- Aplicado el 2026-12-11 al universo «espacio» de `universos.json`: fuera casco de burbuja, mochila de aire, antena y cinturón.
+- **Pendiente del dueño (lo pregunta el Motor):** si las prendas de época o de ambientación (taparrabo, faldellín, túnica,
+  yelmo, capa) también se quitan. Hasta su respuesta, prehistoria, Egipto y Edad Media quedan como están y siguen siendo candidatos.
+- La biblioteca de `herramientas/fabrica.py` conserva las piezas `casco_burbuja`, `mochila` y `antena`; no se usan en Tin, Tan ni el rival.
+
 ## La regla
 
 Quien sale del portal **no es el mismo Tin ni la misma Tan: es el Tin y la Tan de ese universo.** Se reconocen a primera
@@ -40,7 +52,7 @@ vista y a la vez algo cambió. Para que eso se cumpla siempre igual, cada rasgo 
 |---|---|
 | Forma y color de la cabeza: Tin naranja `#E07A2E`, Tan verde `#2F7F7A` (decisión del dueño del 2026-11-26: conservan sus colores) | **La voz** (perfil por universo, abajo) |
 | Lentes redondos de Tin; pestañas de Tan | **El material de cada accesorio**, no su lugar |
-| Proporciones del cuerpo de palitos y la mano del gesto | **La ropa**: aparece una prenda del universo (taparrabo, faldellín, túnica, traje) |
+| Proporciones del cuerpo de palitos y la mano del gesto | **La ropa**: aparece una prenda del universo (taparrabo, faldellín, túnica); nunca un traje de protección |
 | **El lugar de cada accesorio**: Tin lleva siempre algo en la cabeza con una saliente al frente (donde va la visera); Tan lleva siempre un rodete arriba y algo al cuello, y el mostaza sigue siendo suyo | La técnica de dibujo del mundo (requisito A17) |
 | **El lápiz.** Hay un solo lápiz y es el mismo en todos los universos | El sonido con que entra el rival |
 | El rival: madeja, rizo de pregunta sin punto, dos huecos, sin boca y sin voz | Lo que el rival trae pegado de ese universo |
@@ -97,7 +109,8 @@ revisó contra esta regla el 2026-12-05.
    - el Tin y la Tan de ese universo **viven ahí**: no vienen del pasado.
 4. **Lo que el rival trae pegado es una pista** y va al registro de pistas (lo anota el Generador): prehistoria, un hueso
    bajo la madeja y una piel a la cintura; Egipto, una banda dorada y un collar que no le cierra; Edad Media, una corona
-   de hierro y un cinturón con hebilla; espacio, un casco de burbuja que le queda chico.
+   de hierro y un cinturón con hebilla; espacio, nada (antes era un casco de burbuja: se quitó el 2026-12-11 por la regla
+   «sin trajes especiales»; el Generador decide si esa pista se reemplaza por otra que no sea protección).
 
 ## Claves de estructura y de número (motor 9i)
 
