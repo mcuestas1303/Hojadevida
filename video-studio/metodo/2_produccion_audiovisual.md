@@ -138,6 +138,27 @@ firmas y la puerta, y el dueño lo vio «cortado», lento, con silencios y con l
 - Los topes son hipótesis hasta que el Motor mida las referencias. Estas medidas filtran errores; que la pieza emocione lo dice
   una persona. Los bancos de emoción viven en `video-studio/bancos/{voz,sonido,pose}/`, sin audios ni imágenes (repositorio público).
 
+## 0e. Leyes básicas: apoyo, causa y consecuencia (dueño, 2026-12-11)
+
+Textual: «hay acciones y leyes básicas que no estás respetando; por ejemplo, si alguien se tira al agua usualmente es con un
+clavado, el agua salpica; si alguien se tira lo hace desde una superficie, no de la nada». Son básicas: no se le llevan al
+dueño para que las señale.
+
+Antes de armar una animática, y otra vez antes de presentarla, cada acción del guion por acciones se repasa con estas
+cinco preguntas. Si una no tiene respuesta DIBUJADA (no una marca, no una nota de «falta»), la animática no se presenta:
+
+1. **Apoyo.** ¿Sobre qué está parado, sentado o agarrado antes y después? Nadie flota ni aparece: hay suelo, orilla, borde,
+   fondo o agua que lo sostiene, y se ve.
+2. **De dónde y hacia dónde.** Todo el que entra, sale, cae o se tira lo hace desde un lugar visible hacia otro visible.
+3. **Cómo lo haría un cuerpo.** La acción usa el gesto que todo el mundo reconoce (al agua se entra de clavado o de salto;
+   se cae con peso; se sube nadando o trepando), con su anticipación.
+4. **Qué le pasa al medio.** El agua salpica y hace ondas y burbujas; el fondo levanta sedimento; lo que se suelta cae; la
+   luz alumbra algo. Toda acción deja su consecuencia.
+5. **Qué les pasa a los demás.** Quien recibe un golpe, un objeto o un susto reacciona.
+
+Si la respuesta pide una pose, un verbo o una pieza de entorno que no existe, eso se pide o se construye ANTES de la
+animática; no se presenta con el hueco. Esta lista vale también para el control previo del render (0d).
+
 ## 0c. Producción en masa
 
 Cada vuelta de animática se corre con `herramientas/cadena_animatica.py`, no a mano. La firma del lápiz bumerán, la portada, los subtítulos quemados y la

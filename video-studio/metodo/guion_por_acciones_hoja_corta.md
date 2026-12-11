@@ -30,5 +30,8 @@ Motivo (2026-12-10): un agente nuevo gastó ≈ 196 mil tokens en una pieza por 
 5. **El rival no actúa:** si la pieza no lo usa, las funciones que recorren el elenco deben saltarlo (`doblar_hoja` ya lo hace).
 6. **Paradas contables:** una parada sin viaje (misma profundidad) se declara con `profundidad`.
 
+## Leyes básicas (antes de entregar las escenas)
+Cada acción responde, con algo dibujado: apoyo (sobre qué está), de dónde y hacia dónde, el gesto que haría un cuerpo (al agua, de clavado), qué le pasa al medio (salpica, burbujas, sedimento) y cómo reaccionan los demás. Detalle: `metodo/2_produccion_audiovisual.md`, sección 0e. Lo que no exista se lista como bloqueo, no como «falta».
+
 ## Qué se devuelve siempre
 Líneas y acciones por segundo, pasadas de corrección (tope 3) con su causa, tabla de tramos y marcas con fotogramas, lo aproximado o sin expresar, poses que habría que pedir, carpeta de la corrida y lo no comprobado.
