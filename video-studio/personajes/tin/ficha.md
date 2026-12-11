@@ -73,6 +73,19 @@ en un plano de los dos se dibujan con el mismo `alto`.
   redondeadas, relleno mostaza, dos palancas **a la misma altura** y cuatro botones de punto tinta; **sin logotipos ni la forma exacta de
   ningún mando comercial**) y `calendario` (hoja de 0,9 R × 1,0 R, cabecera tomate, número en tinta).
   **Dibujados en `palitos.py` 1.2** (2026-11-21; `objeto="control"`, `objeto="calendario"`). El calendario se dibujó con cabecera **marrón**, como pide el prompt del short 2 (aquí arriba dice tomate: falta que el dueño o el director creativo digan cuál vale).
+- **Medidas fijas del lápiz (2026-12-11; el dueño pidió que el lápiz y los cuerpos no pierdan su forma).** Son las de
+  `herramientas/palitos.py`, función `lapiz`, en radios de cabeza (R); aquí quedan dichas como fijas:
+  cuerpo mostaza **0,95 R de largo × 0,16 R de ancho** · punta naranja claro **+0,21 R** · goma tomate **+0,11 R** ·
+  de la goma a la punta ≈ **1,27 R** · contorno de tinta **0,04 R**. El largo es ≈ 8 veces el ancho.
+  - No cambia de largo ni de grosor, y **no se dobla**: es un objeto rígido.
+  - En pantalla solo cambia de tamaño por **escala pareja** (largo y ancho a la vez, con el mismo factor) o por
+    **perspectiva declarada en la toma** (el escorzo lo acorta, nunca lo engorda ni lo curva).
+  - **Tope de estiramiento en vuelo: ninguno.** `FIRMA_LAPIZ_BUMERAN.md` ya lo dice (§2.3 y §5.2: «no se deforma»); la
+    velocidad se comunica con el giro, la escala pareja y la estela que pinta el motor, no alargando el lápiz.
+    (Propuesta del Creador, sin medir: si algún día se pide un estirón, que no pase de +10 % de largo durante 2 fotogramas
+    y con el ancho intacto. Hoy no está permitido.)
+  - Cómo se comprueba: en cualquier fotograma sin escorzo, largo del cuerpo ÷ ancho ≈ 5,9 (0,95 ÷ 0,16) y goma a punta ÷
+    ancho ≈ 7,9; si el cociente cambia, el lápiz perdió su forma.
 - **Variaciones permitidas: inclinación de cabeza para mirar arriba o abajo, hasta ±25°** (añadido el 2026-11-23,
   `palitos.py` 1.3: `cabeza_giro` en `dibujar`). La cabeza gira como un bloque (cara, gorra y lentes) alrededor de la
   base del cuello; el cuerpo no. No cambia ningún rasgo; con 0 se dibuja igual que siempre. Primer uso: la portada

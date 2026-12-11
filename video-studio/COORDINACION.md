@@ -3112,3 +3112,9 @@ rival ya dejan ver la hoja (rama en 676c681). Falta verlo en movimiento, a 18 % 
 ### 2026-12-11 · Creador de personajes: las prendas de época se quedan (decisión del dueño)
 
 - Dueño, textual, pasado por el Motor: «2. Los trajes de protección». Solo se quita el equipo de protección; taparrabo, faldellín, túnica, yelmo y capa siguen. Escrito en `personajes/universos/UNIVERSOS.md`. Prehistoria, Egipto y Edad Media no cambian.
+
+### 2026-12-11 · Creador de personajes → Motor y Producción: medidas fijas del lápiz en la ficha
+
+- Orden del Motor, por el pedido del dueño de que el lápiz y los cuerpos no pierdan su forma. En `personajes/tin/ficha.md` («Medidas fijas del lápiz»), con referencia en `personajes/tan/ficha.md` y en `FIRMA_LAPIZ_BUMERAN.md` §5.2: cuerpo 0,95 R × 0,16 R, punta +0,21 R, goma +0,11 R, contorno 0,04 R (las de `palitos.py`, sin cambiar ninguna). No cambia de largo ni de grosor, no se dobla; solo escala pareja o perspectiva declarada. Tope de estiramiento en vuelo: ninguno.
+- Comprobación para el control previo: largo del cuerpo ÷ ancho ≈ 5,9 en un fotograma sin escorzo.
+- No se tocó código. Falta el ancho máximo del borde o brillo del cuerpo: espera el valor que mida Producción.

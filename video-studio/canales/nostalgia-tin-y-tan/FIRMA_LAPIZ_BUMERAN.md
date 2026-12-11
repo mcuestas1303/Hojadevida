@@ -395,6 +395,9 @@ Producción las ajusta con el primer render a la vista y aquí se anota lo que q
 - Lanza y atrapa **Tan**, con la mano del brazo `bd`. Tin no lo toca.
 - El lápiz: el de `palitos.lapiz`, mostaza con contorno de tinta, goma tomate, punta naranja claro. No se deforma, no cambia de
   color, no deja estela dibujada, no se divide.
+  **Medidas fijas (2026-12-11):** cuerpo 0,95 R × 0,16 R, punta +0,21 R, goma +0,11 R, contorno 0,04 R; no cambia de largo ni
+  de grosor, no se dobla, y en pantalla solo cambia por escala pareja o por perspectiva declarada en la toma. La ficha que
+  manda es `personajes/tin/ficha.md` («Medidas fijas del lápiz»).
 - Sentido horario del giro; arco por el pasillo; escala 1,0 a 1,7 a 1,0; sin salir del cuadro en el bucle.
 - Empalme exacto (§4.1). El texto del gancho está entero en el fotograma 0.
 - Cámara fija, sin destello, sin zoom, sin sacudida (§8).
