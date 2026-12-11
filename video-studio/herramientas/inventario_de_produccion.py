@@ -55,7 +55,8 @@ def arma():
          'Lo escribe `herramientas/inventario_de_produccion.py`; **no se edita a mano**. Lo leen el Motor antes de ordenar y el',
          'Generador, con animación y fotografía, antes del «texto final». Cada acción del prompt nombra un verbo y una pose de',
          'aquí, o dice «no existe: pedir» con su tipo (verbo, pose, superficie, partícula, cámara). Las leyes básicas que toda',
-         'acción cumple están en `metodo/2_produccion_audiovisual.md`, sección 0e.', '',
+         'acción cumple están en `metodo/2_produccion_audiovisual.md`, sección 0e, y la física de cada acción (ficha de seis',
+         'tiempos y ejemplos) en `manual/18_fisica_basica_de_las_acciones.md`.', '',
          f'Resumen: {len(V)} verbos · {len(P)} poses · {len(cat["efectos"]["lista"])} efectos del motor · '
          f'{len(cat["entornos"])} entornos · {len(falta)} cosas que NO existen todavía.', '',
          '## 1. Lo que NO existe todavía (leer primero)', '',

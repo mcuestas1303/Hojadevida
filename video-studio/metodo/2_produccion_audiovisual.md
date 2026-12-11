@@ -159,6 +159,10 @@ cinco preguntas. Si una no tiene respuesta DIBUJADA (no una marca, no una nota d
 Si la respuesta pide una pose, un verbo o una pieza de entorno que no existe, eso se pide o se construye ANTES de la
 animática; no se presenta con el hueco. Esta lista vale también para el control previo del render (0d).
 
+Qué pasa en cada acción según las leyes físicas, cuánto tarda una caída, la ficha de seis tiempos y los ejemplos resueltos
+(tirarse al agua de seis maneras, un objeto que cae al agua, posarse, un codazo, lanzar) están en
+`manual/18_fisica_basica_de_las_acciones.md`, con sus fuentes. Lo que existe y lo que no, en `metodo/inventario_de_produccion.md`.
+
 ### 0e-1. Quién lo revisa y cuándo (decisión del Motor, 2026-12-11)
 
 El **director de animación** lee el guion por acciones ANTES de la animática, acción por acción, contra las cinco preguntas

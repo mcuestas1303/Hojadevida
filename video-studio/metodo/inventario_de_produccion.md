@@ -3,7 +3,8 @@
 Lo escribe `herramientas/inventario_de_produccion.py`; **no se edita a mano**. Lo leen el Motor antes de ordenar y el
 Generador, con animación y fotografía, antes del «texto final». Cada acción del prompt nombra un verbo y una pose de
 aquí, o dice «no existe: pedir» con su tipo (verbo, pose, superficie, partícula, cámara). Las leyes básicas que toda
-acción cumple están en `metodo/2_produccion_audiovisual.md`, sección 0e.
+acción cumple están en `metodo/2_produccion_audiovisual.md`, sección 0e, y la física de cada acción (ficha de seis
+tiempos y ejemplos) en `manual/18_fisica_basica_de_las_acciones.md`.
 
 Resumen: 34 verbos · 45 poses · 24 efectos del motor · 3 entornos · 21 cosas que NO existen todavía.
 
