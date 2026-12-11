@@ -1,0 +1,23 @@
+{
+ "id": "e1", "dura_f": 301, "sujeto_pct": 40,
+ "acciones": [
+  {"verbo": "colocar", "quien": "tin", "x": 1.55, "y": -3.2, "z": -0.5, "cara": "curiosidad"},
+  {"verbo": "colocar", "quien": "tan", "x": 3.0, "y": -2.6, "z": -0.5, "mira": -1, "cara": "calma"},
+  {"verbo": "agua", "lugar": "espigon", "nivel": 2, "orilla_x": 0.2, "metro": 0.95, "metros_por_raya": 25, "escala_desde": 0,
+   "agua_arriba": "#1D6E78", "agua_medio": "#0E3A5C", "agua_fondo": "#061A30",
+   "tinte": [[0, "rgba(40,130,130,0.28)"], [4, "rgba(22,84,108,0.42)"], [7.6, "rgba(10,44,82,0.56)"], [11, "rgba(4,20,46,0.78)"], [40, "rgba(2,8,20,0.94)"]]},
+  {"verbo": "camara", "desde": "escena", "claves": [["escena", 1.9, -2.2, 40], ["escena+70", 1.9, -4.5, 40, "io"], ["escena+150", 1.9, -4.5, 40], ["escena+175", 1.5, -4.5, 43, "io"], ["escena+300", 1.5, -4.5, 43]]},
+  {"verbo": "volar", "quien": "tin", "desde": "escena", "hasta": "escena+70", "a": [1.55, -5.75], "pose": "POS-espera-1-aire", "pose_final": "POS-espera-1-aire", "tiende": 0, "endereza": 0, "estela": false},
+  {"verbo": "volar", "quien": "tan", "desde": "escena", "hasta": "escena+78", "a": [3.0, -5.6], "pose": "POS-espera-2-aire", "pose_final": "POS-espera-2-aire", "tiende": 0, "endereza": 0, "estela": false},
+  {"verbo": "burbujas", "quien": "tin", "desde": "escena+2", "hasta": "escena+110", "cada": 7},
+  {"verbo": "burbujas", "quien": "tan", "desde": "escena+6", "hasta": "escena+120", "cada": 9},
+  {"verbo": "mirar", "quien": "tin", "en": "escena+84", "hacia": "abajo", "pose": "GES-tin-E02-4"},
+  {"verbo": "senalar", "quien": "tin", "en": "escena+104"},
+  {"verbo": "pose", "quien": "tin", "en": "escena+150", "pose": "POS-escucha-1", "transicion": 14},
+  {"verbo": "senalar", "quien": "tan", "en": "escena+164", "pose": "GES-tan-E09-3"},
+  {"verbo": "burbujas", "quien": "tan", "desde": "escena+164", "hasta": "escena+270", "cada": 14},
+  {"verbo": "cara", "quien": "tin", "en": "escena+215", "cara": "sorpresa_suave"},
+  {"verbo": "pose", "quien": "tin", "en": "escena+222", "pose": "POS-escucha-reacciona", "transicion": 10},
+  {"verbo": "mirar", "quien": "tin", "en": "escena+262", "hacia": "abajo", "pose": "POS-espera-1-aire"}
+ ]
+}

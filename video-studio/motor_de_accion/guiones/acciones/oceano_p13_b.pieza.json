@@ -1,0 +1,7 @@
+{
+ "id": "oceano_p13_b",
+ "ficha": { "entorno": "patio_tienda_de_computadoras", "paleta": "b_noche_de_tinta", "creado": "2026-12-11", "estado": "TIN-EN-L-002, pasos 1 a 3, tramo B: bajo el agua junto al muro del espigón, de 150 a 200 m (f380 a f680 de la pieza). Aspecto de base, sin traje.", "proyecto": "2026-12-09_tin_y_tan_how_deep_is_the_ocean" },
+ "tiempos": "motor_de_accion/guiones/acciones/tin_en_l_002.tiempos_estimados.json",
+ "suelo_y": 60, "fondo_negro": true,
+ "escenas": ["oceano_p13_b_e1.json"]
+}

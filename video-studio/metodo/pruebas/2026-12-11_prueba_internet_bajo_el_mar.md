@@ -76,3 +76,15 @@ quitó, se puso el candado (`control_de_traje.py`, compilador) y se repintaron 4
 Medida del lápiz sin contorno: razón largo ÷ ancho 5,5 a 5,6 (ficha: ≈ 5,9), mismo tamaño en todos los cuadros medidos.
 Sigue corto: el lápiz «como antena» queda a la altura del pecho; sin contorno los cuerpos son finos y hay que mirar
 cómo se leen en celular. Salida: `metodo/pruebas/salida/prueba_internet_sin_traje.mp4`.
+
+## 8. Nota de estado · océano TIN-EN-L-002, pasos 1 a 3 (2026-12-11)
+
+- **Tramo A (f0 a f379), pintado y presentado como tramo en prueba:** `guiones/acciones/oceano_p13_a.pieza.json`. Espigón de
+  día, codazo, lápiz que cae, los dos saltos. Corto: Tan de pie, sin tropezón, Tin corre por delante de Tan, sin sonido.
+- **Tramo B (f380 a f680), lugar hecho y NO presentado:** `guiones/acciones/oceano_p13_b.pieza.json`. El muro con la escala
+  que baja (opciones nuevas de `agua`: `tinte`, `metros_por_raya`, `escala_desde`), luz de verde a azul crepúsculo, verbo
+  `burbujas`. Los cuerpos están de pie flotando: el dueño lo objetó; se repintan cuando existan poses de nadar (pedido del
+  Motor al Creador). Falta la cornisa con el ancla del texto: no está construida.
+- **Pasos 4 a 8:** autorizados por el dueño, sin empezar. Antes de pintar: poses decididas y cuenta afinada por tramo al Motor.
+- Los fotogramas pintados están en la carpeta temporal de la conversación, no en el repositorio: si se pierde, se repinta
+  con `FORMATO=16x9 node render.js <salida> <N> b_noche_de_tinta patio_tienda_de_computadoras 1 <guion>` (A: 380; B: 301).

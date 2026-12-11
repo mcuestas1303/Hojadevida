@@ -152,8 +152,11 @@ export const VERBOS = {
   // toques: [f, …] en toque_x (la piedra cede un dedo y una onda corre al borde en 12 f) · luz: [[f, tramo 0..3], …] punto de luz que viaja (0 hondo → 1 superficie → 2 canto → 3 caja) · destello: f (6 f) · cielo: [[f0, f1], …] punto que cruza el cielo
   cable: { opc: ['toques', 'toque_x', 'luz', 'destello', 'cielo', 'hondo'],
     hace: (c, a) => { cableEspigon(c, a); } },
-  agua: { opc: ['nivel', 'orilla_x', 'cielo', 'agua_arriba', 'agua_medio', 'agua_fondo', 'tierra', 'lugar', 'metro', 'hora', 'farol_x', 'farol_z', 'farol_alto', 'argolla_x', 'caja_x'],
+  agua: { opc: ['nivel', 'orilla_x', 'cielo', 'agua_arriba', 'agua_medio', 'agua_fondo', 'tierra', 'lugar', 'metro', 'hora', 'farol_x', 'farol_z', 'farol_alto', 'argolla_x', 'caja_x', 'tinte', 'metros_por_raya', 'escala_desde'],          // tinte: [[unidades bajo la superficie, 'rgba(…)'], …] para el agua de delante (lo hondo); metros_por_raya y escala_desde: qué número lleva cada raya de la escala del muro
+   
     hace: (c, a) => { if (c.agua) throw new Error('GUION POR ACCIONES: «agua» va una sola vez por pieza'); c.agua = crearAgua(c, a); } },
+  burbujas: { pide: ['quien', 'desde', 'hasta'], opc: ['cada', 'r'], anclas: ['desde', 'hasta'], quienes: ['quien'],          // hilo de burbujas que sale de la cabeza de `quien` mientras está bajo el agua
+    hace: (c, a) => { if (!c.agua) throw new Error('GUION POR ACCIONES: «burbujas» sin «agua» antes'); c.agua.burbujas(c.F(a.desde), c.F(a.hasta), () => { const h = c.B.personajes[a.quien].cabezaMundo; return h ? [h.x, h.y + 0.3] : null; }, a.cada ?? 9, a.r ?? 0.06); } },
   salpicar: { pide: ['en', 'x'], opc: ['fuerza', 'ancho'], anclas: ['en'],          // fuerza: 0,35 un objeto chico · 1 clavado limpio · 1,5 de pie · 2 bomba (manual/18, 5.1)
     hace: (c, a) => { if (!c.agua) throw new Error('GUION POR ACCIONES: «salpicar» sin «agua» antes'); c.agua.salpica(c.F(a.en), a.x, a.fuerza ?? 1, a.ancho ?? 0.1); } },
   lapiz_cae: { pide: ['quien', 'suelta', 'agua', 'claves'], opc: ['recoge', 'x', 'y_agua', 'largo', 'de_arriba', 'achica'], anclas: ['suelta', 'agua', 'recoge'], claves: ['claves'], quienes: ['quien'],
@@ -223,7 +226,7 @@ function cableEspigon(c, a) { const A = c.agua, E = A && A.esp; if (!E || E.caja
 
 // ---------------------------------------------------------------- ESPIGÓN (lugar de `agua`): muro de bloques con escala de profundidad, farol y argolla con cabo
 // Cara del muro vista en corte. u = píxeles por unidad; ya = unidades del borde al agua; MT = unidades por metro. El canto que da al agua es el borde derecho.
-function pintaEspigon(g, w, h, u, ya, MT, col) { const T = col.tinta, r = (i, k) => ((i * 9301 + k * 49297 + 233) % 1000) / 1000;
+function pintaEspigon(g, w, h, u, ya, MT, col, esc = { mpr: 1, desde: 0 }) { const T = col.tinta, r = (i, k) => ((i * 9301 + k * 49297 + 233) % 1000) / 1000;
   g.fillStyle = col.tierra; g.fillRect(0, 0, w, h);
   const AH = 0.62 * u, AW = 1.3 * u;          // bloques a soga, cada hilada corrida media pieza
   for (let j = 0; j * AH < h; j++) for (let i = -1; i * AW < w + AW; i++) { const x = i * AW + (j % 2) * AW / 2, y = j * AH, t = r(i, j);
@@ -238,7 +241,7 @@ function pintaEspigon(g, w, h, u, ya, MT, col) { const T = col.tinta, r = (i, k)
   // la escala: banda vertical cerca del canto, una raya por metro con su número, media raya entre metro y metro; el 0 es la superficie
   const ex = w - 0.42 * u; g.strokeStyle = 'rgba(243,233,210,0.93)'; g.fillStyle = 'rgba(243,233,210,0.93)'; g.lineCap = 'butt'; g.lineWidth = 9; g.beginPath(); g.moveTo(ex, yA - 1.0 * MT * u); g.lineTo(ex, h); g.stroke();
   g.font = `bold ${Math.round(0.36 * u)}px Arial, Helvetica, sans-serif`; g.textAlign = 'right'; g.textBaseline = 'middle';
-  for (let k = -2; yA + k * MT * u / 2 < h; k++) { const y = yA + k * MT * u / 2, entero = k % 2 === 0; g.lineWidth = entero ? 11 : 6; g.beginPath(); g.moveTo(ex, y); g.lineTo(ex - (entero ? 0.34 : 0.18) * u, y); g.stroke(); if (entero && k >= 0) g.fillText(String(k / 2), ex - 0.44 * u, y + 2); }
+  for (let k = -2; yA + k * MT * u / 2 < h; k++) { const y = yA + k * MT * u / 2, entero = k % 2 === 0; g.lineWidth = entero ? 11 : 6; g.beginPath(); g.moveTo(ex, y); g.lineTo(ex - (entero ? 0.34 : 0.18) * u, y); g.stroke(); if (entero && k >= 0) g.fillText(String(esc.desde + (k / 2) * esc.mpr), ex - 0.44 * u, y + 2); }
   for (let i = 0; i < 40; i++) { g.fillStyle = col.tierra; g.globalAlpha = 0.55; g.fillRect(ex - 0.95 * u + r(i, 12) * 1.0 * u, yA - MT * u + r(i, 13) * (h - yA), 5 + 9 * r(i, 14), 3 + 5 * r(i, 15)); } g.globalAlpha = 1;          // pintura saltada
   g.strokeStyle = T; g.lineWidth = 9; g.lineJoin = 'round'; g.beginPath(); g.moveTo(0, 5); g.lineTo(w - 26, 5); g.quadraticCurveTo(w - 5, 6, w - 5, 30); g.lineTo(w - 5, h); g.stroke(); }          // canto gastado, redondeado
 function objetosEspigon(c, { OX, Y, NIV, ZB, ZF, basico, tex, col, a, NOCHE }) { const FA = a.farol_alto ?? 3.3, FX = OX + (a.farol_x ?? -3.7), FZ = a.farol_z ?? -2.4, R = {}; const { THREE, escena, lienzo } = c.m, T = col.tinta, F = '#2F383F';
@@ -314,7 +317,7 @@ function crearAgua(c, a = {}) {
   const orilla = m.caja(40, 30, ZF - ZB + 0.1, col.tierra, 0.07); orilla.position.set(OX - 20, Y - 15, (ZF + ZB) / 2 + 0.05); escena.add(orilla);
   orilla.traverse(o => { if (o.isMesh) { o.castShadow = false; if (o.material.isMeshLambertMaterial) o.material = basico({ color: col.tierra }); } });
   // cara de delante de la orilla, dibujada: pasto arriba, capas de tierra, piedras y raíces en tinta; el canto que da al agua queda marcado
-  const AN = 16, AL = 12, cvO = lienzo(2048, 1536, (g, w, h) => { const u = w / AN; if (ESP) return pintaEspigon(g, w, h, u, -(a.nivel ?? -0.9), MT, col); g.fillStyle = col.tierra; g.fillRect(0, 0, w, h);
+  const AN = 16, AL = 12, cvO = lienzo(2048, 1536, (g, w, h) => { const u = w / AN; if (ESP) return pintaEspigon(g, w, h, u, -(a.nivel ?? -0.9), MT, col, { mpr: a.metros_por_raya ?? 1, desde: a.escala_desde ?? 0 }); g.fillStyle = col.tierra; g.fillRect(0, 0, w, h);
     for (const [y0, c2] of [[0.9, '#6B4E33'], [2.4, '#5C422B'], [4.6, '#4C3724'], [7.5, '#3B2B1D']]) { g.fillStyle = c2; g.beginPath(); g.moveTo(0, y0 * u); for (let x = 0; x <= w; x += 64) g.lineTo(x, y0 * u + Math.sin(x * 0.011 + y0 * 3) * 14 + Math.sin(x * 0.031 + y0) * 6); g.lineTo(w, h); g.lineTo(0, h); g.closePath(); g.fill(); }
     g.strokeStyle = 'rgba(243,233,210,0.5)'; g.lineWidth = 5; g.lineCap = 'round';
     for (let i = 0; i < 46; i++) { const x = (i * 397 % 2048), y = (0.5 + (i * 211 % 1000) / 1000 * 9) * u, r = 10 + (i * 73 % 30); g.beginPath(); g.ellipse(x, y, r * 1.4, r, (i % 5) * 0.3, 0, 7); g.stroke(); }          // piedras
@@ -327,7 +330,7 @@ function crearAgua(c, a = {}) {
   const cvM = lienzo(1024, 64, (g, w, h) => { g.strokeStyle = col.tinta; g.lineWidth = 4; g.lineCap = 'round'; for (let i = 0; i < 40; i++) { const x = 12 + i * 25 + (i * 17 % 9), al = 14 + (i * 29 % 30); for (const d of [-7, 0, 8]) { g.beginPath(); g.moveTo(x, h); g.quadraticCurveTo(x + d * 0.4, h - al * 0.6, x + d, h - al); g.stroke(); } } });
   const matas = new THREE.Mesh(new THREE.PlaneGeometry(8, 0.5), basico({ map: tex(cvM), transparent: true, depthWrite: false })); matas.position.set(OX - 4, Y + 0.25, ZF + 0.13); matas.renderOrder = 2; if (!ESP) escena.add(matas);
   // agua de delante: tira cuyo borde de arriba sigue la ola; alfa que crece con la profundidad
-  const cvF = lienzo(8, 2048, (g, w, h) => { const gr = g.createLinearGradient(0, 0, 0, h); if (ESP) { const t = d => Math.min(1, d * MT / 40);          // verde que se vuelve negro: a 3 m todavía se lee, a 4 m ya no
+  const cvF = lienzo(8, 2048, (g, w, h) => { const gr = g.createLinearGradient(0, 0, 0, h); if (a.tinte) { for (const [d, c2] of a.tinte) gr.addColorStop(Math.min(1, d / 40), c2); g.fillStyle = gr; g.fillRect(0, 0, w, h); return; } if (ESP) { const t = d => Math.min(1, d * MT / 40);          // verde que se vuelve negro: a 3 m todavía se lee, a 4 m ya no
       for (const [d, c2] of [[0, 'rgba(47,143,134,0.26)'], [1, 'rgba(22,92,86,0.44)'], [2, 'rgba(9,50,48,0.64)'], [3, 'rgba(4,28,27,0.72)'], [3.7, 'rgba(1,8,8,0.965)'], [4.5, 'rgba(0,5,5,0.985)'], [40, 'rgba(0,4,4,0.99)']]) gr.addColorStop(t(d), c2); g.fillStyle = gr; g.fillRect(0, 0, w, h); return; } gr.addColorStop(0, 'rgba(46,134,193,0.34)'); gr.addColorStop(0.12, 'rgba(20,74,122,0.52)'); gr.addColorStop(0.45, 'rgba(8,26,46,0.80)'); gr.addColorStop(1, 'rgba(6,18,31,0.93)'); g.fillStyle = gr; g.fillRect(0, 0, w, h); });
   const PROF = 40, gF = new THREE.BufferGeometry(), pos = new Float32Array((NX + 1) * 2 * 3), uv = new Float32Array((NX + 1) * 2 * 2), idx = [];
   for (let i = 0; i <= NX; i++) { const x = X0 + (X1 - X0) * i / NX; pos.set([x, NIV, ZF, x, NIV - PROF, ZF], i * 6); uv.set([i / NX, 1, i / NX, 0], i * 4); if (i < NX) { const k = i * 2; idx.push(k, k + 1, k + 2, k + 1, k + 3, k + 2); } }
