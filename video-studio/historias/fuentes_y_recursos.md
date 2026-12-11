@@ -142,3 +142,15 @@ Cada recurso se parte en pasos, y cada paso va a la herramienta más barata que 
 Antes de cotizar se pregunta: **¿qué parte de esto se puede dejar hecha gratis para que el modelo trabaje menos
 segundos o menos intentos?** Sin probar todavía: sacar el esqueleto del movimiento en local, y generar el personaje
 sobre fondo liso para componer el escenario por código.
+
+### Cuenta de la prueba combinada de Spike (Producción, 2026-12-11; cotizado, sin generar)
+
+- El modelo que acepta un bailarín no humano (28 créditos por 3 s) **no deja elegir el fondo**: recrea el del video
+  guía. El modelo barato (7 a 8 créditos por 3 a 4 s; ≈ 23 por 14 s) sí deja usar el fondo de la imagen del personaje,
+  pero **solo acepta una figura humana como guía**.
+- Con guía no humana, combinar no abarata: 28 + 8 por toma, a cambio de corregir fondo y vestuario.
+- **Abarata de verdad cuando la guía es una persona:** el modelo barato solo, cerca de un cuarto del precio.
+- Idea a probar, gratis si la rechaza: sacar el esqueleto en la PC, dibujar por código un maniquí que haga el
+  movimiento y dárselo al modelo barato como guía.
+- Separar al personaje de un fondo blanco en la PC, sin instalar nada, solo se puede por color, y se come lo blanco del
+  personaje. Hacerlo bien pide una herramienta de recorte (instalar, con el sí del dueño) o un modelo de pago.
