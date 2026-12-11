@@ -257,3 +257,9 @@ falta (regla «ninguna prueba a medias»).
 
 El video en `06_final/`, la entrega, la revisión firmada, la rúbrica, los costos reales, las piezas nuevas en el
 catálogo, el registro de pistas al día y, después, la lectura de Studio.
+
+- **La cabecera de una pieza no se copia de otra (2026-12-11).** El `.pieza.json` se arma desde cero con lo que esa
+  escena pide. Copiarla coló el contorno blanco del piloto (`espacio: true`, que se lee como traje) en tres pruebas y
+  en L-002. Regla del dueño: Tin y Tan sin trajes especiales. El compilador rechaza `espacio: true` sin
+  `traje_autorizado`; para el telón negro solo se escribe `fondo_negro: true`; `herramientas/control_de_traje.py` lo
+  revisa dentro del control previo.

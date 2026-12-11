@@ -2,6 +2,6 @@
  "id": "prueba_espigon",
  "ficha": { "entorno": "patio_tienda_de_computadoras", "paleta": "b_noche_de_tinta", "creado": "2026-12-11", "estado": "PRUEBA del sub-cerebro de historias, paso A: el espigón (fotograma fijo) y el plano 3 (el lápiz baja junto a la escala). No es una pieza del canal." },
  "tiempos": "motor_de_accion/guiones/acciones/tin_en_l_002.tiempos_estimados.json",
- "suelo_y": 60, "espacio": true,
+ "suelo_y": 60, "fondo_negro": true,
  "escenas": ["prueba_espigon_e1.json"]
 }

@@ -2,6 +2,6 @@
  "id": "tin_en_l_002",
  "ficha": { "entorno": "patio_tienda_de_computadoras", "paleta": "b_noche_de_tinta", "creado": "2026-12-10", "estado": "TIN-EN-L-002 v2 (historia del lápiz) v2.1 con tiempos REALES de la toma del 2026-12-10", "proyecto": "2026-12-09_tin_y_tan_how_deep_is_the_ocean" },
  "tiempos": "proyectos/2026-12-09_tin_y_tan_how_deep_is_the_ocean/05_audio/tiempos_para_acciones.json",
- "suelo_y": 60, "espacio": true,
+ "suelo_y": 60, "fondo_negro": true,
  "escenas": ["tin_en_l_002_t01.json", "tin_en_l_002_t02.json", "tin_en_l_002_t03.json", "tin_en_l_002_t04.json", "tin_en_l_002_t05.json", "tin_en_l_002_t06.json", "tin_en_l_002_t07.json", "tin_en_l_002_t08.json", "tin_en_l_002_t09.json", "tin_en_l_002_t10.json"]
 }

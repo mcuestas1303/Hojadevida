@@ -435,8 +435,11 @@ export function banco2(m, ids = ['tin', 'tan', 'duda']) {
     soltar('estela', pie, V(-vx * 0.8, -vy * 0.8, 0), 0.55, 1);          // sueltas y desparejas: bocanadas, no un collar
   } });
   // el espacio sin viaje: telón negro detrás de todo y borde de tijera en los tres desde el fotograma 0
-  const espacio = () => {
+  // borde = el contorno blanco («borde de tijera»). Regla del dueño (2026-12-11): Tin y Tan sin trajes especiales; el contorno va apagado
+  // y solo se enciende si la pieza trae `traje_autorizado` (lo comprueba el compilador). Sin borde queda solo el telón negro.
+  const espacio = (borde = false) => {
     const { THREE, escena } = m, negro = new THREE.Mesh(new THREE.PlaneGeometry(900, 900), new THREE.MeshBasicMaterial({ color: 0x000000, depthWrite: false })); negro.renderOrder = -30; negro.position.set(0, 60, -12); escena.add(negro);
+    if (!borde) return;
     for (const id of ids) EXTRAS.push({ q: id, f0: 0, f1: 1e9, papel: true });
     PREVIOS.push(() => { for (const idP of ids) if (!personajes[idP]._papel && personajes[idP].despues) {
       const pj = personajes[idP], d0 = pj.despues, tmp = document.createElement('canvas'); tmp.width = pj.cv.width; tmp.height = pj.cv.height; pj._papel = true;

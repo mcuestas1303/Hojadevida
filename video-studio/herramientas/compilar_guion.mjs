@@ -109,9 +109,10 @@ export async function compilar(archivoPieza, { tiempos = null } = {}) {
       if (a.id) { if (cx.hechas[a.id]) errores.push(`${donde}: dos acciones se llaman «${a.id}»`); cx.hechas[a.id] = a.verbo; }
       usados[a.verbo] = (usados[a.verbo] || 0) + 1; acciones.push(r); });
     salida.push({ id: e.id, f0: e._f0, f1: e._f1, sube_px: e.sube_px || 0, ...(e.sujeto_pct ? { sujeto_pct: e.sujeto_pct } : {}), acciones }); }
+  { const ta = pieza.traje_autorizado; if (pieza.espacio && !(ta && ta.quien && ta.fecha)) errores.push('pieza: «espacio: true» pone el contorno blanco (traje) a Tin y Tan y está prohibido (dueño, 2026-12-11: sin trajes especiales). Para el telón negro solo, escribir «fondo_negro: true». Una excepción pide «traje_autorizado»: { quien, fecha }'); }
   if (errores.length) return { errores };
   const caras = pieza.caras || ['concentrado', 'curiosidad', 'eureka', 'sorpresa', 'sorpresa_suave', 'suspenso', 'calma'].flatMap(c => ['tin_' + c, 'tan_' + c]);
-  const P = { id: pieza.id, omisiones: pieza.omisiones !== false, ...(pieza.espera_cada ? { espera_cada: pieza.espera_cada } : {}), N: escenas.at(-1)._f1, suelo_y: pieza.suelo_y ?? 0, espacio: !!pieza.espacio, elenco: pieza.elenco || null, imagenes, poses, caras, escenas: salida };
+  const P = { id: pieza.id, omisiones: pieza.omisiones !== false, ...(pieza.espera_cada ? { espera_cada: pieza.espera_cada } : {}), N: escenas.at(-1)._f1, suelo_y: pieza.suelo_y ?? 0, espacio: !!pieza.espacio, fondo_negro: !!pieza.fondo_negro, ...(pieza.traje_autorizado ? { traje_autorizado: pieza.traje_autorizado } : {}), elenco: pieza.elenco || null, imagenes, poses, caras, escenas: salida };
   const lineasFuente = 1 + escenas.reduce((s, e) => s + fs.readFileSync(path.resolve(dir, e._archivo), 'utf8').trimEnd().split('\n').length, 0);
   return { errores, P, ficha: pieza.ficha || {}, marcas: cx.marcas, resumen: { escenas: salida.map(e => `${e.id} f${e.f0}–f${e.f1}`), acciones: salida.reduce((s, e) => s + e.acciones.length, 0), verbos: usados, tomas, escritas: escenas.reduce((n, e) => n + (e.acciones || []).length, 0), anclas_que_resuelve_el_motor: cx.diferidas, fotogramas_escritos_a_mano: cx.absolutos, tiempos: path.relative(ESTUDIO, ft).replace(/\\/g, '/'), tiempos_sha: t.sha } };
 }

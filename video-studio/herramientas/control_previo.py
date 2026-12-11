@@ -26,7 +26,7 @@ def main():
     if not pdir.is_dir(): sys.exit(f'CONTROL PREVIO: no existe el proyecto «{proyecto}» en proyectos/ (se pasa el nombre de la carpeta, sin ruta). Sin proyecto no se cruzan la orden, los textos ni la forma.')
     cuadros = json.load(open(carpeta / 'eventos.json', encoding='utf-8'))['cuadros']
     con_imagen = len(list((carpeta / 'fotogramas').glob('f_*.jpg'))) >= cuadros
-    pasos = [('personajes', [aqui / 'control_de_personajes.py', carpeta])]
+    pasos = [('traje', [aqui / 'control_de_traje.py']), ('personajes', [aqui / 'control_de_personajes.py', carpeta])]          # traje: Tin y Tan sin contorno ni traje (dueño, 2026-12-11)
     if (pdir / '05_audio' / 'linea_de_tiempo.json').exists(): pasos.insert(0, ('voz', [aqui / 'control_de_voz.py', proyecto]))          # cada línea contra su texto, antes del render (≈ 2 min)
     if (pdir / 'codigo' / 'video.py').exists(): pasos.append(('textos', [aqui / 'control_de_textos.py', proyecto, carpeta]))
     if (pdir / '02_prompt' / 'partitura.json').exists(): pasos.append(('partitura', [aqui / 'partitura_medida.py', carpeta, '--proyecto', proyecto]))          # golpes y silencio de voz en seco; imagen quieta cuando hay fotogramas
