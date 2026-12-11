@@ -1,98 +1,132 @@
-# Orden al Generador de prompts — el paquete que recibe Producción · v0.1 · 2026-12-10
+# Orden al Generador de prompts — lo que recibe Producción · v0.2 · 2026-12-10
 
 > **Estado: BORRADOR. Espera el visto del dueño.** No se le ha enviado al Generador ni a Producción. Nada de lo que
 > dice aquí rige hasta que el dueño lo apruebe.
 
 ## 1. De dónde sale
 
-Dueño, textual (2026-12-10): «Esos dos cambios y además que el generador de prompts le envíe a audiovisual solo lo que
-le sirve para producir. Hacé ese cambio y me pasás el documento, quiero revisarlo antes».
+Dueño, textual (2026-12-10):
 
-El Motor le preguntó a Producción qué usa de verdad del paquete de TIN-EN-L-002. Respuesta de Producción (informe suyo,
-de memoria): de doce archivos abre siempre dos, consulta cuatro y no abre seis. Y hay cuatro cosas que necesita y hoy
-tiene que deducir.
+- «Esos dos cambios y además que el generador de prompts le envíe a audiovisual solo lo que le sirve para producir.
+  Hacé ese cambio y me pasás el documento, quiero revisarlo antes».
+- «Dejá de poner todo aquello que no le sirve a producción audiovisual para producir; hay cosas que son solo formas de
+  comprobación o probatorios que al equipo de producción no le interesa saber; esos documentos que queden solo como
+  registro de que el video tiene una base y hacen parte del proceso, pero hay cosas que producción lee que no es
+  necesario que lea; prefiero que aumentes el nivel de detalle de lo que sí importa, más sobre aquello que va a
+  eliminar dudas para producir el video».
 
-| Archivo | Uso real de Producción |
-|---|---|
-| `receta.json` | Siempre: de ahí sale casi todo |
-| `voz_en.txt` | Siempre, al pedir y revisar la voz |
-| `prompt.md` | A veces, para la acción y la cámara de una toma |
-| `partitura.json` | A veces, solo el paso del círculo de cada tramo |
-| `direccion.md` | A veces, para el color y al firmar |
-| `licencias.md` | Una vez, al cerrar |
-| `ficha_tecnica.md` | Solo al final, para puntuar |
-| `subtitulos_es.txt`, `partitura_emocional.md`, `00_brief.md`, `publicacion.md`, `costos.md` | No los abre |
+Lectura del Motor (interpretación, no cita): el paquete se parte en dos. Lo que prueba que el video tiene base queda
+como **registro** y Producción no lo lee. Lo que Producción lee es **una sola hoja de producción**, sin pruebas ni
+porqués, y con mucho más detalle de lo que hoy tiene que deducir.
 
-## 2. Qué cambia (tres cambios)
+## 2. La hoja de producción: lo único que lee Producción
 
-### Cambio 1 — La receta trae lo que hoy Producción deduce
+Dos archivos y nada más: `hoja_de_produccion.md` (para leer) con su copia `receta.json` (para los programas), y
+`voz_en.txt` (el texto que se graba). El aviso del Generador a Producción nombra solo esos archivos, el commit y qué
+tramos cambiaron.
 
-`receta.json` suma cuatro datos:
+### 2.1 Qué NO lleva la hoja
 
-1. **Pausas:** cuánto silencio hay antes y después de cada línea de voz y dentro de cada tramo, en fotogramas. Hoy
-   Producción lo saca restando.
-2. **Poses:** para cada gesto pedido, qué pose o verbo del banco lo hace; si no existe, dice «no existe: pedir». Para
-   eso el Generador lee la hoja corta de Producción (`motor_de_accion/metodo/guion_por_acciones_hoja_corta.md`); no
-   inventa nombres de poses.
-3. **Cambios de versión:** en cada versión nueva, la lista de tramos y líneas que cambiaron respecto de la anterior.
-   Hoy va en un mensaje.
-4. **Posiciones:** dónde está cada personaje y cada objeto que importa (en el océano, el lápiz) al empezar y al
-   terminar cada tramo: izquierda o derecha, de pie o sentado, más arriba o más abajo que quién. Hoy se deduce de la
-   prosa.
+Nada de esto aparece en lo que lee Producción; pasa al registro (sección 3):
 
-Además pasan a la receta dos cosas que hoy obligan a abrir otros archivos: **la etapa del círculo de cada tramo** (con
-su nombre original) y **la cámara de cada tramo**.
+- Estadísticas, demanda, fuentes de los hechos, barridos de títulos.
+- Objetivos comerciales, rúbricas y puntajes.
+- El porqué de cada decisión (por qué ese color, por qué ese efecto, qué emoción busca y con qué fuente).
+- Códigos de pedidos del canal («A16, A18»), números de regla, referencias a órdenes y a secciones.
+- Presupuesto, créditos, precio por segundo, intentos estimados.
+- Avisos de proceso («el dueño debe aprobar», «la toma necesita su sí», «validado con…»).
+- Datos de publicación: título, descripción, código de pieza, recortes previstos.
+- Resúmenes que repiten lo que ya está tramo por tramo (gancho, ritmo, cierre).
 
-### Cambio 2 — La prosa se genera sola
+Regla para decidir: **si Producción puede hacer el video igual sin leer esa frase, la frase no va en la hoja.** Una
+prohibición sí va, pero como instrucción («ningún personaje sostiene una pose más de 1,5 s»), sin su justificación.
 
-`prompt.md`, `partitura_emocional.md` y `subtitulos_es.txt` dejan de escribirse aparte: un programa del Generador los
-arma a partir de `receta.json` y `partitura.json`. Así no pueden decir cosas distintas y cada corrección se hace en un
-solo lugar. `validar_prompt.py` comprueba que coincidan; si alguien toca la prosa a mano, falla.
+### 2.2 Qué SÍ lleva, y con más detalle que hoy
 
-Lo único que se sigue escribiendo a mano es lo que no es dato: la idea en una línea, el estilo global y el «qué
-representa aquí» de cada etapa del círculo.
+**Cabecera (una pantalla):** formato y resolución, duración y fotogramas, quién aparece, lista de objetos con dueño
+(de quién es, quién puede tocarlo y quién nunca), colores con su código, texto que se lee en pantalla con fotograma de
+entrada y de salida, y la lista de prohibiciones.
 
-### Cambio 3 — A Producción se le entrega solo lo que sirve para producir
+**Un bloque por tramo, siempre con los mismos campos y en este orden:**
 
-El paquete queda partido en dos. Todo sigue en la carpeta del proyecto; lo que cambia es qué se le entrega a quién.
-
-| Parte | Archivos | Para quién |
+| Campo | Qué dice | Hoy |
 |---|---|---|
-| **Entrega a Producción** | `receta.json` (ampliada), `voz_en.txt`, `direccion.md` (color con su porqué) | Producción. Es lo único que el Generador le anuncia y lo único que Producción tiene que leer |
-| **Lectura del dueño y del Motor** | `prompt.md`, `partitura_emocional.md` (generados) | El dueño revisa; el Motor cierra el texto |
-| **Control y cierre** | `partitura.json`, `subtitulos_es.txt`, `ficha_tecnica.md`, `licencias.md`, `costos.md` | Los controles automáticos y la puntuación final |
-| **Otros oficios** | `publicacion.md`, `00_brief.md` | Manager de redes; registro del porqué |
+| Etapa del círculo | Nombre original y qué pasa aquí, en una línea | Está |
+| Fotogramas | Inicio, fin y duración | Está |
+| Cómo empieza | Dónde está cada personaje (izquierda o derecha, de pie o sentado, altura en el cuadro), hacia dónde mira, qué tiene en cada mano; dónde está cada objeto | **Se deduce** |
+| Cómo termina | Lo mismo, al último fotograma. Tiene que coincidir con «cómo empieza» del tramo siguiente | **Se deduce** |
+| Acciones, una por renglón | Quién, qué hace, con qué pose o verbo del banco, en qué fotograma empieza y cuánto dura, y a qué línea de voz o a qué otra acción va atada | En prosa, sin fotograma |
+| Pose | Para cada acción: el nombre de la pose o verbo que ya existe, o «no existe: pedir al Creador» | **Se deduce** |
+| Voz | Número de línea, quién, fotograma de entrada, duración, estilo | Está |
+| Pausas | Silencio antes y después de cada línea y qué se ve mientras tanto | **Se deduce** |
+| Cámara | Dónde empieza, dónde termina, si se mueve y a qué velocidad | Corregido hoy, sin velocidad |
+| Fondo y luz | Qué escenario, qué tan oscuro al empezar y al terminar (en código de color o porcentaje), tamaño del círculo de luz si lo hay | En prosa |
+| Instrumentos en pantalla | Para el océano: dónde está en la regla el marcador de ellos y el del lápiz, al empezar y al terminar | En prosa |
+| Texto en pantalla | Qué rótulo, dónde, de qué fotograma a cuál | Sin fotograma |
+| Sonido | Un renglón por contacto: qué suena y en qué fotograma; qué hace la música | En parte |
+| Lo que no puede pasar aquí | Solo lo propio de este tramo (ej.: «Tin nunca toca el lápiz») | Disperso |
 
-El aviso del Generador a Producción nombra solo los tres archivos de la entrega, el commit y los tramos que cambiaron.
-Si Producción necesita abrir algo fuera de la entrega para poder producir, lo dice: eso significa que a la receta le
-falta un dato, y se le suma.
+**Al final, «Dudas ya resueltas»:** las preguntas que Producción hizo en piezas anteriores y su respuesta, para que no
+se repitan. Ejemplo real de esta pieza: «En la subida, ¿el lápiz va por delante o por detrás de ellos? Siempre por
+delante (menos hondo), y sale del cuadro por arriba».
 
-## 3. Qué no cambia
+**En cada versión nueva, arriba de todo:** «Qué cambió»: tramos y líneas tocados respecto de la versión anterior. Lo
+demás no hace falta volver a leerlo.
 
-- Ningún archivo se elimina. La partitura emocional, la ficha técnica, el brief y el reporte de publicación siguen
-  siendo obligatorios como hasta hoy.
+### 2.3 Cómo se sabe que la hoja alcanza
+
+Antes de entregar, el Generador pasa una revisión propia: para cada tramo, ¿se puede dibujar el primer y el último
+fotograma solo con lo escrito? ¿Cada acción tiene pose, fotograma y a qué va atada? Si una respuesta es «no», falta
+detalle y no se entrega. Un programa comprueba lo que se puede comprobar solo: que «cómo termina» de un tramo coincida
+con «cómo empieza» del siguiente, que ningún objeto cambie de mano sin una acción que lo diga y que toda pose nombrada
+exista en la hoja corta de Producción.
+
+## 3. El registro: prueba de que el video tiene base
+
+Sigue existiendo todo y sigue siendo obligatorio, pero Producción no lo lee ni se le anuncia. Queda en la carpeta del
+proyecto, en una subcarpeta aparte (`registro/`), para el dueño, el Motor, los controles y el Manager de redes.
+
+| Documento | Qué prueba o para qué sirve | Quién lo usa |
+|---|---|---|
+| `00_brief.md` | Estadísticas y demanda en que se basa; decisiones con su porqué | Dueño, Motor |
+| `partitura_emocional.md` y `partitura.json` | Qué emoción se busca en cada tramo y con qué fundamento | Dueño, director creativo, controles |
+| `ficha_tecnica.md` | Objetivos comerciales y rúbrica para puntuar el video terminado | Controles, al final |
+| `direccion.md` | El porqué del color, la cámara y los efectos | Los cinco oficios al firmar |
+| `prompt.md` | La pieza contada en prosa, para leerla de corrido | Dueño |
+| `subtitulos_es.txt` | El español, para el control de texto | Controles |
+| `publicacion.md` | Título, descripción y reporte de publicación | Manager de redes |
+| `costos.md`, `licencias.md` | Consumo y origen de cada recurso | Registro |
+
+Lo que de estos documentos **sí** hace falta para producir (un color, una cámara, un silencio) se copia a la hoja como
+instrucción, sin su porqué. `prompt.md`, la partitura en prosa y los subtítulos se arman por programa a partir de los
+datos, para que no puedan decir algo distinto de la hoja.
+
+## 4. Qué no cambia
+
+- Ningún documento se elimina ni deja de ser obligatorio; cambia quién lo lee.
 - El ciclo del texto: «en revisión» → el Motor cierra → «texto final» → recién entonces se pide la voz.
 - Las etapas del círculo con su nombre original y la regla del paso 8.
+- Las firmas de los cinco oficios y la puerta de presentación.
 - Quién hace qué: el Generador no produce ni presenta piezas; Producción no escribe texto.
 
-## 4. Desde cuándo y cuánto cuesta
+## 5. Desde cuándo y cuánto cuesta
 
-- **Desde la próxima pieza.** TIN-EN-L-002 no se rehace: ya tiene texto final y acciones.
-- **Costo:** trabajo del Generador sobre su programa, una sola vez, sin ayudantes y a 0 USD. No hay cifra medida
-  todavía; el Generador la estima antes de empezar y la informa.
-- **Medida de que sirvió:** en la pieza siguiente, Producción anota cuántas veces abrió un archivo fuera de la entrega
-  y cuántas cosas tuvo que deducir. Meta: cero y cero. Se compara además el costo en tokens de escribir las acciones
-  contra el de TIN-EN-L-002 (≈ 196 mil).
+- **Desde la próxima pieza.** TIN-EN-L-002 no se rehace.
+- **Costo:** trabajo del Generador sobre su programa, una sola vez, sin ayudantes y a 0 USD. No hay cifra medida; el
+  Generador la estima antes de empezar. La hoja será más larga de escribir que el prompt de hoy: ese costo sube en el
+  Generador para que baje en Producción, donde hoy está el gasto mayor (≈ 196 mil tokens en las acciones del océano).
+- **Medida de que sirvió, en la pieza siguiente:** cuántas veces Producción abrió algo fuera de la hoja, cuántas
+  preguntas tuvo que hacer, cuántas pasadas de corrección usó (hoy: 3 de 3) y cuántos tokens gastó en las acciones.
 
-## 5. Lo que el dueño tiene que decidir
+## 6. Lo que el dueño tiene que decidir
 
 1. **Si aprueba esta orden**, tal cual o con cambios.
-2. **Dónde vive el programa del Generador.** Hoy está en una carpeta temporal de su conversación, fuera del
-   repositorio; si se pierde, se pierde este cambio. El Motor recomienda guardarlo en `video-studio/herramientas/`.
-   Es un sí aparte.
+2. **Dónde vive el programa del Generador.** Hoy está en una carpeta temporal fuera del repositorio; el Motor
+   recomienda guardarlo en `video-studio/herramientas/`. Es un sí aparte.
 
-## 6. Dudas del Motor
+## 7. Dudas del Motor
 
-- Producción dijo que consulta `prompt.md` «cuando la receta no alcanza». Con posiciones y cámara en la receta no
-  debería hacer falta, pero no está probado: se sabrá en la pieza siguiente.
-- La lista de uso es lo que Producción recuerda, no una medición de qué archivos abrió.
+- La lista de lo que Producción usa es lo que Producción recuerda, no una medición.
+- Para nombrar poses, el Generador depende de que Producción mantenga al día su hoja corta de poses y verbos.
+- Los cinco oficios firman hoy leyendo `direccion.md`. Si al firmar les hace falta el porqué, lo leen en el registro;
+  no se copia a la hoja.
