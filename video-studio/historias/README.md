@@ -32,6 +32,5 @@ Nació de la crítica del dueño del 2026-12-11: el mayor fallo del estudio est�
 ## Pendiente
 
 - Estudiar, una por una, las referencias que el dueño pasó y dejar su ficha en `fuentes_y_recursos.md`.
-- Ubicar en el repositorio la investigación anterior sobre historias al estilo de los grandes estudios y unirla aquí.
-- Organización del equipo (los que investigan en un lugar y los que crean en otro): la investiga Producción por
-  pedido del dueño.
+- La investigación anterior (Disney, Pixar, cortos sin diálogo) está en `estudios/2026-12-06_oficio_de_la_emocion_animacion_y_accion.md` y `estudios/2026-12-06_gesticulacion_y_actuacion_de_personajes.md`: ya enlazada en el manual, sección 5b.
+- Organización del equipo: estudio de Producción en `estudios/2026-12-11_organizacion_del_equipo_para_escribir.md` (tres salas y mesa de crítica); espera la decisión del dueño.

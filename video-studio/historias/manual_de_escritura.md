@@ -119,10 +119,33 @@ fondo azul.
 8. ¿Pasa la prueba de interés? ¿Cada etapa del círculo se puede contar en una frase?
 9. Leído contra `expectativa_del_dueno.md`: ¿hay algo que él ya haya tenido que señalar antes?
 
+## 5b. Lo que ya se había investigado y nadie usaba al escribir (unido el 2026-12-11)
+
+El estudio `estudios/2026-12-06_oficio_de_la_emocion_animacion_y_accion.md` (sección 2 y sección 8) y
+`estudios/2026-12-06_gesticulacion_y_actuacion_de_personajes.md` son lectura obligatoria junto con este manual. De ahí
+salen cuatro reglas que se suman a las cinco capas:
+
+- **Haz que me importe (Stanton).** Antes de que pase nada, el público sabe qué quiere el personaje y qué pierde si
+  falla. Se escribe arriba de cada escena, en una frase.
+- **«2 + 2».** Al público se le dan el 2 y el 2, no el 4. En cada escena hay al menos una cosa que el público entiende
+  sola y nadie dice. La voz agrega el dato; no narra lo que se ve.
+- **La espina de «por eso».** Entre una acción y la siguiente tiene que caber «por eso». Si solo cabe «y luego», falta
+  la causa. La casualidad puede meter al personaje en un problema, nunca sacarlo.
+- **Un solo corazón.** La pieza entera se puede contar en una frase, con una sola relación en el centro.
+
+**Orden de escritura de cada escena** (formato del «guion de producción», propuesto por Producción en
+`estudios/2026-12-11_organizacion_del_equipo_para_escribir.md`, sección 6; contiene las cinco capas):
+1 el punto de la escena y qué debe sentir el público · 2 qué está en juego · 3 el lugar con nombre propio · 4 la
+acción plano por plano, una acción por plano, con sus seis tiempos y su «por eso» · 5 la manera de cada personaje ·
+6 lo que se ve en vez de decirse · 7 cámara, encuadre y sonido de cada contacto · 8 con qué se hace cada cosa.
+
+**Mesa de crítica:** un lector que no escribió el texto lo pasa por las diez preguntas de sí o no de ese estudio
+(sección 7). Pasa solo con todo en sí. Reemplaza a la lista de la sección 5 cuando la orden lo adopte.
+
 ## 6. Lo que este manual todavía no tiene
 
-- Fichas de estudio de cortos concretos de Disney y de Pixar, y de las referencias que pasó el dueño (qué lugar, qué
-  maneras, cómo ponen en escena cada etapa del círculo). Es lo siguiente a hacer.
+- El estudio del 6 de diciembre ya trae siete cortos casi sin diálogo como casos (su sección 4). Faltan las fichas de
+  las referencias que pasó el dueño (qué lugar, qué maneras, cómo ponen en escena cada etapa del círculo).
 - Las lecciones de Pixar in a Box no se leyeron enteras: se conoce su temario (personaje, estructura, lenguaje visual,
   gramática del cine, guion ilustrado), no su contenido.
 - Nada de esto está probado en una pieza. Se mide en la primera que pase por aquí.
