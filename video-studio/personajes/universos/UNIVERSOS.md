@@ -41,8 +41,8 @@ es como si tuvieran super poderes para esta en el espacio y al fonde del mar o d
 - Aplicado el 2026-12-11 al universo «espacio» de `universos.json`: fuera casco de burbuja, mochila de aire, antena y cinturón.
 - **La voz del espacio va sin radio** (orden del Motor, 2026-12-11): la radio era la del traje. Tin, la de origen sin filtro y con
   la misma energía; Tan, la de origen sin filtro y más pausada. En el espacio la voz deja de ser un cambio del universo.
-- **Pendiente del dueño (lo pregunta el Motor):** si las prendas de época o de ambientación (taparrabo, faldellín, túnica,
-  yelmo, capa) también se quitan. Hasta su respuesta, prehistoria, Egipto y Edad Media quedan como están y siguen siendo candidatos.
+- **Las prendas de época se quedan (dueño, 2026-12-11).** A la pregunta «¿Se quitan solo los trajes de protección, o también
+  las prendas de época?» respondió, textual: «2. Los trajes de protección». Taparrabo, faldellín, túnica, yelmo y capa no se tocan.
 - La biblioteca de `herramientas/fabrica.py` conserva las piezas `casco_burbuja`, `mochila` y `antena`; no se usan en Tin, Tan ni el rival.
 
 ## La regla
