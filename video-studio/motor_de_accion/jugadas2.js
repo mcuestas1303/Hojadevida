@@ -266,7 +266,7 @@ export function banco2(m, ids = ['tin', 'tan', 'duda']) {
         return { malla, o, visto: [] };
       });
       const conPapel = desdeEspacio ? ids : [q];          // en el espacio el borde de tijera lo llevan los tres (aviso del Creador: el cuerpo gris oscuro solo se separa del negro por ese borde)
-      if (papel) for (const id of conPapel) EXTRAS.push({ q: id, f0: desdeEspacio ? 0 : L + 1, f1: desdeEspacio || llega ? 1e9 : FIN, papel: true });
+      if (papel && TRAJE) for (const id of conPapel) EXTRAS.push({ q: id, f0: desdeEspacio ? 0 : L + 1, f1: desdeEspacio || llega ? 1e9 : FIN, papel: true });
       const LOG = Math.log(Math.pow(razon, escalas.length - 1) / finalTam);
       const avance = f => { const u = Math.min(1, Math.max(0, (f - S0) / (FIN - S0))); if (!ritmo) return u; const pts = [[0, 0], ...ritmo, [1, 1]]; for (let i = 1; i < pts.length; i++) if (u <= pts[i][0]) return pts[i - 1][1] + (pts[i][1] - pts[i - 1][1]) * (u - pts[i - 1][0]) / (pts[i][0] - pts[i - 1][0] || 1); return 1; };   // la última escala termina a 0,8 del tamaño base: se queda en pantalla
       const recorta = () => {
@@ -437,6 +437,7 @@ export function banco2(m, ids = ['tin', 'tan', 'duda']) {
   // el espacio sin viaje: telón negro detrás de todo y borde de tijera en los tres desde el fotograma 0
   // borde = el contorno blanco («borde de tijera»). Regla del dueño (2026-12-11): Tin y Tan sin trajes especiales; el contorno va apagado
   // y solo se enciende si la pieza trae `traje_autorizado` (lo comprueba el compilador). Sin borde queda solo el telón negro.
+  let TRAJE = false; const permitirTraje = v => { TRAJE = !!v; };          // el contorno del viaje al espacio corre bajo el mismo permiso (Motor, 2026-12-11)
   const espacio = (borde = false) => {
     const { THREE, escena } = m, negro = new THREE.Mesh(new THREE.PlaneGeometry(900, 900), new THREE.MeshBasicMaterial({ color: 0x000000, depthWrite: false })); negro.renderOrder = -30; negro.position.set(0, 60, -12); escena.add(negro);
     if (!borde) return;
@@ -536,5 +537,5 @@ export function banco2(m, ids = ['tin', 'tan', 'duda']) {
     for (let f = f0 + desfase + T / 2, i = 1; f <= f1; f += T / 2, i++) pose(q, [Math.round(f), i % 2 ? alto : a, 'io']);
     ultimo[q] = Math.max(ultimo[q], f1); fin = Math.max(fin, f1); registro.push({ accion: 'ciclo', q, id, f0, f1, periodo: T, amplitud: amp });
   };
-  return { G, Z2, coloca, fuera, jab, toque, agarra, ganchoAscendente, consecuencia, cerrar, plano, c, estados: est, lugar, ultimo, registro, avisos, MEDIDAS2, lapiz, relevo, salida, crece, lamina, gesto, espacio, estela, lapizSuelto, papel, pista, personajes, banco, ciclo, cruce };
+  return { G, Z2, coloca, fuera, jab, toque, agarra, ganchoAscendente, consecuencia, cerrar, plano, c, estados: est, lugar, ultimo, registro, avisos, MEDIDAS2, lapiz, relevo, salida, crece, lamina, gesto, espacio, permitirTraje, estela, lapizSuelto, papel, pista, personajes, banco, ciclo, cruce };
 }

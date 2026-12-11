@@ -428,6 +428,7 @@ export async function interpretar(m, PIEZA, { banco2, cargarBanco, cargarImagen,
   B.banco(await cargarBanco());
   const c = { m, B, G, Z2, lugar, ultimo, MEDIDAS2, Y: PIEZA.suelo_y ?? 0, escala: {}, alto: {}, img: {}, LAM: [], HOOK: [], res: {}, subePx: 0, poses: {}, modoEspera: new Map(), ausencias: [], conCamara: new Set(), escena: null, N: PIEZA.N, paradas: [], alCerrar: [], lapizEnMano: null, perezoso: PIEZA.omisiones !== false, trans: [], achatados: [], marcas: [], luz: null, fuera: new Set(), CADA: [], agua: null };
   await Promise.all(Object.entries(PIEZA.imagenes || {}).map(async ([n, ruta]) => { c.img[n] = await cargarImagen(ruta).catch(() => { console.error('GUION: no carga la imagen ' + ruta); return null; }); }));
+  B.permitirTraje(PIEZA.traje_autorizado);
   if (PIEZA.espacio || PIEZA.fondo_negro) B.espacio(!!(PIEZA.espacio && PIEZA.traje_autorizado));          // fondo_negro: solo el telón; espacio (telón + contorno) pide traje_autorizado
   c.Z = id => { if (id && typeof id === 'object') { const { base, ...cambios } = id; return base ? { ...c.Z(base), ...cambios } : id; } const z = c.poses[id] || Z2[id]; if (!z) throw new Error('GUION POR ACCIONES: no existe la pose «' + id + '»'); return z; };
   c.F = v => { if (typeof v === 'number') return v; const r = c.res[v.ref]; if (!r || r[v.campo] == null) throw new Error(`GUION POR ACCIONES: la acción «${v.ref}» no dio «${v.campo}»`); const f = r[v.campo] + (v.mas || 0); return v.par ? f + (f % 2) : f; };
