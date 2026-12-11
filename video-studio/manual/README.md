@@ -35,6 +35,7 @@ de su oficio antes de trabajar; nadie trabaja de memoria.
 | 15 | [Manual de emociones](15_manual_de_emociones.md): catálogo único de 38 emociones (E01–E38) y una ficha por emoción con sus palancas de guion, voz, música, imagen, montaje y gesto, dosis, pago y salvedades por formato; conflictos sin resolver e hipótesis sin probar | todos; director creativo primero |
 | 16 | [Bancos de emoción](16_bancos_de_emocion.md): diseño de los bancos de voz, música y efectos, y expresión y pose, con ficha, medida y firma; primera tanda para el largo de Tin & Tan | sonido, animación, Creador de personajes, director creativo |
 | 17 | [Capacitación por oficio](17_capacitacion_por_oficio.md): qué debe saber, leer y firmar cada oficio para provocar emoción, con texto propuesto para cada agente y un ejercicio sin costo | todos |
+| 18 | [Física básica de las acciones](18_fisica_basica_de_las_acciones.md): las leyes que actúan en toda acción, cuánto tarda una caída, la ficha de seis tiempos y ejemplos resueltos (tirarse al agua, objeto que cae, posarse, codazo, lanzar), con fuentes | animación, Generador, Producción, Motor |
 
 ## El equipo
 
