@@ -107,14 +107,14 @@ mira a Tan y vuelve a mirar abajo. La sonrisa se le va achicando.
 
 - **Tin, de bomba.** Retrocede tres pasos, corre, salta desde el borde abrazado a las rodillas y con los ojos
   cerrados. Columna de agua que sube más alto que el farol; cuando cae, moja la piedra y salpica el mapa.
-- **Tan, de pie.** Sacude el mapa, lo dobla en cuatro y lo engancha en la argolla. Mira la escala del muro, calcula,
+- **Tan, de pie.** Sacude el mapa, lo dobla en cuatro y se lo guarda (lo va a necesitar abajo). Mira la escala del muro, calcula,
   toma aire, se tapa la nariz y da un paso al vacío: entra recta, con los brazos pegados, casi sin salpicar. **Entra
   como entró su lápiz.**
 
 **Qué se mira:** primero Tin, después Tan; nunca los dos a la vez. La cámara baja con Tan y cruza la línea del agua.
 
 **Siembra para más adelante:** el lápiz aparecerá en el fondo «standing straight up» (línea 11), parado igual que
-entró Tan. Y el mapa queda arriba, enganchado y mojado: es lo que Tin verá «from here» en la última línea.
+entró Tan. Y el muro con su escala sigue bajando: es la regla de toda la pieza (ver `2026-12-11_historia_oceano_pasos_4_a_8.md`).
 
 ## Cámara y sonido
 
