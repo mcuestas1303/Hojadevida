@@ -4,3 +4,5 @@ numpy==2.5.4
 pillow==12.3.0
 spylls==0.1.7          # corrector ortográfico (herramientas/instalar_corrector.sh baja los diccionarios)
 sherpa-onnx==2.0.3     # «oído»: reconocedor de voz sin conexión (herramientas/instalar_oido.sh baja el modelo)
+mediapipe==1.3.0       # esqueleto de un cuerpo en un video (herramientas/extraer_esqueleto.py); el modelo pose_landmarker_heavy.task va en ~/.cache/mediapipe
+opencv-contrib-python==5.1.0.95   # lo trae mediapipe; lee los fotogramas del video
