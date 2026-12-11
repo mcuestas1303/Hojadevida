@@ -110,3 +110,13 @@ cuerpos tienden a perder su forma eso tambien se debe cuidar».
 - El aspecto aprobado es el de base: sin traje, sin halo, lápiz y cuerpos con el grosor de su ficha.
 - Lo que Producción marcó como corto (gesto del pie, lápiz en alto, cara de Tin, sin voz ni sonido) no fue objetado
   por el dueño; sigue siendo deuda del equipo, no algo ya resuelto.
+
+## 2026-12-11 · Un personaje de aspecto real no puede verse falso
+
+Sobre el baile del personaje «M» hecho con el modelo barato de movimiento: «Se perdió demasiado de mi cara en varios
+puntos no me parezco complementa el sheet que tenias porque no me gusta» y «y se bastante fake se nota que es ia es
+algo que no deberia pasar».
+
+- En un personaje de aspecto real, el parecido de la cara se sostiene en todo el video o la pieza no sirve.
+- Que «se note que es IA» es motivo de rechazo. Se juzga antes de presentarlo, mirando la cara en los momentos de giro.
+- Antes de pagar un video de movimiento, la hoja del personaje tiene cara en varias vistas y cuerpo limpio.
