@@ -190,3 +190,14 @@ sobre fondo liso para componer el escenario por código.
 - Un personaje de aspecto real generado con IA puede necesitar la etiqueta de IA de la plataforma.
 - Para el próximo recurso de este tipo: decidir antes de generar si el escenario será propio, porque cambiarlo después
   cuesta otra pasada.
+
+### El modelo barato con una guía humana generada (medido el 2026-12-11, personaje «M»)
+
+- **Aceptó como guía un video generado con figura humana** (el de Spike), aunque había rechazado al animal. 23 créditos
+  reales por ≈ 14 s; unos 9 minutos.
+- **Copia el movimiento segundo a segundo y no arrastra accesorios de la imagen que no correspondían.**
+- **No conserva el escenario del video guía aunque se le pida usar el fondo del video:** lo reinterpreta (salió un
+  escenario oscuro inventado). Tampoco conserva los cortes de cámara: entrega una sola toma continua.
+- Puede cambiar la complexión del personaje respecto de su ficha y perder detalles finos del vestuario.
+- **Regla de elección:** si lo que se quiere es el mismo escenario de la referencia, va el modelo caro (98 créditos los
+  14 s); si alcanza con el movimiento en un escenario cualquiera o en el fondo de la imagen, va el barato (23).
