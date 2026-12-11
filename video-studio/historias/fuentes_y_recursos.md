@@ -117,3 +117,22 @@ Lo aprendido hasta ahora, sin gastar créditos:
 - Los rechazos no cobraron.
 - Por código no se puede hacer con un personaje fotorrealista como Spike.
 - Antes de cotizar: medir la duración del recorte y mirar si el que se mueve en la referencia es una persona.
+
+## 7. Regla de costo: primero lo gratuito, Higgsfield solo para lo que nada más hace (dueño, 2026-12-11)
+
+«La variante gratuita la veo también para combinar trabajo fuera de las herramientas para abaratar y luego usar
+higgsfield por ejemplo».
+
+Cada recurso se parte en pasos, y cada paso va a la herramienta más barata que lo hace bien:
+
+| Paso | Dónde se hace | Costo |
+|---|---|---|
+| Bajar, medir cortes, recortar y limpiar la referencia | Local (ffmpeg) | 0 |
+| Preparar la imagen del personaje (pose, encuadre, que se vea lo que no debe cambiar) | Local o banco de imágenes ya aprobadas | 0 |
+| Fondos, piezas y personajes de palitos | Motor por código | 0 |
+| **Lo que solo hace un modelo generativo** (mover a un personaje fotorrealista, por ejemplo) | Higgsfield | Créditos, con el sí del dueño |
+| Unir tomas, poner audio, subtítulos, cambiar o componer el fondo, corregir color | Local (ffmpeg, `postpro.py`) | 0 |
+
+Antes de cotizar se pregunta: **¿qué parte de esto se puede dejar hecha gratis para que el modelo trabaje menos
+segundos o menos intentos?** Sin probar todavía: sacar el esqueleto del movimiento en local, y generar el personaje
+sobre fondo liso para componer el escenario por código.
