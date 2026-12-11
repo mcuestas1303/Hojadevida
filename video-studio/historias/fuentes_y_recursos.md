@@ -46,3 +46,47 @@ Una ficha por corto o video estudiado, de una pantalla:
 - Qué se puede tomar para nuestras piezas y con qué recurso.
 
 No se copian fotogramas ni videos de terceros al repositorio: solo la ficha escrita.
+
+## 5. Referencias que pasó el dueño (lista de Keter, 2026-12-11)
+
+Solo enlaces y notas. Las frases entre comillas son del dueño; lo demás es resumen de Keter. Keter probó los enlaces
+al registrarlos, no hoy. El Motor no los abrió todavía: las fichas de la sección 4 están por hacer.
+
+**Con historia**
+
+| Referencia | Qué es | Qué dijo el dueño |
+|---|---|---|
+| pabuanimation · https://www.instagram.com/p/Dgvco-3TACR/ | Personaje de cabeza redonda y cara mínima sobre fondos pintados y detallados | «Storys?» (sin aclarar) |
+| akisa_studio · https://www.instagram.com/p/DfldB9DC3JD/ | Corto 3D de un hombre contra robots, con unas 15 tomas; hecho con un modelo de video | «Que buena idea para tin y tan […] no hay sangre solo explosiones en alguna escena podria quedar desarmado pero luego se muestra como se vuelve a armar» |
+| kevin.le128 · https://www.instagram.com/p/DeLWBrjlk5s/ | Una mano real dibuja; el personaje camina dentro del dibujo, cruza una puerta y sale volando | «Otro ejemplo y referencia para tin y tan» |
+| goro.fujita · https://www.instagram.com/p/DgVPOd-B3zx/ | Un gato de garabato de tinta metido en fotos y videos reales | Sin nota |
+| segmentzerostories · https://www.instagram.com/p/DggY4khqsmL/ | Cortos 3D hechos con código; personaje de palitos con volumen | «No seria mala idea darle cuerpo a tin y tan» |
+| ninodirector · https://www.instagram.com/p/Df0x4Fis7R2/ | Microdramas hechos con un generador de video | Sin nota |
+
+**La vara de calidad**
+
+| Referencia | Qué es | Qué dijo el dueño |
+|---|---|---|
+| godofprompt · https://www.instagram.com/p/Dgvp7m8EeO5/ | Mundo 3D hecho con código | «Por cosas como estas te he criticado las animaciones porq el nivel q ya tenes no es el que me has estado mostrando» |
+| artem.novitckii · https://www.instagram.com/p/DgiIYlzAJ4d/ | Una misma escena en seis estilos hechos con código | Sin nota; llegó junto con la crítica |
+
+**Lugar y estilo**
+
+| Referencia | Qué dijo el dueño |
+|---|---|
+| sam.john.creates · https://www.instagram.com/p/Df2LedmCsjm/ | «combina el cartón de tin tan con escenarios reales» |
+| ai.withphil · https://www.instagram.com/p/DfroHrACLMz/ | «algunas animaciones no aplican pata tin y tan porq son de palitos pero si aplica para el fondo y el entorno» |
+| ai.withphil · https://www.instagram.com/p/DgkCXJVCNOF/ | «Mas estilos» |
+
+El método de historia (círculo de ocho pasos) ya está en `comercial/2026-12-10_metodo_circulo_de_historias.md`. Keter
+tiene la lista completa. **No mandó ninguna referencia de Disney, de Pixar ni de tendencias de YouTube:** para eso se
+usan los siete cortos del estudio del 6 de diciembre y los barridos.
+
+### Lo que estas referencias dicen juntas (lectura del Motor, sin haberlas visto)
+
+1. **El lugar es rico y el personaje es simple.** En casi todas, un personaje de trazo mínimo vive en un mundo
+   detallado, pintado, real o en 3D. Es lo contrario de lo que venimos haciendo: personaje simple sobre fondo simple.
+2. **Varias mezclan dibujo con imagen real**, y el dueño lo pidió dos veces con sus palabras.
+3. **La vara de calidad son mundos en 3D hechos con código y cortos hechos con modelos de video.** Nuestra línea de
+   hoy dibuja en 2D por código. Qué parte de ese nivel se alcanza con 2D, cuál pide 3D por código (0 USD) y cuál pide
+   generar con créditos es una decisión de costo que se le lleva al dueño; no la decide el creativo.
