@@ -10,7 +10,7 @@
   {"verbo": "senalar", "quien": "tin", "en": "voz:1@from"},
   {"verbo": "mover", "quien": "tin", "en": "voz:1.fin-22", "a": [-1.95, 0], "dura": 12},
   {"verbo": "marca", "nombre": "codazo", "desde": "voz:1.fin-10", "hasta": "tramo:t02"},
-  {"verbo": "lapiz_cae", "quien": "tan", "suelta": "voz:1.fin-10", "agua": "tramo:t02", "recoge": "tramo:t08+10", "x": 0.4, "claves": [["voz:2", 40, -2.0], ["voz:2.fin", 120, null], ["voz:3", 500, null], ["voz:5", 1800, null], ["tramo:t05", 4060, -5], ["voz:7+10", 4080, -0.4], ["voz:8", 4300, -0.9], ["voz:8.fin", 5200, -5.5], ["tramo:t06", 6500, null], ["voz:10.fin", 9000, null], ["voz:11-90", 10935, -7], ["voz:11-20", 10935, -0.19], ["voz:15.fin", 10935, null], ["tramo:t10-35", 200, null], ["tramo:t10", 0, null], ["tramo:t10+30", 0, -5], ["tramo:t10+90", 0, -0.3], ["pieza.fin-6", 0, 3.6]]},
+  {"verbo": "lapiz_cae", "quien": "tan", "suelta": "voz:1.fin-10", "agua": "tramo:t02", "recoge": "tramo:t08+10", "x": 0.4, "claves": [["voz:2", 40, -2.0], ["voz:2.fin", 120, null], ["voz:3", 500, null], ["voz:5", 1800, null], ["tramo:t05", 4060, -5], ["voz:7+10", 4080, -0.4], ["voz:8", 4300, -0.9], ["voz:8.fin", 5200, -5.5], ["tramo:t06", 6500, null], ["voz:10.fin", 9000, null], ["voz:11-90", 10935, -7], ["voz:11-20", 10935, -0.19], ["voz:15.fin", 10935, null], ["tramo:t10-35", 200, null], ["tramo:t10", 0, null], ["voz:16.fin", 0, -5], ["voz:16.fin+30", 0, -0.3], ["pieza.fin-6", 0, 3.6]]},
   {"verbo": "pose", "quien": "tan", "en": "voz:1.fin-4", "pose": "GES-tan-E05-5", "transicion": 6}
  ]
 }

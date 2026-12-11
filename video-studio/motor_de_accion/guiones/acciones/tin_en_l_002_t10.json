@@ -1,15 +1,18 @@
 {
- "id": "t10", "dura_f": 207, "sujeto_pct": 50,
+ "id": "t10", "voz": [16], "antes_f": 30, "dura_f": 207, "sujeto_pct": 50,
  "acciones": [
   {"verbo": "marca", "nombre": "paso_8", "desde": "escena", "hasta": "pieza.fin"},
   {"verbo": "profundidad", "en": "escena", "hasta": "pieza.fin", "metros": 0},
   {"verbo": "pose", "quien": "tan", "en": "escena+6", "pose": "POS-espera-2"},
-  {"verbo": "pose", "quien": "tin", "en": "escena+10", "pose": "GES-tin-E08-4"},
-  {"verbo": "mirar", "quien": "tin", "en": "escena+40", "hacia": "abajo", "pose": "GES-tin-E08-4"},
-  {"verbo": "mover", "quien": "tin", "en": "escena+56", "a": [-1.95, 0], "dura": 20},
-  {"verbo": "marca", "nombre": "pasa_la_hoja", "desde": "escena+70", "hasta": "escena+90"},
-  {"verbo": "marca", "nombre": "lapiz_sale_del_agua", "desde": "escena+90", "hasta": "pieza.fin"},
-  {"verbo": "pose", "quien": "tin", "en": "escena+102", "pose": "POS-sigue-lapiz", "transicion": 10},
-  {"verbo": "pose", "quien": "tan", "en": "escena+106", "pose": "POS-sigue-lapiz", "transicion": 10}
+  {"verbo": "pose", "quien": "tin", "en": "escena+4", "pose": "GES-tin-E08-4"},
+  {"verbo": "marca", "nombre": "visera_baja", "desde": "voz:16-15", "hasta": "voz:16"},
+  {"verbo": "pose", "quien": "tin", "en": "voz:16-15", "pose": "GES-tin-E02-4", "transicion": 10},
+  {"verbo": "mirar", "quien": "tin", "en": "voz:16+30", "hacia": "abajo", "pose": "GES-tin-E08-4"},
+  {"verbo": "marca", "nombre": "se_sienta", "desde": "voz:16.fin", "hasta": "voz:16.fin+20"},
+  {"verbo": "mover", "quien": "tin", "en": "voz:16.fin", "a": [-1.95, 0], "dura": 20},
+  {"verbo": "marca", "nombre": "pasa_la_hoja", "desde": "voz:16.fin+10", "hasta": "voz:16.fin+30"},
+  {"verbo": "marca", "nombre": "lapiz_sale_del_agua", "desde": "voz:16.fin+30", "hasta": "pieza.fin"},
+  {"verbo": "pose", "quien": "tin", "en": "voz:16.fin+38", "pose": "POS-sigue-lapiz", "transicion": 10},
+  {"verbo": "pose", "quien": "tan", "en": "voz:16.fin+42", "pose": "POS-sigue-lapiz", "transicion": 10}
  ]
 }
