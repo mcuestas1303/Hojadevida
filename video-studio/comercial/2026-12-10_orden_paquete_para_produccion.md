@@ -215,6 +215,26 @@ porque la lista de posturas faltantes queda hecha en el mismo paso./ hagamos est
 - Las otras conexiones que Producción le listó al dueño (referencias como vara escrita, animación con sonido,
   continuidad antes de la animática, registro de fallos al abrir cada pieza) no están ordenadas todavía.
 
+## 6f. La ficha de seis tiempos es el formato de cada acción (v1.5, 2026-12-11)
+
+Dueño, textual (relatado por Producción): «La idea es que la descripción sea lo suficientemente detallada de manera que
+no exista duda al producir […] Yo ya sé que si me tiro al agua hay diferentes posturas para tirarse, pero eso ya lo
+deberías saber; si no lo sabés necesito que busquemos una fuente donde sepas lo básico de qué sucede si vas a realizar
+algún tipo de acción bajo las leyes físicas, además de todas las leyes que influyen en esta».
+
+Decisión del Motor: la fuente es `video-studio/manual/18_fisica_basica_de_las_acciones.md` (lo escribió Producción, con
+sus fuentes y lo que es regla de oficio marcado como tal). Cada acción de la hoja se escribe con su **ficha de seis
+tiempos**, que reemplaza a los cinco datos de la sección 6c (son los mismos más el contacto):
+
+1. Apoyo antes · 2. Anticipación · 3. Acción · 4. Contacto · 5. Consecuencia en el medio · 6. Recuperación y reacción.
+
+- El director de animación lee como obligatorio el capítulo 18 y `metodo/inventario_de_produccion.md`.
+- La manera de hacer una acción dice el carácter: Tin y Tan no se tiran al agua igual. La hoja dice cuál manera usa
+  cada uno y por qué se nota en el cuerpo, no en una explicación.
+- El inventario mostró que el motor tiene 24 efectos (gota, polvo, onda, humo…) y ninguna acción los usa. La
+  consecuencia en el medio se escribe nombrando el efecto que ya existe; si no existe, «no existe: pedir».
+- Límite anotado por Producción: el capítulo se armó con temarios y resúmenes de las fuentes, no con su lectura entera.
+
 ## 7. Dudas del Motor
 
 - La lista de lo que Producción usa es lo que Producción recuerda, no una medición.
