@@ -125,6 +125,24 @@ datos, para que no puedan decir algo distinto de la hoja.
 2. **Dónde vive el programa del Generador.** Hoy está en una carpeta temporal fuera del repositorio; el Motor
    recomienda guardarlo en `video-studio/herramientas/`. Es un sí aparte.
 
+## 6b. Ajustes técnicos del Motor (v1.1, 2026-12-10), a partir de la lectura del Generador
+
+No cambian lo aprobado por el dueño; cambian cómo se cumple. Mandan sobre las secciones 2 y 3 donde difieran.
+
+- **A · No se crea la carpeta `registro/`.** El registro es `02_prompt/`, que queda donde está y con sus nombres
+  (trece programas y el CLAUDE.md del proyecto la nombran). La hoja vive en la raíz del proyecto:
+  `hoja_de_produccion.md`, `receta.json` (ya está ahí) y `voz_en.txt`. Producción lee solo la raíz; `02_prompt/` no se
+  le anuncia.
+- **B · Manda el ancla, no el fotograma.** Cada acción, rótulo y sonido lleva su ancla (a qué línea de voz o a qué
+  otra acción va atada) como dato que manda, y al lado el fotograma calculado por programa y marcado «estimado». Cuando
+  Producción mide la toma real, la hoja se recalcula sola. Nadie escribe fotogramas a mano.
+- **D · A `receta.json` se le agregan campos; no se le quita ninguno** sin acuerdo de Producción.
+- **Poses:** donde Producción no tenga un nombre de pose, la hoja escribe el verbo y «pose: la del verbo». No se
+  inventa ningún nombre.
+- **Costo estimado por el Generador (no medido):** ≈ 80 a 120 mil tokens, una sola vez; después, ≈ 30 a 40 % más de
+  escritura suya por pieza (hipótesis).
+- **Pendiente del dueño:** que el programa del Generador y su control automático vivan en `video-studio/herramientas/`.
+
 ## 7. Dudas del Motor
 
 - La lista de lo que Producción usa es lo que Producción recuerda, no una medición.
