@@ -3,6 +3,22 @@
 Lo que el creativo lee antes de escribir una historia para cualquier canal del estudio. Lo mantiene el Motor.
 Nació de la crítica del dueño del 2026-12-11: el mayor fallo del estudio está en cómo se escribe, no en la herramienta.
 
+## Qué es (corregido el 2026-12-11 con el dueño)
+
+**No es un nodo que se lee: es una función que entrega.** Su único producto es **una historia buena, escrita
+correctamente, lista para que el Generador la procese**. Los archivos de esta carpeta son su material, no su resultado.
+
+| Parte | Qué hace |
+|---|---|
+| 1. Entradas | Recibe estadísticas, tendencias, hechos comprobados y las referencias del dueño ya estudiadas |
+| 2. Integración | **Une todo eso en una sola historia**, sobre el círculo de ocho pasos, escrita en cinco capas. No es saber las reglas: es que la historia salga con todo adentro |
+| 3. Recursos | Sabe qué existe, pide lo que falta y lo hace crear si hace falta |
+| 4. Juicio | Antes de pasarla, compara la historia contra la expectativa del dueño y sus referencias. Lo que falla vuelve a la parte 2 y queda anotado para la pieza siguiente |
+
+**Entrega:** la historia entera en un solo texto, sin huecos que el Generador o Producción tengan que inventar.
+**Medida de éxito:** que el prompt que sale de ella supere la expectativa del dueño. Si no la supera, falló el
+sub-cerebro, no la herramienta.
+
 | Archivo | Para qué | Cuándo se lee |
 |---|---|---|
 | `expectativa_del_dueno.md` | Lo que el dueño espera de una historia, con sus palabras | Siempre, antes de escribir |
