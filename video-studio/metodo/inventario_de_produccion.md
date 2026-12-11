@@ -6,7 +6,7 @@ aquí, o dice «no existe: pedir» con su tipo (verbo, pose, superficie, partíc
 acción cumple están en `metodo/2_produccion_audiovisual.md`, sección 0e, y la física de cada acción (ficha de seis
 tiempos y ejemplos) en `manual/18_fisica_basica_de_las_acciones.md`.
 
-Resumen: 36 verbos · 45 poses · 24 efectos del motor · 3 entornos · 18 cosas que NO existen todavía.
+Resumen: 38 verbos · 45 poses · 24 efectos del motor · 3 entornos · 18 cosas que NO existen todavía.
 
 ## 1. Lo que NO existe todavía (leer primero)
 
@@ -68,7 +68,9 @@ Si una acción necesita algo de esta lista, no se escribe como si existiera: se 
 | `arrodillarse` | quien, en | — |
 | `doblar_hoja` | en | quien, dura, xs |
 | `marca` | nombre, desde | hasta |
-| `agua` | — | nivel, orilla_x, cielo, agua_arriba, agua_medio, agua_fondo, tierra, lugar, metro |
+| `lleva_lapiz` | quien, desde, hasta | — |
+| `cable` | — | toques, toque_x, luz, destello, cielo, hondo |
+| `agua` | — | nivel, orilla_x, cielo, agua_arriba, agua_medio, agua_fondo, tierra, lugar, metro, hora, farol_x, farol_z, farol_alto, argolla_x, caja_x |
 | `salpicar` | en, x | fuerza, ancho |
 | `lapiz_cae` | quien, suelta, agua, claves | recoge, x, y_agua, largo, de_arriba, achica |
 | `profundidad` | en, metros | quieto, hasta |

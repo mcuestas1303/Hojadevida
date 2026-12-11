@@ -1,0 +1,69 @@
+# Prueba de alineación · «Tin espera el internet» · lo que hizo Producción
+
+**Qué es:** la escena que el dueño pidió el 2026-12-11 («otra escena usando todo el método […] solo quiero ver si
+estamos alineados»). El texto es del Motor: `historias/pruebas/2026-12-11_escena_internet_bajo_el_mar.md`.
+Es una prueba, no una pieza del canal: no pasa por la puerta de presentación ni lleva firmas, voz ni sonido.
+
+**Costo:** 0 USD, 0 créditos, sin descargas, sin Creador. Una muestra de 12 fotogramas, una pintada de 570 y tres
+repintadas por tramos (plano 3 y plano 5) para corregir un error mío. Tokens: ≈ 95 mil estimados; el tope del Motor era
+70 mil y lo pasé por esas correcciones.
+
+## 1. Lectura antes de dibujar
+
+No hubo que inventar historia, lugar ni causa. El texto trae qué quiere cada uno, el lugar con sus tres detalles,
+los seis tiempos del toque y una línea de medidas por plano. Con eso se pudo construir sin preguntar.
+
+Respuesta a la duda del Motor: `GES-tin-E14-2-erguido-levanta` **sirve de pie**.
+
+## 2. Lo que se construyó en el motor
+
+| Qué | Dónde |
+|---|---|
+| Espigón al anochecer: cielo oscuro con estrellas, puerto apagado, piedra y agua de noche | `agua`, opción `hora: "anochecer"` |
+| Farol encendido: halo, cono de luz y canto de la piedra iluminado; farol, argolla y caja movibles | `agua`, opciones `farol_x`, `farol_z`, `farol_alto`, `argolla_x`, `caja_x` |
+| Caja de hierro con tapa oxidada | `objetosEspigon` |
+| Cable sobre la piedra y por el muro, onda del toque, punto de luz que viaja, destello del farol, punto que cruza el cielo | verbo nuevo `cable` |
+| Lápiz en la mano sin la firma del bumerán (escena suelta) | verbo nuevo `lleva_lapiz` |
+
+Guion: `motor_de_accion/guiones/acciones/prueba_internet.pieza.json` y `prueba_internet_e1.json`.
+
+## 3. Lo que tuve que inventar (medidas menores)
+
+1. **El toque del pie.** No existe una pose de «tocar con la punta del pie» y el verbo `tocar` es de personaje a
+   personaje. Tan pasa el peso de una pierna a la otra dos veces (`POS-espera-1` ↔ `POS-espera-2`) sobre el punto
+   donde el cable cede. La causa y la consecuencia se dibujan; el cuerpo es aproximado.
+2. **Dónde va el farol.** El texto pone a Tin «bajo el farol»; ahí el poste le tapaba el cuerpo. Quedó a la
+   izquierda de Tan y más bajo (2,35 de alto) para que la lámpara entre en cuadro.
+3. **Filo claro del cable.** Negro y fino sobre piedra de noche no se veía; lleva un filo gris.
+4. **Cuánto cede el cable** (3 cm), alto de la onda (4 cm) y ancho (14 cm).
+5. **Tamaño del destello:** el halo crece casi al triple en 6 fotogramas.
+6. **Recorrido de la luz:** aparece a 5 m de hondo, llega a la superficie al volver arriba, 8 fotogramas por el muro
+   y 7 por la piedra hasta la caja.
+7. **Plano 2:** la cámara se acerca un poco (de 38 a 44) para que se lea el pie. El texto pide «qué se mira: el pie
+   de Tan» sin decir cómo.
+8. **Plano 3 y plano 5 sin desplazamiento.** Tin no da el paso hacia el borde ni se corre al saltar atrás: el verbo
+   `mover` deja al personaje hundido al llegar si no se le da `pose_al_llegar`. Salta en el sitio.
+9. **Altura y recorrido del punto del cielo.**
+10. **Colores de la noche** (cielo, agua, piedra): los de la paleta de noche del canal, a ojo.
+
+## 4. En qué quedó por debajo de lo escrito
+
+- **«Dos segundos de negro» no caben** junto con «la cámara baja 1 m cada 0,6 s» y «la luz aparece en el 13,0»:
+  quedó cerca de 1,2 s. Las tres medidas no cierran entre sí; conviene que el texto elija dos.
+- **El toque del pie** es un cambio de peso, no una punta de pie que baja (ver punto 1).
+- **Tin no está «bajo el farol»**; está en la punta, con el farol detrás de Tan.
+- **La cara de Tin** casi no cambia: el motor tiene pocas caras y la escena se apoya en el cuerpo.
+- **Sin voz ni sonido.** La línea de Tin y las del narrador van como subtítulo en español.
+- **El punto de luz del cielo** es chico; en celular puede perderse.
+
+## 5. Sugerencias para el método
+
+- Cuando un plano trae tres medidas de tiempo, sumarlas antes de entregarlo.
+- Falta en el banco un gesto de **pie que toca algo en el suelo**. Si el canal va a usarlo, es un pedido al Creador.
+- «Bajo el farol», «al pie de», «pegado a»: decir también de qué lado, para que el objeto no tape al personaje.
+
+## 6. Error mío y su causa
+
+La primera pintada dejó a Tin achaparrado en el plano 3 y al final. Dos causas: `mirar` sin `pose` usa la postura de
+vuelo, y `mover` sin `pose_al_llegar` deja al personaje hundido. La muestra de 12 fotogramas ya lo mostraba y no lo
+vi. Queda para el control previo: toda acción `mirar` y `mover` debe traer su pose, y el compilador debería avisarlo.

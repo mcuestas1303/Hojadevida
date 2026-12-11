@@ -146,7 +146,13 @@ export const VERBOS = {
   // claves: [[cuándo, metros, y], …]: su profundidad (para la regla) y su altura dibujada desde el suelo; y = null: no se dibuja hasta la clave siguiente.
   // `recoge`: `quien` lo vuelve a tener en la mano desde ahí (hasta la firma de salida). Deja `medidas.lapiz_cae` (metros por fotograma).
   // ---- agua con orilla (agua.js; física en manual/18). Va ANTES de lo que cae o se tira. `nivel`: superficie medida desde el suelo; `orilla_x`: canto de la orilla
-  agua: { opc: ['nivel', 'orilla_x', 'cielo', 'agua_arriba', 'agua_medio', 'agua_fondo', 'tierra', 'lugar', 'metro'],
+  lleva_lapiz: { pide: ['quien', 'desde', 'hasta'], quienes: ['quien'],          // el lápiz en la mano sin firma (escena suelta): fotogramas de la pieza
+    hace: (c, a) => { c.B.lapiz(a.quien, 'aF', a.desde, a.hasta); } },
+  // cable del espigón: sale de la caja, cruza la piedra y baja por el muro junto a la escala. Fotogramas de la pieza (números).
+  // toques: [f, …] en toque_x (la piedra cede un dedo y una onda corre al borde en 12 f) · luz: [[f, tramo 0..3], …] punto de luz que viaja (0 hondo → 1 superficie → 2 canto → 3 caja) · destello: f (6 f) · cielo: [[f0, f1], …] punto que cruza el cielo
+  cable: { opc: ['toques', 'toque_x', 'luz', 'destello', 'cielo', 'hondo'],
+    hace: (c, a) => { cableEspigon(c, a); } },
+  agua: { opc: ['nivel', 'orilla_x', 'cielo', 'agua_arriba', 'agua_medio', 'agua_fondo', 'tierra', 'lugar', 'metro', 'hora', 'farol_x', 'farol_z', 'farol_alto', 'argolla_x', 'caja_x'],
     hace: (c, a) => { if (c.agua) throw new Error('GUION POR ACCIONES: «agua» va una sola vez por pieza'); c.agua = crearAgua(c, a); } },
   salpicar: { pide: ['en', 'x'], opc: ['fuerza', 'ancho'], anclas: ['en'],          // fuerza: 0,35 un objeto chico · 1 clavado limpio · 1,5 de pie · 2 bomba (manual/18, 5.1)
     hace: (c, a) => { if (!c.agua) throw new Error('GUION POR ACCIONES: «salpicar» sin «agua» antes'); c.agua.salpica(c.F(a.en), a.x, a.fuerza ?? 1, a.ancho ?? 0.1); } },
@@ -196,6 +202,25 @@ function descenso(c, a) { const { B, G, lugar, m } = c, N = c.N, ps_ = [...c.par
   c.HOOK.push([N - 1, () => { (window.MEDIDAS = window.MEDIDAS || {}).descenso = { unidad: 'm', fondo_m: Math.max(...ps_.map(p => p.metros)), paradas: ps_.map(p => ({ escena: p.escena, metros: p.metros, f0: p.f0, f1: p.f1 })), viajes: viajes.map(v => ({ f0: v[0], f1: v[1], de_m: v[2], a_m: v[3] })), metros, luz: luces }; }]);
 }
 
+function cableEspigon(c, a) { const A = c.agua, E = A && A.esp; if (!E || E.cajaX == null) throw new Error('GUION POR ACCIONES: «cable» pide antes «agua» con lugar espigon y caja_x');
+  const { THREE, escena, lienzo } = c.m, Y = c.Y, OX = A.orilla_x, Z = A.ZF + 0.16, CX = OX - 0.2, CY = Y + 0.035, G = 0.026, N = 90, X0 = E.cajaX, HONDO = a.hondo ?? 7;
+  const mat = new THREE.MeshBasicMaterial({ color: '#08090B', toneMapped: false, fog: false, depthTest: false, side: THREE.DoubleSide });
+  const gh = new THREE.BufferGeometry(), ph = new Float32Array((N + 1) * 6), ix = []; for (let i = 0; i < N; i++) { const k = i * 2; ix.push(k, k + 1, k + 2, k + 1, k + 3, k + 2); } gh.setAttribute('position', new THREE.BufferAttribute(ph, 3)); gh.setIndex(ix);
+  const hor = new THREE.Mesh(gh, mat); hor.renderOrder = 8; hor.frustumCulled = false; escena.add(hor);
+  const filo = new THREE.MeshBasicMaterial({ color: '#9A9CA6', toneMapped: false, fog: false, depthTest: false, side: THREE.DoubleSide }), hor2 = new THREE.Mesh(gh, filo); hor2.position.y = 0.013; hor2.renderOrder = 7; hor2.frustumCulled = false; escena.add(hor2);          // filo claro: de noche el cable negro no se vería
+  const ver = new THREE.Mesh(new THREE.PlaneGeometry(G, 12 + 0.035), mat); ver.position.set(CX, CY - (12 + 0.035) / 2, Z); ver.renderOrder = 8; escena.add(ver); const ver2 = new THREE.Mesh(ver.geometry, filo); ver2.position.copy(ver.position); ver2.position.x -= 0.013; ver2.renderOrder = 7; escena.add(ver2);
+  const TQ = a.toques || [], TX = OX + (a.toque_x ?? -2), cede = (x, f) => { let y = 0; for (const t of TQ) { const d = f - t; if (d < 0 || d > 14) continue; if (d <= 4) y -= 0.03 * Math.sin(Math.PI * d / 4) * Math.exp(-(((x - TX) / 0.13) ** 2)); y += 0.04 * Math.sin(Math.PI * Math.min(1, d / 12)) * Math.exp(-(((x - (TX + (CX - TX) * d / 12)) / 0.14) ** 2)); } return y; };
+  const ad = (o) => new THREE.SpriteMaterial({ map: new THREE.CanvasTexture(E.haloTex || lienzo(64, 64, g => { const r = g.createRadialGradient(32, 32, 1, 32, 32, 31); r.addColorStop(0, 'rgba(255,224,130,1)'); r.addColorStop(1, 'rgba(250,200,90,0)'); g.fillStyle = r; g.fillRect(0, 0, 64, 64); })), transparent: true, depthTest: false, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false, fog: false, ...o });
+  const pts = [0, 1, 2, 3, 4].map(i => { const s = new THREE.Sprite(ad({ opacity: 1 - i * 0.2 })); const k = 0.2 - i * 0.03; s.scale.set(k, k, 1); s.renderOrder = 30; s.visible = false; escena.add(s); return s; });
+  const L = (a.luz || []).slice().sort((x, y) => x[0] - y[0]), tramo = f => { if (!L.length || f < L[0][0] || f > L.at(-1)[0]) return null; for (let i = 0; i + 1 < L.length; i++) if (f <= L[i + 1][0]) return L[i][1] + (L[i + 1][1] - L[i][1]) * (f - L[i][0]) / Math.max(1e-6, L[i + 1][0] - L[i][0]); return L.at(-1)[1]; };
+  const donde = u => u <= 1 ? [CX, A.nivel - HONDO * (1 - u)] : u <= 2 ? [CX, A.nivel + (CY - A.nivel) * (u - 1)] : [CX + (X0 - CX) * (u - 2), CY + 0.03];
+  const cielo = (a.cielo || []).map(v => { const s = new THREE.Sprite(ad({ opacity: 0.9 })); s.scale.set(0.11, 0.11, 1); s.renderOrder = -20; s.visible = false; escena.add(s); return [v, s]; });
+  c.CADA.push(f => { for (let i = 0; i <= N; i++) { const x = X0 + (CX - X0) * i / N, y = CY + cede(x, f); ph.set([x, y + G / 2, Z, x, y - G / 2, Z], i * 6); } gh.attributes.position.needsUpdate = true;
+    pts.forEach((s, i) => { const u = tramo(f - i * 0.6); s.visible = u != null; if (u != null) { const p = donde(u); s.position.set(p[0], p[1], Z + 0.01); } });
+    if (E.glow) { const d = a.destello != null ? f - a.destello : -1, k = d >= 0 && d <= 6 ? 1 + 1.9 * Math.sin(Math.PI * d / 6) : 1; E.glow.scale.set(1.7 * k, 1.7 * k, 1); E.cono.material.opacity = Math.min(1, 0.85 * k); }
+    for (const [v, s] of cielo) { s.visible = f >= v[0] && f <= v[1]; if (s.visible) { const t = (f - v[0]) / (v[1] - v[0]); s.position.set(OX - 4.6 + 7.6 * t, Y + 2.28 + 0.12 * t, 0); } } });
+  c.marcas.push(...TQ.map(t => ({ nombre: 'toque_cable', f0: t, f1: t + 12 }))); if (a.destello != null) c.marcas.push({ nombre: 'destello_farol', f0: a.destello, f1: a.destello + 6 }); }
+
 // ---------------------------------------------------------------- ESPIGÓN (lugar de `agua`): muro de bloques con escala de profundidad, farol y argolla con cabo
 // Cara del muro vista en corte. u = píxeles por unidad; ya = unidades del borde al agua; MT = unidades por metro. El canto que da al agua es el borde derecho.
 function pintaEspigon(g, w, h, u, ya, MT, col) { const T = col.tinta, r = (i, k) => ((i * 9301 + k * 49297 + 233) % 1000) / 1000;
@@ -216,7 +241,7 @@ function pintaEspigon(g, w, h, u, ya, MT, col) { const T = col.tinta, r = (i, k)
   for (let k = -2; yA + k * MT * u / 2 < h; k++) { const y = yA + k * MT * u / 2, entero = k % 2 === 0; g.lineWidth = entero ? 11 : 6; g.beginPath(); g.moveTo(ex, y); g.lineTo(ex - (entero ? 0.34 : 0.18) * u, y); g.stroke(); if (entero && k >= 0) g.fillText(String(k / 2), ex - 0.44 * u, y + 2); }
   for (let i = 0; i < 40; i++) { g.fillStyle = col.tierra; g.globalAlpha = 0.55; g.fillRect(ex - 0.95 * u + r(i, 12) * 1.0 * u, yA - MT * u + r(i, 13) * (h - yA), 5 + 9 * r(i, 14), 3 + 5 * r(i, 15)); } g.globalAlpha = 1;          // pintura saltada
   g.strokeStyle = T; g.lineWidth = 9; g.lineJoin = 'round'; g.beginPath(); g.moveTo(0, 5); g.lineTo(w - 26, 5); g.quadraticCurveTo(w - 5, 6, w - 5, 30); g.lineTo(w - 5, h); g.stroke(); }          // canto gastado, redondeado
-function objetosEspigon(c, { OX, Y, NIV, ZB, basico, tex, col }) { const { THREE, escena, lienzo } = c.m, T = col.tinta, F = '#2F383F';
+function objetosEspigon(c, { OX, Y, NIV, ZB, ZF, basico, tex, col, a, NOCHE }) { const FA = a.farol_alto ?? 3.3, FX = OX + (a.farol_x ?? -3.7), FZ = a.farol_z ?? -2.4, R = {}; const { THREE, escena, lienzo } = c.m, T = col.tinta, F = '#2F383F';
   const plano = (cv, an, al, x, z, ord) => { const p = new THREE.Mesh(new THREE.PlaneGeometry(an, al), basico({ map: tex(cv), transparent: true, depthWrite: false })); p.position.set(x, Y + al / 2, z); p.renderOrder = ord; escena.add(p); return p; };
   // farol de puerto, de hierro, en un poste torcido, apagado
   plano(lienzo(384, 1024, (g, w, h) => { g.lineCap = 'round'; g.lineJoin = 'round'; const tr = (ancho, color) => { g.strokeStyle = color; g.lineWidth = ancho; g.beginPath(); g.moveTo(170, h - 14); g.bezierCurveTo(150, h * 0.7, 215, h * 0.5, 196, 262); g.stroke(); };
@@ -224,11 +249,11 @@ function objetosEspigon(c, { OX, Y, NIV, ZB, basico, tex, col }) { const { THREE
     for (const y of [h * 0.62, h * 0.4]) { g.strokeStyle = T; g.lineWidth = 6; g.beginPath(); g.moveTo(172, y); g.lineTo(212, y - 6); g.stroke(); }          // abrazaderas
     g.save(); g.translate(196, 150); g.rotate(-0.07); g.fillStyle = F; g.strokeStyle = T; g.lineWidth = 7;
     g.beginPath(); g.moveTo(-70, 112); g.lineTo(70, 112); g.lineTo(54, 128); g.lineTo(-54, 128); g.closePath(); g.fill(); g.stroke();          // plato de abajo
-    g.fillStyle = '#18242B'; g.beginPath(); g.moveTo(-62, -10); g.lineTo(62, -10); g.lineTo(46, 112); g.lineTo(-46, 112); g.closePath(); g.fill(); g.stroke();          // vidrio oscuro: apagado
+    g.fillStyle = NOCHE ? '#F6D36B' : '#18242B'; g.beginPath(); g.moveTo(-62, -10); g.lineTo(62, -10); g.lineTo(46, 112); g.lineTo(-46, 112); g.closePath(); g.fill(); g.stroke();          // vidrio oscuro: apagado
     for (const x of [-22, 22]) { g.beginPath(); g.moveTo(x * 1.35, -10); g.lineTo(x, 112); g.stroke(); }
     g.fillStyle = 'rgba(243,233,210,0.16)'; g.beginPath(); g.moveTo(-52, 0); g.lineTo(-34, 0); g.lineTo(-30, 96); g.lineTo(-40, 96); g.closePath(); g.fill();          // reflejo
     g.fillStyle = F; g.beginPath(); g.moveTo(-84, -10); g.lineTo(84, -10); g.lineTo(34, -74); g.lineTo(-34, -74); g.closePath(); g.fill(); g.stroke();          // sombrero
-    g.beginPath(); g.arc(0, -92, 17, 0, 7); g.fill(); g.stroke(); g.restore(); }), 1.24, 3.3, OX - 3.7, -2.4, 3);
+    g.beginPath(); g.arc(0, -92, 17, 0, 7); g.fill(); g.stroke(); g.restore(); }), FA * 0.376, FA, FX, FZ, 3);
   // argolla de amarre oxidada con un cabo viejo enrollado
   plano(lienzo(512, 320, (g, w, h) => { g.lineCap = 'round'; g.lineJoin = 'round';
     for (let i = 0; i < 4; i++) { const y = h - 34 - i * 30, rx = 150 - i * 16; g.strokeStyle = T; g.lineWidth = 38; g.beginPath(); g.ellipse(190, y, rx, 22, 0, 0, 7); g.stroke(); g.strokeStyle = i % 2 ? '#A98A58' : '#BCA06C'; g.lineWidth = 26; g.stroke();
@@ -236,13 +261,21 @@ function objetosEspigon(c, { OX, Y, NIV, ZB, basico, tex, col }) { const { THREE
     g.strokeStyle = T; g.lineWidth = 38; g.beginPath(); g.moveTo(320, h - 40); g.quadraticCurveTo(400, h - 90, 372, h - 22); g.stroke(); g.strokeStyle = '#BCA06C'; g.lineWidth = 26; g.stroke();          // chicote suelto
     g.fillStyle = '#6E3A22'; g.strokeStyle = T; g.lineWidth = 7; g.beginPath(); g.roundRect(404, h - 30, 96, 22, 5); g.fill(); g.stroke();          // chapa
     g.strokeStyle = T; g.lineWidth = 30; g.beginPath(); g.arc(452, h - 74, 44, 0, 7); g.stroke(); g.strokeStyle = '#A5532A'; g.lineWidth = 17; g.stroke();          // argolla
-    g.strokeStyle = 'rgba(60,24,10,0.6)'; g.lineWidth = 5; for (const an of [0.6, 2.2, 3.9, 5.2]) { g.beginPath(); g.arc(452, h - 74, 44, an, an + 0.5); g.stroke(); } }), 1.5, 0.94, OX - 1.75, 0.3, 4);
+    g.strokeStyle = 'rgba(60,24,10,0.6)'; g.lineWidth = 5; for (const an of [0.6, 2.2, 3.9, 5.2]) { g.beginPath(); g.arc(452, h - 74, 44, an, an + 0.5); g.stroke(); } }), 1.5, 0.94, OX + (a.argolla_x ?? -1.75), 0.3, 4);
   // el puerto chico, lejos y desenfocado: solo se mira
-  const hz = NIV + 2.9; plano(lienzo(2048, 256, (g, w, h) => { g.filter = 'blur(7px)'; const R = (i, k) => ((i * 9301 + k * 49297 + 233) % 1000) / 1000;
+  const hz = NIV + 2.9; R.puerto = plano(lienzo(2048, 256, (g, w, h) => { g.filter = 'blur(7px)'; const R = (i, k) => ((i * 9301 + k * 49297 + 233) % 1000) / 1000;
     g.fillStyle = '#5E7F8C'; g.beginPath(); g.moveTo(0, h); for (let x = 0; x <= w; x += 40) g.lineTo(x, h - 46 - 30 * Math.sin(x * 0.0021 + 1) - 16 * Math.sin(x * 0.007)); g.lineTo(w, h); g.fill();          // loma
     for (let i = 0; i < 26; i++) { const x = 60 + i * 76 + 30 * R(i, 1), al = 34 + 50 * R(i, 2), an = 40 + 36 * R(i, 3); g.fillStyle = ['#D9CDB4', '#C9B8A0', '#B8C4C4', '#E3D9C6'][i % 4]; g.fillRect(x, h - 20 - al, an, al); g.fillStyle = ['#A8563C', '#8C6A58', '#6F8791'][i % 3]; g.beginPath(); g.moveTo(x - 6, h - 20 - al); g.lineTo(x + an / 2, h - 40 - al); g.lineTo(x + an + 6, h - 20 - al); g.fill(); }          // casas
     g.strokeStyle = '#E9E2D2'; g.lineWidth = 4; for (let i = 0; i < 9; i++) { const x = 180 + i * 210 + 60 * R(i, 4), al = 90 + 60 * R(i, 5); g.beginPath(); g.moveTo(x, h - 8); g.lineTo(x, h - 8 - al); g.stroke(); g.fillStyle = '#F1ECE0'; g.fillRect(x - 34, h - 22, 68, 14); }          // mástiles y cascos
-    }), 36, 4.5, OX + 6, ZB - 0.6, -28).position.y = hz + 2.25 - 0.15; }
+    }), 36, 4.5, OX + 6, ZB - 0.6, -28); R.puerto.position.y = hz + 2.25 - 0.15; if (NOCHE) R.puerto.material.color.set('#2A3858');
+  if (NOCHE) { const ad = (cv, o) => new THREE.SpriteMaterial({ map: tex(cv), transparent: true, depthTest: false, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false, fog: false, ...o });          // farol encendido: halo, cono de luz y el canto de la piedra iluminado
+    const halo = lienzo(256, 256, g => { const r = g.createRadialGradient(128, 128, 4, 128, 128, 126); r.addColorStop(0, 'rgba(255,224,130,0.95)'); r.addColorStop(0.25, 'rgba(250,200,90,0.45)'); r.addColorStop(1, 'rgba(250,200,90,0)'); g.fillStyle = r; g.fillRect(0, 0, 256, 256); });
+    R.haloTex = halo; R.glow = new THREE.Sprite(ad(halo)); R.glow.position.set(FX, Y + FA * 0.82, FZ + 0.05); R.glow.scale.set(1.7, 1.7, 1); R.glow.renderOrder = 5; escena.add(R.glow);
+    const cono = new THREE.Mesh(new THREE.PlaneGeometry(5.2, FA * 0.8), basico({ map: tex(lienzo(512, 512, (g, w, h) => { const r = g.createLinearGradient(0, 0, 0, h); r.addColorStop(0, 'rgba(250,205,100,0.30)'); r.addColorStop(1, 'rgba(250,205,100,0.07)'); g.fillStyle = r; g.beginPath(); g.moveTo(w * 0.47, 0); g.lineTo(w * 0.53, 0); g.lineTo(w, h); g.lineTo(0, h); g.closePath(); g.fill(); })), transparent: true, depthWrite: false, depthTest: false, blending: THREE.AdditiveBlending })); cono.position.set(FX, Y + FA * 0.4, FZ); cono.renderOrder = 2; escena.add(cono); R.cono = cono;
+    const canto = new THREE.Mesh(new THREE.PlaneGeometry(5.2, 0.07), basico({ map: tex(lienzo(512, 8, (g, w, h) => { const r = g.createLinearGradient(0, 0, w, 0); r.addColorStop(0, 'rgba(250,205,100,0)'); r.addColorStop(0.5, 'rgba(255,220,130,0.9)'); r.addColorStop(1, 'rgba(250,205,100,0)'); g.fillStyle = r; g.fillRect(0, 0, w, h); })), transparent: true, depthWrite: false, depthTest: false, blending: THREE.AdditiveBlending })); canto.position.set(FX, Y + 0.0, ZF + 0.15); canto.renderOrder = 6; escena.add(canto); R.canto = canto; }
+  if (a.caja_x != null) { R.cajaX = OX + a.caja_x; plano(lienzo(256, 192, (g, w, h) => { g.lineJoin = 'round'; g.fillStyle = '#39414A'; g.strokeStyle = T; g.lineWidth = 9; g.beginPath(); g.roundRect(22, 60, 212, 124, 8); g.fill(); g.stroke(); g.fillStyle = '#7A4A2C'; g.beginPath(); g.roundRect(10, 30, 236, 40, 8); g.fill(); g.stroke();          // caja de hierro con la tapa oxidada, atornillada
+      g.fillStyle = 'rgba(40,20,8,0.5)'; for (const [x, y, r] of [[60, 48, 10], [150, 44, 14], [205, 55, 8]]) { g.beginPath(); g.ellipse(x, y, r * 1.6, r * 0.6, 0, 0, 7); g.fill(); } g.fillStyle = T; for (const [x, y] of [[44, 82], [212, 82], [44, 164], [212, 164]]) { g.beginPath(); g.arc(x, y, 7, 0, 7); g.fill(); } }), 0.5, 0.375, R.cajaX - 0.22, ZF + 0.14, 7); }
+  R.FX = FX; R.FA = FA; return R; }
 
 // ---------------------------------------------------------------- AGUA CON ORILLA
 // Agua con orilla para el guion por acciones (prueba del 2026-12-11; dueño: «si alguien se tira al agua […] el agua salpica;
@@ -255,20 +288,21 @@ function objetosEspigon(c, { OX, Y, NIV, ZB, basico, tex, col }) { const { THREE
 // Uso desde un verbo: const A = crearAgua(c, { nivel, orilla_x }); A.salpica(f, x, fuerza); A.burbujas(f, () => [x, y], n, cada).
 // `nivel`: altura de la superficie medida desde el suelo de la pieza (negativa: el agua queda por debajo de la orilla).
 function crearAgua(c, a = {}) {
-  const m = c.m, { THREE, escena, lienzo } = m, Y = c.Y, NIV = Y + (a.nivel ?? -0.9), OX = a.orilla_x ?? 0.6, X1 = OX + 60, ZF = 0.55, ZB = -8, NX = 240, FPS = 30, ESP = a.lugar === 'espigon', MT = a.metro ?? 0.95, X0 = ESP ? OX - 17 : OX;          // espigón: muro de piedra visto en corte; el agua de delante también cubre la cara del muro (se mira desde dentro del agua)
-  const col = { cielo: a.cielo || (ESP ? '#3F9AD6' : '#2E86C1'), arriba: a.agua_arriba || (ESP ? '#2A8A80' : '#1F6FA8'), medio: a.agua_medio || (ESP ? '#0C3836' : '#0B2A4A'), fondo: a.agua_fondo || (ESP ? '#010706' : '#06121F'), tierra: a.tierra || (ESP ? '#7E8587' : '#7A5A3C'), tinta: m.C.linea };
+  const m = c.m, { THREE, escena, lienzo } = m, Y = c.Y, NIV = Y + (a.nivel ?? -0.9), OX = a.orilla_x ?? 0.6, X1 = OX + 60, ZF = 0.55, ZB = -8, NX = 240, FPS = 30, ESP = a.lugar === 'espigon', NOCHE = a.hora === 'anochecer', MT = a.metro ?? 0.95, X0 = ESP ? OX - 17 : OX;          // espigón: muro de piedra visto en corte; el agua de delante también cubre la cara del muro (se mira desde dentro del agua)
+  const col = { cielo: a.cielo || (NOCHE ? '#0B1226' : ESP ? '#3F9AD6' : '#2E86C1'), arriba: a.agua_arriba || (NOCHE ? '#103A40' : ESP ? '#2A8A80' : '#1F6FA8'), medio: a.agua_medio || (NOCHE ? '#061E1D' : ESP ? '#0C3836' : '#0B2A4A'), fondo: a.agua_fondo || (ESP ? '#010706' : '#06121F'), tierra: a.tierra || (ESP ? '#7E8587' : '#7A5A3C'), tinta: m.C.linea };
   const basico = (o) => new THREE.MeshBasicMaterial({ toneMapped: false, fog: false, ...o });
   const tex = cv => { const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; return t; };
   // cielo
   const cielo0 = new THREE.Mesh(new THREE.PlaneGeometry(900, 900), basico({ color: col.cielo, depthWrite: false })); cielo0.position.set(0, Y, ZB - 2); cielo0.renderOrder = -30; escena.add(cielo0);
-  const cvC = lienzo(2048, 1024, (g, w, h) => { const gr = g.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#1C5F9A'); gr.addColorStop(0.55, col.cielo); gr.addColorStop(1, '#7FC0E6'); g.fillStyle = gr; g.fillRect(0, 0, w, h);
+  const cvC = lienzo(2048, 1024, (g, w, h) => { if (NOCHE) { const gn = g.createLinearGradient(0, 0, 0, h); gn.addColorStop(0, '#050816'); gn.addColorStop(0.6, '#0B1226'); gn.addColorStop(1, '#1B2C52'); g.fillStyle = gn; g.fillRect(0, 0, w, h); for (let i = 0; i < 90; i++) { const x = (i * 7919) % w, y = (i * 3571) % (h * 0.86), r = 1.2 + (i % 4) * 0.7; g.fillStyle = `rgba(243,233,210,${0.35 + (i % 5) * 0.13})`; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); } return; }          // anochecer: azul muy oscuro con las primeras estrellas
+    const gr = g.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#1C5F9A'); gr.addColorStop(0.55, col.cielo); gr.addColorStop(1, '#7FC0E6'); g.fillStyle = gr; g.fillRect(0, 0, w, h);
     g.fillStyle = 'rgba(243,233,210,0.92)'; g.beginPath(); g.arc(w * 0.61, h * 0.66, 44, 0, 7); if (!ESP) g.fill();          // sol plano
     const nube = (x, y, k) => { g.fillStyle = 'rgba(243,233,210,0.86)'; g.beginPath(); for (const [dx, dy, r] of [[0, 0, 40], [48, -18, 52], [104, -4, 44], [150, 8, 30], [60, 16, 46]]) { g.moveTo(x + dx * k + r * k, y + dy * k); g.arc(x + dx * k, y + dy * k, r * k, 0, 7); } g.fill(); g.fillRect(x - 30 * k, y + 20 * k, 200 * k, 26 * k); g.clearRect(x - 60 * k, y + 44 * k, 280 * k, 40 * k); };
     g.save(); if (!ESP) { nube(w * 0.50, h * 0.80, 0.8); nube(w * 0.585, h * 0.70, 0.5); nube(w * 0.40, h * 0.72, 0.6); } g.restore();
     const gr2 = g.createLinearGradient(0, 0, 0, h); gr2.addColorStop(0, '#1C5F9A'); gr2.addColorStop(0.55, col.cielo); gr2.addColorStop(1, '#7FC0E6'); g.globalCompositeOperation = 'destination-over'; g.fillStyle = gr2; g.fillRect(0, 0, w, h); });
   const cielo = new THREE.Mesh(new THREE.PlaneGeometry(56, 14), basico({ map: tex(cvC), depthWrite: false })); cielo.position.set(OX + 2, NIV + 7 + 2.6, ZB - 1); cielo.renderOrder = -29; escena.add(cielo);
   // orilla lejana: una franja de tierra en el horizonte, para que el agua tenga dónde acabar
-  const lejos = new THREE.Mesh(new THREE.PlaneGeometry(160, 0.7), basico({ color: ESP ? '#1E6E74' : '#184E7C', depthWrite: false })); lejos.position.set(OX + 40, NIV + 2.6 + 0.3, ZB - 0.5); lejos.renderOrder = -28; escena.add(lejos);
+  const lejos = new THREE.Mesh(new THREE.PlaneGeometry(160, 0.7), basico({ color: NOCHE ? '#0C2630' : ESP ? '#1E6E74' : '#184E7C', depthWrite: false })); lejos.position.set(OX + 40, NIV + 2.6 + 0.3, ZB - 0.5); lejos.renderOrder = -28; escena.add(lejos);
   // agua de fondo: degradado por profundidad con haces de luz que entran desde la superficie
   const HONDO = 60, cvB = lienzo(256, 1024, (g, w, h) => { const gr = g.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, col.arriba); gr.addColorStop(0.1, col.medio); gr.addColorStop(0.3, col.fondo); gr.addColorStop(1, col.fondo); g.fillStyle = gr; g.fillRect(0, 0, w, h);
     for (const [x0, an] of [[20, 26], [92, 14], [150, 34], [222, 18]]) { const l = g.createLinearGradient(0, 0, 0, h * 0.16); l.addColorStop(0, 'rgba(160,215,245,0.20)'); l.addColorStop(1, 'rgba(160,215,245,0)'); g.fillStyle = l; g.beginPath(); g.moveTo(x0, 0); g.lineTo(x0 + an, 0); g.lineTo(x0 + an - 60, h * 0.16); g.lineTo(x0 - 60, h * 0.16); g.closePath(); g.fill(); } });
@@ -287,9 +321,9 @@ function crearAgua(c, a = {}) {
     g.strokeStyle = 'rgba(243,233,210,0.38)'; g.lineWidth = 4; for (let i = 0; i < 14; i++) { let x = (i * 151 + 60) % 2048, y = 0.38 * u; g.beginPath(); g.moveTo(x, y); for (let k = 0; k < 5; k++) { x += ((i * 7 + k * 13) % 40) - 20; y += 22 + (k * 9 + i) % 16; g.lineTo(x, y); } g.stroke(); }          // raíces
     g.fillStyle = '#2F6B4F'; g.beginPath(); g.moveTo(0, 0); g.lineTo(w, 0); g.lineTo(w, 0.3 * u); for (let x = w; x >= 0; x -= 26) g.lineTo(x, (0.3 + ((x * 37) % 23) / 110) * u); g.closePath(); g.fill();          // pasto que cuelga
     g.strokeStyle = col.tinta; g.lineWidth = 9; g.beginPath(); g.moveTo(0, 5); g.lineTo(w - 5, 5); g.lineTo(w - 5, h); g.stroke(); });
-  const cara = new THREE.Mesh(new THREE.PlaneGeometry(AN, AL), basico({ map: tex(cvO) })); cara.position.set(OX - AN / 2, Y - AL / 2, ZF + 0.12); cara.renderOrder = 1; escena.add(cara);
+  const cara = new THREE.Mesh(new THREE.PlaneGeometry(AN, AL), basico({ map: tex(cvO) })); cara.position.set(OX - AN / 2, Y - AL / 2, ZF + 0.12); cara.renderOrder = 1; escena.add(cara); if (NOCHE) { cara.material.color.set('#7C86A0'); orilla.traverse(o => { if (o.isMesh && o.material.color) o.material.color.set('#4A505C'); }); }
   // la cara de arriba: pasto, con matas en tinta que se asoman sobre el canto
-  const arriba = new THREE.Mesh(new THREE.PlaneGeometry(40, ZF - ZB), basico({ color: ESP ? '#A3A9A8' : '#3A7D5C' })); arriba.rotation.x = -Math.PI / 2; arriba.position.set(OX - 20, Y + 0.012, (ZF + ZB) / 2 + 0.1); escena.add(arriba);
+  const arriba = new THREE.Mesh(new THREE.PlaneGeometry(40, ZF - ZB), basico({ color: NOCHE ? '#5A606C' : ESP ? '#A3A9A8' : '#3A7D5C' })); arriba.rotation.x = -Math.PI / 2; arriba.position.set(OX - 20, Y + 0.012, (ZF + ZB) / 2 + 0.1); escena.add(arriba);
   const cvM = lienzo(1024, 64, (g, w, h) => { g.strokeStyle = col.tinta; g.lineWidth = 4; g.lineCap = 'round'; for (let i = 0; i < 40; i++) { const x = 12 + i * 25 + (i * 17 % 9), al = 14 + (i * 29 % 30); for (const d of [-7, 0, 8]) { g.beginPath(); g.moveTo(x, h); g.quadraticCurveTo(x + d * 0.4, h - al * 0.6, x + d, h - al); g.stroke(); } } });
   const matas = new THREE.Mesh(new THREE.PlaneGeometry(8, 0.5), basico({ map: tex(cvM), transparent: true, depthWrite: false })); matas.position.set(OX - 4, Y + 0.25, ZF + 0.13); matas.renderOrder = 2; if (!ESP) escena.add(matas);
   // agua de delante: tira cuyo borde de arriba sigue la ola; alfa que crece con la profundidad
@@ -303,7 +337,7 @@ function crearAgua(c, a = {}) {
   const gL = new THREE.BufferGeometry(), posL = new Float32Array((NX + 1) * 2 * 3); gL.setAttribute('position', new THREE.BufferAttribute(posL, 3)); gL.setIndex(idx);
   const linea = new THREE.Mesh(gL, basico({ color: col.tinta, transparent: true, opacity: 0.95, depthTest: false, side: THREE.DoubleSide })); linea.renderOrder = 21; linea.frustumCulled = false; escena.add(linea);
   // la ola: fondo suave + lo que dejó cada golpe (hundimiento ≈ 4 f, chorro central ≈ 9 f después, anillos que viajan a 2,2 u/s y se apagan)
-  if (ESP) objetosEspigon(c, { OX, Y, NIV, ZB, basico, tex, col });
+  const esp = ESP ? objetosEspigon(c, { OX, Y, NIV, ZB, ZF, basico, tex, col, a, NOCHE }) : null;
   const golpes = [];
   const ola = (x, f) => { const t = f / FPS; let y = 0.03 * Math.sin(1.7 * x - 2.1 * t) + 0.018 * Math.sin(3.3 * x + 1.5 * t + 1);
     for (const G of golpes) { const s = (f - G.f) / FPS; if (s < 0 || s > 4) continue; const d = Math.abs(x - G.x), an = 0.2 + 0.12 * G.k;
@@ -316,7 +350,7 @@ function crearAgua(c, a = {}) {
   const tBur = tex(lienzo(64, 64, g => { g.fillStyle = 'rgba(190,225,245,0.16)'; g.beginPath(); g.arc(32, 32, 25, 0, 7); g.fill(); g.strokeStyle = col.tinta; g.lineWidth = 5; g.stroke(); g.lineWidth = 4; g.beginPath(); g.arc(32, 32, 16, 3.5, 4.6); g.stroke(); }));
   const burb = [], cola = [];          // cola: [fotograma, fn] de lo que nace más tarde
   const nace = (x, y, r) => { const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: tBur, transparent: true, depthTest: false, toneMapped: false, fog: false })); s.renderOrder = 22; s.scale.set(r, r, 1); s.position.set(x, y, ZF + 0.05); escena.add(s); burb.push({ s, vy: 1.1 + 2.4 * r + m.ra(0, 0.5), ph: m.ra(0, 6.28), r }); };
-  const A = { nivel: NIV, nivelRel: a.nivel ?? -0.9, orilla_x: OX, golpes, nivelEn,
+  const A = { nivel: NIV, nivelRel: a.nivel ?? -0.9, orilla_x: OX, golpes, nivelEn, esp, ZF, MT,
     // salpicadura en (x) al fotograma f; k = fuerza (0,35 un lápiz; 1 un clavado limpio; 2 una bomba). ancho: medio ancho de lo que entra
     salpica(f, x, k = 1, ancho = 0.1) { golpes.push({ f, x, k }); const n = Math.round(5 + 9 * k), V = m.V;
       cola.push([f, () => { for (let i = 0; i < n; i++) { const u = n === 1 ? 0 : i / (n - 1) * 2 - 1, lado = u < 0 ? -1 : 1, ab = 0.35 + 0.65 * Math.abs(u);          // corona: las de fuera salen más tendidas

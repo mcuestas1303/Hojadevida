@@ -1,0 +1,29 @@
+{
+ "id": "e1", "dura_f": 570, "sujeto_pct": 38,
+ "acciones": [
+  {"verbo": "colocar", "quien": "tan", "x": -2.55, "z": -0.5, "cara": "curiosidad"},
+  {"verbo": "colocar", "quien": "tin", "x": -0.75, "z": -0.5, "cara": "curiosidad"},
+  {"verbo": "agua", "lugar": "espigon", "hora": "anochecer", "nivel": -1.42, "orilla_x": 0.2, "metro": 0.95, "farol_x": -3.75, "farol_z": -1.6, "farol_alto": 2.35, "argolla_x": -6.2, "caja_x": -3.95},
+  {"verbo": "cable", "toque_x": -2.3, "toques": [165, 175], "luz": [[390, 0.29], [411, 0.86], [452, 1.0], [460, 2.0], [467, 3.0]], "destello": 467, "cielo": [[0, 120], [455, 569]]},
+  {"verbo": "lleva_lapiz", "quien": "tin", "desde": 0, "hasta": 569},
+  {"verbo": "camara", "desde": "escena", "claves": [["escena", -1.15, 0.75, 38], ["escena+120", -1.15, 0.75, 38], ["escena+205", -1.5, 0.55, 44, "io"], ["escena+299", -1.2, 0.55, 44], ["escena+300", 0.55, -1.75, 38], ["escena+354", 0.55, -4.6, 38], ["escena+405", 0.55, -4.6, 38], ["escena+449", 0.55, -1.7, 38, "io"], ["escena+450", -1.15, 0.75, 38], ["escena+569", -1.15, 0.75, 38]]},
+  {"verbo": "pose", "quien": "tin", "en": "escena", "pose": "GES-tin-E14-2-erguido-levanta"},
+  {"verbo": "mirar", "quien": "tin", "en": "escena+2", "hacia": "arriba", "pose": "GES-tin-E14-2-erguido-levanta"},
+  {"verbo": "ciclo", "quien": "tan", "ciclo": "CIC-espera-1", "desde": "escena", "hasta": "escena+156"},
+  {"verbo": "pose", "quien": "tin", "en": "escena+140", "pose": "POS-espera-2", "transicion": 12},
+  {"verbo": "pose", "quien": "tin", "en": "escena+152", "pose": "GES-tin-E14-2-erguido-levanta", "transicion": 8},
+  {"verbo": "pose", "quien": "tan", "en": "escena+165", "pose": "POS-espera-2", "transicion": 5},
+  {"verbo": "pose", "quien": "tan", "en": "escena+170", "pose": "POS-espera-1", "transicion": 4},
+  {"verbo": "pose", "quien": "tan", "en": "escena+175", "pose": "POS-espera-2", "transicion": 4},
+  {"verbo": "pose", "quien": "tan", "en": "escena+184", "pose": "POS-espera-1", "transicion": 7},
+  {"verbo": "mirar", "quien": "tin", "en": "escena+180", "hacia": "izquierda"},
+  {"verbo": "pose", "quien": "tin", "en": "escena+262", "pose": "POS-espera-1", "transicion": 30},
+  {"verbo": "mirar", "quien": "tin", "en": "escena+268", "hacia": "abajo", "pose": "POS-espera-1"},
+  {"verbo": "cara", "quien": "tin", "en": "escena+468", "cara": "sorpresa"},
+  {"verbo": "pose", "quien": "tin", "en": "escena+468", "pose": "POS-E04-aire", "transicion": 2},
+  {"verbo": "pose", "quien": "tin", "en": "escena+472", "pose": "GES-tin-E04-4", "transicion": 2},
+  {"verbo": "mirar", "quien": "tin", "en": "escena+490", "hacia": "arriba", "pose": "POS-espera-1"},
+  {"verbo": "mirar", "quien": "tin", "en": "escena+506", "hacia": "abajo", "pose": "POS-espera-1"},
+  {"verbo": "pose", "quien": "tin", "en": "escena+550", "pose": "POS-escucha-1", "transicion": 36}
+ ]
+}

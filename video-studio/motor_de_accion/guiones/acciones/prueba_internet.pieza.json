@@ -1,0 +1,7 @@
+{
+ "id": "prueba_internet",
+ "ficha": { "entorno": "patio_tienda_de_computadoras", "paleta": "b_noche_de_tinta", "creado": "2026-12-11", "estado": "PRUEBA de alineación del método: «Tin espera el internet» (historias/pruebas/2026-12-11_escena_internet_bajo_el_mar.md). No es una pieza del canal." },
+ "tiempos": "motor_de_accion/guiones/acciones/tin_en_l_002.tiempos_estimados.json",
+ "suelo_y": 60, "espacio": true,
+ "escenas": ["prueba_internet_e1.json"]
+}

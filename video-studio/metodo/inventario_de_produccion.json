@@ -434,6 +434,25 @@
     "hasta"
    ]
   },
+  "lleva_lapiz": {
+   "pide": [
+    "quien",
+    "desde",
+    "hasta"
+   ],
+   "opc": []
+  },
+  "cable": {
+   "pide": [],
+   "opc": [
+    "toques",
+    "toque_x",
+    "luz",
+    "destello",
+    "cielo",
+    "hondo"
+   ]
+  },
   "agua": {
    "pide": [],
    "opc": [
@@ -445,7 +464,13 @@
     "agua_fondo",
     "tierra",
     "lugar",
-    "metro"
+    "metro",
+    "hora",
+    "farol_x",
+    "farol_z",
+    "farol_alto",
+    "argolla_x",
+    "caja_x"
    ]
   },
   "salpicar": {
