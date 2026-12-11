@@ -4,139 +4,146 @@
   "tan": "Kore",
   "tin": "Puck"
  },
- "fecha": "2026-12-09 16:39",
+ "fecha": "2026-12-10 23:32",
  "origen": "proyectos/2026-12-09_tin_y_tan_how_deep_is_the_ocean/02_prompt/partitura.json",
  "archivo": "toma_voz.wav",
- "sha256": "f2f42907ecbb226193c363f1d4f29ffd1f2e19a6fc1e06327979f9ab35fe1468",
- "duracion_s": 74.95,
- "palabras_por_minuto": 152,
+ "sha256": "d9d71f93d59e472492ad69626b801c64d821a6ac82e9e8fa87ac74642b386302",
+ "duracion_s": 74.26,
+ "palabras_por_minuto": 142,
  "hz": 24000,
  "consumo": {
-  "total_tokens": 2118,
-  "total_input_tokens": 244,
+  "total_tokens": 2086,
+  "total_input_tokens": 229,
   "input_tokens_by_modality": [
    {
     "modality": "text",
-    "tokens": 244
+    "tokens": 229
    }
   ],
   "total_cached_tokens": 0,
-  "total_output_tokens": 1874,
+  "total_output_tokens": 1857,
   "output_tokens_by_modality": [
    {
     "modality": "audio",
-    "tokens": 1874
+    "tokens": 1857
    }
   ],
   "total_tool_use_tokens": 0,
   "total_thought_tokens": 0,
-  "initial_input_tokens": 244
+  "initial_input_tokens": 229
  },
  "turnos": [
   {
    "n": 1,
    "tramo": 1,
-   "quien": "tan",
-   "texto": "How deep does the ocean actually go? Let's take the long way down.",
-   "estilo": "curious, inviting"
-  },
-  {
-   "n": 2,
-   "tramo": 1,
    "quien": "tin",
-   "texto": "Easy. I can already see the bottom from up here!",
+   "texto": "How deep can the ocean be? I can see the bottom from here!",
    "estilo": "cocky, bright"
   },
   {
-   "n": 3,
+   "n": 2,
    "tramo": 2,
    "quien": "tan",
-   "texto": "Here the sunlight fades. Below this line, nothing can grow on it.",
-   "estilo": "clear, matter-of-fact"
+   "texto": "My pencil! I was mapping the seafloor with that, Tin.",
+   "estilo": "flat, stunned"
   },
   {
-   "n": 4,
-   "tramo": 2,
+   "n": 3,
+   "tramo": 3,
    "quien": "tin",
-   "texto": "Great! Then we must be almost at the bottom, right?",
+   "texto": "It's getting dark. So this is the bottom, right?",
    "estilo": "hopeful, breezy"
   },
   {
-   "n": 5,
-   "tramo": 2,
+   "n": 4,
+   "tramo": 3,
    "quien": "tan",
-   "texto": "Look at the ruler. That was less than two percent of the way.",
-   "estilo": "dry, amused"
+   "texto": "That's just where the sunlight fades. Less than two percent of the way.",
+   "estilo": "dry, patient"
+  },
+  {
+   "n": 5,
+   "tramo": 4,
+   "quien": "tin",
+   "texto": "I lost it! It's pitch black down here.",
+   "estilo": "panicked whisper"
   },
   {
    "n": 6,
-   "tramo": 3,
-   "quien": "tin",
-   "texto": "A whole kilometer of water over our heads, and it's pitch black.",
-   "estilo": "hushed, impressed"
-  },
-  {
-   "n": 7,
-   "tramo": 3,
+   "tramo": 4,
    "quien": "tan",
-   "texto": "No sunlight ever reaches this deep. And the water is only a few degrees above freezing.",
+   "texto": "No sunlight ever reaches this deep. Lucky I drew a lantern.",
    "estilo": "low, steady"
   },
   {
-   "n": 8,
-   "tramo": 4,
+   "n": 7,
+   "tramo": 5,
    "quien": "tin",
-   "texto": "Okay, why does everything suddenly feel like it's sitting on me?",
+   "texto": "Why does it feel like the whole ocean is sitting on me?",
    "estilo": "strained, comic"
   },
   {
-   "n": 9,
-   "tramo": 4,
+   "n": 8,
+   "tramo": 5,
    "quien": "tan",
-   "texto": "Because it is. This is the abyss: the water presses about four hundred times harder than air.",
-   "estilo": "gentle, matter-of-fact"
+   "texto": "Because it is. It presses about four hundred times harder than air.",
+   "estilo": "squeezed, matter-of-fact"
+  },
+  {
+   "n": 9,
+   "tramo": 6,
+   "quien": "tan",
+   "texto": "This zone is named after Hades. Of course it fell in here.",
+   "estilo": "quiet, wry"
   },
   {
    "n": 10,
-   "tramo": 5,
-   "quien": "tan",
-   "texto": "The deepest zone of all is named after Hades: the hadal zone.",
-   "estilo": "quiet, reverent"
+   "tramo": 6,
+   "quien": "tin",
+   "texto": "And we're barely past halfway. I'm done guessing.",
+   "estilo": "humbled, small"
   },
   {
    "n": 11,
-   "tramo": 5,
+   "tramo": 7,
    "quien": "tin",
-   "texto": "And the ruler says we're barely past halfway. I'm done guessing.",
-   "estilo": "humbled, small"
+   "texto": "There! Standing straight up, at the very bottom!",
+   "estilo": "breathless, thrilled"
   },
   {
    "n": 12,
    "tramo": 7,
    "quien": "tan",
-   "texto": "Challenger Deep, the deepest point ever measured: almost eleven kilometers, about two hours on foot, straight down.",
+   "texto": "It found the deepest point ever measured. Almost eleven kilometers, about two hours on foot, straight down.",
    "estilo": "whispered, awed"
   },
   {
    "n": 13,
    "tramo": 8,
    "quien": "tin",
-   "texto": "So now we've seen the bottom of the ocean!",
-   "estilo": "proud, relieved"
+   "texto": "That's all we can see? One little spot?",
+   "estilo": "quiet, honest"
   },
   {
    "n": 14,
    "tramo": 8,
    "quien": "tan",
-   "texto": "One spot of it. Less than a third of the seafloor has ever been mapped in detail.",
-   "estilo": "gentle, wondering"
+   "texto": "One spot. Less than a third of the seafloor has ever been mapped in detail.",
+   "estilo": "soft, wondering"
   },
   {
    "n": 15,
    "tramo": 9,
+   "quien": "tan",
+   "texto": "Subscribe. There's a whole lot of map left to draw.",
+   "estilo": "warm, resolved"
+  },
+  {
+   "n": 16,
+   "tramo": 10,
    "quien": "tin",
-   "texto": "Subscribe, and we'll go look at the next part together.",
-   "estilo": "warm, eager"
+   "texto": "Okay. I can see the top of it from here.",
+   "estilo": "dry, sheepish"
   }
  ]
 }
