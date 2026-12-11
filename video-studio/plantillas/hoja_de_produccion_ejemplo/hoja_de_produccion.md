@@ -25,7 +25,7 @@ Fotogramas: **estimados**. Manda el ancla (a qué línea de voz o a qué acción
 
 | Escenario | Superficies (dónde se puede estar parado, sentado o agarrado) |
 |---|---|
-| superficie | borde de la orilla: franja plana de suelo a la izquierda y al centro, a 55 % del alto; cae a pico sobre el agua [sí]; línea del agua: horizontal a 60 % del alto, cinco puntos por debajo del borde [sí]; el agua (nadando): todo lo que queda bajo la línea del agua; ahí el cuerpo flota y se mueve nadando [sí] |
+| superficie | borde del espigón (x = orilla_x): franja plana de suelo a la izquierda y al centro, a 55 % del alto; cae a pico sobre el agua [sí]; línea del agua (y = nivel): horizontal a 60 % del alto, cinco puntos por debajo del borde [sí]; el agua (nadando): todo lo que queda bajo la línea del agua; ahí el cuerpo flota y se mueve nadando [sí] |
 | zona_con_luz | el agua (nadando): agua abierta, sin suelo ni paredes a la vista; el cuerpo flota y se mueve nadando [sí] |
 
 | Texto en pantalla | Dónde | Entra | Sale |
@@ -65,13 +65,13 @@ Fotogramas: **estimados**. Manda el ancla (a qué línea de voz o a qué acción
 - **Fotogramas:** f0 a f150 (150 fotogramas, 5,0 s), estimado.
 - **Escenario:** superficie.
 - **Cómo empieza:**
-  - **Tan:** izquierda, a 35 % del ancho; sentado, piernas colgando hacia el agua, sobre borde de la orilla; al 50 % del alto del cuadro; mira su hoja; mano izquierda: hoja; mano derecha: vacía.
-  - **Tin:** centro, a 55 % del ancho, a un brazo de Tan; de pie, en la punta del borde, sobre borde de la orilla; al 50 % del alto del cuadro; mira el agua, hacia abajo; mano izquierda: vacía; mano derecha: vacía.
+  - **Tan:** izquierda, a 35 % del ancho; sentado, piernas colgando hacia el agua, sobre borde del espigón (x = orilla_x); al 50 % del alto del cuadro; mira su hoja; mano izquierda: hoja; mano derecha: vacía.
+  - **Tin:** centro, a 55 % del ancho, a un brazo de Tan; de pie, en la punta del borde, sobre borde del espigón (x = orilla_x); al 50 % del alto del cuadro; mira el agua, hacia abajo; mano izquierda: vacía; mano derecha: vacía.
   - *lápiz:* bajando del cielo, girando, todavía fuera de cuadro por arriba.
   - *hoja:* en la mano izquierda de Tan, apoyada en sus rodillas; mapa recién empezado, con un farolito dibujado en una esquina.
 - **Cómo termina:**
-  - **Tan:** izquierda, a 35 % del ancho; sentado, piernas colgando hacia el agua, sobre borde de la orilla; al 50 % del alto del cuadro; mira su hoja; mano izquierda: hoja; mano derecha: lápiz.
-  - **Tin:** centro, a 55 % del ancho, a un brazo de Tan; de pie, inclinado desde la cintura, brazo derecho estirado hacia el agua, sobre borde de la orilla; al 50 % del alto del cuadro; mira el agua, hacia abajo; mano izquierda: vacía; mano derecha: vacía.
+  - **Tan:** izquierda, a 35 % del ancho; sentado, piernas colgando hacia el agua, sobre borde del espigón (x = orilla_x); al 50 % del alto del cuadro; mira su hoja; mano izquierda: hoja; mano derecha: lápiz.
+  - **Tin:** centro, a 55 % del ancho, a un brazo de Tan; de pie, inclinado desde la cintura, brazo derecho estirado hacia el agua, sobre borde del espigón (x = orilla_x); al 50 % del alto del cuadro; mira el agua, hacia abajo; mano izquierda: vacía; mano derecha: vacía.
   - *lápiz:* en la mano derecha de Tan, sobre la hoja.
   - *hoja:* en la mano izquierda de Tan, apoyada en sus rodillas; el mapa creció un poco.
 
@@ -79,7 +79,7 @@ Fotogramas: **estimados**. Manda el ancla (a qué línea de voz o a qué acción
 
 **t1-atrapa · Tan** — verbo `firma_entrada` · pose `POS-sigue-lapiz` · atada a `escena` · f0 (estimado) · dura 14 f
   - Manera: Sin mirar: Tan lo hace de memoria.
-  1. Apoyo antes: borde de la orilla.
+  1. Apoyo antes: borde del espigón (x = orilla_x).
   2. Anticipación: Levanta la mano derecha abierta un instante antes, sin subir la cabeza.
   3. Acción: Levanta la mano derecha sin mirar y atrapa el lápiz que baja girando; la mano cede un poco al recibirlo. Desde: arriba, fuera de cuadro. Hacia: la mano derecha de Tan.
   4. Contacto: f12 (`accion:t1-atrapa.fin-2`), con la palma derecha de Tan, en la altura de su hombro.
@@ -88,7 +88,7 @@ Fotogramas: **estimados**. Manda el ancla (a qué línea de voz o a qué acción
 
 **t1-dibuja · Tan** — verbo `dibujar` · pose `no existe: pedir (pose: sentado dibujando)` · atada a `accion:t1-atrapa.fin` · f14 (estimado) · dura 110 f
   - Manera: Concentrado, de trazo corto: Tan no levanta la vista.
-  1. Apoyo antes: borde de la orilla.
+  1. Apoyo antes: borde del espigón (x = orilla_x).
   2. Anticipación: Acerca la punta a la hoja y la deja quieta un momento.
   3. Acción: Trazos cortos, cabeza inclinada, sin levantar la vista. Desde: la hoja en sus rodillas. Hacia: la misma hoja.
   4. Contacto: f18 (`accion:t1-dibuja+4`), con la punta del lápiz, en la hoja, sobre sus rodillas.
@@ -97,7 +97,7 @@ Fotogramas: **estimados**. Manda el ancla (a qué línea de voz o a qué acción
 
 **t1-visera · Tin** — verbo `mirar` · pose `no existe: pedir (pose: visera con la mano, subirla y bajarla)` · atada a `voz:1-10` · f4 (estimado) · dura 60 f
   - Manera: Hinchado de seguridad: Tin se inclina de más.
-  1. Apoyo antes: borde de la orilla.
+  1. Apoyo antes: borde del espigón (x = orilla_x).
   2. Anticipación: Se endereza y saca pecho antes de inclinarse.
   3. Acción: Mano izquierda de visera sobre los ojos; se inclina desde la cintura, pecho afuera. Desde: de pie, derecho. Hacia: inclinado sobre el agua.
   4. Contacto: f12 (`accion:t1-visera+8`), con el canto de la mano izquierda, en su frente.
@@ -106,7 +106,7 @@ Fotogramas: **estimados**. Manda el ancla (a qué línea de voz o a qué acción
 
 **t1-senala · Tin** — verbo `senalar` · pose `no existe: pedir (pose: codazo, brazo estirado de golpe)` · atada a `voz:1.fin-25` · f119 (estimado) · dura 25 f
   - Manera: De golpe y con todo el cuerpo: Tin no mide.
-  1. Apoyo antes: borde de la orilla.
+  1. Apoyo antes: borde del espigón (x = orilla_x).
   2. Anticipación: Recoge el brazo derecho hacia el pecho antes de lanzarlo.
   3. Acción: Estira todo el brazo de golpe, con el cuerpo entero. Desde: brazo derecho junto al cuerpo. Hacia: estirado hacia el agua, pasando junto al codo de Tan.
   4. Contacto: f144 (`accion:t1-senala.fin`), con el antebrazo derecho de Tin, en el codo derecho de Tan.
@@ -140,8 +140,8 @@ Fotogramas: **estimados**. Manda el ancla (a qué línea de voz o a qué acción
 - **Fotogramas:** f150 a f350 (200 fotogramas, 6,7 s), estimado.
 - **Escenario:** superficie.
 - **Cómo empieza:**
-  - **Tan:** izquierda, a 35 % del ancho; sentado, piernas colgando hacia el agua, sobre borde de la orilla; al 50 % del alto del cuadro; mira su hoja; mano izquierda: hoja; mano derecha: lápiz.
-  - **Tin:** centro, a 55 % del ancho, a un brazo de Tan; de pie, inclinado desde la cintura, brazo derecho estirado hacia el agua, sobre borde de la orilla; al 50 % del alto del cuadro; mira el agua, hacia abajo; mano izquierda: vacía; mano derecha: vacía.
+  - **Tan:** izquierda, a 35 % del ancho; sentado, piernas colgando hacia el agua, sobre borde del espigón (x = orilla_x); al 50 % del alto del cuadro; mira su hoja; mano izquierda: hoja; mano derecha: lápiz.
+  - **Tin:** centro, a 55 % del ancho, a un brazo de Tan; de pie, inclinado desde la cintura, brazo derecho estirado hacia el agua, sobre borde del espigón (x = orilla_x); al 50 % del alto del cuadro; mira el agua, hacia abajo; mano izquierda: vacía; mano derecha: vacía.
   - *lápiz:* en la mano derecha de Tan, sobre la hoja.
   - *hoja:* en la mano izquierda de Tan, apoyada en sus rodillas; el mapa creció un poco.
 - **Cómo termina:**
@@ -154,7 +154,7 @@ Fotogramas: **estimados**. Manda el ancla (a qué línea de voz o a qué acción
 
 **t2-codazo · Tin** — verbo `golpear` · pose `no existe: pedir (pose: codazo, brazo estirado de golpe)` · atada a `escena` · f150 (estimado) · dura 6 f
   - Manera: Sin querer: Tin ni se da cuenta.
-  1. Apoyo antes: borde de la orilla.
+  1. Apoyo antes: borde del espigón (x = orilla_x).
   2. Anticipación: Ninguna propia: es el final del gesto de señalar.
   3. Acción: El brazo que señala choca de costado con el codo de Tan, sin intención. Desde: el brazo derecho de Tin, estirado. Hacia: el codo derecho de Tan.
   4. Contacto: f152 (`accion:t2-codazo+2`), con el antebrazo de Tin, en el codo derecho de Tan.
@@ -163,7 +163,7 @@ Fotogramas: **estimados**. Manda el ancla (a qué línea de voz o a qué acción
 
 **t2-lapiz-cae · Tan** — verbo `lapiz_cae` · pose `no existe: pedir (pose: brazo golpeado que suelta lo que lleva)` · atada a `accion:t2-codazo.fin` · f156 (estimado) · dura 40 f
   - Manera: El lápiz cae solo: entra de punta, derecho, sin flotar.
-  1. Apoyo antes: borde de la orilla.
+  1. Apoyo antes: borde del espigón (x = orilla_x).
   2. Anticipación: La mano de Tan se abre con el golpe y el lápiz sube un palmo antes de caer.
   3. Acción: El lápiz salta de la mano, da media vuelta en el aire y entra al agua de punta. Desde: la mano derecha de Tan. Hacia: bajo la línea del agua, junto a la regla.
   4. Contacto: f184 (`accion:t2-lapiz-cae.fin-12`), con la punta del lápiz, en la línea del agua, junto a la regla.
@@ -172,7 +172,7 @@ Fotogramas: **estimados**. Manda el ancla (a qué línea de voz o a qué acción
 
 **t2-mano-vacia · Tan** — verbo `mirar` · pose `no existe: pedir (pose: mirarse la mano vacía)` · atada a `voz:2` · f210 (estimado) · dura 70 f
   - Manera: Seco, sin aspaviento: Tan no grita.
-  1. Apoyo antes: borde de la orilla.
+  1. Apoyo antes: borde del espigón (x = orilla_x).
   2. Anticipación: Se queda un instante con la mano en el aire, donde estaba el lápiz.
   3. Acción: Se mira la mano abierta, mira la hoja, gira la cabeza despacio hacia Tin. Desde: su mano derecha vacía. Hacia: la hoja a medio dibujar y después Tin.
   4. Contacto: f250 (`accion:t2-mano-vacia+40`), con su mirada, en la cara de Tin.
@@ -181,7 +181,7 @@ Fotogramas: **estimados**. Manda el ancla (a qué línea de voz o a qué acción
 
 **t2-tin-clavado · Tin** — verbo `no existe: pedir (verbo: clavado de cabeza desde el borde)` · pose `no existe: pedir (pose: clavado, con anticipación, vuelo estirado y entrada)` · atada a `voz:2.fin-20` · f290 (estimado) · dura 30 f
   - Manera: Clavado de cabeza, apurado y con ganas de arreglarlo: Tin se tira primero.
-  1. Apoyo antes: borde de la orilla.
+  1. Apoyo antes: borde del espigón (x = orilla_x).
   2. Anticipación: Se agacha, lleva los brazos atrás y mira el punto donde cayó el lápiz.
   3. Acción: Clavado: dobla las rodillas, lleva los brazos adelante, salta y entra de cabeza. Desde: de pie en la punta del borde. Hacia: bajo la línea del agua, un cuerpo adentro.
   4. Contacto: f312 (`accion:t2-tin-clavado.fin-8`), con las manos y después la cabeza, en la línea del agua, donde entró el lápiz.
@@ -190,7 +190,7 @@ Fotogramas: **estimados**. Manda el ancla (a qué línea de voz o a qué acción
 
 **t2-guarda-hoja · Tan** — verbo `no existe: pedir (verbo: doblar y guardar la hoja bajo el brazo)` · pose `no existe: pedir (pose: hoja apretada bajo el brazo)` · atada a `accion:t2-tin-clavado+4` · f294 (estimado) · dura 14 f
   - Manera: Rápido pero cuidando el papel: Tan protege su mapa.
-  1. Apoyo antes: borde de la orilla.
+  1. Apoyo antes: borde del espigón (x = orilla_x).
   2. Anticipación: Levanta la hoja de las rodillas con las dos manos.
   3. Acción: Dobla la hoja en dos de un solo movimiento y la aprieta bajo el brazo. Desde: la mano izquierda de Tan. Hacia: bajo su brazo izquierdo, doblada.
   4. Contacto: f308 (`accion:t2-guarda-hoja.fin`), con la hoja doblada, en su costado izquierdo, bajo el brazo.
@@ -199,7 +199,7 @@ Fotogramas: **estimados**. Manda el ancla (a qué línea de voz o a qué acción
 
 **t2-tan-clavado · Tan** — verbo `no existe: pedir (verbo: tirarse al agua desde sentado)` · pose `no existe: pedir (pose: sentado y deslizarse, entrando de cabeza)` · atada a `accion:t2-guarda-hoja.fin` · f308 (estimado) · dura 30 f
   - Manera: Desde sentado y con cuidado, más prolijo que Tin: Tan no salta, se echa.
-  1. Apoyo antes: borde de la orilla.
+  1. Apoyo antes: borde del espigón (x = orilla_x).
   2. Anticipación: Apoya las dos manos en el borde y toma aire.
   3. Acción: Se empuja con las dos manos desde el borde, se echa adelante y entra de cabeza. Desde: sentado en el borde. Hacia: bajo la línea del agua, detrás de Tin.
   4. Contacto: f330 (`accion:t2-tan-clavado.fin-8`), con las manos y después la cabeza, en la línea del agua, un cuerpo detrás de Tin.
