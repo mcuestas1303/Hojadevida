@@ -92,9 +92,23 @@ hoy no la tiene a mano**.
 ### 3.6 Ver antes de gastar
 
 Entre el texto y la animación entra un paso nuevo: **guion ilustrado**. Producción pinta fotogramas fijos de los
-lugares y de los momentos clave (uno por paso del círculo, como mínimo). Un fotograma cuesta segundos; una animación,
-minutos y decenas de miles de tokens. El dueño aprueba o corrige ahí. Sin su visto sobre el guion ilustrado no se
-anima.
+lugares y de los momentos clave (uno por paso del círculo, como mínimo). El dueño aprueba o corrige ahí. Sin su visto
+sobre el guion ilustrado no se anima.
+
+**No es gratis** (rangos de Producción, de memoria, sin medir):
+
+| Qué | Primer fotograma | Cada fotograma más en el mismo lugar | Diez fotogramas en dos lugares |
+|---|---|---|---|
+| Lugar nuevo dibujado en el motor | 25 a 45 mil tokens | 3 a 8 mil | 80 a 140 mil |
+| Foto real de banco gratuito con el dibujo encima | 10 a 20 mil | 2 a 5 mil | 35 a 70 mil |
+
+- Lo dibujado queda hecho para animar después: no se paga dos veces.
+- En una foto real nada reacciona: el agua no salpica sola y la cámara casi no se mueve. Sirve para planos de situación
+  o de asombro, no para donde hay contacto físico. Descargar la foto necesita el sí del dueño, lleva su licencia
+  anotada y no va al repositorio.
+- Regla propuesta: lugar dibujado donde hay acción física; foto real donde solo se mira. Tope por guion ilustrado: lo
+  fija el Motor en cada orden.
+- Para ahorrar: primero **un solo fotograma del lugar principal**; si el dueño lo aprueba, el resto.
 
 ## 4. El orden de trabajo, de punta a punta
 
