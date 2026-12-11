@@ -84,3 +84,15 @@ la PC (púas, boa de plumas y plataformas blancas sobre fondo claro son lo difí
 
 **Necesita el sí del dueño:** los créditos del paso 3, con el número a la vista. El escenario propio (paso 4) lo
 escribe el sub-cerebro si la prueba pasa.
+
+## 7. Decisión del dueño sobre el escenario (2026-12-11)
+
+Dicho a Producción, al preguntar para qué servía la segunda pasada: «Es lo que quiero que salga en el escenario que ya
+está el mismo del perro». El video completo ya generado (98 créditos, 14,04 s) es lo que pidió, con su escenario. La
+segunda pasada de 23 créditos no se hace y la sección 6 (plan combinado) queda sin objeto para este video; la regla de
+costo sigue valiendo para otros recursos.
+
+Queda abierto: el audio (el clip está mudo; la música del reel es de otra cuenta y el dueño decidió «manejarlo como
+audio original»); el riesgo de reclamo por imitar escenario y público, que mira el Manager de redes antes de publicar;
+las zapatillas en vez de plataformas, que el dueño no pidió corregir. Es una prueba: para publicarla hacen falta
+proyecto, ficha, reporte y firmas.
