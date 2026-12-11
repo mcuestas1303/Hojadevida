@@ -174,6 +174,27 @@ Control automático (lo propone Producción; se hace si el costo lo permite): so
 zambullida tiene superficie de salida y salpicadura, todo posarse tiene suelo y sedimento, ningún personaje está sin
 apoyo fuera del agua. **Si una acción no cumple sus leyes básicas en imagen, la animática no se presenta.**
 
+## 6d. Animación y fotografía escriben con el Generador (v1.3, 2026-12-11)
+
+Dueño, textual (relatado por Producción): «El director de animación debe tener esa tarea; creo que el error está en
+que la generación de prompt se está haciendo por separado; hay agentes de audiovisual que deben colaborar en la
+generación del prompt».
+
+Lectura del Motor (interpretación, no cita): el prompt deja de escribirse solo. Antes de declarar «texto final», el
+Generador llama a dos oficios del equipo audiovisual, que ya existen como agentes del repositorio:
+
+| Oficio | Qué escribe en la hoja | Contra qué trabaja |
+|---|---|---|
+| `director-de-animacion` | Por acción: apoyo, desde dónde y hacia dónde, gesto reconocible, qué le pasa al medio, reacción de los demás. Marca qué verbo o pose ya existe y cuál hay que pedir | La hoja corta de verbos y poses de Producción |
+| `director-de-fotografia` | Por tramo: cámara (dónde empieza, dónde termina, velocidad), luz y fondo, qué tiene que quedar a la vista | Los escenarios y sus superficies |
+
+- El Generador sigue siendo el dueño del paquete y de la historia; los dos oficios llenan sus campos y devuelven dudas.
+- La hoja sale con la lista «hay que pedir» ya hecha: verbos y poses al Creador, lo de motor al Motor con costo.
+- La revisión de animación en Producción antes de la animática (método 2, 0e-1) queda como comprobación corta.
+- No se mezclan conversaciones: el Generador llama a los agentes desde la suya. Producción pone su hoja corta al día.
+- **Costo:** dos agentes por pieza. El Generador lo estima antes de la primera pieza y se le informa al dueño; se mide
+  contra lo que hoy cuesta rehacer (tres pasadas de corrección y una animática sin visto en TIN-EN-L-002).
+
 ## 7. Dudas del Motor
 
 - La lista de lo que Producción usa es lo que Producción recuerda, no una medición.
