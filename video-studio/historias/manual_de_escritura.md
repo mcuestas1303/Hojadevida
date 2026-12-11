@@ -155,6 +155,17 @@ Producción dibujó el lugar y un plano a partir del texto. No tuvo que inventar
 
 Detalle de la prueba: `metodo/pruebas/2026-12-11_prueba_espigon_paso_a.md`.
 
+**Segunda prueba (escena «Tin espera el internet», 2026-12-11).** Producción no tuvo que inventar historia, lugar ni
+causa. Se pasó del tope (≈ 95 mil tokens contra 70 mil) por repintar un error del motor. Tres reglas más:
+
+- **Cada movimiento y cada mirada dicen con qué pose terminan.** Si el texto no la nombra, el motor pone una por
+  defecto que no corresponde (Tin salió achaparrado).
+- **Un gesto que es el chiste o el giro de la escena se comprueba contra el inventario antes de escribirlo.** El toque
+  con la punta del pie no existía y quedó en un cambio de peso.
+- **Las cuentas de tiempo se suman antes de entregar.** Un plano pedía dos segundos de negro que no cabían.
+
+Detalle: `metodo/pruebas/2026-12-11_prueba_internet_bajo_el_mar.md`.
+
 ## 6. Lo que este manual todavía no tiene
 
 - El estudio del 6 de diciembre ya trae siete cortos casi sin diálogo como casos (su sección 4). Faltan las fichas de
