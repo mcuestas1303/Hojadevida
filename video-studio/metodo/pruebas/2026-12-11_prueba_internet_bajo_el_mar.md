@@ -67,3 +67,12 @@ Guion: `motor_de_accion/guiones/acciones/prueba_internet.pieza.json` y `prueba_i
 La primera pintada dejó a Tin achaparrado en el plano 3 y al final. Dos causas: `mirar` sin `pose` usa la postura de
 vuelo, y `mover` sin `pose_al_llegar` deja al personaje hundido. La muestra de 12 fotogramas ya lo mostraba y no lo
 vi. Queda para el control previo: toda acción `mirar` y `mover` debe traer su pose, y el compilador debería avisarlo.
+
+## 7. Repintada sin traje (misma fecha)
+
+El dueño vio la primera versión y fijó la regla: Tin y Tan sin trajes especiales. El «traje» y el brillo ancho eran
+el contorno blanco de `espacio: true` (5 px por lado, ≈ 0,08 R), que además engordaba el lápiz y los miembros. Se
+quitó, se puso el candado (`control_de_traje.py`, compilador) y se repintaron 432 fotogramas; el plano 4 no cambia.
+Medida del lápiz sin contorno: razón largo ÷ ancho 5,5 a 5,6 (ficha: ≈ 5,9), mismo tamaño en todos los cuadros medidos.
+Sigue corto: el lápiz «como antena» queda a la altura del pecho; sin contorno los cuerpos son finos y hay que mirar
+cómo se leen en celular. Salida: `metodo/pruebas/salida/prueba_internet_sin_traje.mp4`.
