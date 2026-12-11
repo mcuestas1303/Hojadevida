@@ -100,3 +100,13 @@ cuerpos tienden a perder su forma eso tambien se debe cuidar».
 - Se quitan solo los trajes de protección. Las prendas de época o de ambientación de cada universo se quedan.
 - El brillo alrededor de los cuerpos va angosto: acompaña la silueta, no la agranda ni la vuelve un aro.
 - El lápiz y los cuerpos conservan su forma en todos los fotogramas, también al moverse, girar o achicarse.
+
+## 2026-12-11 · La escena de alineación quedó aprobada
+
+«Tin y tan aprobado» (después de ver «Tin espera el internet» repintada sin traje).
+
+- La forma de escribir de esa escena es la vara: lugar con nombre, planos con «qué se mira», medidas y tiempos, pose
+  final de cada movimiento, narrador con pocas palabras de los personajes.
+- El aspecto aprobado es el de base: sin traje, sin halo, lápiz y cuerpos con el grosor de su ficha.
+- Lo que Producción marcó como corto (gesto del pie, lápiz en alto, cara de Tin, sin voz ni sonido) no fue objetado
+  por el dueño; sigue siendo deuda del equipo, no algo ya resuelto.
