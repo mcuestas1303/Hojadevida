@@ -28,6 +28,11 @@ sub-cerebro: «tomar el movimiento de una referencia y ponérselo a un personaje
 > sin música y al publicar en Instagram o TikTok se le pone el audio desde la propia aplicación; b) el audio va dentro
 > del archivo, con riesgo de reclamos en YouTube. Opciones para el escenario: el de la referencia o uno nuestro.
 
+> **Música: decidida por el dueño (relatado por Keter, 2026-12-11): «PBV2 b y manejarlo como audio original».** El
+> audio de la referencia va dentro del archivo. El riesgo de reclamos de derechos, sobre todo en YouTube, se le avisó y
+> lo decidió igual. Qué significa «manejarlo como audio original» al publicar lo confirma él con el Manager de redes.
+> El punto 3 de abajo queda sin efecto. La toma de prueba sigue sin audio: mide el cuerpo.
+
 1. **Primero una sola toma, no las cuatro.** La toma 2 (de frente, balanceo de brazos, ≈ 2,5 s), a 720p. Spike es alto
    y flaco y el perro es bajo y ancho: si el cuerpo se deforma, se sabe gastando lo mínimo.
 2. **Del video ajeno se toma el movimiento, no el escenario.** La pasarela, el público y la luz del reel son obra de
