@@ -204,6 +204,8 @@ SONIDOS = {  # nombre: (función, pico en dBFS)
 }
 
 
+import sonidos_de_accion as SA      # sonidos que nacen de las marcas del motor (chapuzón, ambiente bajo el agua…): tabla MARCA → SONIDO
+SONIDOS.update({n: (f, SA.NIVEL[n]) for n, f in SA.banco(SR, rng).items()})
 SONIDOS.update(CFG.get("sonidos", {}))      # sonidos propios del video: nombre → (función, pico en dBFS)
 
 
@@ -276,7 +278,7 @@ def pista_efectos(eventos):
         fn, pico = SONIDOS[e["nombre"]]
         pico = CFG.get("niveles", {}).get(e["nombre"], pico)                       # nivel propio del video para un sonido
         pico = nivel_bajo_voz(e["nombre"], e["cuadro"], pico)
-        poner(p, fn(), e["cuadro"], pico); usados.append((e["cuadro"], e["nombre"], pico))
+        poner(p, fn((e["hasta"] - e["cuadro"]) / FPS) if e.get("hasta") else fn(), e["cuadro"], pico); usados.append((e["cuadro"], e["nombre"], pico))
     for f, n in CFG.get("firma", ((0, "firma_whoosh_regreso"), (10, "firma_atrapada"), (N - 17, "firma_chasquido"), (N - 15, "firma_whoosh_ida"))):      # un video con la firma en el motor declara sus fotogramas
         fn, pico = SONIDOS[n]; pico = nivel_bajo_voz(n, f, pico); poner(p, fn(), f, pico); usados.append((f, n, pico))
     # ambientes largos del video (crepitar, zumbido…): (desde, hasta, nivel en dBFS)
@@ -394,6 +396,9 @@ def medir(ruta):
 def main():
     ev = json.loads(Path(sys.argv[2]).read_text(encoding="utf-8"))["eventos"]
     if callable(CFG.get("eventos")): ev = CFG["eventos"](ev)      # el video decide qué sonido lleva cada marca del motor y añade los suyos
+    _m = json.loads(Path(sys.argv[2]).read_text(encoding="utf-8")).get("medidas", {}).get("marcas", [])      # toda marca visual con consecuencia trae su sonido
+    ev = ev + [e for e in SA.eventos_de_marcas(_m) if not any(x["nombre"] == e["nombre"] and abs(x["cuadro"] - e["cuadro"]) <= 2 for x in ev)]
+    if SA.faltan(_m, ev): raise SystemExit(f"NO PASA: marcas sin sonido: {[x['nombre'] for x in SA.faltan(_m, ev)]}")
     SAL.mkdir(parents=True, exist_ok=True)
     n = int(DUR * SR)
     voz = leer(AUDIO / CFG.get("voz", "dialogo_110.wav")); voz = np.pad(voz, (0, max(0, n - len(voz))))[:n]

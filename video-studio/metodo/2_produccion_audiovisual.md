@@ -137,6 +137,12 @@ firmas y la puerta, y el dueño lo vio «cortado», lento, con silencios y con l
   antes del remate (`silencio_remate_f`, 6 si no se dice).
 - Los topes son hipótesis hasta que el Motor mida las referencias. Estas medidas filtran errores; que la pieza emocione lo dice
   una persona. Los bancos de emoción viven en `video-studio/bancos/{voz,sonido,pose}/`, sin audios ni imágenes (repositorio público).
+- **Toda acción con consecuencia física trae su sonido, y sale sola del motor (dueño, 2026-12-14: «cuando entran al agua no hay
+  ruido; ¿cómo vas a corregir eso en este y otros videos?»).** El verbo que dibuja la consecuencia deja su marca en `medidas.marcas` y
+  `herramientas/sonidos_de_accion.py` la convierte en sonido (tabla MARCA → SONIDO: salpicadura → chapuzón según la fuerza; cámara
+  sumergida → ambiente bajo el agua). `sonido_canal.py` suma esos sonidos y **no pasa** si una marca obligada queda muda. Un verbo nuevo
+  con consecuencia (pasos, golpe contra algo, objeto que cae) entra con su fila en esa tabla. Las pruebas por tramos también llevan
+  sonido: `sonidos_de_accion.py --tramo <eventos.json> <desfase> … --voz … --salida …`. Sonidos sintetizados; los valida un oído humano.
 
 ## 0e. Leyes básicas: apoyo, causa y consecuencia (dueño, 2026-12-11)
 

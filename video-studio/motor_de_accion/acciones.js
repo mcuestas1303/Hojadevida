@@ -154,7 +154,7 @@ export const VERBOS = {
     hace: (c, a) => { cableEspigon(c, a); } },
   agua: { opc: ['nivel', 'orilla_x', 'cielo', 'agua_arriba', 'agua_medio', 'agua_fondo', 'tierra', 'lugar', 'metro', 'hora', 'farol_x', 'farol_z', 'farol_alto', 'argolla_x', 'caja_x', 'tinte', 'metros_por_raya', 'escala_desde'],          // tinte: [[unidades bajo la superficie, 'rgba(…)'], …] para el agua de delante (lo hondo); metros_por_raya y escala_desde: qué número lleva cada raya de la escala del muro
    
-    hace: (c, a) => { if (c.agua) throw new Error('GUION POR ACCIONES: «agua» va una sola vez por pieza'); c.agua = crearAgua(c, a); } },
+    hace: (c, a) => { if (c.agua) throw new Error('GUION POR ACCIONES: «agua» va una sola vez por pieza'); c.agua = crearAgua(c, a); if ((a.nivel ?? -0.9) > 0.5) c.marcas.push({ nombre: 'bajo_el_agua', f0: 0, f1: c.N - 1 }); } },          // la cámara está sumergida toda la pieza: lleva su ambiente
   burbujas: { pide: ['quien', 'desde', 'hasta'], opc: ['cada', 'r'], anclas: ['desde', 'hasta'], quienes: ['quien'],          // hilo de burbujas que sale de la cabeza de `quien` mientras está bajo el agua
     hace: (c, a) => { if (!c.agua) throw new Error('GUION POR ACCIONES: «burbujas» sin «agua» antes'); c.agua.burbujas(c.F(a.desde), c.F(a.hasta), () => { const h = c.B.personajes[a.quien].cabezaMundo; return h ? [h.x, h.y + 0.3] : null; }, a.cada ?? 9, a.r ?? 0.06); } },
   salpicar: { pide: ['en', 'x'], opc: ['fuerza', 'ancho'], anclas: ['en'],          // fuerza: 0,35 un objeto chico · 1 clavado limpio · 1,5 de pie · 2 bomba (manual/18, 5.1)
@@ -360,7 +360,7 @@ function crearAgua(c, a = {}) {
         m.soltar('gota', V(x + u * (ancho + 0.08), NIV + 0.05, ZF + 0.1), V(lado * (0.5 + 1.7 * ab) * (0.6 + 0.5 * k), (3.6 - 1.5 * ab) * (0.75 + 0.35 * k), 0), 0.12, 1); } }]);
       cola.push([f + 5, () => { for (let i = 0; i < Math.round(1 + 2 * k); i++) m.soltar('gota', V(x, NIV + 0.1, ZF + 0.1), V(m.ra(-0.15, 0.15), (4.2 + 1.3 * i) * (0.7 + 0.3 * k), 0), 0.05, 1); }]);          // chorro central, un momento después
       const nb = Math.round(4 + 8 * k); for (let i = 0; i < nb; i++) cola.push([f + 1 + Math.round(i * 22 / nb), () => nace(x + m.ra(-1, 1) * (ancho + 0.12), NIV - m.ra(0.25, 0.5 + 0.9 * k), m.ra(0.07, 0.11 + 0.07 * k))]);
-      c.marcas.push({ nombre: 'salpicadura', f0: f, f1: f + 30 }); },
+      c.marcas.push({ nombre: 'salpicadura', f0: f, f1: f + 30, k }); },          // la marca trae la fuerza: de ahí sale el tamaño del chapuzón (herramientas/sonidos_de_accion.py)
     // hilo de burbujas que sale de un punto que se mueve bajo el agua (un cuerpo, un lápiz)
     burbujas(f0, f1, donde, cada = 5, r = 0.07) { for (let f = f0; f <= f1; f += cada) cola.push([f, () => { const p = donde(f); if (p && p[1] < NIV - 0.15) nace(p[0] + m.ra(-0.05, 0.05), p[1] + 0.1, r * m.ra(0.7, 1.3)); }]); },
     paso(f) {
