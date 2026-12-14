@@ -120,3 +120,15 @@ algo que no deberia pasar».
 - En un personaje de aspecto real, el parecido de la cara se sostiene en todo el video o la pieza no sirve.
 - Que «se note que es IA» es motivo de rechazo. Se juzga antes de presentarlo, mirando la cara en los momentos de giro.
 - Antes de pagar un video de movimiento, la hoja del personaje tiene cara en varias vistas y cuerpo limpio.
+
+## 2026-12-11 · «M» aprobado; la animación mejoró; toda acción suena
+
+Dicho a Producción: «Con respecto a M estamos bien, con respecto a Tin y tan mejoramos la animación ahora solo cuando
+entran al agua no hay ruido como vas a corregir eso en este y otros videos».
+
+- El baile de «M» con la hoja de dos imágenes quedó bien.
+- La animación de los pasos 1 a 3 del océano, con las poses de nado, va en la dirección que busca.
+- Toda acción que en la vida suena, suena en el video, también en las pruebas por tramos. Pide el arreglo de raíz,
+  «en este y otros videos», no un parche en una pieza.
+- Al escribir: la historia nombra lo que se oye en el lugar y los silencios; el sonido de cada acción lo pone
+  Producción por regla.
