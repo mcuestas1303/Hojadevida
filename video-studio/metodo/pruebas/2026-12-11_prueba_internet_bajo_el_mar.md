@@ -88,3 +88,12 @@ cómo se leen en celular. Salida: `metodo/pruebas/salida/prueba_internet_sin_tra
 - **Pasos 4 a 8:** autorizados por el dueño, sin empezar. Antes de pintar: poses decididas y cuenta afinada por tramo al Motor.
 - Los fotogramas pintados están en la carpeta temporal de la conversación, no en el repositorio: si se pierde, se repinta
   con `FORMATO=16x9 node render.js <salida> <N> b_noche_de_tinta patio_tienda_de_computadoras 1 <guion>` (A: 380; B: 301).
+
+## 9. Nota de estado: océano, sonido y tramo 4 (2026-12-14)
+
+- Pasos 1 a 3 presentados completos (22,7 s): el tramo B ya usa las seis poses de agua del Creador (bajan de cabeza, flotan remando). El dueño: «con respecto a Tin y Tan mejoramos la animación»; pidió el sonido al entrar al agua «en este y otros videos».
+- Sonido que nace de la acción: `herramientas/sonidos_de_accion.py` (tabla MARCA → SONIDO), `sonido_canal.py` lo suma y bloquea una marca muda, `herramientas/armar_tramo.py` arma cada tramo con subtítulos, voz y sonido. Sonidos sintetizados; el dueño oyó el tramo y dijo «Si seguí».
+- Tramo 4 (f680–1010, líneas 5 y 6), `oceano_p13_c`: verbo nuevo `oscuridad` (velo negro con hueco donde está el farol; punto de luz lejano para el lápiz) y `encender_luz` con `pasa` (el farol cambia de mano). Presentado como prueba.
+- Corto en el tramo 4: «tantea, tirita, tropieza» va con la pose de flotar y un temblor (no hay pose propia); no se ve la hoja de la que Tan despega el farol; el farol es chico; unos 6 s casi a oscuras (velo 0,8).
+- Tramo 5: NO se pinta achatando la figura sin permiso escrito (Motor): primero una muestra de 2 o 3 fotogramas.
+
