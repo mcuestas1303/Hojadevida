@@ -95,6 +95,7 @@ en un plano de los dos se dibujan con el mismo `alto`.
     del dueño, con quién y fecha; lo comprueban `herramientas/compilar_guion.mjs` y `herramientas/control_de_traje.py`.
   - De dónde vino: el «brillo» era el contorno del traje del espacio (12 copias blancas de la silueta corridas 5 px en
     `motor_de_accion/jugadas2.js`), que además engordaba el lápiz y los miembros. Lo halló Producción.
+- **El ambiente no le cambia el cuerpo (regla del dueño, 2026-12-14):** «los cuerpos de tin y tan no se ven afectados por leyes fisicas todo lo demas si». La presión, el frío, el calor, el peso o el vacío no lo deforman, no lo aplastan ni lo hacen temblar; la física se muestra en objetos, entorno y actuación. `achatarse` y la escala del cuerpo no se usan por causas del ambiente. Va junto con «sin trajes especiales». Detalle en `personajes/JUGADAS.md`.
 - **Variaciones permitidas: inclinación de cabeza para mirar arriba o abajo, hasta ±25°** (añadido el 2026-11-23,
   `palitos.py` 1.3: `cabeza_giro` en `dibujar`). La cabeza gira como un bloque (cara, gorra y lentes) alrededor de la
   base del cuello; el cuerpo no. No cambia ningún rasgo; con 0 se dibuja igual que siempre. Primer uso: la portada

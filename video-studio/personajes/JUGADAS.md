@@ -91,6 +91,7 @@ reposo el personaje es idéntico a su ficha.
 | La cabeza se estira y se aplasta | Hasta ±20 % y durante 4 fotogramas como máximo por golpe; vuelve a redonda. Gorra, lentes, rodete y cara se deforman con ella, sin separarse |
 | La cabeza se inclina más de ±25° | Hasta ±60°, solo al recibir, al volar y al rematar. Para mirar sigue valiendo ±25° |
 | Puños marcados | La mano de punto crece hasta 1,4 veces solo en los fotogramas del golpe. No se dibujan dedos |
-| Achatado sostenido del cuerpo (2026-12-14, aprobado por el Motor como postura con causa física) | `apl` del cuerpo hasta **0,25**, sostenido el tiempo que dure la causa. Solo cuando la historia nombra una causa física **a la vista** (presión, peso, viento). Cambia el cuerpo (tronco más corto, piernas más dobladas); **cabeza, accesorios, lápiz y grosor de línea quedan intactos**. Entra y sale gradual, nunca de un fotograma a otro. No cuenta contra el tope de cabeza ±20 %. Primer uso: tramo 5 del océano, la presión (Tin 0,25; Tan 0,15; ≈ 9,5 s) |
 
 Los límites son norma de partida del Creador; Producción puede pedir otros con la prueba a la vista.
+
+**Los cuerpos de Tin y Tan no obedecen a las leyes físicas del ambiente (regla del dueño, 2026-12-14).** Textual: «Ojo recorda que los cuerpos de tin y tan no se ven afectados por leyes fisicas todo lo demas si». La presión, el frío, el calor, el peso o el vacío no deforman, no aplastan ni hacen temblar sus cuerpos. La física se muestra en los objetos, en el entorno y en la actuación (la cara, el gesto, la pose). `achatarse` y la escala del cuerpo no se usan por causas del ambiente. Los permisos de la tabla de arriba son de gags y golpes propios y quedan como están.
