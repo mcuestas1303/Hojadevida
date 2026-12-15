@@ -1,5 +1,10 @@
 # Historia del sub-cerebro · «How Deep Is the Ocean» · del agua hacia abajo y de vuelta
 
+> **CORREGIDO POR REGLA DEL DUEÑO (2026-12-11):** «los cuerpos de tin y tan no se ven afectados por leyes fisicas todo lo
+> demas si». Donde este borrador dice que Tin y Tan se achatan, se aplastan, tiritan o les pesa el cuerpo, **no vale**:
+> la presión y el frío se muestran en el farol, las burbujas, el hierro y el entorno, y ellos lo actúan con su cuerpo de
+> siempre. Manda `canales/nostalgia-tin-y-tan/PARAMETROS.md`.
+
 Sigue a `2026-12-11_escena_oceano_pasos_1_a_3.md`. Con las dos, la pieza queda escrita entera (≈ 100 s).
 **Borrador para juzgar como texto.** Las líneas de voz 3 a 16 son las del texto final ya grabado y no cambian. Los
 tiempos salen de la voz real. Se conservan las claves de estructura y de número de la orden: 10 tramos, 7 paradas,
