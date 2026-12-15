@@ -66,6 +66,7 @@ en un plano de los dos se dibujan con el mismo `alto`.
   medidas, que no cambian de largo ni de grosor ni se doblan. Están en `personajes/tin/ficha.md` («Medidas fijas del lápiz»).
 - **Sin halo ni borde añadido (2026-12-11):** vale igual para Tan. Ancho máximo cero; el único contorno es el de la ficha
   y cualquier borde extra necesita `traje_autorizado` del dueño. Detalle en `personajes/tin/ficha.md`.
+- **El ambiente no le cambia el cuerpo (regla del dueño, 2026-12-14):** vale igual para Tan; ni presión, frío, calor, peso o vacío la deforman. Detalle en `personajes/tin/ficha.md` y `personajes/JUGADAS.md`.
 - **Variaciones permitidas: inclinación de cabeza para mirar arriba o abajo, hasta ±25°** (añadido el 2026-11-23,
   `palitos.py` 1.3: `cabeza_giro` en `dibujar`). La cabeza gira como un bloque (cara, rodete) alrededor de la
   base del cuello; el cuerpo y la bufanda no. No cambia ningún rasgo; con 0 se dibuja igual que siempre. Primer uso: la portada
