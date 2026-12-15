@@ -1,0 +1,65 @@
+"""Une tramos ya pintados y subtitulados (los que arma `armar_tramo.py`) en una sola pieza, sin repintar. Gratis.
+
+La voz se coloca una vez sobre la pieza entera y los sonidos salen de las marcas de todos los tramos juntas: el
+ambiente de un tramo que sigue en el siguiente suena de corrido, sin arrancar de nuevo en cada unión.
+
+Uso: python herramientas/unir_tramos.py <lista.json> <salida.mp4>
+lista.json: {"proyecto": "…", "tramos": [{"video": "….mp4", "desde": 0, "n": 680, "eventos": [["….json", 0], …]}, …]}
+  desde, n: fotogramas que se usan de ese video · eventos: medidas del motor y su fotograma de arranque DENTRO DE LA PIEZA
+Comprueba: total de fotogramas, que cada unión sea el fotograma que toca y que cada línea de la voz entre completa.
+"""
+import json, subprocess, sys, wave
+from pathlib import Path
+import numpy as np
+
+AQUI = Path(__file__).resolve().parent
+sys.path.insert(0, str(AQUI))
+import sonidos_de_accion as SA
+
+FPS, SR = 30, 48000
+
+
+def cuadro(v, k):      # un fotograma exacto, chico y en gris, para comparar
+    r = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{max(0, k - 0.5) / FPS:.5f}", "-i", str(v), "-frames:v", "1", "-vf", "scale=480:270,format=gray", "-f", "rawvideo", "-"], capture_output=True, check=True).stdout
+    return np.frombuffer(r, np.uint8).astype(float)
+
+
+def main():
+    c = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8")); sal = Path(sys.argv[2]); T = c["tramos"]; N = sum(t["n"] for t in T)
+    aud = Path(c["proyecto"]) / "05_audio"; lee = lambda f: json.loads((aud / f).read_text(encoding="utf-8"))["lineas"]
+    marcas = []
+    for t in T:
+        for ruta, f0 in t["eventos"]:
+            for m in json.loads(Path(ruta).read_text(encoding="utf-8"))["medidas"]["marcas"]:
+                m = {**m, "f0": m["f0"] + f0, "f1": m["f1"] + f0}; p = next((q for q in marcas if q["nombre"] == m["nombre"] and q["nombre"].startswith("bajo_") and m["f0"] - q["f1"] <= 2), None)
+                if p: p["f1"] = max(p["f1"], m["f1"])
+                else: marcas.append(m)
+    ev = SA.eventos_de_marcas(marcas)
+    if SA.faltan(marcas, ev): raise SystemExit(f"NO PASA: marcas sin sonido: {SA.faltan(marcas, ev)}")
+    with wave.open(str(aud / "toma_voz.wav")) as w: sr0, ch = w.getframerate(), w.getnchannels(); x = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(float) / 32768
+    x = x.reshape(-1, ch).mean(axis=1)
+    if sr0 != SR: x = np.interp(np.arange(int(len(x) * SR / sr0)) * sr0 / SR, np.arange(len(x)), x)
+    toma = {l["n"]: l for l in lee("tiempos_de_toma.json")}; voz = np.zeros(int(N / FPS * SR)); fin = 0; fallas = []
+    for l in lee("tiempos_para_acciones.json"):
+        s = x[int(toma[l["n"]]["t0"] * SR):int(toma[l["n"]]["t1"] * SR)]; i = int(l["f0"] / FPS * SR)
+        if i < fin or i + len(s) > len(voz): fallas.append(f"la línea {l['n']} se pisa con la anterior o se sale")
+        voz[i:i + len(s)] += s[:len(voz) - i]; fin = i + len(s)
+    fx = SA.pista(ev, N, SR); k = int(0.06 * SR); e = np.convolve(np.abs(voz), np.ones(k) / k, mode="same")
+    mez = np.clip(voz + fx * (1 - 0.5 * np.clip(e / 0.05, 0, 1)), -0.98, 0.98); wv = sal.with_suffix(".wav")
+    with wave.open(str(wv), "w") as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((mez * 32767).astype(np.int16).tobytes())
+    ent = sum((["-i", t["video"]] for t in T), []); fil = "".join(f"[{i}:v]trim=start_frame={t['desde']}:end_frame={t['desde'] + t['n']},setpts=PTS-STARTPTS[v{i}];" for i, t in enumerate(T))
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *ent, "-i", str(wv), "-filter_complex", fil + "".join(f"[v{i}]" for i in range(len(T))) + f"concat=n={len(T)}:v=1[v]", "-map", "[v]", "-map", f"{len(T)}:a",
+                    "-r", str(FPS), "-c:v", "libx264", "-crf", "15", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(sal)], check=True); wv.unlink()
+    n = int(subprocess.run(["ffprobe", "-v", "error", "-count_packets", "-select_streams", "v", "-show_entries", "stream=nb_read_packets", "-of", "csv=p=0", str(sal)], capture_output=True, text=True).stdout.strip().strip(","))
+    if n != N: fallas.append(f"salieron {n} fotogramas y tocaban {N}")
+    f, un = 0, []
+    for t in T:
+        for g, h in ((f, t["desde"]), (f + t["n"] - 1, t["desde"] + t["n"] - 1)):
+            d = float(np.abs(cuadro(sal, g) - cuadro(t["video"], h)).mean()); un.append((g, round(d, 2)))
+            if d > 1.5: fallas.append(f"el fotograma {g} no es el que toca (diferencia {d:.1f})")
+        f += t["n"]
+    print(json.dumps({"fotogramas": n, "segundos": round(n / FPS, 2), "pico": round(float(np.abs(mez).max()), 2), "bordes": un, "sonidos": [(q["cuadro"], q["nombre"]) for q in ev], "fallas": fallas}, ensure_ascii=False)); sys.exit(bool(fallas))
+
+
+if __name__ == "__main__":
+    main()
