@@ -25,9 +25,14 @@ MARCAS = {
     "bajo_el_agua": ("ambiente_bajo_el_agua", True),      # dura lo que dura la marca
     "hilo_de_burbujas": ("burbujas", False),
     "posarse_*": ("posarse", True),      # los pies tocan el barro: blando y grave
+    "recoge_lapiz": ("recoge_lapiz", True),      # sale del barro y queda en la mano
+    "saca_hoja": ("papel", True),
+    "dibuja_*": ("trazo_lapiz", True),      # dura lo que dura el dibujo
+    "doblez": ("doblez", True),
     "luz_enciende": ("luz_enciende", True),      # el farol dibujado se prende: un toque de papel y un brillo que sube
 }
-NIVEL = {"chapuzon_chico": -24, "chapuzon": -14, "chapuzon_grande": -11, "ambiente_bajo_el_agua": -30, "burbujas": -30, "luz_enciende": -20, "posarse": -20}
+NIVEL = {"chapuzon_chico": -24, "chapuzon": -14, "chapuzon_grande": -11, "ambiente_bajo_el_agua": -30, "burbujas": -30, "luz_enciende": -20, "posarse": -20, "recoge_lapiz": -20, "papel": -24, "trazo_lapiz": -26, "doblez": -18}
+CON_DURACION = ("ambiente_bajo_el_agua", "burbujas", "trazo_lapiz", "doblez")
 
 
 def _regla(nombre):
@@ -102,7 +107,18 @@ def banco(SR=48000, rng=None):
         d = 0.8; t = t_(d); y = ruido(d, 60, 500) * np.minimum(1, t / 0.05) * np.exp(-4 * t / d)
         poner(y, np.sin(2 * np.pi * np.cumsum(90 * (45 / 90) ** (t_(0.25) / 0.25)) / SR) * np.exp(-5 * t_(0.25) / 0.25), 0, 0.8); return y
 
-    return {"posarse": lambda d=None: posarse(), "luz_enciende": lambda d=None: luz(), "chapuzon_chico": lambda d=None: chapuzon(0.3), "chapuzon": lambda d=None: chapuzon(1.0), "chapuzon_grande": lambda d=None: chapuzon(1.8),
+    def recoge():
+        y = np.zeros(int(0.35 * SR)); poner(y, ruido(0.16, 150, 900) * np.sin(np.pi * t_(0.16) / 0.16), 0, 0.7); poner(y, np.sin(2 * np.pi * 210 * t_(0.08)) * np.exp(-50 * t_(0.08)), 0.15, 0.9); return y
+
+    def papel(d=0.3):      # papel que se mueve: soplo agudo con crujidos
+        t = t_(d); y = 0.5 * ruido(d, 1500, 8000) * np.sin(np.pi * t / d)
+        for _ in range(int(26 * d)): poner(y, ruido(0.02, 2000, 9000) * np.exp(-220 * t_(0.02)), rng.uniform(0, max(0.01, d - 0.03)), rng.uniform(0.3, 1))
+        return y
+
+    def trazo(d):      # grafito: raspado que va y viene, unas 5 rayas por segundo (el motor mueve la mano cada 6 fotogramas)
+        t = t_(d); return ruido(d, 1800, 6500) * np.abs(np.sin(np.pi * 5 * t)) ** 0.7 * (0.8 + 0.2 * np.sin(2 * np.pi * 0.9 * t)) * np.minimum(1, np.minimum(t, d - t) / 0.05)
+
+    return {"recoge_lapiz": lambda d=None: recoge(), "papel": lambda d=None: papel(), "trazo_lapiz": lambda d=None: trazo(d or 1.2), "doblez": lambda d=None: papel(d or 0.87), "posarse": lambda d=None: posarse(), "luz_enciende": lambda d=None: luz(), "chapuzon_chico": lambda d=None: chapuzon(0.3), "chapuzon": lambda d=None: chapuzon(1.0), "chapuzon_grande": lambda d=None: chapuzon(1.8),
             "burbujas": lambda d=None: burbujas(d or 1.2), "ambiente_bajo_el_agua": lambda d=None: ambiente(d or 3.0)}
 
 
@@ -110,7 +126,7 @@ def pista(eventos, n_fotogramas, SR=48000):
     B = banco(SR); p = np.zeros(int(n_fotogramas / FPS * SR))
     for e in eventos:
         d = (e["hasta"] - e["cuadro"]) / FPS if e.get("hasta") else None
-        x = B[e["nombre"]](d) if e["nombre"] in ("ambiente_bajo_el_agua", "burbujas") else B[e["nombre"]]()
+        x = B[e["nombre"]](d) if e["nombre"] in CON_DURACION else B[e["nombre"]]()
         x = x / (np.abs(x).max() + 1e-9) * 10 ** (NIVEL[e["nombre"]] / 20)
         i = int(e["cuadro"] / FPS * SR); x = x[:max(0, len(p) - i)]; p[i:i + len(x)] += x
     return p

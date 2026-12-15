@@ -228,7 +228,7 @@ class Personaje {
 
 // ---------------------------------------------------------------- escena
 const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
-renderer.setPixelRatio(1); renderer.setSize(W, H); renderer.setClearColor(C.fondo);
+renderer.localClippingEnabled = true; renderer.setPixelRatio(1); renderer.setSize(W, H); renderer.setClearColor(C.fondo);
 renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 document.body.appendChild(renderer.domElement);
 const escena = new THREE.Scene();
