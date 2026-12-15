@@ -26,8 +26,8 @@
    "nivel": 2,
    "orilla_x": 0.2,
    "metro": 0.95,
-   "metros_por_raya": 50,
-   "escala_desde": 3550,
+   "metros_por_raya": 500,
+   "escala_desde": -3000,
    "agua_arriba": "#061A30",
    "agua_medio": "#030E1C",
    "agua_fondo": "#01060C",
@@ -44,7 +44,10 @@
      40,
      "rgba(3,12,28,0.7)"
     ]
-   ]
+   ],
+   "escala_brilla": 0.75,
+   "alto_muro": 19,
+   "flejes": 2.4
   },
   {
    "verbo": "oscuridad",
@@ -61,15 +64,15 @@
      0.08
     ],
     [
-     140,
-     2.7,
-     -9.75,
-     0.06
+     84,
+     2.65,
+     -13.1,
+     0.07
     ],
     [
      300,
      2.8,
-     -10.6,
+     -14.35,
      0.03
     ]
    ]
@@ -83,7 +86,8 @@
     30,
     150,
     0.55
-   ]
+   ],
+   "cuelga": true
   },
   {
    "verbo": "camara",
@@ -91,22 +95,22 @@
    "claves": [
     [
      "escena",
-     2.3,
+     1.6,
      -7.5,
      40
     ],
     [
-     "escena+60",
-     2.7,
-     -7.45,
-     41,
+     "escena+88",
+     1.65,
+     -11.2,
+     39,
      "io"
     ],
     [
      "escena+309",
-     2.7,
-     -7.55,
-     42
+     1.65,
+     -11.4,
+     39
     ]
    ]
   },
@@ -114,10 +118,10 @@
    "verbo": "volar",
    "quien": "tin",
    "desde": "escena",
-   "hasta": "escena+56",
+   "hasta": "escena+84",
    "a": [
     2.1,
-    -8.5
+    -12.25
    ],
    "pose": "POS-agua-flota",
    "pose_final": "POS-agua-flota",
@@ -129,10 +133,10 @@
    "verbo": "volar",
    "quien": "tan",
    "desde": "escena+4",
-   "hasta": "escena+62",
+   "hasta": "escena+88",
    "a": [
     3.8,
-    -8.3
+    -12.05
    ],
    "pose": "POS-agua-flota",
    "pose_final": "POS-agua-flota",
@@ -143,14 +147,14 @@
   {
    "verbo": "pose",
    "quien": "tin",
-   "en": "escena+62",
+   "en": "escena+90",
    "pose": "POS-agua-flota-senala",
    "transicion": 12
   },
   {
    "verbo": "pose",
    "quien": "tin",
-   "en": "escena+120",
+   "en": "escena+134",
    "pose": "POS-agua-flota",
    "transicion": 14
   },

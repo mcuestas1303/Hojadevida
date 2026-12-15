@@ -239,7 +239,7 @@ export const VERBOS = {
   // toques: [f, …] en toque_x (la piedra cede un dedo y una onda corre al borde en 12 f) · luz: [[f, tramo 0..3], …] punto de luz que viaja (0 hondo → 1 superficie → 2 canto → 3 caja) · destello: f (6 f) · cielo: [[f0, f1], …] punto que cruza el cielo
   cable: { opc: ['toques', 'toque_x', 'luz', 'destello', 'cielo', 'hondo'],
     hace: (c, a) => { cableEspigon(c, a); } },
-  agua: { opc: ['nivel', 'orilla_x', 'cielo', 'agua_arriba', 'agua_medio', 'agua_fondo', 'tierra', 'lugar', 'metro', 'hora', 'farol_x', 'farol_z', 'farol_alto', 'argolla_x', 'caja_x', 'tinte', 'metros_por_raya', 'escala_desde', 'fosa_x', 'escala_brilla', 'escala_hasta', 'alto_muro'],          // tinte: [[unidades bajo la superficie, 'rgba(…)'], …] para el agua de delante (lo hondo); metros_por_raya y escala_desde: qué número lleva cada raya de la escala del muro
+  agua: { opc: ['nivel', 'orilla_x', 'cielo', 'agua_arriba', 'agua_medio', 'agua_fondo', 'tierra', 'lugar', 'metro', 'hora', 'farol_x', 'farol_z', 'farol_alto', 'argolla_x', 'caja_x', 'tinte', 'metros_por_raya', 'escala_desde', 'fosa_x', 'escala_brilla', 'escala_hasta', 'alto_muro', 'flejes'],          // tinte: [[unidades bajo la superficie, 'rgba(…)'], …] para el agua de delante (lo hondo); metros_por_raya y escala_desde: qué número lleva cada raya de la escala del muro
    
     hace: (c, a) => { if (c.agua) throw new Error('GUION POR ACCIONES: «agua» va una sola vez por pieza'); c.agua = crearAgua(c, a); if ((a.nivel ?? -0.9) > 0.5) c.marcas.push({ nombre: 'bajo_el_agua', f0: 0, f1: c.N - 1 }); } },          // la cámara está sumergida toda la pieza: lleva su ambiente
   burbujas: { pide: ['quien', 'desde', 'hasta'], opc: ['cada', 'r'], anclas: ['desde', 'hasta'], quienes: ['quien'],          // hilo de burbujas que sale de la cabeza de `quien` mientras está bajo el agua
@@ -332,6 +332,10 @@ function texLapiz({ THREE, lienzo }) { return new THREE.CanvasTexture(lienzo(192
 // el mapa del cuaderno: marco, cuadrícula tenue y casi todo en blanco; la mancha es el único pedazo dibujado
 function dibujaMapa(g, w, h) { g.strokeStyle = 'rgba(43,36,32,0.16)'; g.lineWidth = 3; for (let i = 1; i < 12; i++) { g.beginPath(); g.moveTo(i * w / 12, 40); g.lineTo(i * w / 12, h - 40); g.stroke(); } for (let i = 1; i < 7; i++) { g.beginPath(); g.moveTo(40, i * h / 7); g.lineTo(w - 40, i * h / 7); g.stroke(); }
   g.strokeStyle = 'rgba(43,36,32,0.8)'; g.lineWidth = 8; g.strokeRect(40, 40, w - 80, h - 80); g.lineWidth = 3; g.strokeRect(56, 56, w - 112, h - 112); g.save(); g.translate(w * 0.5 - 270, h * 0.58 - 270); dibujaMancha(g, 540); g.restore(); }
+// flejes: cinchos de hierro con remaches y óxido que abrazan el muro, uno cada `cada` unidades (para que una pared honda no se confunda con otra)
+function pintaFlejes(g, w, h, u, cada, tinta) { const A = 0.42 * u; for (let y = cada * u / 2, j = 0; y < h; y += cada * u, j++) { g.fillStyle = '#59616A'; g.fillRect(0, y, w, A); g.fillStyle = 'rgba(243,233,210,0.35)'; g.fillRect(0, y + 5, w, 5);
+  g.fillStyle = 'rgba(150,84,48,0.55)'; for (let x = w - 60 - (j % 3) * 30; x > 0; x -= 190) g.fillRect(x, y + A, 16, 0.5 * u);          // óxido que chorrea
+  g.strokeStyle = tinta; g.lineWidth = 8; g.strokeRect(-9, y, w + 4, A); for (let x = w - 34; x > 0; x -= 0.55 * u) { g.fillStyle = '#8A949E'; g.beginPath(); g.arc(x, y + A / 2, 12, 0, 7); g.fill(); g.lineWidth = 4; g.stroke(); } } }
 function pintaEspigon(g, w, h, u, ya, MT, col, esc = { mpr: 1, desde: 0 }) { const T = col.tinta, r = (i, k) => ((i * 9301 + k * 49297 + 233) % 1000) / 1000;
   g.fillStyle = col.tierra; g.fillRect(0, 0, w, h);
   const AH = 0.62 * u, AW = 1.3 * u;          // bloques a soga, cada hilada corrida media pieza
@@ -422,8 +426,10 @@ function crearAgua(c, a = {}) {
   // orilla: bloque con canto, de la izquierda hasta OX; la cara de arriba es el suelo donde pisan
   const orilla = m.caja(40, 30, ZF - ZB + 0.1, col.tierra, 0.07); orilla.position.set(OX - 20, Y - 15, (ZF + ZB) / 2 + 0.05); escena.add(orilla);
   orilla.traverse(o => { if (o.isMesh) { o.castShadow = false; if (o.material.isMeshLambertMaterial) o.material = basico({ color: col.tierra }); } });
+  if (a.flejes) for (let y = a.flejes / 2; y < (a.alto_muro ?? 12); y += a.flejes) for (const [al, gr, co, dy] of [[0.5, 0.05, col.tinta, -0.04], [0.42, 0.08, '#7A4A33', 0], [0.1, 0.1, '#B9855F', 0.04]]) {          // el cincho dobla por el canto, que es lo que alumbra el farol
+    const b = new THREE.Mesh(new THREE.BoxGeometry(gr, al, ZF - ZB + 0.12), basico({ color: co })); b.position.set(OX + gr / 2, Y - y + dy - al / 2, (ZF + ZB) / 2 + 0.05); escena.add(b); }
   // cara de delante de la orilla, dibujada: pasto arriba, capas de tierra, piedras y raíces en tinta; el canto que da al agua queda marcado
-  const AN = 16, AL = a.alto_muro ?? 12, cvO = lienzo(2048, Math.round(128 * AL), (g, w, h) => { const u = w / AN; if (ESP) return pintaEspigon(g, w, h, u, -(a.nivel ?? -0.9), MT, col, { mpr: a.metros_por_raya ?? 1, desde: a.escala_desde ?? 0, oculta: !!a.escala_brilla }); g.fillStyle = col.tierra; g.fillRect(0, 0, w, h);
+  const AN = 16, AL = a.alto_muro ?? 12, cvO = lienzo(2048, Math.round(128 * AL), (g, w, h) => { const u = w / AN; if (ESP) { pintaEspigon(g, w, h, u, -(a.nivel ?? -0.9), MT, col, { mpr: a.metros_por_raya ?? 1, desde: a.escala_desde ?? 0, oculta: !!a.escala_brilla }); if (a.flejes) pintaFlejes(g, w, h, u, a.flejes, col.tinta); return; } g.fillStyle = col.tierra; g.fillRect(0, 0, w, h);
     for (const [y0, c2] of [[0.9, '#6B4E33'], [2.4, '#5C422B'], [4.6, '#4C3724'], [7.5, '#3B2B1D']]) { g.fillStyle = c2; g.beginPath(); g.moveTo(0, y0 * u); for (let x = 0; x <= w; x += 64) g.lineTo(x, y0 * u + Math.sin(x * 0.011 + y0 * 3) * 14 + Math.sin(x * 0.031 + y0) * 6); g.lineTo(w, h); g.lineTo(0, h); g.closePath(); g.fill(); }
     g.strokeStyle = 'rgba(243,233,210,0.5)'; g.lineWidth = 5; g.lineCap = 'round';
     for (let i = 0; i < 46; i++) { const x = (i * 397 % 2048), y = (0.5 + (i * 211 % 1000) / 1000 * 9) * u, r = 10 + (i * 73 % 30); g.beginPath(); g.ellipse(x, y, r * 1.4, r, (i % 5) * 0.3, 0, 7); g.stroke(); }          // piedras

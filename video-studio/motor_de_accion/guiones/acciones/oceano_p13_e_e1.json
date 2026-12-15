@@ -26,8 +26,8 @@
    "nivel": 2,
    "orilla_x": 0.2,
    "metro": 0.95,
-   "metros_por_raya": 50,
-   "escala_desde": 5650,
+   "metros_por_raya": 500,
+   "escala_desde": -1000,
    "fosa_x": 4.75,
    "agua_arriba": "#061A30",
    "agua_medio": "#030E1C",
@@ -45,7 +45,9 @@
      40,
      "rgba(3,12,28,0.7)"
     ]
-   ]
+   ],
+   "escala_brilla": 0.75,
+   "alto_muro": 19
   },
   {
    "verbo": "oscuridad",
@@ -53,13 +55,14 @@
    "alfa": 0.88,
    "alfa_desde": 0.88,
    "entra": 1,
-   "radio": 2.6
+   "radio": 3.0
   },
   {
    "verbo": "encender_luz",
    "quien": "tin",
    "en": "escena",
-   "tam": 0.33
+   "tam": 0.33,
+   "cuelga": true
   },
   {
    "verbo": "camara",
@@ -67,35 +70,35 @@
    "claves": [
     [
      "escena",
-     2.7,
-     -7.55,
-     42
+     1.65,
+     -7.65,
+     39
     ],
     [
-     "escena+50",
-     3.0,
-     -8.3,
-     40,
+     "escena+84",
+     1.95,
+     -11.05,
+     36,
      "io"
     ],
     [
      "escena+150",
-     3.0,
-     -8.4,
-     40
+     1.95,
+     -11.15,
+     36
     ],
     [
      "escena+200",
-     3.0,
-     -8.5,
-     43,
+     1.95,
+     -11.25,
+     36.5,
      "io"
     ],
     [
      "escena+304",
-     3.0,
-     -8.6,
-     44
+     1.95,
+     -11.4,
+     37
     ]
    ]
   },
@@ -103,10 +106,10 @@
    "verbo": "volar",
    "quien": "tin",
    "desde": "escena",
-   "hasta": "escena+50",
+   "hasta": "escena+80",
    "a": [
     2.3,
-    -9.5
+    -12.25
    ],
    "pose": "POS-agua-baja-A",
    "pose_final": "POS-agua-flota",
@@ -118,10 +121,10 @@
    "verbo": "volar",
    "quien": "tan",
    "desde": "escena+4",
-   "hasta": "escena+56",
+   "hasta": "escena+84",
    "a": [
     4.0,
-    -9.35
+    -12.1
    ],
    "pose": "POS-agua-baja-B",
    "pose_final": "POS-agua-muro",
@@ -146,14 +149,14 @@
   {
    "verbo": "pose",
    "quien": "tan",
-   "en": "escena+60",
+   "en": "escena+86",
    "pose": "POS-agua-muro",
    "transicion": 12
   },
   {
    "verbo": "pose",
    "quien": "tin",
-   "en": "escena+62",
+   "en": "escena+84",
    "pose": "POS-agua-flota",
    "transicion": 12
   },
