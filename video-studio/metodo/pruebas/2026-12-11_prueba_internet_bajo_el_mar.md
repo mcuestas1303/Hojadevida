@@ -96,4 +96,7 @@ cómo se leen en celular. Salida: `metodo/pruebas/salida/prueba_internet_sin_tra
 - Tramo 4 (f680–1010, líneas 5 y 6), `oceano_p13_c`: verbo nuevo `oscuridad` (velo negro con hueco donde está el farol; punto de luz lejano para el lápiz) y `encender_luz` con `pasa` (el farol cambia de mano). Presentado como prueba.
 - Corto en el tramo 4: «tantea, tirita, tropieza» va con la pose de flotar y un temblor (no hay pose propia); no se ve la hoja de la que Tan despega el farol; el farol es chico; unos 6 s casi a oscuras (velo 0,8).
 - Tramo 5: NO se pinta achatando la figura sin permiso escrito (Motor): primero una muestra de 2 o 3 fotogramas.
+- **Regla del dueño (2026-12-14): «los cuerpos de Tin y Tan no se ven afectados por leyes físicas, todo lo demás sí».** El tramo 5 se pintó SIN `achatarse` (paré la pintada que lo llevaba). La presión va en el farol (`encender_luz` con `aprieta`: se achica a 0,55) y en burbujas más chicas.
+- Tramo 5 (f1010–1320, líneas 7 y 8), `oceano_p13_d`: presentado como prueba. La primera pintada salió demasiado oscura dentro del círculo; se aclaró el tinte del agua y se repintó.
+- Pendiente para el armado final: quitar el `temblar` (frío) del tramo 4, que también toca el cuerpo; igualar la luz del círculo entre el tramo 4 (más apagada) y el 5; revisar los tramos 6 a 10 con la regla antes de pintar.
 
