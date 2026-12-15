@@ -31,6 +31,7 @@ MARCAS = {
     "doblez": ("doblez", True),
     "lanza_lapiz": ("lanza", True),      # la firma: el brazo y el silbido del lápiz
     "sube_nadando": ("burbujas", True),
+    "lapiz_sube": ("lanza", True),      # sale del agua y se va: el mismo silbido de la firma
     "luz_apaga": ("luz_apaga", True),
     "luz_enciende": ("luz_enciende", True),      # el farol dibujado se prende: un toque de papel y un brillo que sube
 }
