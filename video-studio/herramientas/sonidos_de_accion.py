@@ -29,9 +29,12 @@ MARCAS = {
     "saca_hoja": ("papel", True),
     "dibuja_*": ("trazo_lapiz", True),      # dura lo que dura el dibujo
     "doblez": ("doblez", True),
+    "lanza_lapiz": ("lanza", True),      # la firma: el brazo y el silbido del lápiz
+    "sube_nadando": ("burbujas", True),
+    "luz_apaga": ("luz_apaga", True),
     "luz_enciende": ("luz_enciende", True),      # el farol dibujado se prende: un toque de papel y un brillo que sube
 }
-NIVEL = {"chapuzon_chico": -24, "chapuzon": -14, "chapuzon_grande": -11, "ambiente_bajo_el_agua": -30, "burbujas": -30, "luz_enciende": -20, "posarse": -20, "recoge_lapiz": -20, "papel": -24, "trazo_lapiz": -26, "doblez": -18}
+NIVEL = {"chapuzon_chico": -24, "chapuzon": -14, "chapuzon_grande": -11, "ambiente_bajo_el_agua": -30, "burbujas": -30, "luz_enciende": -20, "posarse": -20, "recoge_lapiz": -20, "papel": -24, "trazo_lapiz": -26, "doblez": -18, "lanza": -14, "luz_apaga": -24}
 CON_DURACION = ("ambiente_bajo_el_agua", "burbujas", "trazo_lapiz", "doblez")
 
 
@@ -118,7 +121,13 @@ def banco(SR=48000, rng=None):
     def trazo(d):      # grafito: raspado que va y viene, unas 5 rayas por segundo (el motor mueve la mano cada 6 fotogramas)
         t = t_(d); return ruido(d, 1800, 6500) * np.abs(np.sin(np.pi * 5 * t)) ** 0.7 * (0.8 + 0.2 * np.sin(2 * np.pi * 0.9 * t)) * np.minimum(1, np.minimum(t, d - t) / 0.05)
 
-    return {"recoge_lapiz": lambda d=None: recoge(), "papel": lambda d=None: papel(), "trazo_lapiz": lambda d=None: trazo(d or 1.2), "doblez": lambda d=None: papel(d or 0.87), "posarse": lambda d=None: posarse(), "luz_enciende": lambda d=None: luz(), "chapuzon_chico": lambda d=None: chapuzon(0.3), "chapuzon": lambda d=None: chapuzon(1.0), "chapuzon_grande": lambda d=None: chapuzon(1.8),
+    def lanza(d=0.6):      # golpe de aire que sube y se aleja
+        t = t_(d); e = np.minimum(1, t / 0.05) * np.exp(-5 * t); return ruido(d, 500, 3500) * e + 0.35 * np.sin(2 * np.pi * (380 * t + 650 * t ** 2)) * e
+
+    def apaga():
+        t = t_(0.2); return np.sin(2 * np.pi * (520 * t - 900 * t ** 2)) * np.exp(-22 * t) + 0.3 * ruido(0.2, 1500, 6000) * np.exp(-60 * t)
+
+    return {"lanza": lambda d=None: lanza(), "luz_apaga": lambda d=None: apaga(), "recoge_lapiz": lambda d=None: recoge(), "papel": lambda d=None: papel(), "trazo_lapiz": lambda d=None: trazo(d or 1.2), "doblez": lambda d=None: papel(d or 0.87), "posarse": lambda d=None: posarse(), "luz_enciende": lambda d=None: luz(), "chapuzon_chico": lambda d=None: chapuzon(0.3), "chapuzon": lambda d=None: chapuzon(1.0), "chapuzon_grande": lambda d=None: chapuzon(1.8),
             "burbujas": lambda d=None: burbujas(d or 1.2), "ambiente_bajo_el_agua": lambda d=None: ambiente(d or 3.0)}
 
 
