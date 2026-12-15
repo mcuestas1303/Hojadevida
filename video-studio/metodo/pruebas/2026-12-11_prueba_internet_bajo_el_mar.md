@@ -99,4 +99,5 @@ cómo se leen en celular. Salida: `metodo/pruebas/salida/prueba_internet_sin_tra
 - **Regla del dueño (2026-12-14): «los cuerpos de Tin y Tan no se ven afectados por leyes físicas, todo lo demás sí».** El tramo 5 se pintó SIN `achatarse` (paré la pintada que lo llevaba). La presión va en el farol (`encender_luz` con `aprieta`: se achica a 0,55) y en burbujas más chicas.
 - Tramo 5 (f1010–1320, líneas 7 y 8), `oceano_p13_d`: presentado como prueba. La primera pintada salió demasiado oscura dentro del círculo; se aclaró el tinte del agua y se repintó.
 - Pendiente para el armado final: quitar el `temblar` (frío) del tramo 4, que también toca el cuerpo; igualar la luz del círculo entre el tramo 4 (más apagada) y el 5; revisar los tramos 6 a 10 con la regla antes de pintar.
+- Tramo 6 (f1320–1625, líneas 9 y 10), `oceano_p13_e`: la fosa. Opción nueva `fosa_x` en `agua` (segunda pared enfrente, sin escala). Primera muestra: la pared quedaba fuera de la luz; se acercó a 4,75. Presentado como prueba. Corto: la regla con los metros no se lee (queda fuera del círculo), Tin no abraza el farol, y se parece mucho al tramo 5.
 

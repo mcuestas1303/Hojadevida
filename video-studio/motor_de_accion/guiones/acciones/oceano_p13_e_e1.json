@@ -1,0 +1,195 @@
+{
+ "id": "e1",
+ "dura_f": 305,
+ "sujeto_pct": 40,
+ "acciones": [
+  {
+   "verbo": "colocar",
+   "quien": "tin",
+   "x": 2.1,
+   "y": -8.5,
+   "z": -0.5,
+   "cara": "sorpresa_suave"
+  },
+  {
+   "verbo": "colocar",
+   "quien": "tan",
+   "x": 3.8,
+   "y": -8.3,
+   "z": -0.5,
+   "mira": 1,
+   "cara": "calma"
+  },
+  {
+   "verbo": "agua",
+   "lugar": "espigon",
+   "nivel": 2,
+   "orilla_x": 0.2,
+   "metro": 0.95,
+   "metros_por_raya": 50,
+   "escala_desde": 5650,
+   "fosa_x": 4.75,
+   "agua_arriba": "#061A30",
+   "agua_medio": "#030E1C",
+   "agua_fondo": "#01060C",
+   "tinte": [
+    [
+     0,
+     "rgba(8,34,66,0.42)"
+    ],
+    [
+     8,
+     "rgba(6,26,54,0.5)"
+    ],
+    [
+     40,
+     "rgba(3,12,28,0.7)"
+    ]
+   ]
+  },
+  {
+   "verbo": "oscuridad",
+   "desde": "escena",
+   "alfa": 0.88,
+   "alfa_desde": 0.88,
+   "entra": 1,
+   "radio": 2.6
+  },
+  {
+   "verbo": "encender_luz",
+   "quien": "tin",
+   "en": "escena",
+   "tam": 0.33
+  },
+  {
+   "verbo": "camara",
+   "desde": "escena",
+   "claves": [
+    [
+     "escena",
+     2.7,
+     -7.55,
+     42
+    ],
+    [
+     "escena+50",
+     3.0,
+     -8.3,
+     40,
+     "io"
+    ],
+    [
+     "escena+150",
+     3.0,
+     -8.4,
+     40
+    ],
+    [
+     "escena+200",
+     3.0,
+     -8.5,
+     43,
+     "io"
+    ],
+    [
+     "escena+304",
+     3.0,
+     -8.6,
+     44
+    ]
+   ]
+  },
+  {
+   "verbo": "volar",
+   "quien": "tin",
+   "desde": "escena",
+   "hasta": "escena+50",
+   "a": [
+    2.3,
+    -9.5
+   ],
+   "pose": "POS-agua-baja-A",
+   "pose_final": "POS-agua-flota",
+   "tiende": 0,
+   "endereza": 0,
+   "estela": false
+  },
+  {
+   "verbo": "volar",
+   "quien": "tan",
+   "desde": "escena+4",
+   "hasta": "escena+56",
+   "a": [
+    4.0,
+    -9.35
+   ],
+   "pose": "POS-agua-baja-B",
+   "pose_final": "POS-agua-muro",
+   "tiende": 0,
+   "endereza": 0,
+   "estela": false
+  },
+  {
+   "verbo": "burbujas",
+   "quien": "tin",
+   "desde": "escena+4",
+   "hasta": "escena+70",
+   "cada": 13,
+   "r": 0.03
+  },
+  {
+   "verbo": "cara",
+   "quien": "tan",
+   "en": "escena+30",
+   "cara": "calma"
+  },
+  {
+   "verbo": "pose",
+   "quien": "tan",
+   "en": "escena+60",
+   "pose": "POS-agua-muro",
+   "transicion": 12
+  },
+  {
+   "verbo": "pose",
+   "quien": "tin",
+   "en": "escena+62",
+   "pose": "POS-agua-flota",
+   "transicion": 12
+  },
+  {
+   "verbo": "pose",
+   "quien": "tin",
+   "en": "escena+150",
+   "pose": "POS-agua-flota-senala",
+   "transicion": 10
+  },
+  {
+   "verbo": "cara",
+   "quien": "tin",
+   "en": "escena+165",
+   "cara": "sorpresa_suave"
+  },
+  {
+   "verbo": "pose",
+   "quien": "tin",
+   "en": "escena+222",
+   "pose": "POS-agua-flota",
+   "transicion": 16
+  },
+  {
+   "verbo": "cara",
+   "quien": "tin",
+   "en": "escena+226",
+   "cara": "calma"
+  },
+  {
+   "verbo": "burbujas",
+   "quien": "tan",
+   "desde": "escena+40",
+   "hasta": "escena+140",
+   "cada": 15,
+   "r": 0.03
+  }
+ ]
+}
