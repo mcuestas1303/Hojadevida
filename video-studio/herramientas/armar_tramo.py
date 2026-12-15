@@ -21,6 +21,12 @@ import sonidos_de_accion as SA
 FPS, SR = 30, 48000
 
 
+def parejos(t, tope=52):
+    """Renglones de largo parecido: el ancho más chico que no suma renglones (así no queda una palabra suelta al final)."""
+    n = len(textwrap.wrap(t, tope))
+    return "\n".join(next(w for w in (textwrap.wrap(t, a) for a in range(10, tope + 1)) if len(w) <= n))
+
+
 def main():
     proy = Path(sys.argv[1]) if Path(sys.argv[1]).is_dir() else AQUI.parent / "proyectos" / sys.argv[1]
     car, f0, sal = Path(sys.argv[2]), int(sys.argv[3]), Path(sys.argv[4])
@@ -33,7 +39,7 @@ def main():
     for p in fotos:
         k = int(p.stem[2:]) + f0; im = Image.open(p).convert("RGB"); l = next((x for x in pieza if x["f0"] <= k <= x["f1"]), None)
         if l:
-            t = "\n".join(textwrap.wrap(sub[l["n"]], 40)); d = ImageDraw.Draw(im); W, H = im.size
+            t = parejos(sub[l["n"]]); d = ImageDraw.Draw(im); W, H = im.size
             b = d.multiline_textbbox((0, 0), t, font=F, align="center", spacing=8)
             d.multiline_text(((W - (b[2] - b[0])) // 2, H - (b[3] - b[1]) - 70), t, font=F, fill=(255, 255, 255), align="center", spacing=8, stroke_width=4, stroke_fill=(10, 14, 22))
         im.save(car / "sub" / p.name, quality=93)

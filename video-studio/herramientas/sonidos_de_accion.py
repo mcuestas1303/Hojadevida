@@ -24,9 +24,10 @@ MARCAS = {
     "salpicadura": (lambda m: "chapuzon_chico" if m.get("k", 1) < 0.6 else "chapuzon" if m.get("k", 1) < 1.3 else "chapuzon_grande", True),
     "bajo_el_agua": ("ambiente_bajo_el_agua", True),      # dura lo que dura la marca
     "hilo_de_burbujas": ("burbujas", False),
+    "posarse_*": ("posarse", True),      # los pies tocan el barro: blando y grave
     "luz_enciende": ("luz_enciende", True),      # el farol dibujado se prende: un toque de papel y un brillo que sube
 }
-NIVEL = {"chapuzon_chico": -24, "chapuzon": -14, "chapuzon_grande": -11, "ambiente_bajo_el_agua": -30, "burbujas": -30, "luz_enciende": -20}
+NIVEL = {"chapuzon_chico": -24, "chapuzon": -14, "chapuzon_grande": -11, "ambiente_bajo_el_agua": -30, "burbujas": -30, "luz_enciende": -20, "posarse": -20}
 
 
 def _regla(nombre):
@@ -97,7 +98,11 @@ def banco(SR=48000, rng=None):
         poner(y, sum(a * np.sin(2 * np.pi * f * t) for f, a in ((880, 1), (1320, 0.5), (1760, 0.3))) * np.minimum(1, t / 0.08) * np.exp(-4 * t / d), 0.04, 0.6)
         return y
 
-    return {"luz_enciende": lambda d=None: luz(), "chapuzon_chico": lambda d=None: chapuzon(0.3), "chapuzon": lambda d=None: chapuzon(1.0), "chapuzon_grande": lambda d=None: chapuzon(1.8),
+    def posarse():
+        d = 0.8; t = t_(d); y = ruido(d, 60, 500) * np.minimum(1, t / 0.05) * np.exp(-4 * t / d)
+        poner(y, np.sin(2 * np.pi * np.cumsum(90 * (45 / 90) ** (t_(0.25) / 0.25)) / SR) * np.exp(-5 * t_(0.25) / 0.25), 0, 0.8); return y
+
+    return {"posarse": lambda d=None: posarse(), "luz_enciende": lambda d=None: luz(), "chapuzon_chico": lambda d=None: chapuzon(0.3), "chapuzon": lambda d=None: chapuzon(1.0), "chapuzon_grande": lambda d=None: chapuzon(1.8),
             "burbujas": lambda d=None: burbujas(d or 1.2), "ambiente_bajo_el_agua": lambda d=None: ambiente(d or 3.0)}
 
 
