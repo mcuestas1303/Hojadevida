@@ -50,6 +50,11 @@ ni en el fondo del mar, ni dentro de un volcán. Aguantan como si tuvieran super
 escribe en el entorno y en el cuerpo, nunca en la ropa. Al escribir una escena se comprueba que el dibujo de los
 personajes no arrastre nada de una pieza anterior.
 
+**Física (regla del dueño, 2026-12-11):** «los cuerpos de tin y tan no se ven afectados por leyes fisicas todo lo demas
+si». Al escribir una escena en un lugar extremo, el hecho físico se le hace al objeto y al entorno (el farol se achica,
+las burbujas se encogen, el hierro cruje), nunca al cuerpo de Tin o de Tan. Ellos reaccionan actuando: miran, intentan,
+se sorprenden. No se escribe «se aplasta», «tirita», «se congela» ni «le pesa el cuerpo» para ellos.
+
 ### Capa 3 — La conducta
 
 Para cada personaje, en cada escena: **qué quiere ahora, qué hace para conseguirlo y qué esconde.** Tin quiere tener

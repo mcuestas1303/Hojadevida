@@ -132,3 +132,12 @@ entran al agua no hay ruido como vas a corregir eso en este y otros videos».
   «en este y otros videos», no un parche en una pieza.
 - Al escribir: la historia nombra lo que se oye en el lugar y los silencios; el sonido de cada acción lo pone
   Producción por regla.
+
+## 2026-12-11 · Las leyes físicas no tocan los cuerpos de Tin y Tan
+
+Dicho a Producción, antes de ver el tramo 5 con los cuerpos achatados por la presión: «Ojo recorda que los cuerpos de tin
+y tan no se ven afectados por leyes fisicas todo lo demas si».
+
+- El Motor había aprobado ese achatado como «postura con causa física»: decisión contraria a esta regla, anulada.
+- Los borradores del océano (pasos 4 a 8) piden «más bajo y ancho, se aplasta» y «tirita»: quedan corregidos por esta
+  regla; la presión y el frío se muestran en el farol, las burbujas y el entorno.

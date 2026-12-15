@@ -223,3 +223,12 @@ si tuvieran super poderes para esta en el espacio y al fonde del mar o dentro de
 No se mueve: Tin y Tan salen siempre con su aspecto de base, sin traje espacial, escafandra, traje de buzo ni
 protección, en cualquier escenario. Ningún vestuario de una pieza pasa a la siguiente. No se explica por qué aguantan.
 Medida: ningún fotograma de una pieza nueva muestra un traje; se revisa en el control de personajes.
+
+## Regla del dueño (2026-12-11): las leyes físicas no afectan los cuerpos de Tin y Tan
+
+«Ojo recorda que los cuerpos de tin y tan no se ven afectados por leyes fisicas todo lo demas si».
+
+No se mueve: la presión, el frío, el calor, el peso o el vacío no deforman, aplastan, congelan ni queman a Tin ni a Tan.
+Su cuerpo es siempre el de la ficha. La física se muestra en **todo lo demás** (objetos, agua, burbujas, luz, entorno) y
+en la **actuación** (el gesto, la mirada, lo que intentan y no logran). Va junto con «sin trajes especiales»: son la
+misma idea. Medida: ningún tramo pide ni usa `achatarse`, escala del cuerpo ni temblores causados por el ambiente.
