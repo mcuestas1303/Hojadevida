@@ -197,3 +197,13 @@ Detalle: `metodo/pruebas/2026-12-11_prueba_internet_bajo_el_mar.md`.
   https://runwayml.com/resources/ai-video-prompting-guide
 - Física de las acciones: `manual/18_fisica_basica_de_las_acciones.md` (Producción).
 - Las capas 3 y 4 y la lista de control son regla de oficio del Motor, sin fuente única.
+
+**Tercera prueba (océano, tramos 4 a 6, 2026-12-11).** Tres tramos seguidos con una sola luz (el farol) dieron ≈ 31 s
+de dos personajes casi quietos hablando dentro de un círculo, sin que se leyera la profundidad. Reglas:
+
+- **Ningún tramo se escribe sin movimiento que se vea:** la cámara baja, el lugar cambia o alguien hace algo. Hablar
+  flotando no cuenta como acción.
+- **El dato que el video promete se lee en pantalla en cada parada** (aquí, los metros). Si la luz de la escena no lo
+  alcanza, el texto dice cómo se ilumina.
+- **Dos tramos seguidos no comparten el mismo cuadro:** cada uno nombra lo que lo distingue a la vista del anterior.
+- **Las leyes físicas no tocan los cuerpos de Tin y Tan** (ver capa 2): la presión y el frío se escriben en objetos.
