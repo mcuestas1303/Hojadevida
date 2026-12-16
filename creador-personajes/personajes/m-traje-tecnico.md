@@ -4,7 +4,8 @@
 > conserva sin cambios. Pedido del dueño al Motor (2026-12-16), textual: «asegúrate q quede con todas las posturas en este casi
 > seria como otra versión de M asi que asegúrate q no cambie nada en algun video».
 >
-> **Estado: base generada el 2026-12-16, en espera del visto del dueño.** Hasta su visto no se usa en ningún video.
+> **Estado: base APROBADA por el dueño el 2026-12-16**, textual, en la conversación del Creador: «Sí, aprobada». Es la referencia fija de
+> esta versión. Las posturas están definidas y cotizadas, sin autorizar.
 > El repositorio es público: aquí van identificadores y definición, ninguna imagen de su cara.
 
 ## Variantes
@@ -74,3 +75,22 @@ cara queda chica, por eso 2K). Se hacen solo desde la base con el visto del due�
 - **Se paga dos veces** lo que muestra la cabeza de cerca o por detrás: ahí la bandana o el pelo mandan.
 - **Se paga una vez** lo que enseña cómo se mueve el cuerpo y el traje: se dibuja sin bandana y la cabeza la da la hoja de cara.
 - Las imágenes sueltas limpias que el video usa como referencia son los dos cuerpos enteros de la base; no hay que pagar otras.
+
+### Definición de las láminas (sin generar)
+
+Referencias de cada lámina: la hoja de cara y el cuerpo entero **de su variante** (con bandana: `ef255e0b-…` y `74c60770-…`; sin bandana:
+`2b6dbbfc-…` y `b98d1447-…`). Las de movimiento y de apoyo usan las de sin bandana. Orden: primero «vueltas» sin bandana, que define la
+espalda del traje; se mira, y si cumple pasa a ser referencia de las demás. Si no cumple, se para y se informa.
+
+Texto común a todas, al principio y al final:
+
+```
+Character reference sheet, photograph. The exact same man as in reference image 1, identical face, hair, beard and slim-to-medium build, wearing exactly the same suit as in reference image 2: same dark slate blue-grey colour, same raised honeycomb segments in the same places, same closed stand-up collar, footwear continuous with the legs. [CONTENIDO] All figures at the same scale, fully separated, none overlapping or cropped, complete hands with five fingers. No zipper, no lights, no emblems, no logos, no text, no labels, no props. Looks like unretouched photographs of a real person, visible skin pores, real material creases, soft even studio light from the front left, plain light grey seamless background.
+```
+
+| Lámina | `[CONTENIDO]` |
+|---|---|
+| Vueltas | `Three full-body views side by side, standing relaxed, arms slightly away from the body: three-quarter front view, full side profile, full back view. The back of the suit uses the same segment language: shoulder blades, spine channel, lower back, glutes, hamstrings and calves.` Con bandana se añade: `The headband is knotted at the back of the head and its two long tails hang down the back.` |
+| Caras | `Four head-and-shoulders front portraits side by side: serious; warm natural smile showing some teeth; genuine surprise with raised eyebrows and slightly open mouth; concentrated with slightly lowered brows.` |
+| Movimiento | `Three full-body figures side by side: walking in three-quarter view; running in side view with a long stride; dancing in front view with both arms raised and weight on one leg.` |
+| Apoyo y habla | `Three full-body figures side by side: sitting on a plain grey cube in three-quarter view; crouching with one knee near the floor; standing in front view talking to the camera with one open hand gesture, mouth slightly open.` |

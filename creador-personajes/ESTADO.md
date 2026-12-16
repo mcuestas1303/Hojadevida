@@ -94,7 +94,7 @@ Punto de entrada para retomar el proyecto de personajes, influencers y avatares 
 
 **2026-12-16 · «M», traje nuevo y versión sin bandana:** definido y cotizado (3 imágenes, 4,5 créditos). Con el sí del
 dueño se generó la pieza 1 (`ab17b0d6-…`, 1,5 créditos): **no cumple** (botas de goma, parece ropa de ciclismo) y se paró.
-Rehecha con su sí y completada la base (6 créditos en total): **espera su visto**. Ficha: `personajes/m-traje-tecnico.md`. Detalle: `afinado/marvin-figura.md`, v5.
+Rehecha con su sí y completada la base (6 créditos en total): **aprobada por el dueño** («Sí, aprobada»). Faltan las posturas: 6 láminas, 12 créditos, esperan su sí. Ficha: `personajes/m-traje-tecnico.md`. Detalle: `afinado/marvin-figura.md`, v5.
 
 **2026-12-11 · «M», look 1:** el dueño pidió completar la hoja porque en un baile se le perdió la cara. Definidas dos
 imágenes (hoja de cara con tres vistas y cuerpo entero limpio), Nano Banana 2, 3 créditos en total; **generadas el 2026-12-11 con su sí** (`ef255e0b-…` cara, `1f502e72-…` cuerpo); **aprobadas por el dueño («Sí, pasalas») y pasadas a Producción**: son la hoja oficial del look 1.
