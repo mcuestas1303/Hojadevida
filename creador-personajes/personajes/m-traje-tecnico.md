@@ -4,7 +4,7 @@
 > conserva sin cambios. Pedido del dueño al Motor (2026-12-16), textual: «asegúrate q quede con todas las posturas en este casi
 > seria como otra versión de M asi que asegúrate q no cambie nada en algun video».
 >
-> **Estado: definida, sin generar.** Los identificadores y el color medido se llenan cuando la base tenga el visto del dueño.
+> **Estado: base generada el 2026-12-16, en espera del visto del dueño.** Hasta su visto no se usa en ningún video.
 > El repositorio es público: aquí van identificadores y definición, ninguna imagen de su cara.
 
 ## Variantes
@@ -18,10 +18,10 @@
 
 | Para qué | Identificador |
 |---|---|
-| Cuerpo entero, con bandana | pendiente |
-| Cuerpo entero, sin bandana | pendiente |
+| Cuerpo entero, con bandana | `74c60770-10ba-4e69-8f57-b7c4568ed32e` |
+| Cuerpo entero, sin bandana | `b98d1447-00bb-4bd2-ba01-1cb772411d82` |
 | Cara, con bandana (frente, tres cuartos, perfil) | `ef255e0b-5da9-43a6-aebf-4d2e16ced6f8` (aprobada) |
-| Cara, sin bandana (frente, tres cuartos, perfil) | pendiente |
+| Cara, sin bandana (frente, tres cuartos, perfil) | `2b6dbbfc-ae89-4da0-94e7-1c406529014c` |
 | Láminas de posturas | pendientes; se cotizan y aprueban aparte |
 
 Para cada toma se elige **una cara y un cuerpo de la misma variante**. No se usa como referencia un fotograma de otro video: cada
@@ -31,11 +31,11 @@ copia de copia se aleja de la base.
 
 | Rasgo | Definición |
 |---|---|
-| Color del traje | Gris azulado oscuro, uno solo y liso. Valor exacto: se mide sobre la base aprobada y se escribe aquí |
+| Color del traje | Gris azulado oscuro, uno solo y liso. Medido en las dos imágenes de cuerpo (mediana de la zona): pecho `#52626E`, vientre `#3B4851`, muslo `#344049`. Es el mismo color con distinta luz; entre las dos versiones difiere 2 puntos de 255 o menos por canal |
 | Tejido | Técnico, mate, textura fina de panal. Sin brillo plástico ni cuero |
-| Paneles y costuras | Paneles que siguen pecho, hombros, costillas, muslos y antebrazos; costuras limpias y planas del mismo color |
-| Cuello | Alto y corto, cerrado |
-| Mangas y botas | Manga larga hasta la muñeca; botas integradas del mismo color |
+| Paneles y costuras | Segmentos en relieve con panal dentro: dos de pecho, seis de abdomen, hombreras, costados, antebrazos, muslos, rodillas y espinillas, separados por canales lisos. Sin cierre ni botones |
+| Cuello | Alto y corto, cerrado, con un segmento de panal a cada lado |
+| Mangas y botas | Manga larga hasta la muñeca; el pie es continuo con la pierna, del mismo material, con suela fina oscura. Nunca bota aparte |
 | Pelo | Oscuro, revuelto, mechones hacia arriba; el nacimiento del retrato oficial `deb79874-…` |
 | Cara | La del retrato oficial: cejas, nariz, mandíbula, ojos cafés, barba y bigote cortos y oscuros |
 | Complexión | Delgada a media |

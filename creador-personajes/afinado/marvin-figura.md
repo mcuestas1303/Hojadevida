@@ -419,3 +419,17 @@ Character face reference sheet, photograph. The exact same man as in reference i
 ```
 Full-body photograph. The exact same man as in reference image 1, identical face, same short dark beard and mustache, same age, lean slim-to-medium build, not bulky. From reference image 2 take only his body proportions and the headband, not the clothes or the shoes. He wears an advanced one-piece exploration suit from the near future: a continuous second skin of matte engineered material, built from many raised interlocking segments a few millimetres thick that flow along the muscles of the neck, shoulders, chest, abdomen, arms and legs like layered fibres, with a very fine honeycomb micro-texture inside each segment. Closed short stand-up collar, no zipper, no buttons, no visible fastening. The suit continues without any edge, cuff or gap from the thighs over the calves into the feet, ending in a slim flexible sole: the footwear is the same material and the same piece as the legs. Sleeves end cleanly at the wrists. One single solid colour over everything: dark slate blue-grey, fully matte. It must not look like cycling clothes, a wetsuit, a racing suit or rubber boots. No lights, no glowing parts, no emblems, no logos, no text, no weapons, no helmet, no backpack. Cobalt blue tube headband with turquoise swirls on the forehead, its two long tails draped forward over one shoulder. Dark messy hair in upward tufts above the headband. Standing straight facing the camera, arms relaxed slightly away from the body, empty open hands with five complete fingers each, whole body visible from head to feet with margin, empty floor. Calm neutral expression, mouth closed. Looks like an unretouched photograph of a real person: visible skin pores and small natural asymmetries, individual beard and hair strands, real material creases at elbows, waist and knees, soft even studio light from the front left, plain light grey seamless background.
 ```
+
+### Resultado v5b · 2026-12-16 · base completa del traje técnico; falta el visto del dueño
+
+- **Sí del dueño a rehacer la pieza 1**, textual: «Sí, rehacela». Con la pieza 1 bien, se generaron la 2 y la 3 con su «Sí, generalas».
+
+| Pieza | ID en Higgsfield | Lectura del Creador |
+|---|---|---|
+| 1 · Cuerpo con bandana (rehecha) | `74c60770-10ba-4e69-8f57-b7c4568ed32e` | Cumple: pie continuo con la pierna, sin cierre, segmentos en relieve |
+| 2 · Cuerpo sin bandana | `b98d1447-00bb-4bd2-ba01-1cb772411d82` | Cumple: los mismos segmentos en los mismos lugares, mismo color medido, nacimiento del pelo a la vista |
+| 3 · Hoja de cara sin bandana | `2b6dbbfc-ae89-4da0-94e7-1c406529014c` | Cumple. Reparo: de frente el pelo sale más revuelto a los lados que en tres cuartos y perfil |
+
+- **Gasto de la versión: 6 créditos** (1,5 de la pieza descartada `ab17b0d6-…` y 4,5 de la base).
+- **Punto para el dueño:** el relieve marca pecho y abdomen, más de lo que decía la definición («sin marcar de más»).
+- El prompt de la pieza 2 y la 3 se ajustó al traje de la pieza 1 nueva (segmentos, sin cierre, pie continuo).

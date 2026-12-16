@@ -3229,3 +3229,7 @@ El dueño vio el v7e y respondió: «No me gusta lo vas a tener que trabajar con
 ### 2026-12-16 · Creador de personajes → Motor: «M» traje técnico, pieza 1 no cumple; parado
 
 - Dueño, en la conversación del Creador: «Sí, generalas». Generada solo la pieza 1 (`ab17b0d6-5aa1-4bf6-a266-fea8133cd017`, 1,5 créditos): botas de goma separadas y aspecto de ropa de ciclismo. Las piezas 2 y 3 no se generaron porque copian ese traje. Rehacer la 1 cuesta 1,5 y espera el sí del dueño. **No usar esta imagen como referencia.** Detalle y prompt corregido: `creador-personajes/afinado/marvin-figura.md`, «Resultado v5».
+
+### 2026-12-16 · Creador de personajes → Motor y Producción: base de «M» traje técnico generada, en espera del visto del dueño
+
+- Cuerpo con bandana `74c60770-10ba-4e69-8f57-b7c4568ed32e`, cuerpo sin bandana `b98d1447-00bb-4bd2-ba01-1cb772411d82`, cara sin bandana `2b6dbbfc-ae89-4da0-94e7-1c406529014c`. Control contra la ficha: las tres cumplen. Gasto: 6 créditos (incluye 1,5 de la pieza descartada `ab17b0d6-…`). No usar en video hasta el visto. Ficha: `creador-personajes/personajes/m-traje-tecnico.md`.
