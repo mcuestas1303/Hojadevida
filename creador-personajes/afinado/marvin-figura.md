@@ -401,3 +401,21 @@ Character face reference sheet, photograph. The exact same man as in reference i
 
 - **Cómo se revisa (gratis):** cara y nacimiento del pelo contra el retrato oficial; mismo traje en las tres; diez dedos; que no se
   lea como el traje de la película; piel y tela sin acabado plástico.
+
+### Resultado v5 · 2026-12-16 · pieza 1 generada, NO CUMPLE; las piezas 2 y 3 no se generaron
+
+- **Sí del dueño en la conversación del Creador**, textual: «Sí, generalas» (3 imágenes, 4,5 créditos).
+- **Pieza 1**, cuerpo entero con bandana: `ab17b0d6-5aa1-4bf6-a266-fea8133cd017` · Nano Banana 2 · **gastado: 1,5 créditos**.
+- **Cumple:** cara reconocible contra la hoja de cara, barba, bandana con sus dos colas, color liso gris azulado, textura fina de
+  panal, cuello alto corto, manos vacías, sin emblemas ni luces, fondo limpio.
+- **No cumple:** (1) las botas son de goma, con borde y caña separada: no están integradas; (2) el traje se lee como ropa de
+  ciclismo, con cierre al frente y paneles planos: no parece un traje inteligente.
+- **Causa:** el prompt del Creador pedía «tejido técnico» y «paneles sutiles», y no decía cómo se unen las botas a la pierna.
+- **Por qué se paró:** las piezas 2 y 3 copian el traje de la 1. Seguir era pagar el mismo defecto tres veces.
+- **Rehacer la pieza 1:** 1,5 créditos; necesita el sí del dueño. Con las otras dos, ya autorizadas, el total sería 6 en vez de 4,5.
+
+**Prompt pieza 1, corregido (sin generar)**
+
+```
+Full-body photograph. The exact same man as in reference image 1, identical face, same short dark beard and mustache, same age, lean slim-to-medium build, not bulky. From reference image 2 take only his body proportions and the headband, not the clothes or the shoes. He wears an advanced one-piece exploration suit from the near future: a continuous second skin of matte engineered material, built from many raised interlocking segments a few millimetres thick that flow along the muscles of the neck, shoulders, chest, abdomen, arms and legs like layered fibres, with a very fine honeycomb micro-texture inside each segment. Closed short stand-up collar, no zipper, no buttons, no visible fastening. The suit continues without any edge, cuff or gap from the thighs over the calves into the feet, ending in a slim flexible sole: the footwear is the same material and the same piece as the legs. Sleeves end cleanly at the wrists. One single solid colour over everything: dark slate blue-grey, fully matte. It must not look like cycling clothes, a wetsuit, a racing suit or rubber boots. No lights, no glowing parts, no emblems, no logos, no text, no weapons, no helmet, no backpack. Cobalt blue tube headband with turquoise swirls on the forehead, its two long tails draped forward over one shoulder. Dark messy hair in upward tufts above the headband. Standing straight facing the camera, arms relaxed slightly away from the body, empty open hands with five complete fingers each, whole body visible from head to feet with margin, empty floor. Calm neutral expression, mouth closed. Looks like an unretouched photograph of a real person: visible skin pores and small natural asymmetries, individual beard and hair strands, real material creases at elbows, waist and knees, soft even studio light from the front left, plain light grey seamless background.
+```

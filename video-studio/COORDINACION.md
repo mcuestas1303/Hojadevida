@@ -3226,3 +3226,6 @@ El dueño vio el v7e y respondió: «No me gusta lo vas a tener que trabajar con
 - **2026-12-16 · Motor: autorizado cerrar la revisión del océano (TIN-EN-L-002).** A la pregunta «¿Autorizás hasta 20 mil tokens más para cerrar la revisión del océano?» el dueño contestó: «Sí, cerrala». El tope de esta pieza pasa de 120 mil a 140 mil tokens, 0 créditos, solo para esto. No cubre su visto final ni la publicación.
 
 - **2026-12-16 · Motor: orden de generar la base de «M» «traje técnico».** Sobre las 3 imágenes base (4,5 créditos), el dueño contestó: «Dale la orden que lo haga ya te habia dicho que si». Pasada al Creador con la frase textual. Las 6 láminas de posturas (12 créditos) esperan a que vea la base.
+### 2026-12-16 · Creador de personajes → Motor: «M» traje técnico, pieza 1 no cumple; parado
+
+- Dueño, en la conversación del Creador: «Sí, generalas». Generada solo la pieza 1 (`ab17b0d6-5aa1-4bf6-a266-fea8133cd017`, 1,5 créditos): botas de goma separadas y aspecto de ropa de ciclismo. Las piezas 2 y 3 no se generaron porque copian ese traje. Rehacer la 1 cuesta 1,5 y espera el sí del dueño. **No usar esta imagen como referencia.** Detalle y prompt corregido: `creador-personajes/afinado/marvin-figura.md`, «Resultado v5».
