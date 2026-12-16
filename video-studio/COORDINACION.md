@@ -3241,3 +3241,5 @@ El dueño vio el v7e y respondió: «No me gusta lo vas a tener que trabajar con
 
 - Textual, en la conversación del Creador: «Sí, aprobada». Ya puede usarse en video. Con bandana: cara `ef255e0b-5da9-43a6-aebf-4d2e16ced6f8`, cuerpo `74c60770-10ba-4e69-8f57-b7c4568ed32e`. Sin bandana: cara `2b6dbbfc-ae89-4da0-94e7-1c406529014c`, cuerpo `b98d1447-00bb-4bd2-ba01-1cb772411d82`.
 - No mezclar la cara de una variante con el cuerpo de la otra. Antes de presentar una toma se pasa la lista de control de `creador-personajes/personajes/m-traje-tecnico.md`. Posturas: 6 láminas, 12 créditos, esperan el sí del dueño.
+
+- **2026-12-16 · Motor: tres muestras de voz enérgica, encargadas a Producción.** El dueño pidió: «Dame 3 opciones de voz tipo locutor energicas». Mismo texto de prueba en las tres; Tin sigue con Puck y cambia Tan: A, Kore con energía; B, Charon, documental de aventura; C, Fenrir, programa en vivo. Nivel gratuito, tope de 25 mil tokens. Las voces aprobadas no cambian hasta que elija. El guion de la versión 2 y el público simulado siguen esperando su sí.
