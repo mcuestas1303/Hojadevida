@@ -13,16 +13,18 @@ profundida se que eso alarga mas el video pero el feedback considero que deberia
 
 | Opinión | Causa en nuestro texto | Regla |
 |---|---|---|
-| Voz susurrada, cansa | `voz_en.txt` lo pide: 7 de 16 líneas dicen susurro, bajo, quieto, chico o suave (5, 6, 9, 10, 12, 13 y 14) | 2.1 |
+| La voz en general se siente susurrada y cansa | No hay ninguna indicación general de energía: la toma solo lleva un estilo por línea (`herramientas/voz_gemini.py`). Y las 8 líneas de Tan, el que explica, piden plano, seco, bajo, quieto o suave; ninguna pide energía | 2.1 |
 | ¿Dónde queda el Hades? | Ninguna línea ni imagen ubica el lugar en el mapa | 2.2 |
 | ¿Es más profunda la fosa de las Marianas? | La línea 12 dice «the deepest point ever measured» y no lo nombra, aunque es ese lugar | 2.3 |
 | Falta la vida por profundidad | Las paradas muestran luz, presión y metros; ningún ser vivo | 2.4 |
 
 ## 2. Reglas de escritura (lectura del Motor: interpretación, no cita)
 
-1. **La voz base es con energía.** El susurro es un acento: una línea por pieza como máximo, y nunca dos líneas bajas
-   seguidas. El asombro y el miedo se escriben con ritmo y sorpresa, no bajando el volumen. Vale para los dos personajes. Antes
-   de pedir la toma se leen los estilos de corrido y se cuentan las líneas bajas.
+1. **La voz general lleva energía; el misterio se respeta.** Lo corrigió el dueño el 2026-12-16: «Ojo no es en la parte donde
+   se provoca como misterio eso esta bien fue en la descripción general de la voz que me dieron ese feedback». El susurro de
+   misterio se queda. Todo lo demás (presentar, explicar, conversar) se pide con energía y curiosidad, sobre todo en Tan. Cada
+   línea baja nombra el momento de misterio que la justifica; si no lo tiene, sube. Antes de pedir la toma se leen los
+   estilos de corrido, personaje por personaje.
 2. **Un lugar real se ubica en el mapa** la primera vez que se lo nombra: imagen de mapa y una línea corta.
 3. **La comparación que el público ya trae en la cabeza se contesta en el video.** Al escribir se anota: «¿a qué les va a hacer
    acordar esto y qué van a preguntar?». Si la pregunta se responde en una línea, va adentro.
