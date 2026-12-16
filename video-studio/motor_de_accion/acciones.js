@@ -81,11 +81,13 @@ export const VERBOS = {
   camara: { pide: ['desde', 'claves'], anclas: ['desde'], claves: ['claves'],          // claves: [[cuándo, x, y, pct, suavizado?], …]: centro del cuadro y tamaño del sujeto en % del alto
     hace: (c, a) => { c.conCamara.add(c.escena); c.B.plano(c.F(a.desde), ...a.claves.map(k => k[4] ? [c.F(k[0]), camC(c, k[1], k[2], k[3]), k[4]] : [c.F(k[0]), camC(c, k[1], k[2], k[3])])); } },
   // ---- piezas fijas del canal
-  firma_entrada: { opc: ['atrapa', 'recibe', 'lapiz_hasta'], anclas: ['lapiz_hasta'], quienes: ['atrapa', 'recibe'],          // Tin & Tan: el lápiz bumerán vuelve, uno lo atrapa y se lo pasa al otro (canales/…/FIRMA_LAPIZ_BUMERAN.md). Fotogramas 0 a 32, fijos.
+  firma_entrada: { opc: ['atrapa', 'recibe', 'lapiz_hasta', 'sin_hoja'], anclas: ['lapiz_hasta'], quienes: ['atrapa', 'recibe'],          // Tin & Tan: el lápiz bumerán vuelve, uno lo atrapa y se lo pasa al otro (canales/…/FIRMA_LAPIZ_BUMERAN.md). Fotogramas 0 a 32, fijos.
     hace: (c, a) => { const { B, G, Z2, ultimo } = c, t = a.atrapa || 'tan', r = a.recibe || 'tin';
+      const F0 = a.sin_hoja ? 0 : 6;          // sin_hoja: el video abre con la escena a la vista y el lápiz ya en el aire (océano, 2026-12-16)
+      if (!a.sin_hoja) {
       B.papel({ op: f => f < 6 ? 1 : 0 });
-      B.papel({ z: -1.9, op: f => f >= 6 && f < 18 ? 1 : 0, mueve: f => [0, mez(3.8, -1.8, (f - 6) / 11) - 450] });
-      B.lapizSuelto({ f0: 6, f1: 16, de: { ancla: t, r: [2.3, 2.8] }, bez: [{ ancla: t, r: [1.7, 3.0] }, { ancla: t, r: [0.5, 2.4] }], a: t, tam: [1.7, 1.0], vueltas: -1 });
+      B.papel({ z: -1.9, op: f => f >= 6 && f < 18 ? 1 : 0, mueve: f => [0, mez(3.8, -1.8, (f - 6) / 11) - 450] }); }
+      B.lapizSuelto({ f0: F0, f1: 16, de: { ancla: t, r: [2.3, 2.8] }, bez: [{ ancla: t, r: [1.7, 3.0] }, { ancla: t, r: [0.5, 2.4] }], a: t, tam: [1.7, 1.0], vueltas: -1 });
       if (t === r) { G[t].pose[0][1] = Z2.atrapaLapiz; G[t].pose.push([15, Z2.atrapaLapiz], [18, Z2.guardia, 'out'], [32, Z2.guardia]); }          // quien atrapa se lo queda: no hay pase
       else { G[t].pose[0][1] = Z2.atrapaLapiz; G[t].pose.push([15, Z2.atrapaLapiz], [18, Z2.guardia, 'out'], [21, Z2.recibeAtras, 'io'], [26, Z2.recibeAtras], [32, Z2.guardia, 'io']);
       G[r].pose.push([17, Z2.guardia], [21, Z2.pasaLapiz, 'io'], [26, Z2.pasaLapiz], [32, Z2.guardia, 'io']);

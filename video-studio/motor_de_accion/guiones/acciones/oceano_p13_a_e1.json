@@ -4,7 +4,7 @@
   {"verbo": "colocar", "quien": "tan", "x": -0.55, "z": -0.5, "cara": "curiosidad"},
   {"verbo": "colocar", "quien": "tin", "x": -4.6, "z": -1.2, "cara": "curiosidad"},
   {"verbo": "agua", "lugar": "espigon", "nivel": -1.42, "orilla_x": 0.2, "metro": 0.95, "farol_x": -3.4, "farol_z": -1.9, "farol_alto": 2.35, "argolla_x": -1.55},
-  {"verbo": "firma_entrada", "id": "firma", "recibe": "tan"},
+  {"verbo": "firma_entrada", "id": "firma", "recibe": "tan", "sin_hoja": true},
   {"verbo": "camara", "desde": "escena", "claves": [["escena", -1.5, 0.75, 38], ["escena+118", -1.5, 0.75, 38], ["escena+119", 0.75, -0.95, 38], ["escena+126", 0.75, -1.1, 38], ["escena+144", 0.75, -2.6, 38], ["escena+162", 0.75, -3.7, 38], ["escena+176", 0.75, -4.4, 38, "io"], ["escena+177", -1.0, 0.7, 46], ["escena+323", -1.0, 0.7, 46], ["escena+324", -0.7, -0.05, 34], ["escena+360", -0.7, -0.05, 34], ["escena+379", 0.7, -2.3, 38, "io"]]},
   {"verbo": "dibujar", "quien": "tan", "en": "accion:firma.fin+6", "dura": 60},
   {"verbo": "mover", "quien": "tin", "en": "escena+6", "a": [-1.85, 0], "dura": 40, "pose_al_llegar": "POS-espera-1"},

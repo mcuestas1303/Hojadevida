@@ -15,8 +15,7 @@
   {"desde": 2790, "hasta": 2997, "acorde": [146.83, 220.0, 369.99, 440.0], "db": 0, "brillo": 1, "capas": 3, "entra": 0.5, "sale": 1.2}
 ],
 "sonidos": [
-  {"nombre": "firma_regreso", "cuadro": 5},
-  {"nombre": "papel", "cuadro": 6},
+  {"nombre": "firma_regreso", "cuadro": 1},
   {"nombre": "firma_atrapada", "cuadro": 13},
   {"nombre": "ola", "cuadro": 10, "hasta": 385},
   {"nombre": "paso", "cuadro": 324},
@@ -26,6 +25,7 @@
   {"nombre": "ola", "cuadro": 2790, "hasta": 2997},
   {"nombre": "papel", "cuadro": 2898}
 ],
+"niveles": {"trazo_lapiz": 9, "paso": 8, "papel": 6, "codo": 4, "recoge_lapiz": 5, "posarse": 5, "luz_enciende": 4, "chapuzon_chico": 4, "burbujas": 3, "ambiente_bajo_el_agua": 3, "ola": 3},
 "cambia": {"2677": "firma_ida"},
 "baja": [
   [2467, 2526, -14]

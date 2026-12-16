@@ -6,8 +6,10 @@ ambiente de un tramo que sigue en el siguiente suena de corrido, sin arrancar de
 Uso: python herramientas/unir_tramos.py <lista.json> <salida.mp4>
 lista.json: {"proyecto": "…", "tramos": [{"video": "….mp4", "desde": 0, "n": 680, "eventos": [["….json", 0], …]}, …]}
   desde, n: fotogramas que se usan de ese video · eventos: medidas del motor y su fotograma de arranque DENTRO DE LA PIEZA
+  salta (opcional, por tramo): 1 cambia su primer fotograma por el segundo (el motor pinta el primero en la pose de arranque) sin mover nada más
   sonidos (opcional): [{"nombre": "paso", "cuadro": 326, "hasta": null}, …] lo que se ve y el motor no marcó
   cambia (opcional): {"2677": "firma_ida"} otro sonido para la marca de ese fotograma · baja (opcional): [[f0, f1, dB], …] en efectos
+  niveles (opcional): {"paso": 8, …} dB que se suman al nivel propio de ese sonido, para que se oiga bajo la voz
   musica (opcional): secciones de `musica_por_tramos.py`; con música la mezcla sale a −14 LUFS
 Comprueba: total de fotogramas, que cada unión sea el fotograma que toca y que cada línea de la voz entre completa.
 """
@@ -47,9 +49,14 @@ def main():
     if sr0 != SR: x = np.interp(np.arange(int(len(x) * SR / sr0)) * sr0 / SR, np.arange(len(x)), x)
     toma = {l["n"]: l for l in lee("tiempos_de_toma.json")}; voz = np.zeros(int(N / FPS * SR)); fin = 0; fallas = []
     for l in lee("tiempos_para_acciones.json"):
-        s = x[int(toma[l["n"]]["t0"] * SR):int(toma[l["n"]]["t1"] * SR)]; i = int(l["f0"] / FPS * SR)
-        if i < fin or i + len(s) > len(voz): fallas.append(f"la línea {l['n']} se pisa con la anterior o se sale")
-        voz[i:i + len(s)] += s[:len(voz) - i]; fin = i + len(s)
+        t0, t1 = toma[l["n"]]["t0"], toma[l["n"]]["t1"]; i = int(l["f0"] / FPS * SR)
+        # aire a los lados (hasta 0,15 s antes y 0,25 s después, nunca más de la mitad de la pausa): el recorte justo se comía la «Wh» y la cola de la última palabra
+        an = max([q["t1"] for q in toma.values() if q["t1"] <= t0] + [0]); de = min([q["t0"] for q in toma.values() if q["t0"] >= t1] + [len(x) / SR])
+        a0, a1 = min(0.15, (t0 - an) / 2, i / SR), min(0.25, (de - t1) / 2); s = x[int((t0 - a0) * SR):int((t1 + a1) * SR)].copy(); i -= int(a0 * SR); k = int(0.02 * SR)
+        s[:k] *= np.linspace(0, 1, k); s[-k:] *= np.linspace(1, 0, k)
+        if i + int(a0 * SR) < fin or i + len(s) > len(voz): fallas.append(f"la línea {l['n']} se pisa con la anterior o se sale")
+        voz[i:i + len(s)] += s[:len(voz) - i]; fin = i + len(s) - int(a1 * SR)
+    for k, dB in c.get("niveles", {}).items(): SA.NIVEL[k] += dB
     fx = SA.pista(ev, N, SR); r = int(0.2 * SR)
     for a, b, dB in c.get("baja", ()):
         m = np.zeros(len(fx)); m[int(a / FPS * SR):int(b / FPS * SR)] = 1; fx = fx * 10 ** (dB * MT.suaviza(m, r) / 20)
@@ -60,14 +67,14 @@ def main():
         if abs(medidas["lufs"] + 14) > 0.5 or medidas["pico_dbtp"] > -1: fallas.append(f"la mezcla no da: {medidas}")
         if not 13 <= medidas["voz_sobre_musica_lu"] <= 19: fallas.append("la música queda demasiado cerca o lejos de la voz")
     with wave.open(str(wv), "w") as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((mez * 32767).astype(np.int16).tobytes())
-    ent = sum((["-i", t["video"]] for t in T), []); fil = "".join(f"[{i}:v]trim=start_frame={t['desde']}:end_frame={t['desde'] + t['n']},setpts=PTS-STARTPTS[v{i}];" for i, t in enumerate(T))
+    ent = sum((["-i", t["video"]] for t in T), []); fil = "".join(f"[{i}:v]trim=start_frame={t['desde'] + t.get('salta', 0)}:end_frame={t['desde'] + t['n']},setpts=PTS-STARTPTS,tpad=start={t.get('salta', 0)}:start_mode=clone[v{i}];" for i, t in enumerate(T))
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *ent, "-i", str(wv), "-filter_complex", fil + "".join(f"[v{i}]" for i in range(len(T))) + f"concat=n={len(T)}:v=1[v]", "-map", "[v]", "-map", f"{len(T)}:a",
                     "-r", str(FPS), "-c:v", "libx264", "-crf", "15", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(sal)], check=True); wv.unlink()
     n = int(subprocess.run(["ffprobe", "-v", "error", "-count_packets", "-select_streams", "v", "-show_entries", "stream=nb_read_packets", "-of", "csv=p=0", str(sal)], capture_output=True, text=True).stdout.strip().strip(","))
     if n != N: fallas.append(f"salieron {n} fotogramas y tocaban {N}")
     f, un = 0, []
     for t in T:
-        for g, h in ((f, t["desde"]), (f + t["n"] - 1, t["desde"] + t["n"] - 1)):
+        for g, h in ((f, t["desde"] + t.get("salta", 0)), (f + t["n"] - 1, t["desde"] + t["n"] - 1)):
             d = float(np.abs(cuadro(sal, g) - cuadro(t["video"], h)).mean()); un.append((g, round(d, 2)))
             if d > 1.5: fallas.append(f"el fotograma {g} no es el que toca (diferencia {d:.1f})")
         f += t["n"]
