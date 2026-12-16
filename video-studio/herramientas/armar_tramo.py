@@ -5,7 +5,9 @@ Para producir por partes sin mostrar nada a medias (dueño: las pruebas llevan t
 Lee del proyecto `05_audio/toma_voz.wav`, `tiempos_de_toma.json` (dónde está cada línea en la toma), `tiempos_para_acciones.json`
 (en qué fotograma de la pieza va cada línea) y `02_prompt/subtitulos_es.txt` («NN · texto»).
 
-  python herramientas/armar_tramo.py <proyecto> <carpeta del render> <f0 del tramo en la pieza> <salida.mp4>
+  python herramientas/armar_tramo.py <proyecto> <carpeta del render> <f0 del tramo en la pieza> <salida.mp4> [--subtitulo x,y]
+
+`--subtitulo x,y`: centro y borde de arriba del subtítulo, en píxeles, cuando abajo cruza un dibujo (por defecto, centrado abajo).
 
 La carpeta del render trae `fotogramas/f_NNNN.jpg` (numerados desde 0 dentro del tramo) y `eventos.json`.
 """
@@ -30,6 +32,7 @@ def parejos(t, tope=52):
 def main():
     proy = Path(sys.argv[1]) if Path(sys.argv[1]).is_dir() else AQUI.parent / "proyectos" / sys.argv[1]
     car, f0, sal = Path(sys.argv[2]), int(sys.argv[3]), Path(sys.argv[4])
+    pos = [int(v) for v in sys.argv[sys.argv.index("--subtitulo") + 1].split(",")] if "--subtitulo" in sys.argv else None
     fotos = sorted((car / "fotogramas").glob("f_*.jpg")); n = len(fotos)
     toma = {l["n"]: l for l in json.loads((proy / "05_audio/tiempos_de_toma.json").read_text(encoding="utf-8"))["lineas"]}
     pieza = [l for l in json.loads((proy / "05_audio/tiempos_para_acciones.json").read_text(encoding="utf-8"))["lineas"] if l["f1"] > f0 and l["f0"] < f0 + n]
@@ -41,7 +44,7 @@ def main():
         if l:
             t = parejos(sub[l["n"]]); d = ImageDraw.Draw(im); W, H = im.size
             b = d.multiline_textbbox((0, 0), t, font=F, align="center", spacing=8)
-            d.multiline_text(((W - (b[2] - b[0])) // 2, H - (b[3] - b[1]) - 70), t, font=F, fill=(255, 255, 255), align="center", spacing=8, stroke_width=4, stroke_fill=(10, 14, 22))
+            an = b[2] - b[0]; d.multiline_text((pos[0] - an // 2, pos[1]) if pos else ((W - an) // 2, H - (b[3] - b[1]) - 70), t, font=F, fill=(255, 255, 255), align="center", spacing=8, stroke_width=4, stroke_fill=(10, 14, 22))
         im.save(car / "sub" / p.name, quality=93)
     # 2) la voz: cada línea de la toma, en el fotograma que le toca dentro del tramo
     with wave.open(str(proy / "05_audio/toma_voz.wav")) as w:

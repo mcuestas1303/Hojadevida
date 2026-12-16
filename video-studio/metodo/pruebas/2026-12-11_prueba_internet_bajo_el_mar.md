@@ -119,3 +119,21 @@ cómo se leen en celular. Salida: `metodo/pruebas/salida/prueba_internet_sin_tra
 - Visto en las uniones: 3→4 la regla salta de ≈175 a ≈370 y pasa de blanca a amarilla; 4→5 de ≈1 050 a ≈1 700; **6→7 retrocede de ≈6 000 a ≈5 500 (lo causó la renumeración del tramo 6 en el pase de arreglo)**; 8→9 cambia el encuadre del mapa; las poses no empalman en varias uniones. Volumen −21,2 LUFS (falta la mezcla final).
 - La firma del lápiz se ve al abrir y al cerrar; le falta el sonido.
 - Cotización del cierre (estimada, sin ejecutar; 0 créditos). Obligatorio: unión 6→7, 4 000 tokens; música y fondo por código según la partitura, con mezcla a −14 LUFS, 38 000; sonidos de la firma, 3 000; control previo adaptado a varias carpetas, 20 000; cinco firmas con tope de 60 000 cada una, 300 000; puerta, 2 000. Total ≈ 367 000. Mejora: uniones 3→4 y 4→5, 4 000; Tin por detrás de Tan, 8 000; subtítulo del 9, 3 000; tamaño en la subida, 14 000. Total ≈ 29 000. No incluye una segunda vuelta de firmas.
+
+## 11. Océano: prueba con música y arreglos (2026-12-16)
+
+Orden del Motor, con el sí del dueño que él transcribió («Si terminalo»): música, tres uniones, firma del lápiz y subtítulo del tramo 9; tope 52 000 tokens, 0 créditos.
+Estado: **video de prueba**, `metodo/pruebas/salida/oceano_prueba_con_musica.mp4` (fuera del repositorio). Sin control previo, firmas ni puerta.
+
+- **Uniones 3→4, 4→5 y 6→7:** el tramo que entra abre 1 s de cerca, sin la regla, y en medio segundo abre al cuadro entero
+  (`herramientas/acercar_fotogramas.py`, ampliación ≈ 1,5 a 1,6 veces sobre lo ya pintado). En 6→7 la regla ya no retrocede a la altura de
+  los personajes: ≈ 5 900 m al cortar y ≈ 6 300 m cuando vuelve a leerse. Durante unos 5 fotogramas los números entran cortados por el borde.
+- **Subtítulo del tramo 9:** arriba, fuera del marco del mapa (`armar_tramo.py --subtitulo x,y`).
+- **Música:** `herramientas/musica_por_tramos.py`, por código; las secciones de esta pieza, en `05_audio/musica_por_tramos.json`. Se corta en
+  seco con el codazo, vuelve tapada bajo el agua, queda en una nota que baja medio paso, no resuelve en la fosa, resuelve al hallar el lápiz,
+  calla 2 s antes del doblez y vuelve con percusión en el cuaderno.
+- **Sonidos añadidos:** firma del lápiz al volver (f5 y f13) y al lanzarlo (f2677), codazo, pasos de Tin, agua del muelle y hoja que pasa de mano.
+- **Medidas:** 2 997 fotogramas, 99,9 s, 16 líneas completas, −14,2 LUFS, pico real −1,6 dBTP, voz 16 LU sobre la música. Nadie lo ha oído.
+- **Queda corto:** los primeros 6 fotogramas son hoja en blanco; las poses no calzan en las uniones; Tin pasa por delante de Tan; personajes
+  chicos en la subida; los efectos que caen bajo la voz (el trazo del lápiz) quedan muy bajos.
+- **Error evitable:** `np.convolve` con ventanas largas tardó más de 10 minutos; se cambió por suma acumulada (`suaviza`).

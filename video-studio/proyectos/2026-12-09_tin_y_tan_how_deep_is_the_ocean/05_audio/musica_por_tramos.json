@@ -1,0 +1,33 @@
+{
+"musica": [
+  {"desde": 14, "hasta": 104, "acorde": [146.83, 220.0, 329.63], "db": 0, "brillo": 1, "capas": 3, "entra": 0.3, "sale": 0.02},
+  {"desde": 240, "hasta": 350, "acorde": [146.83, 220.0], "db": -6, "brillo": 0.6, "capas": 0, "entra": 2, "sale": 0.6},
+  {"desde": 380, "hasta": 690, "acorde": [123.47, 185.0, 220.0], "db": -2, "brillo": 0.45, "capas": 2, "entra": 1, "sale": 1},
+  {"desde": 670, "hasta": 1020, "acorde": [73.42, 146.83], "db": -2, "brillo": 0.6, "capas": 0, "entra": 1.2, "sale": 0.8},
+  {"desde": 1000, "hasta": 1330, "acorde": [69.3, 138.59], "db": -1, "brillo": 0.55, "capas": 0, "entra": 0.8, "sale": 0.8},
+  {"desde": 1310, "hasta": 1640, "acorde": [69.3, 98.0, 196.0], "db": -1, "brillo": 0.6, "capas": 0, "entra": 0.8, "sale": 1},
+  {"desde": 1625, "hasta": 1785, "acorde": [69.3], "db": -9, "brillo": 0.5, "capas": 0, "entra": 1.5, "sale": 1.2},
+  {"desde": 1796, "hasta": 2200, "acorde": [146.83, 220.0, 293.66, 369.99], "db": 1, "brillo": 0.8, "capas": 0, "entra": 0.5, "sale": 3},
+  {"desde": 2150, "hasta": 2467, "acorde": [146.83, 220.0], "db": -4, "brillo": 0.5, "capas": 0, "entra": 2, "sale": 1},
+  {"desde": 2527, "hasta": 2690, "acorde": [98.0, 196.0, 246.94, 293.66], "db": 0, "brillo": 0.8, "capas": 0, "entra": 1, "sale": 0.8},
+  {"desde": 2573, "hasta": 2677, "acorde": [], "db": -6, "brillo": 1, "capas": 1, "entra": 1, "sale": 0.1},
+  {"desde": 2677, "hasta": 2790, "acorde": [110.0, 220.0, 277.18, 329.63], "db": -2, "brillo": 0.9, "capas": 2, "entra": 0.6, "sale": 0.6},
+  {"desde": 2790, "hasta": 2997, "acorde": [146.83, 220.0, 369.99, 440.0], "db": 0, "brillo": 1, "capas": 3, "entra": 0.5, "sale": 1.2}
+],
+"sonidos": [
+  {"nombre": "firma_regreso", "cuadro": 5},
+  {"nombre": "papel", "cuadro": 6},
+  {"nombre": "firma_atrapada", "cuadro": 13},
+  {"nombre": "ola", "cuadro": 10, "hasta": 385},
+  {"nombre": "paso", "cuadro": 324},
+  {"nombre": "paso", "cuadro": 328},
+  {"nombre": "paso", "cuadro": 332},
+  {"nombre": "paso", "cuadro": 336},
+  {"nombre": "ola", "cuadro": 2790, "hasta": 2997},
+  {"nombre": "papel", "cuadro": 2898}
+],
+"cambia": {"2677": "firma_ida"},
+"baja": [
+  [2467, 2526, -14]
+]
+}

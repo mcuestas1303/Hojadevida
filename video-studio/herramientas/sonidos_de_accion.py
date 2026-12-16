@@ -33,10 +33,11 @@ MARCAS = {
     "sube_nadando": ("burbujas", True),
     "lapiz_sube": ("lanza", True),      # sale del agua y se va: el mismo silbido de la firma
     "luz_apaga": ("luz_apaga", True),
+    "codazo": ("codo", True),      # el golpe que hace caer el lápiz
     "luz_enciende": ("luz_enciende", True),      # el farol dibujado se prende: un toque de papel y un brillo que sube
 }
-NIVEL = {"chapuzon_chico": -24, "chapuzon": -14, "chapuzon_grande": -11, "ambiente_bajo_el_agua": -30, "burbujas": -30, "luz_enciende": -20, "posarse": -20, "recoge_lapiz": -20, "papel": -24, "trazo_lapiz": -26, "doblez": -18, "lanza": -14, "luz_apaga": -24}
-CON_DURACION = ("ambiente_bajo_el_agua", "burbujas", "trazo_lapiz", "doblez")
+NIVEL = {"codo": -16, "paso": -26, "ola": -30, "firma_regreso": -18, "firma_atrapada": -13, "firma_ida": -16, "chapuzon_chico": -24, "chapuzon": -14, "chapuzon_grande": -11, "ambiente_bajo_el_agua": -30, "burbujas": -30, "luz_enciende": -20, "posarse": -20, "recoge_lapiz": -20, "papel": -24, "trazo_lapiz": -26, "doblez": -18, "lanza": -14, "luz_apaga": -24}
+CON_DURACION = ("ola", "ambiente_bajo_el_agua", "burbujas", "trazo_lapiz", "doblez")
 
 
 def _regla(nombre):
@@ -128,7 +129,20 @@ def banco(SR=48000, rng=None):
     def apaga():
         t = t_(0.2); return np.sin(2 * np.pi * (520 * t - 900 * t ** 2)) * np.exp(-22 * t) + 0.3 * ruido(0.2, 1500, 6000) * np.exp(-60 * t)
 
-    return {"lanza": lambda d=None: lanza(), "luz_apaga": lambda d=None: apaga(), "recoge_lapiz": lambda d=None: recoge(), "papel": lambda d=None: papel(), "trazo_lapiz": lambda d=None: trazo(d or 1.2), "doblez": lambda d=None: papel(d or 0.87), "posarse": lambda d=None: posarse(), "luz_enciende": lambda d=None: luz(), "chapuzon_chico": lambda d=None: chapuzon(0.3), "chapuzon": lambda d=None: chapuzon(1.0), "chapuzon_grande": lambda d=None: chapuzon(1.8),
+    def golpe(f, d):
+        t = t_(d); return np.sin(2 * np.pi * np.cumsum(f * (0.45 ** (t / d))) / SR) * np.exp(-6 * t / d) + 0.35 * ruido(d, 800, 5000) * np.exp(-30 * t / d)
+
+    def silbo(a, b, d):      # la firma del lápiz: aire y tono que se deslizan, el mismo carácter de sonido_canal.py
+        t = t_(d); return (0.6 * ruido(d, 500, 4500) + 0.4 * np.sin(2 * np.pi * np.cumsum(a * (b / a) ** (t / d)) / SR)) * np.sin(np.pi * t / d) ** 1.2
+
+    def ida():      # chasquido de la mano y el lápiz que se va
+        y = np.zeros(int(0.62 * SR)); poner(y, ruido(0.1, 1500, 8000) * np.exp(-50 * t_(0.1)), 0, 0.7); poner(y, silbo(700, 2400, 0.5), 0.06, 1); return y
+
+    def ola(d):      # el agua contra el muelle, de día: va y viene, sin nada grave
+        t = t_(d); y = ruido(d, 250, 2200) * (0.45 + 0.55 * np.sin(2 * np.pi * 0.28 * t) ** 2); r = min(0.6, d / 4); return y * np.minimum(1, np.minimum(t, d - t) / r)
+
+    return {"codo": lambda d=None: golpe(230, 0.1), "paso": lambda d=None: golpe(150, 0.07), "ola": lambda d=None: ola(d or 3.0), "firma_regreso": lambda d=None: silbo(2200, 700, 0.3), "firma_atrapada": lambda d=None: golpe(260, 0.09), "firma_ida": lambda d=None: ida(),
+            "lanza": lambda d=None: lanza(), "luz_apaga": lambda d=None: apaga(), "recoge_lapiz": lambda d=None: recoge(), "papel": lambda d=None: papel(), "trazo_lapiz": lambda d=None: trazo(d or 1.2), "doblez": lambda d=None: papel(d or 0.87), "posarse": lambda d=None: posarse(), "luz_enciende": lambda d=None: luz(), "chapuzon_chico": lambda d=None: chapuzon(0.3), "chapuzon": lambda d=None: chapuzon(1.0), "chapuzon_grande": lambda d=None: chapuzon(1.8),
             "burbujas": lambda d=None: burbujas(d or 1.2), "ambiente_bajo_el_agua": lambda d=None: ambiente(d or 3.0)}
 
 
