@@ -354,3 +354,50 @@ Nano Banana 2 (la conexión lo nombra `nano_banana_flash`), una generación por 
 - **Veredicto del dueño (2026-12-11):** a «¿Te parecés en las dos imágenes de «M» y las paso a Producción?» respondió, textual: «Sí, pasalas». Quedan como **hoja oficial del look 1**: cara `ef255e0b-…`, cuerpo `1f502e72-…`. La imagen anterior de cuerpo (`dac065d4-…`, con casco y equipo) deja de usarse como referencia de cuerpo.
 - **Otro pedido suyo (dicho a Producción):** «se nota que es ia es algo que no deberia pasar». La hoja da cara nítida y textura real; si el video se sigue notando generado, la causa se busca en el modelo de movimiento.
 - **Para Producción:** en el modelo de dos imágenes, la cara va con la pieza 1 y el cuerpo con la pieza 2. Las imágenes no se guardan en el repositorio (es público): se usan por su ID.
+
+### v5 · 2026-12-16 · traje nuevo y versión sin bandana (pedido del dueño; SIN GENERAR, espera su sí)
+
+- **Pedido del dueño, dicho al Motor**, textual: «Lo otro que necesito es que le des indicaciones al creador de personajes para que me
+  cambies el traje seria un traje similar al de la pelicula after earth con will smith es un traje inteligente no quiero que el
+  traje cambie de momento solo necesito que M tenga un traje así y creame una versión sin bandana».
+- **Lectura (del Motor, aceptada por el Creador; si el dueño la corrige, manda él):** el traje reemplaza al actual de «M»; es
+  inteligente por cómo se ve, pero queda fijo (un color, una forma, sin luces). Dos versiones con el mismo traje: con y sin bandana.
+- **Posibilidad futura, no de ahora:** que el traje cambie de color o de forma.
+- **Definición del traje:** enterizo de una pieza, ceñido sin marcar de más, tejido técnico mate con textura fina de panal, paneles
+  que siguen la musculatura, costuras limpias, cuello alto corto, manga larga, botas integradas. **Color: gris azulado oscuro** liso
+  (decisión del Creador: combina con el azul de la bandana, se separa del negro del look anterior y no repite los de la película).
+- **No va:** insignias, logos, armas, casco, luces; el diseño exacto, los emblemas o los colores de los trajes de la película; su
+  nombre o el del actor en el prompt; un rostro que se acerque al del actor.
+- **No cambia:** cara, edad, pelo y su nacimiento, barba, complexión delgada a media. La hoja aprobada (`ef255e0b-…`, `1f502e72-…`)
+  se conserva como **look anterior**.
+- **Modelo:** Nano Banana 2. **Cotizado el 2026-12-16: 1,5 créditos por imagen; 3 imágenes, 4,5 en total.** Una generación por pieza.
+- **Por qué tres y no cuatro:** la hoja de cara con bandana aprobada sigue sirviendo; solo se le ve una camiseta negra en los hombros.
+
+| Pieza (en este orden) | Formato | Referencias | Qué debe verse |
+|---|---|---|---|
+| 1 · Cuerpo entero con bandana | 9:16 | `ef255e0b-…` (cara), `1f502e72-…` (cuerpo y bandana) | El traje nuevo, de pie y de frente, manos completas y vacías, bandana con sus dos colas |
+| 2 · Cuerpo entero sin bandana | 9:16 | `deb79874-…` (cara y pelo), pieza 1 (traje) | El mismo traje, el pelo completo con el nacimiento del retrato oficial |
+| 3 · Hoja de cara sin bandana | 16:9 | `deb79874-…` (cara y pelo), `ef255e0b-…` (ángulos), pieza 1 (cuello) | Frente, tres cuartos y perfil, misma escala y luz, cuello del traje |
+
+La pieza 1 se mira antes de pedir la 2 y la 3, porque les da el traje: si sale mal, se para ahí y se informa.
+
+**Prompt pieza 1**
+
+```
+Full-body photograph. The exact same man as in reference images 1 and 2, identical face, same short dark beard and mustache, same age, lean slim-to-medium build, not bulky. He wears a one-piece fitted technical suit, close to the body without exaggerating muscles, made of matte woven technical fabric with a very fine embossed honeycomb texture, subtle sculpted panels that follow the chest, shoulders, ribs, thighs and forearms, clean flat seams, a short stand-up collar, full-length sleeves, integrated matte boots of the same colour. One single solid colour over the whole suit: dark slate blue-grey. No lights, no glowing parts, no emblems, no logos, no text, no weapons, no helmet, no backpack. Cobalt blue tube headband with turquoise swirls on the forehead, its two long tails draped forward over one shoulder. Dark messy hair in upward tufts above the headband. Standing straight facing the camera, arms relaxed slightly away from the body, empty open hands with five complete fingers each, whole body visible from head to boots with margin, empty floor. Calm neutral expression, mouth closed. Looks like an unretouched photograph of a real person: visible skin pores and small natural asymmetries, individual beard and hair strands, real fabric creases at elbows, waist and knees, soft even studio light from the front left, plain light grey seamless background.
+```
+
+**Prompt pieza 2**
+
+```
+Full-body photograph. The exact same man as in reference image 1, identical face, same hair and same hairline, same short dark beard and mustache, same age, lean slim-to-medium build, not bulky. He wears exactly the same suit as in reference image 2, same colour, panels, collar and boots. No headband: forehead and full dark messy hair completely visible. Standing straight facing the camera, arms relaxed slightly away from the body, empty open hands with five complete fingers each, whole body visible from head to boots with margin, empty floor. Calm neutral expression, mouth closed. No emblems, no logos, no text, no props. Looks like an unretouched photograph of a real person: visible skin pores and small natural asymmetries, individual beard and hair strands, real fabric creases at elbows, waist and knees, soft even studio light from the front left, plain light grey seamless background.
+```
+
+**Prompt pieza 3**
+
+```
+Character face reference sheet, photograph. The exact same man as in reference image 1, identical face, same hair and same hairline, same short dark beard and mustache, shown three times side by side at the same scale, head and shoulders: front view, three-quarter view and full side profile, with the same angles and nose, jaw and ear shape as in reference image 2. No headband: forehead and full dark messy hair completely visible in all three views. He wears the short stand-up collar and shoulders of the suit in reference image 3, same dark slate blue-grey fabric. Neutral relaxed expression, mouth closed. No text, no labels, no extra people. Looks like an unretouched photograph of a real person: visible skin pores and small natural asymmetries, individual beard and hair strands, real fabric creases at elbows, waist and knees, soft even studio light from the front left, plain light grey seamless background.
+```
+
+- **Cómo se revisa (gratis):** cara y nacimiento del pelo contra el retrato oficial; mismo traje en las tres; diez dedos; que no se
+  lea como el traje de la película; piel y tela sin acabado plástico.
