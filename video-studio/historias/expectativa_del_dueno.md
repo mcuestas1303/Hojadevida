@@ -141,3 +141,7 @@ y tan no se ven afectados por leyes fisicas todo lo demas si».
 - El Motor había aprobado ese achatado como «postura con causa física»: decisión contraria a esta regla, anulada.
 - Los borradores del océano (pasos 4 a 8) piden «más bajo y ancho, se aplasta» y «tirita»: quedan corregidos por esta
   regla; la presión y el frío se muestran en el farol, las burbujas y el entorno.
+
+- **2026-12-16 · Título e imagen de entrada.** «son cosas fuera de contexto pero que estan inmersos en el video». Espera un
+  título que golpee con la palabra más fuerte primero y una imagen llamativa, con los personajes llevados al extremo, que
+  nazca de algo que está en el video. Ver `historias/gancho_titulo_e_imagen.md`.

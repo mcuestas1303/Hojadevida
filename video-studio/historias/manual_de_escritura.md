@@ -207,3 +207,8 @@ de dos personajes casi quietos hablando dentro de un círculo, sin que se leyera
   alcanza, el texto dice cómo se ilumina.
 - **Dos tramos seguidos no comparten el mismo cuadro:** cada uno nombra lo que lo distingue a la vista del anterior.
 - **Las leyes físicas no tocan los cuerpos de Tin y Tan** (ver capa 2): la presión y el frío se escriben en objetos.
+
+## 8. El gancho se escribe con la historia (dueño, 2026-12-16)
+
+Cada historia sale con su detonante, su título, su idea de imagen de entrada y el segundo del video donde eso se cumple.
+La lógica y el ejemplo están en `historias/gancho_titulo_e_imagen.md`.
