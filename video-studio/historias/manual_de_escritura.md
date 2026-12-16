@@ -212,3 +212,9 @@ de dos personajes casi quietos hablando dentro de un círculo, sin que se leyera
 
 Cada historia sale con su detonante, su título, su idea de imagen de entrada y el segundo del video donde eso se cumple.
 La lógica y el ejemplo están en `historias/gancho_titulo_e_imagen.md`.
+
+## 9. Lo que el público va a preguntar (opiniones recibidas, 2026-12-16)
+
+Voz con energía de base y como mucho una línea susurrada; todo lugar real ubicado en el mapa; la comparación que el público
+trae en la cabeza contestada; un habitante o una ausencia por zona. Reglas completas y su origen en
+`historias/opiniones_del_publico.md`. Toda opinión nueva se anota ahí antes de escribir la pieza siguiente.

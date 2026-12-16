@@ -3233,3 +3233,5 @@ El dueño vio el v7e y respondió: «No me gusta lo vas a tener que trabajar con
 ### 2026-12-16 · Creador de personajes → Motor y Producción: base de «M» traje técnico generada, en espera del visto del dueño
 
 - Cuerpo con bandana `74c60770-10ba-4e69-8f57-b7c4568ed32e`, cuerpo sin bandana `b98d1447-00bb-4bd2-ba01-1cb772411d82`, cara sin bandana `2b6dbbfc-ae89-4da0-94e7-1c406529014c`. Control contra la ficha: las tres cumplen. Gasto: 6 créditos (incluye 1,5 de la pieza descartada `ab17b0d6-…`). No usar en video hasta el visto. Ficha: `creador-personajes/personajes/m-traje-tecnico.md`.
+
+- **2026-12-16 · Motor: primeras opiniones del público, vueltas reglas.** El dueño pasó opiniones sobre el océano (TIN-EN-L-002): voz susurrada, falta ubicar el Hades, duda con la fosa de las Marianas, falta flora y fauna por profundidad. Causas en el texto, reglas y hechos en `historias/opiniones_del_publico.md`; resumen en el manual, sección 9. El océano no se publica hasta que el dueño decida si lleva versión 2. El público simulado (propuesta del 2026-11-21) sigue sin construir y espera su sí.
