@@ -1,6 +1,6 @@
 """Imagen de entrada de TIN-EN-L-002: Tin y Tan de muy cerca, con fuego en los ojos, en la fosa que arde desde abajo.
 No es un fotograma: agranda la llama del farol (historias/gancho_titulo_e_imagen.md). Pintada por código, 0 créditos.
-Uso: python miniatura.py <carpeta de salida>   -> miniatura_A.png (sin texto), miniatura_B.png (con «6,000 m») y tamaños de celular."""
+Uso: python miniatura.py <carpeta de salida>   -> miniatura_C.png y miniatura_C_celular.png. Las versiones A y B (sin texto gancho) son las del commit anterior."""
 import math
 import random
 import sys
@@ -13,9 +13,9 @@ sys.path.insert(0, str(RAIZ / "herramientas"))
 import palitos as P  # noqa: E402
 
 W, H, S = 1280, 720, P.SS
-R = 248
-CY = 407
-CARAS = {"tan": (378, 12), "tin": (902, -12)}          # centro x y giro (positivo = antihorario): se abren arriba y se tocan en las mejillas
+R = 194
+CY = 297
+CARAS = {"tan": (437, 10), "tin": (843, -10)}          # centro x y giro (positivo = antihorario): se abren arriba y se tocan en las mejillas
 NEGRO, ROJO, NARANJA, AMARILLO, CLARO = "#140A0A", "#D6321C", "#FF7A1A", "#FFD23A", "#FFF6C8"
 
 
@@ -73,7 +73,7 @@ def rostro(pl, pid, giro):
         h = 1 if ox > 0 else -1
         if pid == "tin":
             pl.circulo(ox, oy, 0.30, relleno=NEGRO, contorno="tinta", ancho=0.06)
-            llama(pl, ox, oy + 0.25, 0.575, 1.0, h, 0, giro)
+            llama(pl, ox, oy + 0.232, 0.52, 1.04, h, 0, giro)
             pl.arco(ox, oy, 0.235, 0.235, 200, 232, ancho=0.04, tinta="blanco")
         else:
             llama(pl, ox, oy + 0.25, 0.60, 1.0, h, 0.045, giro)
@@ -151,20 +151,37 @@ def fondo():
     return base
 
 
-def farol(img):
-    c = Capa()
-    pl = P.Pluma(c, 640, 668, 42)
-    pl.arco(0, -0.95, 0.42, 0.45, 180, 360, ancho=0.12, tinta="tinta")
-    pl.circulo(0, 0, 1.0, relleno="#FFE9A8", ancho=0.13)
-    llama(pl, 0, 0.68, 1.3, 1.0, 1, 0)
-    img.alpha_composite(c.img)
+def oscurece_abajo(img):
+    """El suelo del cuadro se apaga detrás del texto para que las letras de fuego resalten."""
+    yy = np.mgrid[0:H, 0:W][0].astype(float)
+    v = (np.clip((yy - 470) / 90, 0, 1) * 205).astype("uint8")
+    capa = Image.new("RGBA", img.size, (14, 5, 8, 255))
+    capa.putalpha(Image.fromarray(v).resize(img.size, Image.BICUBIC))
+    img.alpha_composite(capa)
 
 
-def texto(img, s="6,000 m"):
-    f = ImageFont.truetype(str(RAIZ / "herramientas/fuentes/InterDisplay-Medium.otf"), 96 * S)
-    d = ImageDraw.Draw(img)
-    for borde, col in ((11, NEGRO), (3, "#FFF3D6")):          # el segundo trazo engorda la letra
-        d.text((604 * S, 58 * S), s, font=f, anchor="mm", fill="#FFF3D6", stroke_width=borde * S, stroke_fill=col)
+def renglon(img, s, ancho, base, engorda, borde, arriba, abajo):
+    """Texto centrado con ese ancho en píxeles y la base en `base`; degradado de `arriba` a `abajo`."""
+    ruta = str(RAIZ / "herramientas/fuentes/InterDisplay-Medium.otf")
+    tam = 10
+    while ImageFont.truetype(ruta, tam + 1).getlength(s) + 2 * engorda * len(s) < ancho:
+        tam += 1
+    f = ImageFont.truetype(ruta, tam * S)
+    paso = 2 * engorda * S          # lo que engorda cada letra se le devuelve como separación
+    x = W * S / 2 - (f.getlength(s) + paso * (len(s) - 1)) / 2
+    sitios = [(x + f.getlength(s[:i]) + paso * i, c) for i, c in enumerate(s)]
+    def mascara(w):
+        m = Image.new("L", img.size, 0)
+        for xl, c in sitios:
+            ImageDraw.Draw(m).text((xl, base * S), c, font=f, anchor="ls", fill=255, stroke_width=int(w * S), stroke_fill=255)
+        return m
+    img.paste(Image.new("RGBA", img.size, NEGRO), (0, 0), mascara(engorda + borde))
+    letra = mascara(engorda)
+    x0, y0, x1, y1 = letra.getbbox()
+    t = np.clip((np.arange(H * S) - y0) / (y1 - y0), 0, 1)[:, None]
+    g = np.array(arriba) * (1 - t) + np.array(abajo) * t
+    img.paste(Image.fromarray(np.repeat(g[:, None, :], W * S, 1).astype("uint8")).convert("RGBA"), (0, 0), letra)
+    print(s, "tam", tam, "caja", [round(v / S) for v in (x0, y0, x1, y1)])
 
 
 def main():
@@ -173,16 +190,15 @@ def main():
     img = fondo()
     for pid in ("tan", "tin"):
         img.alpha_composite(personaje(pid))
-    farol(img)
-    for v in "AB":
-        if v == "B":
-            texto(img)
-        fin = img.convert("RGB").resize((W, H), Image.LANCZOS)
-        fin.save(sal / f"miniatura_{v}.png", optimize=True)
-        hoja = Image.new("RGB", (520, 200), "#FFFFFF")
-        hoja.paste(fin.resize((320, 180), Image.LANCZOS), (10, 10))
-        hoja.paste(fin.resize((168, 94), Image.LANCZOS), (340, 10))
-        hoja.save(sal / f"celular_{v}.png")
+    oscurece_abajo(img)
+    renglon(img, "THE HADES ZONE", 1215, 640, 6, 9, (255, 226, 70), (255, 92, 16))
+    renglon(img, "How Deep Is the Ocean?", 660, 705, 0.6, 6, (255, 246, 226), (255, 246, 226))
+    fin = img.convert("RGB").resize((W, H), Image.LANCZOS)
+    fin.save(sal / "miniatura_C.png", optimize=True)
+    hoja = Image.new("RGB", (520, 200), "#FFFFFF")
+    hoja.paste(fin.resize((320, 180), Image.LANCZOS), (10, 10))
+    hoja.paste(fin.resize((168, 94), Image.LANCZOS), (340, 10))
+    hoja.save(sal / "miniatura_C_celular.png")
 
 
 main()
