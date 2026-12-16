@@ -5,7 +5,8 @@
 > seria como otra versión de M asi que asegúrate q no cambie nada en algun video».
 >
 > **Estado: base APROBADA por el dueño el 2026-12-16**, textual, en la conversación del Creador: «Sí, aprobada». Es la referencia fija de
-> esta versión. Las posturas están definidas y cotizadas, sin autorizar.
+> esta versión. Las posturas se generaron el 2026-12-16 con su «Sí, generalas»: cinco láminas cumplen y una no (ver
+> «Resultado de las láminas»); falta el visto del dueño.
 > El repositorio es público: aquí van identificadores y definición, ninguna imagen de su cara.
 
 ## Variantes
@@ -23,7 +24,7 @@
 | Cuerpo entero, sin bandana | `b98d1447-00bb-4bd2-ba01-1cb772411d82` |
 | Cara, con bandana (frente, tres cuartos, perfil) | `ef255e0b-5da9-43a6-aebf-4d2e16ced6f8` (aprobada) |
 | Cara, sin bandana (frente, tres cuartos, perfil) | `2b6dbbfc-ae89-4da0-94e7-1c406529014c` |
-| Láminas de posturas | pendientes; se cotizan y aprueban aparte |
+| Láminas de posturas | ver «Resultado de las láminas»; esperan el visto del dueño |
 
 Para cada toma se elige **una cara y un cuerpo de la misma variante**. No se usa como referencia un fotograma de otro video: cada
 copia de copia se aleja de la base.
@@ -59,7 +60,7 @@ Un solo «no» y la toma no se presenta: se dice qué falló y cuánto cuesta re
 **Límite, dicho de frente:** usar siempre las mismas referencias reduce los cambios, pero no los impide. Cada generación puede variar,
 por eso se revisa cada toma y no una muestra.
 
-## Posturas (cotizadas el 2026-12-16; sin autorizar)
+## Posturas (autorizadas y generadas el 2026-12-16)
 
 Láminas de varias vistas, Nano Banana 2, 16:9 en 2K: **2 créditos cada una** (en 1K, 1,5; con tres o cuatro figuras por lámina cada
 cara queda chica, por eso 2K). Se hacen solo desde la base con el visto del dueño.
@@ -76,7 +77,7 @@ cara queda chica, por eso 2K). Se hacen solo desde la base con el visto del due�
 - **Se paga una vez** lo que enseña cómo se mueve el cuerpo y el traje: se dibuja sin bandana y la cabeza la da la hoja de cara.
 - Las imágenes sueltas limpias que el video usa como referencia son los dos cuerpos enteros de la base; no hay que pagar otras.
 
-### Definición de las láminas (sin generar)
+### Definición de las láminas
 
 Referencias de cada lámina: la hoja de cara y el cuerpo entero **de su variante** (con bandana: `ef255e0b-…` y `74c60770-…`; sin bandana:
 `2b6dbbfc-…` y `b98d1447-…`). Las de movimiento y de apoyo usan las de sin bandana. Orden: primero «vueltas» sin bandana, que define la
@@ -94,3 +95,24 @@ Character reference sheet, photograph. The exact same man as in reference image 
 | Caras | `Four head-and-shoulders front portraits side by side: serious; warm natural smile showing some teeth; genuine surprise with raised eyebrows and slightly open mouth; concentrated with slightly lowered brows.` |
 | Movimiento | `Three full-body figures side by side: walking in three-quarter view; running in side view with a long stride; dancing in front view with both arms raised and weight on one leg.` |
 | Apoyo y habla | `Three full-body figures side by side: sitting on a plain grey cube in three-quarter view; crouching with one knee near the floor; standing in front view talking to the camera with one open hand gesture, mouth slightly open.` |
+
+### Resultado de las láminas · 2026-12-16
+
+Sí del dueño, textual: «Sí, generalas». Una generación por lámina, 12 créditos. Las cinco últimas llevaron además la primera como
+referencia (menos las de caras) y un pedido más explícito del giro de 45 grados.
+
+| Lámina | Identificador | Lectura del Creador |
+|---|---|---|
+| Vueltas, sin bandana | `2de83a62-a2a9-4bf0-9d96-12faa1a6345d` | Sirve: define perfil y espalda. Reparo: la vista de tres cuartos salió casi de frente |
+| Vueltas, con bandana | `2d1aec24-ead7-4701-bc65-1b7281700240` | **No cumple, no usar.** El dibujo de la bandana cambió (espirales redondas sueltas en vez de los remolinos), el pelo salió más corto y el traje más gris |
+| Caras, sin bandana | `4e87672d-51fa-48bf-be68-42b3480ea4c7` | Cumple: cuatro expresiones, misma cara y mismo pelo |
+| Caras, con bandana | `efaff4b9-b6b1-4c71-afcd-5b19261af32d` | Cumple. Reparo: marca diminuta, como letras ilegibles, en la bandana; se ve solo al ampliar |
+| Movimiento | `66763cbf-a5be-46e7-a414-9665c77c23c4` | Sirve: camina y corre bien. Reparo: en el baile levantó un brazo y no los dos |
+| Apoyo y habla | `2539a3a2-4719-43c0-b03f-41f4c28f121e` | Cumple: sentado, agachado (con la rodilla apoyada en el piso) y hablando |
+
+- **Espalda del traje, fija desde ahora:** canal vertical liso en la columna, del cuello a la cintura; a cada lado, segmentos de panal en
+  omóplato, media espalda y zona lumbar; segmentos en glúteos, muslos y pantorrillas. El canal no es un cierre.
+- **Color del pecho** (mediana): `#5B6670`, `#58626D` y `#59626D` en las láminas sin bandana de cuerpo entero, contra `#52626E` de la base; en
+  la descartada, `#717984`.
+- **Tres cuartos de cuerpo entero:** usar la figura que camina o la sentada, que sí están giradas.
+- **Con bandana, de espaldas:** sin referencia válida; evitar esa toma hasta rehacer la lámina (2 créditos, con el sí del dueño).

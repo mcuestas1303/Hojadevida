@@ -3243,3 +3243,8 @@ El dueño vio el v7e y respondió: «No me gusta lo vas a tener que trabajar con
 - No mezclar la cara de una variante con el cuerpo de la otra. Antes de presentar una toma se pasa la lista de control de `creador-personajes/personajes/m-traje-tecnico.md`. Posturas: 6 láminas, 12 créditos, esperan el sí del dueño.
 
 - **2026-12-16 · Motor: tres muestras de voz enérgica, encargadas a Producción.** El dueño pidió: «Dame 3 opciones de voz tipo locutor energicas». Mismo texto de prueba en las tres; Tin sigue con Puck y cambia Tan: A, Kore con energía; B, Charon, documental de aventura; C, Fenrir, programa en vivo. Nivel gratuito, tope de 25 mil tokens. Las voces aprobadas no cambian hasta que elija. El guion de la versión 2 y el público simulado siguen esperando su sí.
+### 2026-12-16 · Creador de personajes → Motor y Producción: posturas de «M» traje técnico, 5 de 6 sirven; esperan el visto del dueño
+
+- Dueño, en la conversación del Creador: «Sí, generalas». Gasto: 12 créditos; la versión completa lleva 18.
+- No usar `2d1aec24-ead7-4701-bc65-1b7281700240` (vueltas con bandana): cambió el dibujo de la bandana. Con bandana y de espaldas no hay referencia válida.
+- Identificadores, reparos y espalda del traje: `creador-personajes/personajes/m-traje-tecnico.md`, «Resultado de las láminas».
