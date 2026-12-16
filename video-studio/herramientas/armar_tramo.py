@@ -18,6 +18,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
+import nivelar_voz as NV
 import sonidos_de_accion as SA
 
 FPS, SR = 30, 48000
@@ -51,6 +52,7 @@ def main():
         sr0, ch = w.getframerate(), w.getnchannels(); x = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(float) / 32768
     x = x.reshape(-1, ch).mean(axis=1)
     if sr0 != SR: x = np.interp(np.arange(int(len(x) * SR / sr0)) * sr0 / SR, np.arange(len(x)), x)
+    x = NV.lista(x, SR)          # un susurro no obliga a subir el volumen (dueño, 2026-12-16)
     voz = np.zeros(int(n / FPS * SR))
     for l in pieza:
         a, b = int(toma[l["n"]]["t0"] * SR), int(toma[l["n"]]["t1"] * SR); i = int((l["f0"] - f0) / FPS * SR); s = x[a:b][:max(0, len(voz) - i)]

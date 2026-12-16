@@ -20,6 +20,7 @@ import numpy as np
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
 import musica_por_tramos as MT
+import nivelar_voz as NV
 import sonidos_de_accion as SA
 
 FPS, SR = 30, 48000
@@ -47,6 +48,7 @@ def main():
     with wave.open(str(aud / "toma_voz.wav")) as w: sr0, ch = w.getframerate(), w.getnchannels(); x = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(float) / 32768
     x = x.reshape(-1, ch).mean(axis=1)
     if sr0 != SR: x = np.interp(np.arange(int(len(x) * SR / sr0)) * sr0 / SR, np.arange(len(x)), x)
+    x = NV.lista(x, SR)          # un susurro no obliga a subir el volumen (dueño, 2026-12-16)
     toma = {l["n"]: l for l in lee("tiempos_de_toma.json")}; voz = np.zeros(int(N / FPS * SR)); fin = 0; fallas = []
     for l in lee("tiempos_para_acciones.json"):
         t0, t1 = toma[l["n"]]["t0"], toma[l["n"]]["t1"]; i = int(l["f0"] / FPS * SR)

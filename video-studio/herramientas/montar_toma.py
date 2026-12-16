@@ -132,7 +132,8 @@ def main():
     toma = audio / tt["toma"]
     if hashlib.sha256(toma.read_bytes()).hexdigest() != tt.get("sha256"):
         fallas.append(f"la toma {toma.name} no es la que midió tiempos_de_toma.json (sha256 distinto): se vuelve a medir con tiempos_de_toma.py")
-    x = leer(toma); dur = len(x) / SR
+    sys.path.insert(0, str(Path(__file__).resolve().parent)); import nivelar_voz as NV
+    x = NV.lista(leer(toma), SR); dur = len(x) / SR          # un susurro no obliga a subir el volumen (dueño, 2026-12-16)
     en_toma = {int(l["n"]): l for l in tt["lineas"]}
     voces = lambda t: t["voz"] if isinstance(t.get("voz"), list) else [t["voz"]] if isinstance(t.get("voz"), dict) else []      # un tramo trae una línea, varias o ninguna
     pedidas = sorted(({**v, "_tramo": t["n"]} for t in par["tramos"] for v in voces(t)), key=lambda v: v["f_voz"])

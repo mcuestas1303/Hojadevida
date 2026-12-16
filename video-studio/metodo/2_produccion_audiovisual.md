@@ -23,6 +23,12 @@ solo pedido con un estilo por línea, y nunca con una clave de pago. Con eso cam
    de 1,5 s salvo los escritos) y `medir_voz.py`. **La oye una persona antes de seguir.** La toma no se recorta al ras, no se
    reordena ni se pega con otra. **Velocidad:** sin acelerar; la toma entera va a 150–190 palabras por minuto (lo informa
    `voz_gemini.py`); si sale del rango se corrige en edición lo justo para entrar, sin volver a generar, y se anota.
+   **Susurros sin bajar el volumen (regla del dueño, 2026-12-16, para todos los videos):** «cuando susurren no hay que bajar mucho el
+   volumen que se mantenga el efecto pero que evite que la persona que esta viendo el video tenga que subir el volumen». El susurro
+   se actúa; no se baja. `herramientas/nivelar_voz.py` sube cada frase que quede a más de 2 dB por debajo de la mediana, sin tocar
+   el timbre. Los armadores (`unir_tramos.py`, `armar_tramo.py`, `montar_toma.py`) la aplican solos y no arman si una frase queda a
+   más de 4 dB. Muestra que lo motivó: un susurro estaba 7 y 9 dB por debajo. Lo que no mide: si el soplo del susurro, al
+   subir, molesta; eso lo oye una persona.
 4. **Línea de tiempo desde la toma:** `herramientas/tiempos_de_toma.py <proyecto>` alinea la toma con el guion y deja
    `05_audio/tiempos_de_toma.json` (inicio, fin, fotogramas y pausa de cada línea). La imagen se ajusta a la voz, no al revés.
    Dato medido en la toma de prueba: una línea de 7 palabras dura ≈ 1,5 s; para llegar a 2 s hacen falta 9 o más.
