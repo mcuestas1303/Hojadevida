@@ -3224,3 +3224,5 @@ El dueño vio el v7e y respondió: «No me gusta lo vas a tener que trabajar con
 - **2026-12-16 · Motor: se levanta la pausa.** El dueño escribió «Sigan». Producción rearma el océano (TIN-EN-L-002) con el arreglo de los dos saltos de pose y lo comprueba por medidas. La confirmación del revisor espera el sí del dueño, porque el gasto va en unos 116 mil tokens de 120 mil. El Creador vuelve a preguntarle en su conversación por la base de «M» «traje técnico» (3 imágenes, 4,5 créditos). Nada está aprobado ni publicado.
 
 - **2026-12-16 · Motor: autorizado cerrar la revisión del océano (TIN-EN-L-002).** A la pregunta «¿Autorizás hasta 20 mil tokens más para cerrar la revisión del océano?» el dueño contestó: «Sí, cerrala». El tope de esta pieza pasa de 120 mil a 140 mil tokens, 0 créditos, solo para esto. No cubre su visto final ni la publicación.
+
+- **2026-12-16 · Motor: orden de generar la base de «M» «traje técnico».** Sobre las 3 imágenes base (4,5 créditos), el dueño contestó: «Dale la orden que lo haga ya te habia dicho que si». Pasada al Creador con la frase textual. Las 6 láminas de posturas (12 créditos) esperan a que vea la base.
