@@ -22,3 +22,9 @@
 
 **Gasto hasta ahora:** 0 créditos; unos 116 mil tokens de 120 mil: 60 mil de Producción (estimado) y 55 871 del revisor (medido).
 **Material de trabajo, solo en la PC:** `metodo/pruebas/salida/oceano_trabajo/`.
+
+## Retomado y cerrado el 2026-12-16
+
+- Pieza nueva: sha256 `784d6ff11f20`. Los dos saltos ya no están; el audio es idéntico al de la pieza anterior.
+- El revisor confirmó los dos puntos y la puerta de presentación dio PASA.
+- Video y miniatura C presentados al dueño. **Falta su visto**, viéndolo y oyéndolo. Publicar no está autorizado.

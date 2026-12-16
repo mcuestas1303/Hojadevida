@@ -56,3 +56,14 @@ Medible: comparar la pose del último fotograma de un tramo con los primeros 10 
 - El comienzo del subtítulo de f2612 lo tapa la etiqueta de la hoja; no comprobado en la imagen.
 
 **Veredicto general: CAMBIOS** (solo los dos saltos de pose).
+
+## Confirmación sobre 784d6ff11f20
+
+Miré solo `hoja_dos_saltos.jpg` (f2186–2189 y f2572–2575); el sha y las medidas son de Producción, no los recalculé.
+
+- **Animación: APROBADO.** En f2187 Tan sigue arrodillada y en f2573 los dos conservan la pose: los dos saltos ya no están.
+  Entre f2572 y f2573 queda un ajuste mínimo, de ida y sin vuelta; no bloquea.
+- **Fotografía, sonido (por medidas), edición y continuidad: siguen APROBADOS.** Según las medidas, solo cambiaron de forma
+  apreciable f2187 y f2573, y el audio es idéntico. Siguen en pie las mejoras y lo «no comprobado» de arriba, salvo f2188–2189.
+
+**Veredicto general para 784d6ff11f20: APROBADO.** Reemplaza al `CAMBIOS` de la pieza 5c16618acb18.
