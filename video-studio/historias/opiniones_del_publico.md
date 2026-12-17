@@ -25,6 +25,11 @@ profundida se que eso alarga mas el video pero el feedback considero que deberia
    misterio se queda. Todo lo demás (presentar, explicar, conversar) se pide con energía y curiosidad, sobre todo en Tan. Cada
    línea baja nombra el momento de misterio que la justifica; si no lo tiene, sube. Antes de pedir la toma se leen los
    estilos de corrido, personaje por personaje.
+   **Elegida el 2026-12-17:** la opción A de tres muestras («Elijo la A»): Tin = Puck y Tan = Kore, las voces de siempre, con
+   estilos de energía en todo lo que no es misterio. El susurro no baja tanto el volumen que haya que subirlo: «que se mantenga
+   el efecto pero que evite que la persona que esta viendo el video tenga que subir el volumen». Producción lo nivela solo al
+   armar (`herramientas/nivelar_voz.py`; una frase más de 4 dB por debajo de la mediana no deja armar). En la v1 había 4 frases
+   así; la peor, 9,7 dB abajo.
 2. **Un lugar real se ubica en el mapa** la primera vez que se lo nombra: imagen de mapa y una línea corta.
 3. **La comparación que el público ya trae en la cabeza se contesta en el video.** Al escribir se anota: «¿a qué les va a hacer
    acordar esto y qué van a preguntar?». Si la pregunta se responde en una línea, va adentro.
