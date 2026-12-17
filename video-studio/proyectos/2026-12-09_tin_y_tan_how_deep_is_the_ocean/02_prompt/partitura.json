@@ -12,8 +12,8 @@
   "estado": "estimados",
   "fuente": "estimación del Generador a 3,0 palabras por segundo dentro de la línea, el paso medido en la toma 2",
   "nota": "Guion 2 (2026-12-17), TEXTO EN REVISIÓN: suma lo que pidió el público (energía en la voz, el Hades en el mapa, Hades y Marianas, vida por profundidad). Fotogramas estimados a 3,0 palabras por segundo; los fija la toma nueva, que necesita el sí del dueño y la pide el Motor. No se graba con el texto abierto.",
-  "palabras": 235,
-  "lineas": 21
+  "palabras": 229,
+  "lineas": 20
  },
  "metodo_de_historia": "comercial/2026-12-10_metodo_circulo_de_historias.md",
  "circulo": [
@@ -87,8 +87,8 @@
  "corazon": "El océano deja de ser un número cuando ves lo chica que es la parte con luz y lo poco que alguien ha visto del resto.",
  "pago": "El lápiz aparece en el punto más hondo que se ha medido, y con él en la mano el mapa de Tan sale casi en blanco.",
  "duracion_objetivo": {
-  "fotogramas": 3438,
-  "segundos": 114.6,
+  "fotogramas": 3364,
+  "segundos": 112.1,
   "tolerancia_s": [
    95,
    115
@@ -159,29 +159,28 @@
    "parada": "5 · ≈ 10 935 m · Abismo Challenger",
    "tramo": 8,
    "lineas": [
-    18,
-    19
+    18
    ]
   },
   {
    "parada": "5 · ≈ 10 935 m · Abismo Challenger",
    "tramo": 9,
    "lineas": [
-    20
+    19
    ]
   },
   {
    "parada": "6 · cierre · otra vez arriba",
    "tramo": 10,
    "lineas": [
-    21
+    20
    ]
   }
  ],
  "cruce_de_tecnica": {
   "tramo": 8,
-  "despues_de_linea": 19,
-  "f_previsto": 3021,
+  "despues_de_linea": 18,
+  "f_previsto": 2947,
   "como": "doblez de la hoja de derecha a izquierda, sin luz ni destello; del mundo real con cartón al cuaderno dibujado ya aprobado en el piloto"
  },
  "regla_de_profundidad": "Siempre en pantalla, a la derecha, lineal de 0 a ≈ 10 935 m; la zona con luz mide ≈ 1,8 % del largo; un marcador muestra dónde van ellos y otro, más abajo, dónde va el lápiz; el fondo está dibujado desde el primer segundo.",
@@ -243,7 +242,7 @@
    ],
    "lineas": [
     14,
-    21
+    20
    ],
    "estado": "previsto",
    "se_sostiene_solo": "sí con la imagen: se ve el lápiz clavado, se nombra el lugar y remata el mapa casi vacío"
@@ -382,7 +381,7 @@
    "n": 3,
    "fotogramas": [
     350,
-    664
+    694
    ],
    "fotogramas_estado": "estimado; lo fija la toma nueva",
    "paso_del_circulo": "3 · Go (Ir)",
@@ -412,12 +411,12 @@
     },
     {
      "quien": "tan",
-     "texto": "That's just where the sunlight fades. Less than two percent of the way.",
+     "texto": "Not even close! That's just where the sunlight fades. Less than two percent of the way.",
      "estilo": "bright, teasing",
      "banco": "VOZ-E04-3",
      "linea": 4,
      "f_voz": 504,
-     "dura_f": 130
+     "dura_f": 160
     }
    ],
    "sonido": {
@@ -454,8 +453,8 @@
   {
    "n": 4,
    "fotogramas": [
-    664,
-    979
+    694,
+    1009
    ],
    "fotogramas_estado": "estimado; lo fija la toma nueva",
    "paso_del_circulo": "4 · Search (Buscar)",
@@ -480,7 +479,7 @@
      "estilo": "hushed, spooked",
      "banco": "VOZ-E05-3",
      "linea": 5,
-     "f_voz": 709,
+     "f_voz": 739,
      "dura_f": 80,
      "misterio": "la oscuridad total: el lápiz deja de verse"
     },
@@ -490,7 +489,7 @@
      "estilo": "lively, reassuring",
      "banco": "VOZ-E05-3",
      "linea": 6,
-     "f_voz": 803,
+     "f_voz": 833,
      "dura_f": 140
     }
    ],
@@ -527,8 +526,8 @@
   {
    "n": 5,
    "fotogramas": [
-    979,
-    1353
+    1009,
+    1383
    ],
    "fotogramas_estado": "estimado; lo fija la toma nueva",
    "paso_del_circulo": "4 · Search (Buscar)",
@@ -549,11 +548,11 @@
    "voz": [
     {
      "quien": "tin",
-     "texto": "Why is my lantern shrinking? I barely even touched it!",
+     "texto": "Why is the lantern shrinking? I barely even touched it!",
      "estilo": "alarmed, comic",
      "banco": "VOZ-E03-3",
      "linea": 7,
-     "f_voz": 1019,
+     "f_voz": 1049,
      "dura_f": 100
     },
     {
@@ -562,7 +561,7 @@
      "estilo": "energetic, matter-of-fact",
      "banco": "VOZ-E03-3",
      "linea": 8,
-     "f_voz": 1133,
+     "f_voz": 1163,
      "dura_f": 180
     }
    ],
@@ -599,8 +598,8 @@
   {
    "n": 6,
    "fotogramas": [
-    1353,
-    1856
+    1383,
+    1886
    ],
    "fotogramas_estado": "estimado; lo fija la toma nueva",
    "paso_del_circulo": "4 · Search (Buscar)",
@@ -625,8 +624,9 @@
      "estilo": "eager, explaining",
      "banco": "VOZ-E10-4",
      "linea": 9,
-     "f_voz": 1398,
-     "dura_f": 120
+     "f_voz": 1428,
+     "dura_f": 120,
+     "nota_produccion": "el mapa entra y se lee antes de que Tan empiece a hablar, no a mitad de la frase"
     },
     {
      "quien": "tin",
@@ -634,7 +634,7 @@
      "estilo": "startled, delighted",
      "banco": "VOZ-E10-4",
      "linea": 10,
-     "f_voz": 1532,
+     "f_voz": 1562,
      "dura_f": 90
     },
     {
@@ -643,7 +643,7 @@
      "estilo": "amused, quick",
      "banco": "VOZ-E10-4",
      "linea": 11,
-     "f_voz": 1636,
+     "f_voz": 1666,
      "dura_f": 90
     },
     {
@@ -652,7 +652,7 @@
      "estilo": "humbled, small",
      "banco": "VOZ-E10-4",
      "linea": 12,
-     "f_voz": 1740,
+     "f_voz": 1770,
      "dura_f": 80
     }
    ],
@@ -688,8 +688,8 @@
   {
    "n": 7,
    "fotogramas": [
-    1856,
-    2642
+    1886,
+    2662
    ],
    "fotogramas_estado": "estimado; lo fija la toma nueva",
    "paso_del_circulo": "5 · Find (Encontrar)",
@@ -714,9 +714,10 @@
      "estilo": "whispered, delighted",
      "banco": "VOZ-E05-5",
      "linea": 13,
-     "f_voz": 1926,
+     "f_voz": 1956,
      "dura_f": 100,
-     "misterio": "algo pálido los sigue en lo negro, más hondo que ningún otro pez filmado"
+     "misterio": "algo pálido los sigue en lo negro, más hondo que ningún otro pez filmado",
+     "nota_produccion": "el pez caracol aparece cuando el marcador de la regla ya pasó los ≈ 8 300 m; «filmed deeper» se refiere al pez, no al punto donde están"
     },
     {
      "quien": "tin",
@@ -724,7 +725,7 @@
      "estilo": "breathless, thrilled",
      "banco": "VOZ-E05-5",
      "linea": 14,
-     "f_voz": 2100,
+     "f_voz": 2130,
      "dura_f": 80
     },
     {
@@ -733,27 +734,28 @@
      "estilo": "whispered, awed",
      "banco": "VOZ-E05-5",
      "linea": 15,
-     "f_voz": 2194,
+     "f_voz": 2224,
      "dura_f": 130,
      "misterio": "el punto más hondo que se ha medido"
     },
     {
      "quien": "tin",
-     "texto": "So which is deeper, the Hades or the Mariana Trench?",
-     "estilo": "puzzled, quick",
+     "texto": "Wait, your map says Mariana Trench. So is this the Hades?",
+     "estilo": "sharp, catching on",
      "banco": "VOZ-E05-5",
      "linea": 16,
-     "f_voz": 2338,
-     "dura_f": 100
+     "f_voz": 2368,
+     "dura_f": 110,
+     "nota_produccion": "Tin lee él mismo el rótulo «Mariana Trench» en el mapa de Tan antes de hablar: lo descubre, no lo pregunta de la nada"
     },
     {
      "quien": "tan",
-     "texto": "Not a contest! The Mariana Trench is part of the Hades, and this is its deepest spot.",
+     "texto": "Both! The Mariana Trench is part of the Hades, and this is its deepest spot.",
      "estilo": "warm, lively",
      "banco": "VOZ-E05-5",
      "linea": 17,
-     "f_voz": 2452,
-     "dura_f": 170
+     "f_voz": 2492,
+     "dura_f": 150
     }
    ],
    "sonido": {
@@ -792,8 +794,8 @@
   {
    "n": 8,
    "fotogramas": [
-    2642,
-    3041
+    2662,
+    2967
    ],
    "fotogramas_estado": "estimado; lo fija la toma nueva",
    "paso_del_circulo": "6 · Take (Tomar)",
@@ -813,22 +815,14 @@
    "golpes_10s": 2,
    "voz": [
     {
-     "quien": "tin",
-     "texto": "That's all we can see? One little spot?",
-     "estilo": "quiet, honest",
-     "banco": "VOZ-E05-4",
-     "linea": 18,
-     "f_voz": 2687,
-     "dura_f": 80
-    },
-    {
      "quien": "tan",
      "texto": "One spot. Less than a third of the seafloor has ever been mapped in detail.",
      "estilo": "curious, wondering",
      "banco": "VOZ-E05-4",
-     "linea": 19,
-     "f_voz": 2781,
-     "dura_f": 150
+     "linea": 18,
+     "f_voz": 2707,
+     "dura_f": 150,
+     "nota_produccion": "antes de la línea, Tin mira la hoja casi en blanco y la da vuelta buscando más: su pregunta va en el gesto"
     }
    ],
    "sonido": {
@@ -841,7 +835,7 @@
     "silencio_s": 3.0,
     "nota": "la nota sola; al doblarse la hoja entra una capa cálida"
    },
-   "gesto": "Tan recoge el lápiz, saca la hoja y dibuja con ganas lo que ve; Tin le alumbra. El trazo se acaba enseguida: Tan levanta la hoja, la gira, busca qué más poner y baja el lápiz. Los dos miran la hoja, callados. Después Tan dobla la hoja, de derecha a izquierda.",
+   "gesto": "Tin mira la hoja casi en blanco y la da vuelta buscando más dibujo; no hay. Tan recoge el lápiz, saca la hoja y dibuja con ganas lo que ve; Tin le alumbra. El trazo se acaba enseguida: Tan levanta la hoja, la gira, busca qué más poner y baja el lápiz. Los dos miran la hoja, callados. Después Tan dobla la hoja, de derecha a izquierda.",
    "gesto_banco": "lo elige Producción del banco de poses y de la biblioteca de acciones (E3); aquí va la intención",
    "sujeto_alto_pct": 35,
    "tecnica": "real con cartón encima hasta el doblez; desde ahí, cuaderno dibujado",
@@ -864,8 +858,8 @@
   {
    "n": 9,
    "fotogramas": [
-    3041,
-    3231
+    2967,
+    3157
    ],
    "fotogramas_estado": "estimado; lo fija la toma nueva",
    "paso_del_circulo": "7 · Return (Volver)",
@@ -889,8 +883,8 @@
      "texto": "Subscribe. There's a whole lot of map left to draw.",
      "estilo": "warm, resolved",
      "banco": "VOZ-E33-3",
-     "linea": 20,
-     "f_voz": 3071,
+     "linea": 19,
+     "f_voz": 2997,
      "dura_f": 100
     }
    ],
@@ -926,8 +920,8 @@
   {
    "n": 10,
    "fotogramas": [
-    3231,
-    3438
+    3157,
+    3364
    ],
    "fotogramas_estado": "estimado; lo fija la toma nueva",
    "paso_del_circulo": "8 · Change (Cambiar)",
@@ -951,8 +945,8 @@
      "texto": "Okay. I can see the top of it from here.",
      "estilo": "dry, sheepish",
      "banco": "VOZ-E05-3",
-     "linea": 21,
-     "f_voz": 3261,
+     "linea": 20,
+     "f_voz": 3187,
      "dura_f": 100
     }
    ],

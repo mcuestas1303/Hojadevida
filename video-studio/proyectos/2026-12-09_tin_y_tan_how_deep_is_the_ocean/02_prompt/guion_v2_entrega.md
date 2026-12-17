@@ -1,6 +1,6 @@
 # TIN-EN-L-002 · guion 2 · entrega del Generador · 2026-12-17
 
-**Estado: TEXTO EN REVISIÓN (con las tres correcciones del Motor del 2026-12-17).** Solo cambian `partitura.json` y `voz_en.txt`. La versión anterior queda en
+**Estado: TEXTO EN REVISIÓN (con las correcciones del Motor y de la prueba de público simulado, 2026-12-17).** Solo cambian `partitura.json` y `voz_en.txt`. La versión anterior queda en
 `v1_partitura.json` y `v1_voz_en.txt`. No se graba la voz con el texto abierto.
 
 **Sin actualizar todavía (siguen en la versión anterior):** `prompt.md`, `partitura_emocional.md`, `subtitulos_es.txt`,
@@ -17,25 +17,30 @@ no medidas: dicen dónde mirar. El canal todavía no tiene estadística de esta 
 |---|---|---|---|---|
 | 1 | 1 | 5,0 s | 5,0 s | Nada |
 | 2 | 2 | 6,7 s | 6,7 s | Solo el estilo de la voz |
-| 3 | 3–4 | 10,1 s | ≈ 10,5 s | Línea 3 con una palabra más (nombra el Hades); estilo de la línea 4 |
+| 3 | 3–4 | 10,1 s | ≈ 11,5 s | Línea 3 nombra el Hades; línea 4 lo corrige («Not even close!») |
 | 4 | 5–6 | 9,6 s | ≈ 10,5 s | Línea 6 más larga: sin luz no crecen plantas |
 | 5 | 7–8 | 11,1 s | ≈ 12,5 s | Líneas 7 y 8 nuevas: se achica el farol, no ellos |
 | 6 | 9–12 | 10,0 s | ≈ 16,8 s | Línea 9 nueva (mapa); líneas 10 y 11 nuevas (pulpo dumbo) |
-| 7 | 13–17 | 15,4 s | ≈ 26,2 s | Línea 13 nueva (pez caracol, dentro del silencio de la caída); línea 15 nombra el lugar; líneas 16 y 17 nuevas (Hades y Marianas) |
-| 8 | 18–19 | 13,5 s | ≈ 13,3 s | Mismo texto; solo el estilo de la línea 19 |
-| 9 | 20 | 6,3 s | 6,3 s | Nada |
-| 10 | 21 | 6,9 s | 6,9 s | Nada; el plano final sigue en 207 fotogramas |
-| **Total** | **21 líneas, 235 palabras** | **94,7 s** | **≈ 114,6 s** | Tope: 115 s |
+| 7 | 13–17 | 15,4 s | ≈ 25,9 s | Línea 13 nueva (pez caracol, dentro del silencio de la caída); línea 15 nombra el lugar; líneas 16 y 17 nuevas (Hades y Marianas) |
+| 8 | 18 | 13,5 s | ≈ 10,2 s | Una sola línea, de Tan; la pregunta de Tin pasa al gesto |
+| 9 | 19 | 6,3 s | 6,3 s | Nada |
+| 10 | 20 | 6,9 s | 6,9 s | Nada; el plano final sigue en 207 fotogramas |
+| **Total** | **20 líneas, 229 palabras** | **94,7 s** | **≈ 112,1 s** | Tope: 115 s |
 
 **Numeración:** las líneas 1 a 8 conservan su número. La 9 vieja se reemplaza; la 10 vieja pasa a 12; la 11 a 14; la 12 a
-15 (acortada); la 13 a 18; la 14 a 19; la 15 a 20; la 16 a 21.
+15 (acortada); la 13 vieja (Tin) se quita; la 14 pasa a 18; la 15 a 19; la 16 a 20.
+
+**Notas para Producción (campo `nota_produccion` en la línea):** línea 9, el mapa entra antes de que Tan hable; línea 13,
+el pez caracol aparece con la regla ya pasados los ≈ 8 300 m; línea 16, Tin lee él mismo el rótulo del mapa; línea 18, la
+pregunta de Tin va en el gesto (da vuelta la hoja buscando más).
 
 **Continuidad del farol:** el pulpo se lleva el farol en la línea 10 y Tin lo recupera antes de la 12; en el tramo 7
 la luz es ese mismo farol.
 
-**Fuera de tope:** los tramos 6 (≈ 16,8 s) y 7 (≈ 26,2 s) pasan el tope de 16 s por tramo. Sale más barato partirlos en
-producción (6a mapa, 6b pulpo; 7a caída y pez, 7b fondo, 7c mapa) que quitar una respuesta al público. Aprobado por el Motor
-(2026-12-17): se parten en producción y la forma de contar no cambia.
+**Fuera de tope:** los tramos 6 (≈ 16,8 s) y 7 (≈ 25,9 s) pasan el tope de 16 s por tramo. Aprobado por el Motor
+(2026-12-17): se parten en producción (6a mapa, 6b pulpo; 7a caída y pez, 7b fondo, 7c mapa) y la forma de contar no cambia.
+
+**Límite conocido:** del segundo ≈ 82 al final hablan tres líneas seguidas de Tan (17, 18 y 19); Tin vuelve recién en la 20.
 
 ## 3. Gancho
 
@@ -45,7 +50,7 @@ producción (6a mapa, 6b pulpo; 7a caída y pez, 7b fondo, 7c mapa) que quitar u
 - **Idea de imagen:** Tin en el borde, señalando hacia abajo; a la derecha la regla entera, con la franja oscura
   «Hades zone» al fondo y el marcador de ellos arriba de todo.
 - **Prueba del ancla:** «Hades zone» se ve en el segundo 0 y se oye en la línea 3 (≈ segundo 14), como apuesta
-  equivocada de Tin; Tan lo ubica en la línea 9. «Would you survive» se contesta en la línea 8 (≈ segundo 40 a 46).
+  equivocada de Tin; Tan lo ubica en la línea 9. «Would you survive» se contesta en la línea 8 (≈ segundo 41 a 47).
 
 ## 4. Voz
 

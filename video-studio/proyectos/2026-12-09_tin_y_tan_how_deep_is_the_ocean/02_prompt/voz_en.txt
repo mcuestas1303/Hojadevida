@@ -1,10 +1,10 @@
 01 · Tin (cocky, bright): How deep can the ocean be? I can see the bottom from here!
 02 · Tan (stunned, sharp): My pencil! I was mapping the seafloor with that, Tin.
 03 · Tin (hopeful, breezy): It's getting dark. So this is the Hades zone, right?
-04 · Tan (bright, teasing): That's just where the sunlight fades. Less than two percent of the way.
+04 · Tan (bright, teasing): Not even close! That's just where the sunlight fades. Less than two percent of the way.
 05 · Tin (hushed, spooked): I lost it! It's pitch black down here.
 06 · Tan (lively, reassuring): No sunlight reaches this deep, so no plants grow. Lucky I drew a lantern.
-07 · Tin (alarmed, comic): Why is my lantern shrinking? I barely even touched it!
+07 · Tin (alarmed, comic): Why is the lantern shrinking? I barely even touched it!
 08 · Tan (energetic, matter-of-fact): The ocean's sitting on it, about four hundred times harder than air. Without a submarine, nobody survives that.
 09 · Tan (eager, explaining): This is the Hades zone: the deepest trenches, mostly in the Pacific.
 10 · Tin (startled, delighted): Something with ears just swam off with our lantern!
@@ -13,9 +13,8 @@
 13 · Tan (whispered, delighted): Look, a snailfish. No fish has ever been filmed deeper.
 14 · Tin (breathless, thrilled): There! Standing straight up, at the very bottom!
 15 · Tan (whispered, awed): The Challenger Deep. Almost eleven kilometers, about two hours on foot, straight down.
-16 · Tin (puzzled, quick): So which is deeper, the Hades or the Mariana Trench?
-17 · Tan (warm, lively): Not a contest! The Mariana Trench is part of the Hades, and this is its deepest spot.
-18 · Tin (quiet, honest): That's all we can see? One little spot?
-19 · Tan (curious, wondering): One spot. Less than a third of the seafloor has ever been mapped in detail.
-20 · Tan (warm, resolved): Subscribe. There's a whole lot of map left to draw.
-21 · Tin (dry, sheepish): Okay. I can see the top of it from here.
+16 · Tin (sharp, catching on): Wait, your map says Mariana Trench. So is this the Hades?
+17 · Tan (warm, lively): Both! The Mariana Trench is part of the Hades, and this is its deepest spot.
+18 · Tan (curious, wondering): One spot. Less than a third of the seafloor has ever been mapped in detail.
+19 · Tan (warm, resolved): Subscribe. There's a whole lot of map left to draw.
+20 · Tin (dry, sheepish): Okay. I can see the top of it from here.
