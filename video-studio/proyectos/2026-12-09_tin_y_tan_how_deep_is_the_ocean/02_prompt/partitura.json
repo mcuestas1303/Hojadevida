@@ -12,7 +12,7 @@
   "estado": "estimados",
   "fuente": "estimación del Generador a 3,0 palabras por segundo dentro de la línea, el paso medido en la toma 2",
   "nota": "Guion 2 (2026-12-17), TEXTO EN REVISIÓN: suma lo que pidió el público (energía en la voz, el Hades en el mapa, Hades y Marianas, vida por profundidad). Fotogramas estimados a 3,0 palabras por segundo; los fija la toma nueva, que necesita el sí del dueño y la pide el Motor. No se graba con el texto abierto.",
-  "palabras": 231,
+  "palabras": 235,
   "lineas": 21
  },
  "metodo_de_historia": "comercial/2026-12-10_metodo_circulo_de_historias.md",
@@ -87,8 +87,8 @@
  "corazon": "El océano deja de ser un número cuando ves lo chica que es la parte con luz y lo poco que alguien ha visto del resto.",
  "pago": "El lápiz aparece en el punto más hondo que se ha medido, y con él en la mano el mapa de Tan sale casi en blanco.",
  "duracion_objetivo": {
-  "fotogramas": 3398,
-  "segundos": 113.3,
+  "fotogramas": 3438,
+  "segundos": 114.6,
   "tolerancia_s": [
    95,
    115
@@ -181,7 +181,7 @@
  "cruce_de_tecnica": {
   "tramo": 8,
   "despues_de_linea": 19,
-  "f_previsto": 2981,
+  "f_previsto": 3021,
   "como": "doblez de la hoja de derecha a izquierda, sin luz ni destello; del mundo real con cartón al cuaderno dibujado ya aprobado en el piloto"
  },
  "regla_de_profundidad": "Siempre en pantalla, a la derecha, lineal de 0 a ≈ 10 935 m; la zona con luz mide ≈ 1,8 % del largo; un marcador muestra dónde van ellos y otro, más abajo, dónde va el lápiz; el fondo está dibujado desde el primer segundo.",
@@ -382,7 +382,7 @@
    "n": 3,
    "fotogramas": [
     350,
-    654
+    664
    ],
    "fotogramas_estado": "estimado; lo fija la toma nueva",
    "paso_del_circulo": "3 · Go (Ir)",
@@ -403,12 +403,12 @@
    "voz": [
     {
      "quien": "tin",
-     "texto": "It's getting dark. So this is the bottom, right?",
+     "texto": "It's getting dark. So this is the Hades zone, right?",
      "estilo": "hopeful, breezy",
      "banco": "VOZ-E04-3",
      "linea": 3,
      "f_voz": 390,
-     "dura_f": 90
+     "dura_f": 100
     },
     {
      "quien": "tan",
@@ -416,7 +416,7 @@
      "estilo": "bright, teasing",
      "banco": "VOZ-E04-3",
      "linea": 4,
-     "f_voz": 494,
+     "f_voz": 504,
      "dura_f": 130
     }
    ],
@@ -454,8 +454,8 @@
   {
    "n": 4,
    "fotogramas": [
-    654,
-    969
+    664,
+    979
    ],
    "fotogramas_estado": "estimado; lo fija la toma nueva",
    "paso_del_circulo": "4 · Search (Buscar)",
@@ -480,7 +480,7 @@
      "estilo": "hushed, spooked",
      "banco": "VOZ-E05-3",
      "linea": 5,
-     "f_voz": 699,
+     "f_voz": 709,
      "dura_f": 80,
      "misterio": "la oscuridad total: el lápiz deja de verse"
     },
@@ -490,7 +490,7 @@
      "estilo": "lively, reassuring",
      "banco": "VOZ-E05-3",
      "linea": 6,
-     "f_voz": 793,
+     "f_voz": 803,
      "dura_f": 140
     }
    ],
@@ -527,8 +527,8 @@
   {
    "n": 5,
    "fotogramas": [
-    969,
-    1323
+    979,
+    1353
    ],
    "fotogramas_estado": "estimado; lo fija la toma nueva",
    "paso_del_circulo": "4 · Search (Buscar)",
@@ -553,17 +553,17 @@
      "estilo": "alarmed, comic",
      "banco": "VOZ-E03-3",
      "linea": 7,
-     "f_voz": 1009,
+     "f_voz": 1019,
      "dura_f": 100
     },
     {
      "quien": "tan",
-     "texto": "The ocean's sitting on it, about four hundred times harder than air. No person survives that.",
+     "texto": "The ocean's sitting on it, about four hundred times harder than air. Without a submarine, nobody survives that.",
      "estilo": "energetic, matter-of-fact",
      "banco": "VOZ-E03-3",
      "linea": 8,
-     "f_voz": 1123,
-     "dura_f": 160
+     "f_voz": 1133,
+     "dura_f": 180
     }
    ],
    "sonido": {
@@ -599,8 +599,8 @@
   {
    "n": 6,
    "fotogramas": [
-    1323,
-    1836
+    1353,
+    1856
    ],
    "fotogramas_estado": "estimado; lo fija la toma nueva",
    "paso_del_circulo": "4 · Search (Buscar)",
@@ -625,7 +625,7 @@
      "estilo": "eager, explaining",
      "banco": "VOZ-E10-4",
      "linea": 9,
-     "f_voz": 1368,
+     "f_voz": 1398,
      "dura_f": 120
     },
     {
@@ -634,17 +634,17 @@
      "estilo": "startled, delighted",
      "banco": "VOZ-E10-4",
      "linea": 10,
-     "f_voz": 1502,
+     "f_voz": 1532,
      "dura_f": 90
     },
     {
      "quien": "tan",
-     "texto": "A dumbo octopus! Even this deep, something calls it home.",
+     "texto": "A dumbo octopus! Even here, something calls it home.",
      "estilo": "amused, quick",
      "banco": "VOZ-E10-4",
      "linea": 11,
-     "f_voz": 1606,
-     "dura_f": 100
+     "f_voz": 1636,
+     "dura_f": 90
     },
     {
      "quien": "tin",
@@ -652,7 +652,7 @@
      "estilo": "humbled, small",
      "banco": "VOZ-E10-4",
      "linea": 12,
-     "f_voz": 1720,
+     "f_voz": 1740,
      "dura_f": 80
     }
    ],
@@ -665,7 +665,7 @@
     "silencio_s": 0,
     "nota": "una nota grave que no resuelve; nada más"
    },
-   "gesto": "Entran a la fosa. Tan desdobla la hoja: es un mapa del Pacífico con las fosas marcadas; pone el dedo en una, a la izquierda. Un pulpo dumbo sale de lo negro, abraza el farol con sus aletas como orejas y se lo lleva un tramo; la luz se aleja y los deja casi a oscuras. Tin nada detrás, lo recupera y el pulpo se va aleteando. Tin mira la regla y baja el brazo con el que señalaba.",
+   "gesto": "Entran a la fosa. Tan desdobla la hoja: es un mapa del Pacífico con las fosas marcadas; pone el dedo en una, a la izquierda. Un pulpo dumbo sale de lo negro, abraza el farol con sus aletas como orejas y se lo lleva un tramo; la luz se aleja y los deja casi a oscuras. Tin nada detrás y se lo quita de las aletas: el farol vuelve a su mano, encendido, y el pulpo se va aleteando. Desde aquí hasta el fondo la luz es la de ese mismo farol, que lleva Tin. Tin mira la regla y baja el brazo con el que señalaba.",
    "gesto_banco": "lo elige Producción del banco de poses y de la biblioteca de acciones (E3); aquí va la intención",
    "sujeto_alto_pct": 38,
    "tecnica": "real con cartón encima",
@@ -682,13 +682,14 @@
     "produccion": "el mapa se lee en celular: ocupa al menos medio cuadro durante 2 s; el pulpo se lleva la luz y Tin la recupera dentro del tramo",
     "publico": "retención del tramo"
    },
-   "fundamento": "E10 (manual/15): la meta ya se sabe lejos y se la deja esperar. Hechos 3 y 14 (se dice «named after Hades», sin precisar dios o reino). Aquí paga Tin: deja de apostar. Hipótesis."
+   "fundamento": "E10 (manual/15): la meta ya se sabe lejos y se la deja esperar. Hechos 3 y 14 (se dice «named after Hades», sin precisar dios o reino). Aquí paga Tin: deja de apostar. Hipótesis.",
+   "continuidad_del_farol": "el pulpo se lleva el farol en la línea 10 y Tin lo recupera antes de la línea 12; en el tramo 7 la luz es ese mismo farol, entre los dos"
   },
   {
    "n": 7,
    "fotogramas": [
-    1836,
-    2602
+    1856,
+    2642
    ],
    "fotogramas_estado": "estimado; lo fija la toma nueva",
    "paso_del_circulo": "5 · Find (Encontrar)",
@@ -713,7 +714,7 @@
      "estilo": "whispered, delighted",
      "banco": "VOZ-E05-5",
      "linea": 13,
-     "f_voz": 1906,
+     "f_voz": 1926,
      "dura_f": 100,
      "misterio": "algo pálido los sigue en lo negro, más hondo que ningún otro pez filmado"
     },
@@ -723,7 +724,7 @@
      "estilo": "breathless, thrilled",
      "banco": "VOZ-E05-5",
      "linea": 14,
-     "f_voz": 2080,
+     "f_voz": 2100,
      "dura_f": 80
     },
     {
@@ -732,7 +733,7 @@
      "estilo": "whispered, awed",
      "banco": "VOZ-E05-5",
      "linea": 15,
-     "f_voz": 2174,
+     "f_voz": 2194,
      "dura_f": 130,
      "misterio": "el punto más hondo que se ha medido"
     },
@@ -742,17 +743,17 @@
      "estilo": "puzzled, quick",
      "banco": "VOZ-E05-5",
      "linea": 16,
-     "f_voz": 2318,
+     "f_voz": 2338,
      "dura_f": 100
     },
     {
      "quien": "tan",
-     "texto": "Same place! The Mariana Trench is in the Hades, and this is its deepest spot.",
+     "texto": "Not a contest! The Mariana Trench is part of the Hades, and this is its deepest spot.",
      "estilo": "warm, lively",
      "banco": "VOZ-E05-5",
      "linea": 17,
-     "f_voz": 2432,
-     "dura_f": 150
+     "f_voz": 2452,
+     "dura_f": 170
     }
    ],
    "sonido": {
@@ -791,8 +792,8 @@
   {
    "n": 8,
    "fotogramas": [
-    2602,
-    3001
+    2642,
+    3041
    ],
    "fotogramas_estado": "estimado; lo fija la toma nueva",
    "paso_del_circulo": "6 · Take (Tomar)",
@@ -817,7 +818,7 @@
      "estilo": "quiet, honest",
      "banco": "VOZ-E05-4",
      "linea": 18,
-     "f_voz": 2647,
+     "f_voz": 2687,
      "dura_f": 80
     },
     {
@@ -826,7 +827,7 @@
      "estilo": "curious, wondering",
      "banco": "VOZ-E05-4",
      "linea": 19,
-     "f_voz": 2741,
+     "f_voz": 2781,
      "dura_f": 150
     }
    ],
@@ -863,8 +864,8 @@
   {
    "n": 9,
    "fotogramas": [
-    3001,
-    3191
+    3041,
+    3231
    ],
    "fotogramas_estado": "estimado; lo fija la toma nueva",
    "paso_del_circulo": "7 · Return (Volver)",
@@ -889,7 +890,7 @@
      "estilo": "warm, resolved",
      "banco": "VOZ-E33-3",
      "linea": 20,
-     "f_voz": 3031,
+     "f_voz": 3071,
      "dura_f": 100
     }
    ],
@@ -925,8 +926,8 @@
   {
    "n": 10,
    "fotogramas": [
-    3191,
-    3398
+    3231,
+    3438
    ],
    "fotogramas_estado": "estimado; lo fija la toma nueva",
    "paso_del_circulo": "8 · Change (Cambiar)",
@@ -951,7 +952,7 @@
      "estilo": "dry, sheepish",
      "banco": "VOZ-E05-3",
      "linea": 21,
-     "f_voz": 3221,
+     "f_voz": 3261,
      "dura_f": 100
     }
    ],
@@ -993,7 +994,8 @@
    {
     "promesa": "The Hades Zone",
     "se_ve_en_s": 0,
-    "se_nombra_en_linea": 9
+    "se_nombra_en_linea": 3,
+    "nota": "Tin lo dice como apuesta equivocada a los ≈ 14 s; Tan lo ubica en la línea 9"
    },
    {
     "promesa": "Would You Survive",
@@ -1026,6 +1028,11 @@
    "hecho": "La zona hadal es la franja desde unos 6 000 m, sobre todo en fosas, la mayoría en el Pacífico",
    "linea": 9,
    "fuente": "NOAA, WHOI, BGS (historias/opiniones_del_publico.md, sección 3)"
+  },
+  {
+   "hecho": "Personas han llegado al fondo solo dentro de un sumergible (batiscafo Trieste, 1960)",
+   "linea": 8,
+   "fuente": "comercial/2026-12-09_hechos_oceano_profundo.md, hecho 11"
   },
   {
    "hecho": "Pulpo dumbo filmado a 6 957 m, fosa de Java",

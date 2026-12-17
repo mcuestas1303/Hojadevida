@@ -1,6 +1,6 @@
 # TIN-EN-L-002 · guion 2 · entrega del Generador · 2026-12-17
 
-**Estado: TEXTO EN REVISIÓN.** Solo cambian `partitura.json` y `voz_en.txt`. La versión anterior queda en
+**Estado: TEXTO EN REVISIÓN (con las tres correcciones del Motor del 2026-12-17).** Solo cambian `partitura.json` y `voz_en.txt`. La versión anterior queda en
 `v1_partitura.json` y `v1_voz_en.txt`. No se graba la voz con el texto abierto.
 
 **Sin actualizar todavía (siguen en la versión anterior):** `prompt.md`, `partitura_emocional.md`, `subtitulos_es.txt`,
@@ -17,22 +17,25 @@ no medidas: dicen dónde mirar. El canal todavía no tiene estadística de esta 
 |---|---|---|---|---|
 | 1 | 1 | 5,0 s | 5,0 s | Nada |
 | 2 | 2 | 6,7 s | 6,7 s | Solo el estilo de la voz |
-| 3 | 3–4 | 10,1 s | 10,1 s | Solo el estilo de la línea 4 |
+| 3 | 3–4 | 10,1 s | ≈ 10,5 s | Línea 3 con una palabra más (nombra el Hades); estilo de la línea 4 |
 | 4 | 5–6 | 9,6 s | ≈ 10,5 s | Línea 6 más larga: sin luz no crecen plantas |
-| 5 | 7–8 | 11,1 s | ≈ 11,8 s | Líneas 7 y 8 nuevas: se achica el farol, no ellos |
-| 6 | 9–12 | 10,0 s | ≈ 17,1 s | Línea 9 nueva (mapa); líneas 10 y 11 nuevas (pulpo dumbo) |
-| 7 | 13–17 | 15,4 s | ≈ 25,5 s | Línea 13 nueva (pez caracol, dentro del silencio de la caída); línea 15 nombra el lugar; líneas 16 y 17 nuevas (Hades y Marianas) |
+| 5 | 7–8 | 11,1 s | ≈ 12,5 s | Líneas 7 y 8 nuevas: se achica el farol, no ellos |
+| 6 | 9–12 | 10,0 s | ≈ 16,8 s | Línea 9 nueva (mapa); líneas 10 y 11 nuevas (pulpo dumbo) |
+| 7 | 13–17 | 15,4 s | ≈ 26,2 s | Línea 13 nueva (pez caracol, dentro del silencio de la caída); línea 15 nombra el lugar; líneas 16 y 17 nuevas (Hades y Marianas) |
 | 8 | 18–19 | 13,5 s | ≈ 13,3 s | Mismo texto; solo el estilo de la línea 19 |
 | 9 | 20 | 6,3 s | 6,3 s | Nada |
 | 10 | 21 | 6,9 s | 6,9 s | Nada; el plano final sigue en 207 fotogramas |
-| **Total** | **21 líneas, 231 palabras** | **94,7 s** | **≈ 113,3 s** | Tope: 115 s |
+| **Total** | **21 líneas, 235 palabras** | **94,7 s** | **≈ 114,6 s** | Tope: 115 s |
 
 **Numeración:** las líneas 1 a 8 conservan su número. La 9 vieja se reemplaza; la 10 vieja pasa a 12; la 11 a 14; la 12 a
 15 (acortada); la 13 a 18; la 14 a 19; la 15 a 20; la 16 a 21.
 
-**Fuera de tope:** los tramos 6 (≈ 17,1 s) y 7 (≈ 25,5 s) pasan el tope de 16 s por tramo. Sale más barato partirlos en
-producción (6a mapa, 6b pulpo; 7a caída y pez, 7b fondo, 7c mapa) que quitar una respuesta al público. Lo decide el Motor:
-partir cambia la cuenta de tramos.
+**Continuidad del farol:** el pulpo se lleva el farol en la línea 10 y Tin lo recupera antes de la 12; en el tramo 7
+la luz es ese mismo farol.
+
+**Fuera de tope:** los tramos 6 (≈ 16,8 s) y 7 (≈ 26,2 s) pasan el tope de 16 s por tramo. Sale más barato partirlos en
+producción (6a mapa, 6b pulpo; 7a caída y pez, 7b fondo, 7c mapa) que quitar una respuesta al público. Aprobado por el Motor
+(2026-12-17): se parten en producción y la forma de contar no cambia.
 
 ## 3. Gancho
 
@@ -41,9 +44,8 @@ partir cambia la cuenta de tramos.
   mientras Tin dice que ve el fondo desde arriba.
 - **Idea de imagen:** Tin en el borde, señalando hacia abajo; a la derecha la regla entera, con la franja oscura
   «Hades zone» al fondo y el marcador de ellos arriba de todo.
-- **Prueba del ancla:** «Hades zone» se ve en el segundo 0 y se nombra en la línea 9 (≈ segundo 46). «Would you
-  survive» se contesta en la línea 8 (≈ segundo 39 a 44). **Límite:** el nombre del título tarda ≈ 46 s en oírse; lo
-  sostiene solo el rótulo de la regla. Si el Motor lo quiere antes, hay que tocar una línea de los tramos 1 a 3.
+- **Prueba del ancla:** «Hades zone» se ve en el segundo 0 y se oye en la línea 3 (≈ segundo 14), como apuesta
+  equivocada de Tin; Tan lo ubica en la línea 9. «Would you survive» se contesta en la línea 8 (≈ segundo 40 a 46).
 
 ## 4. Voz
 
@@ -59,7 +61,7 @@ su misterio escrito en `partitura.json` (campo `misterio`): la 5 (oscuridad tota
 |---|---|---|
 | 6 | Más abajo de ≈ 200 m no crecen plantas | Hoja de hechos del océano, hecho 1 |
 | 8 | ≈ 400 veces la presión del aire a ≈ 4 000 m (ya estaba) | Hoja de hechos, hechos 3 y 6 |
-| 8 | «No person survives that» | **Sin fila propia en la hoja de hechos:** se desprende de la presión; el Motor confirma o se quita |
+| 8 | «Without a submarine, nobody survives that»: hubo personas en el fondo, dentro de un batiscafo (Trieste, 1960) | Hoja de hechos, hecho 11 |
 | 9 | El Hades es la franja más honda, en fosas, casi todas en el Pacífico | NOAA, WHOI, BGS |
 | 11 | Pulpo dumbo filmado a 6 957 m (fosa de Java) | Guinness; Phys.org |
 | 13 | Pez caracol filmado a 8 336 m, el pez filmado más hondo | Univ. de Australia Occidental; Museo de Historia Natural de Londres |
