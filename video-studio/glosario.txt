@@ -99,3 +99,5 @@ hadal
 challenger
 # Hades: de ahí viene «hadal» (WHOI; Wikipedia, Pelagic_zone; fila 14 de la hoja de hechos del océano)
 hades
+# snailfish: pez caracol (familia Liparidae), el pez filmado a mayor profundidad; guion 2 de TIN-EN-L-002
+snailfish

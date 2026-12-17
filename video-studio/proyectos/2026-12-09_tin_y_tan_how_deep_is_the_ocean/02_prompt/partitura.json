@@ -11,9 +11,9 @@
  "tiempos": {
   "estado": "estimados",
   "fuente": "estimación del Generador a 3,0 palabras por segundo dentro de la línea, el paso medido en la toma 2",
-  "nota": "Partitura por parada y por paso del círculo. TEXTO FINAL (versión 2.1: el paso 8 lleva la línea 16 de Tin): los fotogramas son estimados y los fija la toma nueva, que necesita el sí del dueño y la pide el Motor. Producción ancla las acciones a los números de línea.",
-  "palabras": 176,
-  "lineas": 16
+  "nota": "Guion 2 (2026-12-17), TEXTO EN REVISIÓN: suma lo que pidió el público (energía en la voz, el Hades en el mapa, Hades y Marianas, vida por profundidad). Fotogramas estimados a 3,0 palabras por segundo; los fija la toma nueva, que necesita el sí del dueño y la pide el Motor. No se graba con el texto abierto.",
+  "palabras": 231,
+  "lineas": 21
  },
  "metodo_de_historia": "comercial/2026-12-10_metodo_circulo_de_historias.md",
  "circulo": [
@@ -87,13 +87,13 @@
  "corazon": "El océano deja de ser un número cuando ves lo chica que es la parte con luz y lo poco que alguien ha visto del resto.",
  "pago": "El lápiz aparece en el punto más hondo que se ha medido, y con él en la mano el mapa de Tan sale casi en blanco.",
  "duracion_objetivo": {
-  "fotogramas": 2842,
-  "segundos": 94.7,
+  "fotogramas": 3398,
+  "segundos": 113.3,
   "tolerancia_s": [
-   80,
-   105
+   95,
+   115
   ],
-  "nota": "estimada; la fija la toma nueva. Tope de 105 s (orden v2.0)"
+  "nota": "estimada; la fija la toma nueva. Tope de 115 s (orden del guion 2)"
  },
  "paradas": [
   {
@@ -139,42 +139,49 @@
    "tramo": 6,
    "lineas": [
     9,
-    10
-   ]
-  },
-  {
-   "parada": "5 · ≈ 10 935 m · Abismo Challenger",
-   "tramo": 7,
-   "lineas": [
+    10,
     11,
     12
    ]
   },
   {
    "parada": "5 · ≈ 10 935 m · Abismo Challenger",
-   "tramo": 8,
+   "tramo": 7,
    "lineas": [
     13,
-    14
+    14,
+    15,
+    16,
+    17
+   ]
+  },
+  {
+   "parada": "5 · ≈ 10 935 m · Abismo Challenger",
+   "tramo": 8,
+   "lineas": [
+    18,
+    19
    ]
   },
   {
    "parada": "5 · ≈ 10 935 m · Abismo Challenger",
    "tramo": 9,
    "lineas": [
-    15
+    20
    ]
   },
   {
    "parada": "6 · cierre · otra vez arriba",
    "tramo": 10,
-   "lineas": []
+   "lineas": [
+    21
+   ]
   }
  ],
  "cruce_de_tecnica": {
   "tramo": 8,
-  "despues_de_linea": 14,
-  "f_previsto": 2425,
+  "despues_de_linea": 19,
+  "f_previsto": 2981,
   "como": "doblez de la hoja de derecha a izquierda, sin luz ni destello; del mundo real con cartón al cuaderno dibujado ya aprobado en el piloto"
  },
  "regla_de_profundidad": "Siempre en pantalla, a la derecha, lineal de 0 a ≈ 10 935 m; la zona con luz mide ≈ 1,8 % del largo; un marcador muestra dónde van ellos y otro, más abajo, dónde va el lápiz; el fondo está dibujado desde el primer segundo.",
@@ -195,7 +202,7 @@
   "silencio_voz_s": 1.5,
   "silencios_escritos_s": {
    "2": 2.0,
-   "7": 6.0,
+   "7": 2.0,
    "8": 3.0,
    "10": 2.6
   },
@@ -235,8 +242,8 @@
     10
    ],
    "lineas": [
-    11,
-    16
+    14,
+    21
    ],
    "estado": "previsto",
    "se_sostiene_solo": "sí con la imagen: se ve el lápiz clavado, se nombra el lugar y remata el mapa casi vacío"
@@ -332,7 +339,7 @@
     {
      "quien": "tan",
      "texto": "My pencil! I was mapping the seafloor with that, Tin.",
-     "estilo": "flat, stunned",
+     "estilo": "stunned, sharp",
      "banco": "VOZ-E04-4",
      "linea": 2,
      "f_voz": 210,
@@ -406,7 +413,7 @@
     {
      "quien": "tan",
      "texto": "That's just where the sunlight fades. Less than two percent of the way.",
-     "estilo": "dry, patient",
+     "estilo": "bright, teasing",
      "banco": "VOZ-E04-3",
      "linea": 4,
      "f_voz": 494,
@@ -448,7 +455,7 @@
    "n": 4,
    "fotogramas": [
     654,
-    943
+    969
    ],
    "fotogramas_estado": "estimado; lo fija la toma nueva",
    "paso_del_circulo": "4 · Search (Buscar)",
@@ -459,7 +466,7 @@
    },
    "representa_aqui": "primer obstáculo, la oscuridad: pierden de vista el lápiz; los empuja a usar el farol dibujado",
    "parada": "2 · ≈ 1 000 m · oscuridad total y frío",
-   "comunica": "En lo negro pierden de vista el lápiz. La única luz que hay es la que Tan ya había dibujado.",
+   "comunica": "Sin luz no hay plantas: abajo no crece nada que pueda atajar el lápiz, y solo se ve lo que ellos alumbran.",
    "paso": "Paso 4 (Buscar), primera prueba: la oscuridad les quita el lápiz de la vista y aprenden a seguirlo con luz propia",
    "va_ganando": "el océano",
    "emocion": "E05",
@@ -470,20 +477,21 @@
     {
      "quien": "tin",
      "texto": "I lost it! It's pitch black down here.",
-     "estilo": "panicked whisper",
+     "estilo": "hushed, spooked",
      "banco": "VOZ-E05-3",
      "linea": 5,
      "f_voz": 699,
-     "dura_f": 80
+     "dura_f": 80,
+     "misterio": "la oscuridad total: el lápiz deja de verse"
     },
     {
      "quien": "tan",
-     "texto": "No sunlight ever reaches this deep. Lucky I drew a lantern.",
-     "estilo": "low, steady",
+     "texto": "No sunlight reaches this deep, so no plants grow. Lucky I drew a lantern.",
+     "estilo": "lively, reassuring",
      "banco": "VOZ-E05-3",
      "linea": 6,
-     "f_voz": 797,
-     "dura_f": 110
+     "f_voz": 793,
+     "dura_f": 140
     }
    ],
    "sonido": {
@@ -496,7 +504,7 @@
     "silencio_s": 0,
     "nota": "queda una sola capa grave y sostenida; sin percusión"
    },
-   "gesto": "Tin tantea a oscuras, tirita y tropieza con Tan. Tan saca la hoja, despega de la esquina el farolito dibujado y este se enciende. Tin lo agarra y alumbra hacia abajo: lejos, un brillo chico que sigue cayendo.",
+   "gesto": "Tin tantea a oscuras y tropieza con Tan. Tan saca la hoja, despega de la esquina el farolito dibujado y este se enciende. Tin lo agarra y barre la pared con la luz buscando algas donde el lápiz se haya enredado: roca pelada, nada verde. Alumbra hacia abajo: lejos, un brillo chico que sigue cayendo.",
    "gesto_banco": "lo elige Producción del banco de poses y de la biblioteca de acciones (E3); aquí va la intención",
    "sujeto_alto_pct": 45,
    "tecnica": "real con cartón encima",
@@ -505,13 +513,13 @@
     "A16",
     "A18"
    ],
-   "imagen_dice": "El cuadro llega a negro y lo único que se ve es el círculo de luz del farol: el acento del video nace aquí. Muy abajo, el lápiz es un punto que devuelve la luz. El frío se ve en el cuerpo de Tin, no se dice. La regla sigue legible con su tinta clara.",
+   "imagen_dice": "El cuadro llega a negro y lo único que se ve es el círculo de luz del farol: el acento del video nace aquí. La luz recorre roca desnuda: ni un alga, nada que frene al lápiz. Muy abajo, el lápiz es un punto que devuelve la luz. La regla sigue legible con su tinta clara; la franja de arriba, la única con verde, queda marcada «plants» hasta ≈ 200 m.",
    "dato": {
     "cifra": "≈ 1 000 m (marca de la regla); ≈ 4 °C de media en el agua profunda (solo en la descripción)",
     "equivalencia": "tan oscuro que el lápiz desaparece; solo se ve lo que ellos alumbran"
    },
    "medida": {
-    "produccion": "fuera del círculo de luz y de la regla el cuadro es el neutro oscuro; el farol sale de la hoja, sin destello; el lápiz se ve como punto al alumbrar",
+    "produccion": "el farol barre roca sin algas antes de apuntar abajo; nadie sostiene una pose más de 1,5 s; el cuerpo de Tin no tiembla",
     "publico": "retención del tramo"
    },
    "fundamento": "E05 (manual/15): vastedad que obliga a acomodar lo que uno creía; baja el ritmo para que se sienta. Hechos 2 y 7: la oscuridad es el obstáculo; el frío se actúa. Hipótesis."
@@ -519,8 +527,8 @@
   {
    "n": 5,
    "fotogramas": [
-    943,
-    1277
+    969,
+    1323
    ],
    "fotogramas_estado": "estimado; lo fija la toma nueva",
    "paso_del_circulo": "4 · Search (Buscar)",
@@ -529,9 +537,9 @@
     "etapa": "Search (Buscar)",
     "frase": "se adapta a ella"
    },
-   "representa_aqui": "segundo obstáculo, el peso del agua: los frena y el lápiz se les va; los empuja más hondo",
+   "representa_aqui": "segundo obstáculo, el peso del agua: les achica la luz y el lápiz se les va; los empuja más hondo",
    "parada": "3 · ≈ 4 000 m · empieza el abismo; presión",
-   "comunica": "El agua de encima pesa y los frena; el lápiz, flaco, sigue de largo.",
+   "comunica": "El agua de encima aplasta el farol; una persona no lo aguantaría. El lápiz sigue de largo.",
    "paso": "Paso 4 (Buscar), segunda prueba: el cuerpo lo siente y el lápiz se les adelanta",
    "va_ganando": "el océano",
    "emocion": "E03",
@@ -541,21 +549,21 @@
    "voz": [
     {
      "quien": "tin",
-     "texto": "Why does it feel like the whole ocean is sitting on me?",
-     "estilo": "strained, comic",
+     "texto": "Why is my lantern shrinking? I barely even touched it!",
+     "estilo": "alarmed, comic",
      "banco": "VOZ-E03-3",
      "linea": 7,
-     "f_voz": 983,
-     "dura_f": 120
+     "f_voz": 1009,
+     "dura_f": 100
     },
     {
      "quien": "tan",
-     "texto": "Because it is. It presses about four hundred times harder than air.",
-     "estilo": "squeezed, matter-of-fact",
+     "texto": "The ocean's sitting on it, about four hundred times harder than air. No person survives that.",
+     "estilo": "energetic, matter-of-fact",
      "banco": "VOZ-E03-3",
      "linea": 8,
-     "f_voz": 1117,
-     "dura_f": 120
+     "f_voz": 1123,
+     "dura_f": 160
     }
    ],
    "sonido": {
@@ -566,9 +574,9 @@
      "SFX-REGLA-marca"
     ],
     "silencio_s": 0,
-    "nota": "la capa grave baja medio paso; un crujido suave de papel al aplastarse"
+    "nota": "la capa grave baja medio paso; un crujido suave de papel cuando el farol se arruga"
    },
-   "gesto": "Tin queda más bajo y ancho, con las rodillas dobladas, y estira la mano hacia el lápiz sin alcanzarlo; Tan también se aplasta un poco, aguanta la pose y se acomoda los lentes.",
+   "gesto": "El farol que lleva Tin se arruga y se achica en su mano como una bolita de papel; Tin lo mira, lo sacude y lo sostiene con las dos manos. El círculo de luz se cierra. Tan lo señala con el dedo y sigue bajando sin apuro. El lápiz, flaco, baja derecho y se les va. Los cuerpos de Tin y Tan no cambian de forma.",
    "gesto_banco": "lo elige Producción del banco de poses y de la biblioteca de acciones (E3); aquí va la intención",
    "sujeto_alto_pct": 42,
    "tecnica": "real con cartón encima",
@@ -577,13 +585,13 @@
     "A16",
     "A18"
    ],
-   "imagen_dice": "El peso se ve en los cuerpos de cartón (se achatan, sin daño ni dolor) y en el farol, que se achica. El lápiz, delgado, baja sin achatarse y se les va. Rótulo pequeño en la regla: Abyss.",
+   "imagen_dice": "El peso del agua se ve en el objeto y en el entorno, no en ellos: el farol se achica, el círculo de luz se cierra y las burbujas que suben son cada vez más chicas. El lápiz, delgado, baja sin frenarse. Rótulo pequeño en la regla: Abyss.",
    "dato": {
     "cifra": "≈ 4 000 m (marca de la regla); ≈ 400 atmósferas (solo en la descripción)",
-    "equivalencia": "unas cuatrocientas veces el empuje del aire que te rodea ahora"
+    "equivalencia": "unas cuatrocientas veces el empuje del aire que te rodea ahora; una persona no lo aguanta"
    },
    "medida": {
-    "produccion": "el achatado es de los dos y distinto en cada uno; nadie sostiene una pose más de 1,5 s; el lápiz sale de cuadro por abajo",
+    "produccion": "se achica el farol, no ellos: Tin y Tan conservan su forma y su tamaño; el lápiz sale de cuadro por abajo",
     "publico": "retención del tramo"
    },
    "fundamento": "E03 con respeto (manual/15): alivio cómico breve antes del tramo más oscuro, para que el vértigo no se vuelva miedo. Hechos 3 y 6 (cuenta del Motor): la presión es el obstáculo. Hipótesis."
@@ -591,8 +599,8 @@
   {
    "n": 6,
    "fotogramas": [
-    1277,
-    1578
+    1323,
+    1836
    ],
    "fotogramas_estado": "estimado; lo fija la toma nueva",
    "paso_del_circulo": "4 · Search (Buscar)",
@@ -601,9 +609,9 @@
     "etapa": "Search (Buscar)",
     "frase": "se adapta a ella"
    },
-   "representa_aqui": "tercer obstáculo, la fosa a mitad de camino: Tin deja de adivinar",
+   "representa_aqui": "tercer obstáculo: la zona con nombre de inframundo; un habitante les quita la luz un momento y Tin deja de adivinar",
    "parada": "4 · ≈ 6 000 m · zona hadal",
-   "comunica": "El lápiz se metió en la zona más profunda, la que lleva el nombre de Hades, y apenas va la mitad. Tin deja de adivinar.",
+   "comunica": "El Hades es la franja más honda, en fosas, casi todas en el Pacífico; y hasta aquí vive algo.",
    "paso": "Paso 4 (Buscar), tercera prueba y giro de Tin: aprende la regla del lugar y deja de apostar",
    "va_ganando": "el océano",
    "emocion": "E10",
@@ -613,20 +621,38 @@
    "voz": [
     {
      "quien": "tan",
-     "texto": "This zone is named after Hades. Of course it fell in here.",
-     "estilo": "quiet, wry",
+     "texto": "This is the Hades zone: the deepest trenches, mostly in the Pacific.",
+     "estilo": "eager, explaining",
      "banco": "VOZ-E10-4",
      "linea": 9,
-     "f_voz": 1322,
+     "f_voz": 1368,
      "dura_f": 120
+    },
+    {
+     "quien": "tin",
+     "texto": "Something with ears just swam off with our lantern!",
+     "estilo": "startled, delighted",
+     "banco": "VOZ-E10-4",
+     "linea": 10,
+     "f_voz": 1502,
+     "dura_f": 90
+    },
+    {
+     "quien": "tan",
+     "texto": "A dumbo octopus! Even this deep, something calls it home.",
+     "estilo": "amused, quick",
+     "banco": "VOZ-E10-4",
+     "linea": 11,
+     "f_voz": 1606,
+     "dura_f": 100
     },
     {
      "quien": "tin",
      "texto": "And we're barely past halfway. I'm done guessing.",
      "estilo": "humbled, small",
      "banco": "VOZ-E10-4",
-     "linea": 10,
-     "f_voz": 1462,
+     "linea": 12,
+     "f_voz": 1720,
      "dura_f": 80
     }
    ],
@@ -639,7 +665,7 @@
     "silencio_s": 0,
     "nota": "una nota grave que no resuelve; nada más"
    },
-   "gesto": "Entran a la fosa: Tan apoya la palma en la pared y mira hacia abajo, por donde se fue el lápiz; Tin abraza el farol, mira la regla y baja el brazo con el que señalaba.",
+   "gesto": "Entran a la fosa. Tan desdobla la hoja: es un mapa del Pacífico con las fosas marcadas; pone el dedo en una, a la izquierda. Un pulpo dumbo sale de lo negro, abraza el farol con sus aletas como orejas y se lo lleva un tramo; la luz se aleja y los deja casi a oscuras. Tin nada detrás, lo recupera y el pulpo se va aleteando. Tin mira la regla y baja el brazo con el que señalaba.",
    "gesto_banco": "lo elige Producción del banco de poses y de la biblioteca de acciones (E3); aquí va la intención",
    "sujeto_alto_pct": 38,
    "tecnica": "real con cartón encima",
@@ -647,13 +673,13 @@
     "A16",
     "A18"
    ],
-   "imagen_dice": "Paredes de la fosa a los dos lados, apenas tocadas por la luz. En la regla, ellos acaban de pasar la mitad y el lápiz ya no se ve. Rótulo pequeño: Hadal.",
+   "imagen_dice": "Paredes de la fosa a los dos lados. El mapa ocupa medio cuadro dos segundos: océano Pacífico, las fosas como rayas oscuras en su borde y un punto donde están ellos. Después, el pulpo dumbo con el farol: la luz se mueve sola. En la regla, ellos acaban de pasar la mitad y el lápiz ya no se ve; marca del pulpo en ≈ 6 957 m. Rótulo pequeño: Hadal.",
    "dato": {
-    "cifra": "≈ 6 000 m (marca de la regla)",
+    "cifra": "≈ 6 000 m (marca de la regla); ≈ 6 957 m (marca del pulpo dumbo, solo en la regla)",
     "equivalencia": "apenas pasada la mitad del camino, después de todo lo bajado"
    },
    "medida": {
-    "produccion": "ellos están entre el 54 y el 56 % del largo de la regla; las paredes entran en cuadro dentro del plano",
+    "produccion": "el mapa se lee en celular: ocupa al menos medio cuadro durante 2 s; el pulpo se lleva la luz y Tin la recupera dentro del tramo",
     "publico": "retención del tramo"
    },
    "fundamento": "E10 (manual/15): la meta ya se sabe lejos y se la deja esperar. Hechos 3 y 14 (se dice «named after Hades», sin precisar dios o reino). Aquí paga Tin: deja de apostar. Hipótesis."
@@ -661,8 +687,8 @@
   {
    "n": 7,
    "fotogramas": [
-    1578,
-    2040
+    1836,
+    2602
    ],
    "fotogramas_estado": "estimado; lo fija la toma nueva",
    "paso_del_circulo": "5 · Find (Encontrar)",
@@ -673,7 +699,7 @@
    },
    "representa_aqui": "tienen lo que fueron a buscar: el lápiz, en el punto más lejano del inicio",
    "parada": "5 · ≈ 10 935 m · Abismo Challenger",
-   "comunica": "Bajan y bajan sin decir nada. Y ahí está el lápiz, clavado en el punto más hondo que alguien ha medido.",
+   "comunica": "Lo vivo llega casi hasta el fondo. El lápiz cayó en el abismo Challenger, que está en la fosa de las Marianas, y esa fosa es parte del Hades.",
    "paso": "Paso 5 (Encontrar): silencio escrito de la caída y hallazgo; se contesta la pregunta",
    "va_ganando": "los dos y el público",
    "emocion": "E05",
@@ -682,22 +708,51 @@
    "golpes_10s": 1,
    "voz": [
     {
+     "quien": "tan",
+     "texto": "Look, a snailfish. No fish has ever been filmed deeper.",
+     "estilo": "whispered, delighted",
+     "banco": "VOZ-E05-5",
+     "linea": 13,
+     "f_voz": 1906,
+     "dura_f": 100,
+     "misterio": "algo pálido los sigue en lo negro, más hondo que ningún otro pez filmado"
+    },
+    {
      "quien": "tin",
      "texto": "There! Standing straight up, at the very bottom!",
      "estilo": "breathless, thrilled",
      "banco": "VOZ-E05-5",
-     "linea": 11,
-     "f_voz": 1758,
+     "linea": 14,
+     "f_voz": 2080,
      "dura_f": 80
     },
     {
      "quien": "tan",
-     "texto": "It found the deepest point ever measured. Almost eleven kilometers, about two hours on foot, straight down.",
+     "texto": "The Challenger Deep. Almost eleven kilometers, about two hours on foot, straight down.",
      "estilo": "whispered, awed",
      "banco": "VOZ-E05-5",
-     "linea": 12,
-     "f_voz": 1850,
-     "dura_f": 170
+     "linea": 15,
+     "f_voz": 2174,
+     "dura_f": 130,
+     "misterio": "el punto más hondo que se ha medido"
+    },
+    {
+     "quien": "tin",
+     "texto": "So which is deeper, the Hades or the Mariana Trench?",
+     "estilo": "puzzled, quick",
+     "banco": "VOZ-E05-5",
+     "linea": 16,
+     "f_voz": 2318,
+     "dura_f": 100
+    },
+    {
+     "quien": "tan",
+     "texto": "Same place! The Mariana Trench is in the Hades, and this is its deepest spot.",
+     "estilo": "warm, lively",
+     "banco": "VOZ-E05-5",
+     "linea": 17,
+     "f_voz": 2432,
+     "dura_f": 150
     }
    ],
    "sonido": {
@@ -707,10 +762,10 @@
      "SFX-AGUA-roce_lento",
      "SFX-FONDO-posarse"
     ],
-    "silencio_s": 6.0,
+    "silencio_s": 2.0,
     "nota": "la nota grave y el roce del agua); MUS-E05-5 al tocar fondo (la nota resuelve y se queda sola)"
    },
-   "gesto": "Se dejan caer despacio, espalda con espalda, con el farol entre ambos; siguen vivos: respiran, giran lento. Al final el círculo de luz toca suelo y encuentra el lápiz, clavado de punta. Tin lo señala sin tocarlo; Tan se posa, se arrodilla y lo mira antes de agarrarlo.",
+   "gesto": "Se dejan caer despacio, espalda con espalda, con el farol entre ambos. Algo pálido entra al borde de la luz y los sigue: un pez caracol. Tin se pega a Tan; Tan lo mira de cerca, contento. El pez baja con ellos un trecho, se frena y se queda atrás: de ahí no pasa. Al final el círculo de luz toca suelo y encuentra el lápiz, clavado de punta, con unos anfípodos chicos encima que se dispersan cuando llega la luz; Tin da un saltito. Tin lo señala sin tocarlo; Tan se posa, se arrodilla y lo mira antes de agarrarlo. Tin mira el mapa y después la regla, sin entender; Tan toca en el mapa el mismo punto de antes.",
    "gesto_banco": "lo elige Producción del banco de poses y de la biblioteca de acciones (E3); aquí va la intención",
    "sujeto_alto_pct": 26,
    "tecnica": "real con cartón encima",
@@ -722,13 +777,13 @@
     "A16",
     "A18"
    ],
-   "imagen_dice": "Plano abierto: dos figuras chicas y un punto de luz bajando entre paredes que no terminan; la regla se recorre de un tirón en su tramo más largo. Después, fondo plano, el círculo de luz y el lápiz de pie. La cifra protagonista aparece una sola vez: ≈ 10 935 m.",
+   "imagen_dice": "Plano abierto: dos figuras chicas y un punto de luz bajando entre paredes que no terminan; la regla se recorre de un tirón en su tramo más largo, con la marca del pez caracol en ≈ 8 336 m. Después, fondo plano, el círculo de luz y el lápiz de pie; rótulo chico «amphipods» junto a los bichos. La cifra protagonista aparece una sola vez: ≈ 10 935 m. En el mapa, el punto de ellos queda dentro de la raya rotulada «Mariana Trench».",
    "dato": {
-    "cifra": "≈ 10 935 m (la única cifra protagonista, en pantalla y dicha como «almost eleven kilometers»)",
+    "cifra": "≈ 10 935 m (la única cifra protagonista, en pantalla y dicha como «almost eleven kilometers»); ≈ 8 336 m (marca del pez caracol, solo en la regla)",
     "equivalencia": "unas dos horas a pie, derecho hacia abajo (a paso de 4,0 a 5,9 km/h da entre ≈ 1,9 y ≈ 2,7 h)"
    },
    "medida": {
-    "produccion": "6 s sin voz al entrar; ninguna criatura, ningún sobresalto, ningún golpe de sonido; la cifra entra con la línea 12 y es la única fuera de la regla; el sedimento no tapa a nadie",
+    "produccion": "el pez caracol se queda atrás antes del fondo; los anfípodos se dispersan al llegar la luz; el punto del mapa coincide con el de tramo 6",
     "publico": "retención del tramo: es la apuesta del video"
    },
    "fundamento": "Regla del dueño (2026-12-09): «a veces ni hay que hablar». E14 sin amenaza y E05 intensidad 5, precedida de un tramo que frena (manual/15). Hecho 5; la caminata es cuenta del Generador y del Motor («about two hours»). El dato es el hallazgo (regla 1 del método). Hipótesis."
@@ -736,8 +791,8 @@
   {
    "n": 8,
    "fotogramas": [
-    2040,
-    2445
+    2602,
+    3001
    ],
    "fotogramas_estado": "estimado; lo fija la toma nueva",
    "paso_del_circulo": "6 · Take (Tomar)",
@@ -761,17 +816,17 @@
      "texto": "That's all we can see? One little spot?",
      "estilo": "quiet, honest",
      "banco": "VOZ-E05-4",
-     "linea": 13,
-     "f_voz": 2085,
+     "linea": 18,
+     "f_voz": 2647,
      "dura_f": 80
     },
     {
      "quien": "tan",
      "texto": "One spot. Less than a third of the seafloor has ever been mapped in detail.",
-     "estilo": "soft, wondering",
+     "estilo": "curious, wondering",
      "banco": "VOZ-E05-4",
-     "linea": 14,
-     "f_voz": 2185,
+     "linea": 19,
+     "f_voz": 2741,
      "dura_f": 150
     }
    ],
@@ -808,8 +863,8 @@
   {
    "n": 9,
    "fotogramas": [
-    2445,
-    2635
+    3001,
+    3191
    ],
    "fotogramas_estado": "estimado; lo fija la toma nueva",
    "paso_del_circulo": "7 · Return (Volver)",
@@ -833,8 +888,8 @@
      "texto": "Subscribe. There's a whole lot of map left to draw.",
      "estilo": "warm, resolved",
      "banco": "VOZ-E33-3",
-     "linea": 15,
-     "f_voz": 2475,
+     "linea": 20,
+     "f_voz": 3031,
      "dura_f": 100
     }
    ],
@@ -870,8 +925,8 @@
   {
    "n": 10,
    "fotogramas": [
-    2635,
-    2842
+    3191,
+    3398
    ],
    "fotogramas_estado": "estimado; lo fija la toma nueva",
    "paso_del_circulo": "8 · Change (Cambiar)",
@@ -895,8 +950,8 @@
      "texto": "Okay. I can see the top of it from here.",
      "estilo": "dry, sheepish",
      "banco": "VOZ-E05-3",
-     "linea": 16,
-     "f_voz": 2665,
+     "linea": 21,
+     "f_voz": 3221,
      "dura_f": 100
     }
    ],
@@ -929,5 +984,73 @@
    },
    "fundamento": "Regla 4 del método: el paso 8 se compara con el paso 1 con la misma imagen. Orden v2.1, sección 11: el paso 8 lleva el aprendizaje de esta historia, dicho por humor seco y sin moraleja; se escribe por pieza y su forma no se repite en dos piezas seguidas. Firma del lápiz bumerán (FIRMA_LAPIZ_BUMERAN.md). Hipótesis."
   }
+ ],
+ "titulo_publico": "The Hades Zone: Would You Survive the Deep Ocean?",
+ "gancho": {
+  "detonante": "la regla de profundidad trae desde el primer fotograma su franja de abajo rotulada «Hades zone», mientras Tin dice que ve el fondo desde arriba",
+  "idea_de_imagen": "Tin en el borde, señalando hacia abajo, y a la derecha la regla entera con la franja oscura «Hades zone» al fondo y el marcador de ellos arriba de todo",
+  "ancla": [
+   {
+    "promesa": "The Hades Zone",
+    "se_ve_en_s": 0,
+    "se_nombra_en_linea": 9
+   },
+   {
+    "promesa": "Would You Survive",
+    "se_contesta_en_linea": 8
+   }
+  ],
+  "limite": "«Would you survive» se contesta en una frase (línea 8); el resto del video muestra por qué, no vuelve a decirlo"
+ },
+ "voz_general": {
+  "voces": {
+   "tin": "Puck",
+   "tan": "Kore"
+  },
+  "eleccion": "opción A, dueño, 2026-12-17",
+  "energia": "todo lo que no es misterio se dice con energía y curiosidad, sobre todo Tan cuando explica",
+  "misterio": "solo las líneas con el campo «misterio» van bajas; bajas de tono, no de volumen: nadie tiene que subir el volumen",
+  "pronunciacion": {
+   "Hades": "HAY-deez (dos sílabas, acento en la primera; no «jeids» ni «ja-des»)",
+   "Mariana": "mair-ee-AN-uh",
+   "Challenger": "CHAL-in-jer"
+  }
+ },
+ "hechos_usados": [
+  {
+   "hecho": "La fotosíntesis acaba hacia los 200 m; más abajo no crecen plantas",
+   "linea": 6,
+   "fuente": "comercial/2026-12-09_hechos_oceano_profundo.md, hecho 1"
+  },
+  {
+   "hecho": "La zona hadal es la franja desde unos 6 000 m, sobre todo en fosas, la mayoría en el Pacífico",
+   "linea": 9,
+   "fuente": "NOAA, WHOI, BGS (historias/opiniones_del_publico.md, sección 3)"
+  },
+  {
+   "hecho": "Pulpo dumbo filmado a 6 957 m, fosa de Java",
+   "linea": 11,
+   "fuente": "Guinness; Phys.org"
+  },
+  {
+   "hecho": "Pez caracol filmado a 8 336 m: el pez filmado a mayor profundidad",
+   "linea": 13,
+   "fuente": "Universidad de Australia Occidental; Museo de Historia Natural de Londres"
+  },
+  {
+   "hecho": "Anfípodos en el fondo del abismo Challenger (solo imagen y rótulo)",
+   "linea": null,
+   "fuente": "National Geographic; colección de Scripps"
+  },
+  {
+   "hecho": "El abismo Challenger (≈ 10 935 m) está en la fosa de las Marianas, que es una fosa hadal y tiene el punto más hondo medido",
+   "linea": 17,
+   "fuente": "NOAA, WHOI, BGS"
+  }
+ ],
+ "reglas_fijas": [
+  "aspecto de base, sin traje ni protección",
+  "las leyes físicas no afectan los cuerpos de Tin y Tan: el efecto va en el objeto y el entorno",
+  "una sola cifra protagonista: ≈ 10,935 m"
  ]
 }
