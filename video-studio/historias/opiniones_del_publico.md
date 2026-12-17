@@ -60,3 +60,19 @@ La hoja de hechos general es `comercial/2026-12-09_hechos_oceano_profundo.md`; l
 El dueño lo volvió a pedir el 2026-12-16. La propuesta existe fuera de este repositorio, en la carpeta del canal. Su límite
 sigue en pie: sin calibrar con Studio encuentra fallas, no predice vistas. Las cuatro opiniones de arriba son su primera
 prueba: los perfiles ven la pieza **sin conocerlas**, y se cuenta cuántas encuentran solos. Espera el sí del dueño.
+
+### Primera prueba, 2026-12-17 (guion 1 contra guion 2, a ciegas)
+
+8 perfiles, cada uno con peso 7. Lo hizo un solo modelo sobre el texto, sin audio ni imagen; la voz se juzgó por los estilos
+pedidos. No conocía las opiniones reales.
+
+- **Guion 1, lo que los perfiles encontraron solos:** falta de vida en el fondo (5 de 8); el Hades no se explica ni se ubica
+  (5 de 8); tono apagado hacia el final, por demasiadas líneas bajas (3 de 8); Tin queda pasivo y Tan explica todo (6 de 8,
+  una falla que el público real no mencionó). La duda de las Marianas la levantó el perfil que llega por búsqueda.
+  **De las cuatro opiniones reales, encontró las cuatro.**
+- **Notas** (de 0 a 10, promedio ponderado): terminar de ver, 6,1 → 6,5; compartir, 4,3 → 4,8. Sube sobre todo en el fan de
+  naturaleza y en el que llega por búsqueda; baja en el que desliza rápido y en el que no habla inglés, por la densidad.
+- **Fallas nuevas del guion 2, corregidas antes del cierre:** el Hades confundido con la zona oscura (línea 3 sin corregir);
+  el récord del pez caracol mostrado a menos profundidad de la real; el mapa entrando a mitad de una frase; riesgo de pasar de
+  115 s.
+- **Lectura:** sirve para encontrar fallas; las notas no predicen vistas hasta calibrarlas con Studio.
