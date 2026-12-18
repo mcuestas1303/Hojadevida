@@ -3284,3 +3284,4 @@ El dueño vio el v7e y respondió: «No me gusta lo vas a tener que trabajar con
 
 - Decisión del Motor: `accion.relevos` en `receta.json` queda en `B.relevo(0, 1e9)`. Motivo: el guion aprobado por el dueño pone el lápiz en Tan o suelto. Reemplaza el relevo de f833 a f3157.
 - El océano no tiene orden con coreografía: no lleva archivo de cruce y el aviso de `control_previo.py` por eso es correcto.
+- **2026-12-18 · Motor: TIN-EN-L-002 g2, lápiz y cruce.** El Generador completó partitura y receta (29beb79); quedan sus decisiones de A4 a A8. Corrijo mi decisión anterior: el relevo del lápiz de Tin es para toda la pieza (0 a fin), porque el guion aprobado por el dueño nunca le da el lápiz a Tin (lo tiene Tan o va suelto) y no se toca. El océano no tiene orden del Motor ni .cruce.json, y no le corresponde: el AVISO de control_previo por eso es correcto y no cuenta como NO PASA.
