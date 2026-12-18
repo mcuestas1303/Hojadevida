@@ -372,6 +372,20 @@
    "r": 0.03
   },
   {
+   "verbo": "pose",
+   "quien": "tan",
+   "en": "escena+392",
+   "pose": "POS-agua-flota-senala",
+   "transicion": 10
+  },
+  {
+   "verbo": "pose",
+   "quien": "tan",
+   "en": "escena+440",
+   "pose": "POS-agua-flota",
+   "transicion": 12
+  },
+  {
    "verbo": "cara",
    "quien": "tan",
    "en": "escena+452",
