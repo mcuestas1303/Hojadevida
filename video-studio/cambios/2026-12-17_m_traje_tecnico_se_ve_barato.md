@@ -35,3 +35,12 @@ Una sola imagen de prueba del traje, antes de rehacer nada: cuerpo entero sin ba
 `creador-personajes/afinado/marvin-figura.md`), en Nano Banana Pro a 2K. **Cotizado el 2026-12-17: 2 créditos.** (Nano Banana 3 a 2K
 cuesta 0,75, pero el Creador no lo ha probado con esta cara.) Si el dueño aprueba ese traje, se cotiza y se le pide aparte rehacer la
 base y las posturas; estimado, sin cotizar todavía: unos 18 créditos.
+
+## Prueba v6 (2026-12-18)
+
+**Resultado de la prueba v6 (2026-12-18)** · dueño: «Sí, generala» · `0599d5b6-2d3e-4970-b614-78fbbf69f314` · Nano Banana Pro 2K · 2 créditos (saldo 630,68)
+
+- Mejoró: tejido de escamas finas con líneas de flujo, cuello estructurado, suela con dibujo, sin cierre, luces ni logos. Color pecho `#545F69`, muslo `#444C56` (dentro de la gama pedida).
+- No cumple el nivel pedido: (1) siguen los paneles con forma de pectorales y abdominales, aunque el prompt los negaba; (2) la bota se lee como bota de goma, con borde bajo la rodilla; (3) el material parece goma moldeada, no tejido; (4) la luz salió pareja, de catálogo; (5) el cuerpo salió más ancho que «delgado a medio».
+- Lectura del Creador: negar («no muscle pads») no alcanza: el modelo asocia «traje que sigue los músculos» con placas musculares. Próximo intento, si el dueño lo pide: describir en positivo un tejido continuo sin paneles, pie tipo calcetín técnico con suela fina y luz dura lateral; no se genera sin su sí.
+- Veredicto del Creador: mejor que la versión anterior, todavía no es nivel de película. La versión sigue EN REVISIÓN.
