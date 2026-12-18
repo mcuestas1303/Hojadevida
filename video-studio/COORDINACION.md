@@ -3321,3 +3321,5 @@ El dueño vio el v7e y respondió: «No me gusta lo vas a tener que trabajar con
 - 2026-12-18 · Creador de personajes: el dueño mandó 6 fotos nuevas para afinar la cara de «M» («solo retocar un poco las imperfecciones»). Sin generar; las fotos no van al repositorio. La cara nueva va antes del intento v7 del traje.
 
 - 2026-12-18 · Creador de personajes: hoja de cara afinada de «M» generada con el sí del dueño (`18dd93ad-…`, 2 créditos), pendiente de su visto; la cara oficial no cambia hasta que la apruebe.
+
+- 2026-12-18 · Creador de personajes: hoja de cara de «M» rehecha con pelo corto por pedido del dueño (`4b357828-…`, 2 créditos); pendiente de su visto.

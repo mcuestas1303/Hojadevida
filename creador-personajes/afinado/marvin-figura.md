@@ -473,3 +473,10 @@ Dueño: «Te voy a pasar otras fotos para afinar mi rostro solo quiero que retoq
 - Cumple: tres vistas (frente, tres cuartos, perfil), sin brillo en frente y nariz, tono parejo, piel con poros, barba y nacimiento del pelo como en las fotos, sin rejuvenecer.
 - Reparos: el pelo salió más bajo y peinado hacia atrás que en las fotos (ahí va levantado); la vista de tres cuartos gira al lado contrario del pedido; quedan algunas marcas pequeñas en las mejillas.
 - Estado: pendiente del visto del dueño. Hasta entonces la cara oficial sigue siendo `deb79874-…`.
+
+**Hoja de cara afinada, segunda (2026-12-18)** · dueño: «Rehacela con el pelo corto como en estas últimas fotos» · `4b357828-7152-461f-bc2b-30d5b1c763a7` · Nano Banana Pro 2K 16:9 · 2 créditos (saldo calculado 626,68)
+
+- Cambio de prompt: corte copiado de las fotos (lados y nuca cortos, arriba corto y levantado al frente, entradas visibles; «not slicked back, not combed flat»).
+- Cumple: pelo corto y levantado como en las fotos, tres vistas, sin brillo, tono parejo, piel con poros, barba y entradas iguales.
+- Reparos: el orden de las vistas salió perfil, frente, tres cuartos; quedan pequeñas marcas en frente y mejillas.
+- La primera (`18dd93ad-…`) queda descartada por el pelo. Estado: pendiente del visto del dueño; la cara oficial sigue siendo `deb79874-…` hasta entonces.
