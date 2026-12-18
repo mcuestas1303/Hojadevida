@@ -404,9 +404,9 @@
    "n": 2,
    "fotogramas": [
     100,
-    340
+    380
    ],
-   "fotogramas_estado": "medido en la pieza unida de Producción (3505 fotogramas, 2026-12-18); sin corte de render propio: partido por la acción y la voz",
+   "fotogramas_estado": "medido en la pieza unida de Producción (3505 fotogramas, 2026-12-18); sin corte de render propio: partido por la acción y la voz; termina en f380 por decisión del Motor",
    "paso_del_circulo": "2 · Need (Necesidad)",
    "etapa_del_circulo": {
     "paso": 2,
@@ -468,10 +468,10 @@
   {
    "n": 3,
    "fotogramas": [
-    340,
+    380,
     680
    ],
-   "fotogramas_estado": "medido en la pieza unida de Producción (3505 fotogramas, 2026-12-18); sin corte de render propio: partido por la acción y la voz",
+   "fotogramas_estado": "medido en la pieza unida de Producción (3505 fotogramas, 2026-12-18); sin corte de render propio: partido por la acción y la voz; corte en f380 por decisión del Motor: las zambullidas (f341 a f376) quedan enteras en el tramo 2 y la línea 3 arranca en f340, 40 fotogramas antes del corte (encabalgamiento de voz aceptado)",
    "paso_del_circulo": "3 · Go (Ir)",
    "etapa_del_circulo": {
     "paso": 3,

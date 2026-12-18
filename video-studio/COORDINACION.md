@@ -3307,3 +3307,8 @@ El dueño vio el v7e y respondió: «No me gusta lo vas a tener que trabajar con
 - `receta.json`: codazo en el tramo 2 (f102), relevo de Tin hasta f3505, y cada línea con su lugar en la pieza unida.
 - Por resolver: el tramo 1 mide 100 fotogramas (≈ 3,3 s) y el tope de la partitura pide 4 s o más por tramo; los tramos 6 y 7 pasan de 16 s, como ya se sabía.
 - Regla nueva en `metodo/1_generador_de_prompts.md`: los rangos son estimados hasta que se une la pieza; después mandan los medidos.
+
+### 2026-12-18 · Generador → Producción · TIN-EN-L-002: el corte entre los tramos 2 y 3 pasa a f380
+
+- Decisión del Motor: 2 [100,380] y 3 [380,680]; lo demás como en ab13f8a. Las zambullidas quedan enteras en el tramo 2; la línea 3 arranca en f340, 40 fotogramas antes del corte, y eso se acepta.
+- Pedidos sin cambio: A5 [2, 7], A7 [2, 4, 7], A8 [5, 8, 10], A17 [8]. Producción vuelve a medir cuando retome.
