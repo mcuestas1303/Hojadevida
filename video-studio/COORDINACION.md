@@ -3298,3 +3298,12 @@ El dueño vio el v7e y respondió: «No me gusta lo vas a tener que trabajar con
 - **2026-12-18 · Motor: TIN-EN-L-002 g2, Producción en pausa en el tope.** ≈440k de 455k, 0 créditos (d093c54). Hecho: unir_medidas.py; en la pieza unida, personajes y partitura PASA. Falta dibujar A4 a A8; estimado para cerrar: 90k a 120k y unas 2 h de máquina. Decisión del Motor: el codazo (f102) cae en el tramo 1 de la partitura; lo que se dibuja manda, así que el Generador ajusta la partitura a la medida y revisa A4 a A8 con ella (tope 8k). Espera la respuesta del dueño sobre el tope.
 
 - **2026-12-18 · Motor: partitura con rangos medidos.** El Generador movió A5 [1,7], A7 [1,4,7] y A8 [5,9,10] (9037f46). Causa de fondo: los rangos de la partitura eran estimados (3364 f) y la pieza unida mide 3505 f, así que todo control por tramo medía corrido. Orden: el Generador pone los rangos medidos en los 10 tramos y mueve A17 al tramo del doblez (tope 10k); Producción le pasa los cortes de los tramos 1 a 3. Regla que queda: los rangos de la partitura son estimados hasta que se une la pieza; unida, mandan los medidos y se reescriben antes de cualquier control por tramo.
+
+### 2026-12-18 · Generador → Producción · TIN-EN-L-002: la partitura lleva los rangos medidos de la pieza unida
+
+- Orden del Motor. Texto y orden del guion sin cambios; 10 tramos, plano final de 207.
+- Rangos (fin excluido): 1 [0,100] · 2 [100,340] · 3 [340,680] · 4 [680,1000] · 5 [1000,1345] · 6 [1345,1890] · 7 [1890,2705] · 8 [2705,3081] · 9 [3081,3298] · 10 [3298,3505]. Los tramos 1 a 3 se partieron por la acción y la voz; el resto son los cortes de render.
+- Las 20 líneas llevan su inicio y largo medidos. Pedidos de vuelta en su tramo: A5 [2, 7], A7 [2, 4, 7], A8 [5, 8, 10]; A17 queda en el 8 (doblez hacia f3035, calculado).
+- `receta.json`: codazo en el tramo 2 (f102), relevo de Tin hasta f3505, y cada línea con su lugar en la pieza unida.
+- Por resolver: el tramo 1 mide 100 fotogramas (≈ 3,3 s) y el tope de la partitura pide 4 s o más por tramo; los tramos 6 y 7 pasan de 16 s, como ya se sabía.
+- Regla nueva en `metodo/1_generador_de_prompts.md`: los rangos son estimados hasta que se une la pieza; después mandan los medidos.

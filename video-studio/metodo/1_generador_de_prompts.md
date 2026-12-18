@@ -197,6 +197,14 @@ queda como registro: no se borra y no se le pide que lo lea. La hoja no lleva po
 - **Pendiente, acordado con el Motor:** lugar con nombre propio, conducta, emoción visible y «qué se mira»
   (`historias/manual_de_escritura.md`), y la hoja partida por tramo. Todavía no están en el programa.
 
+### Rangos de tramo: estimados hasta que se une la pieza (Motor, 2026-12-18)
+
+Los `fotogramas` de cada tramo de `partitura.json` son estimados mientras la pieza no está unida. Cuando Producción la une,
+mandan los medidos: el Generador reescribe los rangos de todos los tramos y el inicio y largo de cada línea de voz con los
+cortes que pasa Producción, antes de cualquier control por tramo, y deja `fotogramas_estado` en «medido». Los tramos sin
+corte de render propio se parten por la acción y la voz. Origen: en TIN-EN-L-002 los pedidos del canal se midieron corridos
+porque la partitura sumaba 3364 fotogramas y la pieza unida 3505.
+
 ## Dónde termina este método (dueño, 2026-11-26)
 
 En la entrega del paquete de prompt validado a producción, anotada en `COORDINACION.md`. El Generador no genera voz, no

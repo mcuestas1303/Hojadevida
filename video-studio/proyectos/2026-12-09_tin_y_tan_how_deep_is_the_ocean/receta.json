@@ -91,6 +91,10 @@
     "f0": 3,
     "f1": 85,
     "dura_s": 2.74
+   },
+   "pieza_unida": {
+    "f0": 14,
+    "f1": 96
    }
   },
   {
@@ -109,6 +113,10 @@
     "f0": 110,
     "f1": 222,
     "dura_s": 3.74
+   },
+   "pieza_unida": {
+    "f0": 177,
+    "f1": 289
    }
   },
   {
@@ -127,6 +135,10 @@
     "f0": 242,
     "f1": 334,
     "dura_s": 3.04
+   },
+   "pieza_unida": {
+    "f0": 340,
+    "f1": 485
    }
   },
   {
@@ -145,6 +157,10 @@
     "f0": 348,
     "f1": 497,
     "dura_s": 4.98
+   },
+   "pieza_unida": {
+    "f0": 520,
+    "f1": 669
    }
   },
   {
@@ -164,7 +180,11 @@
     "f1": 590,
     "dura_s": 2.4
    },
-   "misterio": "la oscuridad total: el lápiz deja de verse"
+   "misterio": "la oscuridad total: el lápiz deja de verse",
+   "pieza_unida": {
+    "f0": 715,
+    "f1": 787
+   }
   },
   {
    "n": 6,
@@ -182,6 +202,10 @@
     "f0": 604,
     "f1": 748,
     "dura_s": 4.78
+   },
+   "pieza_unida": {
+    "f0": 833,
+    "f1": 976
    }
   },
   {
@@ -200,6 +224,10 @@
     "f0": 767,
     "f1": 861,
     "dura_s": 3.12
+   },
+   "pieza_unida": {
+    "f0": 1045,
+    "f1": 1139
    }
   },
   {
@@ -218,6 +246,10 @@
     "f0": 877,
     "f1": 1067,
     "dura_s": 6.36
+   },
+   "pieza_unida": {
+    "f0": 1151,
+    "f1": 1342
    }
   },
   {
@@ -237,7 +269,11 @@
     "f1": 1220,
     "dura_s": 4.36
    },
-   "nota_produccion": "el mapa entra y se lee antes de que Tan empiece a hablar, no a mitad de la frase"
+   "nota_produccion": "el mapa entra y se lee antes de que Tan empiece a hablar, no a mitad de la frase",
+   "pieza_unida": {
+    "f0": 1370,
+    "f1": 1501
+   }
   },
   {
    "n": 10,
@@ -255,6 +291,10 @@
     "f0": 1243,
     "f1": 1307,
     "dura_s": 2.14
+   },
+   "pieza_unida": {
+    "f0": 1575,
+    "f1": 1639
    }
   },
   {
@@ -273,6 +313,10 @@
     "f0": 1327,
     "f1": 1436,
     "dura_s": 3.62
+   },
+   "pieza_unida": {
+    "f0": 1655,
+    "f1": 1764
    }
   },
   {
@@ -291,6 +335,10 @@
     "f0": 1459,
     "f1": 1554,
     "dura_s": 3.18
+   },
+   "pieza_unida": {
+    "f0": 1782,
+    "f1": 1877
    }
   },
   {
@@ -311,7 +359,11 @@
     "dura_s": 4.2
    },
    "misterio": "algo pálido los sigue en lo negro, más hondo que ningún otro pez filmado",
-   "nota_produccion": "el pez caracol aparece cuando el marcador de la regla ya pasó los ≈ 8 300 m; «filmed deeper» se refiere al pez, no al punto donde están"
+   "nota_produccion": "el pez caracol aparece cuando el marcador de la regla ya pasó los ≈ 8 300 m; «filmed deeper» se refiere al pez, no al punto donde están",
+   "pieza_unida": {
+    "f0": 1915,
+    "f1": 2041
+   }
   },
   {
    "n": 14,
@@ -329,6 +381,10 @@
     "f0": 1718,
     "f1": 1779,
     "dura_s": 2.02
+   },
+   "pieza_unida": {
+    "f0": 2127,
+    "f1": 2188
    }
   },
   {
@@ -348,7 +404,11 @@
     "f1": 1988,
     "dura_s": 6.38
    },
-   "misterio": "el punto más hondo que se ha medido"
+   "misterio": "el punto más hondo que se ha medido",
+   "pieza_unida": {
+    "f0": 2200,
+    "f1": 2391
+   }
   },
   {
    "n": 16,
@@ -367,7 +427,11 @@
     "f1": 2113,
     "dura_s": 3.56
    },
-   "nota_produccion": "Tin lee él mismo el rótulo «Mariana Trench» en el mapa de Tan antes de hablar: lo descubre, no lo pregunta de la nada"
+   "nota_produccion": "Tin lee él mismo el rótulo «Mariana Trench» en el mapa de Tan antes de hablar: lo descubre, no lo pregunta de la nada",
+   "pieza_unida": {
+    "f0": 2425,
+    "f1": 2532
+   }
   },
   {
    "n": 17,
@@ -385,6 +449,10 @@
     "f0": 2131,
     "f1": 2263,
     "dura_s": 4.4
+   },
+   "pieza_unida": {
+    "f0": 2545,
+    "f1": 2677
    }
   },
   {
@@ -404,7 +472,11 @@
     "f1": 2417,
     "dura_s": 4.46
    },
-   "nota_produccion": "antes de la línea, Tin mira la hoja casi en blanco y la da vuelta buscando más: su pregunta va en el gesto"
+   "nota_produccion": "antes de la línea, Tin mira la hoja casi en blanco y la da vuelta buscando más: su pregunta va en el gesto",
+   "pieza_unida": {
+    "f0": 2825,
+    "f1": 2959
+   }
   },
   {
    "n": 19,
@@ -422,6 +494,10 @@
     "f0": 2437,
     "f1": 2592,
     "dura_s": 5.18
+   },
+   "pieza_unida": {
+    "f0": 3111,
+    "f1": 3266
    }
   },
   {
@@ -440,6 +516,10 @@
     "f0": 2607,
     "f1": 2681,
     "dura_s": 2.48
+   },
+   "pieza_unida": {
+    "f0": 3328,
+    "f1": 3402
    }
   }
  ],
@@ -1163,7 +1243,7 @@
   "golpes": [
    {
     "parada": 0,
-    "tramo": 1,
+    "tramo": 2,
     "f": 102,
     "ancla": "después de la línea 1 (termina en f96) y antes de la línea 2 (f177)",
     "pega": "tin",
@@ -1218,8 +1298,8 @@
    {
     "quien": "tin",
     "f0": 0,
-    "f1": 3364,
-    "estado": "toda la pieza; el último fotograma lo fija la medida",
+    "f1": 3505,
+    "estado": "toda la pieza, medida: 3505 fotogramas",
     "guion": "B.relevo(0, 1e9)",
     "motivo": "el guion aprobado por el dueño pone el lápiz en Tan o suelto; decisión del Motor",
     "farol": "Tin lleva el farol desde la línea 6 (tramo 4) hasta el fin del tramo 9; en el tramo 6 el pulpo se lo lleva desde la línea 10 y Tin lo recupera antes de la línea 12"

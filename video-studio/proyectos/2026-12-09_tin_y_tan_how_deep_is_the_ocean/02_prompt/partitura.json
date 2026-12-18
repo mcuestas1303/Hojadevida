@@ -9,11 +9,12 @@
   "video_anterior": "piloto TIN-EN-L-001: suspenso"
  },
  "tiempos": {
-  "estado": "estimados",
+  "estado": "medidos en la pieza unida (3505 fotogramas, 2026-12-18): rangos de los 10 tramos e inicio y largo de las 20 líneas",
   "fuente": "estimación del Generador a 3,0 palabras por segundo dentro de la línea, el paso medido en la toma 2",
   "nota": "Guion 2 (2026-12-17), TEXTO EN REVISIÓN: suma lo que pidió el público (energía en la voz, el Hades en el mapa, Hades y Marianas, vida por profundidad). Fotogramas estimados a 3,0 palabras por segundo; los fija la toma nueva, que necesita el sí del dueño y la pide el Motor. No se graba con el texto abierto.",
   "palabras": 229,
-  "lineas": 20
+  "lineas": 20,
+  "estado_anterior": "estimados"
  },
  "metodo_de_historia": "comercial/2026-12-10_metodo_circulo_de_historias.md",
  "circulo": [
@@ -87,13 +88,13 @@
  "corazon": "El océano deja de ser un número cuando ves lo chica que es la parte con luz y lo poco que alguien ha visto del resto.",
  "pago": "El lápiz aparece en el punto más hondo que se ha medido, y con él en la mano el mapa de Tan sale casi en blanco.",
  "duracion_objetivo": {
-  "fotogramas": 3364,
-  "segundos": 112.1,
+  "fotogramas": 3505,
+  "segundos": 116.8,
   "tolerancia_s": [
    95,
    115
   ],
-  "nota": "estimada; la fija la toma nueva. Tope de 115 s (orden del guion 2)"
+  "nota": "medida en la pieza unida de Producción (2026-12-18), recortada al tope de 117 s del Motor; «tolerancia_s» es la de la orden del guion 2 y no se tocó"
  },
  "paradas": [
   {
@@ -180,8 +181,9 @@
  "cruce_de_tecnica": {
   "tramo": 8,
   "despues_de_linea": 18,
-  "f_previsto": 2947,
-  "como": "doblez de la hoja de derecha a izquierda, sin luz ni destello; del mundo real con cartón al cuaderno dibujado ya aprobado en el piloto"
+  "f_previsto": 3035,
+  "como": "doblez de la hoja de derecha a izquierda, sin luz ni destello; del mundo real con cartón al cuaderno dibujado ya aprobado en el piloto",
+  "f_previsto_estado": "calculado con el guion de acciones de Producción (escena+340 del tramo 8); lo fija la medida"
  },
  "regla_de_profundidad": "Siempre en pantalla, a la derecha, lineal de 0 a ≈ 10 935 m; la zona con luz mide ≈ 1,8 % del largo; un marcador muestra dónde van ellos y otro, más abajo, dónde va el lápiz; el fondo está dibujado desde el primer segundo.",
  "emociones_que_no_se_usan": [
@@ -249,7 +251,7 @@
   }
  ],
  "pedidos_canal": {
-  "nota": "Declaración por pedido con su tramo (PARAMETROS.md, sección 7), según el guion 2 aprobado. Estimado: los fotogramas los fija la medida. Cada «como» dice qué se dibuja; lo que no aplica bajo el agua se dice. Corregido el 2026-12-18 con la medida de la pieza unida de Producción (3505 fotogramas): cada pedido va en el tramo de esta partitura donde cae su fotograma medido. Los rangos «fotogramas» de los tramos siguen estimados (suman 3364).",
+  "nota": "Declaración por pedido con su tramo (PARAMETROS.md, sección 7), según el guion 2 aprobado. Desde el 2026-12-18 los tramos llevan los rangos medidos de la pieza unida (3505 fotogramas) y cada pedido va en el tramo donde cae su fotograma. Cada «como» dice qué se dibuja; lo que no aplica bajo el agua se dice.",
   "A4": {
    "tramos": [
     3,
@@ -265,10 +267,10 @@
   },
   "A5": {
    "tramos": [
-    1,
+    2,
     7
    ],
-   "como": "El brazo de Tin le pega en el codo a Tan (medido en f102) y el lápiz cae al agua: salpica y deja ondas en la superficie desde f126 (1). Tin y Tan se posan en el fondo, hacia f2120, y el suelo responde con sedimento (7). Los cuerpos no se deforman"
+   "como": "El brazo de Tin le pega en el codo a Tan (medido en f102) y el lápiz cae al agua: toca el agua en f126, salpica y deja ondas en la superficie (2). Tin y Tan se posan en el fondo, hacia f2120, y el suelo responde con sedimento (7). Los cuerpos no se deforman"
   },
   "A6": {
    "tramos": [
@@ -283,19 +285,19 @@
   },
   "A7": {
    "tramos": [
-    1,
+    2,
     4,
     7
    ],
-   "como": "Un sonido por contacto, en su fotograma y nunca adelantado: el codazo en f102 y el lápiz al agua (1), el tropiezo de Tin con Tan a oscuras (4), el posarse en el fondo (7). Las marcas de la regla y el crujido del farol (3, 5) son efectos de sonido, no golpes"
+   "como": "Un sonido por contacto, en su fotograma y nunca adelantado: el codazo en f102 y el lápiz al agua en f126 (2), el tropiezo de Tin con Tan a oscuras (4), el posarse en el fondo (7). Las marcas de la regla y el crujido del farol (3, 5) son efectos de sonido, no golpes"
   },
   "A8": {
    "tramos": [
     5,
-    9,
+    8,
     10
    ],
-   "como": "El farol queda arrugado y chico desde que el agua lo aprieta (5) hasta que Tin lo apaga. El doblez de la hoja cae hacia f3035, que en esta partitura es el tramo 9: el pliegue queda en la hoja desde ahí (9) y se ve en la hoja que Tan le pasa a Tin en el plano final (10)"
+   "como": "El farol queda arrugado y chico desde que el agua lo aprieta (5) hasta que Tin lo apaga. El doblez de la hoja cae hacia f3035 (8): el pliegue queda en la hoja desde ahí y se ve en la hoja que Tan le pasa a Tin en el plano final (10)"
   },
   "A16": {
    "tramos": [
@@ -316,7 +318,7 @@
    "tramos": [
     8
    ],
-   "como": "Un solo cruce, por doblez de la hoja de derecha a izquierda después de la línea 18, sin luz ni destello: del mundo real con cartón encima al cuaderno dibujado"
+   "como": "Un solo cruce, por doblez de la hoja de derecha a izquierda después de la línea 18, sin luz ni destello: del mundo real con cartón encima al cuaderno dibujado. Con los rangos medidos el doblez cae hacia f3035, dentro del tramo 8 (f2705 a f3081)"
   },
   "A18": {
    "tramos": [
@@ -339,9 +341,9 @@
    "n": 1,
    "fotogramas": [
     0,
-    150
+    100
    ],
-   "fotogramas_estado": "estimado; lo fija la toma nueva",
+   "fotogramas_estado": "medido en la pieza unida de Producción (3505 fotogramas, 2026-12-18); sin corte de render propio: partido por la acción y la voz",
    "paso_del_circulo": "1 · You (Tú)",
    "etapa_del_circulo": {
     "paso": 1,
@@ -365,7 +367,7 @@
      "banco": "VOZ-E09-3",
      "linea": 1,
      "f_voz": 14,
-     "dura_f": 130
+     "dura_f": 82
     }
    ],
    "sonido": {
@@ -384,8 +386,6 @@
    "sujeto_alto_pct": 50,
    "tecnica": "real con cartón encima",
    "pedidos_canal": [
-    "A5",
-    "A7",
     "A16",
     "A18"
    ],
@@ -403,10 +403,10 @@
   {
    "n": 2,
    "fotogramas": [
-    150,
-    350
+    100,
+    340
    ],
-   "fotogramas_estado": "estimado; lo fija la toma nueva",
+   "fotogramas_estado": "medido en la pieza unida de Producción (3505 fotogramas, 2026-12-18); sin corte de render propio: partido por la acción y la voz",
    "paso_del_circulo": "2 · Need (Necesidad)",
    "etapa_del_circulo": {
     "paso": 2,
@@ -429,8 +429,8 @@
      "estilo": "stunned, sharp",
      "banco": "VOZ-E04-4",
      "linea": 2,
-     "f_voz": 210,
-     "dura_f": 100
+     "f_voz": 177,
+     "dura_f": 112
     }
    ],
    "sonido": {
@@ -449,6 +449,8 @@
    "sujeto_alto_pct": 45,
    "tecnica": "real con cartón encima",
    "pedidos_canal": [
+    "A5",
+    "A7",
     "A16",
     "A18"
    ],
@@ -466,10 +468,10 @@
   {
    "n": 3,
    "fotogramas": [
-    350,
-    694
+    340,
+    680
    ],
-   "fotogramas_estado": "estimado; lo fija la toma nueva",
+   "fotogramas_estado": "medido en la pieza unida de Producción (3505 fotogramas, 2026-12-18); sin corte de render propio: partido por la acción y la voz",
    "paso_del_circulo": "3 · Go (Ir)",
    "etapa_del_circulo": {
     "paso": 3,
@@ -492,8 +494,8 @@
      "estilo": "hopeful, breezy",
      "banco": "VOZ-E04-3",
      "linea": 3,
-     "f_voz": 390,
-     "dura_f": 100
+     "f_voz": 340,
+     "dura_f": 145
     },
     {
      "quien": "tan",
@@ -501,8 +503,8 @@
      "estilo": "bright, teasing",
      "banco": "VOZ-E04-3",
      "linea": 4,
-     "f_voz": 504,
-     "dura_f": 160
+     "f_voz": 520,
+     "dura_f": 149
     }
    ],
    "sonido": {
@@ -538,10 +540,10 @@
   {
    "n": 4,
    "fotogramas": [
-    694,
-    1009
+    680,
+    1000
    ],
-   "fotogramas_estado": "estimado; lo fija la toma nueva",
+   "fotogramas_estado": "medido en la pieza unida de Producción (3505 fotogramas, 2026-12-18)",
    "paso_del_circulo": "4 · Search (Buscar)",
    "etapa_del_circulo": {
     "paso": 4,
@@ -564,8 +566,8 @@
      "estilo": "hushed, spooked",
      "banco": "VOZ-E05-3",
      "linea": 5,
-     "f_voz": 739,
-     "dura_f": 80,
+     "f_voz": 715,
+     "dura_f": 72,
      "misterio": "la oscuridad total: el lápiz deja de verse"
     },
     {
@@ -575,7 +577,7 @@
      "banco": "VOZ-E05-3",
      "linea": 6,
      "f_voz": 833,
-     "dura_f": 140
+     "dura_f": 143
     }
    ],
    "sonido": {
@@ -611,10 +613,10 @@
   {
    "n": 5,
    "fotogramas": [
-    1009,
-    1383
+    1000,
+    1345
    ],
-   "fotogramas_estado": "estimado; lo fija la toma nueva",
+   "fotogramas_estado": "medido en la pieza unida de Producción (3505 fotogramas, 2026-12-18)",
    "paso_del_circulo": "4 · Search (Buscar)",
    "etapa_del_circulo": {
     "paso": 4,
@@ -637,8 +639,8 @@
      "estilo": "alarmed, comic",
      "banco": "VOZ-E03-3",
      "linea": 7,
-     "f_voz": 1049,
-     "dura_f": 100
+     "f_voz": 1045,
+     "dura_f": 94
     },
     {
      "quien": "tan",
@@ -646,8 +648,8 @@
      "estilo": "energetic, matter-of-fact",
      "banco": "VOZ-E03-3",
      "linea": 8,
-     "f_voz": 1163,
-     "dura_f": 180
+     "f_voz": 1151,
+     "dura_f": 191
     }
    ],
    "sonido": {
@@ -683,10 +685,10 @@
   {
    "n": 6,
    "fotogramas": [
-    1383,
-    1886
+    1345,
+    1890
    ],
-   "fotogramas_estado": "estimado; lo fija la toma nueva",
+   "fotogramas_estado": "medido en la pieza unida de Producción (3505 fotogramas, 2026-12-18)",
    "paso_del_circulo": "4 · Search (Buscar)",
    "etapa_del_circulo": {
     "paso": 4,
@@ -709,8 +711,8 @@
      "estilo": "eager, explaining",
      "banco": "VOZ-E10-4",
      "linea": 9,
-     "f_voz": 1428,
-     "dura_f": 120,
+     "f_voz": 1370,
+     "dura_f": 131,
      "nota_produccion": "el mapa entra y se lee antes de que Tan empiece a hablar, no a mitad de la frase"
     },
     {
@@ -719,8 +721,8 @@
      "estilo": "startled, delighted",
      "banco": "VOZ-E10-4",
      "linea": 10,
-     "f_voz": 1562,
-     "dura_f": 90
+     "f_voz": 1575,
+     "dura_f": 64
     },
     {
      "quien": "tan",
@@ -728,8 +730,8 @@
      "estilo": "amused, quick",
      "banco": "VOZ-E10-4",
      "linea": 11,
-     "f_voz": 1666,
-     "dura_f": 90
+     "f_voz": 1655,
+     "dura_f": 109
     },
     {
      "quien": "tin",
@@ -737,8 +739,8 @@
      "estilo": "humbled, small",
      "banco": "VOZ-E10-4",
      "linea": 12,
-     "f_voz": 1770,
-     "dura_f": 80
+     "f_voz": 1782,
+     "dura_f": 95
     }
    ],
    "sonido": {
@@ -773,10 +775,10 @@
   {
    "n": 7,
    "fotogramas": [
-    1886,
-    2662
+    1890,
+    2705
    ],
-   "fotogramas_estado": "estimado; lo fija la toma nueva",
+   "fotogramas_estado": "medido en la pieza unida de Producción (3505 fotogramas, 2026-12-18)",
    "paso_del_circulo": "5 · Find (Encontrar)",
    "etapa_del_circulo": {
     "paso": 5,
@@ -799,8 +801,8 @@
      "estilo": "whispered, delighted",
      "banco": "VOZ-E05-5",
      "linea": 13,
-     "f_voz": 1956,
-     "dura_f": 100,
+     "f_voz": 1915,
+     "dura_f": 126,
      "misterio": "algo pálido los sigue en lo negro, más hondo que ningún otro pez filmado",
      "nota_produccion": "el pez caracol aparece cuando el marcador de la regla ya pasó los ≈ 8 300 m; «filmed deeper» se refiere al pez, no al punto donde están"
     },
@@ -810,8 +812,8 @@
      "estilo": "breathless, thrilled",
      "banco": "VOZ-E05-5",
      "linea": 14,
-     "f_voz": 2130,
-     "dura_f": 80
+     "f_voz": 2127,
+     "dura_f": 61
     },
     {
      "quien": "tan",
@@ -819,8 +821,8 @@
      "estilo": "whispered, awed",
      "banco": "VOZ-E05-5",
      "linea": 15,
-     "f_voz": 2224,
-     "dura_f": 130,
+     "f_voz": 2200,
+     "dura_f": 191,
      "misterio": "el punto más hondo que se ha medido"
     },
     {
@@ -829,8 +831,8 @@
      "estilo": "sharp, catching on",
      "banco": "VOZ-E05-5",
      "linea": 16,
-     "f_voz": 2368,
-     "dura_f": 110,
+     "f_voz": 2425,
+     "dura_f": 107,
      "nota_produccion": "Tin lee él mismo el rótulo «Mariana Trench» en el mapa de Tan antes de hablar: lo descubre, no lo pregunta de la nada"
     },
     {
@@ -839,8 +841,8 @@
      "estilo": "warm, lively",
      "banco": "VOZ-E05-5",
      "linea": 17,
-     "f_voz": 2492,
-     "dura_f": 150
+     "f_voz": 2545,
+     "dura_f": 132
     }
    ],
    "sonido": {
@@ -880,10 +882,10 @@
   {
    "n": 8,
    "fotogramas": [
-    2662,
-    2967
+    2705,
+    3081
    ],
-   "fotogramas_estado": "estimado; lo fija la toma nueva",
+   "fotogramas_estado": "medido en la pieza unida de Producción (3505 fotogramas, 2026-12-18)",
    "paso_del_circulo": "6 · Take (Tomar)",
    "etapa_del_circulo": {
     "paso": 6,
@@ -906,8 +908,8 @@
      "estilo": "curious, wondering",
      "banco": "VOZ-E05-4",
      "linea": 18,
-     "f_voz": 2707,
-     "dura_f": 150,
+     "f_voz": 2825,
+     "dura_f": 134,
      "nota_produccion": "antes de la línea, Tin mira la hoja casi en blanco y la da vuelta buscando más: su pregunta va en el gesto"
     }
    ],
@@ -926,6 +928,7 @@
    "sujeto_alto_pct": 35,
    "tecnica": "real con cartón encima hasta el doblez; desde ahí, cuaderno dibujado",
    "pedidos_canal": [
+    "A8",
     "A16",
     "A17",
     "A18"
@@ -944,10 +947,10 @@
   {
    "n": 9,
    "fotogramas": [
-    2967,
-    3157
+    3081,
+    3298
    ],
-   "fotogramas_estado": "estimado; lo fija la toma nueva",
+   "fotogramas_estado": "medido en la pieza unida de Producción (3505 fotogramas, 2026-12-18)",
    "paso_del_circulo": "7 · Return (Volver)",
    "etapa_del_circulo": {
     "paso": 7,
@@ -970,8 +973,8 @@
      "estilo": "warm, resolved",
      "banco": "VOZ-E33-3",
      "linea": 19,
-     "f_voz": 2997,
-     "dura_f": 100
+     "f_voz": 3111,
+     "dura_f": 155
     }
    ],
    "sonido": {
@@ -989,7 +992,6 @@
    "sujeto_alto_pct": 45,
    "tecnica": "cuaderno dibujado",
    "pedidos_canal": [
-    "A8",
     "A16",
     "A18"
    ],
@@ -1007,10 +1009,10 @@
   {
    "n": 10,
    "fotogramas": [
-    3157,
-    3364
+    3298,
+    3505
    ],
-   "fotogramas_estado": "estimado; lo fija la toma nueva",
+   "fotogramas_estado": "medido en la pieza unida de Producción (3505 fotogramas, 2026-12-18)",
    "paso_del_circulo": "8 · Change (Cambiar)",
    "etapa_del_circulo": {
     "paso": 8,
@@ -1033,8 +1035,8 @@
      "estilo": "dry, sheepish",
      "banco": "VOZ-E05-3",
      "linea": 20,
-     "f_voz": 3187,
-     "dura_f": 100
+     "f_voz": 3328,
+     "dura_f": 74
     }
    ],
    "sonido": {
