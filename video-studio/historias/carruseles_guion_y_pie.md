@@ -30,6 +30,8 @@ sin música, 3 hashtags; se lee a los 7 días con compartidos ÷ alcance).
 - Una firma chica en cada foto, siempre en el mismo lugar.
 - Medida estándar 1080×1350 (4:5), igual en todas; la primera decide el recorte.
 
+**Código:** cada carrusel lleva `CAR-001`, `CAR-002`… (propuesto por el Manager de redes), en el guion, el pie y la planilla.
+
 **Formato de entrega del guion**, una fila por foto: número · qué foto es (la elige Producción de las del dueño, o «falta foto») · texto en pantalla (palabras exactas) · por qué se pasa a la siguiente.
 
 ## 4. El pie
