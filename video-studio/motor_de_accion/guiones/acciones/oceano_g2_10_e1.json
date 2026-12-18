@@ -112,7 +112,8 @@
      -0.1
     ]
    ],
-   "mano": "adelante"
+   "mano": "adelante",
+   "pliegue": "escena"
   },
   {
    "verbo": "papel_final",

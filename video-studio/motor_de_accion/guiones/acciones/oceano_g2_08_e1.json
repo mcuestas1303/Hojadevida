@@ -76,7 +76,8 @@
    "quien": "tin",
    "en": "escena",
    "tam": 0.45,
-   "cuelga": true
+   "cuelga": true,
+   "arruga": true
   },
   {
    "verbo": "camara",
@@ -203,7 +204,8 @@
      -0.65,
      0.35
     ]
-   ]
+   ],
+   "pliegue": "escena+366"
   },
   {
    "verbo": "dibujar",

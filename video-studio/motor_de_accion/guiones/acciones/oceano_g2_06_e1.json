@@ -70,7 +70,8 @@
    "roba": "dumbo",
    "roba_desde": "escena+258",
    "roba_hasta": "escena+330",
-   "roba_quien": "tin"
+   "roba_quien": "tin",
+   "arruga": true
   },
   {
    "verbo": "camara",

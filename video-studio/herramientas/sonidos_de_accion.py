@@ -34,6 +34,7 @@ MARCAS = {
     "lapiz_sube": ("lanza", True),      # sale del agua y se va: el mismo silbido de la firma
     "luz_apaga": ("luz_apaga", True),
     "codazo": ("codo", True),      # el golpe que hace caer el lápiz
+    "tropiezo": ("paso", True),      # a oscuras Tin choca con Tan: un golpe blando y corto (océano g2)
     "luz_enciende": ("luz_enciende", True),      # el farol dibujado se prende: un toque de papel y un brillo que sube
     "aletea_*": ("aleteo", True),      # un animal de aletas se mueve cerca: empujón de agua blando (pulpo dumbo, océano g2)
     "roba_farol": ("aleteo", True),      # el pulpo abraza el farol y se lo lleva

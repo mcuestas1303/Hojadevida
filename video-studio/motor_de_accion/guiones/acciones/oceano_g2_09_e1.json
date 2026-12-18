@@ -45,7 +45,8 @@
    "quien": "tin",
    "en": "escena",
    "tam": 0.45,
-   "cuelga": true
+   "cuelga": true,
+   "arruga": true
   },
   {
    "verbo": "camara",

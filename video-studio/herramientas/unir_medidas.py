@@ -33,6 +33,8 @@ def corre(x, d, a, b):
             if k in CAMPOS and isinstance(v, (int, float)) and not isinstance(v, bool):
                 if abs(v) < GRANDE: v = (min(max(v, a), b) if k in ('f0', 'f1') else v) + d
                 y[k] = v
+            elif k == 'efectos' and isinstance(v, dict):          # rastro de efectos del motor: {tipo: [fotogramas]} (control de pedidos)
+                y[k] = {t: [e + d for e in fs if a <= e <= b] for t, fs in v.items()}
             else: y[k] = corre_lista(v, d, a, b, k) if isinstance(v, list) else corre(v, d, a, b) if isinstance(v, dict) else v
         return y
     return x

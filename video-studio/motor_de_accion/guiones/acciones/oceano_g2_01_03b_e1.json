@@ -222,14 +222,16 @@
    "quien": "tin",
    "desde": "escena+2",
    "hasta": "escena+110",
-   "cada": 7
+   "cada": 7,
+   "humo": true
   },
   {
    "verbo": "burbujas",
    "quien": "tan",
    "desde": "escena+6",
    "hasta": "escena+120",
-   "cada": 9
+   "cada": 9,
+   "humo": true
   },
   {
    "verbo": "pose",
@@ -271,7 +273,8 @@
    "quien": "tan",
    "desde": "escena+164",
    "hasta": "escena+270",
-   "cada": 14
+   "cada": 14,
+   "humo": true
   },
   {
    "verbo": "cara",

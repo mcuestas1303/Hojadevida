@@ -97,6 +97,13 @@
    ]
   },
   {
+   "verbo": "contacto",
+   "quien": "tan",
+   "a": "agua",
+   "en": "escena+126",
+   "choque": true
+  },
+  {
    "verbo": "mover",
    "quien": "tin",
    "en": "escena+6",
@@ -131,10 +138,12 @@
    "pose_al_llegar": "GES-tin-E02-4"
   },
   {
-   "verbo": "marca",
-   "nombre": "codazo",
-   "desde": "escena+102",
-   "hasta": "escena+108"
+   "verbo": "contacto",
+   "quien": "tin",
+   "a": "tan",
+   "en": "escena+102",
+   "sonido": "codazo",
+   "choque": true
   },
   {
    "verbo": "cara",

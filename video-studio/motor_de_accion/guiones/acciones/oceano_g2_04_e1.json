@@ -189,6 +189,13 @@
    "estela": false
   },
   {
+   "verbo": "contacto",
+   "quien": "tin",
+   "a": "tan",
+   "en": "escena+133",
+   "sonido": "tropiezo"
+  },
+  {
    "verbo": "volar",
    "quien": "tan",
    "desde": "escena+132",
