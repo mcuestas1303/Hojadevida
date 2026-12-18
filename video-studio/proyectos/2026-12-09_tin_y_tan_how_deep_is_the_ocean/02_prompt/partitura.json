@@ -249,7 +249,7 @@
   }
  ],
  "pedidos_canal": {
-  "nota": "Declaración por pedido con su tramo (PARAMETROS.md, sección 7), según el guion 2 aprobado. Estimado: los fotogramas los fija la medida. Cada «como» dice qué se dibuja; lo que no aplica bajo el agua se dice.",
+  "nota": "Declaración por pedido con su tramo (PARAMETROS.md, sección 7), según el guion 2 aprobado. Estimado: los fotogramas los fija la medida. Cada «como» dice qué se dibuja; lo que no aplica bajo el agua se dice. Corregido el 2026-12-18 con la medida de la pieza unida de Producción (3505 fotogramas): cada pedido va en el tramo de esta partitura donde cae su fotograma medido. Los rangos «fotogramas» de los tramos siguen estimados (suman 3364).",
   "A4": {
    "tramos": [
     3,
@@ -265,10 +265,10 @@
   },
   "A5": {
    "tramos": [
-    2,
+    1,
     7
    ],
-   "como": "El brazo de Tin le pega en el codo a Tan y el lápiz cae al agua: salpica y deja ondas en la superficie (2). Tin y Tan se posan en el fondo y el suelo responde con sedimento (7). Los cuerpos no se deforman"
+   "como": "El brazo de Tin le pega en el codo a Tan (medido en f102) y el lápiz cae al agua: salpica y deja ondas en la superficie desde f126 (1). Tin y Tan se posan en el fondo, hacia f2120, y el suelo responde con sedimento (7). Los cuerpos no se deforman"
   },
   "A6": {
    "tramos": [
@@ -283,19 +283,19 @@
   },
   "A7": {
    "tramos": [
-    2,
+    1,
     4,
     7
    ],
-   "como": "Un sonido por contacto, en su fotograma y nunca adelantado: el codazo y el lápiz al agua (2), el tropiezo de Tin con Tan a oscuras (4), el posarse en el fondo (7). Las marcas de la regla y el crujido del farol (3, 5) son efectos de sonido, no golpes"
+   "como": "Un sonido por contacto, en su fotograma y nunca adelantado: el codazo en f102 y el lápiz al agua (1), el tropiezo de Tin con Tan a oscuras (4), el posarse en el fondo (7). Las marcas de la regla y el crujido del farol (3, 5) son efectos de sonido, no golpes"
   },
   "A8": {
    "tramos": [
     5,
-    8,
+    9,
     10
    ],
-   "como": "El farol queda arrugado y chico desde que el agua lo aprieta (5) hasta que Tin lo apaga (9). El pliegue del doblez queda en la hoja (8) y se ve en la hoja que Tan le pasa a Tin en el plano final (10)"
+   "como": "El farol queda arrugado y chico desde que el agua lo aprieta (5) hasta que Tin lo apaga. El doblez de la hoja cae hacia f3035, que en esta partitura es el tramo 9: el pliegue queda en la hoja desde ahí (9) y se ve en la hoja que Tan le pasa a Tin en el plano final (10)"
   },
   "A16": {
    "tramos": [
@@ -384,6 +384,8 @@
    "sujeto_alto_pct": 50,
    "tecnica": "real con cartón encima",
    "pedidos_canal": [
+    "A5",
+    "A7",
     "A16",
     "A18"
    ],
@@ -447,8 +449,6 @@
    "sujeto_alto_pct": 45,
    "tecnica": "real con cartón encima",
    "pedidos_canal": [
-    "A5",
-    "A7",
     "A16",
     "A18"
    ],
@@ -926,7 +926,6 @@
    "sujeto_alto_pct": 35,
    "tecnica": "real con cartón encima hasta el doblez; desde ahí, cuaderno dibujado",
    "pedidos_canal": [
-    "A8",
     "A16",
     "A17",
     "A18"
@@ -990,6 +989,7 @@
    "sujeto_alto_pct": 45,
    "tecnica": "cuaderno dibujado",
    "pedidos_canal": [
+    "A8",
     "A16",
     "A18"
    ],

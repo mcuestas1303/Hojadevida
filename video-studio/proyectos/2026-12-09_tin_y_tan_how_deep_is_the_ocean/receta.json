@@ -1163,9 +1163,9 @@
   "golpes": [
    {
     "parada": 0,
-    "tramo": 2,
-    "f": null,
-    "ancla": "entre el final de la línea 1 y el inicio de la línea 2",
+    "tramo": 1,
+    "f": 102,
+    "ancla": "después de la línea 1 (termina en f96) y antes de la línea 2 (f177)",
     "pega": "tin",
     "recibe": "tan",
     "fuerza": 1,
@@ -1173,7 +1173,8 @@
     "con": "antebrazo del brazo que señala (mano libre)",
     "jugada": "codazo sin querer: al señalar con todo el brazo, Tin le pega en el codo a Tan",
     "consecuencia": "el lápiz salta de la mano de Tan y cae al agua; Tin nunca lo agarra",
-    "sonido": "SFX-GOLPE-codo"
+    "sonido": "SFX-GOLPE-codo",
+    "f_estado": "medido por Producción en la pieza unida (3505 fotogramas)"
    },
    {
     "parada": 2,

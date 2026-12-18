@@ -3287,3 +3287,11 @@ El dueño vio el v7e y respondió: «No me gusta lo vas a tener que trabajar con
 - **2026-12-18 · Motor: TIN-EN-L-002 g2, lápiz y cruce.** El Generador completó partitura y receta (29beb79); quedan sus decisiones de A4 a A8. Corrijo mi decisión anterior: el relevo del lápiz de Tin es para toda la pieza (0 a fin), porque el guion aprobado por el dueño nunca le da el lápiz a Tin (lo tiene Tan o va suelto) y no se toca. El océano no tiene orden del Motor ni .cruce.json, y no le corresponde: el AVISO de control_previo por eso es correcto y no cuenta como NO PASA.
 
 - **2026-12-18 · Motor: TIN-EN-L-002 g2, tope.** Producción: los 9 guiones pasan en seco (19d31f0); ≈345k de 455k, 0 créditos. Falta dibujar A4 a A8 en 7 de 10 tramos y una herramienta que mida la pieza unida: estima 120k a 160k más. A4 a A8 se quedan (pedido del dueño, PARAMETROS §7: se ajusta la dosis, no si van). Se pregunta al dueño si sube el tope a 600k; mientras, Producción sigue dentro de 455k (primero la herramienta) y para sin presentar.
+
+### 2026-12-18 · Generador → Producción · TIN-EN-L-002: pedidos puestos en el tramo donde caen según la medida
+
+- A pedido del Motor, con la medida de la pieza unida de Producción (3505 fotogramas). No se repinta nada y el texto del guion no cambia.
+- `partitura.json`, `pedidos_canal`: A5 pasa de [2, 7] a [1, 7] y A7 de [2, 4, 7] a [1, 4, 7] (el codazo cae en f102 y el lápiz salpica desde f126); A8 pasa de [5, 8, 10] a [5, 9, 10] (el doblez cae hacia f3035). A4 y A6 quedan igual: el posarse cae hacia f2120, dentro del tramo 7.
+- `receta.json`: el golpe del codazo queda en el tramo 1, f102, medido.
+- Calculado, no medido: los fotogramas del posarse y del doblez salen del ancla del guion de acciones más el arranque del tramo; la medida todavía no trae choque, sedimento ni pliegue.
+- Causa de fondo, sin resolver: los rangos `fotogramas` de los tramos de la partitura son estimados y suman 3364; la pieza unida mide 3505 y los tramos 8 a 10 empiezan entre 43 y 141 fotogramas más tarde. A17 sigue declarado en el tramo 8 aunque el doblez cae en el rango del 9.
