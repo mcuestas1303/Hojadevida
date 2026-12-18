@@ -226,8 +226,8 @@ export const VERBOS = {
         for (let g = f + 11; g < f + 47; g++) c.m.rastro('onda', g);
         c.CADA.push(g => { const t = g - (f + 11); if (t === 0) { const p = c.B.personajes[q].pieMundo; o = [p.x, p.y]; } const u = t / 36; R.visible = !!o && t >= 0 && u < 1; if (!R.visible) return; const r = 0.2 + 1.3 * (1 - Math.pow(1 - u, 2)); R.scale.set(r, r * 0.22, 1); R.position.set(o[0], o[1] + 0.03, -0.38); R.material.opacity = 0.9 * (1 - u); }); }
       c.marcas.push({ nombre: 'posarse_' + q, f0: K, f1: K + 14 }); return { fin: f + 24 }; }, da: ['fin'] },
-  arrodillarse: { pide: ['quien', 'en'], anclas: ['en'], quienes: ['quien'],          // la pose agachada del motor (`aterriza`) sin aplastar, con una mano abierta al suelo
-    hace: (c, a) => { c.poses.arrodillado = c.poses.arrodillado || { ...c.Z2.aterriza, apl: 0, mano: { aF: 'abierta', aB: 'punio' } }; ps(c, a.quien, c.F(a.en), 'arrodillado', 14); } },
+  arrodillarse: { pide: ['quien', 'en'], opc: ['transicion'], anclas: ['en'], quienes: ['quien'],          // la pose agachada del motor (`aterriza`) sin aplastar, con una mano abierta al suelo
+    hace: (c, a) => { c.poses.arrodillado = c.poses.arrodillado || { ...c.Z2.aterriza, apl: 0, mano: { aF: 'abierta', aB: 'punio' } }; ps(c, a.quien, c.F(a.en), 'arrodillado', a.transicion ?? 14); } },
   // hoja: la hoja de papel en la mano de atrás de `quien`. traza: [desde, hasta] la mancha que se dibuja (chica: menos de un tercio) · gira: [desde, hasta] le da una vuelta buscando qué más poner
   // claves: [[cuándo, dx, dy], …] dónde queda el centro de la hoja respecto de la mano (la levanta, la baja)
   hoja: { pide: ['quien', 'desde'], opc: ['hasta', 'traza', 'gira', 'ancho', 'claves', 'mano', 'dibujo', 'punto', 'pliegue'], anclas: ['desde', 'hasta', 'pliegue'], claves: ['claves'], quienes: ['quien'],

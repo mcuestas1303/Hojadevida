@@ -134,7 +134,8 @@
   {
    "verbo": "arrodillarse",
    "quien": "tan",
-   "en": "escena"
+   "en": "escena",
+   "transicion": 0
   },
   {
    "verbo": "lleva_lapiz",

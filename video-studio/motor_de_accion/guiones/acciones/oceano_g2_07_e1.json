@@ -433,6 +433,11 @@
    "en": "escena+790",
    "pose": "POS-espera-1-aire",
    "transicion": 12
+  },
+  {
+   "verbo": "arrodillarse",
+   "quien": "tan",
+   "en": "escena+824"
   }
  ]
 }
