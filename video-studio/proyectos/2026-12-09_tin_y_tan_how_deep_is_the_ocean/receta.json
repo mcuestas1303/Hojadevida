@@ -1156,5 +1156,114 @@
    "Mariana": "mair-ee-AN-uh",
    "Challenger": "CHAL-in-jer"
   }
+ },
+ "accion": {
+  "llenado_por": "Generador de prompts, 2026-12-18, a pedido del Motor, sobre el guion 2 aprobado (649090c). El texto del guion no cambia",
+  "nota": "Esta pieza no tiene rival ni pelea. Los «golpes» son los dos únicos contactos de un personaje contra otro que el guion dibuja, los dos sin querer. «parada» es el número de parada de la partitura (0 a 6). Fotogramas sin fijar: los da la medida",
+  "golpes": [
+   {
+    "parada": 0,
+    "tramo": 2,
+    "f": null,
+    "ancla": "entre el final de la línea 1 y el inicio de la línea 2",
+    "pega": "tin",
+    "recibe": "tan",
+    "fuerza": 1,
+    "sin_querer": true,
+    "con": "antebrazo del brazo que señala (mano libre)",
+    "jugada": "codazo sin querer: al señalar con todo el brazo, Tin le pega en el codo a Tan",
+    "consecuencia": "el lápiz salta de la mano de Tan y cae al agua; Tin nunca lo agarra",
+    "sonido": "SFX-GOLPE-codo"
+   },
+   {
+    "parada": 2,
+    "tramo": 4,
+    "f": null,
+    "ancla": "durante la línea 5, a oscuras",
+    "pega": "tin",
+    "recibe": "tan",
+    "fuerza": 1,
+    "sin_querer": true,
+    "con": "el cuerpo, de costado",
+    "jugada": "tropiezo: Tin tantea a oscuras y choca con Tan",
+    "consecuencia": "Tan saca la hoja y despega el farolito",
+    "sonido": "un golpe sordo y corto bajo el agua, en el fotograma del contacto"
+   }
+  ],
+  "golpes_regla": "Nadie pega a propósito; el lápiz nunca golpea; los cuerpos de Tin y Tan no se deforman con el contacto ni con el agua",
+  "acciones_sin_golpe": [
+   {
+    "tramo": 2,
+    "que": "el lápiz entra al agua: salpica y deja ondas (A5)"
+   },
+   {
+    "tramo": 5,
+    "que": "el agua arruga y achica el farol en la mano de Tin (A8); nadie lo golpea"
+   },
+   {
+    "tramo": 6,
+    "que": "el pulpo dumbo abraza el farol y se lo lleva; Tin se lo quita de las aletas sin pegarle"
+   },
+   {
+    "tramo": 7,
+    "que": "Tin se pega a Tan al ver el pez caracol: se arrima, no choca"
+   },
+   {
+    "tramo": 7,
+    "que": "Tin y Tan se posan en el fondo: sedimento en nube y en anillo hacia afuera (A4, A5, A6), con su sonido (A7)"
+   }
+  ],
+  "relevos": [
+   {
+    "quien": "tin",
+    "lleva": "farol",
+    "f0": 833,
+    "f1": 3157,
+    "estado": "estimado con la partitura; lo fija la medida",
+    "desde": "tramo 4: toma el farol durante la línea 6",
+    "hasta": "fin del tramo 9: lo apaga y sale detrás del lápiz",
+    "guion": "B.relevo(833, 3157)",
+    "detalle": "dentro del relevo, en el tramo 6 el pulpo se lleva el farol desde la línea 10 y Tin lo recupera antes de la línea 12: en ese rato Tin no lleva ni farol ni lápiz"
+   }
+  ],
+  "relevo_decision": "Decisión del Motor (2026-12-18): relevo de Tin en los tramos donde lleva el farol; fuera de ellos lleva el lápiz",
+  "relevo_aviso": "El guion 2 aprobado no pone el lápiz en la mano de Tin en ningún tramo: ver «lapiz_segun_guion». Con el relevo solo en 833–3157, el control de personajes va a pedirle el lápiz a Tin en los tramos 1 a 4 (hasta f833) y 10. Avisado al Motor; lo resuelve el Motor",
+  "lapiz_segun_guion": [
+   {
+    "tramos": [
+     1
+    ],
+    "donde": "en la mano de Tan: lo atrapa al volver y dibuja"
+   },
+   {
+    "tramos": [
+     2
+    ],
+    "donde": "salta de la mano de Tan y cae al agua"
+   },
+   {
+    "tramos": [
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "donde": "suelto, cayendo por delante de ellos; al final del 7, clavado en el fondo"
+   },
+   {
+    "tramos": [
+     8,
+     9
+    ],
+    "donde": "en la mano de Tan: lo recoge, dibuja y lo lanza hacia arriba"
+   },
+   {
+    "tramos": [
+     10
+    ],
+    "donde": "suelto, subiendo: sale del agua y sigue hacia arriba"
+   }
+  ]
  }
 }

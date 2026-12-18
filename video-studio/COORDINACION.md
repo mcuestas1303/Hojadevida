@@ -3270,3 +3270,11 @@ El dueño vio el v7e y respondió: «No me gusta lo vas a tener que trabajar con
 
 - Dueño, en la conversación del Creador: «Estaba revisando y el traje se ve bien barato no es un traje con un nivel de visualización de alta exigencia». La base y las posturas del 2026-12-16 no se usan en ningún video. El look anterior de «M» sigue valiendo.
 - Causas y propuesta (una prueba de 2 créditos, espera su sí): `video-studio/cambios/2026-12-17_m_traje_tecnico_se_ve_barato.md`.
+
+### 2026-12-18 · Generador → Producción y Motor · TIN-EN-L-002: pedidos del canal, golpes y relevo
+
+- A pedido del Motor, por el NO PASA del control previo. El texto del guion 2 no cambia.
+- `proyectos/2026-12-09_tin_y_tan_how_deep_is_the_ocean/02_prompt/partitura.json`: `pedidos_canal` con A4, A5, A6, A7, A8, A16, A17 y A18, cada uno con tramos y cómo se dibuja. A4 va sin fuego (solo «humo»: burbujas y sedimento); A6 es un anillo de sedimento hacia afuera en el tramo 7, sin implosión.
+- `proyectos/2026-12-09_tin_y_tan_how_deep_is_the_ocean/receta.json`: `accion.golpes` (dos contactos sin querer, Tin a Tan, paradas 0 y 2), `accion.acciones_sin_golpe` y `accion.relevos` (Tin con el farol, `B.relevo(833, 3157)`, estimado).
+- Sin comprobar aquí: el control previo necesita la medida en seco de Producción. Lo que sí se comprobó: los ocho pedidos están declarados y los golpes traen «pega».
+- Abierto con el Motor: según el guion aprobado, el lápiz está en la mano de Tan o suelto, nunca en la de Tin (`accion.lapiz_segun_guion`); el relevo cubre solo el farol, por decisión del Motor.

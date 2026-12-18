@@ -248,6 +248,92 @@
    "se_sostiene_solo": "sí con la imagen: se ve el lápiz clavado, se nombra el lugar y remata el mapa casi vacío"
   }
  ],
+ "pedidos_canal": {
+  "nota": "Declaración por pedido con su tramo (PARAMETROS.md, sección 7), según el guion 2 aprobado. Estimado: los fotogramas los fija la medida. Cada «como» dice qué se dibuja; lo que no aplica bajo el agua se dice.",
+  "A4": {
+   "tramos": [
+    3,
+    7
+   ],
+   "efectos": {
+    "humo": [
+     3,
+     7
+    ]
+   },
+   "como": "Sin fuego: bajo el agua no hay llama. El «humo» son las burbujas que suben al bajar (3) y la nube de sedimento que se levanta al posarse en el fondo (7), en dosis baja"
+  },
+  "A5": {
+   "tramos": [
+    2,
+    7
+   ],
+   "como": "El brazo de Tin le pega en el codo a Tan y el lápiz cae al agua: salpica y deja ondas en la superficie (2). Tin y Tan se posan en el fondo y el suelo responde con sedimento (7). Los cuerpos no se deforman"
+  },
+  "A6": {
+   "tramos": [
+    7
+   ],
+   "efectos": {
+    "explosion": [
+     7
+    ]
+   },
+   "como": "Solo hacia afuera: al posarse en el fondo, un anillo de sedimento se abre desde los pies (7). Ninguna implosión en toda la pieza: la orden excluye lo que recuerde el accidente del sumergible de 2023. Sin destello"
+  },
+  "A7": {
+   "tramos": [
+    2,
+    4,
+    7
+   ],
+   "como": "Un sonido por contacto, en su fotograma y nunca adelantado: el codazo y el lápiz al agua (2), el tropiezo de Tin con Tan a oscuras (4), el posarse en el fondo (7). Las marcas de la regla y el crujido del farol (3, 5) son efectos de sonido, no golpes"
+  },
+  "A8": {
+   "tramos": [
+    5,
+    8,
+    10
+   ],
+   "como": "El farol queda arrugado y chico desde que el agua lo aprieta (5) hasta que Tin lo apaga (9). El pliegue del doblez queda en la hoja (8) y se ve en la hoja que Tan le pasa a Tin en el plano final (10)"
+  },
+  "A16": {
+   "tramos": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "como": "Forma de contar: el viaje (descenso continuo) con remate de documental abierto; el video anterior usó suspenso. Ninguna reacción se repite tres veces: cada parada tiene la suya para Tin y para Tan"
+  },
+  "A17": {
+   "tramos": [
+    8
+   ],
+   "como": "Un solo cruce, por doblez de la hoja de derecha a izquierda después de la línea 18, sin luz ni destello: del mundo real con cartón encima al cuaderno dibujado"
+  },
+  "A18": {
+   "tramos": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "como": "Cada tramo tiene su idea de imagen propia en «imagen_dice»: lo que la imagen muestra y la voz no dice"
+  }
+ },
  "tramos": [
   {
    "n": 1,
@@ -435,7 +521,6 @@
    "tecnica": "real con cartón encima",
    "pedidos_canal": [
     "A4",
-    "A7",
     "A16",
     "A18"
    ],
@@ -580,7 +665,7 @@
    "sujeto_alto_pct": 42,
    "tecnica": "real con cartón encima",
    "pedidos_canal": [
-    "A7",
+    "A8",
     "A16",
     "A18"
    ],
@@ -775,6 +860,7 @@
    "pedidos_canal": [
     "A4",
     "A5",
+    "A6",
     "A7",
     "A15",
     "A16",
@@ -840,6 +926,7 @@
    "sujeto_alto_pct": 35,
    "tecnica": "real con cartón encima hasta el doblez; desde ahí, cuaderno dibujado",
    "pedidos_canal": [
+    "A8",
     "A16",
     "A17",
     "A18"
@@ -965,6 +1052,7 @@
    "sujeto_alto_pct": 50,
    "tecnica": "cuaderno dibujado",
    "pedidos_canal": [
+    "A8",
     "A16",
     "A18"
    ],

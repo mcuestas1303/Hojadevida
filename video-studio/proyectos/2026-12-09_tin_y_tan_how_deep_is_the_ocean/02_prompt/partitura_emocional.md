@@ -95,3 +95,10 @@ Las ponen los oficios de Producción antes de producir (`07_revision/firmas.md`)
 ## Guion 2 (aprobado por el dueño el 2026-12-17)
 
 Esta partitura conserva arriba el texto de la versión anterior. Lo que vale para producir es `partitura.json`, `voz_en.txt`, `subtitulos_es.txt` y `guion_v2_entrega.md`: 20 líneas; voz con energía y tres líneas bajas de misterio (5, 13 y 15); el Hades en el mapa; Hades y fosa de las Marianas; pulpo dumbo, pez caracol y anfípodos; sin trajes y sin efecto de la física en los cuerpos de Tin y Tan. Pendiente: reescribir esta partitura tramo por tramo.
+
+### Pedidos del canal, golpes y relevo (2026-12-18, a pedido del Motor)
+
+- `partitura.json` declara ahora `pedidos_canal` (A4 a A8, A16, A17 y A18) con su tramo y cómo se dibuja cada uno. Esa declaración manda sobre la tabla de pedidos de más arriba, que es del guion 1.
+- Cambia respecto de esa tabla: A6 pasa de «no se usa» a un anillo de sedimento hacia afuera al posarse en el fondo (tramo 7), sin ninguna implosión; A7 queda en los tramos con contacto (2, 4 y 7); A8 se declara en 5, 8 y 10 (farol arrugado y pliegue de la hoja).
+- `receta.json` trae `accion.golpes` (dos contactos sin querer de Tin con Tan, tramos 2 y 4) y `accion.relevos` (Tin con el farol, f833 a f3157, estimado).
+- Abierto con el Motor: el guion aprobado no pone el lápiz en la mano de Tin en ningún tramo (`accion.lapiz_segun_guion`).
