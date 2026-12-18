@@ -433,3 +433,15 @@ Full-body photograph. The exact same man as in reference image 1, identical face
 - **Gasto de la versión: 6 créditos** (1,5 de la pieza descartada `ab17b0d6-…` y 4,5 de la base).
 - **Punto para el dueño:** el relieve marca pecho y abdomen, más de lo que decía la definición («sin marcar de más»).
 - El prompt de la pieza 2 y la 3 se ajustó al traje de la pieza 1 nueva (segmentos, sin cierre, pie continuo).
+
+### v6 · 2026-12-17 · traje redefinido tras la observación del dueño (sin generar)
+
+Dueño: «el traje se ve bien barato no es un traje con un nivel de visualización de alta exigencia». Causas y propuesta:
+`video-studio/cambios/2026-12-17_m_traje_tecnico_se_ve_barato.md`. Qué cambia en el prompt: tejido fino en vez de almohadillas, dos
+acabados del mismo color, detalle de precisión, bota integrada con suela, luz lateral que dibuja el material, modelo Nano Banana Pro en 2K.
+
+**Prueba única, cuerpo entero sin bandana, 9:16, 2K** (referencias: `deb79874-…` cara oficial y `b98d1447-…` solo para proporciones)
+
+```
+Full-body cinematic costume photograph for a high-budget science fiction film. The exact same man as in reference image 1, identical face, hair, hairline and short dark beard, lean slim-to-medium build. From reference image 2 take only his body proportions and pose, not the suit. He wears a film-grade smart exploration suit: a thin, tailored second skin, not padded and not inflated, with no muscle-shaped pads. The surface is an engineered textile woven from thousands of tiny overlapping scale-like cells, a few millimetres each, arranged in flowing lines that follow the direction of the muscles like the veins of a leaf, converging at the sternum, the spine and the joints. Two finishes of the same dark slate blue-grey: a matte woven field and slightly satin raised ribbing along the flow lines, so the light catches fine ridges. Thin precise seams, slim darker flexible bands at the neck, elbows, waist and knees, a structured short stand-up collar. The legs end in integrated boots of the same material with a sculpted low-profile sole, reinforced toe and heel, clearly part of the suit, no cuff and no gap. Subtle natural tonal variation and micro-wear, like a real costume built by a film workshop. No zipper, no lights, no glowing parts, no emblems, no logos, no text, no weapons, no helmet, no backpack. It must not look like foam, rubber, neoprene, a wetsuit, cycling clothes or a costume-shop muscle suit. Standing straight facing the camera, arms relaxed slightly away from the body, empty open hands with five complete fingers each, whole body visible from head to feet with margin. Calm neutral expression, mouth closed. Soft directional key light from the upper left with a gentle rim light from the right that reveals the weave and the ribbing, deep but clean shadows, plain neutral grey seamless background. Looks like an unretouched high-resolution photograph of a real person: visible skin pores, individual beard and hair strands, real textile creases at elbows, waist and knees.
+```

@@ -4,7 +4,10 @@
 > conserva sin cambios. Pedido del dueño al Motor (2026-12-16), textual: «asegúrate q quede con todas las posturas en este casi
 > seria como otra versión de M asi que asegúrate q no cambie nada en algun video».
 >
-> **Estado: base APROBADA por el dueño el 2026-12-16**, textual, en la conversación del Creador: «Sí, aprobada». Es la referencia fija de
+> **EN REVISIÓN desde el 2026-12-17: no usar en ningún video.** El dueño, al ver las posturas: «el traje se ve bien barato no es un traje
+> con un nivel de visualización de alta exigencia». Solicitud: `video-studio/cambios/2026-12-17_m_traje_tecnico_se_ve_barato.md`.
+>
+> Estado anterior: base aprobada por el dueño el 2026-12-16, textual, en la conversación del Creador: «Sí, aprobada». Es la referencia fija de
 > esta versión. Las posturas se generaron el 2026-12-16 con su «Sí, generalas»: cinco láminas cumplen y una no (ver
 > «Resultado de las láminas»); falta el visto del dueño.
 > El repositorio es público: aquí van identificadores y definición, ninguna imagen de su cara.

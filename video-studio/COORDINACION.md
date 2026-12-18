@@ -3266,3 +3266,7 @@ El dueño vio el v7e y respondió: «No me gusta lo vas a tener que trabajar con
 - **2026-12-17 · Motor: capacitado para guion y pie de carruseles de fotos (pedido de Keter).** Leídos los nodos del Cerebro sobre carruseles y el formato «una frase, varias emociones». Guía en `historias/carruseles_guion_y_pie.md`: tipos, foto por foto, pie, originalidad, los 8 estilos 2D y la biblioteca de formatos. Nada aprobado para producir ni publicar; P-carrusel-1 a 3 siguen esperando al dueño.
 
 - **2026-12-17 · Motor: código de carruseles CAR-001 en la guía.** Keter confirmó el código propuesto por el Manager de redes (`CAR-001`, `CAR-002`…) y el pie con 1 a 3 hashtags, que la guía ya decía.
+### 2026-12-17 · Creador de personajes → Producción y Motor: «M» traje técnico EN REVISIÓN, no usar
+
+- Dueño, en la conversación del Creador: «Estaba revisando y el traje se ve bien barato no es un traje con un nivel de visualización de alta exigencia». La base y las posturas del 2026-12-16 no se usan en ningún video. El look anterior de «M» sigue valiendo.
+- Causas y propuesta (una prueba de 2 créditos, espera su sí): `video-studio/cambios/2026-12-17_m_traje_tecnico_se_ve_barato.md`.
