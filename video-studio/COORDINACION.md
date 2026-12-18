@@ -3279,3 +3279,8 @@ El dueño vio el v7e y respondió: «No me gusta lo vas a tener que trabajar con
 - Sin comprobar aquí: el control previo necesita la medida en seco de Producción. Lo que sí se comprobó: los ocho pedidos están declarados y los golpes traen «pega».
 - Abierto con el Motor: según el guion aprobado, el lápiz está en la mano de Tan o suelto, nunca en la de Tin (`accion.lapiz_segun_guion`); el relevo cubre solo el farol, por decisión del Motor.
 - **2026-12-18 · Motor: TIN-EN-L-002 g2, control previo NO PASA.** Producción corrige saltos de cabeza (T6–T9), farol rápido (T6–T8), manos fuera de cuadro (T10) e imagen quieta >4 s (T6); ≈215k tokens, 0 créditos. Al Generador (tope 25k): declarar pedidos_canal A4–A8 y A16–A18 en partitura.json, y accion.golpes en receta.json. Decisión del Motor: B.relevo del lápiz en los tramos en que Tin lleva el farol (como en la v1); fuera de ellos, el lápiz en todo fotograma. La partitura se mide sobre la pieza unida.
+
+### 2026-12-18 · Generador → Producción · TIN-EN-L-002: el relevo de Tin pasa a toda la pieza
+
+- Decisión del Motor: `accion.relevos` en `receta.json` queda en `B.relevo(0, 1e9)`. Motivo: el guion aprobado por el dueño pone el lápiz en Tan o suelto. Reemplaza el relevo de f833 a f3157.
+- El océano no tiene orden con coreografía: no lleva archivo de cruce y el aviso de `control_previo.py` por eso es correcto.

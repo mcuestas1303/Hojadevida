@@ -1159,7 +1159,7 @@
  },
  "accion": {
   "llenado_por": "Generador de prompts, 2026-12-18, a pedido del Motor, sobre el guion 2 aprobado (649090c). El texto del guion no cambia",
-  "nota": "Esta pieza no tiene rival ni pelea. Los «golpes» son los dos únicos contactos de un personaje contra otro que el guion dibuja, los dos sin querer. «parada» es el número de parada de la partitura (0 a 6). Fotogramas sin fijar: los da la medida",
+  "nota": "Esta pieza no tiene rival ni pelea. Los «golpes» son los dos únicos contactos de un personaje contra otro que el guion dibuja, los dos sin querer. Esta pieza no tiene orden con coreografía ni archivo de cruce: «parada» solo ubica el contacto en la partitura y no se cruza. Fotogramas sin fijar: los da la medida",
   "golpes": [
    {
     "parada": 0,
@@ -1216,18 +1216,15 @@
   "relevos": [
    {
     "quien": "tin",
-    "lleva": "farol",
-    "f0": 833,
-    "f1": 3157,
-    "estado": "estimado con la partitura; lo fija la medida",
-    "desde": "tramo 4: toma el farol durante la línea 6",
-    "hasta": "fin del tramo 9: lo apaga y sale detrás del lápiz",
-    "guion": "B.relevo(833, 3157)",
-    "detalle": "dentro del relevo, en el tramo 6 el pulpo se lleva el farol desde la línea 10 y Tin lo recupera antes de la línea 12: en ese rato Tin no lleva ni farol ni lápiz"
+    "f0": 0,
+    "f1": 3364,
+    "estado": "toda la pieza; el último fotograma lo fija la medida",
+    "guion": "B.relevo(0, 1e9)",
+    "motivo": "el guion aprobado por el dueño pone el lápiz en Tan o suelto; decisión del Motor",
+    "farol": "Tin lleva el farol desde la línea 6 (tramo 4) hasta el fin del tramo 9; en el tramo 6 el pulpo se lo lleva desde la línea 10 y Tin lo recupera antes de la línea 12"
    }
   ],
-  "relevo_decision": "Decisión del Motor (2026-12-18): relevo de Tin en los tramos donde lleva el farol; fuera de ellos lleva el lápiz",
-  "relevo_aviso": "El guion 2 aprobado no pone el lápiz en la mano de Tin en ningún tramo: ver «lapiz_segun_guion». Con el relevo solo en 833–3157, el control de personajes va a pedirle el lápiz a Tin en los tramos 1 a 4 (hasta f833) y 10. Avisado al Motor; lo resuelve el Motor",
+  "relevo_decision": "Decisión del Motor (2026-12-18, segunda): relevo de Tin en toda la pieza, de 0 a fin. Reemplaza la primera (relevo solo con el farol, f833 a f3157)",
   "lapiz_segun_guion": [
    {
     "tramos": [
