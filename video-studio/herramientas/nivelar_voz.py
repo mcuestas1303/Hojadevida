@@ -51,15 +51,17 @@ def nivelar(x, sr, margen=2.0):
     return (y * 0.89 / pico if pico > max(0.89, float(np.abs(x).max())) else y), db
 
 
-def bajas(x, sr):
-    """Frases que obligarían a subir el volumen: [(segundo, dB bajo la mediana)]."""
+def bajas(x, sr, solo=None):
+    """Frases que obligarían a subir el volumen: [(segundo, dB bajo la mediana)].
+    solo: las frases de la toma SIN nivelar; un respiro que la rampa de su vecina subió un poco no pasa a contar como frase (toma g2 del océano, 2026-12-17)."""
     fr = frases(x, sr); med = float(np.median([v for *_, v in fr])) if fr else 0
+    if solo is not None: fr = [f for f in fr if any(a <= (f[0] + f[1]) / 2 <= b for a, b, _ in solo)]
     return [(round(a / sr, 2), round(med - v, 1)) for a, _, v in fr if med - v > TOPE_BAJA]
 
 
 def lista(x, sr):
     """Lo que llaman los armadores: nivela y, si aun así queda una frase demasiado baja, no deja armar."""
-    y, db = nivelar(x, sr); m = bajas(y, sr)
+    y, db = nivelar(x, sr); m = bajas(y, sr, frases(x, sr))
     if m: raise SystemExit(f'NO PASA: frases de voz demasiado bajas (segundo de la toma, dB bajo la mediana): {m}')
     print(f'VOZ NIVELADA: {sum(g > 0.5 for g in db)} de {len(db)} frases subidas, {max(db):.1f} dB como mucho', file=sys.stderr)
     return y

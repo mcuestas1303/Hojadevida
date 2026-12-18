@@ -35,9 +35,14 @@ MARCAS = {
     "luz_apaga": ("luz_apaga", True),
     "codazo": ("codo", True),      # el golpe que hace caer el lápiz
     "luz_enciende": ("luz_enciende", True),      # el farol dibujado se prende: un toque de papel y un brillo que sube
+    "aletea_*": ("aleteo", True),      # un animal de aletas se mueve cerca: empujón de agua blando (pulpo dumbo, océano g2)
+    "roba_farol": ("aleteo", True),      # el pulpo abraza el farol y se lo lleva
+    "quita_farol": ("recoge_lapiz", True),      # Tin le quita el farol: el mismo agarre que recoger el lápiz
+    "roce_*": ("roce", True),      # un pez pasa cerca: agua que se desliza, sin golpe
+    "dispersa_*": ("dispersan", True),      # bichos chicos que salen corriendo: tic-tic agudos y blandos
 }
-NIVEL = {"codo": -16, "paso": -26, "ola": -30, "firma_regreso": -18, "firma_atrapada": -13, "firma_ida": -16, "chapuzon_chico": -24, "chapuzon": -14, "chapuzon_grande": -11, "ambiente_bajo_el_agua": -30, "burbujas": -30, "luz_enciende": -20, "posarse": -20, "recoge_lapiz": -20, "papel": -24, "trazo_lapiz": -26, "doblez": -18, "lanza": -14, "luz_apaga": -24}
-CON_DURACION = ("ola", "ambiente_bajo_el_agua", "burbujas", "trazo_lapiz", "doblez")
+NIVEL = {"codo": -16, "paso": -26, "ola": -30, "firma_regreso": -18, "firma_atrapada": -13, "firma_ida": -16, "chapuzon_chico": -24, "chapuzon": -14, "chapuzon_grande": -11, "ambiente_bajo_el_agua": -30, "burbujas": -30, "luz_enciende": -20, "posarse": -20, "recoge_lapiz": -20, "papel": -24, "trazo_lapiz": -26, "doblez": -18, "lanza": -14, "luz_apaga": -24, "aleteo": -24, "roce": -28, "dispersan": -26}
+CON_DURACION = ("ola", "ambiente_bajo_el_agua", "burbujas", "trazo_lapiz", "doblez", "roce")
 
 
 def _regla(nombre):
@@ -138,11 +143,24 @@ def banco(SR=48000, rng=None):
     def ida():      # chasquido de la mano y el lápiz que se va
         y = np.zeros(int(0.62 * SR)); poner(y, ruido(0.1, 1500, 8000) * np.exp(-50 * t_(0.1)), 0, 0.7); poner(y, silbo(700, 2400, 0.5), 0.06, 1); return y
 
+    def aleteo(d=0.9):      # dos o tres empujones de agua grave, blandos, como aletas que abren y cierran
+        y = np.zeros(int(d * SR))
+        for k in range(3): poner(y, ruido(0.28, 80, 600) * np.sin(np.pi * t_(0.28) / 0.28) ** 2, k * d / 3.2, 1 - 0.25 * k)
+        return y
+
+    def roce(d=1.0):      # agua que se desliza junto a algo que nada
+        t = t_(d); return ruido(d, 200, 1400) * np.sin(np.pi * t / d) ** 1.5
+
+    def dispersan(d=0.6):      # bichitos que se van: golpecitos agudos y cortos que se espacian
+        y = np.zeros(int(d * SR))
+        for i in range(9): poner(y, ruido(0.015, 2500, 7000) * np.exp(-260 * t_(0.015)), d * (i / 9) ** 1.6, 0.9 - 0.06 * i)
+        return y
+
     def ola(d):      # el agua contra el muelle, de día: va y viene, sin nada grave
         t = t_(d); y = ruido(d, 250, 2200) * (0.45 + 0.55 * np.sin(2 * np.pi * 0.28 * t) ** 2); r = min(0.6, d / 4); return y * np.minimum(1, np.minimum(t, d - t) / r)
 
     return {"codo": lambda d=None: golpe(230, 0.1), "paso": lambda d=None: golpe(150, 0.07), "ola": lambda d=None: ola(d or 3.0), "firma_regreso": lambda d=None: silbo(2200, 700, 0.3), "firma_atrapada": lambda d=None: golpe(260, 0.09), "firma_ida": lambda d=None: ida(),
-            "lanza": lambda d=None: lanza(), "luz_apaga": lambda d=None: apaga(), "recoge_lapiz": lambda d=None: recoge(), "papel": lambda d=None: papel(), "trazo_lapiz": lambda d=None: trazo(d or 1.2), "doblez": lambda d=None: papel(d or 0.87), "posarse": lambda d=None: posarse(), "luz_enciende": lambda d=None: luz(), "chapuzon_chico": lambda d=None: chapuzon(0.3), "chapuzon": lambda d=None: chapuzon(1.0), "chapuzon_grande": lambda d=None: chapuzon(1.8),
+            "lanza": lambda d=None: lanza(), "luz_apaga": lambda d=None: apaga(), "recoge_lapiz": lambda d=None: recoge(), "papel": lambda d=None: papel(), "trazo_lapiz": lambda d=None: trazo(d or 1.2), "doblez": lambda d=None: papel(d or 0.87), "posarse": lambda d=None: posarse(), "luz_enciende": lambda d=None: luz(), "aleteo": lambda d=None: aleteo(), "roce": lambda d=None: roce(d or 1.0), "dispersan": lambda d=None: dispersan(), "chapuzon_chico": lambda d=None: chapuzon(0.3), "chapuzon": lambda d=None: chapuzon(1.0), "chapuzon_grande": lambda d=None: chapuzon(1.8),
             "burbujas": lambda d=None: burbujas(d or 1.2), "ambiente_bajo_el_agua": lambda d=None: ambiente(d or 3.0)}
 
 

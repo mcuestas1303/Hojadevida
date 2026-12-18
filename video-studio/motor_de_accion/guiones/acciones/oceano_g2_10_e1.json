@@ -1,0 +1,216 @@
+{
+ "id": "e1",
+ "dura_f": 207,
+ "sujeto_pct": 38,
+ "acciones": [
+  {
+   "verbo": "relevo_lapiz",
+   "desde": "escena"
+  },
+  {
+   "verbo": "colocar",
+   "quien": "tan",
+   "x": -0.55,
+   "z": -0.5,
+   "mira": -1,
+   "cara": "calma"
+  },
+  {
+   "verbo": "colocar",
+   "quien": "tin",
+   "x": -2.05,
+   "z": -0.5,
+   "mira": 1,
+   "cara": "curiosidad"
+  },
+  {
+   "verbo": "cuaderno",
+   "muelle": {
+    "orilla": 0.2,
+    "nivel": -1.42,
+    "farol": -3.4,
+    "soga": -5.0
+   }
+  },
+  {
+   "verbo": "camara",
+   "desde": "escena",
+   "claves": [
+    [
+     "escena",
+     -1.5,
+     0.75,
+     38
+    ],
+    [
+     "escena+120",
+     -1.0,
+     0.75,
+     41,
+     "io"
+    ],
+    [
+     "escena+150",
+     -0.75,
+     0.7,
+     40,
+     "io"
+    ],
+    [
+     "escena+206",
+     -0.6,
+     1.0,
+     37,
+     "io"
+    ]
+   ]
+  },
+  {
+   "verbo": "pose",
+   "quien": "tin",
+   "en": "escena",
+   "pose": "POS-espera-2",
+   "transicion": 1
+  },
+  {
+   "verbo": "pose",
+   "quien": "tan",
+   "en": "escena",
+   "pose": "POS-espera-2",
+   "transicion": 1
+  },
+  {
+   "verbo": "hoja",
+   "quien": "tan",
+   "desde": "escena",
+   "ancho": 0.95,
+   "hasta": "escena+204",
+   "claves": [
+    [
+     "escena",
+     0.05,
+     -0.1
+    ],
+    [
+     "escena+112",
+     0.05,
+     -0.1
+    ],
+    [
+     "escena+130",
+     -0.15,
+     0.2
+    ],
+    [
+     "escena+150",
+     -0.15,
+     0.2
+    ],
+    [
+     "escena+164",
+     0.05,
+     -0.1
+    ]
+   ],
+   "mano": "adelante"
+  },
+  {
+   "verbo": "papel_final",
+   "cuantos": 2
+  },
+  {
+   "verbo": "mirar",
+   "quien": "tin",
+   "en": "escena+8",
+   "hacia": "arriba",
+   "pose": "GES-tin-E02-4"
+  },
+  {
+   "verbo": "mirar",
+   "quien": "tin",
+   "en": "escena+26",
+   "hacia": "abajo",
+   "pose": "POS-espera-2"
+  },
+  {
+   "verbo": "cara",
+   "quien": "tin",
+   "en": "escena+26",
+   "cara": "calma"
+  },
+  {
+   "verbo": "pose",
+   "quien": "tan",
+   "en": "escena+74",
+   "pose": "POS-espera-2",
+   "transicion": 16
+  },
+  {
+   "verbo": "pose",
+   "quien": "tin",
+   "en": "escena+80",
+   "pose": "POS-espera-2",
+   "transicion": 14
+  },
+  {
+   "verbo": "cara",
+   "quien": "tan",
+   "en": "escena+84",
+   "cara": "curiosidad"
+  },
+  {
+   "verbo": "pose",
+   "quien": "tan",
+   "en": "escena+118",
+   "pose": "GES-tan-E10-3",
+   "transicion": 14
+  },
+  {
+   "verbo": "mirar",
+   "quien": "tin",
+   "en": "escena+122",
+   "hacia": "abajo",
+   "pose": "POS-escucha-reacciona"
+  },
+  {
+   "verbo": "mirar",
+   "quien": "tan",
+   "en": "escena+140",
+   "hacia": "derecha"
+  },
+  {
+   "verbo": "lapiz_sale",
+   "en": "escena+150",
+   "fin": "escena+204",
+   "x": 1.15,
+   "nivel": -1.42,
+   "arriba": 5.4
+  },
+  {
+   "verbo": "cara",
+   "quien": "tan",
+   "en": "escena+154",
+   "cara": "eureka"
+  },
+  {
+   "verbo": "cara",
+   "quien": "tin",
+   "en": "escena+156",
+   "cara": "eureka"
+  },
+  {
+   "verbo": "pose",
+   "quien": "tan",
+   "en": "escena+158",
+   "pose": "POS-sigue-lapiz",
+   "transicion": 12
+  },
+  {
+   "verbo": "pose",
+   "quien": "tin",
+   "en": "escena+160",
+   "pose": "POS-sigue-lapiz",
+   "transicion": 14
+  }
+ ]
+}

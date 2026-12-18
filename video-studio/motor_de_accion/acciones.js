@@ -112,8 +112,11 @@ export const VERBOS = {
     hace: (c, a) => { const f0 = c.F(a.desde), f1 = c.F(a.hasta), per = a.cada ?? 12; for (let f = f0, i = 0; f <= f1; f += per, i++) ps(c, a.quien, f, i % 2 ? 'POS-vuelo-1' : 'POS-vuelo-brazada', Math.min(per, 10)); } },
   senalar: { pide: ['quien', 'en'], opc: ['pose', 'dura'], anclas: ['en'], quienes: ['quien'], poses: ['pose'],
     hace: (c, a) => { const f = c.F(a.en), z = a.pose || { tin: 'GES-tin-E09-3', tan: 'GES-tan-E10-3' }[a.quien]; ps(c, a.quien, f, z, 8); return { fin: f + (a.dura ?? 30) }; }, da: ['fin'] },
+  // relevo_lapiz: Tin no lleva el lápiz en ese intervalo (lo tiene Tan o va suelto). Lo declara la receta (accion.relevos); sin hasta, hasta el final del tramo.
+  // Océano g2 (decisión del Motor, 2026-12-18): el guion aprobado nunca le da el lápiz a Tin, relevo de 0 al final de la pieza.
+  relevo_lapiz: { pide: ['desde'], opc: ['hasta'], anclas: ['desde', 'hasta'], hace: (c, a) => { c.B.relevo(c.F(a.desde), a.hasta != null ? c.F(a.hasta) : 1e9); } },
   mirar: { pide: ['quien', 'en', 'hacia'], opc: ['pose'], anclas: ['en'], quienes: ['quien'], poses: ['pose'],          // hacia: 'arriba' | 'abajo' (inclina la cabeza 18°) | 'izquierda' | 'derecha' (gira)
-    hace: (c, a) => { const f = c.F(a.en), z = c.Z(a.pose || 'POS-vuelo-mira'), h = a.hacia; if (h === 'izquierda' || h === 'derecha') { c.G[a.quien].mira.push([f, h === 'derecha' ? 1 : -1]); return; }
+    hace: (c, a) => { const f = c.F(a.en), z = c.Z(a.pose || 'POS-vuelo-mira'), h = a.hacia; if (h === 'izquierda' || h === 'derecha') { c.G[a.quien].mira.push([f, h === 'derecha' ? 1 : -1, 'giro']); return; }
       const k = 'mira_' + h + '_' + (a.pose || ''); c.poses[k] = c.poses[k] || { ...z, c: (z.c || 0) + (h === 'arriba' ? -18 : 18) }; ps(c, a.quien, f, k, 10); } },
   tantear: { pide: ['quien', 'desde', 'hasta'], opc: ['pose'], anclas: ['desde', 'hasta'], quienes: ['quien'], poses: ['pose'],          // los brazos buscan a ciegas: la pose con el brazo de delante más alto y más bajo, alternando
     hace: (c, a) => { const z = c.Z(a.pose || 'POS-espera-1-aire'), A = { ...z, aF: [z.aF[0] + 30, z.aF[1] + 20] }, Bb = { ...z, aF: [z.aF[0] - 10, z.aF[1] - 15], aB: [z.aB[0] + 25, z.aB[1] + 15] }; c.modoEspera.set(A, 'no'); c.modoEspera.set(Bb, 'no');
@@ -121,14 +124,48 @@ export const VERBOS = {
   dibujar: { pide: ['quien', 'en'], opc: ['dura', 'pose'], anclas: ['en'], quienes: ['quien'], poses: ['pose'],          // traza con el lápiz: el gesto E14 erguido con la mano que sube y baja
     hace: (c, a) => { const f = c.F(a.en), d = a.dura ?? 36, z = c.Z(a.pose || { tin: 'GES-tin-E14-2-erguido', tan: 'GES-tan-E14-2-erguida' }[a.quien]), w = { ...z, aF: [z.aF[0] + 8, z.aF[1] + 12] }; c.modoEspera.set(z, 'no'); c.modoEspera.set(w, 'no');
       for (let g = f, i = 0; g <= f + d; g += 6, i++) ps(c, a.quien, g, i % 2 ? w : z, i ? 6 : 10); c.B.gesto(a.quien, f, f + d + 4); c.marcas.push({ nombre: 'dibuja_' + a.quien, f0: f, f1: f + d }); return { fin: f + d }; }, da: ['fin'] },
-  encender_luz: { pide: ['quien', 'en'], opc: ['nombre', 'tam', 'color', 'pasa', 'aprieta', 'cuelga'], anclas: ['en'], quienes: ['quien'],          // un farol dibujado (disco claro) que aparece junto a la mano y la sigue. La luz de verdad la pone la composición con la medida `luz_propia`
+  encender_luz: { pide: ['quien', 'en'], opc: ['nombre', 'tam', 'color', 'pasa', 'aprieta', 'cuelga', 'roba', 'roba_desde', 'roba_hasta', 'roba_quien'], anclas: ['en', 'roba_desde', 'roba_hasta'], quienes: ['quien'],          // un farol dibujado (disco claro) que aparece junto a la mano y la sigue. La luz de verdad la pone la composición con la medida `luz_propia`
     hace: (c, a) => { const f = c.F(a.en), q = a.quien, T = a.tam ?? 0.55; c.B.gesto(q, f - 4, f + 12); const L = c.luz = { quien: q, enciende: f, apaga: null, nombre: a.nombre || 'farol', sigue: 'mano de ' + q };          // pasa: [cuándo, quién] → el farol cambia de mano en 10 fotogramas
       const PA = a.pasa ? [c.F(a.pasa[0]), a.pasa[1]] : null, mano = n => { const p = c.B.personajes[n].manoMundo; return a.cuelga ? [p.x, p.y - 0.4 * T] : [p.x + 0.3, p.y + 0.3]; };          // cuelga: el asa queda en la mano
-      L.pos = g => { if (!PA || g < PA[0]) return mano(q); const u = Math.min(1, (g - PA[0]) / 10), A1 = mano(q), B1 = mano(PA[1]); return [A1[0] + (B1[0] - A1[0]) * u, A1[1] + (B1[1] - A1[1]) * u]; };
+      const base = g => { if (!PA || g < PA[0]) return mano(q); const u = Math.min(1, (g - PA[0]) / 10), A1 = mano(q), B1 = mano(PA[1]); return [A1[0] + (B1[0] - A1[0]) * u, A1[1] + (B1[1] - A1[1]) * u]; };
+      // roba: la criatura que se lleva el farol · roba_desde, roba_hasta: cuándo se lo lleva y cuándo se lo quitan · roba_quien: quién lo recupera → una criatura se lleva el farol (lo sigue a ella) y después vuelve a la mano de quien lo recupera (océano g2)
+      const RB = a.roba ? [c.F(a.roba_desde), c.F(a.roba_hasta), a.roba, a.roba_quien || q] : null, ent = (A1, B1, u) => { u = u * u * (3 - 2 * u); return [A1[0] + (B1[0] - A1[0]) * u, A1[1] + (B1[1] - A1[1]) * u]; };
+      if (RB) { c.marcas.push({ nombre: 'roba_farol', f0: RB[0], f1: RB[0] + 10 }, { nombre: 'quita_farol', f0: RB[1], f1: RB[1] + 8 }); c.B.gesto(RB[3], RB[1] - 6, RB[1] + 12); }
+      L.pos = g => { if (!RB || g < RB[0]) return base(g); const cp = h => { const p = c.criaturas[RB[2]].pos(h); return [p[0], p[1] - 0.35]; };
+        if (g < RB[1]) return ent(base(RB[0]), cp(g), Math.min(1, (g - RB[0]) / 18)); return ent(cp(RB[1]), mano(RB[3]), Math.min(1, (g - RB[1]) / 18)); };          // 18 fotogramas: a 8 cruzaba el cuadro de golpe (control 15)
       c.CADA.push(g => { L.f = g; }); if (f > 0) c.marcas.push({ nombre: 'luz_enciende', f0: f, f1: f + 8 });          // si el tramo empieza con el farol ya prendido, no suena otra vez
       const im = c.m.lienzo(256, 256, g => { g.fillStyle = a.color || '#F2C14E'; g.beginPath(); g.arc(128, 128, 84, 0, 7); g.fill(); g.strokeStyle = '#2B2420'; g.lineWidth = 9; g.stroke(); g.beginPath(); g.moveTo(92, 40); g.quadraticCurveTo(128, 2, 164, 40); g.stroke(); });
       c.B.lamina({ nombre: L.nombre, imagen: im, z: -1.5,          // tipo «dibujado»: nace en el cuadro porque lo dibujan (un «objeto» de paso tiene que entrar por el borde)
         orden: 5, pos: () => L.pos(L.f ?? f), tam: g => g < f || (L.apaga != null && g >= L.apaga + 8) ? 0 : L.apaga != null && g >= L.apaga ? T * (1 - (g - L.apaga) / 8) : T * (f === 0 ? 1 : Math.min(1, (g - f + 1) / 8)) * (a.aprieta ? 1 - (1 - a.aprieta[2]) * Math.max(0, Math.min(1, (g - a.aprieta[0]) / Math.max(1, a.aprieta[1] - a.aprieta[0]))) : 1) }); } },          // aprieta: [desde, hasta, factor] la presión achica el farol (a Tin y Tan no: sus cuerpos no obedecen la física)
+  // criatura (océano g2, 2026-12-17): un animal dibujado por código que nada por claves. Es fondo: no habla ni sale en otros videos.
+  // tipo: 'dumbo' (pulpo dumbo, de frente, con aletas como orejas que aletean) · 'caracol' (pez caracol, de perfil, mira hacia donde va) · 'anfipodos' (unos 6 bichitos chicos)
+  // claves: [[cuándo, x, y], …] por dónde va · tam: alto en unidades · dispersa: cuándo se van los anfípodos · rotulo: nombre corto en pantalla, de rotulo_desde a rotulo_hasta
+  // Reglas: sin halo ni brillo propio (se ven solo donde llega la luz del farol); la forma no cambia, solo se mueve; el agua no les toca el cuerpo a Tin y Tan.
+  criatura: { pide: ['tipo', 'desde', 'claves'], opc: ['hasta', 'tam', 'nombre', 'z', 'dispersa', 'rotulo', 'rotulo_desde', 'rotulo_hasta', 'aletea'], anclas: ['desde', 'hasta', 'dispersa', 'rotulo_desde', 'rotulo_hasta'], claves: ['claves'],
+    hace: (c, a) => { const { THREE, escena, lienzo } = c.m, f0 = c.F(a.desde), f1 = a.hasta != null ? c.F(a.hasta) : 1e9, T = a.tam ?? 0.7, Z = a.z ?? -0.6, N = a.nombre || a.tipo, K = a.claves.map(k => [c.F(k[0]), k[1], k[2], 0]);
+      const mk = (cv, an, al, o = 6) => { const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; const me = new THREE.Mesh(new THREE.PlaneGeometry(an, al), new THREE.MeshBasicMaterial({ map: t, transparent: true, depthWrite: false, toneMapped: false, fog: false })); me.renderOrder = o; return me; };
+      const G = new THREE.Group(); G.visible = false; escena.add(G); const partes = [], D = a.dispersa != null ? c.F(a.dispersa) : null;
+      if (a.tipo === 'dumbo') { const cu = mk(lienzo(512, 512, (g, w) => dibujaDumbo(g, w)), T, T), al = lienzo(256, 256, (g, w) => dibujaAleta(g, w));
+        const A1 = mk(al, T * 0.5, T * 0.5, 5), A2 = mk(al, T * 0.5, T * 0.5, 5); A2.scale.x = -1; A1.geometry.translate(-T * 0.2, 0, 0); A2.geometry.translate(-T * 0.2, 0, 0);
+        A1.position.set(-T * 0.33, T * 0.2, -0.01); A2.position.set(T * 0.33, T * 0.2, -0.01); G.add(cu, A1, A2); partes.push(f => { const s = 0.45 * Math.sin(f * 0.22); A1.rotation.z = -0.35 - s; A2.rotation.z = 0.35 + s; }); }
+      else if (a.tipo === 'caracol') { const cu = mk(lienzo(512, 256, (g, w, h) => dibujaCaracol(g, w, h)), T * 2, T); G.add(cu); partes.push((f, dx) => { cu.rotation.z = 0.05 * Math.sin(f * 0.3); if (Math.abs(dx) > 0.002) cu.scale.x = dx > 0 ? 1 : -1; }); }
+      else if (a.tipo === 'anfipodos') { const im = lienzo(256, 160, (g, w, h) => dibujaAnfipodo(g, w, h)), r = (i, k) => ((i * 9301 + k * 49297 + 233) % 1000) / 1000;
+        for (let i = 0; i < 6; i++) { const m = mk(im, T * 1.6, T, 6), ox = (r(i, 1) - 0.5) * T * 3.2, oy = (r(i, 2) - 0.5) * T * 1.6, sg = r(i, 3) > 0.5 ? 1 : -1, an = Math.atan2(oy || 0.1, ox || 0.1); m.scale.x = sg; G.add(m);
+          partes.push(f => { const u = D == null || f < D ? 0 : Math.min(1, (f - D) / 22), e = u * u * (3 - 2 * u); m.position.set(ox + Math.cos(an) * 2.6 * e + 0.03 * Math.sin(f * 0.5 + i), oy + Math.sin(an) * 1.6 * e, 0); m.material.opacity = 1 - e; }); } }
+      else throw new Error('criatura: tipo desconocido ' + a.tipo);
+      let rot = null; if (a.rotulo) { const [tx, r0, r1] = [a.rotulo, c.F(a.rotulo_desde), c.F(a.rotulo_hasta)];
+        rot = mk(lienzo(1024, 192, (g, w, h) => { g.font = 'bold 104px Arial, Helvetica, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round'; g.strokeStyle = '#2B2420'; g.lineWidth = 22; g.strokeText(tx, w / 2, h / 2); g.fillStyle = '#F3E9D2'; g.fillText(tx, w / 2, h / 2); }), 1.7, 0.32, 33);
+        rot.material.depthTest = false; rot.visible = false; escena.add(rot); rot.r = [r0, r1]; }
+      const pos = g => { const k = kf(K, Math.max(K[0][0], g)); return [k[1] + (a.tipo === 'caracol' ? 0 : 0.05 * Math.sin(g * 0.12)), c.Y + k[2] + 0.06 * Math.sin(g * 0.09)]; };          // las claves van en las coordenadas del guion; el mundo está corrido c.Y (el suelo)
+      (c.criaturas ||= {})[N] = { pos, desde: f0, hasta: f1 };
+      if (a.tipo === 'dumbo' && (a.aletea ?? true)) for (let g = f0; g < Math.min(f1, f0 + 600); g += 60) c.marcas.push({ nombre: 'aletea_' + N, f0: g, f1: g + 24 });
+      if (a.tipo === 'caracol') c.marcas.push({ nombre: 'roce_' + N, f0, f1: Math.min(f1, f0 + 60) });
+      if (D != null) c.marcas.push({ nombre: 'dispersa_' + N, f0: D, f1: D + 18 });
+      c.CADA.push(f => { const vis = f >= f0 && f < f1; G.visible = vis; if (rot) rot.visible = f >= rot.r[0] && f < rot.r[1]; if (!vis) return; const p = pos(f), q = pos(f - 2), e = Math.min(1, (f - f0 + 1) / 10, (f1 - f) / 10);
+        G.position.set(p[0], p[1], Z); G.scale.set(1, 1, 1); for (const o of G.children) o.material.opacity = a.tipo === 'anfipodos' ? o.material.opacity : e; for (const h of partes) h(f, p[0] - q[0]);
+        if (a.tipo === 'anfipodos') for (const o of G.children) o.material.opacity *= e;
+        if (rot) rot.position.set(p[0], p[1] + T + 0.35, 0.9); } );
+      return { fin: f1 }; }, da: ['fin'] },
   // oscuridad: lo hondo sin sol. Un velo negro por delante de todo, con un hueco de borde blando donde está la luz encendida (`encender_luz`).
   // alfa: cuánto tapa (0,9 deja ver apenas las siluetas) · radio: del círculo de luz · entra: fotogramas en que llega · brillo: [[cuándo, x, y, r], …] un punto de luz lejano que se mueve (el lápiz)
   oscuridad: { pide: ['desde'], opc: ['alfa', 'radio', 'entra', 'brillo', 'alfa_desde'], anclas: ['desde'],
@@ -174,16 +211,16 @@ export const VERBOS = {
     hace: (c, a) => { c.poses.arrodillado = c.poses.arrodillado || { ...c.Z2.aterriza, apl: 0, mano: { aF: 'abierta', aB: 'punio' } }; ps(c, a.quien, c.F(a.en), 'arrodillado', 14); } },
   // hoja: la hoja de papel en la mano de atrás de `quien`. traza: [desde, hasta] la mancha que se dibuja (chica: menos de un tercio) · gira: [desde, hasta] le da una vuelta buscando qué más poner
   // claves: [[cuándo, dx, dy], …] dónde queda el centro de la hoja respecto de la mano (la levanta, la baja)
-  hoja: { pide: ['quien', 'desde'], opc: ['hasta', 'traza', 'gira', 'ancho', 'claves', 'mano'], anclas: ['desde', 'hasta'], claves: ['claves'], quienes: ['quien'],
+  hoja: { pide: ['quien', 'desde'], opc: ['hasta', 'traza', 'gira', 'ancho', 'claves', 'mano', 'dibujo', 'punto'], anclas: ['desde', 'hasta'], claves: ['claves'], quienes: ['quien'],
     hace: (c, a) => { const { THREE, escena, lienzo } = c.m, f0 = c.F(a.desde), f1 = a.hasta != null ? c.F(a.hasta) : 1e9, AN = a.ancho ?? 1.1, AL = AN * 0.72, TR = a.traza ? a.traza.map(k => c.F(k)) : null, GI = a.gira ? a.gira.map(k => c.F(k)) : null, K = (a.claves || [['escena', 0, 0.3]]).map(k => [c.F(k[0]), k[1], k[2]]);
       const mk = (cv, al, an, o) => { const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; const me = new THREE.Mesh(new THREE.PlaneGeometry(an, al), new THREE.MeshBasicMaterial({ map: t, transparent: true, depthWrite: false, toneMapped: false, fog: false })); me.renderOrder = o; return me; };
-      const papel = mk(lienzo(1024, 737, (g, w, h) => { g.fillStyle = '#F3E9D2'; g.strokeStyle = '#2B2420'; g.lineWidth = 12; g.fillRect(6, 6, w - 12, h - 12); g.strokeRect(6, 6, w - 12, h - 12); g.strokeStyle = 'rgba(43,36,32,0.14)'; g.lineWidth = 4; for (let i = 1; i < 6; i++) { g.beginPath(); g.moveTo(i * w / 6, 14); g.lineTo(i * w / 6, h - 14); g.stroke(); } for (let i = 1; i < 4; i++) { g.beginPath(); g.moveTo(14, i * h / 4); g.lineTo(w - 14, i * h / 4); g.stroke(); } }), AL, AN, 4);
+      const PAC = a.dibujo === 'pacifico', papel = mk(lienzo(1024, 737, (g, w, h) => { if (PAC) return dibujaPacifico(g, w, h, a.punto); g.fillStyle = '#F3E9D2'; g.strokeStyle = '#2B2420'; g.lineWidth = 12; g.fillRect(6, 6, w - 12, h - 12); g.strokeRect(6, 6, w - 12, h - 12); g.strokeStyle = 'rgba(43,36,32,0.14)'; g.lineWidth = 4; for (let i = 1; i < 6; i++) { g.beginPath(); g.moveTo(i * w / 6, 14); g.lineTo(i * w / 6, h - 14); g.stroke(); } for (let i = 1; i < 4; i++) { g.beginPath(); g.moveTo(14, i * h / 4); g.lineTo(w - 14, i * h / 4); g.stroke(); } }), AL, AN, 4);
       const mancha = mk(lienzo(512, 512, (g, w) => dibujaMancha(g, w)), AL * 0.44, AL * 0.44, 5), G = new THREE.Group(); mancha.position.set(-AN * 0.14, -AL * 0.06, 0.01); G.add(papel, mancha); G.visible = false; escena.add(G);
       c.CADA.push(f => { G.visible = f >= f0 && f < f1; if (!G.visible) return; const p = c.B.personajes[a.quien][a.mano === 'adelante' ? 'manoMundo' : 'manoAtrasMundo']; let i = 0; while (i < K.length - 1 && f >= K[i + 1][0]) i++; const A1 = K[i], B1 = K[Math.min(K.length - 1, i + 1)], sv = u => u * u * (3 - 2 * u), v = B1[0] > A1[0] ? sv(Math.max(0, Math.min(1, (f - A1[0]) / (B1[0] - A1[0])))) : 0;
         G.position.set(p.x + A1[1] + (B1[1] - A1[1]) * v, p.y + A1[2] + (B1[2] - A1[2]) * v, -0.75); const e = f0 <= 0 ? 1 : Math.min(1, (f - f0 + 1) / 8);          // detrás del cuerpo: la mano y el lápiz se ven encima del papel
         G.scale.set(e, e, 1);
         G.rotation.z = 0.05 * Math.sin(f * 0.07) + (GI ? -2 * Math.PI * sv(Math.max(0, Math.min(1, (f - GI[0]) / (GI[1] - GI[0])))) : 0);
-        const u = TR ? Math.max(0, Math.min(1, (f - TR[0]) / (TR[1] - TR[0]))) : 1; mancha.visible = u > 0; mancha.material.opacity = Math.min(1, u * 1.6); mancha.scale.set(0.35 + 0.65 * u, 0.35 + 0.65 * u, 1); });
+        const u = TR ? Math.max(0, Math.min(1, (f - TR[0]) / (TR[1] - TR[0]))) : 1; mancha.visible = u > 0 && !PAC; mancha.material.opacity = Math.min(1, u * 1.6); mancha.scale.set(0.35 + 0.65 * u, 0.35 + 0.65 * u, 1); });
       c.hojaMano = G; if (f0 > 0) c.marcas.push({ nombre: 'saca_hoja', f0, f1: f0 + 10 }); } },
   // cuaderno: la escena ya empieza dentro de la hoja (después de `doblar_hoja`). mapa: [x, y, ancho], igual que en el doblez · regla: { x, y0, y1, m0, m1, cada } dibujada de lo hondo (y0 = m0 metros) a la superficie (y1 = m1)
   cuaderno: { opc: ['mapa', 'regla', 'muelle'],
@@ -258,6 +295,7 @@ export const VERBOS = {
       const yDe = f => { const i = tramo(f); return i < 0 || K[i][2] == null ? null : mezcla(i, f, 2); }, mDe = f => f < S ? null : f < A ? 0 : Math.round(mezcla(tramo(f), f, 1));
       // de la mano al agua: el mismo lápiz suelto de la firma, que «sale» (se pierde): desde aquí el control no lo pide en ninguna mano
       const rel = (x, y) => ({ ancla: q, get r() { const h = B.personajes[q].manoMundo; return [(x - h.x) / 0.36, (y - h.y) / 0.36]; } });          // punto fijo del mundo, medido como lo pide lapizSuelto (radios desde la mano; `quien` mira a la derecha)
+      if (a.de_arriba) c.HOOK.push([c.N - 1, () => { const M = window.MEDIDAS = window.MEDIDAS || {}; (M.lapiz_suelto = M.lapiz_suelto || []).push({ f0: S, f1: A, salto: false, sale: true, radios: 0, fuera: [], rival: [] }); }]);          // cae de arriba (lámina): también «sale», para que el control no lo pida en una mano después (océano g2, 2026-12-18)
       if (!a.de_arriba) B.lapizSuelto({ f0: S, f1: A, de: q, bez: [{ ancla: q, r: [0.8, 2.4] }, rel(X, c.Y + ya + 1.3)], a: rel(X, c.Y + ya), vueltas: 1.607, sale: true });
       const im = c.m.lienzo(24, 96, g => { const U = 56, L = 0.95 * U; g.translate(12, 38.4); g.rotate(Math.PI / 2); g.lineCap = 'butt';          // el lápiz de la firma, de punta hacia abajo
         g.strokeStyle = '#2B2420'; g.lineWidth = 0.26 * U; g.beginPath(); g.moveTo(-0.5 * L, 0); g.lineTo(0.62 * L, 0); g.stroke();
@@ -327,6 +365,36 @@ function dibujaMuelle(g, w, h, u, X, Y, M) { const T = '#2B2420', O = M.orilla, 
   const fx = M.farol ?? O - 3.6; L([[fx - 0.16, 0.24], [fx + 0.16, 0.24]], 0.1); L([[fx, 0.24], [fx + 0.04, 1], [fx - 0.02, 1.75], [fx + 0.03, 2.35]], 0.075); g.fillStyle = '#F3E9D2'; g.beginPath(); [[fx - 0.13, 2.38], [fx + 0.17, 2.38], [fx + 0.22, 2.8], [fx - 0.18, 2.8]].forEach(([x, y], i) => i ? g.lineTo(X(x), Y(y)) : g.moveTo(X(x), Y(y))); g.fill(); L([[fx - 0.13, 2.38], [fx + 0.17, 2.38], [fx + 0.22, 2.8], [fx - 0.18, 2.8], [fx - 0.13, 2.38]]); L([[fx - 0.24, 2.8], [fx + 0.02, 3.05], [fx + 0.28, 2.8]]);
   const sx = M.soga ?? O - 5.2; for (let k = 0; k < 4; k++) { const an = 0.95 - 0.13 * k, y = 0.02 + 0.19 * k; g.fillStyle = '#EAD9AE'; g.strokeStyle = T; g.lineWidth = 0.035 * u; g.beginPath(); g.ellipse(X(sx), Y(y), an * u, 0.16 * u, 0, 0, 7); g.fill(); g.stroke(); } g.fillStyle = '#F3E9D2'; g.beginPath(); g.ellipse(X(sx), Y(0.62), 0.34 * u, 0.07 * u, 0, 0, 7); g.fill(); g.stroke(); }
 // lo único que alcanzaron a ver: un pedacito de fondo (curvas de nivel a lápiz y el punto donde estaba el lápiz)
+// criaturas del océano g2 (2026-12-17): línea de tinta como Tin y Tan, colores pálidos de lo hondo, sin halo
+const TINTA = '#2B2420';
+function dibujaDumbo(g, w) { const u = w / 512; g.save(); g.scale(u, u); g.lineJoin = g.lineCap = 'round'; g.strokeStyle = TINTA; g.lineWidth = 12; g.fillStyle = '#E9C3AE';
+  g.beginPath(); g.moveTo(110, 300); for (let i = 0; i <= 8; i++) { const x = 110 + i * 36.5, y = 300 + (i % 2 ? 120 : 92); g.quadraticCurveTo(x - 18, y + 26, x, y); } g.lineTo(402, 300); g.closePath(); g.fill(); g.stroke();          // la falda de brazos con membrana
+  g.beginPath(); g.ellipse(256, 210, 150, 150, 0, Math.PI * 0.98, Math.PI * 2.02); g.bezierCurveTo(410, 300, 380, 330, 256, 330); g.bezierCurveTo(132, 330, 102, 300, 106, 214); g.closePath(); g.fill(); g.stroke();          // el manto
+  g.fillStyle = 'rgba(160,96,80,0.35)'; for (const [x, y, r] of [[200, 120, 9], [300, 100, 7], [330, 170, 8], [170, 190, 6], [250, 150, 6]]) { g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); }          // pecas
+  for (const x of [205, 307]) { g.fillStyle = TINTA; g.beginPath(); g.arc(x, 262, 24, 0, 7); g.fill(); g.fillStyle = '#F3E9D2'; g.beginPath(); g.arc(x - 7, 254, 7, 0, 7); g.fill(); }          // ojos
+  g.restore(); }
+function dibujaAleta(g, w) { const u = w / 256; g.save(); g.scale(u, u); g.lineJoin = 'round'; g.strokeStyle = TINTA; g.lineWidth = 10; g.fillStyle = '#E2B8A2';
+  g.beginPath(); g.ellipse(150, 128, 88, 56, -0.25, 0, 7); g.fill(); g.stroke(); g.strokeStyle = 'rgba(43,36,32,0.35)'; g.lineWidth = 5; g.beginPath(); g.moveTo(80, 140); g.quadraticCurveTo(150, 120, 220, 100); g.stroke(); g.restore(); }
+function dibujaCaracol(g, w, h) { const u = w / 512; g.save(); g.scale(u, u); g.lineJoin = g.lineCap = 'round'; g.strokeStyle = TINTA; g.lineWidth = 10;
+  g.fillStyle = '#E9A9A6'; g.beginPath(); g.moveTo(30, 128); g.bezierCurveTo(120, 60, 230, 40, 330, 52); g.bezierCurveTo(400, 60, 470, 90, 470, 128); g.bezierCurveTo(470, 168, 410, 200, 330, 204); g.bezierCurveTo(230, 214, 120, 196, 30, 128); g.closePath(); g.fill();          // la aleta que lo rodea, un poco más oscura
+  g.stroke(); g.fillStyle = '#F6CFC8'; g.beginPath(); g.moveTo(60, 128); g.bezierCurveTo(150, 92, 250, 78, 340, 74); g.bezierCurveTo(420, 76, 448, 104, 448, 128); g.bezierCurveTo(448, 156, 420, 180, 340, 182); g.bezierCurveTo(250, 178, 150, 164, 60, 128); g.closePath(); g.fill(); g.lineWidth = 8; g.stroke();          // el cuerpo de renacuajo, cabeza grande
+  g.strokeStyle = 'rgba(43,36,32,0.3)'; g.lineWidth = 4; for (let x = 120; x < 330; x += 30) { g.beginPath(); g.moveTo(x, 104 - (x - 120) / 12); g.lineTo(x - 10, 152 + (x - 120) / 12); g.stroke(); }          // rayas de la aleta
+  g.fillStyle = '#FFFFFF'; g.beginPath(); g.arc(398, 110, 22, 0, 7); g.fill(); g.stroke(); g.fillStyle = TINTA; g.beginPath(); g.arc(402, 112, 12, 0, 7); g.fill(); g.strokeStyle = TINTA; g.lineWidth = 6; g.beginPath(); g.moveTo(442, 140); g.quadraticCurveTo(430, 148, 416, 146); g.stroke(); g.restore(); }
+function dibujaAnfipodo(g, w, h) { const u = w / 256; g.save(); g.scale(u, u); g.lineJoin = g.lineCap = 'round'; g.strokeStyle = TINTA; g.lineWidth = 7; g.fillStyle = '#E6D8C2';
+  for (let i = 0; i < 7; i++) { const t = 0.25 + i * 0.36, x = 128 - 90 * Math.cos(t), y = 112 - 70 * Math.sin(t); g.beginPath(); g.ellipse(x, y, 22, 16, t - Math.PI / 2, 0, 7); g.fill(); g.stroke(); g.beginPath(); g.moveTo(x, y + 12); g.lineTo(x + 4, y + 34); g.stroke(); }          // segmentos curvos con patitas
+  g.beginPath(); g.moveTo(214, 70); g.quadraticCurveTo(236, 40, 246, 24); g.moveTo(208, 64); g.quadraticCurveTo(220, 30, 218, 10); g.stroke(); g.fillStyle = TINTA; g.beginPath(); g.arc(206, 80, 6, 0, 7); g.fill(); g.restore(); }
+// mapa del Pacífico con sus fosas (océano g2): Asia y Australia a la izquierda, América a la derecha; las fosas son rayas de tinta en el borde
+function dibujaPacifico(g, w, h, punto) { g.fillStyle = '#F3E9D2'; g.fillRect(0, 0, w, h); g.fillStyle = '#D9E2DD'; g.fillRect(40, 40, w - 80, h - 80); g.lineJoin = g.lineCap = 'round';
+  const tierra = pts => { g.fillStyle = '#E3D3B4'; g.strokeStyle = TINTA; g.lineWidth = 8; g.beginPath(); pts.forEach(([x, y], i) => i ? g.lineTo(x, y) : g.moveTo(x, y)); g.closePath(); g.fill(); g.stroke(); };
+  tierra([[40, 40], [330, 40], [300, 80], [262, 110], [282, 150], [246, 200], [262, 236], [228, 290], [196, 340], [214, 380], [180, 420], [150, 450], [40, 450]]);          // Asia
+  tierra([[40, 500], [150, 486], [230, 520], [262, 600], [226, 660], [140, 697], [40, 697]]);          // Australia
+  tierra([[w - 40, 40], [700, 40], [736, 96], [790, 150], [810, 230], [850, 300], [880, 360], [846, 420], [870, 500], [890, 600], [900, 697], [w - 40, 697]]);          // América
+  g.strokeStyle = TINTA; g.lineWidth = 11; const raya = (a, b, cc) => { g.beginPath(); g.moveTo(...a); g.quadraticCurveTo(...b, ...cc); g.stroke(); };
+  raya([350, 70], [600, 40], [690, 70]); raya([330, 110], [350, 170], [320, 240]); raya([360, 260], [420, 330], [372, 410]); raya([270, 300], [300, 360], [262, 430]); raya([540, 470], [570, 560], [560, 660]); raya([838, 440], [860, 560], [880, 670]);          // Aleutianas, Japón-Kuriles, Marianas, Filipinas, Tonga-Kermadec, Perú-Chile
+  g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = TINTA; g.font = 'bold 54px Arial, Helvetica, sans-serif'; g.fillText('PACIFIC OCEAN', 600, 300);
+  g.font = 'bold 40px Arial, Helvetica, sans-serif'; g.textAlign = 'left'; g.fillText('MARIANA', 412, 400); g.fillText('TRENCH', 412, 444);
+  g.strokeStyle = 'rgba(43,36,32,0.8)'; g.lineWidth = 8; g.strokeRect(40, 40, w - 80, h - 80); g.lineWidth = 3; g.strokeRect(56, 56, w - 112, h - 112);
+  if (punto !== false) { const [px, py] = punto || [380, 402]; g.fillStyle = '#F2C14E'; g.strokeStyle = TINTA; g.lineWidth = 7; g.beginPath(); g.arc(px, py, 20, 0, 7); g.fill(); g.stroke(); } }
 function dibujaMancha(g, w) { const u = w / 512; g.save(); g.lineJoin = g.lineCap = 'round'; const aro = (k, rell) => { g.beginPath(); for (let i = 0; i <= 40; i++) { const t = i / 40 * 2 * Math.PI, r = 225 * k * u * (1 + 0.09 * Math.sin(3 * t + k * 4) + 0.05 * Math.sin(5 * t)), x = 256 * u + r * Math.cos(t), y = 256 * u + r * 0.86 * Math.sin(t); i ? g.lineTo(x, y) : g.moveTo(x, y); } g.closePath(); if (rell) { g.fillStyle = rell; g.fill(); } g.stroke(); };
   g.strokeStyle = '#2B2420'; g.lineWidth = 9 * u; aro(1, 'rgba(43,110,140,0.34)'); g.lineWidth = 6 * u; aro(0.72, 'rgba(43,110,140,0.3)'); aro(0.44, 'rgba(20,60,90,0.45)'); g.fillStyle = '#D9583B'; g.beginPath(); g.arc(256 * u, 256 * u, 20 * u, 0, 7); g.fill(); g.stroke(); g.restore(); }
 // el lápiz de la firma, acostado con la punta a la derecha
@@ -523,7 +591,7 @@ export const TOMAS = {
 // ---------------------------------------------------------------- lo que nadie escribió (PIEZA.omisiones: false lo apaga)
 // Transiciones: cada pose escrita con `ps` llega en su fotograma; antes se sostiene la pose anterior EN EL TIEMPO hasta que empieza la transición.
 function transiciones(c) { for (const q in c.G) { const t = c.G[q].pose, d = new Map(c.trans.filter(x => x[0] === q).map(x => [x[1], x[2]])), o = t.map((k, i) => [k, i]).sort((x, y) => x[0][0] - y[0][0] || x[1] - y[1]).map(x => x[0]), out = [];
-  for (const k of o) { const p = out.at(-1), n = d.get(k); if (n != null && p && k[0] - n > p[0]) out.push([k[0] - n, p[1]]); out.push(k); } t.length = 0; t.push(...out); } }
+  for (const k of o) { const p = out.at(-1), n = d.get(k); if (n != null && p && k[0] - n > p[0]) out.push([k[0] - n, p[1]]); out.push(k); } t.length = 0; t.push(...out.filter((k, i) => !(out[i + 1] && out[i + 1][0] === k[0]))); } }          // dos poses en el mismo fotograma: queda la última (la de colocar y la del guion en f0 daban un salto en f1)
 // Achatarse: las poses que caen en el intervalo pasan a su versión aplastada (`apl`), con 10 fotogramas de entrada y de salida.
 function achatar(c) { for (const a of c.achatados) { const t = c.G[a.q].pose; t.sort((x, y) => x[0] - y[0]); const memo = new Map(), ap = z => { if (!memo.has(z)) { const n = { ...z, apl: a.apl }; memo.set(z, n); if (c.modoEspera.has(z)) c.modoEspera.set(n, c.modoEspera.get(z)); } return memo.get(z); }, en = f => t.filter(k => k[0] <= f).at(-1)[1];
   const p0 = en(a.f0), p1 = en(a.f1 - 10); for (const k of t) if (k[0] > a.f0 && k[0] < a.f1) k[1] = ap(k[1]);
@@ -570,6 +638,7 @@ export async function interpretar(m, PIEZA, { banco2, cargarBanco, cargarImagen,
   for (const l of c.LAM.sort((x, y) => x.capa - y.capa)) B.lamina({ nombre: l.nombre, imagen: l.imagen, tipo: l.o.tipo || 'dibujado', z: l.o.z ?? -2.4, mascara: l.o.mascara ?? 0.6, pos: f => { const k = kf(l.claves, f, l.o.lin) || l.claves[0]; return [k[1], k[2]]; }, tam: f => { const k = kf(l.claves, f, l.o.lin); return k ? k[3] : 0; } });
   for (const q in G) { G[q].cara.sort((x, y) => x[0] - y[0]); G[q].mira.sort((x, y) => x[0] - y[0]); }
   for (const q in G) G[q].pose.sort((x, y) => x[0] - y[0]);          // estable: lo que agregan el descenso y las omisiones entra en su sitio
+  for (const q in G) for (const t of Object.values(G[q])) if (Array.isArray(t) && t.length > 1 && Array.isArray(t[0])) { const n = t.filter((k, i) => !(t[i + 1] && t[i + 1][0] === k[0] && i + 1 < t.length)); if (n.length < t.length) { t.length = 0; t.push(...n); } }          // dos claves en el mismo fotograma: queda la última (la de colocar y la del guion en f0 daban un salto en f1)
   const GU = B.cerrar(PIEZA.N, PIEZA.caras || []), cc = GU.cadaCuadro;
   if (c.HOOK.length || c.CADA.length) { c.HOOK.sort((x, y) => x[0] - y[0]); GU.cadaCuadro = (S_, dS, f) => { cc(S_, dS, f); for (const h of c.HOOK) if (h[0] === f) h[1](); for (const fn of c.CADA) fn(f); }; }
   return GU;

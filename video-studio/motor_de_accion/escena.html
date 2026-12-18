@@ -49,6 +49,9 @@ function pista(claves, S) {
   return claves[claves.length - 1][1];
 }
 function escalon(claves, S) { let v = claves[0][1]; for (const c of claves) if (S >= c[0]) v = c[1]; return v; }
+// mira con giro: una clave marcada 'giro' (verbo mirar) pasa de un lado al otro en 10 fotogramas, sin el salto de cabeza de un fotograma (océano g2, 2026-12-18)
+function miraGiro(claves, S) { let v = claves[0][1], k = null, de = v; for (const c of claves) if (S >= c[0]) { if (c[2] === 'giro' && c[1] !== v) { k = c[0]; de = v; } else if (c[1] !== v) k = null; v = c[1]; }
+  if (k == null || S >= k + 10) return v; const m = de + (v - de) * (S - k + 1) / 10; return Math.abs(m) < 0.35 ? 0.35 * Math.sign(S - k < 5 ? de : v) : m; }
 
 // ---------------------------------------------------------------- poses (grados desde la vertical hacia abajo; + = hacia donde mira)
 const P = {
@@ -443,7 +446,7 @@ function actualizar(dS) {
   camara.updateMatrixWorld(); _der.setFromMatrixColumn(camara.matrixWorld, 0);
   const fila = { f: cuadroN };
   for (const [p, g] of [[tin, G.tin], [tan, G.tan], [duda, G.duda]]) {
-    const pos = pista(g.pos, S), esc = pista(g.escala, S); let pose = pista(g.pose, GU.sosten ? GU.sosten(p.id, S) : S), mira = escalon(g.mira, S);
+    const pos = pista(g.pos, S), esc = pista(g.escala, S); let pose = pista(g.pose, GU.sosten ? GU.sosten(p.id, S) : S), mira = miraGiro(g.mira, S);
     const cara = p.id === 'duda' ? `duda_${Math.floor(cuadroN / 3) % 4}` : `${p.id}_${escalon(g.cara, S)}`;
     const antes = p.ultimaPos || pos, dt = GU.porFotogramas ? 1 / FPS : Math.max(dS, 1e-4), rapidez = Math.hypot(pos[0] - antes[0], pos[1] - antes[1], pos[2] - antes[2]) / dt;
     // locomoción: el guion marca los tramos (`modo`: corre, corre_arma, camina) y el ciclo avanza con la distancia recorrida

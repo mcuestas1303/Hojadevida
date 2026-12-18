@@ -17,7 +17,7 @@ pedidos del canal dibujados (`control_de_pedidos.py`: que el guion dibuje cada p
 sonido callado de la mezcla (`05_audio/medidas_audio.json`).
 Todo fallo que una firma o el dueño encuentren y que un programa pueda ver se agrega aquí antes de corregir la pieza.
 """
-import json, pathlib, subprocess, sys
+import re, json, pathlib, subprocess, sys
 
 def main():
     if len(sys.argv) < 3: sys.exit(__doc__)
@@ -44,8 +44,10 @@ def main():
     rec = pdir / 'receta.json'
     if rec.exists() and (aqui / 'cruzar_orden.py').exists():
         texto = rec.read_text(encoding='utf-8'); orden = None
+        cod = (re.search(r'"codigo"\s*:\s*"([^"]+)"', texto) or [None, None])[1]          # con código propio se cruza solo la orden de ese código: la receta del océano nombra TIN-EN-L-001 al pasar y tomaba la orden del piloto (2026-12-18)
         for c in sorted((aqui.parent / 'comercial').glob('*.cruce.json')):          # la orden cuyo código nombra la receta
-            if (json.load(open(c, encoding='utf-8')).get('codigo') or 'sin-codigo') in texto: orden = c
+            k = json.load(open(c, encoding='utf-8')).get('codigo') or 'sin-codigo'
+            if (k == cod) if cod else (k in texto): orden = c
         if orden:
             orden_args = [sys.executable, str(aqui / 'cruzar_orden.py'), str(orden), '--receta', str(rec)] + (['--forma', str(pdir / 'forma.json')] if (pdir / 'forma.json').exists() else [])
             r = subprocess.run(orden_args, capture_output=True, text=True, encoding='utf-8', errors='replace')

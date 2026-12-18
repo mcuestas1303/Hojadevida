@@ -1,150 +1,146 @@
 {
- "nota": "Tiempos REALES de la toma del texto final v2.1 (2874249): duración de cada línea medida en tiempos_de_toma.json; pausas entre líneas, las escritas en receta.json (f_voz y dura_f). Sin recortes.",
+ "nota": "Guion 2 (649090c), toma g2 + línea 3 regrabada. f0 de cada línea en la pieza de 3620 fotogramas (2026-12-17). Recortada a 3505 fotogramas (≈116.8 s) por el tope de 117 s del Motor: esperas al arranque de los tramos 4 a 8; el plano final queda entero (207) porque la firma del lápiz va de f150 a f204.",
  "fps": 30,
  "lineas": [
   {
    "n": 1,
    "quien": "tin",
    "f0": 14,
-   "f1": 111,
-   "texto": "How deep can the ocean be? I can see the bottom from here!",
-   "pausa_antes_f": null,
-   "tramo": 1
+   "f1": 96,
+   "texto": "How deep can the ocean be? I can see the bottom from here!"
   },
   {
    "n": 2,
    "quien": "tan",
    "f0": 177,
-   "f1": 323,
-   "texto": "My pencil! I was mapping the seafloor with that, Tin.",
-   "pausa_antes_f": 66,
-   "tramo": 2
+   "f1": 289,
+   "texto": "My pencil! I was mapping the seafloor with that, Tin."
   },
   {
    "n": 3,
    "quien": "tin",
-   "f0": 403,
-   "f1": 526,
-   "texto": "It's getting dark. So this is the bottom, right?",
-   "pausa_antes_f": 80,
-   "tramo": 3
+   "f0": 340,
+   "f1": 485,
+   "texto": "It's getting dark. So this is the Hades zone, right?"
   },
   {
    "n": 4,
    "quien": "tan",
-   "f0": 540,
-   "f1": 650,
-   "texto": "That's just where the sunlight fades. Less than two percent of the way.",
-   "pausa_antes_f": 14,
-   "tramo": 3
+   "f0": 520,
+   "f1": 669,
+   "texto": "Not even close! That's just where the sunlight fades. Less than two percent of the way."
   },
   {
    "n": 5,
    "quien": "tin",
-   "f0": 725,
-   "f1": 825,
-   "texto": "I lost it! It's pitch black down here.",
-   "pausa_antes_f": 75,
-   "tramo": 4
+   "f0": 715,
+   "f1": 787,
+   "texto": "I lost it! It's pitch black down here."
   },
   {
    "n": 6,
    "quien": "tan",
-   "f0": 843,
-   "f1": 968,
-   "texto": "No sunlight ever reaches this deep. Lucky I drew a lantern.",
-   "pausa_antes_f": 18,
-   "tramo": 4
+   "f0": 833,
+   "f1": 976,
+   "texto": "No sunlight reaches this deep, so no plants grow. Lucky I drew a lantern."
   },
   {
    "n": 7,
    "quien": "tin",
-   "f0": 1044,
-   "f1": 1123,
-   "texto": "Why does it feel like the whole ocean is sitting on me?",
-   "pausa_antes_f": 76,
-   "tramo": 5
+   "f0": 1045,
+   "f1": 1139,
+   "texto": "Why is the lantern shrinking? I barely even touched it!"
   },
   {
    "n": 8,
    "quien": "tan",
-   "f0": 1137,
-   "f1": 1269,
-   "texto": "Because it is. It presses about four hundred times harder than air.",
-   "pausa_antes_f": 14,
-   "tramo": 5
+   "f0": 1151,
+   "f1": 1342,
+   "texto": "The ocean's sitting on it, about four hundred times harder than air. Without a submarine, nobody survives that."
   },
   {
    "n": 9,
    "quien": "tan",
-   "f0": 1354,
-   "f1": 1460,
-   "texto": "This zone is named after Hades. Of course it fell in here.",
-   "pausa_antes_f": 85,
-   "tramo": 6
+   "f0": 1370,
+   "f1": 1501,
+   "texto": "This is the Hades zone: the deepest trenches, mostly in the Pacific."
   },
   {
    "n": 10,
    "quien": "tin",
-   "f0": 1480,
-   "f1": 1589,
-   "texto": "And we're barely past halfway. I'm done guessing.",
-   "pausa_antes_f": 20,
-   "tramo": 6
+   "f0": 1575,
+   "f1": 1639,
+   "texto": "Something with ears just swam off with our lantern!"
   },
   {
    "n": 11,
-   "quien": "tin",
-   "f0": 1805,
-   "f1": 1896,
-   "texto": "There! Standing straight up, at the very bottom!",
-   "pausa_antes_f": 216,
-   "tramo": 7
+   "quien": "tan",
+   "f0": 1655,
+   "f1": 1764,
+   "texto": "A dumbo octopus! Even here, something calls it home."
   },
   {
    "n": 12,
-   "quien": "tan",
-   "f0": 1908,
-   "f1": 2167,
-   "texto": "It found the deepest point ever measured. Almost eleven kilometers, about two hours on foot, straight down.",
-   "pausa_antes_f": 12,
-   "tramo": 7
+   "quien": "tin",
+   "f0": 1782,
+   "f1": 1877,
+   "texto": "And we're barely past halfway. I'm done guessing."
   },
   {
    "n": 13,
-   "quien": "tin",
-   "f0": 2232,
-   "f1": 2294,
-   "texto": "That's all we can see? One little spot?",
-   "pausa_antes_f": 65,
-   "tramo": 8
+   "quien": "tan",
+   "f0": 1915,
+   "f1": 2041,
+   "texto": "Look, a snailfish. No fish has ever been filmed deeper."
   },
   {
    "n": 14,
-   "quien": "tan",
-   "f0": 2314,
-   "f1": 2463,
-   "texto": "One spot. Less than a third of the seafloor has ever been mapped in detail.",
-   "pausa_antes_f": 20,
-   "tramo": 8
+   "quien": "tin",
+   "f0": 2127,
+   "f1": 2188,
+   "texto": "There! Standing straight up, at the very bottom!"
   },
   {
    "n": 15,
    "quien": "tan",
-   "f0": 2603,
-   "f1": 2730,
-   "texto": "Subscribe. There's a whole lot of map left to draw.",
-   "pausa_antes_f": 140,
-   "tramo": 9
+   "f0": 2200,
+   "f1": 2391,
+   "texto": "The Challenger Deep. Almost eleven kilometers, about two hours on foot, straight down."
   },
   {
    "n": 16,
    "quien": "tin",
-   "f0": 2820,
-   "f1": 2909,
-   "texto": "Okay. I can see the top of it from here.",
-   "pausa_antes_f": 90,
-   "tramo": 10
+   "f0": 2425,
+   "f1": 2532,
+   "texto": "Wait, your map says Mariana Trench. So is this the Hades?"
+  },
+  {
+   "n": 17,
+   "quien": "tan",
+   "f0": 2545,
+   "f1": 2677,
+   "texto": "Both! The Mariana Trench is part of the Hades, and this is its deepest spot."
+  },
+  {
+   "n": 18,
+   "quien": "tan",
+   "f0": 2825,
+   "f1": 2959,
+   "texto": "One spot. Less than a third of the seafloor has ever been mapped in detail."
+  },
+  {
+   "n": 19,
+   "quien": "tan",
+   "f0": 3111,
+   "f1": 3266,
+   "texto": "Subscribe. There's a whole lot of map left to draw."
+  },
+  {
+   "n": 20,
+   "quien": "tin",
+   "f0": 3328,
+   "f1": 3402,
+   "texto": "Okay. I can see the top of it from here."
   }
  ]
 }

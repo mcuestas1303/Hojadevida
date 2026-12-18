@@ -11,7 +11,7 @@ Lee del proyecto `05_audio/toma_voz.wav`, `tiempos_de_toma.json` (dónde está c
 
 La carpeta del render trae `fotogramas/f_NNNN.jpg` (numerados desde 0 dentro del tramo) y `eventos.json`.
 """
-import json, subprocess, sys, textwrap, wave
+import json, re, subprocess, sys, textwrap, wave
 from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
@@ -30,6 +30,21 @@ def parejos(t, tope=52):
     return "\n".join(next(w for w in (textwrap.wrap(t, a) for a in range(10, tope + 1)) if len(w) <= n))
 
 
+def pantallas(t, f0, f1):
+    """Un subtítulo que no cabe en dos renglones se parte en pantallas seguidas donde termina una oración, sin cambiar palabras;
+    cada pantalla dura lo que le toca por su largo (Motor, 2026-12-17: tres renglones de una vez son demasiado en un teléfono)."""
+    if len(parejos(t).splitlines()) <= 2: return [(f0, f1, t)]
+    o = [x for x in re.split(r"(?<=[.!?…])\s+", t) if x]; P = []
+    for x in o:
+        if P and len(parejos(P[-1] + " " + x).splitlines()) <= 2: P[-1] += " " + x
+        else: P.append(x)
+    if len(P) == 1: return [(f0, f1, t)]
+    L = sum(len(x) for x in P); r, a = [], f0
+    for i, x in enumerate(P):
+        b = f1 if i == len(P) - 1 else a + round((f1 - f0) * len(x) / L); r.append((a, b, x)); a = b + 1
+    return r
+
+
 def main():
     proy = Path(sys.argv[1]) if Path(sys.argv[1]).is_dir() else AQUI.parent / "proyectos" / sys.argv[1]
     car, f0, sal = Path(sys.argv[2]), int(sys.argv[3]), Path(sys.argv[4])
@@ -43,7 +58,7 @@ def main():
     for p in fotos:
         k = int(p.stem[2:]) + f0; im = Image.open(p).convert("RGB"); l = next((x for x in pieza if x["f0"] <= k <= x["f1"]), None)
         if l:
-            t = parejos(sub[l["n"]]); d = ImageDraw.Draw(im); W, H = im.size
+            t = parejos(next(x for a, b, x in pantallas(sub[l["n"]], l["f0"], l["f1"]) if a <= k <= b)); d = ImageDraw.Draw(im); W, H = im.size
             b = d.multiline_textbbox((0, 0), t, font=F, align="center", spacing=8)
             an = b[2] - b[0]; d.multiline_text((pos[0] - an // 2, pos[1]) if pos else ((W - an) // 2, H - (b[3] - b[1]) - 70), t, font=F, fill=(255, 255, 255), align="center", spacing=8, stroke_width=4, stroke_fill=(10, 14, 22))
         im.save(car / "sub" / p.name, quality=93)
