@@ -1,0 +1,177 @@
+{
+ "motor": "gemini-3.8-flash-tts",
+ "voces": {
+  "tan": "Kore",
+  "tin": "Puck"
+ },
+ "fecha": "2026-12-17 18:03",
+ "origen": "proyectos/2026-12-09_tin_y_tan_how_deep_is_the_ocean/02_prompt/partitura.json",
+ "archivo": "toma_voz_g2.wav",
+ "sha256": "a69bc5ddb0eebbd88ba14b507c204b8eba9da7d07f7f68ee533d50ee069ab9d8",
+ "duracion_s": 89.39,
+ "palabras_por_minuto": 154,
+ "hz": 24000,
+ "consumo": {
+  "total_tokens": 2536,
+  "total_input_tokens": 301,
+  "input_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 301
+   }
+  ],
+  "total_cached_tokens": 0,
+  "total_output_tokens": 2235,
+  "output_tokens_by_modality": [
+   {
+    "modality": "audio",
+    "tokens": 2235
+   }
+  ],
+  "total_tool_use_tokens": 0,
+  "total_thought_tokens": 0,
+  "initial_input_tokens": 301
+ },
+ "turnos": [
+  {
+   "n": 1,
+   "tramo": 1,
+   "quien": "tin",
+   "texto": "How deep can the ocean be? I can see the bottom from here!",
+   "estilo": "cocky, bright"
+  },
+  {
+   "n": 2,
+   "tramo": 2,
+   "quien": "tan",
+   "texto": "My pencil! I was mapping the seafloor with that, Tin.",
+   "estilo": "stunned, sharp"
+  },
+  {
+   "n": 3,
+   "tramo": 3,
+   "quien": "tin",
+   "texto": "It's getting dark. So this is the Hades zone, right?",
+   "estilo": "hopeful, breezy"
+  },
+  {
+   "n": 4,
+   "tramo": 3,
+   "quien": "tan",
+   "texto": "Not even close! That's just where the sunlight fades. Less than two percent of the way.",
+   "estilo": "bright, teasing"
+  },
+  {
+   "n": 5,
+   "tramo": 4,
+   "quien": "tin",
+   "texto": "I lost it! It's pitch black down here.",
+   "estilo": "hushed, spooked"
+  },
+  {
+   "n": 6,
+   "tramo": 4,
+   "quien": "tan",
+   "texto": "No sunlight reaches this deep, so no plants grow. Lucky I drew a lantern.",
+   "estilo": "lively, reassuring"
+  },
+  {
+   "n": 7,
+   "tramo": 5,
+   "quien": "tin",
+   "texto": "Why is the lantern shrinking? I barely even touched it!",
+   "estilo": "alarmed, comic"
+  },
+  {
+   "n": 8,
+   "tramo": 5,
+   "quien": "tan",
+   "texto": "The ocean's sitting on it, about four hundred times harder than air. Without a submarine, nobody survives that.",
+   "estilo": "energetic, matter-of-fact"
+  },
+  {
+   "n": 9,
+   "tramo": 6,
+   "quien": "tan",
+   "texto": "This is the Hades zone: the deepest trenches, mostly in the Pacific.",
+   "estilo": "eager, explaining"
+  },
+  {
+   "n": 10,
+   "tramo": 6,
+   "quien": "tin",
+   "texto": "Something with ears just swam off with our lantern!",
+   "estilo": "startled, delighted"
+  },
+  {
+   "n": 11,
+   "tramo": 6,
+   "quien": "tan",
+   "texto": "A dumbo octopus! Even here, something calls it home.",
+   "estilo": "amused, quick"
+  },
+  {
+   "n": 12,
+   "tramo": 6,
+   "quien": "tin",
+   "texto": "And we're barely past halfway. I'm done guessing.",
+   "estilo": "humbled, small"
+  },
+  {
+   "n": 13,
+   "tramo": 7,
+   "quien": "tan",
+   "texto": "Look, a snailfish. No fish has ever been filmed deeper.",
+   "estilo": "whispered, delighted"
+  },
+  {
+   "n": 14,
+   "tramo": 7,
+   "quien": "tin",
+   "texto": "There! Standing straight up, at the very bottom!",
+   "estilo": "breathless, thrilled"
+  },
+  {
+   "n": 15,
+   "tramo": 7,
+   "quien": "tan",
+   "texto": "The Challenger Deep. Almost eleven kilometers, about two hours on foot, straight down.",
+   "estilo": "whispered, awed"
+  },
+  {
+   "n": 16,
+   "tramo": 7,
+   "quien": "tin",
+   "texto": "Wait, your map says Mariana Trench. So is this the Hades?",
+   "estilo": "sharp, catching on"
+  },
+  {
+   "n": 17,
+   "tramo": 7,
+   "quien": "tan",
+   "texto": "Both! The Mariana Trench is part of the Hades, and this is its deepest spot.",
+   "estilo": "warm, lively"
+  },
+  {
+   "n": 18,
+   "tramo": 8,
+   "quien": "tan",
+   "texto": "One spot. Less than a third of the seafloor has ever been mapped in detail.",
+   "estilo": "curious, wondering"
+  },
+  {
+   "n": 19,
+   "tramo": 9,
+   "quien": "tan",
+   "texto": "Subscribe. There's a whole lot of map left to draw.",
+   "estilo": "warm, resolved"
+  },
+  {
+   "n": 20,
+   "tramo": 10,
+   "quien": "tin",
+   "texto": "Okay. I can see the top of it from here.",
+   "estilo": "dry, sheepish"
+  }
+ ]
+}

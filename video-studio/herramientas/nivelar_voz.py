@@ -5,7 +5,7 @@ Regla del dueño (2026-12-16): «cuando susurren no hay que bajar mucho el volum
 que la persona que esta viendo el video tenga que subir el volumen».
 
 Uso: python herramientas/nivelar_voz.py <voz.wav mono de 16 bits> <salida.wav> [--margen 2] [--medir]
-Parte la voz por silencios (≥ 0,25 s), mide cada frase y sube las que quedan a más de <margen> dB por debajo de la mediana
+Parte la voz por silencios (≥ 0,25 s), deja fuera los respiros y ruidos sueltos (menos de 0,45 s y 12 dB o más por debajo), mide cada frase y sube las que quedan a más de <margen> dB por debajo de la mediana
 hasta ese margen. Nunca baja ni cambia el timbre: el susurro sigue siendo susurro. Sube como mucho 18 dB por frase.
 Los tres armadores (`unir_tramos.py`, `armar_tramo.py`, `montar_toma.py`) la llaman solos con `lista(x, sr)` y se niegan a armar si
 una frase queda a más de 4 dB por debajo de la mediana: no hay que acordarse de nada.
@@ -17,6 +17,7 @@ import numpy as np
 
 TOPE_BAJA = 4.0            # dB por debajo de la mediana que ninguna frase de la pieza puede pasar
 SUBE_MAX = 18.0
+RUIDO = (0.45, 12.0)       # más corto que 0,45 s y 12 dB o más bajo la mediana: respiro o ruido, no frase (toma g2 del océano, 2026-12-17)
 
 
 def frases(x, sr):
@@ -33,6 +34,8 @@ def frases(x, sr):
             k += 1
         if j - i >= 5: fr.append((i * h, (j + 1) * h, float(10 * np.log10((10 ** (e[i:j + 1][voz[i:j + 1]] / 10)).mean()))))
         i = k
+    if fr:                                                    # fuera respiros y ruidos sueltos: no se suben ni frenan el armado
+        med = float(np.median([v for *_, v in fr])); fr = [f for f in fr if not ((f[1] - f[0]) / sr < RUIDO[0] and med - f[2] >= RUIDO[1])]
     return fr
 
 
