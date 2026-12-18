@@ -63,3 +63,7 @@ Cada parada quita una capa. En el fondo, una nota sola. Cuatro silencios de voz 
 ## 6. Continuidad
 
 Lo que se afirma y lo que no: `receta.json`. Sin criaturas, sin sumergible, sin naufragios, sin animales con nombre.
+
+## Guion 2 (aprobado por el dueño el 2026-12-17)
+
+Esta dirección conserva arriba el texto de la versión anterior. Lo que vale para producir es `partitura.json`, `voz_en.txt`, `subtitulos_es.txt` y `guion_v2_entrega.md`: 20 líneas; voz con energía y tres líneas bajas de misterio (5, 13 y 15); el Hades en el mapa; Hades y fosa de las Marianas; pulpo dumbo, pez caracol y anfípodos; sin trajes y sin efecto de la física en los cuerpos de Tin y Tan. Pendiente: reescribir esta dirección tramo por tramo.

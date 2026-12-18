@@ -1,16 +1,20 @@
-01 · ¿Qué tan hondo puede ser el océano? ¡Desde aquí veo el fondo!
+01 · ¿Qué tan hondo es el océano? ¡Desde aquí veo el fondo!
 02 · ¡Mi lápiz! Con eso estaba dibujando el mapa del fondo, Tin.
-03 · Está oscureciendo. Entonces este es el fondo, ¿verdad?
-04 · Aquí apenas se apaga la luz del sol. Menos del dos por ciento del camino.
-05 · ¡Lo perdí! Aquí abajo está negro del todo.
-06 · La luz del sol nunca llega hasta aquí. Qué suerte que dibujé un farol.
-07 · ¿Por qué siento que el océano entero se me sienta encima?
-08 · Porque es así. Aprieta unas cuatrocientas veces más que el aire.
-09 · Esta zona lleva el nombre de Hades. Claro que tenía que caer aquí.
-10 · Y apenas pasamos la mitad. Ya no adivino más.
-11 · ¡Ahí! ¡Parado derechito, en el fondo de todo!
-12 · Encontró el punto más hondo que se ha medido. Casi once kilómetros, unas dos horas a pie, derecho hacia abajo.
-13 · ¿Eso es todo lo que se ve? ¿Un solo puntito?
-14 · Un solo punto. Menos de un tercio del fondo del mar se ha cartografiado en detalle.
-15 · Suscríbete. Queda muchísimo mapa por dibujar.
-16 · Bueno. Desde aquí veo la parte de arriba.
+03 · Está oscureciendo. Esta es la zona Hades, ¿verdad?
+04 · ¡Ni cerca! Aquí apenas se apaga la luz del sol. Menos del dos por ciento del camino.
+05 · ¡Lo perdí! Aquí está todo negro.
+06 · Hasta aquí no llega el sol, así que no crecen plantas. Qué suerte que dibujé un farol.
+07 · ¿Por qué se achica el farol? ¡Si apenas lo toqué!
+08 · Tiene el océano encima: aprieta unas cuatrocientas veces más que el aire. Sin un submarino, nadie sobrevive.
+09 · Esta es la zona Hades: las fosas más hondas, casi todas en el Pacífico.
+10 · ¡Algo con orejas se llevó el farol!
+11 · ¡Un pulpo dumbo! Hasta aquí abajo vive alguien.
+12 · Y apenas pasamos la mitad. Ya no adivino más.
+13 · Mira, un pez caracol. Ningún pez se ha filmado más hondo.
+14 · ¡Ahí! ¡De pie, en el fondo!
+15 · El abismo Challenger. Casi once kilómetros, unas dos horas a pie, derecho hacia abajo.
+16 · Espera, tu mapa dice fosa de las Marianas. ¿Esto es el Hades?
+17 · ¡Las dos! La fosa de las Marianas es parte del Hades; este es su punto más hondo.
+18 · Un solo punto. Menos de un tercio del fondo del mar tiene mapa detallado.
+19 · Suscríbete. Queda muchísimo mapa por dibujar.
+20 · Bueno. Desde aquí veo la parte de arriba.

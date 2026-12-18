@@ -49,3 +49,7 @@ socios; todo debe girar en torno a lograr el objetivo a la mayor brevedad posibl
 | 8 | Subtítulos en español correctos y legibles en un celular | Edición | |
 | 9 | Firma del lápiz bumerán al abrir y al cerrar; el final empalma con el inicio | Continuidad | |
 | 10 | Dos neutros y un acento, medidos con `revisar_color.py` | Fotografía | |
+
+## Guion 2 (aprobado por el dueño el 2026-12-17)
+
+Esta ficha conserva arriba el texto de la versión anterior. Lo que vale para producir es `partitura.json`, `voz_en.txt`, `subtitulos_es.txt` y `guion_v2_entrega.md`: 20 líneas; voz con energía y tres líneas bajas de misterio (5, 13 y 15); el Hades en el mapa; Hades y fosa de las Marianas; pulpo dumbo, pez caracol y anfípodos; sin trajes y sin efecto de la física en los cuerpos de Tin y Tan. Pendiente: reescribir esta ficha tramo por tramo.

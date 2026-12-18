@@ -82,24 +82,34 @@
    "quien": "tin",
    "estilo": "cocky, bright",
    "en": "How deep can the ocean be? I can see the bottom from here!",
-   "es": "¿Qué tan hondo puede ser el océano? ¡Desde aquí veo el fondo!",
+   "es": "¿Qué tan hondo es el océano? ¡Desde aquí veo el fondo!",
    "palabras": 13,
    "f_voz": 14,
    "dura_f": 130,
-   "pausa_despues_f": null
+   "pausa_despues_f": null,
+   "toma_g2": {
+    "f0": 3,
+    "f1": 85,
+    "dura_s": 2.74
+   }
   },
   {
    "n": 2,
    "tramo": 2,
    "parada": "0 · superficie · 0 m",
    "quien": "tan",
-   "estilo": "flat, stunned",
+   "estilo": "stunned, sharp",
    "en": "My pencil! I was mapping the seafloor with that, Tin.",
    "es": "¡Mi lápiz! Con eso estaba dibujando el mapa del fondo, Tin.",
    "palabras": 10,
    "f_voz": 210,
    "dura_f": 100,
-   "pausa_despues_f": null
+   "pausa_despues_f": null,
+   "toma_g2": {
+    "f0": 110,
+    "f1": 222,
+    "dura_s": 3.74
+   }
   },
   {
    "n": 3,
@@ -107,93 +117,166 @@
    "parada": "1 · ≈ 200 m · se acaba la luz útil",
    "quien": "tin",
    "estilo": "hopeful, breezy",
-   "en": "It's getting dark. So this is the bottom, right?",
-   "es": "Está oscureciendo. Entonces este es el fondo, ¿verdad?",
-   "palabras": 9,
+   "en": "It's getting dark. So this is the Hades zone, right?",
+   "es": "Está oscureciendo. Esta es la zona Hades, ¿verdad?",
+   "palabras": 10,
    "f_voz": 390,
-   "dura_f": 90,
-   "pausa_despues_f": 14
+   "dura_f": 100,
+   "pausa_despues_f": null,
+   "toma_g2": {
+    "f0": 242,
+    "f1": 334,
+    "dura_s": 3.04
+   }
   },
   {
    "n": 4,
    "tramo": 3,
    "parada": "1 · ≈ 200 m · se acaba la luz útil",
    "quien": "tan",
-   "estilo": "dry, patient",
-   "en": "That's just where the sunlight fades. Less than two percent of the way.",
-   "es": "Aquí apenas se apaga la luz del sol. Menos del dos por ciento del camino.",
-   "palabras": 13,
-   "f_voz": 494,
-   "dura_f": 130,
-   "pausa_despues_f": null
+   "estilo": "bright, teasing",
+   "en": "Not even close! That's just where the sunlight fades. Less than two percent of the way.",
+   "es": "¡Ni cerca! Aquí apenas se apaga la luz del sol. Menos del dos por ciento del camino.",
+   "palabras": 16,
+   "f_voz": 504,
+   "dura_f": 160,
+   "pausa_despues_f": null,
+   "toma_g2": {
+    "f0": 348,
+    "f1": 497,
+    "dura_s": 4.98
+   }
   },
   {
    "n": 5,
    "tramo": 4,
    "parada": "2 · ≈ 1 000 m · oscuridad total y frío",
    "quien": "tin",
-   "estilo": "panicked whisper",
+   "estilo": "hushed, spooked",
    "en": "I lost it! It's pitch black down here.",
-   "es": "¡Lo perdí! Aquí abajo está negro del todo.",
+   "es": "¡Lo perdí! Aquí está todo negro.",
    "palabras": 8,
-   "f_voz": 699,
+   "f_voz": 739,
    "dura_f": 80,
-   "pausa_despues_f": 18
+   "pausa_despues_f": null,
+   "toma_g2": {
+    "f0": 518,
+    "f1": 590,
+    "dura_s": 2.4
+   },
+   "misterio": "la oscuridad total: el lápiz deja de verse"
   },
   {
    "n": 6,
    "tramo": 4,
    "parada": "2 · ≈ 1 000 m · oscuridad total y frío",
    "quien": "tan",
-   "estilo": "low, steady",
-   "en": "No sunlight ever reaches this deep. Lucky I drew a lantern.",
-   "es": "La luz del sol nunca llega hasta aquí. Qué suerte que dibujé un farol.",
-   "palabras": 11,
-   "f_voz": 797,
-   "dura_f": 110,
-   "pausa_despues_f": null
+   "estilo": "lively, reassuring",
+   "en": "No sunlight reaches this deep, so no plants grow. Lucky I drew a lantern.",
+   "es": "Hasta aquí no llega el sol, así que no crecen plantas. Qué suerte que dibujé un farol.",
+   "palabras": 14,
+   "f_voz": 833,
+   "dura_f": 140,
+   "pausa_despues_f": null,
+   "toma_g2": {
+    "f0": 604,
+    "f1": 748,
+    "dura_s": 4.78
+   }
   },
   {
    "n": 7,
    "tramo": 5,
    "parada": "3 · ≈ 4 000 m · empieza el abismo; presión",
    "quien": "tin",
-   "estilo": "strained, comic",
-   "en": "Why does it feel like the whole ocean is sitting on me?",
-   "es": "¿Por qué siento que el océano entero se me sienta encima?",
-   "palabras": 12,
-   "f_voz": 983,
-   "dura_f": 120,
-   "pausa_despues_f": 14
+   "estilo": "alarmed, comic",
+   "en": "Why is the lantern shrinking? I barely even touched it!",
+   "es": "¿Por qué se achica el farol? ¡Si apenas lo toqué!",
+   "palabras": 10,
+   "f_voz": 1049,
+   "dura_f": 100,
+   "pausa_despues_f": null,
+   "toma_g2": {
+    "f0": 767,
+    "f1": 861,
+    "dura_s": 3.12
+   }
   },
   {
    "n": 8,
    "tramo": 5,
    "parada": "3 · ≈ 4 000 m · empieza el abismo; presión",
    "quien": "tan",
-   "estilo": "squeezed, matter-of-fact",
-   "en": "Because it is. It presses about four hundred times harder than air.",
-   "es": "Porque es así. Aprieta unas cuatrocientas veces más que el aire.",
-   "palabras": 12,
-   "f_voz": 1117,
-   "dura_f": 120,
-   "pausa_despues_f": null
+   "estilo": "energetic, matter-of-fact",
+   "en": "The ocean's sitting on it, about four hundred times harder than air. Without a submarine, nobody survives that.",
+   "es": "Tiene el océano encima: aprieta unas cuatrocientas veces más que el aire. Sin un submarino, nadie sobrevive.",
+   "palabras": 18,
+   "f_voz": 1163,
+   "dura_f": 180,
+   "pausa_despues_f": null,
+   "toma_g2": {
+    "f0": 877,
+    "f1": 1067,
+    "dura_s": 6.36
+   }
   },
   {
    "n": 9,
    "tramo": 6,
    "parada": "4 · ≈ 6 000 m · zona hadal",
    "quien": "tan",
-   "estilo": "quiet, wry",
-   "en": "This zone is named after Hades. Of course it fell in here.",
-   "es": "Esta zona lleva el nombre de Hades. Claro que tenía que caer aquí.",
+   "estilo": "eager, explaining",
+   "en": "This is the Hades zone: the deepest trenches, mostly in the Pacific.",
+   "es": "Esta es la zona Hades: las fosas más hondas, casi todas en el Pacífico.",
    "palabras": 12,
-   "f_voz": 1322,
+   "f_voz": 1428,
    "dura_f": 120,
-   "pausa_despues_f": 20
+   "pausa_despues_f": null,
+   "toma_g2": {
+    "f0": 1090,
+    "f1": 1220,
+    "dura_s": 4.36
+   },
+   "nota_produccion": "el mapa entra y se lee antes de que Tan empiece a hablar, no a mitad de la frase"
   },
   {
    "n": 10,
+   "tramo": 6,
+   "parada": "4 · ≈ 6 000 m · zona hadal",
+   "quien": "tin",
+   "estilo": "startled, delighted",
+   "en": "Something with ears just swam off with our lantern!",
+   "es": "¡Algo con orejas se llevó el farol!",
+   "palabras": 9,
+   "f_voz": 1562,
+   "dura_f": 90,
+   "pausa_despues_f": null,
+   "toma_g2": {
+    "f0": 1243,
+    "f1": 1307,
+    "dura_s": 2.14
+   }
+  },
+  {
+   "n": 11,
+   "tramo": 6,
+   "parada": "4 · ≈ 6 000 m · zona hadal",
+   "quien": "tan",
+   "estilo": "amused, quick",
+   "en": "A dumbo octopus! Even here, something calls it home.",
+   "es": "¡Un pulpo dumbo! Hasta aquí abajo vive alguien.",
+   "palabras": 9,
+   "f_voz": 1666,
+   "dura_f": 90,
+   "pausa_despues_f": null,
+   "toma_g2": {
+    "f0": 1327,
+    "f1": 1436,
+    "dura_s": 3.62
+   }
+  },
+  {
+   "n": 12,
    "tramo": 6,
    "parada": "4 · ≈ 6 000 m · zona hadal",
    "quien": "tin",
@@ -201,64 +284,130 @@
    "en": "And we're barely past halfway. I'm done guessing.",
    "es": "Y apenas pasamos la mitad. Ya no adivino más.",
    "palabras": 8,
-   "f_voz": 1462,
+   "f_voz": 1770,
    "dura_f": 80,
-   "pausa_despues_f": null
+   "pausa_despues_f": null,
+   "toma_g2": {
+    "f0": 1459,
+    "f1": 1554,
+    "dura_s": 3.18
+   }
   },
   {
-   "n": 11,
+   "n": 13,
+   "tramo": 7,
+   "parada": "5 · ≈ 10 935 m · Abismo Challenger",
+   "quien": "tan",
+   "estilo": "whispered, delighted",
+   "en": "Look, a snailfish. No fish has ever been filmed deeper.",
+   "es": "Mira, un pez caracol. Ningún pez se ha filmado más hondo.",
+   "palabras": 10,
+   "f_voz": 1956,
+   "dura_f": 100,
+   "pausa_despues_f": null,
+   "toma_g2": {
+    "f0": 1574,
+    "f1": 1700,
+    "dura_s": 4.2
+   },
+   "misterio": "algo pálido los sigue en lo negro, más hondo que ningún otro pez filmado",
+   "nota_produccion": "el pez caracol aparece cuando el marcador de la regla ya pasó los ≈ 8 300 m; «filmed deeper» se refiere al pez, no al punto donde están"
+  },
+  {
+   "n": 14,
    "tramo": 7,
    "parada": "5 · ≈ 10 935 m · Abismo Challenger",
    "quien": "tin",
    "estilo": "breathless, thrilled",
    "en": "There! Standing straight up, at the very bottom!",
-   "es": "¡Ahí! ¡Parado derechito, en el fondo de todo!",
+   "es": "¡Ahí! ¡De pie, en el fondo!",
    "palabras": 8,
-   "f_voz": 1758,
+   "f_voz": 2130,
    "dura_f": 80,
-   "pausa_despues_f": 12
+   "pausa_despues_f": null,
+   "toma_g2": {
+    "f0": 1718,
+    "f1": 1779,
+    "dura_s": 2.02
+   }
   },
   {
-   "n": 12,
+   "n": 15,
    "tramo": 7,
    "parada": "5 · ≈ 10 935 m · Abismo Challenger",
    "quien": "tan",
    "estilo": "whispered, awed",
-   "en": "It found the deepest point ever measured. Almost eleven kilometers, about two hours on foot, straight down.",
-   "es": "Encontró el punto más hondo que se ha medido. Casi once kilómetros, unas dos horas a pie, derecho hacia abajo.",
-   "palabras": 17,
-   "f_voz": 1850,
-   "dura_f": 170,
-   "pausa_despues_f": null
+   "en": "The Challenger Deep. Almost eleven kilometers, about two hours on foot, straight down.",
+   "es": "El abismo Challenger. Casi once kilómetros, unas dos horas a pie, derecho hacia abajo.",
+   "palabras": 13,
+   "f_voz": 2224,
+   "dura_f": 130,
+   "pausa_despues_f": null,
+   "toma_g2": {
+    "f0": 1797,
+    "f1": 1988,
+    "dura_s": 6.38
+   },
+   "misterio": "el punto más hondo que se ha medido"
   },
   {
-   "n": 13,
-   "tramo": 8,
+   "n": 16,
+   "tramo": 7,
    "parada": "5 · ≈ 10 935 m · Abismo Challenger",
    "quien": "tin",
-   "estilo": "quiet, honest",
-   "en": "That's all we can see? One little spot?",
-   "es": "¿Eso es todo lo que se ve? ¿Un solo puntito?",
-   "palabras": 8,
-   "f_voz": 2085,
-   "dura_f": 80,
-   "pausa_despues_f": 20
+   "estilo": "sharp, catching on",
+   "en": "Wait, your map says Mariana Trench. So is this the Hades?",
+   "es": "Espera, tu mapa dice fosa de las Marianas. ¿Esto es el Hades?",
+   "palabras": 11,
+   "f_voz": 2368,
+   "dura_f": 110,
+   "pausa_despues_f": null,
+   "toma_g2": {
+    "f0": 2006,
+    "f1": 2113,
+    "dura_s": 3.56
+   },
+   "nota_produccion": "Tin lee él mismo el rótulo «Mariana Trench» en el mapa de Tan antes de hablar: lo descubre, no lo pregunta de la nada"
   },
   {
-   "n": 14,
+   "n": 17,
+   "tramo": 7,
+   "parada": "5 · ≈ 10 935 m · Abismo Challenger",
+   "quien": "tan",
+   "estilo": "warm, lively",
+   "en": "Both! The Mariana Trench is part of the Hades, and this is its deepest spot.",
+   "es": "¡Las dos! La fosa de las Marianas es parte del Hades; este es su punto más hondo.",
+   "palabras": 15,
+   "f_voz": 2492,
+   "dura_f": 150,
+   "pausa_despues_f": null,
+   "toma_g2": {
+    "f0": 2131,
+    "f1": 2263,
+    "dura_s": 4.4
+   }
+  },
+  {
+   "n": 18,
    "tramo": 8,
    "parada": "5 · ≈ 10 935 m · Abismo Challenger",
    "quien": "tan",
-   "estilo": "soft, wondering",
+   "estilo": "curious, wondering",
    "en": "One spot. Less than a third of the seafloor has ever been mapped in detail.",
-   "es": "Un solo punto. Menos de un tercio del fondo del mar se ha cartografiado en detalle.",
+   "es": "Un solo punto. Menos de un tercio del fondo del mar tiene mapa detallado.",
    "palabras": 15,
-   "f_voz": 2185,
+   "f_voz": 2707,
    "dura_f": 150,
-   "pausa_despues_f": null
+   "pausa_despues_f": null,
+   "toma_g2": {
+    "f0": 2283,
+    "f1": 2417,
+    "dura_s": 4.46
+   },
+   "nota_produccion": "antes de la línea, Tin mira la hoja casi en blanco y la da vuelta buscando más: su pregunta va en el gesto"
   },
   {
-   "n": 15,
+   "n": 19,
    "tramo": 9,
    "parada": "5 · ≈ 10 935 m · Abismo Challenger",
    "quien": "tan",
@@ -266,12 +415,17 @@
    "en": "Subscribe. There's a whole lot of map left to draw.",
    "es": "Suscríbete. Queda muchísimo mapa por dibujar.",
    "palabras": 10,
-   "f_voz": 2475,
+   "f_voz": 2997,
    "dura_f": 100,
-   "pausa_despues_f": null
+   "pausa_despues_f": null,
+   "toma_g2": {
+    "f0": 2437,
+    "f1": 2592,
+    "dura_s": 5.18
+   }
   },
   {
-   "n": 16,
+   "n": 20,
    "tramo": 10,
    "parada": "6 · cierre · otra vez arriba",
    "quien": "tin",
@@ -279,9 +433,14 @@
    "en": "Okay. I can see the top of it from here.",
    "es": "Bueno. Desde aquí veo la parte de arriba.",
    "palabras": 10,
-   "f_voz": 2665,
+   "f_voz": 3187,
    "dura_f": 100,
-   "pausa_despues_f": null
+   "pausa_despues_f": null,
+   "toma_g2": {
+    "f0": 2607,
+    "f1": 2681,
+    "dura_s": 2.48
+   }
   }
  ],
  "paradas": [
@@ -328,37 +487,41 @@
    "tramo": 6,
    "lineas": [
     9,
-    10
-   ]
-  },
-  {
-   "parada": "5 · ≈ 10 935 m · Abismo Challenger",
-   "tramo": 7,
-   "lineas": [
+    10,
     11,
     12
    ]
   },
   {
    "parada": "5 · ≈ 10 935 m · Abismo Challenger",
-   "tramo": 8,
+   "tramo": 7,
    "lineas": [
     13,
-    14
+    14,
+    15,
+    16,
+    17
+   ]
+  },
+  {
+   "parada": "5 · ≈ 10 935 m · Abismo Challenger",
+   "tramo": 8,
+   "lineas": [
+    18
    ]
   },
   {
    "parada": "5 · ≈ 10 935 m · Abismo Challenger",
    "tramo": 9,
    "lineas": [
-    15
+    19
    ]
   },
   {
    "parada": "6 · cierre · otra vez arriba",
    "tramo": 10,
    "lineas": [
-    16
+    20
    ]
   }
  ],
@@ -978,5 +1141,20 @@
   "medir el título",
   "asignar código a los recortes",
   "segunda fuente si se quiere decir «pocos grados de congelarse» como «frío de refrigerador»"
- ]
+ ],
+ "guion_2": {
+  "estado": "aprobado por el dueño el 2026-12-17 sobre 649090c",
+  "toma": "05_audio/toma_voz_g2.wav (tiempos en tiempos_de_toma_g2.json)",
+  "nota": "f_voz y dura_f siguen siendo los estimados de la partitura; lo medido de cada línea va en toma_g2. Los tramos 6 y 7 se parten en producción (6a, 6b; 7a, 7b, 7c). Sin actualizar en esta receta: guion_por_acciones, tramos, piezas y texto_en_pantalla, que siguen en la versión anterior.",
+  "reglas": [
+   "aspecto de base, sin traje ni protección",
+   "las leyes físicas no afectan los cuerpos de Tin y Tan: el efecto va en el objeto y el entorno",
+   "una sola cifra protagonista: ≈ 10,935 m"
+  ],
+  "pronunciacion": {
+   "Hades": "HAY-deez (dos sílabas, acento en la primera; no «jeids» ni «ja-des»)",
+   "Mariana": "mair-ee-AN-uh",
+   "Challenger": "CHAL-in-jer"
+  }
+ }
 }

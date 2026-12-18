@@ -1,0 +1,982 @@
+{
+ "nota": "Hoja ejecutable del paquete del Generador para TIN-EN-L-002. Versión 2, TEXTO FINAL (2.1: línea 16 en el paso 8): historia sobre el círculo de ocho pasos. Va por parada y por paso: los fotogramas son estimados y los fija la toma nueva. Las acciones las escribe Producción, ancladas a los números de línea de «voz». No trae coordenadas.",
+ "ficha": {
+  "codigo": "TIN-EN-L-002",
+  "version": 2,
+  "texto": "final (método 1, paso G11): versión 2.1, el paso 8 lleva la línea 16 de Tin; cerrado por el Motor",
+  "titulo": "How Deep Is the Ocean, Really?",
+  "titulo_estado": "provisional: lo mide el Motor",
+  "pregunta": "how deep is the ocean",
+  "pregunta_abierta": "How deep can the ocean be?",
+  "formato": "16:9, 1920x1080, 30 f/s",
+  "duracion_s": [
+   80,
+   105
+  ],
+  "duracion_f": 2842,
+  "forma_de_contar": {
+   "esta_pieza": "el viaje (descenso continuo) ordenado por el círculo de ocho pasos, con remate de documental abierto",
+   "video_anterior": "piloto TIN-EN-L-001: suspenso"
+  },
+  "orden": "comercial/2026-12-09_orden_video_oceano_profundo.md (v2.1, secciones 10 y 11)",
+  "hechos": "comercial/2026-12-09_hechos_oceano_profundo.md",
+  "voces": {
+   "tin": "Puck",
+   "tan": "Kore"
+  },
+  "voz_pedido": "guion_entero",
+  "voz_pedido_nota": "Las 16 líneas en un solo pedido, los dos personajes juntos y en orden, cada una con su estilo. TEXTO FINAL. La toma nueva necesita el sí del dueño y la pide el Motor. Las voces (Puck y Kore) ya las aprobó el dueño. La toma no se recorta al ras ni se reordena.",
+  "creditos": 0
+ },
+ "comun": {
+  "entorno": "océano: de la superficie al fondo en un descenso continuo; desde el doblez (tramo 8), cuaderno dibujado; el tramo 10 vuelve a la superficie, en cuaderno",
+  "tono_de_apertura_y_cierre": "#F3E9D2 plano, sin borde, textura, rayas ni margen",
+  "color": {
+   "neutro_oscuro": "#06121F (agua profunda; el azul de superficie es este mismo tono aclarado y se apaga hasta él)",
+   "neutro_claro": "#F3E9D2 (tinta clara, regla y hoja)",
+   "acento": "#FFC83D (la luz del farol dibujado: lo único cálido bajo los mil metros)",
+   "por_que": "dos neutros y un acento: el acento es lo que ellos llevan, y se ve más chico cuanto más oscuro es todo; así el color cuenta la profundidad. Hipótesis: lo mide Producción con revisar_color.py"
+  },
+  "subtitulos": "español, quemados; traducen la voz línea por línea; las cantidades van con letras; los .srt no se suben",
+  "regla_de_profundidad": {
+   "donde": "a la derecha, todo el video, también en el cuaderno",
+   "escala": "lineal de 0 a ≈ 10 935 m; nunca logarítmica ni estirada",
+   "zona_con_luz_pct": 1.8,
+   "marcador": "un punto que muestra dónde van Tin y Tan y, desde el tramo 2, el lápiz como segundo marcador, siempre más abajo hasta el tramo 7",
+   "marcas": [
+    "0 m",
+    "≈ 200 m",
+    "≈ 1,000 m",
+    "≈ 4,000 m",
+    "≈ 6,000 m",
+    "≈ 10,935 m"
+   ],
+   "rotulos": [
+    "Abyss",
+    "Hadal",
+    "Challenger Deep"
+   ],
+   "fondo": "dibujado desde el primer segundo, sin cifra hasta llegar"
+  },
+  "sin_sustos": "ninguna criatura; siluetas lejanas sin nombre solo si el Creador ya las tiene; ningún sobresalto de imagen ni de sonido; el negro llega dentro del plano",
+  "cruce": {
+   "tramo": 8,
+   "despues_de_linea": 14,
+   "como": "doblez de la hoja de derecha a izquierda, sin luz ni destello; del mundo real con cartón al cuaderno dibujado ya aprobado en el piloto"
+  }
+ },
+ "elenco": {
+  "tan": {
+   "nota": "dibuja su mapa; pierde el lápiz por el codazo de Tin (tramo 2); despega de su hoja el farol ya dibujado (4); recoge el lápiz (7), dibuja y dobla la hoja (8) y lanza el lápiz (9). Dice la única invitación a suscribirse"
+  },
+  "tin": {
+   "nota": "presume que ve el fondo (1), tumba el lápiz sin agarrarlo (2), apuesta una vez más (3), lo pierde de vista (4), siente el peso (5), deja de adivinar (6), lo encuentra (7) y en el tramo 10 dice, seco, lo único que sí ve desde ahí (línea 16). El lápiz nunca pasa por su mano"
+  },
+  "nadie_mas": "sin rival y sin secundarios (orden, sección 2)"
+ },
+ "voz": [
+  {
+   "n": 1,
+   "tramo": 1,
+   "parada": "0 · superficie · 0 m",
+   "quien": "tin",
+   "estilo": "cocky, bright",
+   "en": "How deep can the ocean be? I can see the bottom from here!",
+   "es": "¿Qué tan hondo puede ser el océano? ¡Desde aquí veo el fondo!",
+   "palabras": 13,
+   "f_voz": 14,
+   "dura_f": 130,
+   "pausa_despues_f": null
+  },
+  {
+   "n": 2,
+   "tramo": 2,
+   "parada": "0 · superficie · 0 m",
+   "quien": "tan",
+   "estilo": "flat, stunned",
+   "en": "My pencil! I was mapping the seafloor with that, Tin.",
+   "es": "¡Mi lápiz! Con eso estaba dibujando el mapa del fondo, Tin.",
+   "palabras": 10,
+   "f_voz": 210,
+   "dura_f": 100,
+   "pausa_despues_f": null
+  },
+  {
+   "n": 3,
+   "tramo": 3,
+   "parada": "1 · ≈ 200 m · se acaba la luz útil",
+   "quien": "tin",
+   "estilo": "hopeful, breezy",
+   "en": "It's getting dark. So this is the bottom, right?",
+   "es": "Está oscureciendo. Entonces este es el fondo, ¿verdad?",
+   "palabras": 9,
+   "f_voz": 390,
+   "dura_f": 90,
+   "pausa_despues_f": 14
+  },
+  {
+   "n": 4,
+   "tramo": 3,
+   "parada": "1 · ≈ 200 m · se acaba la luz útil",
+   "quien": "tan",
+   "estilo": "dry, patient",
+   "en": "That's just where the sunlight fades. Less than two percent of the way.",
+   "es": "Aquí apenas se apaga la luz del sol. Menos del dos por ciento del camino.",
+   "palabras": 13,
+   "f_voz": 494,
+   "dura_f": 130,
+   "pausa_despues_f": null
+  },
+  {
+   "n": 5,
+   "tramo": 4,
+   "parada": "2 · ≈ 1 000 m · oscuridad total y frío",
+   "quien": "tin",
+   "estilo": "panicked whisper",
+   "en": "I lost it! It's pitch black down here.",
+   "es": "¡Lo perdí! Aquí abajo está negro del todo.",
+   "palabras": 8,
+   "f_voz": 699,
+   "dura_f": 80,
+   "pausa_despues_f": 18
+  },
+  {
+   "n": 6,
+   "tramo": 4,
+   "parada": "2 · ≈ 1 000 m · oscuridad total y frío",
+   "quien": "tan",
+   "estilo": "low, steady",
+   "en": "No sunlight ever reaches this deep. Lucky I drew a lantern.",
+   "es": "La luz del sol nunca llega hasta aquí. Qué suerte que dibujé un farol.",
+   "palabras": 11,
+   "f_voz": 797,
+   "dura_f": 110,
+   "pausa_despues_f": null
+  },
+  {
+   "n": 7,
+   "tramo": 5,
+   "parada": "3 · ≈ 4 000 m · empieza el abismo; presión",
+   "quien": "tin",
+   "estilo": "strained, comic",
+   "en": "Why does it feel like the whole ocean is sitting on me?",
+   "es": "¿Por qué siento que el océano entero se me sienta encima?",
+   "palabras": 12,
+   "f_voz": 983,
+   "dura_f": 120,
+   "pausa_despues_f": 14
+  },
+  {
+   "n": 8,
+   "tramo": 5,
+   "parada": "3 · ≈ 4 000 m · empieza el abismo; presión",
+   "quien": "tan",
+   "estilo": "squeezed, matter-of-fact",
+   "en": "Because it is. It presses about four hundred times harder than air.",
+   "es": "Porque es así. Aprieta unas cuatrocientas veces más que el aire.",
+   "palabras": 12,
+   "f_voz": 1117,
+   "dura_f": 120,
+   "pausa_despues_f": null
+  },
+  {
+   "n": 9,
+   "tramo": 6,
+   "parada": "4 · ≈ 6 000 m · zona hadal",
+   "quien": "tan",
+   "estilo": "quiet, wry",
+   "en": "This zone is named after Hades. Of course it fell in here.",
+   "es": "Esta zona lleva el nombre de Hades. Claro que tenía que caer aquí.",
+   "palabras": 12,
+   "f_voz": 1322,
+   "dura_f": 120,
+   "pausa_despues_f": 20
+  },
+  {
+   "n": 10,
+   "tramo": 6,
+   "parada": "4 · ≈ 6 000 m · zona hadal",
+   "quien": "tin",
+   "estilo": "humbled, small",
+   "en": "And we're barely past halfway. I'm done guessing.",
+   "es": "Y apenas pasamos la mitad. Ya no adivino más.",
+   "palabras": 8,
+   "f_voz": 1462,
+   "dura_f": 80,
+   "pausa_despues_f": null
+  },
+  {
+   "n": 11,
+   "tramo": 7,
+   "parada": "5 · ≈ 10 935 m · Abismo Challenger",
+   "quien": "tin",
+   "estilo": "breathless, thrilled",
+   "en": "There! Standing straight up, at the very bottom!",
+   "es": "¡Ahí! ¡Parado derechito, en el fondo de todo!",
+   "palabras": 8,
+   "f_voz": 1758,
+   "dura_f": 80,
+   "pausa_despues_f": 12
+  },
+  {
+   "n": 12,
+   "tramo": 7,
+   "parada": "5 · ≈ 10 935 m · Abismo Challenger",
+   "quien": "tan",
+   "estilo": "whispered, awed",
+   "en": "It found the deepest point ever measured. Almost eleven kilometers, about two hours on foot, straight down.",
+   "es": "Encontró el punto más hondo que se ha medido. Casi once kilómetros, unas dos horas a pie, derecho hacia abajo.",
+   "palabras": 17,
+   "f_voz": 1850,
+   "dura_f": 170,
+   "pausa_despues_f": null
+  },
+  {
+   "n": 13,
+   "tramo": 8,
+   "parada": "5 · ≈ 10 935 m · Abismo Challenger",
+   "quien": "tin",
+   "estilo": "quiet, honest",
+   "en": "That's all we can see? One little spot?",
+   "es": "¿Eso es todo lo que se ve? ¿Un solo puntito?",
+   "palabras": 8,
+   "f_voz": 2085,
+   "dura_f": 80,
+   "pausa_despues_f": 20
+  },
+  {
+   "n": 14,
+   "tramo": 8,
+   "parada": "5 · ≈ 10 935 m · Abismo Challenger",
+   "quien": "tan",
+   "estilo": "soft, wondering",
+   "en": "One spot. Less than a third of the seafloor has ever been mapped in detail.",
+   "es": "Un solo punto. Menos de un tercio del fondo del mar se ha cartografiado en detalle.",
+   "palabras": 15,
+   "f_voz": 2185,
+   "dura_f": 150,
+   "pausa_despues_f": null
+  },
+  {
+   "n": 15,
+   "tramo": 9,
+   "parada": "5 · ≈ 10 935 m · Abismo Challenger",
+   "quien": "tan",
+   "estilo": "warm, resolved",
+   "en": "Subscribe. There's a whole lot of map left to draw.",
+   "es": "Suscríbete. Queda muchísimo mapa por dibujar.",
+   "palabras": 10,
+   "f_voz": 2475,
+   "dura_f": 100,
+   "pausa_despues_f": null
+  },
+  {
+   "n": 16,
+   "tramo": 10,
+   "parada": "6 · cierre · otra vez arriba",
+   "quien": "tin",
+   "estilo": "dry, sheepish",
+   "en": "Okay. I can see the top of it from here.",
+   "es": "Bueno. Desde aquí veo la parte de arriba.",
+   "palabras": 10,
+   "f_voz": 2665,
+   "dura_f": 100,
+   "pausa_despues_f": null
+  }
+ ],
+ "paradas": [
+  {
+   "parada": "0 · superficie · 0 m",
+   "tramo": 1,
+   "lineas": [
+    1
+   ]
+  },
+  {
+   "parada": "0 · superficie · 0 m",
+   "tramo": 2,
+   "lineas": [
+    2
+   ]
+  },
+  {
+   "parada": "1 · ≈ 200 m · se acaba la luz útil",
+   "tramo": 3,
+   "lineas": [
+    3,
+    4
+   ]
+  },
+  {
+   "parada": "2 · ≈ 1 000 m · oscuridad total y frío",
+   "tramo": 4,
+   "lineas": [
+    5,
+    6
+   ]
+  },
+  {
+   "parada": "3 · ≈ 4 000 m · empieza el abismo; presión",
+   "tramo": 5,
+   "lineas": [
+    7,
+    8
+   ]
+  },
+  {
+   "parada": "4 · ≈ 6 000 m · zona hadal",
+   "tramo": 6,
+   "lineas": [
+    9,
+    10
+   ]
+  },
+  {
+   "parada": "5 · ≈ 10 935 m · Abismo Challenger",
+   "tramo": 7,
+   "lineas": [
+    11,
+    12
+   ]
+  },
+  {
+   "parada": "5 · ≈ 10 935 m · Abismo Challenger",
+   "tramo": 8,
+   "lineas": [
+    13,
+    14
+   ]
+  },
+  {
+   "parada": "5 · ≈ 10 935 m · Abismo Challenger",
+   "tramo": 9,
+   "lineas": [
+    15
+   ]
+  },
+  {
+   "parada": "6 · cierre · otra vez arriba",
+   "tramo": 10,
+   "lineas": [
+    16
+   ]
+  }
+ ],
+ "guion_por_acciones": {
+  "anclas": "cada escena es un tramo; su lugar sale de sus líneas (voz:N). El tramo 10 dura 207 f fijos y lleva la línea 16, que empieza dentro de sus primeros 90 f. El tramo 7 abre con 180 f sin voz.",
+  "marcas_sugeridas": {
+   "codazo": "voz:1.fin-10",
+   "lapiz_al_agua": "tramo 2, inicio (antes del segundo 5,5)",
+   "zambullida": "voz:2.fin",
+   "farol": "voz:6-20",
+   "achatarse": "voz:7",
+   "mitad": "voz:10",
+   "caida_sin_voz": "tramo 7, inicio, 180 f",
+   "lapiz_en_cuadro": "voz:11-20",
+   "cifra": "voz:12",
+   "dibujar_el_mapa": "tramo 8, inicio",
+   "silencio_del_mapa": "voz:14.fin a voz:14.fin+90",
+   "doblez": "voz:14.fin+90",
+   "lanzamiento": "voz:15.fin",
+   "lapiz_sale_del_agua": "voz:16.fin+30 (último movimiento, hacia arriba)",
+   "visera_baja": "voz:16-15",
+   "se_sienta": "voz:16.fin"
+  },
+  "verbos_que_pide_la_pieza": [
+   "dibujar sentado",
+   "señalar con todo el brazo",
+   "dar un codazo",
+   "soltar objeto (cae)",
+   "zambullirse",
+   "hundirse",
+   "nadar",
+   "mirar",
+   "tantear",
+   "despegar de la hoja",
+   "encender luz",
+   "alumbrar hacia abajo",
+   "recoger",
+   "dibujar (lápiz)",
+   "sentarse",
+   "pasar la hoja",
+   "achatarse",
+   "temblar de frío",
+   "posarse",
+   "arrodillarse",
+   "doblar la hoja",
+   "lanzar el lápiz"
+  ],
+  "tomas_que_pide": [
+   "descenso con regla de profundidad",
+   "oscurecer por tramos",
+   "dato en pantalla"
+  ]
+ },
+ "datos": [
+  {
+   "n": 1,
+   "hecho": "Casi nada de luz pasa de ≈ 200 m; ahí acaba la fotosíntesis",
+   "fuentes": "NOAA Ocean Service; WHOI",
+   "lineas": [
+    4
+   ]
+  },
+  {
+   "n": 2,
+   "hecho": "La zona con luz es menos del 2 % del camino al fondo (200 de 10 935 m)",
+   "fuentes": "cuenta del Motor sobre los hechos 1 y 5",
+   "lineas": [
+    4
+   ]
+  },
+  {
+   "n": 3,
+   "hecho": "Debajo de ≈ 1 000 m, oscuridad total",
+   "fuentes": "NOAA Ocean Service; WHOI",
+   "lineas": [
+    5,
+    6
+   ]
+  },
+  {
+   "n": 4,
+   "hecho": "El agua profunda está a ≈ 4 °C de media",
+   "fuentes": "NOAA Ocean Exploration; WHOI",
+   "lineas": [],
+   "nota": "no se dice: se actúa (Tin tirita); la cifra va en la descripción"
+  },
+  {
+   "n": 5,
+   "hecho": "El abismo empieza a ≈ 4 000 m; +1 atmósfera cada ≈ 10 m: ≈ 400 veces la del aire",
+   "fuentes": "NOAA Ocean Service; Wikipedia; cuenta del Motor",
+   "lineas": [
+    8
+   ]
+  },
+  {
+   "n": 6,
+   "hecho": "Zona hadal desde ≈ 6 000 m; 6 000 de 10 935 m es ≈ 55 %",
+   "fuentes": "NOAA Ocean Service; WHOI; cuenta del Generador",
+   "lineas": [
+    9,
+    10
+   ]
+  },
+  {
+   "n": 7,
+   "hecho": "Abismo Challenger, ≈ 10 935 m, el punto más profundo medido",
+   "fuentes": "NOAA Ocean Service; estudio de 2021 citado en Wikipedia",
+   "lineas": [
+    12
+   ]
+  },
+  {
+   "n": 8,
+   "hecho": "10,935 km a pie: entre ≈ 1,9 y ≈ 2,7 h (paso de 4,0 a 5,9 km/h); se dice «about two hours»",
+   "fuentes": "cuenta del Generador corregida por el Motor; el paso al caminar tiene una sola fuente y es un rango",
+   "lineas": [
+    12
+   ]
+  },
+  {
+   "n": 9,
+   "hecho": "28,7 % del fondo cartografiado en alta resolución (abril de 2026); 27,3 % en junio de 2025",
+   "fuentes": "NOAA Ocean Service; Seabed 2030",
+   "lineas": [
+    14
+   ]
+  },
+  {
+   "n": 10,
+   "hecho": "«Hadal» viene de Hades",
+   "fuentes": "WHOI; Wikipedia (Pelagic_zone); fila 14 de la hoja de hechos",
+   "lineas": [
+    9
+   ]
+  }
+ ],
+ "no_se_afirma": [
+  "que no hay vida en el fondo",
+  "«95 % sin explorar»",
+  "que la temperatura baja siempre con la profundidad",
+  "cachalote, zifio, pez caracol, Titanic o Trieste",
+  "nada del sumergible de 2023",
+  "qué es Hades (dios o reino): solo «named after Hades»",
+  "la profundidad media del océano (una sola fuente)",
+  "«menos del 0,001 % visto» (una sola fuente)",
+  "comparaciones con montañas o edificios (sin fuente en la hoja)",
+  "de qué es el suelo del fondo (no está en la hoja de hechos: se dibuja plano y se dice solo «the very bottom»)",
+  "si un lápiz flota o se hunde: el lápiz del canal es el bumerán de Tan y es parte del cuento"
+ ],
+ "tramos": [
+  {
+   "n": 1,
+   "nombre": "Paso 1 · You (Tú): Tan dibuja, Tin presume",
+   "parada": "0 · superficie · 0 m",
+   "fotogramas": [
+    0,
+    150
+   ],
+   "lineas": [
+    1
+   ],
+   "silencio_de_voz_s": 0,
+   "sujeto_alto_pct": 50,
+   "tecnica": "real con cartón encima",
+   "accion": "El lápiz bumerán baja del cielo y Tan lo atrapa; sin levantar la vista se pone a dibujar en su hoja, sentado al borde del agua. Tin, de pie, hace visera con la mano, mira hacia abajo hinchado de seguridad y, al decir «from here», arranca a señalar con todo el brazo.",
+   "imagen_dice": "Plano medio sobre la línea del agua, luz plena: ESTE ENCUADRE VUELVE EN EL TRAMO 10. La hoja de Tan se lee de un vistazo como un mapa del fondo recién empezado (la voz no lo dice: lo dice la imagen), con un farolito ya dibujado en una esquina. La regla de profundidad está entera a la derecha desde el primer segundo, con el fondo dibujado abajo y lejísimos: el público ve lo que Tin no.",
+   "sonido": {
+    "musica": "MUS-E09-3: percusión del canal, abierta y sin resolver; agua en superficie",
+    "efectos": [
+     "SFX-FIRMA-whoosh_regreso",
+     "SFX-FIRMA-atrapada",
+     "SFX-LAPIZ-trazo"
+    ]
+   },
+   "pedidos_canal": [
+    "A16",
+    "A18"
+   ],
+   "dato": {
+    "cifra": "0 m",
+    "equivalencia": "la regla entera a la vista: todo el camino cabe en la pantalla y la superficie es el borde de arriba"
+   }
+  },
+  {
+   "n": 2,
+   "nombre": "Paso 2 · Need (Necesidad): el lápiz se va al agua",
+   "parada": "0 · superficie · 0 m",
+   "fotogramas": [
+    150,
+    350
+   ],
+   "lineas": [
+    2
+   ],
+   "silencio_de_voz_s": 2.0,
+   "sujeto_alto_pct": 45,
+   "tecnica": "real con cartón encima",
+   "accion": "El brazo de Tin, al señalar, le pega en el codo a Tan: el lápiz salta de su mano y cae al agua (Tin nunca lo agarra). Los dos lo miran hundirse. Tan mira su mano vacía, la hoja a medio dibujar y después a Tin. Tin traga saliva y se tira primero; Tan guarda la hoja y se tira detrás.",
+   "imagen_dice": "El lápiz cruza la línea del agua en el corte de tramo (segundo 5) y baja derecho, pegado a la regla: desde aquí el lápiz es el segundo marcador de la regla, siempre más abajo que ellos. La mano vacía de Tan y el mapa sin terminar, en primer plano un instante.",
+   "sonido": {
+    "musica": "MUS-E04-4: la percusión se corta en seco al caer el lápiz; queda el agua",
+    "efectos": [
+     "SFX-GOLPE-codo",
+     "SFX-AGUA-plop",
+     "SFX-AGUA-zambullida"
+    ]
+   },
+   "pedidos_canal": [
+    "A5",
+    "A7",
+    "A16",
+    "A18"
+   ],
+   "dato": {
+    "cifra": "0 m",
+    "equivalencia": "el lápiz empieza a bajar por la regla y ellos se quedan arriba"
+   }
+  },
+  {
+   "n": 3,
+   "nombre": "Paso 3 · Go (Ir): detrás del lápiz, donde la luz se apaga",
+   "parada": "1 · ≈ 200 m · se acaba la luz útil",
+   "fotogramas": [
+    350,
+    654
+   ],
+   "lineas": [
+    3,
+    4
+   ],
+   "silencio_de_voz_s": 0,
+   "sujeto_alto_pct": 40,
+   "tecnica": "real con cartón encima",
+   "accion": "Tin nada hacia abajo con ganas y frena contento, buscando el lápiz en el suelo que no hay; al mirar la regla se le caen los hombros. Tan señala la marca de la regla con el dedo (ya no tiene lápiz con qué señalar).",
+   "imagen_dice": "El azul se apaga a la vista dentro del plano. En la regla, la zona con luz es una rayita arriba; el lápiz ya va muy por debajo de ellos y se sigue alejando.",
+   "sonido": {
+    "musica": "MUS-E04-3: la percusión vuelve con una capa menos; el agua se oye más lejos",
+    "efectos": [
+     "SFX-AGUA-burbujas",
+     "SFX-REGLA-marca"
+    ]
+   },
+   "pedidos_canal": [
+    "A4",
+    "A7",
+    "A16",
+    "A18"
+   ],
+   "dato": {
+    "cifra": "≈ 200 m (marca de la regla)",
+    "equivalencia": "menos del dos por ciento del camino hasta el fondo: una rayita en la regla"
+   }
+  },
+  {
+   "n": 4,
+   "nombre": "Paso 4 · Search (Buscar) (1): lo pierden de vista",
+   "parada": "2 · ≈ 1 000 m · oscuridad total y frío",
+   "fotogramas": [
+    654,
+    943
+   ],
+   "lineas": [
+    5,
+    6
+   ],
+   "silencio_de_voz_s": 0,
+   "sujeto_alto_pct": 45,
+   "tecnica": "real con cartón encima",
+   "accion": "Tin tantea a oscuras, tirita y tropieza con Tan. Tan saca la hoja, despega de la esquina el farolito dibujado y este se enciende. Tin lo agarra y alumbra hacia abajo: lejos, un brillo chico que sigue cayendo.",
+   "imagen_dice": "El cuadro llega a negro y lo único que se ve es el círculo de luz del farol: el acento del video nace aquí. Muy abajo, el lápiz es un punto que devuelve la luz. El frío se ve en el cuerpo de Tin, no se dice. La regla sigue legible con su tinta clara.",
+   "sonido": {
+    "musica": "MUS-E05-3: queda una sola capa grave y sostenida; sin percusión",
+    "efectos": [
+     "SFX-PAPEL-despega",
+     "SFX-LUZ-enciende"
+    ]
+   },
+   "pedidos_canal": [
+    "A7",
+    "A16",
+    "A18"
+   ],
+   "dato": {
+    "cifra": "≈ 1 000 m (marca de la regla); ≈ 4 °C de media en el agua profunda (solo en la descripción)",
+    "equivalencia": "tan oscuro que el lápiz desaparece; solo se ve lo que ellos alumbran"
+   }
+  },
+  {
+   "n": 5,
+   "nombre": "Paso 4 · Search (Buscar) (2): el peso del agua",
+   "parada": "3 · ≈ 4 000 m · empieza el abismo; presión",
+   "fotogramas": [
+    943,
+    1277
+   ],
+   "lineas": [
+    7,
+    8
+   ],
+   "silencio_de_voz_s": 0,
+   "sujeto_alto_pct": 42,
+   "tecnica": "real con cartón encima",
+   "accion": "Tin queda más bajo y ancho, con las rodillas dobladas, y estira la mano hacia el lápiz sin alcanzarlo; Tan también se aplasta un poco, aguanta la pose y se acomoda los lentes.",
+   "imagen_dice": "El peso se ve en los cuerpos de cartón (se achatan, sin daño ni dolor) y en el farol, que se achica. El lápiz, delgado, baja sin achatarse y se les va. Rótulo pequeño en la regla: Abyss.",
+   "sonido": {
+    "musica": "MUS-E03-2: la capa grave baja medio paso; un crujido suave de papel al aplastarse",
+    "efectos": [
+     "SFX-PAPEL-aplasta",
+     "SFX-REGLA-marca"
+    ]
+   },
+   "pedidos_canal": [
+    "A7",
+    "A16",
+    "A18"
+   ],
+   "dato": {
+    "cifra": "≈ 4 000 m (marca de la regla); ≈ 400 atmósferas (solo en la descripción)",
+    "equivalencia": "unas cuatrocientas veces el empuje del aire que te rodea ahora"
+   }
+  },
+  {
+   "n": 6,
+   "nombre": "Paso 4 · Search (Buscar) (3): la zona con nombre de Hades",
+   "parada": "4 · ≈ 6 000 m · zona hadal",
+   "fotogramas": [
+    1277,
+    1578
+   ],
+   "lineas": [
+    9,
+    10
+   ],
+   "silencio_de_voz_s": 0,
+   "sujeto_alto_pct": 38,
+   "tecnica": "real con cartón encima",
+   "accion": "Entran a la fosa: Tan apoya la palma en la pared y mira hacia abajo, por donde se fue el lápiz; Tin abraza el farol, mira la regla y baja el brazo con el que señalaba.",
+   "imagen_dice": "Paredes de la fosa a los dos lados, apenas tocadas por la luz. En la regla, ellos acaban de pasar la mitad y el lápiz ya no se ve. Rótulo pequeño: Hadal.",
+   "sonido": {
+    "musica": "MUS-E10-4: una nota grave que no resuelve; nada más",
+    "efectos": [
+     "SFX-REGLA-marca"
+    ]
+   },
+   "pedidos_canal": [
+    "A16",
+    "A18"
+   ],
+   "dato": {
+    "cifra": "≈ 6 000 m (marca de la regla)",
+    "equivalencia": "apenas pasada la mitad del camino, después de todo lo bajado"
+   }
+  },
+  {
+   "n": 7,
+   "nombre": "Paso 5 · Find (Encontrar): la caída sin voz y el lápiz en el fondo",
+   "parada": "5 · ≈ 10 935 m · Abismo Challenger",
+   "fotogramas": [
+    1578,
+    2040
+   ],
+   "lineas": [
+    11,
+    12
+   ],
+   "silencio_de_voz_s": 6.0,
+   "sujeto_alto_pct": 26,
+   "tecnica": "real con cartón encima",
+   "accion": "Se dejan caer despacio, espalda con espalda, con el farol entre ambos; siguen vivos: respiran, giran lento. Al final el círculo de luz toca suelo y encuentra el lápiz, clavado de punta. Tin lo señala sin tocarlo; Tan se posa, se arrodilla y lo mira antes de agarrarlo.",
+   "imagen_dice": "Plano abierto: dos figuras chicas y un punto de luz bajando entre paredes que no terminan; la regla se recorre de un tirón en su tramo más largo. Después, fondo plano, el círculo de luz y el lápiz de pie. La cifra protagonista aparece una sola vez: ≈ 10 935 m.",
+   "sonido": {
+    "musica": "MUS-E14-2 en la caída (casi nada: la nota grave y el roce del agua); MUS-E05-5 al tocar fondo (la nota resuelve y se queda sola)",
+    "efectos": [
+     "SFX-AGUA-roce_lento",
+     "SFX-FONDO-posarse"
+    ]
+   },
+   "pedidos_canal": [
+    "A4",
+    "A5",
+    "A7",
+    "A15",
+    "A16",
+    "A18"
+   ],
+   "dato": {
+    "cifra": "≈ 10 935 m (la única cifra protagonista, en pantalla y dicha como «almost eleven kilometers»)",
+    "equivalencia": "unas dos horas a pie, derecho hacia abajo (a paso de 4,0 a 5,9 km/h da entre ≈ 1,9 y ≈ 2,7 h)"
+   }
+  },
+  {
+   "n": 8,
+   "nombre": "Paso 6 · Take (Tomar): el mapa sale casi en blanco",
+   "parada": "5 · ≈ 10 935 m · Abismo Challenger",
+   "fotogramas": [
+    2040,
+    2445
+   ],
+   "lineas": [
+    13,
+    14
+   ],
+   "silencio_de_voz_s": 3.0,
+   "sujeto_alto_pct": 35,
+   "tecnica": "real con cartón encima hasta el doblez; desde ahí, cuaderno dibujado",
+   "accion": "Tan recoge el lápiz, saca la hoja y dibuja con ganas lo que ve; Tin le alumbra. El trazo se acaba enseguida: Tan levanta la hoja, la gira, busca qué más poner y baja el lápiz. Los dos miran la hoja, callados. Después Tan dobla la hoja, de derecha a izquierda.",
+   "imagen_dice": "El círculo de luz, chico, contra todo lo que no se ve; en la hoja, una sola mancha dibujada. Al doblarse la hoja el mundo pasa al cuaderno: el mapa del fondo casi todo en blanco, con la mancha donde ellos están. El blanco de la hoja es el dato y es el precio.",
+   "sonido": {
+    "musica": "MUS-E05-4: la nota sola; al doblarse la hoja entra una capa cálida",
+    "efectos": [
+     "SFX-LAPIZ-trazo",
+     "SFX-PAPEL-doblez"
+    ]
+   },
+   "pedidos_canal": [
+    "A16",
+    "A17",
+    "A18"
+   ],
+   "dato": {
+    "cifra": "28,7 % cartografiado en alta resolución (NOAA, abril de 2026; solo en la descripción)",
+    "equivalencia": "menos de un tercio: el mapa del cuaderno casi todo en blanco"
+   }
+  },
+  {
+   "n": 9,
+   "nombre": "Paso 7 · Return (Volver): el lápiz sale hacia arriba",
+   "parada": "5 · ≈ 10 935 m · Abismo Challenger",
+   "fotogramas": [
+    2445,
+    2635
+   ],
+   "lineas": [
+    15
+   ],
+   "silencio_de_voz_s": 0,
+   "sujeto_alto_pct": 45,
+   "tecnica": "cuaderno dibujado",
+   "accion": "Ya en trazo de cuaderno, Tan guarda la hoja, toma impulso y lanza el lápiz hacia arriba (la firma del canal); el lápiz sube pegado a la regla. Tin apaga el farol y sale detrás; Tan lo sigue.",
+   "imagen_dice": "Los dos sobre la hoja clara; el mapa en blanco detrás. El lápiz recorre la regla dibujada de abajo hacia la rayita de luz, y ellos más despacio: ahora suben lo que bajaron.",
+   "sonido": {
+    "musica": "MUS-E33-3: vuelve la percusión del canal, baja",
+    "efectos": [
+     "SFX-FIRMA-lanzamiento",
+     "SFX-FIRMA-whoosh_ida"
+    ]
+   },
+   "pedidos_canal": [
+    "A16",
+    "A18"
+   ],
+   "dato": {
+    "cifra": "ninguna",
+    "equivalencia": "la parte en blanco del mapa; la regla entera recorrida ahora hacia arriba"
+   }
+  },
+  {
+   "n": 10,
+   "nombre": "Paso 8 · Change (Cambiar): el mismo encuadre, otro Tin",
+   "parada": "6 · cierre · otra vez arriba",
+   "fotogramas": [
+    2635,
+    2842
+   ],
+   "lineas": [
+    16
+   ],
+   "silencio_de_voz_s": 2.6,
+   "sujeto_alto_pct": 50,
+   "tecnica": "cuaderno dibujado",
+   "accion": "Mismos lugares que en el tramo 1: Tan sentado con su hoja, Tin de pie al borde. Tin empieza a hacer visera con la mano, la baja y, mirando el agua, dice la línea 16 (empieza dentro de los primeros 3 s del tramo). Después se sienta junto a Tan, que le pasa la hoja casi en blanco. El lápiz sale del agua y sigue subiendo; los dos lo siguen con la cabeza: es lo último que se mueve.",
+   "imagen_dice": "EL ENCUADRE DEL TRAMO 1, ahora en trazo de cuaderno: misma línea del agua, mismas posiciones, la regla entera a la derecha. Lo único distinto es Tin. El último movimiento es el lápiz subiendo hasta salir por arriba; último fotograma en el tono de papel del canal, que empalma con el lápiz que baja en el fotograma 0.",
+   "sonido": {
+    "musica": "MUS-E35-2: la percusión se abre y queda sonando",
+    "efectos": [
+     "SFX-AGUA-salida",
+     "SFX-FIRMA-whoosh_ida"
+    ]
+   },
+   "pedidos_canal": [
+    "A16",
+    "A18"
+   ],
+   "dato": {
+    "cifra": "ninguna",
+    "equivalencia": "la misma imagen del principio: se compara a Tin con Tin"
+   }
+  }
+ ],
+ "piezas": [
+  {
+   "pieza": "regla_de_profundidad",
+   "nota": "nueva; a escala lineal; legible sobre azul, sobre negro y sobre la hoja"
+  },
+  {
+   "pieza": "agua_por_zonas",
+   "nota": "nueva; un solo fondo que se oscurece de azul a negro dentro del plano"
+  },
+  {
+   "pieza": "farol_dibujado",
+   "nota": "nuevo; ya está dibujado en la esquina de la hoja de Tan en el tramo 1 y él lo despega en el tramo 4; es el acento de color"
+  },
+  {
+   "pieza": "hoja_de_tan",
+   "nota": "nueva; la hoja donde Tan empieza el mapa (tramo 1), con el farolito en una esquina; vuelve en los tramos 4, 8 y 10"
+  },
+  {
+   "pieza": "lapiz_como_marcador",
+   "nota": "el lápiz del canal, visto de lejos cayendo y como segundo marcador de la regla"
+  },
+  {
+   "pieza": "paredes_de_fosa",
+   "nota": "nuevas; cartón, apenas tocadas por la luz"
+  },
+  {
+   "pieza": "fondo_y_sedimento",
+   "nota": "nuevo; suelo plano y una nubecita al posarse"
+  },
+  {
+   "pieza": "mapa_en_blanco_del_cuaderno",
+   "nota": "nuevo sobre el cuaderno del piloto; menos de un tercio dibujado, una mancha donde ellos están; no imita un mapa real"
+  },
+  {
+   "pieza": "cuaderno, doblez y personajes en trazo de cuaderno",
+   "nota": "del piloto, ya aprobados"
+  }
+ ],
+ "texto_en_pantalla": [
+  {
+   "texto": "`How Deep Is` / `the Ocean?`",
+   "donde": "portada, desde el fotograma 7",
+   "regla": "dos renglones"
+  },
+  {
+   "texto": "Regla de profundidad: `0 m`, `≈ 200 m`, `≈ 1,000 m`, `≈ 4,000 m`, `≈ 6,000 m`, `≈ 10,935 m`",
+   "donde": "todo el video, a la derecha",
+   "regla": "instrumento, a escala lineal; cada marca aparece al llegar; el fondo está dibujado desde el inicio, sin cifra"
+  },
+  {
+   "texto": "`≈ 10,935 m`",
+   "donde": "tramo 7, con la línea 12",
+   "regla": "la única cifra protagonista (A15); una sola vez, fuera de la regla"
+  },
+  {
+   "texto": "`Abyss`",
+   "donde": "tramo 5, junto a la regla",
+   "regla": "rótulo de nombre, pequeño"
+  },
+  {
+   "texto": "`Hadal`",
+   "donde": "tramo 6, junto a la regla",
+   "regla": "rótulo de nombre, pequeño"
+  },
+  {
+   "texto": "`Challenger Deep`",
+   "donde": "tramo 7, junto a la regla",
+   "regla": "rótulo de nombre, pequeño"
+  },
+  {
+   "texto": "Subtítulos en español",
+   "donde": "todo el video",
+   "regla": "traducen la voz línea por línea; cantidades con letras; texto en `receta.json`, campo `es`"
+  }
+ ],
+ "recortes": [
+  {
+   "nombre": "A · el lápiz se va al agua",
+   "tramos": [
+    1,
+    2,
+    3
+   ],
+   "lineas": [
+    1,
+    4
+   ],
+   "estado": "previsto",
+   "se_sostiene_solo": "sí: presume, pierde el lápiz y cierra con «menos del dos por ciento del camino»; deja abierto si lo alcanzan"
+  },
+  {
+   "nombre": "B · el lápiz en el fondo y el mapa en blanco",
+   "tramos": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "lineas": [
+    11,
+    16
+   ],
+   "estado": "previsto",
+   "se_sostiene_solo": "sí con la imagen: se ve el lápiz clavado, se nombra el lugar y remata el mapa casi vacío"
+  }
+ ],
+ "recortes_regla": "Previstos, sin cortar: ningún recorte se corta ni se publica antes de que el largo esté terminado, medido y leído. El código de cada uno lo asigna el Motor.",
+ "firma": {
+  "apertura": "el lápiz baja del cielo y vuelve a la mano de Tan (fotograma 0 en tono de papel)",
+  "cierre": "Tan lanza el lápiz hacia arriba en el tramo 9; en el tramo 10 el lápiz sale del agua y sigue subiendo: es el último movimiento; último fotograma en tono de papel"
+ },
+ "sonido": {
+  "regla": "cada parada quita una capa; el fondo se queda con una nota sola; al doblarse la hoja vuelve el calor",
+  "silencios_de_voz_escritos_s": {
+   "2": 2.0,
+   "7": 6.0,
+   "8": 3.0,
+   "10": 2.6
+  },
+  "nunca": "silencio total, golpe de sonido o subida brusca"
+ },
+ "universo": {
+  "cobra": "la caminata como medida (el piloto cerró con una caminata) y el mismo cuaderno con su doblez",
+  "siembra": "el mapa casi en blanco que Tan le pasa a Tin al cerrar: queda por dibujar"
+ },
+ "pendientes_del_motor": [
+  "pedir al dueño el sí de la toma nueva",
+  "medir el título",
+  "asignar código a los recortes",
+  "segunda fuente si se quiere decir «pocos grados de congelarse» como «frío de refrigerador»"
+ ]
+}
