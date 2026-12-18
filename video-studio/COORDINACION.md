@@ -3319,3 +3319,5 @@ El dueño vio el v7e y respondió: «No me gusta lo vas a tener que trabajar con
 
 - **2026-12-18 · Motor: TIN-EN-L-002 g2 retomado.** Según Producción, el dueño le dijo en su conversación «Seguí». Con eso pasó el tope de 455k (≈520k, 0 créditos): A4 a A8 dibujados, control previo en seco PASA en la pieza unida y render completo en curso. Referencia de gasto: 600k; si lo va a pasar, para y avisa. Excepciones de esta pieza, escritas por el Generador por orden del Motor: tramo 1 de 3,3 s (gancho) y duración de 116,8 s (pedidos del público, regla 2.5). Prueba v6 del traje de «M»: 2 créditos (39ff783); a juicio del Creador no llega al nivel pedido, y espera el veredicto del dueño en su conversación.
 - 2026-12-18 · Creador de personajes: el dueño mandó 6 fotos nuevas para afinar la cara de «M» («solo retocar un poco las imperfecciones»). Sin generar; las fotos no van al repositorio. La cara nueva va antes del intento v7 del traje.
+
+- 2026-12-18 · Creador de personajes: hoja de cara afinada de «M» generada con el sí del dueño (`18dd93ad-…`, 2 créditos), pendiente de su visto; la cara oficial no cambia hasta que la apruebe.

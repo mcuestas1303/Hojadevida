@@ -466,3 +466,10 @@ Full-body cinematic costume photograph for a high-budget science fiction film. T
 ### Cara · 2026-12-18 · fotos nuevas del dueño para afinar el rostro (sin generar)
 
 Dueño: «Te voy a pasar otras fotos para afinar mi rostro solo quiero que retoques un poco las imperfecciones». Mandó 6 fotos (frente, tres cuartos y perfil de ambos lados). Las fotos quedan fuera del repositorio. Alcance propuesto del retoque, a confirmar con él: brillo de la piel, enrojecimiento, ojeras, pelos sueltos y borde de la barba; no se tocan rasgos, proporciones, nacimiento del pelo ni edad. Plan: hoja de cara nueva (frente, tres cuartos, perfil) con Nano Banana Pro 2K; va antes del intento v7 del traje, para que el traje se pruebe ya con la cara afinada. Pendiente de su sí: subir las fotos al generador y el gasto.
+
+**Resultado · hoja de cara afinada (2026-12-18)** · dueño: «Si» (subir las 6 fotos y generar) · `18dd93ad-f0f4-4fc7-b99c-9b4f2d19f76a` · Nano Banana Pro 2K 16:9 · 2 créditos (saldo 628,68)
+
+- Referencias subidas al generador (solo identificadores; las fotos no van al repositorio): frente `3a726e4d-…` y `a0ac819f-…`, tres cuartos `9e5917d7-…` y `9bae4aaa-…`, perfil `c63fab25-…` y `b8975b5d-…`.
+- Cumple: tres vistas (frente, tres cuartos, perfil), sin brillo en frente y nariz, tono parejo, piel con poros, barba y nacimiento del pelo como en las fotos, sin rejuvenecer.
+- Reparos: el pelo salió más bajo y peinado hacia atrás que en las fotos (ahí va levantado); la vista de tres cuartos gira al lado contrario del pedido; quedan algunas marcas pequeñas en las mejillas.
+- Estado: pendiente del visto del dueño. Hasta entonces la cara oficial sigue siendo `deb79874-…`.
