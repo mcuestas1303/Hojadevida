@@ -217,7 +217,25 @@
   "sonido": "cada parada quita una capa; el sonido nunca calla del todo",
   "sujeto_alto_pct": {
    "tamanos_distintos_minimo": 3
-  }
+  },
+  "excepciones": [
+   {
+    "tope": "tramo_s",
+    "donde": "tramo 1",
+    "valor": "100 fotogramas (≈ 3,3 s); el tope pide 4 s o más",
+    "motivo": "es el gancho, y entrar rápido a la acción ayuda a retener; cortar en f120 deshace la corrección de A5 y A7",
+    "decide": "Motor, 2026-12-18",
+    "alcance": "solo esta pieza; los topes generales no cambian"
+   },
+   {
+    "tope": "duracion_objetivo.tolerancia_s",
+    "donde": "pieza entera",
+    "valor": "116,8 s; la tolerancia es de 95 a 115 s (pasa por 1,8 s)",
+    "motivo": "el guion 2 suma lo que pidió el público (ubicación, comparación con la Mariana, animales por zona; regla 2.5 de opiniones_del_publico.md) y el plano final queda en 207 por la firma",
+    "decide": "Motor, 2026-12-18",
+    "alcance": "solo esta pieza; los topes generales no cambian"
+   }
+  ]
  },
  "recortes": [
   {

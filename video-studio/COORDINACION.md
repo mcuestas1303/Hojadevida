@@ -3312,3 +3312,4 @@ El dueño vio el v7e y respondió: «No me gusta lo vas a tener que trabajar con
 
 - Decisión del Motor: 2 [100,380] y 3 [380,680]; lo demás como en ab13f8a. Las zambullidas quedan enteras en el tramo 2; la línea 3 arranca en f340, 40 fotogramas antes del corte, y eso se acepta.
 - Pedidos sin cambio: A5 [2, 7], A7 [2, 4, 7], A8 [5, 8, 10], A17 [8]. Producción vuelve a medir cuando retome.
+- Dos excepciones del Motor, escritas en `topes.excepciones` de la partitura y válidas solo para esta pieza: el tramo 1 mide ≈ 3,3 s (el tope pide 4 s) y la pieza dura 116,8 s (la tolerancia llega a 115 s). Los topes generales no cambian; si el control los marca, se leen contra esa excepción.
