@@ -152,8 +152,8 @@
    ],
    "dispersa": "escena+238",
    "rotulo": "amphipods",
-   "rotulo_desde": "escena+236",
-   "rotulo_hasta": "escena+320"
+   "rotulo_desde": "escena+198",
+   "rotulo_hasta": "escena+250"
   },
   {
    "verbo": "volar",
