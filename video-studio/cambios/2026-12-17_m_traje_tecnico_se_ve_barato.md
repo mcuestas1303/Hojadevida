@@ -44,3 +44,7 @@ base y las posturas; estimado, sin cotizar todavía: unos 18 créditos.
 - No cumple el nivel pedido: (1) siguen los paneles con forma de pectorales y abdominales, aunque el prompt los negaba; (2) la bota se lee como bota de goma, con borde bajo la rodilla; (3) el material parece goma moldeada, no tejido; (4) la luz salió pareja, de catálogo; (5) el cuerpo salió más ancho que «delgado a medio».
 - Lectura del Creador: negar («no muscle pads») no alcanza: el modelo asocia «traje que sigue los músculos» con placas musculares. Próximo intento, si el dueño lo pide: describir en positivo un tejido continuo sin paneles, pie tipo calcetín técnico con suela fina y luz dura lateral; no se genera sin su sí.
 - Veredicto del Creador: mejor que la versión anterior, todavía no es nivel de película. La versión sigue EN REVISIÓN.
+
+## Observación del dueño a la prueba v6 (2026-12-18)
+
+Textual: «El traje mejoró pero se ve muy plástico». Causa y prompt v7 (dibujo tejido en la tela, mate, sin relieves ni paneles; sin generar, 2 créditos cotizados): `creador-personajes/afinado/marvin-figura.md`, v7.

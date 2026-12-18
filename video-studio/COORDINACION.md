@@ -3314,3 +3314,5 @@ El dueño vio el v7e y respondió: «No me gusta lo vas a tener que trabajar con
 - Pedidos sin cambio: A5 [2, 7], A7 [2, 4, 7], A8 [5, 8, 10], A17 [8]. Producción vuelve a medir cuando retome.
 - Dos excepciones del Motor, escritas en `topes.excepciones` de la partitura y válidas solo para esta pieza: el tramo 1 mide ≈ 3,3 s (el tope pide 4 s) y la pieza dura 116,8 s (la tolerancia llega a 115 s). Los topes generales no cambian; si el control los marca, se leen contra esa excepción.
 - 2026-12-18 · Creador de personajes: prueba v6 del traje de «M» generada con el sí del dueño (`0599d5b6-…`, 2 créditos). Mejora el tejido pero no llega al nivel pedido (placas musculares, bota de goma, luz plana); la versión «traje técnico» sigue en revisión y no se usa en videos. Detalle: `creador-personajes/afinado/marvin-figura.md`, v6.
+
+- 2026-12-18 · Creador de personajes: el dueño vio la prueba v6 del traje de «M»: «mejoró pero se ve muy plástico». Prompt v7 escrito (tela tejida mate, sin relieves), sin generar; la versión sigue en revisión.
