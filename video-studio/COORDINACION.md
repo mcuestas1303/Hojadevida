@@ -3270,3 +3270,5 @@ El dueño vio el v7e y respondió: «No me gusta lo vas a tener que trabajar con
 
 - Dueño, en la conversación del Creador: «Estaba revisando y el traje se ve bien barato no es un traje con un nivel de visualización de alta exigencia». La base y las posturas del 2026-12-16 no se usan en ningún video. El look anterior de «M» sigue valiendo.
 - Causas y propuesta (una prueba de 2 créditos, espera su sí): `video-studio/cambios/2026-12-17_m_traje_tecnico_se_ve_barato.md`.
+
+- **2026-12-18 · Motor: TIN-EN-L-002 g2, control previo NO PASA.** Producción corrige saltos de cabeza (T6–T9), farol rápido (T6–T8), manos fuera de cuadro (T10) e imagen quieta >4 s (T6); ≈215k tokens, 0 créditos. Al Generador (tope 25k): declarar pedidos_canal A4–A8 y A16–A18 en partitura.json, y accion.golpes en receta.json. Decisión del Motor: B.relevo del lápiz en los tramos en que Tin lleva el farol (como en la v1); fuera de ellos, el lápiz en todo fotograma. La partitura se mide sobre la pieza unida.
