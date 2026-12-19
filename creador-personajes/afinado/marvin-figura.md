@@ -510,3 +510,21 @@ Dueño: «Te voy a pasar otras fotos para afinar mi rostro solo quiero que retoq
 - Lámina 3, lo tenso: serio, molesto contenido · preocupado · decidido, mandíbula firme · cansado, exhala.
 - Orden: primero la lámina 1, porque fija la base; se mira contra la hoja de cara (mismos rasgos, sin ojeras, mismo pelo) antes de seguir. Si no cumple, se para.
 - Con bandana no se repite: la bandana no cambia la expresión; si hace falta, se cotiza aparte.
+
+**Banco de emociones generado (2026-12-19)** · dueño: «Sí, generalo» · Nano Banana Pro 2K 16:9 · 2 créditos cada lámina, 6 en total (saldo calculado 618,68) · pendiente del visto del dueño
+
+| Lámina | Identificador | De izquierda a derecha | Resultado |
+|---|---|---|---|
+| 1 · base y contenido | `34ea8edb-9cf7-48d0-880f-ead9265dadcc` | poker face (base) · media sonrisa · escéptico · concentrado | Cumple la cara. Reparos: la media sonrisa salió pareja, no de un solo lado; la ceja del escéptico sube poco |
+| 2 · lo abierto | `dce73927-1e61-4030-af99-265fdf3214b9` | sonrisa abierta · risa · sorpresa · hablando a cámara | Cumple; las cuatro se distinguen bien |
+| 3 · lo tenso | `0798238a-3f36-4af6-930e-4c7f01a4a11f` | molesto contenido · preocupado · decidido · cansado | Cumple la cara. Reparo: «decidido» se parece a «molesto contenido» (ceño bajo); se distingue poco |
+
+- En las doce: mismos rasgos, mismo pelo, misma barba, sin ojeras, misma camiseta y encuadre. Las láminas 2 y 3 usaron la 1 como segunda referencia para igualar el formato.
+- Uso: la lámina 1, primer retrato, es la referencia de la emoción base de «M».
+
+**Pedido nuevo del dueño (2026-12-19):** «Quiero que generes a M con smoking y lentes rayban también». Versión nueva de «M», definida y sin generar: una prueba de cuerpo entero, 9:16, 2K, Nano Banana Pro, 2 créditos, referencias `a8631151-…` (cara) y `34ea8edb-…` (poker face).
+
+- Esmoquin negro clásico de sastre, entallado: solapa de pico en satén, un botón, camisa blanca de vestir, corbatín negro de lazo, pantalón con galón de satén, zapatos negros de charol. Lana fina mate; solo el satén brilla.
+- Lentes de sol negros de montura gruesa trapezoidal tipo «wayfarer», cristal oscuro. En el prompt se describe la forma y no se nombra la marca ni se pone logo (un logo generado sale deformado y es marca ajena).
+- Expresión: poker face. Luz de cine lateral, fondo gris oscuro neutro. Se juzga con el criterio de vestuario a nivel de película.
+- Lectura del Creador, a confirmar con el dueño: lentes de sol (no de aumento) y sin bandana.
