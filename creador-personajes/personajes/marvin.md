@@ -113,3 +113,9 @@ El elegido pasa a ser la **referencia oficial de rostro** para «M» y cualquier
 |---|---|---|
 | A · de frente | `b5f6dc8c-c3f7-4eb9-9ed8-92ac091fd38d` | pendiente de elegir |
 | B · tres cuartos, barba más perfilada | `bc973d9b-0a8f-43e4-8efa-0d3a0b59c84a` | pendiente de elegir |
+
+## Rostro oficial desde el 2026-12-18
+
+- Dueño: «Aprobado». Hoja de cara `a8631151-a690-4228-88f2-57680d11c6b9` (frente, tres cuartos, perfil), hecha de seis fotos suyas; reemplaza al retrato B `deb79874-…` como referencia de rostro en toda pieza nueva.
+- Criterio fijo del dueño: «lo más real posible pero un poco producido para salir en cámaras»: sin ojeras ni bolsas, piel pareja con poros, pelo corto con degradado y arriba peinado hacia arriba, barba de bordes definidos. Sin adelgazar ni rejuvenecer.
+- **Emoción base (dueño, 2026-12-18): «como un poker face»**: cara quieta e ilegible, boca cerrada, mirada firme. Toda otra emoción se mide desde ahí.

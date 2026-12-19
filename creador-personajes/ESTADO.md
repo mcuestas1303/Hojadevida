@@ -69,7 +69,7 @@ Punto de entrada para retomar el proyecto de personajes, influencers y avatares 
 - **«M»** (Marvin como héroe de acción, solo adultos): estilo cinematográfico realista, dos looks aprobados
   (`dac065d4-…` con bandana, `3c745e78-…` calvo). Arsenal en su perfil, escena propia cuando convenga. Faceta de papá
   pendiente. Detalle en `afinado/marvin-figura.md`.
-- **Rostro oficial de Marvin:** retrato B `deb79874-05f4-48f1-af29-91871b4e58da` (look con pelo).
+- **Rostro oficial de Marvin (desde el 2026-12-18, dueño: «Aprobado»):** hoja de cara `a8631151-a690-4228-88f2-57680d11c6b9` (frente, tres cuartos y perfil; pelo corto, «real pero producido para cámara»). El retrato B `deb79874-05f4-48f1-af29-91871b4e58da` queda como rostro anterior: vale para lo ya generado, no para piezas nuevas.
   Look calvo: barba de 5-6 cm recién arreglada; retrato por elegir entre `b5f6dc8c-…` (A) y `bc973d9b-…` (B).
   Ver `personajes/marvin.md`.
 - **Generación:** el dueño pidió que Claude genere por la conexión (MCP) cuando se lo pide; se cotiza y se avisa el

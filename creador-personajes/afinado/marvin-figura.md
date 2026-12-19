@@ -499,3 +499,14 @@ Dueño: «Te voy a pasar otras fotos para afinar mi rostro solo quiero que retoq
 - Cumple: orden pedido (frente, tres cuartos, perfil); bajo el ojo sin sombra oscura ni bolsa marcada en las tres vistas; pelo corto con degradado limpio a los lados, arriba tupido y peinado hacia arriba; barba con bordes definidos; piel con poros; rasgos, entradas y edad iguales.
 - Reparos: queda un pliegue suave bajo el ojo en la vista de frente (sin color); quedan pecas y marcas pequeñas en mejillas y frente; algo de brillo en nariz y pómulo.
 - La segunda (`4b357828-…`) queda descartada por las ojeras. Estado: pendiente del visto del dueño; la cara oficial sigue siendo `deb79874-…` hasta entonces.
+
+**Cara aprobada (2026-12-18):** dueño: «Aprobado, ahora genera el banco de emociones y la emoción base es como un poker face». `a8631151-…` pasa a ser el rostro oficial de «M».
+
+**Banco de emociones, definido y sin generar** · 3 láminas 16:9 2K, Nano Banana Pro, 2 créditos cada una (6 en total), referencia única `a8631151-…`, sin bandana, misma camiseta y fondo gris claro, cuatro retratos de frente por lámina, cada uno rotulado solo en la bitácora (sin texto en la imagen).
+
+- Regla de actuación: «M» es contenido; la base es poker face y las demás emociones son desvíos pequeños y medidos desde ahí (se leen en ojos, cejas y comisura antes que en la boca abierta). Solo la risa y la sorpresa abren la cara.
+- Lámina 1, la base y lo contenido: poker face (base) · media sonrisa de un lado · ceja levantada, escéptico · concentrado, ceño leve.
+- Lámina 2, lo abierto: sonrisa abierta con dientes · risa · sorpresa · hablando a cámara, boca a media palabra.
+- Lámina 3, lo tenso: serio, molesto contenido · preocupado · decidido, mandíbula firme · cansado, exhala.
+- Orden: primero la lámina 1, porque fija la base; se mira contra la hoja de cara (mismos rasgos, sin ojeras, mismo pelo) antes de seguir. Si no cumple, se para.
+- Con bandana no se repite: la bandana no cambia la expresión; si hace falta, se cotiza aparte.

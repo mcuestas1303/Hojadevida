@@ -3328,3 +3328,5 @@ El dueño vio el v7e y respondió: «No me gusta lo vas a tener que trabajar con
 - 2026-12-18 · Creador de personajes: el dueño no aprueba la segunda hoja de cara de «M» («me veo con muchas ojeras»). Retoque reescrito (ojeras, bolsas y marcas fuera), sin generar; rehacerla cuesta 2 créditos y espera su sí.
 
 - 2026-12-18 · Creador de personajes: tercera hoja de cara de «M» generada con el sí del dueño (`a8631151-…`, 2 créditos), con ojeras fuera y pelo arreglado, «real pero producido para cámara»; pendiente de su visto.
+
+- 2026-12-18 · Creador de personajes: el dueño aprobó la cara nueva de «M» («Aprobado»): rostro oficial `a8631151-a690-4228-88f2-57680d11c6b9`, reemplaza a `deb79874-…` en toda pieza nueva. Emoción base fijada por el dueño: «como un poker face». Banco de emociones definido (3 láminas, 12 emociones, 6 créditos), sin generar hasta su sí al costo.
