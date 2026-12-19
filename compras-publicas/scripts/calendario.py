@@ -5,6 +5,7 @@ Uso:
       --perfil uniformes --producto "Uniformes y prendas" --anio 2027 --salida calendario_uniformes_2027.xlsx
 """
 import argparse
+import os
 import sys
 from collections import Counter
 import pandas as pd
@@ -20,6 +21,7 @@ ap.add_argument("--perfil", default="uniformes", choices=sorted(D.PERFILES))
 ap.add_argument("--producto", default="Uniformes y prendas")
 ap.add_argument("--anio", type=int, default=2027)
 ap.add_argument("--salida", required=True)
+ap.add_argument("--json-dir", help="carpeta donde exportar los datos del calendario en JSON (para la página web)")
 args = ap.parse_args()
 out = args.salida
 todo, n_en_dos, mapa_muni, evid_muni, PESO = D.cargar(args.datos, args.perfil)
@@ -468,6 +470,62 @@ for hoja in wb.worksheets:
     hoja.page_setup.fitToHeight = 0
     hoja.sheet_properties.pageSetUpPr.fitToPage = True
 wb.save(out)
+
+
+# ================================================================= exportar JSON (página web)
+if args.json_dir:
+    import json as _json
+    os.makedirs(args.json_dir, exist_ok=True)
+    aqui = os.path.dirname(os.path.abspath(__file__))
+    META = [{"label": "calendario.py", "value": open(os.path.join(aqui, "calendario.py"), encoding="utf-8").read(), "type": "code", "lang": "python"},
+            {"label": "datos.py", "value": open(os.path.join(aqui, "datos.py"), encoding="utf-8").read(), "type": "code", "lang": "python"},
+            {"label": "Entrada", "value": f"CSV de COMPRASAL en {args.datos} (planes de compra PAC {A0}–{A2}); montos estimados"},
+            {"label": "Generado", "value": f"{HOY:%Y-%m-%d}"}]
+
+    def num_linea(inst, tam):
+        g = C[(C["Inst"] == inst) & (C["Tamaño"] == tam)]
+        return round(float(g["Monto"].median()), 2), round(float(g[g["Año"] == A2]["Monto"].sum()), 2)
+
+    def guardar(nombre_arch, filas):
+        with open(os.path.join(args.json_dir, nombre_arch), "w", encoding="utf-8") as f:
+            _json.dump({"rows": filas, "meta": META}, f, ensure_ascii=False)
+
+    guardar("abiertos.json", [{"Código": a["Códigos"], "Institución": nombre[a["Inst"]], "Decisión": a["Dec"], "Monto": round(float(a["Monto"]), 2),
+                               "Mes PAC": f"{a['Mes']:02d}/{a['AñoMes']}", "Modalidad": a["Modalidad"], "Qué compra": a["Categoría"]}
+                              for _, a in abiertos.iterrows()])
+    filas = []
+    for r in dic.to_dict("records"):
+        tip, m2 = num_linea(r["_inst"], r["_tam"])
+        filas.append({"Institución": r["Institución"], "Decisión": r["Decisión"], "Monto típico": tip, f"Compras {A1}": int(r[K_COMPRAS].split(" / ")[0]),
+                      f"Compras {A2}": int(r[K_COMPRAS].split(" / ")[1]), f"Compró en {A2}": r[K_C2], "Último código": r["Último código"], "Qué compra": r["Qué compra"]})
+    guardar("diciembre.json", filas)
+    filas = []
+    for i, r in enumerate(top.to_dict("records"), 1):
+        tip, m2 = num_linea(r["_inst"], r["_tam"])
+        filas.append({"Orden": i, "Cuándo vigilar": r["Cuándo vigilar"], "Institución": r["Institución"], "Ejemplo": r["Ejemplo (último)"],
+                      "Último código": r["Último código"], f"Compras {A1}": int(r[K_COMPRAS].split(" / ")[0]), f"Compras {A2}": int(r[K_COMPRAS].split(" / ")[1]),
+                      "Monto típico": tip, f"Monto {A2}": m2, "Modalidad": r["Modalidad"], "Por qué está aquí": r["Por qué está aquí"]})
+    guardar("top15.json", filas)
+    guardar("temporada.json", [{"Mes": m, "Nombre del mes": MES[m].capitalize(), "Compras por año": round(float(temp.loc[m, "n"]), 1),
+                                "Monto por año": round(float(temp.loc[m, "monto"]), 2), "Instituciones por año": round(float(temp.loc[m, "inst"]), 1)}
+                               for m in range(1, 13)])
+    guardar("resumen.json", [{"Compras para ofertar por año": round(float(anual["n"].mean()), 1),
+                              "Monto para ofertar por año": round(float(anual["monto"].mean()), 2),
+                              "Compra típica": round(float(of2["Monto"].median()), 2),
+                              "Instituciones que compran ambos años": int(((peq["Decisión"] == "OFERTAR") & peq["_rec"]).sum()),
+                              "Abiertos para ofertar": int((abiertos["Dec"] == "OFERTAR").sum()),
+                              "Compras reales": int(len(C)), "Años": f"{A1} y {A2}"}])
+    filas = []
+    for sec, dsec in [("Para ofertar", peq[peq["_rec"] & (peq["Decisión"] != "HISTÓRICO")]), ("Grandes compradores", gra[gra["_rec"]])]:
+        for r in dsec.to_dict("records"):
+            g = C[(C["Inst"] == r["_inst"]) & (C["Tamaño"] == r["_tam"])]
+            for m, gm in g.groupby("Mes"):
+                filas.append({"Clave": f"{r['_inst']}-{r['_tam']}-{m}", "Sección": sec, "Institución": r["Institución"], "Decisión": r["Decisión"],
+                              "Qué compra": r["Qué compra"], "Mes": int(m), "Monto típico": round(float(gm["Monto"].median()), 2),
+                              "Años": int(min(gm["Año"].nunique(), 3)), "Abierto": bool(gm["Abierto"].any()),
+                              "Top 15": bool(sec == "Para ofertar" and r["_inst"] in set(top["_inst"]))})
+    guardar("vista.json", filas)
+    print(f"  JSON exportado en {args.json_dir}")
 
 print(f"Listo: {out}")
 print(f"  compras reales {len(C)} · líneas {len(L)} · compran en {A1} y {A2} (OFERTAR) {int(((peq['Decisión'] == 'OFERTAR') & peq['_rec']).sum())} · abiertos {len(abiertos)}")
