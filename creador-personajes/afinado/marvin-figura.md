@@ -492,3 +492,10 @@ Dueño: «Te voy a pasar otras fotos para afinar mi rostro solo quiero que retoq
 
 - Lectura del Creador (interpretación mía, a confirmar con la imagen): mismo corte corto, pero arreglado como recién salido de la barbería, no despeinado. Se suma a la tercera hoja: «Freshly cut and styled by a barber: clean sharp fade on the sides and back, crisp neat edges around the ears and neckline, the short top evenly textured, full and dense, styled up and slightly forward with a matte product, no stray hairs, no messy uneven tufts, no thin patches. Same hairline and same hair colour.» No se cambia el nacimiento del pelo ni se alarga.
 - Sigue sin generar: una sola hoja con los dos cambios (ojeras y pelo), 2 créditos.
+
+**Hoja de cara afinada, tercera (2026-12-18)** · dueño: «Sí, el punto es sí lo más real posible pero un poco producido para salir en cámaras» · `a8631151-a690-4228-88f2-57680d11c6b9` · Nano Banana Pro 2K 16:9 · 2 créditos (6 en la cara; saldo calculado 624,68)
+
+- Criterio del dueño, que queda fijo para la cara de «M»: lo más real posible, pero producido para cámara (peluquería y maquillaje ligero de set), no embellecido ni encerado.
+- Cumple: orden pedido (frente, tres cuartos, perfil); bajo el ojo sin sombra oscura ni bolsa marcada en las tres vistas; pelo corto con degradado limpio a los lados, arriba tupido y peinado hacia arriba; barba con bordes definidos; piel con poros; rasgos, entradas y edad iguales.
+- Reparos: queda un pliegue suave bajo el ojo en la vista de frente (sin color); quedan pecas y marcas pequeñas en mejillas y frente; algo de brillo en nariz y pómulo.
+- La segunda (`4b357828-…`) queda descartada por las ojeras. Estado: pendiente del visto del dueño; la cara oficial sigue siendo `deb79874-…` hasta entonces.
