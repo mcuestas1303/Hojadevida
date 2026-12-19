@@ -480,3 +480,10 @@ Dueño: «Te voy a pasar otras fotos para afinar mi rostro solo quiero que retoq
 - Cumple: pelo corto y levantado como en las fotos, tres vistas, sin brillo, tono parejo, piel con poros, barba y entradas iguales.
 - Reparos: el orden de las vistas salió perfil, frente, tres cuartos; quedan pequeñas marcas en frente y mejillas.
 - La primera (`18dd93ad-…`) queda descartada por el pelo. Estado: pendiente del visto del dueño; la cara oficial sigue siendo `deb79874-…` hasta entonces.
+
+**Observación del dueño sobre la segunda hoja (2026-12-18):** «Te pedí retoques en la cara me veo con muchas ojeras».
+
+- Causa (mía): el prompt pedía «soften dark circles slightly» junto a «do not beautify», y las seis fotos de referencia traen la ojera; el modelo la copió casi entera (bolsa y sombra bajo el ojo visibles en las tres vistas). El control miró brillo, tono y pelo, y dio por bueno un retoque que no se notaba en lo que el dueño pidió.
+- Tercera hoja, definida y sin generar (2 créditos cotizados, Nano Banana Pro 2K 16:9, mismas seis referencias): mismo corte y mismas vistas; cambia solo el bloque de retoque: «Professional portrait retouching as a film make-up artist and a retoucher would deliver: the under-eye area is clean and rested, no dark circles, no bluish or brownish shadow under the eyes, no puffy eye bags, the tear trough filled with the same even skin tone as the cheeks; even complexion without redness or blotches; no blemishes, spots or marks on forehead and cheeks; no oily shine. He looks well rested, as after a full night of sleep. Keep natural skin texture with fine pores, never waxy, never airbrushed.» Se mantiene: mismos rasgos, misma forma de ojos, misma edad, sin adelgazar, pelo corto levantado, barba igual. Luz frontal suave y un poco más baja para no marcar sombra bajo el ojo.
+- Control nuevo antes de presentar: comparar el tono bajo el ojo con el de la mejilla en las tres vistas; si la diferencia se ve, no se presenta como cumplida.
+- Estado: espera el sí del dueño. La segunda hoja (`4b357828-…`) no se aprueba; la cara oficial sigue siendo `deb79874-…`.
