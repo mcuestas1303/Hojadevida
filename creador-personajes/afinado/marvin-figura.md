@@ -535,3 +535,8 @@ Dueño: «Te voy a pasar otras fotos para afinar mi rostro solo quiero que retoq
 - Cuarta hoja de cara, definida y sin generar (2 créditos, Nano Banana Pro 2K 16:9): mismas vistas, mismo retoque «real pero producido para cámara», cambia solo el pelo: «high skin fade on both sides: shaved to the skin around the ears and at the temples, blending up to short dark hair at eyebrow height, a sharp clean temple line, nape faded to skin; the top short and flat on the crown, lifted only at the front into a small forward quiff». Referencias: la hoja oficial para la cara y las fotos nuevas de perfil para el corte.
 - Efecto sobre el banco de emociones (`34ea8edb-…`, `dce73927-…`, `0798238a-…`): son retratos de frente, donde el lateral casi no se ve; se compara con la hoja nueva antes de decidir si se rehace algo.
 - Estado: espera el sí del dueño para subir las fotos y gastar 2 créditos.
+
+**Edad de «M» (dueño, 2026-12-19):** «Tengo 34 actualmente y la foto que tengo donde hay nieve tenía 30, así que mirá si me bajás unos 3 años». Cambia la regla anterior de «sin rejuvenecer»: «M» aparenta unos 31.
+
+- Se suma a la cuarta hoja de cara (sigue sin generar, 2 créditos): «he looks about 31 years old, roughly three years younger than in the reference photos: slightly firmer skin, fainter forehead lines, a little less fullness under the eyes and along the jaw; the same person, clearly recognisable, same features and proportions, not a different or idealised face».
+- Límite: no se cambia ningún rasgo ni se adelgaza la cara más de lo que dan tres años.
