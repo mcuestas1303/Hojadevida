@@ -528,3 +528,10 @@ Dueño: «Te voy a pasar otras fotos para afinar mi rostro solo quiero que retoq
 - Lentes de sol negros de montura gruesa trapezoidal tipo «wayfarer», cristal oscuro. En el prompt se describe la forma y no se nombra la marca ni se pone logo (un logo generado sale deformado y es marca ajena).
 - Expresión: poker face. Luz de cine lateral, fondo gris oscuro neutro. Se juzga con el criterio de vestuario a nivel de película.
 - Lectura del Creador, a confirmar con el dueño: lentes de sol (no de aumento) y sin bandana.
+
+**Ajuste de pelo pedido por el dueño (2026-12-19):** mandó 7 fotos nuevas (frente, perfil de los dos lados y contrapicado): «Es más que todo por los laterales porque hoy me corté el pelo». Las fotos no van al repositorio ni se subieron todavía al generador.
+
+- Qué muestran: degradado alto a piel en los laterales (la sien y el contorno de la oreja casi al ras, subiendo hasta la altura de la ceja), línea de la sien marcada, nuca al ras; arriba corto, plano en la coronilla y levantado solo al frente, con un pequeño copete hacia adelante. La hoja oficial (`a8631151-…`) tiene los laterales más largos y oscuros, y más volumen arriba.
+- Cuarta hoja de cara, definida y sin generar (2 créditos, Nano Banana Pro 2K 16:9): mismas vistas, mismo retoque «real pero producido para cámara», cambia solo el pelo: «high skin fade on both sides: shaved to the skin around the ears and at the temples, blending up to short dark hair at eyebrow height, a sharp clean temple line, nape faded to skin; the top short and flat on the crown, lifted only at the front into a small forward quiff». Referencias: la hoja oficial para la cara y las fotos nuevas de perfil para el corte.
+- Efecto sobre el banco de emociones (`34ea8edb-…`, `dce73927-…`, `0798238a-…`): son retratos de frente, donde el lateral casi no se ve; se compara con la hoja nueva antes de decidir si se rehace algo.
+- Estado: espera el sí del dueño para subir las fotos y gastar 2 créditos.
