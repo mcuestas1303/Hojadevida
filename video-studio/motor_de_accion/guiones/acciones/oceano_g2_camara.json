@@ -1,0 +1,182 @@
+{
+ "nota": "Cámara de edición del océano, guion 2. Pedido del control de imagen quieta, con motivo en cada movimiento (Motor, 2026-12-18).",
+ "tramos": {
+  "13": {
+   "desfase": 0,
+   "encadenado": {
+    "corte": 177,
+    "antes": 5,
+    "despues": 5
+   },
+   "movs": [
+    {
+     "de": 205,
+     "a": 221,
+     "marco": [
+      820,
+      524,
+      1400
+     ],
+     "motivo": "Tan reclama su lápiz: se acerca a Tan y Tin"
+    },
+    {
+     "de": 292,
+     "a": 308,
+     "marco": null,
+     "motivo": "abre antes del salto al agua"
+    },
+    {
+     "de": 606,
+     "a": 624,
+     "marco": [
+      700,
+      650,
+      1400
+     ],
+     "motivo": "«menos del dos por ciento del camino»: baja a la marca de 200 m"
+    }
+   ]
+  },
+  "04": {
+   "desfase": 670,
+   "movs": [
+    {
+     "de": 801,
+     "a": 813,
+     "marco": [
+      800,
+      500,
+      1600
+     ],
+     "motivo": "chocan a oscuras: se acerca para que se note el tropiezo"
+    },
+    {
+     "de": 902,
+     "a": 918,
+     "marco": null,
+     "motivo": "se enciende el farol: abre y muestra el lugar"
+    }
+   ]
+  },
+  "05": {
+   "desfase": 975,
+   "movs": [
+    {
+     "de": 1072,
+     "a": 1088,
+     "marco": [
+      1080,
+      501,
+      1250
+     ],
+     "motivo": "Tin pregunta por el farol que se achica"
+    },
+    {
+     "de": 1146,
+     "a": 1164,
+     "marco": null,
+     "motivo": "el océano encima: abre a toda el agua"
+    },
+    {
+     "de": 1262,
+     "a": 1280,
+     "marco": [
+      1280,
+      500,
+      1150
+     ],
+     "motivo": "«nadie sobrevive a eso»: se acerca a los dos cuerpos"
+    }
+   ]
+  },
+  "06": {
+   "desfase": 1300,
+   "movs": [
+    {
+     "de": 1440,
+     "a": 1456,
+     "marco": [
+      1040,
+      440,
+      1350
+     ],
+     "motivo": "«casi todas en el Pacífico»: se acerca al mapa"
+    },
+    {
+     "de": 1500,
+     "a": 1516,
+     "marco": null,
+     "motivo": "abre antes del pulpo"
+    },
+    {
+     "de": 1788,
+     "a": 1804,
+     "marco": [
+      1000,
+      380,
+      1150
+     ],
+     "motivo": "Tin se rinde: se acerca a Tin"
+    }
+   ]
+  },
+  "07": {
+   "desfase": 1865,
+   "movs": [
+    {
+     "de": 2148,
+     "a": 2164,
+     "marco": [
+      1100,
+      454,
+      1150
+     ],
+     "motivo": "«¡ahí, parado!»: se acerca al lápiz"
+    },
+    {
+     "de": 2192,
+     "a": 2206,
+     "marco": null,
+     "motivo": "abismo Challenger: abre y muestra la profundidad"
+    },
+    {
+     "de": 2322,
+     "a": 2340,
+     "marco": [
+      760,
+      552,
+      1500
+     ],
+     "motivo": "«dos horas a pie, hacia abajo»: se acerca a la regla y la cifra"
+    },
+    {
+     "de": 2392,
+     "a": 2408,
+     "marco": null,
+     "motivo": "abre para el mapa"
+    }
+   ]
+  },
+  "08": {
+   "desfase": 2695,
+   "movs": [
+    {
+     "de": 2826,
+     "a": 2842,
+     "marco": [
+      1060,
+      394,
+      1240
+     ],
+     "motivo": "«un puntito»: se acerca a la hoja"
+    },
+    {
+     "de": 2904,
+     "a": 2920,
+     "marco": null,
+     "motivo": "«menos de un tercio»: abre"
+    }
+   ]
+  }
+ }
+}

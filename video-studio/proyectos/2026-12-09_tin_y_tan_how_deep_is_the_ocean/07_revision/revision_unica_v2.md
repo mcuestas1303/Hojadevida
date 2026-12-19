@@ -54,3 +54,32 @@ Nada de lo que pude comprobar.
 **Veredicto general: APROBADO**, con lo no comprobado de arriba a la vista.
 
 > Nota de Producción (2026-12-18): después de este informe, el control previo con imagen dio NO PASA sobre `40e813bfcd09` (8 rachas de imagen casi quieta y un salto de luz en f177). No hay firmas sobre esta pieza y no se presenta hasta corregirlo.
+
+## Confirmación sobre ebb6d57d0c69
+
+Solo lo que cambió: cámara de edición y encadenado f172 a f181. Sha recalculado, coincide. Miré `hoja_g4_camara.jpg` y seis
+fotogramas del mp4 (f585, f650, f1120, f2185, f2370, f2874). **No oí audio ni vi movimiento**: la suavidad de la cámara no está juzgada.
+
+| Oficio | Veredicto | Motivo |
+|---|---|---|
+| Animación | APROBADO | Mismo dibujo; ninguna pose rota en lo visto |
+| Fotografía | CORREGIR | f606 en adelante: el acercamiento a la marca de 200 m deja a Tan fuera de cuadro (f622 a medias; f640 y f650, ausente) |
+| Sonido | APROBADO (por medidas) | Misma voz y efectos según el encargo; silencio 0,2 %, el más largo 0,08 s |
+| Edición | CORREGIR | Por ese mismo movimiento: la línea 4 es de Tan y en pantalla queda solo Tin; parece que la dice él. El encadenado se entiende |
+| Continuidad | APROBADO | Personajes, colores y objetos iguales; en los cortes 1345 y 1890 se pasa de cerca a abierto, cambio claro de plano |
+
+**Bloquea**
+
+- [ ] bloquea: movimiento f606 a f624 (tramo 13). Arreglo en edición, sin créditos: un marco que conserve a los dos y la regla
+      (ancho cercano a 1700, centro x cercano a 960; estimado sobre f585) o acercarse a Tan, que habla. Repetir después el
+      control de imagen quieta. También arregla el corte 680, donde Tan reaparece de golpe.
+      Medible: quien habla, dentro del cuadro durante su línea.
+
+**No bloquea**
+
+- [ ] Cifras de la regla cortadas por la izquierda mientras la cámara se mueve o está cerca (f1080, f1155, f1448, f1508, f2156).
+- [ ] f2874: la gorra de Tin queda pegada al borde superior; bajar un poco el marco.
+
+Los subtítulos no tapan caras ni cifras en lo visto. Los otros movimientos se entienden por su encuadre.
+
+**Veredicto general: CAMBIOS** (un solo movimiento).
