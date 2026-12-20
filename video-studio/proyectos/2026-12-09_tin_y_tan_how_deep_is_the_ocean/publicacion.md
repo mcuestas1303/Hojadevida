@@ -1,16 +1,24 @@
-# Publicación — TIN-EN-L-002 (borrador del Generador; publicar es solo del Manager de redes)
+# Publicación — TIN-EN-L-002, guion 2 (publicar es solo del Manager de redes)
 
-- **Título (ficha):** «How Deep Is the Ocean, Really?»: la frase buscada «how deep is the ocean» completa y al inicio; 30 caracteres;
-  `revisar_titulo.py --canal tin-y-tan --idioma en --formato largo`: PASA, sin errores ni avisos, 2026-12-09.
-  **Provisional:** no tiene demanda medida propia; lo mide el Motor. No usa «creepy» ni promete miedo.
-- **Portada (dentro del video, desde el fotograma 7):** dos renglones, «How Deep Is» / «the Ocean?».
-- **Descripción (cifras con fuente; aquí van las que no se escriben en pantalla):** luz útil hasta ≈ 200 m y oscuridad total
-  desde ≈ 1 000 m (NOAA Ocean Service; WHOI); agua profunda a ≈ 4 °C de media (NOAA Ocean Exploration; WHOI); +1 atmósfera
-  cada ≈ 10 m: ≈ 400 a 4 000 m y más de 1 000 en el fondo (NOAA Ocean Service; cuenta propia); Abismo Challenger,
-  ≈ 10 935 m (NOAA Ocean Service); 28,7 % del fondo cartografiado en alta resolución en abril de 2026 (NOAA Ocean Service;
-  Seabed 2030). Enlaces: los de la hoja de hechos.
-- **Subtítulos:** van quemados en el video. **No se sube ninguna pista `.srt`.**
-- **Recortes:** dos previstos (A: tramos 1 y 2; B: tramos 7 a 10), sin cortar ni publicar hasta que el largo esté terminado,
-  medido y leído. Código y título de cada uno: los asigna el Motor.
-- **Miniatura:** la especifica Producción con el Motor cuando exista la pieza; propuesta del Generador: la regla de
-  profundidad entera, Tin y Tan chicos junto al farol, sin cifra.
+- **Pieza:** `4a02e13806ee`, 116,8 s, puerta en PASA (`07_revision/firmas.md`). La versión 1 no se publica.
+- **Visto del dueño, 2026-12-19:** «Sigan, me gusta muchisimo, programa la publicación».
+- **Fecha propuesta por el Motor:** domingo 2026-12-20, 16:00 de El Salvador (-06:00). Las 16:00 son la hora de partida del
+  calendario (hipótesis, sin dato propio del público). El sábado 19 ya pasó esa hora y el lunes 21 es el hueco H10.
+- **Título (elegido por el dueño):** The Hades Zone: Would You Survive the Deep Ocean?
+- **Miniatura:** la C, elegida por el dueño («Sí, esa»). La entrega Producción.
+- **Subtítulos:** van quemados en el video. No se sube ninguna pista.
+- **Recortes:** ninguno por ahora.
+
+## Descripción (copiar tal cual)
+
+```text
+Would you survive the Hades zone? Not without a submarine. Deep in the ocean, the water presses hundreds of times harder than the air around you.
+
+Tin drops a pencil in the sea, and Tan goes after it: past the last sunlight, past a dumbo octopus and a snailfish, all the way down to the Challenger Deep, almost 11 kilometers below the surface.
+
+Is the Mariana Trench the same as the Hades zone? The Mariana Trench is part of it. The Hades zone is the deepest layer of the ocean, starting around 6,000 meters, found mostly in trenches and mostly in the Pacific. The Challenger Deep, in the Mariana Trench, is its deepest known spot.
+
+Sources: NOAA Ocean Service, NOAA Ocean Exploration, Woods Hole Oceanographic Institution, British Geological Survey, Seabed 2030, University of Western Australia, Natural History Museum.
+
+#ocean #hadeszone #marianatrench
+```
