@@ -83,3 +83,20 @@ fotogramas del mp4 (f585, f650, f1120, f2185, f2370, f2874). **No oí audio ni v
 Los subtítulos no tapan caras ni cifras en lo visto. Los otros movimientos se entienden por su encuadre.
 
 **Veredicto general: CAMBIOS** (un solo movimiento).
+
+## Confirmación sobre 4a02e13806ee
+
+Solo el movimiento corregido (f606 a f618). Sha recalculado, coincide. Miré únicamente `hoja_g4_f606.jpg` (f600, f612, f618, f650,
+f679, f680). **No oí audio ni vi movimiento.** Que no cambió nada más lo dice el encargo; no lo comprobé.
+
+| Oficio | Veredicto | Motivo |
+|---|---|---|
+| Animación | APROBADO | Se mantiene; sin motivo en contra |
+| Fotografía | APROBADO | Tan, Tin y la marca de 200 m quedan enteros en cuadro en f618, f650 y f679 |
+| Sonido | APROBADO (por medidas) | Se mantiene de la versión anterior; no volví a medir |
+| Edición | APROBADO | Quien habla (Tan) se ve durante su línea; en el corte 680 ya no reaparece de golpe |
+| Continuidad | APROBADO | Se mantiene; mismos personajes y colores a los dos lados del corte |
+
+**Bloquea:** nada. **No bloquea:** Tan queda cerca del borde derecho (f650, f679); siguen abiertas las mejoras anteriores.
+
+**Veredicto general: APROBADO**
