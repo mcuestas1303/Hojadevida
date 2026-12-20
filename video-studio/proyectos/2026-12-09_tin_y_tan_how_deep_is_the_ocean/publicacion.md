@@ -16,7 +16,7 @@ Would you survive the Hades zone? Not without a submarine. Deep in the ocean, th
 
 Tin drops a pencil in the sea, and Tan goes after it: past the last sunlight, past a dumbo octopus and a snailfish, all the way down to the Challenger Deep, almost 11 kilometers below the surface.
 
-Is the Mariana Trench the same as the Hades zone? The Mariana Trench is part of it. The Hades zone is the deepest layer of the ocean, starting around 6,000 meters, found mostly in trenches and mostly in the Pacific. The Challenger Deep, in the Mariana Trench, is its deepest known spot.
+Is the Mariana Trench the same as the Hades zone? The Mariana Trench is part of it. The Hades zone (scientists call it the hadal zone) is the deepest layer of the ocean, starting around 6,000 meters, found mostly in trenches and mostly in the Pacific. The Challenger Deep, in the Mariana Trench, is its deepest known spot.
 
 Sources: NOAA Ocean Service, NOAA Ocean Exploration, Woods Hole Oceanographic Institution, British Geological Survey, Seabed 2030, University of Western Australia, Natural History Museum.
 
