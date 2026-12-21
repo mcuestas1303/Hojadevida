@@ -548,3 +548,15 @@ Dueño: «Te voy a pasar otras fotos para afinar mi rostro solo quiero que retoq
 - Reparos: el cambio de edad es leve (piel algo más firme, pero las líneas de la frente siguen a la vista); quedan pecas y marcas pequeñas en las mejillas.
 - Efecto sobre el banco de emociones: en la vista de frente el corte nuevo sí se nota (laterales claros y al ras, menos volumen arriba). Las tres láminas (`34ea8edb-…`, `dce73927-…`, `0798238a-…`) salieron con el corte anterior; si esta hoja se aprueba, hay que rehacerlas para que coincidan (6 créditos), con su sí.
 - Estado: la cara oficial sigue siendo `a8631151-…` hasta que el dueño apruebe esta.
+
+**Cara aprobada y banco de emociones rehecho (2026-12-20)** · dueño: «Sí, aprobada, rehacé el banco de emociones» · rostro oficial `828e050f-…` · banco: Nano Banana Pro 2K 16:9, 2 créditos cada lámina, 6 en total (saldo calculado 610,68) · pendiente del visto del dueño
+
+| Lámina | Identificador | De izquierda a derecha | Resultado |
+|---|---|---|---|
+| 1 · base y contenido | `4aa32f89-c7ba-4a9a-8474-0416a49ac2a3` | poker face (base) · media sonrisa · escéptico · concentrado | Cumple. El escéptico ya levanta una ceja; la media sonrisa sigue casi pareja |
+| 2 · lo abierto | `ffe66ac5-e587-4ecb-8f09-d67e6f47277a` | sonrisa abierta · risa · sorpresa · hablando a cámara | Cumple |
+| 3 · lo tenso | `473faa4a-8388-4571-b677-f759d7a2d43a` | molesto contenido · preocupado · decidido · cansado | Cumple. «Decidido» ya se distingue de «molesto» (sin ceño, mentón arriba) |
+
+- En las doce: corte nuevo (laterales al ras, copete corto), mismos rasgos y barba, sin ojeras, mismo encuadre.
+- El banco anterior (`34ea8edb-…`, `dce73927-…`, `0798238a-…`) queda descartado: tiene el corte viejo.
+- Gasto acumulado: cara 8 créditos, banco 12 (6 del descartado y 6 de este).
