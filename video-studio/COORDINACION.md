@@ -3376,3 +3376,4 @@ El dueño vio el v7e y respondió: «No me gusta lo vas a tener que trabajar con
 - Código en `canales/nostalgia-tin-y-tan/registro_codigos.md`.
 - La aprobación del dueño al Short llegó relatada (Producción → Motor → Generador) y no estaba anotada aquí: falta que la anote quien la oyó.
 
+- **2026-12-20 · Motor: Short del océano en marcha, código TIN-EN-S-011.** El dueño lo aprobó en la conversación de Producción; textual, según Producción: «Se entiende Hades, seguí con el Short». Con eso queda cerrada la duda de cómo suena «Hades»: no se regraba. **Corte (decisión del Motor):** líneas 3, 4, 7, 8, 9, 15, 16, 17 y 19 de TIN-EN-L-002; se suma la 7 porque la 8 no se entiende sin ella, y cierra la 19 llevando al video largo. 40 a 45 s, tope 50 s. Tope de Producción: 120 mil tokens, 0 créditos, sin el mapa del Pacífico. Textos, título y partitura: Generador, tope de 20 mil. **No cubre publicar.** TIN-EN-L-003 (remake) sigue sin sí para producir.
