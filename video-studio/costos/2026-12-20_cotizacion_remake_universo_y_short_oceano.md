@@ -38,7 +38,7 @@ Según el registro (`proyectos/2026-12-09_tin_y_tan_how_deep_is_the_ocean/costos
 | Tin estirándose al foco, Tin pegado a Tan, caer sentados | Parcial (`sentado`, banco `emociones`) | Creador | El Creador cotiza aparte sus poses |
 | Viaje por el espacio | Sí: banco `vuelo` (7 poses y ciclo) | Reutiliza | |
 | Sol, Tierra, moneda, caminantes (las «4 horas a pie»), estrella gigante, Grupo Local, Laniakea | Sí, en `entornos_dibujados/espacio/` | Reutiliza | |
-| Vía Láctea que se achica, galaxias que se apagan, el vacío, el campo profundo | **No encontré los archivos** en disco | Producción, por código | Si el Motor sabe dónde están los de L-001, se ahorran ≈ 30 mil |
+| Vía Láctea, Andrómeda y campo profundo | Sí, confirmados en disco el 2026-12-20, fuera del repo: `Banco de recursos externos/espacio/` (`vialactea_eso1339g.tif`, `andromeda_heic2501a_25k.tif`, `webb_weic2209a.tif`); créditos en `proyectos/2026-12-05_tin_y_tan_size_comparison_of_the_universe/licencias.md`, filas 14 a 16 | Reutiliza | Se restan ≈ 30 mil. Por código quedan solo las galaxias que se apagan y el vacío |
 | Ciudad a oscuras del plano final | Parcial: `ciudad_de_carton` | Producción adapta | |
 | Firma del lápiz bumerán | Sí, molde firmado | Reutiliza | |
 | Voz Puck y Kore, nivelado, susurros | Sí: programa del océano | Reutiliza | Gemini gratis, una toma, 0 dólares |
@@ -50,12 +50,12 @@ Según el registro (`proyectos/2026-12-09_tin_y_tan_how_deep_is_the_ocean/costos
 | A. Inventario fino y definición del entorno, el mapa y el foco | 40 mil |
 | B. Toma de voz de 21 líneas y control por línea (después de cerrar los faltantes de la sección 7 del guion) | 40 mil |
 | C. Azotea, mapa, foco, sábana y gotera por código | 90 mil |
-| D. Espacio nuevo: Vía Láctea, galaxias que se apagan, vacío | 90 mil |
+| D. Espacio: galaxias que se apagan y vacío; Vía Láctea y campo profundo reutilizados | 60 mil |
 | E. Acciones y dibujo de los 8 pasos, por partes | 300 mil |
 | F. Sonido: efectos, zumbido, golpe mudo y música por código | 40 mil |
 | G. Armado, firma del lápiz, subtítulos y control previo con imágenes | 70 mil |
 | H. Una ronda de cinco firmas y una vuelta corta | 80 mil |
-| **Total** | **≈ 750 mil (rango 650 a 850 mil). Al llegar a 850 mil se para y se informa** |
+| **Total** | **≈ 720 mil (rango 620 a 820 mil). Al llegar a 820 mil se para y se informa** |
 
 - **Créditos:** 0. **Dólares:** 0.
 - **Horas de máquina:** ≈ 7 a 9 h (dibujo, uniones y controles), corriendo de fondo.
