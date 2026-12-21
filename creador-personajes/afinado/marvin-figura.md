@@ -560,3 +560,11 @@ Dueño: «Te voy a pasar otras fotos para afinar mi rostro solo quiero que retoq
 - En las doce: corte nuevo (laterales al ras, copete corto), mismos rasgos y barba, sin ojeras, mismo encuadre.
 - El banco anterior (`34ea8edb-…`, `dce73927-…`, `0798238a-…`) queda descartado: tiene el corte viejo.
 - Gasto acumulado: cara 8 créditos, banco 12 (6 del descartado y 6 de este).
+
+**Banco de emociones aprobado (2026-12-21):** dueño: «Sí, aprobado, generá el esmoquin con lentes». Las láminas `4aa32f89-…`, `ffe66ac5-…` y `473faa4a-…` son el banco oficial de «M».
+
+**Prueba de esmoquin con lentes de sol (2026-12-21)** · `d61ecd3a-5352-41bf-94f5-0a1d8624d11f` · Nano Banana Pro 2K 9:16 · 2 créditos (saldo calculado 608,68) · referencias: cara `828e050f-…` y poker face `4aa32f89-…` · pendiente del visto del dueño
+
+- Cumple a nivel de película: esmoquin negro entallado de lana mate con solapa de pico en satén, camisa blanca con botones negros, corbatín de lazo, pañuelo blanco, galón de satén y zapatos de charol; se lee como tela real, con caída y pliegues. Luz lateral con contraluz sobre fondo gris oscuro. Lentes negros de montura gruesa bien apoyados. Cara, barba y corte reconocibles; poker face.
+- Reparos: en el cristal izquierdo salió una marca pequeña tipo logotipo aunque el prompt pedía que no hubiera (se limpia gratis en edición o se evita en la siguiente generación); la cara y el cuerpo salieron algo más delgados que en sus fotos.
+- Si se aprueba: versión nueva «M · esmoquin», con su ficha, base sin lentes y láminas de posturas, cotizadas aparte.
