@@ -540,3 +540,11 @@ Dueño: «Te voy a pasar otras fotos para afinar mi rostro solo quiero que retoq
 
 - Se suma a la cuarta hoja de cara (sigue sin generar, 2 créditos): «he looks about 31 years old, roughly three years younger than in the reference photos: slightly firmer skin, fainter forehead lines, a little less fullness under the eyes and along the jaw; the same person, clearly recognisable, same features and proportions, not a different or idealised face».
 - Límite: no se cambia ningún rasgo ni se adelgaza la cara más de lo que dan tres años.
+
+**Hoja de cara, cuarta: corte nuevo y unos 31 años (2026-12-20)** · dueño: «Seguí» · `828e050f-f58c-47ac-9f0e-444bb7129bda` · Nano Banana Pro 2K 16:9 · 2 créditos (8 en la cara; saldo calculado 616,68) · pendiente del visto del dueño
+
+- Referencias: la hoja oficial `a8631151-…` (cara y retoque) y tres fotos del corte subidas al generador (solo identificadores; no van al repositorio): frente `0d1346de-d118-4d82-becd-2674d379e03d`, perfil izquierdo `e3f420a4-bbf9-435d-8eeb-3a1ba3f35430`, perfil derecho `3b6615c5-f6f1-473e-8443-2fad1ec16c57`.
+- Cumple: degradado alto a piel en los laterales y la nuca, línea de la sien marcada, arriba corto y plano con copete pequeño al frente; orden de vistas pedido; sin ojeras; barba y rasgos iguales.
+- Reparos: el cambio de edad es leve (piel algo más firme, pero las líneas de la frente siguen a la vista); quedan pecas y marcas pequeñas en las mejillas.
+- Efecto sobre el banco de emociones: en la vista de frente el corte nuevo sí se nota (laterales claros y al ras, menos volumen arriba). Las tres láminas (`34ea8edb-…`, `dce73927-…`, `0798238a-…`) salieron con el corte anterior; si esta hoja se aprueba, hay que rehacerlas para que coincidan (6 créditos), con su sí.
+- Estado: la cara oficial sigue siendo `a8631151-…` hasta que el dueño apruebe esta.
