@@ -127,6 +127,12 @@ def reglas_de_serie(ruta, ficha, elenco, tomas, total_s, errores):
 
 # Línea de voz de 2 s o más, estimada por palabras (hipótesis de arranque; medida de Producción, 2026-12-07).
 PALABRAS_POR_S, PALABRAS_LINEA_MIN, PALABRAS_LINEA_ERROR = 4.45, 9, 5
+# Excepciones con nombre a la regla de los 2 s por línea (Motor, 2026-12-20). La regla general no cambia: aquí solo
+# entran líneas de un guion aprobado, una por una, con su motivo. Clave: (código del video, número de línea).
+EXCEPCIONES_LINEA_CORTA = {
+    ("TIN-EN-L-003", 11): "es un llamado que nadie contesta",
+    ("TIN-EN-L-003", 21): "es el cierre",
+}
 
 
 def revisar_partitura(carpeta, errores, avisos):
@@ -252,7 +258,11 @@ def revisar_partitura(carpeta, errores, avisos):
                 np_ = len(re.findall(r"[A-Za-z0-9][A-Za-z0-9'’.,-]*", txt))
                 # Medida de Producción (una toma de prueba, 2026-12-07): 7 palabras = 1,54 s y 9 = 2,02 s; dentro de la
                 # línea la voz va a unas 4,5 palabras por segundo. Hipótesis de arranque: se corrige con la toma real.
-                if txt and np_ <= PALABRAS_LINEA_ERROR:
+                motivo = EXCEPCIONES_LINEA_CORTA.get((str(p.get("codigo")), ln.get("linea")))
+                if txt and np_ < PALABRAS_LINEA_MIN and motivo:
+                    avisos.append(f"{donde}: {np_} palabras; línea corta aceptada por excepción con nombre "
+                                  f"({p.get('codigo')}, línea {ln.get('linea')}: {motivo}).")
+                elif txt and np_ <= PALABRAS_LINEA_ERROR:
                     errores.append(f"{donde}: {np_} palabras (≈ {np_ / PALABRAS_POR_S:.1f} s estimados); cada línea dura 2 s o "
                                    f"más (unas {PALABRAS_LINEA_MIN} palabras): se une a la vecina o se reescribe.")
                 elif txt and np_ < PALABRAS_LINEA_MIN:

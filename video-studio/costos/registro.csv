@@ -150,3 +150,4 @@ fecha,tanda,video,oficio,fase,tokens,creditos,minutos,pasadas,del_banco,nota
 2026-12-17,oceano,TIN-EN-L-002,motor (prueba con publico simulado),guion 1 contra guion 2,68000,0,,1,0,medido: tokens del agente
 2026-12-18,oceano,TIN-EN-L-002,generador (partitura y receta del guion 2),pedidos A4 a A8; rangos medidos; excepciones,43000,0,,1,0,estimado; suma de cuatro encargos con topes de 25000 + 8000 + 7000 + 3000
 2026-12-11,oceano,TIN-EN-L-002,creador (6 poses de agua para Tin y Tan),banco reutilizable; version 1,50000,0,,1,0,estimado por el Creador entre 45000 y 55000
+2026-12-20,remake,TIN-EN-L-003,generador (prompt de produccion en ocho pasos),partitura; lista de poses; brief; excepcion del validador,130000,0,,1,0,estimado entre 120000 y 140000; tope de la orden 60000 + 10000: pasado sin avisar al 80 %

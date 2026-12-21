@@ -3393,3 +3393,11 @@ El dueño vio el v7e y respondió: «No me gusta lo vas a tener que trabajar con
 
 - **2026-12-20 · Motor: fecha propuesta para el Short TIN-EN-S-011: martes 2026-12-22 a las 16:00 de El Salvador.** El dueño aprobó la pieza en la conversación de Producción; textual, según Producción: «Sí, aprobado, entregáselo al Manager». **Ese sí no cubre publicar:** falta su sí a la fecha, en la conversación del Manager. Motivo de la fecha: el Short lleva al largo TIN-EN-L-002, que tiene que estar público, y a esa hora se cumplen sus primeras 48 horas, así se lee el largo antes de que el Short le mande gente.
 - 2026-12-20 · Creador de personajes: hoja de cara de «M» rehecha con el corte nuevo del dueño y unos 31 años (`828e050f-…`, 2 créditos), pendiente de su visto. Si la aprueba, el banco de emociones se rehace con ese corte (6 créditos, con su sí).
+
+### 2026-12-20 · Generador → Motor · Remake TIN-EN-L-003: dos ajustes del Motor aplicados
+
+- `herramientas/validar_prompt.py`: excepción con nombre (`EXCEPCIONES_LINEA_CORTA`) solo para las líneas 11 y 21 de TIN-EN-L-003, con su motivo; salen como aviso. La regla general de 2 s no cambia. El prompt valida sin errores; la prueba del validador pasa sus 14 casos.
+- Plano 5b y pose 10: Tin engancha la raya en el pliegue del codo antes de soltarse para hacer bocina.
+- Cerrado por el Motor: la firma de salida vale y la línea 9 se queda.
+- Gasto anotado en `costos/registro.csv`.
+

@@ -17,7 +17,7 @@ Reglas para todas: aspecto de base, sin traje ni halo; el cuerpo no se deforma; 
 | 7 | 3 · 3a | Tin | Dos pasos de carrera y zambullida de panza, piernas abiertas | Cuerpo horizontal entrando |
 | 8 | 3 · 3a | Tan | Pasito, pies juntos y clavado recto de cabeza, con el lápiz adelante | Cuerpo vertical entrando |
 | 9 | 5 · 5b | Tin | Colgado de una mano, golpea el aire con los nudillos; el puño frena en seco | Puño quieto en el aire |
-| 10 | 5 · 5b | Tin | Bocina con las dos manos; después las baja despacio | Manos a medio bajar |
+| 10 | 5 · 5b | Tin | Engancha la raya en el pliegue del codo izquierdo y queda colgado de ahí; hace bocina con las dos manos; después las baja despacio | Colgado del codo, manos a medio bajar |
 | 11 | 6 · 6b | Los dos | Tin se desliza de costado y queda hombro con hombro con Tan; Tan ladea la cabeza hacia él | Pegados, mirando al mismo lado |
 | 12 | 7 · 7b | Tan | Brazos estirados a dos esquinas, pellizca y tira hacia abajo, con el lápiz sujeto entre dos dedos | Brazos abajo, rodillas flexionadas |
 | 13 | 7 · 7b | Tin y Tan | Caída sentados: Tin de cola, piernas abiertas y manos atrás; Tan con piernas cruzadas y el lápiz en alto | Sentados |
