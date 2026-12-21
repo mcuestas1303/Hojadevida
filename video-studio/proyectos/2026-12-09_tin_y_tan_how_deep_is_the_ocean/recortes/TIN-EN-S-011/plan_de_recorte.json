@@ -1,0 +1,225 @@
+{
+ "largo": "metodo/pruebas/salida/oceano_g2/r3_pieza",
+ "lista": "metodo/pruebas/salida/oceano_g2/union/lista_g4.json",
+ "proyecto_largo": "proyectos/2026-12-09_tin_y_tan_how_deep_is_the_ocean",
+ "proyecto": "metodo/pruebas/salida/oceano_short/proyecto",
+ "trabajo": "metodo/pruebas/salida/oceano_short",
+ "tiempos": "metodo/pruebas/salida/oceano_g2/union/tiempos_para_acciones_recortado.json",
+ "gancho": [
+  "Is This the",
+  "Hades Zone?"
+ ],
+ "clave": "Hades Zone",
+ "fondo": "#0E1A2B",
+ "texto": "#F3E9D2",
+ "bloques": [
+  {
+   "desde": 0,
+   "hasta": 20,
+   "lineas": [],
+   "ancho": 1320,
+   "corre": 130
+  },
+  {
+   "desde": 334,
+   "hasta": 672,
+   "lineas": [
+    3,
+    4
+   ],
+   "cifras": [
+    [
+     455,
+     "≈ 200 m"
+    ]
+   ],
+   "ancho": [
+    [
+     334,
+     1080
+    ],
+    [
+     505,
+     1080
+    ],
+    [
+     674,
+     1030
+    ]
+   ]
+  },
+  {
+   "desde": 1022,
+   "hasta": 1345,
+   "lineas": [
+    7,
+    8
+   ],
+   "ancho": [
+    [
+     1022,
+     1080
+    ],
+    [
+     1344,
+     900
+    ]
+   ],
+   "cifras": [
+    [
+     1022,
+     "≈ 4 000 m"
+    ]
+   ]
+  },
+  {
+   "desde": 1345,
+   "hasta": 1503,
+   "lineas": [
+    9
+   ],
+   "ancho": [
+    [
+     1345,
+     1080
+    ],
+    [
+     1508,
+     920
+    ]
+   ],
+   "cifras": [
+    [
+     1345,
+     "≈ 6 000 m"
+    ]
+   ]
+  },
+  {
+   "desde": 2194,
+   "hasta": 2681,
+   "lineas": [
+    15,
+    16,
+    17
+   ],
+   "ancho": [
+    [
+     2194,
+     1080
+    ],
+    [
+     2400,
+     900
+    ],
+    [
+     2681,
+     1040
+    ]
+   ]
+  },
+  {
+   "desde": 3105,
+   "hasta": 3277,
+   "lineas": [
+    19
+   ],
+   "ancho": 1360,
+   "corre": 230,
+   "fondo": "#F3E9D2",
+   "texto": "#2B2420",
+   "arriba": [
+    "Watch the",
+    "full dive"
+   ],
+   "clave": "full dive",
+   "chico": "Full video on our channel",
+   "tono_chico": "#2B2420",
+   "funde": 12,
+   "tono_clave": "#C8553D"
+  }
+ ],
+ "musica": [
+  {
+   "desde": 20,
+   "hasta": 360,
+   "acorde": [
+    123.47,
+    185.0,
+    220.0
+   ],
+   "db": -2,
+   "brillo": 0.45,
+   "capas": 2,
+   "entra": 0.4,
+   "sale": 0.8
+  },
+  {
+   "desde": 345,
+   "hasta": 704,
+   "acorde": [
+    69.3,
+    138.59
+   ],
+   "db": -1,
+   "brillo": 0.55,
+   "capas": 0,
+   "entra": 0.6,
+   "sale": 0.8
+  },
+  {
+   "desde": 684,
+   "hasta": 849,
+   "acorde": [
+    69.3,
+    98.0,
+    196.0
+   ],
+   "db": -1,
+   "brillo": 0.6,
+   "capas": 0,
+   "entra": 0.6,
+   "sale": 0.6
+  },
+  {
+   "desde": 837,
+   "hasta": 1334,
+   "acorde": [
+    146.83,
+    220.0,
+    293.66,
+    369.99
+   ],
+   "db": 1,
+   "brillo": 0.8,
+   "capas": 0,
+   "entra": 0.5,
+   "sale": 0.8
+  },
+  {
+   "desde": 1326,
+   "hasta": 1406,
+   "acorde": [],
+   "db": -6,
+   "brillo": 1,
+   "capas": 1,
+   "entra": 0.3,
+   "sale": 0.1
+  },
+  {
+   "desde": 1320,
+   "hasta": 1498,
+   "acorde": [
+    98.0,
+    196.0,
+    246.94,
+    293.66
+   ],
+   "db": 0,
+   "brillo": 0.8,
+   "capas": 0,
+   "entra": 0.4,
+   "sale": 0.4
+  }
+ ]
+}
