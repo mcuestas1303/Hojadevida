@@ -5,7 +5,7 @@
 - **Objetivo comercial:** entrar al Programa de socios lo antes posible (dueño, 2026-11-23): horas de video largo y suscriptores
 - **Para qué es el video:** contestar «how big is the universe» con una historia; reemplaza a TIN-EN-L-001 (qué se hace con el anterior lo decide el dueño; guion, sección 9)
 - **Emoción principal:** asombro, con cierre de ternura
-- **Plataforma y formato:** YouTube, largo 16:9, ≈ 106 s
+- **Plataforma y formato:** YouTube, largo 16:9, ≈ 108 s
 - **Personajes que salen:** `@tin` y `@tan`
 - **Idioma:** voz en inglés; subtítulos en español grabados en la imagen
 - **Estado:** guion aprobado por el dueño el 2026-12-20. **Producir no está aprobado.** Este paquete es solo texto.
