@@ -3365,3 +3365,14 @@ El dueño vio el v7e y respondió: «No me gusta lo vas a tener que trabajar con
 - **2026-12-20 · Producción: cotización del remake ajustada a ≈ 720 mil tokens (rango 620 a 820 mil).** Confirmadas en disco, fuera del repo, la Vía Láctea, Andrómeda y el campo profundo de L-001 en `Banco de recursos externos/espacio/` (dato del Motor; créditos en `licencias.md` del size comparison, filas 14 a 16). Se restan ≈ 30 mil de la parte D. Lo demás sin cambios; nada se produce sin el sí del dueño.
 
 - **2026-12-20 · Motor: hechos del remake del universo (TIN-EN-L-003) cerrados; dos líneas ajustadas.** Sobre la hoja del Generador (`comercial/2026-12-20_hechos_universo_remake.md`, commit 3c56cac). Línea 2: nombra la constelación de Boötes en vez del mango de la Osa Mayor, que ninguna fuente dice así. Línea 14: «before the Jurassic» en vez de «before the dinosaurs», porque el margen era de solo 5 millones de años. La historia no cambia: entra en la condición del sí del dueño del 2026-12-20. El guion queda listo para grabar la voz cuando el dueño apruebe la cotización de Producción (≈ 720 mil tokens, tope de 820 mil, 0 créditos).
+
+### 2026-12-20 · Generador → Producción y Motor · Paquete del Short del océano, TIN-EN-S-011
+
+- Carpeta: `proyectos/2026-12-09_tin_y_tan_how_deep_is_the_ocean/recortes/TIN-EN-S-011/` (`paquete.md`, `partitura.json`, `subtitulos_es.txt`, `voz_en.txt`, `publicacion.md`, `descripcion_en.txt`).
+- Franja de arriba: `Is This the Hades Zone?`; debajo, la profundidad de cada bloque, y «≈ 10,935 m» recién desde la línea 15.
+- Cierre, durante la línea 19: `Watch the full dive` y, más chico, `Full video on our channel`.
+- Corte: líneas 3, 4, 7, 8, 9, 15, 16, 17 y 19 en seis bloques; suman 45,2 s sin aire entre bloques (meta 40 a 45, tope 50).
+- Título: «The Hades Zone: How Deep Is the Ocean?», filtro PASA con 0 errores y 1 aviso. Video relacionado: el largo.
+- Código en `canales/nostalgia-tin-y-tan/registro_codigos.md`.
+- La aprobación del dueño al Short llegó relatada (Producción → Motor → Generador) y no estaba anotada aquí: falta que la anote quien la oyó.
+

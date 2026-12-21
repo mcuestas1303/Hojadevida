@@ -104,3 +104,5 @@ hades
 snailfish
 # dumbo: pulpo dumbo (género Grimpoteuthis), nombre común; guion 2 de TIN-EN-L-002
 dumbo
+# Sigla de la agencia oceánica y atmosférica de EE. UU.; fuente nombrada en las descripciones del océano
+NOAA

@@ -1,0 +1,291 @@
+{
+ "codigo": "TIN-EN-S-011",
+ "version": 1,
+ "fps": 30,
+ "formato": "Short 9:16, 1080 × 1920: ventana cuadrada de 1080 × 1080 que sigue a los personajes, franja arriba (gancho y profundidad) y franja abajo (subtítulos en español)",
+ "sale_de": {
+  "codigo": "TIN-EN-L-002",
+  "pieza": "4a02e13806ee",
+  "voz": "la misma toma del largo, sin grabar nada",
+  "texto": "ninguna línea cambia; solo se eligen y se ordenan"
+ },
+ "duracion": {
+  "suma_de_bloques_s": 45.2,
+  "meta_s": [
+   40,
+   45
+  ],
+  "tope_s": 50,
+  "nota": "La suma cuenta cada bloque desde el inicio de su primera línea hasta el fin de la última, con las pausas del largo adentro. Para caer en 40 a 45 s hay que acortar la pausa entre las líneas 3 y 4 (35 fotogramas en el largo) y no dejar aire entre bloques; eso lo decide Producción al cortar"
+ },
+ "gancho": {
+  "texto_franja": "Is This the Hades Zone?",
+  "palabras": 5,
+  "detonante": "la zona hadal lleva el nombre de Hades",
+  "ancla": "segundo 0 a 5: es la pregunta que Tin dice en la línea 3; se contesta en la línea 9 (bloque 3) y se remata en la 17",
+  "no_contesta_antes_de_la_linea_9": true
+ },
+ "cierre": {
+  "principal": "Watch the full dive",
+  "secundario": "Full video on our channel",
+  "cuando": "durante la línea 19 y hasta el final",
+  "video_largo": "https://youtu.be/50t4RUGnYdw"
+ },
+ "cifra_en_pantalla": {
+  "protagonista": "≈ 10,935 m",
+  "desde": "bloque 4, cuando se dice «almost eleven kilometers»",
+  "marcas": "≈ 200 m, ≈ 4,000 m y ≈ 6,000 m reemplazan a la regla del largo, que queda fuera de la ventana; van en letra chica y con el mismo formato de cifra que la regla del largo"
+ },
+ "firma_del_lapiz": "variante «dentro de la acción» (FIRMA_LAPIZ_BUMERAN.md, 4.4): el Short termina con Tan lanzando el lápiz (línea 19). El arranque lo resuelve Producción con el molde firmado; en la línea 3 el lápiz va cayendo por delante de ellos",
+ "reglas_fijas": [
+  "aspecto de base, sin trajes ni halo",
+  "los cuerpos de Tin y Tan no se deforman por la presión",
+  "subtítulos en español grabados en la franja de abajo; no se sube ninguna pista",
+  "ningún texto en la esquina inferior derecha ni debajo de la zona de botones de Shorts"
+ ],
+ "tramos": [
+  {
+   "n": 1,
+   "paso": "gancho",
+   "lineas_del_largo": [
+    3,
+    4
+   ],
+   "origen_en_el_largo_f": [
+    340,
+    669
+   ],
+   "dura_f_minima": 329,
+   "dura_s_minima": 11.0,
+   "voz": [
+    {
+     "linea_del_largo": 3,
+     "quien": "tin",
+     "texto": "It's getting dark. So this is the Hades zone, right?",
+     "estilo": "hopeful, breezy",
+     "origen_f": [
+      340,
+      485
+     ],
+     "subtitulo_es": "Está oscureciendo. Esta es la zona Hades, ¿verdad?"
+    },
+    {
+     "linea_del_largo": 4,
+     "quien": "tan",
+     "texto": "Not even close! That's just where the sunlight fades. Less than two percent of the way.",
+     "estilo": "bright, teasing",
+     "origen_f": [
+      520,
+      669
+     ],
+     "subtitulo_es": "¡Ni cerca! Aquí apenas se apaga la luz del sol. Menos del dos por ciento del camino."
+    }
+   ],
+   "franja_de_arriba": {
+    "gancho": "Is This the Hades Zone?",
+    "profundidad": "≈ 200 m",
+    "cierre": null
+   },
+   "comunica": "Esto que ya parece hondo no es ni el dos por ciento del camino",
+   "emocion": "curiosidad que se pincha: Tin cree que ya llegó y Tan lo corrige",
+   "nota_produccion": "La pregunta de la franja de arriba es la que Tin dice en voz alta: queda abierta. La zona Hades no se explica aquí"
+  },
+  {
+   "n": 2,
+   "paso": "el peligro",
+   "lineas_del_largo": [
+    7,
+    8
+   ],
+   "origen_en_el_largo_f": [
+    1045,
+    1342
+   ],
+   "dura_f_minima": 297,
+   "dura_s_minima": 9.9,
+   "voz": [
+    {
+     "linea_del_largo": 7,
+     "quien": "tin",
+     "texto": "Why is the lantern shrinking? I barely even touched it!",
+     "estilo": "alarmed, comic",
+     "origen_f": [
+      1045,
+      1139
+     ],
+     "subtitulo_es": "¿Por qué se achica el farol? ¡Si apenas lo toqué!"
+    },
+    {
+     "linea_del_largo": 8,
+     "quien": "tan",
+     "texto": "The ocean's sitting on it, about four hundred times harder than air. Without a submarine, nobody survives that.",
+     "estilo": "energetic, matter-of-fact",
+     "origen_f": [
+      1151,
+      1342
+     ],
+     "subtitulo_es": "Tiene el océano encima: aprieta unas cuatrocientas veces más que el aire. Sin un submarino, nadie sobrevive."
+    }
+   ],
+   "franja_de_arriba": {
+    "gancho": "Is This the Hades Zone?",
+    "profundidad": "≈ 4,000 m",
+    "cierre": null
+   },
+   "comunica": "El agua aplasta el farol; sin un submarino, nadie sobrevive",
+   "emocion": "alarma cómica de Tin y calma de Tan",
+   "nota_produccion": "El farol aparece sin presentación (en el largo lo dibuja Tan en la línea 6): en el Short se entiende solo, porque es lo único que da luz. Los cuerpos no se deforman"
+  },
+  {
+   "n": 3,
+   "paso": "respuesta",
+   "lineas_del_largo": [
+    9
+   ],
+   "origen_en_el_largo_f": [
+    1370,
+    1501
+   ],
+   "dura_f_minima": 131,
+   "dura_s_minima": 4.4,
+   "voz": [
+    {
+     "linea_del_largo": 9,
+     "quien": "tan",
+     "texto": "This is the Hades zone: the deepest trenches, mostly in the Pacific.",
+     "estilo": "eager, explaining",
+     "origen_f": [
+      1370,
+      1501
+     ],
+     "subtitulo_es": "Esta es la zona Hades: las fosas más hondas, casi todas en el Pacífico."
+    }
+   ],
+   "franja_de_arriba": {
+    "gancho": "Is This the Hades Zone?",
+    "profundidad": "≈ 6,000 m",
+    "cierre": null
+   },
+   "comunica": "Esta sí es la zona Hades: las fosas más hondas, casi todas en el Pacífico",
+   "emocion": "asombro: ahora sí",
+   "nota_produccion": "Aquí se contesta la pregunta de la franja, no antes"
+  },
+  {
+   "n": 4,
+   "paso": "el fondo",
+   "lineas_del_largo": [
+    15
+   ],
+   "origen_en_el_largo_f": [
+    2200,
+    2391
+   ],
+   "dura_f_minima": 191,
+   "dura_s_minima": 6.4,
+   "voz": [
+    {
+     "linea_del_largo": 15,
+     "quien": "tan",
+     "texto": "The Challenger Deep. Almost eleven kilometers, about two hours on foot, straight down.",
+     "estilo": "whispered, awed",
+     "origen_f": [
+      2200,
+      2391
+     ],
+     "subtitulo_es": "El abismo Challenger. Casi once kilómetros, unas dos horas a pie, derecho hacia abajo."
+    }
+   ],
+   "franja_de_arriba": {
+    "gancho": "Is This the Hades Zone?",
+    "profundidad": "≈ 10,935 m",
+    "cierre": null
+   },
+   "comunica": "El punto más hondo: casi once kilómetros, dos horas a pie hacia abajo",
+   "emocion": "asombro en su punto más alto",
+   "nota_produccion": "Única cifra protagonista del Short: entra en la franja de arriba cuando Tan dice «almost eleven kilometers», no antes"
+  },
+  {
+   "n": 5,
+   "paso": "ubicación",
+   "lineas_del_largo": [
+    16,
+    17
+   ],
+   "origen_en_el_largo_f": [
+    2425,
+    2677
+   ],
+   "dura_f_minima": 252,
+   "dura_s_minima": 8.4,
+   "voz": [
+    {
+     "linea_del_largo": 16,
+     "quien": "tin",
+     "texto": "Wait, your map says Mariana Trench. So is this the Hades?",
+     "estilo": "sharp, catching on",
+     "origen_f": [
+      2425,
+      2532
+     ],
+     "subtitulo_es": "Espera, tu mapa dice fosa de las Marianas. ¿Esto es el Hades?"
+    },
+    {
+     "linea_del_largo": 17,
+     "quien": "tan",
+     "texto": "Both! The Mariana Trench is part of the Hades, and this is its deepest spot.",
+     "estilo": "warm, lively",
+     "origen_f": [
+      2545,
+      2677
+     ],
+     "subtitulo_es": "¡Las dos! La fosa de las Marianas es parte del Hades; este es su punto más hondo."
+    }
+   ],
+   "franja_de_arriba": {
+    "gancho": "Is This the Hades Zone?",
+    "profundidad": "≈ 10,935 m",
+    "cierre": null
+   },
+   "comunica": "La fosa de las Marianas es parte del Hades y este es su punto más hondo",
+   "emocion": "duda de Tin que se resuelve",
+   "nota_produccion": "El mapa de Tan tiene que quedar dentro de la ventana cuadrada en la línea 16"
+  },
+  {
+   "n": 6,
+   "paso": "cierre",
+   "lineas_del_largo": [
+    19
+   ],
+   "origen_en_el_largo_f": [
+    3111,
+    3266
+   ],
+   "dura_f_minima": 155,
+   "dura_s_minima": 5.2,
+   "voz": [
+    {
+     "linea_del_largo": 19,
+     "quien": "tan",
+     "texto": "Subscribe. There's a whole lot of map left to draw.",
+     "estilo": "warm, resolved",
+     "origen_f": [
+      3111,
+      3266
+     ],
+     "subtitulo_es": "Suscríbete. Queda muchísimo mapa por dibujar."
+    }
+   ],
+   "franja_de_arriba": {
+    "gancho": null,
+    "profundidad": "(la franja de profundidad se apaga)",
+    "cierre": {
+     "principal": "Watch the full dive",
+     "secundario": "Full video on our channel"
+    }
+   },
+   "comunica": "Queda casi todo el mapa por dibujar: el resto está en el video largo",
+   "emocion": "calidez; invitación",
+   "nota_produccion": "Tan lanza el lápiz hacia arriba: es la firma «dentro de la acción» de la salida. El texto de cierre entra con la línea 19 y se queda hasta el último fotograma"
+  }
+ ]
+}
