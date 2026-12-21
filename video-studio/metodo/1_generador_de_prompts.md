@@ -110,7 +110,7 @@ fija la orden; donde A15 no rija (otro canal, otra línea), manda el `PARAMETROS
 | P2 | Dirección | `02_prompt/direccion.md` | Sí |
 | P3 | Ficha técnica (rúbrica) | `02_prompt/ficha_tecnica.md` | Sí |
 | P4 | Partitura emocional (reemplaza al perfil emocional; dueño, 2026-12-07): la curva tramo por tramo y su copia para programas. `validar_prompt.py` las exige llenas y con los mismos tramos; si la orden no trae la curva pedida ni los topes, se le piden al Motor | `02_prompt/partitura_emocional.md`, `02_prompt/partitura.json` | Sí |
-| P5 | Prompt validado | `02_prompt/prompt.md` | Sí |
+| P5 | Prompt validado, con la tabla de hooks de la orden y cada hook escrito en su plano (`metodo/ganchos.md`, sección 6; dueño, 2026-12-21). Si la orden no la trae, se le pide al Motor | `02_prompt/prompt.md` | Sí |
 | P6 | Publicación: título con su ficha, descripción con fuentes, portada, **miniatura propia definida** (formato, texto, imagen, porqué y métrica; nunca «un fotograma del video» con subtítulo), etiquetas; la descripción lleva las cifras exactas, los supuestos de cada equivalencia y las fuentes (2d) | `publicacion.md`, `ficha.json` | Sí |
 | P7 | Guion de voz y subtítulos (idioma del canal y traducción): guion entero para un solo pedido, voces, un estilo por línea igual al de la partitura, líneas de 2 s o más (2c); por cada cifra, su equivalencia dicha; en pantalla solo la cifra protagonista (2d) | dentro de la dirección y en `voz` y `datos` de la receta; `subtitulos_*.srt` los hace producción | Sí |
 | P8 | Lista de piezas: qué se reutiliza de la biblioteca, qué se adapta, qué se construye, con quién lo hace | tabla en el brief | Sí |

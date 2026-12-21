@@ -128,6 +128,7 @@ fondo azul.
 7. ¿Cada cosa escrita tiene su recurso o su «no existe: pedir»?
 8. ¿Pasa la prueba de interés? ¿Cada etapa del círculo se puede contar en una frase?
 9. Leído contra `expectativa_del_dueno.md`: ¿hay algo que él ya haya tenido que señalar antes?
+10. ¿Está la tabla de hooks y cada cruce de paso deja una pregunta abierta que después se paga?
 
 ## 5b. Lo que ya se había investigado y nadie usaba al escribir (unido el 2026-12-11)
 
@@ -212,6 +213,9 @@ de dos personajes casi quietos hablando dentro de un círculo, sin que se leyera
 
 Cada historia sale con su detonante, su título, su idea de imagen de entrada y el segundo del video donde eso se cumple.
 La lógica y el ejemplo están en `historias/gancho_titulo_e_imagen.md`.
+
+**Y con su cadena de hooks** (dueño, 2026-12-21): entrada, apertura, confirmación, pregunta madre, un relevo por cada cruce
+de paso y cierre, según `metodo/ganchos.md`, sección 6. Sin esa tabla el guion no se presenta.
 
 ## 9. Lo que el público va a preguntar (opiniones recibidas, 2026-12-16)
 

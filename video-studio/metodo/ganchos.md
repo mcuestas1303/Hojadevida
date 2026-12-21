@@ -78,3 +78,33 @@ feed de Shorts, no por búsqueda. Y ninguna fuente da volumen absoluto.
 
 Antecedentes sin patrón nombrado (para comparar): short 1, «How many turns?», 21 % se quedó a mirar; short 2, «How many
 days did we wait for GTA 6?», 52 % (cifras redondeadas de la lectura de Studio del 2026-11-26).
+
+## 6. Los hooks van con los ocho pasos (Motor, 2026-12-21; bloquea)
+
+Dueño, textual: «No inlcuiste en el metodo definir los hooks». Hasta hoy había método para el título y la imagen
+(`historias/gancho_titulo_e_imagen.md`) y para los primeros tres segundos (secciones 1 a 5), pero ninguno pedía definirlos
+al escribir los ocho pasos. Lo que sigue es lectura del Motor, **sin probar en Studio**.
+
+Un hook es **una pregunta abierta en la cabeza de quien mira**. Un video largo no lleva uno: lleva una cadena.
+
+| Hook | Dónde | Qué hace |
+|---|---|---|
+| H1 · Entrada | Título e imagen | Hace entrar; lleva su ancla |
+| H2 · Apertura | 0 a 3 s | Algo raro se ve y se oye antes del segundo 3 |
+| H3 · Confirmación | 5 a 10 s | Nombra lo que prometió el título: ahí estuvo la caída más fuerte que se midió en el canal |
+| H4 · Pregunta madre | Antes del segundo 15 | La que sostiene todo el video; se contesta recién en los pasos 7 u 8 |
+| H5 · Relevos | Los últimos 2 a 3 s de cada paso | Al cerrar una pregunta ya hay otra abierta. Siete relevos, uno por cruce de paso |
+| H6 · Cierre | Último plano | Lo que queda pensando y, si el tema siguiente está elegido, el puente hacia él |
+
+**Reglas**
+1. Cada hook se escribe con cinco datos: segundo, qué se ve o se oye, qué pregunta abre, dónde se paga y si es fuerte o débil.
+2. Todo hook se paga dentro del video. Lo que no se paga es engaño y se quita. El cierre puede quedar abierto si el video lo dice.
+3. Entre la entrada y el paso 7 nunca hay un momento sin pregunta abierta. Los cruces de más riesgo son los que traen
+   alivio o terminan en un dato: 5 a 6 y 7 a 8.
+4. Primero se intenta con imagen u objeto sembrado; una línea nueva, solo si la imagen no alcanza. Prohibido «quedate
+   hasta el final» y sus variantes.
+5. Un hook débil se arregla antes de pintar, o se deja escrito por qué se acepta.
+6. Se mide con la curva de retención en el segundo de cada hook; el resultado va al banco (sección 5).
+
+**Quién:** el Motor los define con el guion (sección «Hooks»); el Generador los pasa al prompt, en el plano que toca; el
+director creativo los critica. Ningún programa lo comprueba todavía: se revisa a mano. En contenido infantil no se aplica.

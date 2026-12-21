@@ -35,6 +35,8 @@ encontró aburrida. Era una lista que baja: nadie quería nada, nada costaba nad
    aprueba por pasos; lo ya aprobado no se rehace.
 7. **Prueba de interés antes de la animática**, que el Motor contesta por escrito en la orden: ¿quién quiere qué?,
    ¿qué se lo impide?, ¿qué le cuesta?, ¿qué cambió? Si una queda en blanco, no se ordena.
+8. **Cada cruce de paso lleva su hook** (dueño, 2026-12-21): al cerrar un paso ya hay otra pregunta abierta. La tabla se
+   escribe con el círculo: `metodo/ganchos.md`, sección 6.
 
 ## 3. Tamaños
 

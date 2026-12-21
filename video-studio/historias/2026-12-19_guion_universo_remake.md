@@ -73,6 +73,30 @@ Líneas bajas, cada una con su misterio: 10 (llegan al vacío), 11 (nadie contes
 **Lo que nadie dice (2 + 2):** Tin empezó burlándose del hueco y termina cuidando a quien pudiera estar del otro lado.
 El lápiz queda siempre en manos de Tan.
 
+## 5b. Hooks (Motor, 2026-12-21; `metodo/ganchos.md`, sección 6)
+
+Segundos estimados. **Pregunta madre: ¿vive alguien en la Gran Nada?** Ninguna línea cambia con lo que está en esta tabla.
+
+| Hook | Segundo | Qué se ve o se oye | Pregunta que abre | Dónde se paga | Fuerza |
+|---|---|---|---|---|---|
+| H1 Entrada | — | Título e imagen (sección 2) | ¿Qué es la Gran Nada? | Pasos 1 y 5 | Fuerte |
+| H2 Apertura | 0 a 5 | El mapa con un hueco en blanco; «you missed a spot» | ¿Por qué hay un hueco? | Línea 2 | Fuerte |
+| H3 Confirmación | 5 a 10 | «That's the Great Nothing» | ¿Cómo una nada tiene nombre? | Línea 13 | Fuerte |
+| H4 Pregunta madre | 12 a 15 | Tin golpea y pega la oreja: «I bet somebody lives there» | ¿Vive alguien? | Líneas 11 y 20 | Fuerte |
+| Relevo 2 a 3 | 15 | Tin pide silencio y nadie contesta; Tan ya sabe algo | ¿Qué hay adentro? | Paso 5 | Fuerte |
+| Relevo 3 a 4 | 20 a 25 | **Nuevo:** al saltar la baldosa brilla algo debajo, menos de un segundo. El Sol ya quedó atrás | ¿Qué brilló? ¿Cuánto falta? | Línea 18, la moneda | Media |
+| Relevo 4 a 5 | 41 a 44 | Las galaxias se apagan hasta cero | ¿Quién las apagó? | Líneas 10 y 13 | Fuerte |
+| Relevo 5 a 6 | 62 a 66 | **Nuevo:** mientras miran pasar el hilo blanco hacia la derecha, detrás de ellos la raya amarilla se ve terminar en punta. Lo ve el público, ellos no | ¿Y cómo vuelven? | Líneas 15 a 17 | Era débil: cerraba con un dato |
+| Relevo 6 a 7 | 74 a 76 | Casa no se ve; Tin se pega a Tan | ¿Podrán volver? | Paso 7 | Fuerte |
+| Relevo 7 a 8 | 88 a 91 | **Nuevo:** con todo ya medido, el hueco sigue en blanco y la punta del lápiz de Tan queda en el aire justo encima | ¿Lo van a llenar? | Línea 20 | Era débil: el regreso trae alivio |
+| H6 Cierre | 96 a 106 | «Somebody might be looking»; una sola luz en la ciudad | ¿Habrá alguien mirando? | Queda abierta y el video lo dice | Fuerte |
+
+**Lo que falta:**
+- «How big is the universe», la mitad buscada del título, no se nombra al principio; el tamaño entra recién en la línea 8
+  (≈ segundo 33). Propuesta para la línea 4, **pendiente del sí del dueño**: «Then let's go knock. It's a big universe.
+  Grab that light!» (≈ 1 s más).
+- El puente al video siguiente se define cuando se elija ese tema.
+
 ## 6. Preguntas que el público va a traer
 
 - ¿Dónde queda? Línea 2 y el telescopio. Pronunciación para la toma: Boötes = «boh-OH-teez». ¿Es un agujero negro? Líneas 12 y 13. ¿Entonces cuánto mide todo? Línea 18.
