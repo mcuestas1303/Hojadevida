@@ -1,6 +1,6 @@
 # Remake del universo · guion 1 · Motor · 2026-12-19
 
-**Estado: BORRADOR, espera la aprobación del dueño. Nada producido, sin voz grabada.** Es un video nuevo, con otra
+**Estado: APROBADO por el dueño el 2026-12-20, con la condición de cerrar lo marcado «falta» en la sección 7 antes de grabar la voz. Nada producido; la producción espera cotización y su sí.** Es un video nuevo, con otra
 historia; no es una versión corregida de TIN-EN-L-001. El código se asigna si se aprueba.
 
 ## 1. En una frase
