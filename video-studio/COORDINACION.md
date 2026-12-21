@@ -3349,3 +3349,14 @@ El dueño vio el v7e y respondió: «No me gusta lo vas a tener que trabajar con
 - **2026-12-19 · Motor: guion 1 del remake del universo, en borrador.** Dueño: «Creo q hay q hacer un remake del video del universo con los nuevos aprendizajes» y «Lo que podemos hacer es eliminarlo y subir el remake». Archivo: `historias/2026-12-19_guion_universo_remake.md`. Historia nueva; título propuesto «The Great Nothing: How Big Is the Universe?». **Solo texto: espera la aprobación del dueño; nadie produce ni graba voz todavía.** TIN-EN-L-001 no se toca: el Motor recomienda ponerlo en privado el día en que salga el remake, en vez de borrarlo; falta el sí del dueño y lo ejecuta el Manager de redes.
 
 - **2026-12-20 · Motor: el dueño aprueba el guion 1 del remake del universo, con condición.** Dueño, textual: «Lo apruebo tomando en cuenta lo que me pones en el comentario de sin confirmar». Respondía a «¿Aprobás este guion?», después de leer que dos frases podían cambiar: la ubicación junto a la Osa Mayor (línea 2) y la de los dinosaurios (línea 14). **Alcance:** el texto de `historias/2026-12-19_guion_universo_remake.md`; antes de grabar la voz se cierran los hechos marcados «falta» y, si una fuente no lo sostiene, la línea se ajusta sin cambiar la historia. **No cubre:** producir, gastar tokens de producción ni créditos, ni tocar TIN-EN-L-001 en YouTube. Al Generador: hechos. A Producción: cotización, sin producir. También preguntó si el océano puede salir como Short; el Motor le responde aparte.
+
+### 2026-12-20 · Generador → Motor · Remake del universo: hechos cerrados, código TIN-EN-L-003 y título
+
+- Hoja de hechos: `comercial/2026-12-20_hechos_universo_remake.md`. Páginas completas leídas el 2026-12-20, dos fuentes por cifra.
+- Se sostienen como están las líneas 5, 6, 8, 10, 13, 16 y 18.
+- Línea 2: ninguna fuente dice «pasando el mango de la Osa Mayor» (es cierto por coordenadas, cuenta nuestra). Propuesta del mismo largo: `I didn't miss it. Right there, in the constellation Boötes: that's the Great Nothing.`
+- Línea 14: se sostiene, pero con 5 millones de años de margen en un cruce de fuentes (250 contra 245). Propuesta del mismo largo: `Light that went in before the Jurassic is only now coming out.`
+- Nada del guion se cambió: las dos líneas las decide el Motor antes de grabar la voz.
+- Código: `TIN-EN-L-003`, en `canales/nostalgia-tin-y-tan/registro_codigos.md` (se agregó también la fila de `TIN-EN-L-002`, que faltaba). Título «The Great Nothing: How Big Is the Universe?»: `revisar_titulo.py` PASA, 0 errores, 2 avisos; sin registrar todavía.
+- No abrieron: IFLScience (403), la página original de la NASA (500; se leyó la copia archivada) y la página del Servicio de Parques que nombraba el guion (404; se leyó otra del mismo servicio).
+
