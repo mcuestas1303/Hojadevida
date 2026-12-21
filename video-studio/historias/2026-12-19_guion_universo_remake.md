@@ -1,7 +1,7 @@
 # Remake del universo · guion 1 · Motor · 2026-12-19
 
 **Estado: APROBADO por el dueño el 2026-12-20, con la condición de cerrar lo marcado «falta» en la sección 7 antes de grabar la voz. Nada producido; la producción espera cotización y su sí.** Es un video nuevo, con otra
-historia; no es una versión corregida de TIN-EN-L-001. El código se asigna si se aprueba.
+historia; no es una versión corregida de TIN-EN-L-001. Código: TIN-EN-L-003.
 
 ## 1. En una frase
 
@@ -31,7 +31,7 @@ no es trampa.
 
 ```text
 01 · Tin (teasing, bright): Tan, you missed a spot. Your map's got a hole in it.
-02 · Tan (lively, proud): I didn't miss it. Just past the Big Dipper's handle: that's the Great Nothing.
+02 · Tan (lively, proud): I didn't miss it. Right there, in the constellation Boötes: that's the Great Nothing.
 03 · Tin (cocky, amused): Nobody names a nothing. I bet somebody lives there.
 04 · Tan (playful, daring): Then let's go knock. Grab that light!
 05 · Tin (thrilled, breathless): The Sun already? That was only eight minutes!
@@ -43,7 +43,7 @@ no es trampa.
 11 · Tin (hushed, hopeful): Hello? Anybody home?
 12 · Tin (nervous, quick): So it's a black hole, right?
 13 · Tan (energetic, explaining): The opposite! A black hole is packed. Here we'd expect about two thousand galaxies. We've found around sixty.
-14 · Tan (eager, amazed): Light that went in before the dinosaurs is only now coming out.
+14 · Tan (eager, amazed): Light that went in before the Jurassic is only now coming out.
 15 · Tin (small, worried): Can you see our light from here?
 16 · Tan (soft, honest): No. It hasn't had time to get here.
 17 · Tin (urgent, comic): Okay. Fold the map. Fold it now!
@@ -61,7 +61,7 @@ Líneas bajas, cada una con su misterio: 10 (llegan al vacío), 11 (nadie contes
 
 | Paso | Líneas | Qué pasa y qué se ve |
 |---|---|---|
-| You | 1–2 | Tan dibuja de rodillas sobre el mapa. Tin, parado encima, señala el hueco con el pie. Tan sube el telescopio hasta el mango de la Osa Mayor |
+| You | 1–2 | Tan dibuja de rodillas sobre el mapa. Tin, parado encima, señala el hueco con el pie. Tan apunta el telescopio a la constelación de Boötes, cerca de la punta del mango de la Osa Mayor |
 | Need | 3 | Tin golpea el hueco con los nudillos, como una puerta. Quiere que haya alguien |
 | Go | 4–5 | Tan traza una raya de luz desde el foco hasta el papel; se agarran y entran. La baldosa floja salta, la sábana se infla. Pasa el Sol |
 | Search | 6–9 | Próxima parada, la estrella vecina; después la Vía Láctea entera se achica detrás; galaxias por todos lados que se van apagando, hasta quedar dos, una, ninguna |
@@ -75,22 +75,21 @@ El lápiz queda siempre en manos de Tan.
 
 ## 6. Preguntas que el público va a traer
 
-- ¿Dónde queda? Línea 2 y el telescopio. ¿Es un agujero negro? Líneas 12 y 13. ¿Entonces cuánto mide todo? Línea 18.
+- ¿Dónde queda? Línea 2 y el telescopio. Pronunciación para la toma: Boötes = «boh-OH-teez». ¿Es un agujero negro? Líneas 12 y 13. ¿Entonces cuánto mide todo? Línea 18.
 
 ## 7. Hechos
 
-| Línea | Hecho | Fuente y estado |
-|---|---|---|
-| 2, 10 | Vacío de Boötes, apodado «Great Nothing»; está en la constelación de Boötes, junto al mango de la Osa Mayor | Apodo y constelación: Wikipedia y Sky at Night. «Just past the handle»: **falta fuente que lo diga así**; si no aparece, la línea nombra la constelación |
-| 5, 6 | Luz del Sol ≈ 8 minutos; estrella más cercana ≈ 4,2 años luz | PBS, NASA |
-| 8 | Vía Láctea ≈ 100.000 años luz; cientos de miles de millones de galaxias | Ya usados en L-001 y en `comercial/2026-11-27_hechos_short6_how_big_is_the_universe.md` |
-| 13 | ≈ 60 galaxias encontradas donde se esperaban ≈ 2.000 | NASA Blueshift (las 60); IFLScience (las dos cifras) |
-| 14 | Cruzarlo le toma a la luz entre 250 y 330 millones de años; los dinosaurios son posteriores | Tamaño: NASA Blueshift. Cuenta nuestra, sin contar la expansión. Dinosaurios: ≈ 233 a 245 millones (Servicio de Parques de EE. UU.; Museo de Historia Natural de Londres). **Justo en el extremo bajo: 250 contra 245** |
-| 16 | La luz de la azotea no llegó: está a cientos de millones de años luz | Sky at Night, ≈ 700 millones |
-| 18 | Moneda de 2 cm = galaxia: vacío de 50 a 66 m; universo observable ≈ 18 km, casi 4 horas a 5 km/h | Cuenta nuestra sobre las cifras de arriba |
+Cerrados por el Generador el 2026-12-20 con páginas completas, dos fuentes por cifra:
+`comercial/2026-12-20_hechos_universo_remake.md`. Todas las líneas se sostienen. Dos se ajustaron (decisión del Motor,
+dentro de la aprobación del dueño):
 
-Se leyeron en resúmenes de buscador el 2026-12-19, no en la página completa. **Antes de grabar la voz** se abren las
-fuentes y se cierran los faltantes en negrita. Cifra protagonista en pantalla: ninguna otra que «≈ 60 of 2,000»; las demás, solo en voz.
+- **Línea 2:** ninguna fuente dice «junto al mango de la Osa Mayor» (es cierto por coordenadas, a ≈ 11°). Ahora nombra la
+  constelación de Boötes. El telescopio sigue apuntando hacia allí.
+- **Línea 14:** con «dinosaurs» el margen era de 5 millones de años (250 contra 245). Con «the Jurassic» (≈ 201 millones)
+  el margen es de 49 millones o más.
+
+El tamaño del vacío no es una medida cerrada (de 250 a ≈ 400 millones de años luz según la fuente): en pantalla y en la
+descripción va como rango, nunca una cifra exacta. La moneda de la línea 18 sale de 50 a 66 m: «half a soccer field».
 
 ## 8. Producción
 
