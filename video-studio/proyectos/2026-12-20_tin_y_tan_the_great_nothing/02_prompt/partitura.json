@@ -1,0 +1,824 @@
+{
+ "codigo": "TIN-EN-L-003",
+ "version": 1,
+ "fps": 30,
+ "titulo_de_trabajo": "The Great Nothing: How Big Is the Universe?",
+ "orden": "pedido del Motor del 2026-12-20; guion 1 aprobado por el dueño (historias/2026-12-19_guion_universo_remake.md), con las líneas 2 y 14 cerradas en comercial/2026-12-20_hechos_universo_remake.md",
+ "estado": "solo texto: nada pintado ni grabado. El dueño todavía no aprobó producir",
+ "forma_de_contar": {
+  "esta_pieza": "viaje de ida y vuelta con una pregunta retenida (¿vive alguien ahí?) y cierre íntimo",
+  "video_anterior": "TIN-EN-L-002: el viaje (descenso) con remate de documental abierto"
+ },
+ "tiempos": {
+  "estado": "estimados",
+  "fuente": "3,0 palabras por segundo dentro de la línea, con un mínimo de 2 s por línea, más la acción escrita en el prompt"
+ },
+ "metodo_de_historia": "círculo de ocho pasos",
+ "circulo": [
+  {
+   "paso": 1,
+   "etapa": "You",
+   "tramos": [
+    1
+   ],
+   "lineas": [
+    1,
+    2
+   ],
+   "en_una_frase": "Tan dibuja su mapa del cielo en la azotea y Tin se burla del hueco que quedó en blanco.",
+   "segundos": 10.5
+  },
+  {
+   "paso": 2,
+   "etapa": "Need",
+   "tramos": [
+    2
+   ],
+   "lineas": [
+    3
+   ],
+   "en_una_frase": "Tin no acepta un lugar sin nadie y quiere que alguien conteste.",
+   "segundos": 5.0
+  },
+  {
+   "paso": 3,
+   "etapa": "Go",
+   "tramos": [
+    3
+   ],
+   "lineas": [
+    4,
+    5
+   ],
+   "en_una_frase": "Se agarran de una raya de luz y entran de cabeza al mapa; el Sol pasa enseguida.",
+   "segundos": 10.0
+  },
+  {
+   "paso": 4,
+   "etapa": "Search",
+   "tramos": [
+    4,
+    5
+   ],
+   "lineas": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "en_una_frase": "Cada parada queda muchísimo más lejos que la anterior, hasta que las galaxias se apagan.",
+   "segundos": 19.0
+  },
+  {
+   "paso": 5,
+   "etapa": "Find",
+   "tramos": [
+    6,
+    7
+   ],
+   "lineas": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "en_una_frase": "Llegan al vacío: nadie contesta, y no es un agujero negro sino un lugar casi sin galaxias.",
+   "segundos": 22.0
+  },
+  {
+   "paso": 6,
+   "etapa": "Take",
+   "tramos": [
+    8
+   ],
+   "lineas": [
+    15,
+    16
+   ],
+   "en_una_frase": "Tin busca la luz de casa y no está: todavía no llegó hasta ahí.",
+   "segundos": 9.5
+  },
+  {
+   "paso": 7,
+   "etapa": "Return",
+   "tramos": [
+    9
+   ],
+   "lineas": [
+    17,
+    18
+   ],
+   "en_una_frase": "Tan dobla el mapa, caen en la azotea y una moneda le da tamaño a todo.",
+   "segundos": 15.0
+  },
+  {
+   "paso": 8,
+   "etapa": "Change",
+   "tramos": [
+    10
+   ],
+   "lineas": [
+    19,
+    20,
+    21
+   ],
+   "en_una_frase": "Tin ya no quiere tapar el hueco: deja la luz prendida por si alguien mira.",
+   "segundos": 15.0
+  }
+ ],
+ "prueba_de_interes": {
+  "quien_quiere_que": "Tin quiere que en el hueco del mapa viva alguien",
+  "que_se_lo_impide": "la distancia: cada tramo es mayor que el anterior y al llegar no hay nadie",
+  "que_le_cuesta": "sentirse lejos de todo: desde ahí ni la luz de casa se ve",
+  "que_cambio": "empezó burlándose del hueco y termina dejando la luz prendida para otro"
+ },
+ "pregunta_abierta": "¿Vive alguien en el hueco del mapa? Se abre en la línea 3, se contesta a medias en la 11 (nadie responde) y Tin la deja abierta a propósito en la 20.",
+ "en_juego": "Si no van, Tin se queda con su burla y Tan con un hueco que nadie entiende; al ir, se arriesgan a quedar más lejos de casa de lo que alcanza la luz.",
+ "corazon": "Tin y Tan: uno necesita que haya alguien, la otra sabe lo que hay; el foco amarillo es casa.",
+ "pago": "Línea 18 (el tamaño, con la moneda) y línea 20 (la luz prendida).",
+ "gancho": {
+  "detonante": "«The Great Nothing», apodo del vacío de Boötes",
+  "titulo": "The Great Nothing: How Big Is the Universe?",
+  "filtro_de_titulo": "PASA, 0 errores, 2 avisos (2026-12-20)",
+  "imagen": "las caras de Tin y Tan muy de cerca, iluminadas desde abajo por un foco amarillo; detrás, un cielo lleno de galaxias con un hueco negro redondo. Debajo, «THE GREAT NOTHING» imponente y «How Big Is the Universe?» en letra normal",
+  "ancla": "el hueco está en el mapa desde el fotograma 0 y se nombra en la línea 2 (≈ segundo 6); el tamaño se contesta en la línea 18 (≈ segundo 82)"
+ },
+ "duracion_objetivo": {
+  "fotogramas": 3180,
+  "segundos": 106.0,
+  "tolerancia_s": [
+   95,
+   115
+  ],
+  "meta_s": [
+   95,
+   110
+  ],
+  "nota": "suma de los diez tramos: 10,5 + 5 + 10 + 13,5 + 5,5 + 9 + 13 + 9,5 + 15 + 15 = 106,0 s. Estimada; la fija la toma de voz"
+ },
+ "voz_general": {
+  "tin": "Puck",
+  "tan": "Kore",
+  "energia": "voz con energía en todo el video; baja solo en las líneas 10, 11 y 16, cada una con su misterio",
+  "pronunciacion": {
+   "Boötes": "boh-OH-teez"
+  }
+ },
+ "cruce_de_tecnica": {
+  "ida": {
+   "tramo": 3,
+   "como": "entran de cabeza al mapa: el papel hace una onda y del otro lado el dibujo del mapa es el espacio",
+   "f_previsto": 600
+  },
+  "vuelta": {
+   "tramo": 9,
+   "como": "Tan dobla el mapa por dos puntas, sin luz ni destello",
+   "f_previsto": 2370
+  }
+ },
+ "cifra_en_pantalla": {
+  "unica": "≈ 60 of 2,000",
+  "tramo": 7,
+  "nota": "las demás cifras van solo en la voz o en la descripción; el tamaño del vacío se dice siempre como rango o como comparación"
+ },
+ "topes": {
+  "silencio_voz_s": 1.5,
+  "silencios_escritos_s": {
+   "6": 2.0,
+   "8": 1.5
+  },
+  "imagen_quieta_s": 4,
+  "personajes_congelados_s": 1.5,
+  "tramo_s": [
+   4,
+   16
+  ],
+  "linea_minima_s": 2.0
+ },
+ "relevo_del_lapiz": {
+  "quien": "tin",
+  "f0": 0,
+  "f1": 3180,
+  "motivo": "el guion aprobado pone el lápiz siempre en manos de Tan; Tin no lo toca ni cuando se lo ofrecen"
+ },
+ "pedidos_canal": {
+  "nota": "estimado, sobre el guion aprobado. Lo que no aplica se dice",
+  "A4": {
+   "tramos": [
+    3
+   ],
+   "efectos": {
+    "fuego": [
+     3
+    ]
+   },
+   "como": "Llamas del Sol al pasar (3). Sin humo: en esta historia nada se quema ni echa humo, y no se inventa uno"
+  },
+  "A5": {
+   "tramos": [
+    2,
+    9
+   ],
+   "como": "Los nudillos de Tin contra el piso de papel: el mapa se hunde un poco y vuelve (2). Tin y Tan caen sentados en la azotea: polvo y la baldosa floja que suena (9)"
+  },
+  "A6": {
+   "tramos": [
+    3
+   ],
+   "efectos": {
+    "explosion": [
+     3
+    ]
+   },
+   "como": "Onda hacia afuera del papel cuando entran de cabeza al mapa (3). Ninguna implosión. Sin destello"
+  },
+  "A7": {
+   "tramos": [
+    2,
+    9
+   ],
+   "como": "Un sonido por contacto en su fotograma: nudillos en el piso (2), caída sentados (9). El golpe en el vacío (6) va mudo a propósito"
+  },
+  "A8": {
+   "tramos": [
+    3,
+    9,
+    10
+   ],
+   "como": "La baldosa floja salta al entrar al mapa y queda corrida (3); sigue corrida al volver (9) y en el plano final (10). El mapa queda con el pliegue del doblez (9, 10)"
+  },
+  "A16": {
+   "tramos": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "como": "Viaje de ida y vuelta con pregunta retenida; el video anterior fue un descenso con remate de documental abierto. Ninguna reacción se repite tres veces"
+  },
+  "A17": {
+   "tramos": [
+    3,
+    9
+   ],
+   "como": "Dos cruces con causa: entrar al mapa (3) y doblarlo para salir (9)"
+  },
+  "A18": {
+   "tramos": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "como": "Cada tramo tiene su idea de imagen en «imagen_dice»"
+  }
+ },
+ "reglas_fijas": [
+  "aspecto de base, sin trajes ni halo",
+  "los cuerpos de Tin y Tan no sufren la física: ni el vacío, ni el frío, ni la velocidad los deforman",
+  "el lápiz siempre en manos de Tan",
+  "subtítulos en español grabados en la imagen; no se sube ninguna pista",
+  "no se cambian las 21 líneas ni la historia"
+ ],
+ "tramos": [
+  {
+   "n": 1,
+   "fotogramas": [
+    0,
+    315
+   ],
+   "fotogramas_estado": "estimado; lo fija la toma de voz",
+   "paso_del_circulo": 1,
+   "etapa_del_circulo": "You",
+   "representa_aqui": "Tin y Tan en su azotea, cómodos; Tin se burla del hueco",
+   "comunica": "El mapa de Tan tiene un hueco en blanco y Tan lo dejó así a propósito: tiene nombre.",
+   "paso": "paso 1 · You",
+   "emocion": "E03",
+   "intensidad": 3,
+   "ritmo": "sostiene",
+   "golpes_10s": 3,
+   "voz": [
+    {
+     "linea": 1,
+     "quien": "tin",
+     "texto": "Tan, you missed a spot. Your map's got a hole in it.",
+     "estilo": "teasing, bright",
+     "f_voz": 30,
+     "dura_f": 120
+    },
+    {
+     "linea": 2,
+     "quien": "tan",
+     "texto": "I didn't miss it. Right there, in the constellation Boötes: that's the Great Nothing.",
+     "estilo": "lively, proud",
+     "f_voz": 160,
+     "dura_f": 150
+    }
+   ],
+   "sonido": {
+    "fondo": true,
+    "silencio_s": 0
+   },
+   "tecnica": "palitos con borde de tijera sobre azotea dibujada",
+   "imagen_dice": "Azotea de noche; el mapa del cielo en el piso, grande como una alfombra, lleno de puntitos salvo un círculo en blanco. El foco amarillo sobre la puerta, arriba a la izquierda: es lo único cálido del cuadro",
+   "medida": {
+    "produccion": "el hueco se ve desde el fotograma 0; el foco amarillo está en cuadro y encendido; la línea 1 empieza antes del segundo 2",
+    "publico": "se queda a mirar pasado el segundo 5"
+   },
+   "pedidos_canal": [
+    "A16",
+    "A18"
+   ]
+  },
+  {
+   "n": 2,
+   "fotogramas": [
+    315,
+    465
+   ],
+   "fotogramas_estado": "estimado; lo fija la toma de voz",
+   "paso_del_circulo": 2,
+   "etapa_del_circulo": "Need",
+   "representa_aqui": "Tin quiere que haya alguien del otro lado; golpea el hueco como una puerta",
+   "comunica": "Tin no acepta un lugar sin nadie: apuesta a que ahí vive alguien.",
+   "paso": "paso 2 · Need",
+   "emocion": "E09",
+   "intensidad": 3,
+   "ritmo": "acelera",
+   "golpes_10s": 4,
+   "voz": [
+    {
+     "linea": 3,
+     "quien": "tin",
+     "texto": "Nobody names a nothing. I bet somebody lives there.",
+     "estilo": "cocky, amused",
+     "f_voz": 360,
+     "dura_f": 90
+    }
+   ],
+   "sonido": {
+    "fondo": true,
+    "silencio_s": 0
+   },
+   "tecnica": "palitos con borde de tijera sobre azotea dibujada",
+   "imagen_dice": "Tin, en cuclillas, golpea el círculo en blanco con los nudillos y pega la oreja al papel. Tan deja de dibujar y lo mira con la cabeza ladeada",
+   "medida": {
+    "produccion": "el golpe de nudillos suena en su fotograma; Tin se agacha y vuelve a pararse sin deformarse",
+    "publico": "nadie se va entre el segundo 10 y el 16"
+   },
+   "pedidos_canal": [
+    "A5",
+    "A7",
+    "A16",
+    "A18"
+   ]
+  },
+  {
+   "n": 3,
+   "fotogramas": [
+    465,
+    765
+   ],
+   "fotogramas_estado": "estimado; lo fija la toma de voz",
+   "paso_del_circulo": 3,
+   "etapa_del_circulo": "Go",
+   "representa_aqui": "Cruzan el umbral: entran de cabeza al mapa agarrados de una raya de luz",
+   "comunica": "Van a ir a tocar la puerta. La luz del foco tarda ocho minutos en llegar al Sol.",
+   "paso": "paso 3 · Go",
+   "emocion": "E02",
+   "intensidad": 4,
+   "ritmo": "acelera",
+   "golpes_10s": 5,
+   "voz": [
+    {
+     "linea": 4,
+     "quien": "tan",
+     "texto": "Then let's go knock. Grab that light!",
+     "estilo": "playful, daring",
+     "f_voz": 485,
+     "dura_f": 70
+    },
+    {
+     "linea": 5,
+     "quien": "tin",
+     "texto": "The Sun already? That was only eight minutes!",
+     "estilo": "thrilled, breathless",
+     "f_voz": 680,
+     "dura_f": 80
+    }
+   ],
+   "sonido": {
+    "fondo": true,
+    "silencio_s": 0
+   },
+   "tecnica": "cruce: de la azotea dibujada al mapa por dentro (papel y tinta clara sobre negro)",
+   "imagen_dice": "Tan traza con el lápiz una raya de luz desde el foco hasta el hueco. El papel hace una onda al tragarlos. Del otro lado, el mismo dibujo del mapa vuelto espacio: la raya amarilla queda atrás, hasta casa",
+   "medida": {
+    "produccion": "la entrada al papel se ve entera: carrera, clavado, onda del papel; la baldosa floja salta y queda corrida; el Sol pasa con llamas",
+    "publico": "reconoce al Sol sin que nadie lo nombre antes"
+   },
+   "dato": {
+    "cifra": "≈ 8 min (solo en la voz)",
+    "equivalencia": "el Sol ya quedó atrás y el viaje recién empieza"
+   },
+   "pedidos_canal": [
+    "A4",
+    "A6",
+    "A8",
+    "A16",
+    "A17",
+    "A18"
+   ]
+  },
+  {
+   "n": 4,
+   "fotogramas": [
+    765,
+    1170
+   ],
+   "fotogramas_estado": "estimado; lo fija la toma de voz",
+   "paso_del_circulo": 4,
+   "etapa_del_circulo": "Search",
+   "representa_aqui": "Las distancias crecen más rápido que la paciencia de Tin",
+   "comunica": "La estrella de al lado queda a cuatro años de luz; la galaxia entera, a cien mil; y es una entre miles de millones.",
+   "paso": "paso 4 · Search",
+   "emocion": "E10",
+   "intensidad": 4,
+   "ritmo": "sostiene",
+   "golpes_10s": 4,
+   "voz": [
+    {
+     "linea": 6,
+     "quien": "tan",
+     "texto": "Next star, four years. Hope you packed a snack.",
+     "estilo": "bright, teasing",
+     "f_voz": 790,
+     "dura_f": 90
+    },
+    {
+     "linea": 7,
+     "quien": "tin",
+     "texto": "Are we out of our galaxy yet?",
+     "estilo": "impatient, comic",
+     "f_voz": 925,
+     "dura_f": 70
+    },
+    {
+     "linea": 8,
+     "quien": "tan",
+     "texto": "Light needs a hundred thousand years to cross it. And it's one galaxy out of billions.",
+     "estilo": "energetic, amused",
+     "f_voz": 1000,
+     "dura_f": 160
+    }
+   ],
+   "sonido": {
+    "fondo": true,
+    "silencio_s": 0
+   },
+   "tecnica": "mapa por dentro: papel y tinta clara sobre negro, con imagen real de la Vía Láctea",
+   "imagen_dice": "Una estrella roja chica pasa a un costado. Después la cámara se aleja: el disco de la Vía Láctea, que llenaba el cuadro, queda del tamaño de una moneda en la mano de Tan. La raya amarilla sigue detrás, cada vez más fina",
+   "medida": {
+    "produccion": "tres tamaños distintos del sujeto; la Vía Láctea se achica a la vista mientras se dice la línea 8",
+    "publico": "entiende que cada parada es muchísimo más lejos que la anterior"
+   },
+   "dato": {
+    "cifra": "≈ 4,2 años luz y ≈ 100.000 años luz (solo en la voz)",
+    "equivalencia": "la Vía Láctea entera se achica hasta caber en la palma de Tan"
+   },
+   "pedidos_canal": [
+    "A16",
+    "A18"
+   ]
+  },
+  {
+   "n": 5,
+   "fotogramas": [
+    1170,
+    1335
+   ],
+   "fotogramas_estado": "estimado; lo fija la toma de voz",
+   "paso_del_circulo": 4,
+   "etapa_del_circulo": "Search",
+   "representa_aqui": "El obstáculo: el camino se queda sin nada alrededor",
+   "comunica": "Las galaxias se acaban: quedan dos, una, ninguna.",
+   "paso": "paso 4 · Search",
+   "emocion": "E15",
+   "intensidad": 3,
+   "ritmo": "frena",
+   "golpes_10s": 4,
+   "voz": [
+    {
+     "linea": 9,
+     "quien": "tin",
+     "texto": "Hey, who turned off the galaxies?",
+     "estilo": "uneasy, quick",
+     "f_voz": 1230,
+     "dura_f": 60
+    }
+   ],
+   "sonido": {
+    "fondo": true,
+    "silencio_s": 0
+   },
+   "tecnica": "mapa por dentro: papel y tinta clara sobre negro",
+   "imagen_dice": "Campo lleno de galaxias que se apagan de afuera hacia adentro. La última queda detrás de ellos y se achica. Negro",
+   "medida": {
+    "produccion": "las galaxias se apagan a la vista, de a una, hasta cero; Tin gira la cabeza buscándolas",
+    "publico": "siente el cambio antes de que Tan lo explique"
+   },
+   "pedidos_canal": [
+    "A16",
+    "A18"
+   ]
+  },
+  {
+   "n": 6,
+   "fotogramas": [
+    1335,
+    1605
+   ],
+   "fotogramas_estado": "estimado; lo fija la toma de voz",
+   "paso_del_circulo": 5,
+   "etapa_del_circulo": "Find",
+   "representa_aqui": "Encuentran lo que buscaban y no es lo que Tin quería",
+   "comunica": "Llegaron. Aquí no hay nadie que conteste.",
+   "paso": "paso 5 · Find",
+   "emocion": "E05",
+   "intensidad": 5,
+   "ritmo": "frena",
+   "golpes_10s": 2,
+   "voz": [
+    {
+     "linea": 10,
+     "quien": "tan",
+     "texto": "This is it. The Great Nothing.",
+     "estilo": "whispered, awed",
+     "f_voz": 1380,
+     "dura_f": 60
+    },
+    {
+     "linea": 11,
+     "quien": "tin",
+     "texto": "Hello? Anybody home?",
+     "estilo": "hushed, hopeful",
+     "f_voz": 1485,
+     "dura_f": 60
+    }
+   ],
+   "sonido": {
+    "fondo": true,
+    "silencio_s": 2.0,
+    "excepcion": "el golpe de nudillos de Tin en el vacío va SIN sonido, a propósito (guion aprobado): es el único contacto mudo de la pieza y no se marca como falta de A7"
+   },
+   "tecnica": "mapa por dentro: negro, sin puntos",
+   "imagen_dice": "Negro casi total. Tin y Tan chicos en el centro, iluminados solo por la raya amarilla que los trajo. Tin golpea la nada con los nudillos: el puño frena en el aire y no pasa nada",
+   "medida": {
+    "produccion": "el golpe de nudillos en el vacío no lleva sonido (excepción escrita); 2 s sin voz después de la línea 11; nadie sostiene una pose más de 1,5 s",
+    "publico": "no se va en el silencio"
+   },
+   "pedidos_canal": [
+    "A16",
+    "A18"
+   ]
+  },
+  {
+   "n": 7,
+   "fotogramas": [
+    1605,
+    1995
+   ],
+   "fotogramas_estado": "estimado; lo fija la toma de voz",
+   "paso_del_circulo": 5,
+   "etapa_del_circulo": "Find",
+   "representa_aqui": "El hallazgo: el vacío es real y enorme",
+   "comunica": "No es un agujero negro: es lo contrario. Donde debería haber unas dos mil galaxias se encontraron unas sesenta.",
+   "paso": "paso 5 · Find",
+   "emocion": "E05",
+   "intensidad": 4,
+   "ritmo": "sostiene",
+   "golpes_10s": 3,
+   "voz": [
+    {
+     "linea": 12,
+     "quien": "tin",
+     "texto": "So it's a black hole, right?",
+     "estilo": "nervous, quick",
+     "f_voz": 1615,
+     "dura_f": 60
+    },
+    {
+     "linea": 13,
+     "quien": "tan",
+     "texto": "The opposite! A black hole is packed. Here we'd expect about two thousand galaxies. We've found around sixty.",
+     "estilo": "energetic, explaining",
+     "f_voz": 1685,
+     "dura_f": 180
+    },
+    {
+     "linea": 14,
+     "quien": "tan",
+     "texto": "Light that went in before the Jurassic is only now coming out.",
+     "estilo": "eager, amazed",
+     "f_voz": 1870,
+     "dura_f": 120
+    }
+   ],
+   "sonido": {
+    "fondo": true,
+    "silencio_s": 0
+   },
+   "tecnica": "mapa por dentro: negro con trazo punteado",
+   "imagen_dice": "Tan marca con el lápiz, lejos, una hilera corta de puntitos: las pocas galaxias que hay. Alrededor, el contorno punteado de las dos mil que faltan aparece un instante y se borra",
+   "medida": {
+    "produccion": "la tarjeta «≈ 60 of 2,000» entra con la línea 13 y no tapa a nadie; los sesenta puntos se ven, en hilera, lejos",
+    "publico": "puede repetir la cifra después de verlo"
+   },
+   "dato": {
+    "cifra": "≈ 60 of 2,000 (única cifra en pantalla)",
+    "equivalencia": "sesenta puntitos lejísimos donde el mapa dibuja dos mil; la luz que entró antes del Jurásico recién sale"
+   },
+   "pedidos_canal": [
+    "A16",
+    "A18"
+   ]
+  },
+  {
+   "n": 8,
+   "fotogramas": [
+    1995,
+    2280
+   ],
+   "fotogramas_estado": "estimado; lo fija la toma de voz",
+   "paso_del_circulo": 6,
+   "etapa_del_circulo": "Take",
+   "representa_aqui": "El precio: están más lejos de casa de lo que la luz alcanza",
+   "comunica": "Desde aquí casa no se ve: su luz todavía no llegó.",
+   "paso": "paso 6 · Take",
+   "emocion": "E13",
+   "intensidad": 4,
+   "ritmo": "frena",
+   "golpes_10s": 2,
+   "voz": [
+    {
+     "linea": 15,
+     "quien": "tin",
+     "texto": "Can you see our light from here?",
+     "estilo": "small, worried",
+     "f_voz": 2055,
+     "dura_f": 70
+    },
+    {
+     "linea": 16,
+     "quien": "tan",
+     "texto": "No. It hasn't had time to get here.",
+     "estilo": "soft, honest",
+     "f_voz": 2145,
+     "dura_f": 80
+    }
+   ],
+   "sonido": {
+    "fondo": true,
+    "silencio_s": 1.5
+   },
+   "tecnica": "mapa por dentro: negro",
+   "imagen_dice": "Tin busca el foco amarillo hacia atrás. La raya de luz que los trajo se ve llegar desde lejos y terminar en punta, sin tocarlos. Tin se arrima a Tan hasta chocar hombros",
+   "medida": {
+    "produccion": "la raya amarilla se corta a lo lejos, a la vista; 1,5 s sin voz después de la línea 16; Tin se pega a Tan",
+    "publico": "siente la distancia como algo propio"
+   },
+   "pedidos_canal": [
+    "A16",
+    "A18"
+   ]
+  },
+  {
+   "n": 9,
+   "fotogramas": [
+    2280,
+    2730
+   ],
+   "fotogramas_estado": "estimado; lo fija la toma de voz",
+   "paso_del_circulo": 7,
+   "etapa_del_circulo": "Return",
+   "representa_aqui": "Vuelven doblando el mapa; el tamaño se entiende con una moneda",
+   "comunica": "Si la galaxia fuera una moneda, el vacío mide media cancha de fútbol; todo lo que se ve, casi cuatro horas a pie.",
+   "paso": "paso 7 · Return",
+   "emocion": "E35",
+   "intensidad": 4,
+   "ritmo": "acelera",
+   "golpes_10s": 4,
+   "voz": [
+    {
+     "linea": 17,
+     "quien": "tin",
+     "texto": "Okay. Fold the map. Fold it now!",
+     "estilo": "urgent, comic",
+     "f_voz": 2290,
+     "dura_f": 70
+    },
+    {
+     "linea": 18,
+     "quien": "tan",
+     "texto": "If our galaxy were this coin, the Great Nothing is half a soccer field. Everything we can see? Almost four hours on foot.",
+     "estilo": "warm, lively",
+     "f_voz": 2465,
+     "dura_f": 230
+    }
+   ],
+   "sonido": {
+    "fondo": true,
+    "silencio_s": 0
+   },
+   "tecnica": "cruce de vuelta por el doblez: del mapa por dentro a la azotea dibujada",
+   "imagen_dice": "Tan toma dos puntas del mapa y lo dobla: el negro se pliega y debajo aparece la azotea. Caen sentados; el foco zumba. Tan apoya una moneda sobre el hueco",
+   "medida": {
+    "produccion": "el doblez se ve empezar y terminar; caen sentados con polvo y la baldosa suena; la moneda mide 12 % del alto o más cuando se nombra",
+    "publico": "entiende el tamaño sin una sola cifra"
+   },
+   "dato": {
+    "cifra": "≈ 50 a 66 m y ≈ 18,6 km (solo en la descripción)",
+    "equivalencia": "una moneda sobre el hueco del mapa, media cancha de fútbol y cuatro horas caminando"
+   },
+   "pedidos_canal": [
+    "A5",
+    "A7",
+    "A8",
+    "A16",
+    "A17",
+    "A18"
+   ]
+  },
+  {
+   "n": 10,
+   "fotogramas": [
+    2730,
+    3180
+   ],
+   "fotogramas_estado": "estimado; lo fija la toma de voz",
+   "paso_del_circulo": 8,
+   "etapa_del_circulo": "Change",
+   "representa_aqui": "Tin empezó burlándose del hueco y termina cuidando a quien pudiera estar del otro lado",
+   "comunica": "Tin ya no quiere tapar el hueco: quiere dejar la luz prendida por si alguien mira.",
+   "paso": "paso 8 · Change",
+   "emocion": "E26",
+   "intensidad": 3,
+   "ritmo": "frena",
+   "golpes_10s": 3,
+   "voz": [
+    {
+     "linea": 19,
+     "quien": "tan",
+     "texto": "So, want to fill in that hole?",
+     "estilo": "gentle, inviting",
+     "f_voz": 2745,
+     "dura_f": 70
+    },
+    {
+     "linea": 20,
+     "quien": "tin",
+     "texto": "No. Leave it. And leave the light on. Somebody might be looking.",
+     "estilo": "warm, quiet smile",
+     "f_voz": 2880,
+     "dura_f": 120
+    },
+    {
+     "linea": 21,
+     "quien": "tan",
+     "texto": "Subscribe. We'll keep it on.",
+     "estilo": "bright, warm",
+     "f_voz": 3060,
+     "dura_f": 60
+    }
+   ],
+   "sonido": {
+    "fondo": true,
+    "silencio_s": 0
+   },
+   "tecnica": "palitos con borde de tijera sobre azotea dibujada",
+   "imagen_dice": "Tan le ofrece el lápiz y Tin no lo agarra. Tin se estira hacia el foco, duda y lo deja prendido. La cámara sube: la azotea es una luz chica en una ciudad a oscuras",
+   "medida": {
+    "produccion": "Tin no toca el lápiz; estira la mano al foco, duda y la baja; el foco sigue encendido en el último fotograma; el último movimiento es hacia arriba",
+    "publico": "termina el video; comenta o se suscribe"
+   },
+   "pedidos_canal": [
+    "A8",
+    "A16",
+    "A18"
+   ]
+  }
+ ]
+}

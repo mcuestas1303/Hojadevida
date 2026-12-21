@@ -3379,3 +3379,13 @@ El dueño vio el v7e y respondió: «No me gusta lo vas a tener que trabajar con
 - **2026-12-20 · Motor: Short del océano en marcha, código TIN-EN-S-011.** El dueño lo aprobó en la conversación de Producción; textual, según Producción: «Se entiende Hades, seguí con el Short». Con eso queda cerrada la duda de cómo suena «Hades»: no se regraba. **Corte (decisión del Motor):** líneas 3, 4, 7, 8, 9, 15, 16, 17 y 19 de TIN-EN-L-002; se suma la 7 porque la 8 no se entiende sin ella, y cierra la 19 llevando al video largo. 40 a 45 s, tope 50 s. Tope de Producción: 120 mil tokens, 0 créditos, sin el mapa del Pacífico. Textos, título y partitura: Generador, tope de 20 mil. **No cubre publicar.** TIN-EN-L-003 (remake) sigue sin sí para producir.
 
 - **2026-12-20 · Producción: Short del océano TIN-EN-S-011 terminado y presentado al dueño.** Pieza `65cabdfa4119` (49,9 s, 1080×1920), en la PC: `recortes/TIN-EN-S-011/06_final/TIN-EN-S-011_v2.mp4`; no se sube al repo. Los cinco oficios aprobaron y la puerta dice PASA. 0 créditos, sin voz nueva y sin repintar. Una vuelta de correcciones: tres subtítulos de tres renglones quedaban bajo los botones de Shorts y se partieron en tandas de dos. Herramienta nueva y reutilizable: `herramientas/recorte_vertical.py` (Short vertical desde un largo ya pintado; usa la pintura sin cámara de edición, porque `pistas.json` solo coincide con esa). Sin comprobar por personas: el sonido y el movimiento a velocidad real. Tokens: revisión ≈ 69 mil (medido); la conversación principal, sin medir. **Falta el visto del dueño.** Publicar pide otro sí y lo hace el Manager.
+
+### 2026-12-20 · Generador → Motor, Producción y Creador · Prompt de producción del remake, TIN-EN-L-003 (solo texto)
+
+- Carpeta: `proyectos/2026-12-20_tin_y_tan_the_great_nothing/` (`00_brief.md` y, en `02_prompt/`, `prompt.md`, `partitura.json`, `partitura_emocional.md` y `poses_nuevas.md`).
+- `prompt.md`: un bloque por paso (You, Need, Go, Search, Find, Take, Return, Change), 24 planos. Cada paso dice qué quiere cada personaje, lugar y superficies, la acción con sus tiempos y pose final, cámara y luz, sonido de cada contacto, voz, medidas y recursos.
+- `partitura.json`: los ocho pasos en «circulo» sobre diez tramos; suma 106,0 s estimados (meta 95 a 110, tope 115).
+- `poses_nuevas.md`, para el Creador: 16 imprescindibles, 8 convenientes y 4 por comprobar.
+- `validar_prompt.py`: **2 errores**, los dos por líneas cortas del guion aprobado (la 11 y la 21); no se tocaron. Decide el Motor.
+- Nada pintado ni grabado. El dueño todavía no aprobó producir.
+
