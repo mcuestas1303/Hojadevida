@@ -3412,3 +3412,5 @@ El dueño vio el v7e y respondió: «No me gusta lo vas a tener que trabajar con
   - Reglas que se respetan: aspecto de base, sin traje ni halo, cuerpo sin deformar, lápiz en la derecha de Tan. La pose 10 queda como la definió el Motor (raya en el pliegue del codo, bocina con las dos manos).
 
 - 2026-12-21 · Creador de personajes: el dueño aprobó el banco de emociones de «M» («Sí, aprobado»): `4aa32f89-…`, `ffe66ac5-…`, `473faa4a-…`; Producción ya puede usarlo. Prueba de «M» con esmoquin y lentes de sol generada con su sí (`d61ecd3a-…`, 2 créditos), pendiente de su visto; todavía no es versión de uso.
+
+- 2026-12-21 · Creador de personajes: el dueño no aprobó la prueba de esmoquin de «M» (quiere camisa entreabierta sin corbatín, y el tono de la mano no coincide con el de la cara). Segunda prueba definida, sin generar; 2 créditos, espera su sí.

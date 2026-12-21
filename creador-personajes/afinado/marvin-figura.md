@@ -568,3 +568,8 @@ Dueño: «Te voy a pasar otras fotos para afinar mi rostro solo quiero que retoq
 - Cumple a nivel de película: esmoquin negro entallado de lana mate con solapa de pico en satén, camisa blanca con botones negros, corbatín de lazo, pañuelo blanco, galón de satén y zapatos de charol; se lee como tela real, con caída y pliegues. Luz lateral con contraluz sobre fondo gris oscuro. Lentes negros de montura gruesa bien apoyados. Cara, barba y corte reconocibles; poker face.
 - Reparos: en el cristal izquierdo salió una marca pequeña tipo logotipo aunque el prompt pedía que no hubiera (se limpia gratis en edición o se evita en la siguiente generación); la cara y el cuerpo salieron algo más delgados que en sus fotos.
 - Si se aprueba: versión nueva «M · esmoquin», con su ficha, base sin lentes y láminas de posturas, cotizadas aparte.
+
+**Esmoquin, primera prueba no aprobada (2026-12-21):** dueño: «No está aprobado: la camisa la quiero un poco entreabierta, sin corbatín, y el color de la mano no coincide con el color de piel del cuerpo».
+
+- Falla mía de control: miré tela, lentes y cara, y no comparé el tono de la mano con el de la cara. Control nuevo para toda imagen de «M» de cuerpo: medir el tono de manos y cara antes de presentar.
+- Segunda prueba, definida y sin generar (2 créditos, mismas referencias y modelo): sin corbatín; camisa blanca de vestir con los dos botones de arriba desabrochados y el cuello abierto, apenas se ve el arranque del pecho; resto del esmoquin igual. «Hands, neck and face share exactly the same light-medium warm skin tone; the hands are not darker, redder or more tanned than the face.» Sin marca ni texto en los lentes («plain unbranded lenses and temples»). Cara y cuerpo con su complexión real, sin adelgazar.
