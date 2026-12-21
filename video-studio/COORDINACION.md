@@ -3414,3 +3414,5 @@ El dueño vio el v7e y respondió: «No me gusta lo vas a tener que trabajar con
 - 2026-12-21 · Creador de personajes: el dueño aprobó el banco de emociones de «M» («Sí, aprobado»): `4aa32f89-…`, `ffe66ac5-…`, `473faa4a-…`; Producción ya puede usarlo. Prueba de «M» con esmoquin y lentes de sol generada con su sí (`d61ecd3a-…`, 2 créditos), pendiente de su visto; todavía no es versión de uso.
 
 - 2026-12-21 · Creador de personajes: el dueño no aprobó la prueba de esmoquin de «M» (quiere camisa entreabierta sin corbatín, y el tono de la mano no coincide con el de la cara). Segunda prueba definida, sin generar; 2 créditos, espera su sí.
+
+- **2026-12-21 · Creador de personajes · «M» esmoquin, segunda prueba:** generada (`e9af49b6-aa59-4043-ae2d-faa29e56e29b`, 2 créditos) con camisa entreabierta sin corbatín y vello de pecho normal, como pidió el dueño. El tono de las manos y una marca en el cristal no salieron bien en la generación y se corrigieron gratis en edición (medido). Pendiente del visto del dueño; no es versión de uso todavía. Detalle: `creador-personajes/afinado/marvin-figura.md`.

@@ -573,3 +573,11 @@ Dueño: «Te voy a pasar otras fotos para afinar mi rostro solo quiero que retoq
 
 - Falla mía de control: miré tela, lentes y cara, y no comparé el tono de la mano con el de la cara. Control nuevo para toda imagen de «M» de cuerpo: medir el tono de manos y cara antes de presentar.
 - Segunda prueba, definida y sin generar (2 créditos, mismas referencias y modelo): sin corbatín; camisa blanca de vestir con los dos botones de arriba desabrochados y el cuello abierto, apenas se ve el arranque del pecho; resto del esmoquin igual. «Hands, neck and face share exactly the same light-medium warm skin tone; the hands are not darker, redder or more tanned than the face.» Sin marca ni texto en los lentes («plain unbranded lenses and temples»). Cara y cuerpo con su complexión real, sin adelgazar.
+
+**Esmoquin, segunda prueba (2026-12-21)** · `e9af49b6-aa59-4043-ae2d-faa29e56e29b` · Nano Banana Pro 2K 9:16 · 2 créditos (saldo calculado 606,68) · referencias: cara `828e050f-…` y poker face `4aa32f89-…` · pendiente del visto del dueño
+
+- Dueño: «Sí, rehacela; mi pecho es velludo normal». Se sumó al prompt: «natural, moderate dark chest hair, as on an ordinary man; not shaved, not exaggerated».
+- Cumple: sin corbatín, camisa blanca con los dos botones de arriba abiertos, vello de pecho moderado, resto del esmoquin igual, complexión sin adelgazar, poker face, corte nuevo.
+- No cumplió en la generación, pese al prompt: (1) las manos siguieron más rojizas que la cara (tono mediano 14,2° contra 18,6°; en la primera prueba, 13,3° contra 17,5°: el modelo no obedece esa frase); (2) volvió a salir una marca tipo logotipo en el cristal izquierdo.
+- Corregido gratis en edición, sin créditos: verde y azul de la piel de las manos llevados a la proporción de la cara (verde/rojo 0,682 → 0,730; cara 0,733) y marca del cristal borrada. La imagen corregida es local; el identificador `e9af49b6-…` sigue siendo la generación sin corregir.
+- Control nuevo, ya aplicado: en toda imagen de cuerpo de «M» se mide el tono de manos contra cara antes de presentar. Aprendizaje: el tono de manos y la marca de los lentes no se arreglan con texto en este modelo; se arreglan en edición.
