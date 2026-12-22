@@ -106,3 +106,5 @@ snailfish
 dumbo
 # Sigla de la agencia oceánica y atmosférica de EE. UU.; fuente nombrada en las descripciones del océano
 NOAA
+# Boötes: constelación del Boyero, nombre oficial con diéresis (Unión Astronómica Internacional); el vacío de Boötes. TIN-EN-L-003
+Boötes
