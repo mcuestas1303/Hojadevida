@@ -43,3 +43,11 @@ Generar los ≈ 5 s finales con un modelo de video (seedance_2_6, **35 créditos
 - **Las nubes de la prolongación salen del último cuadro**, que es una imagen quieta. Si se nota que es una foto, la alternativa es la de los 35 créditos.
 - **El sonido por programa** suena correcto pero no idéntico a un cohete real. Si no alcanza, un efecto de biblioteca con licencia se cotiza aparte.
 - **El niño:** no hay riesgo de deformación, porque ningún modelo lo toca. El control lo comprueba.
+
+## Lo que pasó (2026-12-22)
+
+- El dueño cambió de camino en esta conversación: «Genera de una sola vez el video para q no parezca asi por eso te decia q la cámara siga el cohete», «Hasta q se pierde en el cielo». Cuando le pregunté qué camino seguía, respondió «Hacelo con higgsfield», con el costo y la subida a la vista.
+- Gasto: **56,75 créditos**. Son 0,75 de la imagen del cohete y 56 de una sola generación de 8 s con seedance_2_6, que parte del cuadro del despegue. **Se subió a Higgsfield solo ese cuadro**, con el niño de espaldas, y la imagen del cohete.
+- Armado gratis: original reencuadrado a 9:16 hasta 13,97 s, más la parte generada; rampa ×3,5 donde el cohete parecía caer; ambiente original debajo y rugido desde que aparece el fuego.
+- Revisión: tres vueltas cortas con los cinco oficios en un solo agente (≈ 71 mil tokens medidos; la conversación principal no se midió). Puerta: **PASA** sobre `b1e6f1a92ff6`. Nadie la oyó.
+- Resultado: 21,0 s, fuera del repo, en `Banco de recursos externos/privado/cohete/cohete_v3.mp4`. No se publica.
