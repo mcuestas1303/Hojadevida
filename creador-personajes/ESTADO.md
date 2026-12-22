@@ -114,3 +114,5 @@ Detalle: `afinado/marvin-figura.md`, v4.
 2. Corregir el fondo de la parte 2 del Short 02, si se regenera.
 3. Publicar la vista previa como página con enlace, si el creador quiere usarla desde el celular.
 4. Ponerle nombre al científico y al afro verde.
+
+- **«M» · esmoquin (2026-12-22):** aspecto aprobado por el dueño («Sí, aprobado»). Ficha: `personajes/m-esmoquin.md`. No se usa en video hasta tener la base sin lentes y las posturas (8 créditos cotizados, sin generar).

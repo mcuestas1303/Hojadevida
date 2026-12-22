@@ -1,0 +1,76 @@
+# «M» · versión «esmoquin»
+
+> Versión propia de «M», aparte de las anteriores, que no cambian. Pedido del dueño (2026-12-21), textual: «Quiero que generes a M con
+> smoking y lentes rayban también». Correcciones a la primera prueba: «la camisa la quiero un poco entreabierta, sin corbatín, y el
+> color de la mano no coincide con el color de piel del cuerpo»; «mi pecho es velludo normal».
+>
+> **Aspecto aprobado por el dueño el 2026-12-22**, textual: «Sí, aprobado», sobre la segunda prueba corregida en edición.
+> **Todavía no se usa en video:** faltan la base sin lentes y las láminas de posturas (cotizadas, esperan su sí).
+> El repositorio es público: aquí van identificadores y definición, ninguna imagen de su cara.
+
+## Variantes
+
+| Nombre fijo | Cara | Traje |
+|---|---|---|
+| `M-esmoquin-con-lentes` | Lentes de sol negros | El mismo |
+| `M-esmoquin-sin-lentes` | Ojos a la vista | El mismo |
+
+## Imágenes que se usan siempre
+
+| Para qué | Identificador |
+|---|---|
+| Cuerpo entero, con lentes | `e9af49b6-aa59-4043-ae2d-faa29e56e29b` (generación sin corregir; ver «Correcciones de edición») |
+| Cuerpo entero, sin lentes | pendiente |
+| Cara (frente, tres cuartos, perfil) | `828e050f-f58c-47ac-9f0e-444bb7129bda` (rostro oficial) |
+| Emociones | banco oficial: `4aa32f89-…`, `ffe66ac5-…`, `473faa4a-…`; la base es el poker face |
+| Láminas de posturas | pendientes |
+
+## Lo que no puede variar
+
+| Rasgo | Definición |
+|---|---|
+| Chaqueta | Esmoquin negro clásico de sastre, entallado, un botón, lana fina mate; solapa de pico en satén. Solo el satén brilla |
+| Camisa | Blanca de vestir, cuello abierto, **los dos botones de arriba desabrochados**; se ve el arranque del pecho. **Sin corbatín ni corbata** |
+| Pecho | Vello oscuro moderado, natural; ni afeitado ni exagerado |
+| Pañuelo | Blanco, doblado recto, en el bolsillo del pecho |
+| Pantalón y zapatos | Negro con galón de satén al costado; zapatos Oxford negros de charol |
+| Lentes | De sol, negros, montura gruesa de pasta, cristales oscuros lisos. **Sin marca, logotipo ni letras** en cristales ni patillas |
+| Piel | Manos, cuello, pecho y cara del mismo tono |
+| Cara, pelo y edad | Los del rostro oficial: corte con degradado alto y copete corto hacia adelante, barba corta, unos 31 años |
+| Complexión | La real del dueño, media; no se adelgaza |
+| Expresión de base | Poker face |
+| Nunca lleva | Corbatín, corbata, joyas, logotipos, texto, bandana |
+
+## Correcciones de edición, obligatorias en cada imagen
+
+El generador no obedece estas dos indicaciones por texto (medido en dos pruebas):
+
+1. **Manos más rojizas que la cara** (tono mediano 14° contra 18°). Se iguala en edición: verde/rojo y azul/rojo de la piel de las manos
+   llevados a los de la cara. Se mide antes de presentar.
+2. **Marca tipo logotipo en el cristal izquierdo.** Se borra en edición.
+
+## Control de cada toma (Producción, antes de presentarla)
+
+1. **Cara:** ¿la misma persona, también de perfil? ¿Poker face salvo que el guion pida otra emoción del banco?
+2. **Camisa:** ¿abierta dos botones, sin corbatín? ¿Vello moderado?
+3. **Piel:** ¿manos y cara del mismo tono, medido?
+4. **Lentes:** ¿sin marca? ¿La variante correcta (con o sin)?
+5. **Traje y cuerpo:** ¿solapa de satén, pañuelo, galón, charol? ¿Complexión sin adelgazar, manos completas?
+
+Un solo «no» y la toma no se presenta: se corrige en edición si es gratis, o se dice qué falló y cuánto cuesta rehacerla.
+
+## Lo que falta (cotizado el 2026-12-22, sin generar)
+
+Nano Banana Pro 2K, 2 créditos por imagen (precio medido). Referencias: la cara oficial y el cuerpo con lentes **corregido**, que se sube
+al generador (es una imagen del dueño; se sube solo con su sí).
+
+| Pieza | Contenido | Créditos |
+|---|---|---|
+| Base sin lentes | Cuerpo entero de frente, la misma pose | 2 |
+| Vueltas, con lentes | Tres cuartos, perfil y espalda, cuerpo entero | 2 |
+| Movimiento | Caminando, corriendo, girando hacia cámara | 2 |
+| Apoyo y habla | Sentado, apoyado de pie, hablando a cámara con gesto de manos | 2 |
+| **Total** | | **8** |
+
+No se paga una lámina de caras: sirven la hoja de cara y el banco de emociones. Orden: primero la base sin lentes y las vueltas; se
+miran y, si cumplen, siguen las otras dos.
