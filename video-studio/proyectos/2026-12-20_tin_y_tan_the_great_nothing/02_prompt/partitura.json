@@ -145,8 +145,8 @@
   "ancla": "el hueco está en el mapa desde el fotograma 0 y se nombra en la línea 2 (≈ segundo 6); el tamaño se contesta en la línea 18 (≈ segundo 82)"
  },
  "duracion_objetivo": {
-  "fotogramas": 3228,
-  "segundos": 107.6,
+  "fotogramas": 3283,
+  "segundos": 109.4,
   "tolerancia_s": [
    95,
    115
@@ -155,7 +155,7 @@
    95,
    110
   ],
-  "nota": "suma de los diez tramos: 10,5 + 5 + 10,6 + 13,5 + 5,5 + 9 + 14 + 9,5 + 15 + 15 = 107,6 s. Estimada; la fija la toma de voz"
+  "nota": "suma de los diez tramos: 10,5 + 5 + 12,4 + 13,5 + 5,5 + 9 + 14 + 9,5 + 15 + 15 = 109,4 s. Estimada; la fija la toma de voz"
  },
  "voz_general": {
   "tin": "Puck",
@@ -169,12 +169,12 @@
   "ida": {
    "tramo": 3,
    "como": "entran de cabeza al mapa: el papel hace una onda y del otro lado el dibujo del mapa es el espacio",
-   "f_previsto": 618
+   "f_previsto": 673
   },
   "vuelta": {
    "tramo": 9,
    "como": "Tan dobla el mapa por dos puntas, sin luz ni destello",
-   "f_previsto": 2418
+   "f_previsto": 2473
   }
  },
  "cifra_en_pantalla": {
@@ -199,7 +199,7 @@
  "relevo_del_lapiz": {
   "quien": "tin",
   "f0": 0,
-  "f1": 3228,
+  "f1": 3283,
   "motivo": "el guion aprobado pone el lápiz siempre en manos de Tan; Tin no lo toca ni cuando se lo ofrecen"
  },
  "pedidos_canal": {
@@ -390,7 +390,7 @@
    "n": 3,
    "fotogramas": [
     465,
-    783
+    838
    ],
    "fotogramas_estado": "estimado; lo fija la toma de voz",
    "paso_del_circulo": 3,
@@ -406,17 +406,17 @@
     {
      "linea": 4,
      "quien": "tan",
-     "texto": "Then let's go knock. Grab that light!",
+     "texto": "Then let's go knock. It's a big universe. Grab that light!",
      "estilo": "playful, daring",
      "f_voz": 485,
-     "dura_f": 70
+     "dura_f": 110
     },
     {
      "linea": 5,
      "quien": "tin",
      "texto": "The Sun already? That was only eight minutes!",
      "estilo": "thrilled, breathless",
-     "f_voz": 698,
+     "f_voz": 753,
      "dura_f": 80
     }
    ],
@@ -446,8 +446,8 @@
   {
    "n": 4,
    "fotogramas": [
-    783,
-    1188
+    838,
+    1243
    ],
    "fotogramas_estado": "estimado; lo fija la toma de voz",
    "paso_del_circulo": 4,
@@ -465,7 +465,7 @@
      "quien": "tan",
      "texto": "Next star, four years. Hope you packed a snack.",
      "estilo": "bright, teasing",
-     "f_voz": 808,
+     "f_voz": 863,
      "dura_f": 90
     },
     {
@@ -473,7 +473,7 @@
      "quien": "tin",
      "texto": "Are we out of our galaxy yet?",
      "estilo": "impatient, comic",
-     "f_voz": 943,
+     "f_voz": 998,
      "dura_f": 70
     },
     {
@@ -481,7 +481,7 @@
      "quien": "tan",
      "texto": "Light needs a hundred thousand years to cross it. And it's one galaxy out of billions.",
      "estilo": "energetic, amused",
-     "f_voz": 1018,
+     "f_voz": 1073,
      "dura_f": 160
     }
    ],
@@ -507,8 +507,8 @@
   {
    "n": 5,
    "fotogramas": [
-    1188,
-    1353
+    1243,
+    1408
    ],
    "fotogramas_estado": "estimado; lo fija la toma de voz",
    "paso_del_circulo": 4,
@@ -526,7 +526,7 @@
      "quien": "tin",
      "texto": "Hey, who turned off the galaxies?",
      "estilo": "uneasy, quick",
-     "f_voz": 1248,
+     "f_voz": 1303,
      "dura_f": 60
     }
    ],
@@ -548,8 +548,8 @@
   {
    "n": 6,
    "fotogramas": [
-    1353,
-    1623
+    1408,
+    1678
    ],
    "fotogramas_estado": "estimado; lo fija la toma de voz",
    "paso_del_circulo": 5,
@@ -567,7 +567,7 @@
      "quien": "tan",
      "texto": "This is it. The Great Nothing.",
      "estilo": "whispered, awed",
-     "f_voz": 1398,
+     "f_voz": 1453,
      "dura_f": 60
     },
     {
@@ -575,7 +575,7 @@
      "quien": "tin",
      "texto": "Hello? Anybody home?",
      "estilo": "hushed, hopeful",
-     "f_voz": 1503,
+     "f_voz": 1558,
      "dura_f": 60
     }
    ],
@@ -598,8 +598,8 @@
   {
    "n": 7,
    "fotogramas": [
-    1623,
-    2043
+    1678,
+    2098
    ],
    "fotogramas_estado": "estimado; lo fija la toma de voz",
    "paso_del_circulo": 5,
@@ -617,7 +617,7 @@
      "quien": "tin",
      "texto": "So it's a black hole, right?",
      "estilo": "nervous, quick",
-     "f_voz": 1633,
+     "f_voz": 1688,
      "dura_f": 60
     },
     {
@@ -625,7 +625,7 @@
      "quien": "tan",
      "texto": "The opposite! A black hole is packed. Here we'd expect about two thousand galaxies. We've found around sixty.",
      "estilo": "energetic, explaining",
-     "f_voz": 1703,
+     "f_voz": 1758,
      "dura_f": 180
     },
     {
@@ -633,7 +633,7 @@
      "quien": "tan",
      "texto": "Light that went in before the Jurassic is only now coming out.",
      "estilo": "eager, amazed",
-     "f_voz": 1888,
+     "f_voz": 1943,
      "dura_f": 120
     }
    ],
@@ -659,8 +659,8 @@
   {
    "n": 8,
    "fotogramas": [
-    2043,
-    2328
+    2098,
+    2383
    ],
    "fotogramas_estado": "estimado; lo fija la toma de voz",
    "paso_del_circulo": 6,
@@ -678,7 +678,7 @@
      "quien": "tin",
      "texto": "Can you see our light from here?",
      "estilo": "small, worried",
-     "f_voz": 2103,
+     "f_voz": 2158,
      "dura_f": 70
     },
     {
@@ -686,7 +686,7 @@
      "quien": "tan",
      "texto": "No. It hasn't had time to get here.",
      "estilo": "soft, honest",
-     "f_voz": 2193,
+     "f_voz": 2248,
      "dura_f": 80
     }
    ],
@@ -708,8 +708,8 @@
   {
    "n": 9,
    "fotogramas": [
-    2328,
-    2778
+    2383,
+    2833
    ],
    "fotogramas_estado": "estimado; lo fija la toma de voz",
    "paso_del_circulo": 7,
@@ -727,7 +727,7 @@
      "quien": "tin",
      "texto": "Okay. Fold the map. Fold it now!",
      "estilo": "urgent, comic",
-     "f_voz": 2338,
+     "f_voz": 2393,
      "dura_f": 70
     },
     {
@@ -735,7 +735,7 @@
      "quien": "tan",
      "texto": "If our galaxy were this coin, the Great Nothing is half a soccer field. Everything we can see? Almost four hours on foot.",
      "estilo": "warm, lively",
-     "f_voz": 2513,
+     "f_voz": 2568,
      "dura_f": 230
     }
    ],
@@ -765,8 +765,8 @@
   {
    "n": 10,
    "fotogramas": [
-    2778,
-    3228
+    2833,
+    3283
    ],
    "fotogramas_estado": "estimado; lo fija la toma de voz",
    "paso_del_circulo": 8,
@@ -784,7 +784,7 @@
      "quien": "tan",
      "texto": "So, want to fill in that hole?",
      "estilo": "gentle, inviting",
-     "f_voz": 2793,
+     "f_voz": 2848,
      "dura_f": 70
     },
     {
@@ -792,7 +792,7 @@
      "quien": "tin",
      "texto": "No. Leave it. And leave the light on. Somebody might be looking.",
      "estilo": "warm, quiet smile",
-     "f_voz": 2928,
+     "f_voz": 2983,
      "dura_f": 120
     },
     {
@@ -800,7 +800,7 @@
      "quien": "tan",
      "texto": "Subscribe. We'll keep it on.",
      "estilo": "bright, warm",
-     "f_voz": 3108,
+     "f_voz": 3163,
      "dura_f": 60
     }
    ],
@@ -825,7 +825,7 @@
   "orden": "Motor, 2026-12-21; metodo/ganchos.md, sección 6",
   "pregunta_madre": "¿Vive alguien en la Gran Nada?",
   "estado": "lectura del Motor, sin probar en Studio; se revisa a mano",
-  "ajuste_de_tiempo": "tramo 3 +18 fotogramas y tramo 7 +30 fotogramas para que cada refuerzo tenga su momento",
+  "ajuste_de_tiempo": "tramo 3 +18 fotogramas y tramo 7 +30 fotogramas para que cada refuerzo tenga su momento; 2026-12-22: línea 4 nueva (+40 fotogramas) y la onda antes del destello (+15 fotogramas) en el tramo 3",
   "lista": [
    {
     "hook": "H1 Entrada",
@@ -875,8 +875,8 @@
    {
     "hook": "Relevo 3 a 4",
     "plano": "3a y 3c",
-    "fotogramas": "f 600 a 618 y f 698 a 783",
-    "se_ve_o_se_oye": "Bajo la baldosa que saltó brilla algo ≈ 0,6 s; después, el Sol ya quedó atrás",
+    "fotogramas": "f 655 a 673 y f 753 a 838",
+    "se_ve_o_se_oye": "Terminada la onda, bajo la baldosa que saltó brilla algo plateado ≈ 0,6 s; después, el Sol ya quedó atrás",
     "pregunta": "¿Qué brilló? ¿Cuánto falta?",
     "se_paga": "Línea 18, la moneda",
     "fuerza": "Media"
@@ -884,7 +884,7 @@
    {
     "hook": "Relevo 4 a 5",
     "plano": "4d",
-    "fotogramas": "f 1263 a 1353",
+    "fotogramas": "f 1318 a 1408",
     "se_ve_o_se_oye": "Las galaxias se apagan hasta cero",
     "pregunta": "¿Quién las apagó?",
     "se_paga": "Líneas 10 y 13",
@@ -893,8 +893,8 @@
    {
     "hook": "Relevo 5 a 6",
     "plano": "5e",
-    "fotogramas": "f 2008 a 2038",
-    "se_ve_o_se_oye": "Salido el hilo blanco, detrás de ellos la raya amarilla termina en punta; ellos no la ven",
+    "fotogramas": "f 2063 a 2093",
+    "se_ve_o_se_oye": "Salido el hilo blanco, detrás de ellos la raya que viene de casa termina en punta sin alcanzarlos; entre la punta y el tramo del que cuelgan, negro. Ellos no lo ven",
     "pregunta": "¿Y cómo vuelven?",
     "se_paga": "Líneas 15 a 17",
     "fuerza": "Era débil; reforzado con imagen"
@@ -902,7 +902,7 @@
    {
     "hook": "Relevo 6 a 7",
     "plano": "6b",
-    "fotogramas": "f 2273 a 2318",
+    "fotogramas": "f 2328 a 2373",
     "se_ve_o_se_oye": "Casa no se ve; Tin se pega a Tan",
     "pregunta": "¿Podrán volver?",
     "se_paga": "Paso 7",
@@ -911,7 +911,7 @@
    {
     "hook": "Relevo 7 a 8",
     "plano": "7c",
-    "fotogramas": "f 2748 a 2778",
+    "fotogramas": "f 2803 a 2833",
     "se_ve_o_se_oye": "El hueco sigue en blanco y la punta del lápiz de Tan queda en el aire justo encima",
     "pregunta": "¿Lo van a llenar?",
     "se_paga": "Línea 20",
@@ -920,12 +920,27 @@
    {
     "hook": "H6 Cierre",
     "plano": "8b y 8c",
-    "fotogramas": "f 2928 a 3228",
+    "fotogramas": "f 2983 a 3283",
     "se_ve_o_se_oye": "«Somebody might be looking»; una sola luz en la ciudad",
     "pregunta": "¿Habrá alguien mirando?",
     "se_paga": "Queda abierta y el video lo dice",
     "fuerza": "Fuerte"
    }
+  ]
+ },
+ "forma_de_la_raya": {
+  "orden": "Motor, 2026-12-22; instrucción de forma, exacta",
+  "instrucciones": [
+   "La raya está hecha de 10 tramos.",
+   "La raya de luz termina en punta dentro del vacío.",
+   "La raya y el vacío se muestran siempre en perspectiva, nunca de frente.",
+   "Desde 5a el tramo del que cuelgan Tin y Tan quedó suelto; entre ese tramo y la luz que viene de casa se ve un espacio negro. Manda 6a."
+  ],
+  "no_entra_en": [
+   "voz",
+   "rótulos",
+   "título",
+   "descripción"
   ]
  }
 }
