@@ -33,7 +33,7 @@ no es trampa.
 01 · Tin (teasing, bright): Tan, you missed a spot. Your map's got a hole in it.
 02 · Tan (lively, proud): I didn't miss it. Right there, in the constellation Boötes: that's the Great Nothing.
 03 · Tin (cocky, amused): Nobody names a nothing. I bet somebody lives there.
-04 · Tan (playful, daring): Then let's go knock. Grab that light!
+04 · Tan (playful, daring): Then let's go knock. It's a big universe. Grab that light!
 05 · Tin (thrilled, breathless): The Sun already? That was only eight minutes!
 06 · Tan (bright, teasing): Next star, four years. Hope you packed a snack.
 07 · Tin (impatient, comic): Are we out of our galaxy yet?
@@ -93,7 +93,7 @@ Segundos estimados. **Pregunta madre: ¿vive alguien en la Gran Nada?** Ninguna 
 
 **Lo que falta:**
 - «How big is the universe», la mitad buscada del título, no se nombra al principio; el tamaño entra recién en la línea 8
-  (≈ segundo 33). Propuesta para la línea 4, **pendiente del sí del dueño**: «Then let's go knock. It's a big universe.
+  (≈ segundo 33). Propuesta para la línea 4, **aprobada por el dueño el 2026-12-22 («Sí a las dos»), ya en la línea 4**: «Then let's go knock. It's a big universe.
   Grab that light!» (≈ 1 s más).
 - El puente al video siguiente se define cuando se elija ese tema.
 
