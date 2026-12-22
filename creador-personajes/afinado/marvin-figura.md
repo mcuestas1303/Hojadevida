@@ -581,3 +581,5 @@ Dueño: «Te voy a pasar otras fotos para afinar mi rostro solo quiero que retoq
 - No cumplió en la generación, pese al prompt: (1) las manos siguieron más rojizas que la cara (tono mediano 14,2° contra 18,6°; en la primera prueba, 13,3° contra 17,5°: el modelo no obedece esa frase); (2) volvió a salir una marca tipo logotipo en el cristal izquierdo.
 - Corregido gratis en edición, sin créditos: verde y azul de la piel de las manos llevados a la proporción de la cara (verde/rojo 0,682 → 0,730; cara 0,733) y marca del cristal borrada. La imagen corregida es local; el identificador `e9af49b6-…` sigue siendo la generación sin corregir.
 - Control nuevo, ya aplicado: en toda imagen de cuerpo de «M» se mide el tono de manos contra cara antes de presentar. Aprendizaje: el tono de manos y la marca de los lentes no se arreglan con texto en este modelo; se arreglan en edición.
+
+**Esmoquin aprobado (2026-12-22):** dueño: «Sí, aprobado», sobre la segunda prueba corregida en edición. Ficha de la versión: `creador-personajes/personajes/m-esmoquin.md`. Faltan base sin lentes y tres láminas de posturas (8 créditos, sin generar, esperan su sí).
