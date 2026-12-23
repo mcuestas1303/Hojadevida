@@ -17,7 +17,7 @@ Nadie oyó las pistas: si traen voz del anuncio, se recorta en edición.
 ## Decisiones del equipo
 
 - Las dos en vertical 9:16, cuadro completo (el anuncio de acción trae la escena en una franja horizontal).
-- **Acción:** se replica la idea, el ritmo y el tipo de toma, no el calco. «M» esmoquin sin lentes (de noche se le ve la cara). Sin armas de fuego ni sangre (regla del Motor): el cierre es «M» acomodándose el moño y mirando a cámara. Una sola generación de 19 s con varios planos y cortes rápidos (seedance 2.6), con las láminas aprobadas de «M» como referencia y una imagen de arranque de «M» en la cubierta.
+- **Acción:** se replica la idea, el ritmo y el tipo de toma, no el calco. «M» esmoquin sin lentes (de noche se le ve la cara). Sin armas de fuego ni sangre (regla del Motor): el cierre es «M» acomodándose los puños del saco y mirando a cámara (la ficha aprobada lleva camisa blanca abierta dos botones, sin corbatín; corrección del Motor). Una sola generación de 19 s con varios planos y cortes rápidos (seedance 2.6), con las láminas aprobadas de «M» como referencia y una imagen de arranque de «M» en la cubierta.
 - **Baile:** el dueño pidió antes que el baile se replique igual; se usa transferencia de movimiento (Genjutsu): la coreografía de las tres pasadas (16,5 s) pasa a una imagen de «M» esmoquin con lentes en un salón parecido. **Para eso hay que subir a Higgsfield esos 16,5 s del anuncio**, antes borrando en la PC sus textos, el círculo de la selfie y el logo.
 - Música: la del anuncio, cortada donde iba la publicidad, en edición y gratis.
 - En edición, gratis y en cada toma: tono de manos igual al de la cara (se mide) y ninguna marca en el lente.
