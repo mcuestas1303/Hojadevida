@@ -41,3 +41,12 @@ Con la música de los anuncios el video sirve para uso privado. Para publicarlo,
 ## Estado
 
 Pendiente del sí del dueño (créditos y la subida del baile).
+
+## Lo que pasó (2026-12-23)
+
+- Sí del dueño: «Sí, las dos». Se subieron a Higgsfield las dos imágenes de arranque de «M» (corregidas en edición: tono de manos y marcas del lente) y 16,5 s del baile del anuncio, con sus textos, el círculo de la selfie y el logo tapados en la PC.
+- Gasto: 0,5 + 0,5 (imágenes) + 133 (acción) + 119 (baile; el precio exacto salió 2,5 más que el estimado) = **253 créditos**.
+- Acción: salió bien (sin armas ni sangre, «M» igual en todas las tomas). Corregido en edición el tono de las manos en el cierre. Revisión: cuatro oficios APROBADO; continuidad CAMBIOS porque el generador le puso gemelos en los puños (14,5–18 s) y, en ≈12,8 s, un reloj dorado; la ficha dice «nunca joyas». No se pudieron borrar limpio en edición.
+- Baile: la transferencia de movimiento solo puso a «M» en la primera pasada (0–5,5 s); en las otras dos copió a los bailarines originales. Además le puso una cadena y un anillo del bailarín original. Útiles: 5,5 s.
+- Lección: la transferencia de movimiento copia también la ropa y los accesorios del video guía y, con cortes a otra persona, sigue a esa persona. El video guía debe ser de una sola persona y sin accesorios que la ficha prohíba.
+- Pendiente del dueño: si los gemelos y el reloj se aceptan y cómo se resuelve el baile.
