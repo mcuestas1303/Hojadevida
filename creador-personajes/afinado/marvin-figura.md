@@ -585,3 +585,5 @@ Dueño: «Te voy a pasar otras fotos para afinar mi rostro solo quiero que retoq
 **Esmoquin aprobado (2026-12-22):** dueño: «Sí, aprobado», sobre la segunda prueba corregida en edición. Ficha de la versión: `creador-personajes/personajes/m-esmoquin.md`. Faltan base sin lentes y tres láminas de posturas (8 créditos, sin generar, esperan su sí).
 
 **Esmoquin, base sin lentes y posturas (2026-12-22):** generadas con el «Sí, generalas» del dueño, 8 créditos (saldo calculado 598,68): `2a2ebe17-…` (base sin lentes), `cafe9cec-…` (vueltas), `50857a64-…` (movimiento), `f0dd5a83-…` (apoyo y habla). Referencia de cuerpo: la prueba corregida, subida como `d30d42d9-…`. Lectura y reparos en `creador-personajes/personajes/m-esmoquin.md`. Aprendizaje: usar de referencia una imagen ya corregida arregla el tono de manos y la marca del lente mejor que cualquier frase del prompt. Pendiente del visto del dueño.
+
+**Esmoquin, visto del dueño (2026-12-23):** «Sí, aprobadas», sobre la base sin lentes y las tres láminas de posturas. La versión «esmoquin» queda lista para video; uso y reparos en `creador-personajes/personajes/m-esmoquin.md`. Sin gasto en este paso.

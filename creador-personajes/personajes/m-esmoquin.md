@@ -5,7 +5,8 @@
 > color de la mano no coincide con el color de piel del cuerpo»; «mi pecho es velludo normal».
 >
 > **Aspecto aprobado por el dueño el 2026-12-22**, textual: «Sí, aprobado», sobre la segunda prueba corregida en edición.
-> **Todavía no se usa en video:** faltan la base sin lentes y las láminas de posturas (cotizadas, esperan su sí).
+> **Versión lista para video desde el 2026-12-23:** el dueño aprobó la base sin lentes y las tres láminas de posturas, textual: «Sí, aprobadas».
+> Cada toma lleva las dos correcciones de edición obligatorias (tono de manos y marca del lente) y su control.
 > El repositorio es público: aquí van identificadores y definición, ninguna imagen de su cara.
 
 ## Variantes
@@ -94,3 +95,14 @@ cuerpo con lentes desde ahora**, no `e9af49b6-…`: con ella las manos salen cas
 - **Tres cuartos de cuerpo entero:** usar la figura sentada o la apoyada en la pared, que sí están giradas.
 - **Variantes:** `M-esmoquin-con-lentes` → cuerpo `d30d42d9-…`, vueltas y movimiento; `M-esmoquin-sin-lentes` → cuerpo `2a2ebe17-…` y apoyo y habla.
 - Falta el visto del dueño sobre estas cuatro piezas para dar la versión por lista para video.
+
+## Visto del dueño · 2026-12-23
+
+«Sí, aprobadas», sobre las cuatro piezas (base sin lentes, vueltas, movimiento, apoyo y habla). La versión queda lista para video.
+
+Cómo usar las láminas, con los reparos que el dueño vio y aceptó:
+
+- **Tres cuartos:** tomar la figura sentada o la apoyada en la pared (lámina de apoyo y habla); la de la lámina de vueltas salió casi de frente.
+- **Cuello de la camisa:** la referencia es la base (con o sin lentes), abierta dos botones; la figura que corre no sirve de referencia de cuello.
+- **Hablando a cámara:** es plano medio, no cuerpo entero.
+- **Cara y emociones:** la hoja de cara y el banco de emociones oficiales de «M»; esta versión no tiene lámina de caras propia.
