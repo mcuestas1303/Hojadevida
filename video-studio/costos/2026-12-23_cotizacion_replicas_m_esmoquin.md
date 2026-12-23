@@ -50,3 +50,10 @@ Pendiente del sí del dueño (créditos y la subida del baile).
 - Baile: la transferencia de movimiento solo puso a «M» en la primera pasada (0–5,5 s); en las otras dos copió a los bailarines originales. Además le puso una cadena y un anillo del bailarín original. Útiles: 5,5 s.
 - Lección: la transferencia de movimiento copia también la ropa y los accesorios del video guía y, con cortes a otra persona, sigue a esa persona. El video guía debe ser de una sola persona y sin accesorios que la ficha prohíba.
 - Pendiente del dueño: si los gemelos y el reloj se aceptan y cómo se resuelve el baile.
+
+## Cierre (2026-12-23)
+
+- El dueño aceptó las joyas en estas réplicas, textual: «Sí, se aceptan» (excepción; la ficha de «M» no cambia). Acción sin armas: puerta PASA (9d1abb72daee). Baile: la pasada útil de «M» repetida tres veces con acercamientos, gratis; puerta PASA (bf03bd03b9ba).
+- El dueño aclaró: «No es una versión con pistola es una replica del video donde el señor sale disparando». El Motor confirmó que el veto de armas es de Tin & Tan, no de «M» (sin sangre, sin disparos a personas en cuadro). Con el sí del dueño («Sí, ≈137 créditos») se subieron 19,4 s de la escena del anuncio (sin textos, círculo ni logo) y se reemplazó al señor por «M» (Genjutsu, reemplazo de personaje): 140 créditos, una sola generación. Puerta PASA (d0f8cd4aa6b6).
+- Gasto total de las réplicas: 253 + 140 = **393 créditos**.
+- Lección: para «réplica de un video» el camino fiel es reemplazar al personaje dentro de la escena original; generar desde cero replica la idea pero no el video.

@@ -3450,3 +3450,5 @@ El dueño vio el v7e y respondió: «No me gusta lo vas a tener que trabajar con
 - **2026-12-23 · Motor: lectura de TIN-EN-L-002 a las 71 h (Manager, a mano; la tarea de 48 h se cortó).** 6 impresiones, 1 vista con 99 % visto, 0 suscriptores; 48 h sin datos suficientes. Lectura del Motor: el freno es la distribución de los largos, no la retención. Recomendación al dueño: no producir el remake TIN-EN-L-003 (≈ 810 mil tokens) hasta la lectura de 7 días del océano (2026-12-27) y la del Short TIN-EN-S-011; el prompt queda listo.
 
 - 2026-12-23 · Producción · Réplicas «M» esmoquin: generadas (253 créditos). Acción casi lista (frenada por gemelos y reloj, ficha «nunca joyas»); baile útil solo 5,5 s y con cadena y anillo. Se le consulta al dueño. Detalle en `video-studio/costos/2026-12-23_cotizacion_replicas_m_esmoquin.md`.
+
+- 2026-12-23 · Producción · Réplicas «M» esmoquin entregadas al dueño: acción sin armas, baile y réplica fiel del video del señor disparando (puerta PASA en las tres). Uso privado; resultados fuera del repositorio. 393 créditos en total.
