@@ -51,3 +51,10 @@ Generar los ≈ 5 s finales con un modelo de video (seedance_2_6, **35 créditos
 - Armado gratis: original reencuadrado a 9:16 hasta 13,97 s, más la parte generada; rampa ×3,5 donde el cohete parecía caer; ambiente original debajo y rugido desde que aparece el fuego.
 - Revisión: tres vueltas cortas con los cinco oficios en un solo agente (≈ 71 mil tokens medidos; la conversación principal no se midió). Puerta: **PASA** sobre `b1e6f1a92ff6`. Nadie la oyó.
 - Resultado: 21,0 s, fuera del repo, en `Banco de recursos externos/privado/cohete/cohete_v3.mp4`. No se publica.
+
+## Vueltas 4 y 5 (2026-12-22 y 2026-12-23)
+
+- Vuelta 4: el dueño dijo «se ve que el cohete se acerca a la cámara lo que te pedi es que la cámara se acerque al cohete». Arreglo en edición (empuje de cámara digital en el corte), 0 créditos. Puerta PASA (02914a308314). No le gustó: «lo que quiero es como si un dron lo comenzará a seguir hasta un punto q solo se aleja y no se ve».
+- Vuelta 5: con el sí del dueño («Sí, 56 créditos») se generó una sola vez un clip de 8 s con seedance 2.6 que arranca del cuadro del cohete ya encendido (en ese cuadro no aparece nadie; es lo único que se subió). Se unió en el segundo 16,2; audio con fundido. Puerta PASA (a917be18a816), cinco oficios APROBADO; nadie lo oyó.
+- Gasto acumulado del video: 112,75 créditos (0,75 imagen + 56 primer vuelo + 56 vuelo con dron). Saldo después ≈ 476,18.
+- Lección: «la cámara sigue al cohete» era un plano de seguimiento tipo dron (la cámara sube, el suelo queda abajo). Un giro desde el piso o un zoom no lo dan; conviene preguntar con esas dos palabras antes de generar.
