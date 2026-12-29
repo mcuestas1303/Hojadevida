@@ -594,3 +594,31 @@ Dueño: «Te voy a pasar otras fotos para afinar mi rostro solo quiero que retoq
 - No cumple el nivel pedido: (1) se lee como ropa térmica o pijama enteriza, no como vestuario de película: el dibujo salió en puntos parejos, sin las líneas de flujo pedidas; (2) no hay diseño: ni cortes de sastrería, ni estructura en hombros, ni zonas de tejido distinto; (3) el pie salió como calcetín con borde arrugado en el tobillo, no continuo con la pierna; (4) la luz de costado quedó suave. Manos algo más rojizas que la cara (verde/rojo 0,694 contra 0,732; se corrige gratis en edición).
 - Lectura del Creador: v6 tenía diseño y material falso; v7 tiene material verdadero y ningún diseño. El siguiente intento debe pedir las dos cosas en positivo: la tela mate de v7 **más** construcción de vestuario (piezas cortadas y cosidas, tejidos de dos densidades por zona, hombro y cuello estructurados, bota integrada con suela). No se genera sin el sí del dueño.
 - Veredicto del Creador: no aprobable. La versión sigue EN REVISIÓN.
+
+### Investigación del material · 2026-12-29 (sin generar)
+
+Dueño: «Para que no sigas probando, investigá según la película qué material es; debe estar por alguna parte y me decís».
+
+Fuente: entrevista de Clothes on Film a la diseñadora de vestuario de la película (https://clothesonfilm.net/?p=3418, leída el 2026-12-29). Es la única fuente con datos de construcción; lo demás que se encontró no dice cómo se hizo.
+
+| Parte | Lo que dice la fuente |
+|---|---|
+| Capa de abajo | Tejido de punto italiano, impreso. El dibujo copia las láminas de la parte de abajo de un hongo, con una impresión en relieve sobre la tela |
+| Capa de arriba (la «mecánica» del traje) | Espuma de látex moldeada, pintada con varios colores y texturas para que se vea orgánica |
+| Botas | Extensión del traje, pero sin verse de una sola pieza; de uretano transparente, con suela hecha a medida |
+| Inspiración | La naturaleza: escarabajos para el color, hongos para la capa de abajo |
+| Exigencia | Flexible, resistente y cómodo para 10 a 12 horas al día |
+
+No lo dice la fuente: costuras, cuello, guantes, si el acabado es mate o brillante, quién lo fabricó ni cuántos se hicieron. Un blog nombra un taller, sin fuente primaria: no se toma.
+
+**Lectura del Creador:** el traje son **dos capas**, y cada prueba hizo solo una. La v6 hizo la capa moldeada sola y lisa (por eso se vio plástica); la v7 hizo el tejido solo (por eso se vio ropa térmica). Lo que falta es la combinación: tejido de punto con dibujo en relieve fino debajo, y encima piezas moldeadas, delgadas y pintadas a mano con variación de color, que dejan ver el tejido entre ellas; botas aparte pero del mismo lenguaje.
+
+### v8 · 2026-12-29 · dos capas, según la investigación (sin generar; 2 créditos, espera el sí del dueño)
+
+Cuerpo entero sin bandana, 9:16, 2K. Referencias: cara oficial `828e050f-…` y `b98d1447-…` solo para la pose. El nombre de la película no va en el prompt.
+
+```
+Full-body cinematic costume photograph for a high-budget science fiction film. The exact same man as in reference image 1, identical face, same short groomed dark hair, hairline and short dark beard, with his real medium build. From reference image 2 take only his pose, not the suit, not the head and not the body width. He wears a film-grade exploration suit built in two visible layers, like a real costume made by a film workshop. Under layer: a close-fitting one-piece undersuit of dark slate grey Italian knit fabric, matte, printed with a fine raised pattern of thin parallel ridges like the gills under a mushroom cap, flowing along the limbs; real knit with fine wrinkles at elbows, waist and knees. Over layer, the mechanics of the suit: thin flexible moulded foam-latex pieces, only a few millimetres thick, organic shapes inspired by beetle shell segments, placed on shoulders, chest, ribs, spine line, forearms, hips, thighs, knees and shins, with the knit undersuit clearly visible in the gaps between them at the neck, armpits, inner arms, waist, groin and behind the knees. The moulded pieces are hand-painted like a film prop: matte to low-sheen, in a slightly lighter dark slate blue-grey with subtle variation, darker in the recesses and gently worn on the edges, with a fine organic surface texture, never glossy and never uniform. They follow the body without imitating muscles: no pectoral or abdominal shapes. Short structured collar from the over layer. Separate ankle-height boots in the same design language, with a sculpted custom sole and a translucent smoky urethane outsole edge, sitting over the undersuit leg. No zipper, no lights, no glowing parts, no emblems, no logos, no text, no weapons, no helmet, no backpack, nothing on his head. It must not look like plastic armour, a wetsuit, thermal underwear or a costume-shop suit. Standing straight facing the camera, arms relaxed slightly away from the body, empty open hands with five complete fingers each, the skin of the hands and neck exactly the same tone as the face, whole body visible from head to feet with margin. Calm neutral poker face, mouth closed. Cinematic side key light from the left that rakes across the suit and separates the two layers, soft fill, faint cool rim light on the right, dark neutral grey background. Looks like a high-resolution photograph of a real person: visible skin pores, individual beard and hair strands.
+```
+
+Control antes de mostrar: dos capas legibles, sin placas con forma de músculo, sin brillo plástico, bota separada pero del mismo lenguaje, cara y complexión, tono de manos medido.
