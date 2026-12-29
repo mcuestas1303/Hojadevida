@@ -3504,3 +3504,5 @@ El dueño vio el v7e y respondió: «No me gusta lo vas a tener que trabajar con
 - **2026-12-29 · Creador de personajes · «M» traje técnico, referencia del dueño:** mandó un fotograma de la película y pidió replicar el traje. Se toma el lenguaje del material (relieve fino en toda la superficie, grafito mate), no el dibujo exacto ni el fotograma. Definición v9 escrita, sin generar (2 créditos, espera su sí). Sigue EN REVISIÓN.
 
 - **2026-12-29 · Creador de personajes · «M» traje técnico, prueba v9 (relieve fino, grafito):** `9cdaad52-f61b-46a5-8b47-322b0b1abb16`, 2 créditos (saldo 65,18). La más cercana a la referencia del dueño. Pendiente de su visto; sigue EN REVISIÓN, no usar.
+
+- **2026-12-29 · Creador de personajes · «M» traje técnico, réplica:** con las fotos del traje que mandó el dueño como referencia, `10b194c4-7ccf-4741-9947-724b542663b4` (2 créditos; saldo 63,18). Coincide con la referencia zona por zona. Pendiente de su visto; sigue EN REVISIÓN hasta entonces.

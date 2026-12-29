@@ -667,3 +667,28 @@ Textual, al ver la v9: «Me estás gastando créditos y aun dándote referencia 
 - Gasto en pruebas del traje desde que quedó en revisión: v6, v7, v8 y v9, 2 créditos cada una, **8 créditos**.
 - Cambio de método: la réplica se hace con la imagen de referencia puesta en el generador (recortada al traje, sin la cara del actor), no con texto. Riesgo dicho una vez: es el vestuario de una película; el generador puede bloquearlo (devuelve el crédito) y en un canal monetizado puede traer reclamos.
 - Límite técnico: el fotograma mide 622 × 466 y muestra solo el torso de frente y de lado; piernas, botas y espalda no se ven. Con fotogramas más grandes y de cuerpo entero la réplica es más fiel. No se genera hasta su sí.
+
+### Réplica con las fotos del dueño · 2026-12-29
+
+El dueño mandó dos fotos del traje en maniquí, de frente y de espaldas, sin persona. Subidas al generador como referencia: frente `9dbdfd10-d02e-4ddd-9315-c39a37058441`, espalda `48596ca4-3164-4af3-aefa-3041bdd42a98`. Las fotos no van al repositorio.
+
+**Resultado** · `10b194c4-7ccf-4741-9947-724b542663b4` · 9:16 2K · 2 créditos (saldo 63,18). Referencias: cara oficial `828e050f-…` y la foto de frente.
+
+Comparado zona por zona con la foto de frente, puestas lado a lado:
+
+| Zona | ¿Coincide? |
+|---|---|
+| Color y acabado (carbón mate) | Sí |
+| Cuello en V | Sí |
+| Hombros con puntos en abanico | Sí |
+| Pecho asimétrico: piezas angulares a un lado, almohadilla al otro, tres botones | Sí |
+| Panel diagonal con filas de hoyos redondos | Sí |
+| Correas con puntos cruzadas sobre el abdomen y la cadera | Sí |
+| Tejido acanalado en vientre, antebrazos y piernas | Sí |
+| Piezas curvas de muslo y rodilla | Sí, con ligeras diferencias de forma |
+| Manga sobre el dorso de la mano con ojal del pulgar | Sí |
+| Botas de cuero gastado a media pierna con correa | Sí |
+
+- Cara, corte y complexión del dueño; poker face. Manos: verde/rojo 0,703 contra 0,731 de la cara; igualadas en edición a 0,728.
+- Aprendizaje, confirmado: con la foto del vestuario como referencia sale a la primera lo que cuatro pruebas por texto no lograron.
+- Pendiente del visto del dueño. La espalda todavía no está generada: la foto de espaldas queda lista para la hoja de vueltas.
