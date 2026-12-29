@@ -58,6 +58,17 @@ y el avatar se hace con él de referencia. Una generación por pieza.
 Full-body outdoor photograph in daylight. The exact same man as in the reference image: heavy-set adult man with a round face, short black hair showing under a navy blue bandana with light paisley swirls tied over his head like a cap. His whole face is covered in matte lilac-purple face paint from forehead to chin, with dark vertical painted stripes on the chin and black eyeliner; his neck, arms, hands and legs are his natural light brown skin, not painted. Serious frowning expression, mouth pressed down. He wears a short-sleeved blue plaid shirt, open, over a plain yellow T-shirt, and worn blue denim knee-length shorts. His right hand holds up, at chest height, a golden-brown rubber flip-flop with six coloured gems glued on its sole: red, blue, purple, green, white and orange. His left hand is a closed fist in front of him. His left foot wears the matching plain golden-brown flip-flop with no gems; his right foot is bare on the ground. Whole body visible from head to feet with margin, standing facing the camera, complete hands with five fingers each, complete feet with five toes each. Bright blurred background of a white house porch. No logos, no text, no weapons, no glove. Looks like a real candid photograph: visible skin texture, real cloth creases, brush marks in the face paint.
 ```
 
+## Resultado · 2026-12-29
+
+Sí del dueño, textual: «Sí, generalo». Una generación por pieza, 4 créditos. Referencia subida: recorte de la captura, `e344787b-80fc-4cc1-95af-abce04cb20e7`.
+
+| Pieza | Identificador | Lectura del Creador |
+|---|---|---|
+| Cuerpo entero, 9:16 2K | `d61d5f16-f892-4d8a-8483-a1c930a851d3` | Cumple cara, pañoleta, camisa, camiseta, bermuda, chancla con piedras y puño. **Reparo:** el encuadre cortó la pierna derecha bajo la rodilla, así que el pie descalzo no se ve; el izquierdo sí, con su chancla |
+| Avatar, 1:1 2K | `016d6511-f4c7-484b-8d0a-1a90544eb10f` | Cumple: probado dentro de un círculo y a 96 px, se leen la cara morada, la pañoleta y la chancla. Reparos menores: las piedras salieron amarilla, roja, blanca, azul, morada y verde (sin anaranjada); el puño izquierdo no aparece aparte porque la mano sostiene la chancla |
+
+La chancla de la mano salió como sandalia de una tira ancha, igual que en la captura.
+
 ## Estado
 
-DEFINIDO, cotizado en 4 créditos. Sin generar: espera el sí del dueño al costo y a subir el recorte de la captura.
+GENERADO, pendiente del visto del dueño. Todavía no está en el elenco.

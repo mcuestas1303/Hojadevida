@@ -622,3 +622,9 @@ Full-body cinematic costume photograph for a high-budget science fiction film. T
 ```
 
 Control antes de mostrar: dos capas legibles, sin placas con forma de músculo, sin brillo plástico, bota separada pero del mismo lenguaje, cara y complexión, tono de manos medido.
+
+**Resultado de la prueba v8 del traje técnico (2026-12-29)** · dueño: «producí a M con el nuevo traje» · `1ab94784-ca1c-4343-b8cb-44baa1a94066` · 9:16 2K · 2 créditos (saldo calculado 590,68, contando los 4 de John Elastic)
+
+- Cumple: se leen las dos capas (tejido de punto acanalado debajo, piezas moldeadas mate y pintadas encima, con el tejido a la vista entre ellas); sin brillo plástico; cuello armado; botas aparte del mismo lenguaje con suela; cara, corte y complexión; sin cierre, luces ni logos. Manos: verde/rojo 0,691 contra 0,7225 de la cara; igualadas en edición a 0,721.
+- Reparo: las piezas del torso volvieron a salir con forma de pectorales y de abdominales en seis, aunque el prompt lo negaba. El traje de la película también va por segmentos, pero no copia músculos.
+- Veredicto del Creador: es la más cercana al nivel pedido y la primera que parece vestuario construido. Queda a juicio del dueño si las piezas del abdomen se aceptan. La versión sigue EN REVISIÓN hasta su visto.

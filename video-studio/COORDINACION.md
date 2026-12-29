@@ -3488,3 +3488,6 @@ El dueño vio el v7e y respondió: «No me gusta lo vas a tener que trabajar con
 
 - **2026-12-29 · Creador de personajes · «M» traje técnico, material investigado:** a pedido del dueño se buscó cómo está hecho el traje de la película de referencia: dos capas (tejido de punto impreso debajo, piezas de espuma de látex moldeadas y pintadas encima) y botas aparte con suela propia. Nueva definición v8 escrita, sin generar (2 créditos, espera su sí). Detalle y fuente en `creador-personajes/afinado/marvin-figura.md`.
 - **2026-12-29 · Creador de personajes · John Elastic:** personaje nuevo del dueño, para un avatar. Bitácora abierta en `creador-personajes/afinado/john-elastic.md`; estado PEDIDO, sin generar: falta saber de quién es la cara y qué se conserva del aspecto.
+
+- **2026-12-29 · Creador de personajes · John Elastic generado:** cuerpo entero `d61d5f16-f892-4d8a-8483-a1c930a851d3` y avatar `016d6511-f4c7-484b-8d0a-1a90544eb10f` (4 créditos, con el sí del dueño). Pendiente de su visto; no está en el elenco. Bitácora: `creador-personajes/afinado/john-elastic.md`.
+- **2026-12-29 · Creador de personajes · «M» traje técnico, prueba v8 (dos capas):** `1ab94784-ca1c-4343-b8cb-44baa1a94066`, 2 créditos. La más cercana hasta ahora; reparo en las piezas del abdomen. **Sigue EN REVISIÓN, no usar** hasta el visto del dueño.
