@@ -3491,3 +3491,5 @@ El dueño vio el v7e y respondió: «No me gusta lo vas a tener que trabajar con
 
 - **2026-12-29 · Creador de personajes · John Elastic generado:** cuerpo entero `d61d5f16-f892-4d8a-8483-a1c930a851d3` y avatar `016d6511-f4c7-484b-8d0a-1a90544eb10f` (4 créditos, con el sí del dueño). Pendiente de su visto; no está en el elenco. Bitácora: `creador-personajes/afinado/john-elastic.md`.
 - **2026-12-29 · Creador de personajes · «M» traje técnico, prueba v8 (dos capas):** `1ab94784-ca1c-4343-b8cb-44baa1a94066`, 2 créditos. La más cercana hasta ahora; reparo en las piezas del abdomen. **Sigue EN REVISIÓN, no usar** hasta el visto del dueño.
+
+- **2026-12-29 · Creador de personajes · John Elastic, hojas detenidas:** la base sobre fondo gris fue bloqueada dos veces por el filtro del generador (créditos devueltos, gasto 0). No se reintenta sin el dueño. **Aviso para todos: el saldo real de la cuenta es 75,18 créditos** (leído hoy), no los ~590 que el Creador venía calculando.

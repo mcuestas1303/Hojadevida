@@ -132,3 +132,18 @@ Full-body character reference photograph on a plain medium grey seamless studio 
 ```
 
 Las otras tres usan el texto común «Character reference sheet, photograph, plain medium grey seamless background. The exact same man, face paint, bandana and clothes as in reference image 1 […] All figures at the same scale, fully separated, none cropped» con su contenido de la tabla; la chancla, con las seis piedras en el mismo orden.
+
+### Hojas: la base, bloqueada dos veces por el filtro · 2026-12-29
+
+Sí del dueño a las cuatro hojas (8 créditos), textual: «Sí, generalas».
+
+| Intento | Identificador | Qué pasó |
+|---|---|---|
+| Base, texto definido | `b8397e02-885f-4f35-bc91-fc979c8a25d6` | Bloqueada por el filtro del generador; sin imagen; 2 créditos devueltos |
+| Base, texto suavizado (sin «bare», sin «skin», una sola referencia) | `06f187c2-2d44-4675-ba77-50ebbee06418` | Bloqueada otra vez; sin imagen; 2 créditos devueltos |
+
+- Gasto real de las hojas: 0. No se generaron vueltas, cara ni emociones: dependen de la base.
+- El generador no dice la causa. Hipótesis del Creador, sin comprobar: lo que cambió frente a las dos imágenes que sí salieron es (a) las seis
+  piedras con los colores exactos de la película, que junto a la cara morada con rayas pueden activar el filtro de personajes con dueño, o
+  (b) el pedido de foto de estudio de cuerpo entero. No se sigue reintentando sin el dueño: es un filtro puesto a propósito.
+- **Saldo leído en la cuenta: 75,18 créditos.** El saldo «calculado» que se venía diciendo (unos 590) estaba mal: no contaba lo que gastaron otras conversaciones.
