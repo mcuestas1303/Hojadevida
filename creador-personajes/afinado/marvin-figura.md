@@ -628,3 +628,27 @@ Control antes de mostrar: dos capas legibles, sin placas con forma de músculo, 
 - Cumple: se leen las dos capas (tejido de punto acanalado debajo, piezas moldeadas mate y pintadas encima, con el tejido a la vista entre ellas); sin brillo plástico; cuello armado; botas aparte del mismo lenguaje con suela; cara, corte y complexión; sin cierre, luces ni logos. Manos: verde/rojo 0,691 contra 0,7225 de la cara; igualadas en edición a 0,721.
 - Reparo: las piezas del torso volvieron a salir con forma de pectorales y de abdominales en seis, aunque el prompt lo negaba. El traje de la película también va por segmentos, pero no copia músculos.
 - Veredicto del Creador: es la más cercana al nivel pedido y la primera que parece vestuario construido. Queda a juicio del dueño si las piezas del abdomen se aceptan. La versión sigue EN REVISIÓN hasta su visto.
+
+### Referencia del dueño para el traje · 2026-12-29 (sin generar)
+
+Dueño, con un fotograma de la película: «Aquí está la referencia del traje que quiero» y «Replicalo». El fotograma no va al repositorio ni se sube al generador: es una imagen de la película, con un actor real.
+
+Lo que se ve en la referencia y que la v8 no tiene:
+
+| En la referencia | En la v8 |
+|---|---|
+| Toda la superficie lleva relieve fino y denso: filas de celdas ovaladas, puntos y cordones; no hay ninguna zona lisa | Placas grandes y lisas |
+| Las zonas se separan por cambio de dibujo y por cordones finos, no por placas | Placas separadas con forma de pectorales y abdominales |
+| Bandas acanaladas que corren a lo largo de brazos y piernas | Solo el tejido de abajo es acanalado |
+| Color grafito casi negro, mate, con brillo apenas en las crestas | Gris azulado |
+| Ceñido y delgado, como una segunda piel con relieve | Con volumen de armadura |
+
+**Qué se hace con el «replicalo»:** se replica el lenguaje del material (relieve fino en todo, dibujo denso, cordones, grafito mate), que es lo que lo hace verse caro. No se copia el dibujo exacto del traje de la película ni se usa el fotograma como referencia: es un diseño con dueño, el canal busca monetizar y el generador ya bloqueó a «J» por acercarse a esa misma franquicia de riesgo. El color fijo de la versión pasa de gris azulado a grafito, por la referencia del dueño.
+
+### v9 · relieve fino en todo, grafito (sin generar; 2 créditos, espera el sí del dueño)
+
+Cuerpo entero sin bandana, 9:16, 2K. Referencias: cara oficial `828e050f-…` y `b98d1447-…` solo para la pose.
+
+```
+Full-body cinematic costume photograph for a high-budget science fiction film. The exact same man as in reference image 1, identical face, same short groomed dark hair, hairline and short dark beard, with his real medium build. From reference image 2 take only his pose, not the suit, not the head and not the body width. He wears a film-grade survival suit that fits like a thin second skin, in matte graphite, almost black, with only a faint sheen on the highest ridges. The entire surface of the suit, without any smooth area anywhere, is covered in dense fine raised relief, like the skin of a reptile or the underside of a mushroom rendered in moulded rubberised fabric: tight rows of small oval cells, fields of tiny raised dots, and thin parallel cords. The zones of the body are told apart only by a change of pattern and by thin raised cord lines, never by plates: rows of oval cells fanning across the chest and shoulders, bands of parallel cords running down the arms and down the legs, tighter small cells on the ribs and waist, a slightly thicker textured collar band. No plates, no armour, no smooth panels, no pectoral or abdominal shapes: one continuous textured skin that follows his real body and wrinkles finely at the elbows, waist and knees. Slim separate boots in the same graphite relief with a thin sculpted sole. Subtle dust and wear in the recesses, like a real costume used on set. No zipper, no lights, no glowing parts, no emblems, no logos, no text, no weapons, no helmet, no backpack, nothing on his head. Standing straight facing the camera, arms relaxed slightly away from the body, empty open hands with five complete fingers each, the skin of the hands and neck exactly the same tone as the face, whole body visible from head to feet with margin. Calm neutral poker face, mouth closed. Cinematic side key light from the left that rakes across the relief and shows every cell and cord, soft fill, faint cool rim light on the right, dark neutral grey background. Looks like a high-resolution photograph of a real person: visible skin pores, individual beard and hair strands.
+```
