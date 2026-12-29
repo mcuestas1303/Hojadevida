@@ -86,3 +86,16 @@ Se llena con sus respuestas, siguiendo `video-studio/plantillas/arranque_de_univ
 | Objetivo comercial, con métrica y plazo | sin dato, lo fija el dueño |
 | Relación con «M» y con los demás personajes | sin dato, lo da el dueño |
 | Lo que nunca cambia y lo que nunca hace | aspecto: el de la definición v1; lo demás, sin dato |
+
+### El concepto, dicho por el dueño (2026-12-29)
+
+Textual: «Si te fijás, la chancla con las 5 piedras es el símil del guante de las 5 piedras del infinito de Avengers; por eso tiene la
+barbilla como Thanos».
+
+- **J es una parodia:** un hombre de barrio disfrazado del villano, con pintura de cara y la chancla en lugar del guante. El chiste es el
+  cruce entre el arma más poderosa de la película y la chancla de la casa.
+- **Qué fija esto del aspecto:** la pintura morada, las rayas del mentón y la chancla con piedras son el concepto, no adornos; no se quitan.
+  Tiene que leerse siempre como **disfraz casero** (pintura con brochazos, chancla de verdad, ropa de calle), nunca como el personaje de la
+  película: eso es lo que lo mantiene parodia.
+- **En los prompts** no van el nombre de la película ni el del villano: se describe lo que se ve.
+- **Por aclarar:** el dueño dice 5 piedras; en la captura y en lo generado se cuentan 6.
