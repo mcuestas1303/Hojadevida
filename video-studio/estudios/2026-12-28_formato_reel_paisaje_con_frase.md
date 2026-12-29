@@ -96,6 +96,11 @@ por Keter, sin objeción; no es un sí textual).
   buscamos otra música sin Content ID?», textual: «Sí, hacelo». El clip ya tiene el sí para bajarse; la pista nueva se
   le presenta antes de bajarla.
 
+- **Pista elegida (Motor, 2026-12-28):** Pixabay 575881, «Motivational Rise Inspiring Push», de alex-morgan, ≈ 69,5 BPM
+  (139,5 en doble; la plantilla está en ≈ 138), la que más crece (de −29,5 a −12,4 dB en 20 s). Sin «Content ID» en
+  su ficha (Producción leyó el HTML entero). Licencia de contenido de Pixabay. Bajarla necesita el sí del dueño en la
+  conversación de Producción. Reserva: Pixabay 645067, «Uplifting», de AtlasAudio.
+
 **Regla de música (desde REEL-PAI-001): «sin Content ID» es filtro al elegir, no un cambio después.** Orden de búsqueda:
 1. Pixabay, solo pistas **sin** la marca «Content ID Registered» en su ficha.
 2. Mixkit (licencia de música de Mixkit, se revisa la ficha de cada pista).
