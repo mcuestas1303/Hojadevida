@@ -75,7 +75,7 @@ abrimos una nueva». La prueba va en Instagram; Facebook no tiene página nombra
 
 | Pieza | Elección del Motor | Por qué |
 |---|---|---|
-| Plantilla | **«No es suerte»**, id 7681836662057405712, 1 clip, 9:16, 16 s | Es la más nueva del top (≈ 335 usos por día con pocos meses de vida: la que más está creciendo ahora) y su tema, el esfuerzo sobre la suerte, le habla al público de una cuenta de trading. Se salta el orden puro del paso 1 por eso; queda como regla: entre las 5 primeras, gana la que mejor calza con el público de la cuenta. |
+| Plantilla | **«No es suerte»**, id 7681836662057405712, 1 clip, 9:16, 16 s | Es la más nueva del top (≈ 335 usos por día con pocos meses de vida: la que más está creciendo ahora). Corrección del 2026-12-28: la cuenta está vacía, sin público de trading, así que ese ya no es motivo. Regla: entre las 5 primeras gana la que más crece; cuando la cuenta tenga público medido, la que mejor calce con él. |
 | Paisaje | Amanecer con un camino o sendero que sube una montaña; luz cálida que entra de a poco. Vertical, ≥ 1080 × 1920, ≥ 16 s, sin gente reconocible ni logos. Búsqueda en Pexels: «sunrise mountain trail vertical», «mountain path sunrise». | El camino que sube dice «se llega paso a paso», no por suerte; el amanecer abre esperanza. |
 | Música | Pixabay, piano o cuerdas inspiradoras, calma que crece; ≈ 16 s útiles; mismo tempo que la pista original de la plantilla (se mide escuchándola en la web de CapCut). Licencia guardada. | La licencia de CapCut no cubre Instagram; el tempo igual evita que el texto quede a destiempo. |
 
@@ -90,12 +90,18 @@ prepara antes de ver ese resultado. Propuesta de Keter, sin el sí del dueño: t
 pistas) armadas y aprobadas en una sentada, con prueba de 14 días.
 
 **Con los carruseles:** con un reel diario no se puede evitar que coincidan con los 2 carruseles por semana. Esos días van
-separados por al menos 6 horas y cada pieza se lee por separado. Con reels diarios la cuenta habla sobre todo de
-reflexión: al leer los carruseles, se compara con su semana anterior a los reels.
+separados por al menos 6 horas y cada pieza se lee por separado. La cuenta empieza vacía (0 publicaciones, 2
+seguidores), así que no hay semana previa para comparar: reels y carruseles se leen cada uno contra su propio
+promedio.
 
 **Medición:** en meca_trading corre el experimento de carruseles del Manager. Los reels se miden aparte (vistas a 7 días
-y alcance a no seguidores, solo de los reels). El público de la cuenta es de trading: un resultado flojo ahí no
-descarta el formato; se vuelve a probar en la cuenta nueva.
+y alcance a no seguidores, solo de los reels). La cuenta está vacía (0 publicaciones, 2 seguidores; cuenta de creador
+desde el 2026-12-28): casi todo lo que se vea vendrá de recomendaciones. Pocas vistas en 14 días no prueban que el
+formato falle; lo que más dice es el alcance a no seguidores y el tiempo de reproducción de cada reel.
+
+**Programar:** el dueño preguntó, textual: «Podrias dejarlos preparados y luego solo los vas subiendo o quedan
+programados». La tanda aprobada se programa (Instagram permite hasta 75 días antes en cuentas profesionales; sin probar
+en esta cuenta). Programa el Manager.
 
 ## Abierto
 
