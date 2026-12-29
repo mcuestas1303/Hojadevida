@@ -21,6 +21,7 @@ emociones, cuando existen), `03 Pruebas descartadas` (no se usa nunca) y `bitaco
 | Personaje | Por qué no | Qué falta |
 |---|---|---|
 | «M» (Marvin como héroe de acción, solo adultos) | diseño sin cerrar | elegir el retrato del look calvo y regenerar el look 2 (ver `creador-personajes/ESTADO.md`) |
+| «J» · John Elastic (parodia de barrio, solo adultos) | aspecto aprobado el 2026-12-29; concepto y voz sin cerrar | cerrar carácter, uso y voz con el dueño (ver `creador-personajes/personajes/j-john-elastic.md`) |
 | Marvin (el creador) | es una persona real; sus fotos no van al repo público | el dueño decide si se carga con referencias guardadas solo en Higgsfield |
 | El científico, el afro verde | en reserva | nombre y aprobación del dueño |
 | Lumi Bravo | sin generar | diseño |

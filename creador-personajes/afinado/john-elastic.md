@@ -181,3 +181,7 @@ Lo que las hojas dejaron fijo y no estaba en la captura:
 - **Pies, regla:** el izquierdo con chancla de dedo, el derecho descalzo; la lámina de espaldas no es referencia de los pies.
 
 Pendiente del visto del dueño sobre las tres hojas. Posturas de acción: sin cotizar hasta que un video las pida.
+
+### Visto del dueño · 2026-12-29
+
+«Sí, aprobadas», sobre vueltas, cara y emociones. Ficha: `creador-personajes/personajes/j-john-elastic.md`. Fila en el registro con el concepto y la voz pendientes.

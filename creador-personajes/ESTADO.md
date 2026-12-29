@@ -116,3 +116,4 @@ Detalle: `afinado/marvin-figura.md`, v4.
 4. Ponerle nombre al científico y al afro verde.
 
 - **«M» · esmoquin (2026-12-22):** aspecto aprobado por el dueño («Sí, aprobado»). Ficha: `personajes/m-esmoquin.md`. Base sin lentes y tres láminas de posturas generadas (8 créditos) y aprobadas por el dueño el 2026-12-23 («Sí, aprobadas»): **versión lista para video**.
+- **«J» · John Elastic (2026-12-29):** personaje nuevo del dueño. Aspecto aprobado: base, vueltas, cara y emociones en fondo gris. Ficha: `personajes/j-john-elastic.md`. Concepto, uso del avatar y voz sin cerrar: todavía no entra en prompts de video.
