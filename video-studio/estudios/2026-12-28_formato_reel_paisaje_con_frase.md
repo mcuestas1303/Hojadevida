@@ -77,7 +77,7 @@ abrimos una nueva». La prueba va en Instagram; Facebook no tiene página nombra
 |---|---|---|
 | Plantilla | **«No es suerte»**, id 7681836662057405712, 1 clip, 9:16, 16 s | Es la más nueva del top (≈ 335 usos por día con pocos meses de vida: la que más está creciendo ahora). Corrección del 2026-12-28: la cuenta está vacía, sin público de trading, así que ese ya no es motivo. Regla: entre las 5 primeras gana la que más crece; cuando la cuenta tenga público medido, la que mejor calce con él. |
 | Paisaje | Amanecer con un camino o sendero que sube una montaña; luz cálida que entra de a poco. Vertical, ≥ 1080 × 1920, ≥ 16 s, sin gente reconocible ni logos. Búsqueda en Pexels: «sunrise mountain trail vertical», «mountain path sunrise». | El camino que sube dice «se llega paso a paso», no por suerte; el amanecer abre esperanza. |
-| Música | Pixabay, piano o cuerdas inspiradoras, calma que crece; ≈ 16 s útiles; mismo tempo que la pista original de la plantilla (se mide escuchándola en la web de CapCut). Licencia guardada. | La licencia de CapCut no cubre Instagram; el tempo igual evita que el texto quede a destiempo. |
+| Música | Sin Content ID (regla de música, abajo); piano o cuerdas inspiradoras, calma que crece; ≈ 16 s útiles; mismo tempo que la pista original de la plantilla (se mide escuchándola en la web de CapCut). Licencia guardada. | La licencia de CapCut no cubre Instagram; el tempo igual evita que el texto quede a destiempo. |
 
 Producción propone 3 clips y 3 pistas con enlace y licencia; el Motor elige uno de cada uno. Bajarlos necesita el
 permiso del dueño en la conversación de Producción. El paso en CapCut lo hace el dueño desde el celular (propuesto
@@ -92,10 +92,16 @@ por Keter, sin objeción; no es un sí textual).
 - **Pista:** Pixabay 613749, «Up From Ash (Inspiring Piano)», de leberch, ≈ 140 BPM (la plantilla está en ≈ 138), la
   que más crece en los primeros 20 s (de −21,7 a −16,9 dB). Licencia de contenido de Pixabay: uso comercial, sin
   atribución.
-- **Riesgo aceptado:** la pista dice «Content ID Registered» (las 9 revisadas también). En Instagram puede salir un aviso
-  de reclamo o silenciarse el audio. Es la prueba: si REEL-PAI-001 recibe un reclamo, las siguientes llevan otra fuente de
-  música. Se guarda el enlace de la pista y su licencia.
-- Bajar los dos archivos necesita el sí del dueño en la conversación de Producción.
+- ~~Pista 613749~~ **descartada por el dueño** (2026-12-28, relayado por Keter): a «¿Descargamos el paisaje de Pexels y
+  buscamos otra música sin Content ID?», textual: «Sí, hacelo». El clip ya tiene el sí para bajarse; la pista nueva se
+  le presenta antes de bajarla.
+
+**Regla de música (desde REEL-PAI-001): «sin Content ID» es filtro al elegir, no un cambio después.** Orden de búsqueda:
+1. Pixabay, solo pistas **sin** la marca «Content ID Registered» en su ficha.
+2. Mixkit (licencia de música de Mixkit, se revisa la ficha de cada pista).
+3. Freesound, solo CC0.
+Además del filtro: tempo cercano al de la plantilla (± 5 BPM o su mitad/doble) y que crezca en los primeros 20 s. Se
+guarda enlace, licencia y la captura de la ficha que muestra que no tiene Content ID.
 
 **Ritmo (dueño, 2026-12-28, relayado por Keter):** a «¿Arrancamos con 2 videos por semana, y solo en Instagram durante
 la prueba?», textual: «diario». Un reel por día en meca_trading. Facebook: no contestado; no se prepara nada para
