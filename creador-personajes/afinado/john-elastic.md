@@ -72,3 +72,17 @@ La chancla de la mano salió como sandalia de una tira ancha, igual que en la ca
 ## Estado
 
 GENERADO, pendiente del visto del dueño. Todavía no está en el elenco.
+
+## Conceptualización · abierta el 2026-12-29
+
+Dueño, textual: «Vamos a conceptualizar a J; así me voy a referir a él acá». **«J» = John Elastic** en esta conversación.
+
+Se llena con sus respuestas, siguiendo `video-studio/plantillas/arranque_de_universo.md`; lo que no diga queda «sin dato», no se supone.
+
+| Punto | Estado |
+|---|---|
+| Quién es J: carácter, humor, cómo habla | sin dato, lo da el dueño |
+| Para qué es el avatar: cuenta, plataforma, qué hace ahí | sin dato, lo da el dueño |
+| Objetivo comercial, con métrica y plazo | sin dato, lo fija el dueño |
+| Relación con «M» y con los demás personajes | sin dato, lo da el dueño |
+| Lo que nunca cambia y lo que nunca hace | aspecto: el de la definición v1; lo demás, sin dato |
