@@ -68,6 +68,25 @@ Top del 2026-12-28 (por usos por día): «Te fe, no prisa» (576), «Tú solo so
 
 Costo: **0 créditos** (no hay generación con IA).
 
+## Primera pieza: REEL-PAI-001 (prueba en meca_trading)
+
+Dueño, relayado por Keter, textual: «Las que ya tengo» y «me gustaria probemos el modelo en la de meca_trading y luego
+abrimos una nueva». La prueba va en Instagram; Facebook no tiene página nombrada (sin confirmar).
+
+| Pieza | Elección del Motor | Por qué |
+|---|---|---|
+| Plantilla | **«No es suerte»**, id 7681836662057405712, 1 clip, 9:16, 16 s | Es la más nueva del top (≈ 335 usos por día con pocos meses de vida: la que más está creciendo ahora) y su tema, el esfuerzo sobre la suerte, le habla al público de una cuenta de trading. Se salta el orden puro del paso 1 por eso; queda como regla: entre las 5 primeras, gana la que mejor calza con el público de la cuenta. |
+| Paisaje | Amanecer con un camino o sendero que sube una montaña; luz cálida que entra de a poco. Vertical, ≥ 1080 × 1920, ≥ 16 s, sin gente reconocible ni logos. Búsqueda en Pexels: «sunrise mountain trail vertical», «mountain path sunrise». | El camino que sube dice «se llega paso a paso», no por suerte; el amanecer abre esperanza. |
+| Música | Pixabay, piano o cuerdas inspiradoras, calma que crece; ≈ 16 s útiles; mismo tempo que la pista original de la plantilla (se mide escuchándola en la web de CapCut). Licencia guardada. | La licencia de CapCut no cubre Instagram; el tempo igual evita que el texto quede a destiempo. |
+
+Producción propone 3 clips y 3 pistas con enlace y licencia; el Motor elige uno de cada uno. Bajarlos necesita el
+permiso del dueño en la conversación de Producción. El paso en CapCut lo hace el dueño desde el celular (propuesto
+por Keter, sin objeción; no es un sí textual).
+
+**Medición:** en meca_trading corre el experimento de carruseles del Manager. Los reels se miden aparte (vistas a 7 días
+y alcance a no seguidores, solo de los reels). El público de la cuenta es de trading: un resultado flojo ahí no
+descarta el formato; se vuelve a probar en la cuenta nueva.
+
 ## Abierto
 
 - **Redes: Instagram y Facebook** (dueño, 2026-12-28, relayado por Keter, textual: «En instagran y facebook»).
