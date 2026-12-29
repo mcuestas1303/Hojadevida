@@ -147,3 +147,17 @@ Sí del dueño a las cuatro hojas (8 créditos), textual: «Sí, generalas».
   piedras con los colores exactos de la película, que junto a la cara morada con rayas pueden activar el filtro de personajes con dueño, o
   (b) el pedido de foto de estudio de cuerpo entero. No se sigue reintentando sin el dueño: es un filtro puesto a propósito.
 - **Saldo leído en la cuenta: 75,18 créditos.** El saldo «calculado» que se venía diciendo (unos 590) estaba mal: no contaba lo que gastaron otras conversaciones.
+
+### Base en fondo gris, prueba sin fijar colores · 2026-12-29
+
+Dueño: «Sí, probala». `71c09610-81c7-49f7-8266-99bf0737ac63` · 9:16 2K · 2 créditos (saldo leído antes: 75,18; queda 73,18).
+
+- **Salió.** Mismo pedido de foto de estudio en gris, pero «seis piedras de colores» sin decir cuáles. Con eso la hipótesis (a) queda
+  respaldada por una prueba: lo que activa el filtro es fijar los colores exactos de la película, no el fondo ni el cuerpo entero.
+- Cumple: fondo gris liso, cuerpo entero sin cortes, los dos pies a la vista (uno con chancla, el otro descalzo), cara morada con rayas,
+  pañoleta, camisa a cuadros, camiseta amarilla, bermuda, manos y pies completos.
+- Reparos: (1) las piedras son amarilla, roja, azul, morada y verde en fila, más una blanca debajo: seis, pero sin anaranjada y no en una
+  sola fila; (2) la chancla de la mano es de tira ancha y la del pie es de dedo: no son par; (3) sostiene la chancla con la mano
+  izquierda, no con la derecha como en la captura.
+- Los colores exactos de la película no se fuerzan en edición: es lo que el filtro del generador bloquea.
+- Pendiente del visto del dueño. Vueltas, cara y emociones (6 créditos, ya autorizados) esperan ese visto, porque la base será la referencia fija.

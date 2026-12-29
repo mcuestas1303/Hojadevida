@@ -3493,3 +3493,5 @@ El dueño vio el v7e y respondió: «No me gusta lo vas a tener que trabajar con
 - **2026-12-29 · Creador de personajes · «M» traje técnico, prueba v8 (dos capas):** `1ab94784-ca1c-4343-b8cb-44baa1a94066`, 2 créditos. La más cercana hasta ahora; reparo en las piezas del abdomen. **Sigue EN REVISIÓN, no usar** hasta el visto del dueño.
 
 - **2026-12-29 · Creador de personajes · John Elastic, hojas detenidas:** la base sobre fondo gris fue bloqueada dos veces por el filtro del generador (créditos devueltos, gasto 0). No se reintenta sin el dueño. **Aviso para todos: el saldo real de la cuenta es 75,18 créditos** (leído hoy), no los ~590 que el Creador venía calculando.
+
+- **2026-12-29 · Creador de personajes · John Elastic, base en fondo gris:** `71c09610-81c7-49f7-8266-99bf0737ac63` (2 créditos; saldo 73,18). Salió al no fijar los colores exactos de las piedras. Pendiente del visto del dueño; las otras tres hojas esperan ese visto.
