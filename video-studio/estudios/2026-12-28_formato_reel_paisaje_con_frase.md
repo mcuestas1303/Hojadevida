@@ -32,7 +32,7 @@ mismas que ofrece TikTok). Detalle del top 10, con sus ids: nodo del Cerebro
 2. Filtro: pide **1 clip**, **9:16**, texto en español, y de preferencia marcada «uso comercial».
 3. Orden: **usos por día de vida**, no usos totales (una plantilla vieja siempre gana en totales).
    Desde la segunda semana: usos de esta semana menos los de la anterior (la tendencia real).
-4. Se descarta la que ya se usó en las últimas 4 piezas de la cuenta, para no repetir.
+4. Se descarta la que ya se usó en las últimas 7 piezas de la cuenta (una semana con ritmo diario), para no repetir.
 5. Se toma la primera que pase el filtro. La lista queda anotada con fecha, usos y id.
 
 Top del 2026-12-28 (por usos por día): «Te fe, no prisa» (576), «Tú solo sonríe» (400), «Dios concede» (369).
@@ -82,6 +82,16 @@ abrimos una nueva». La prueba va en Instagram; Facebook no tiene página nombra
 Producción propone 3 clips y 3 pistas con enlace y licencia; el Motor elige uno de cada uno. Bajarlos necesita el
 permiso del dueño en la conversación de Producción. El paso en CapCut lo hace el dueño desde el celular (propuesto
 por Keter, sin objeción; no es un sí textual).
+
+**Ritmo (dueño, 2026-12-28, relayado por Keter):** a «¿Arrancamos con 2 videos por semana, y solo en Instagram durante
+la prueba?», textual: «diario». Un reel por día en meca_trading. Facebook: no contestado; no se prepara nada para
+Facebook. REEL-PAI-001 va primero y solo: mide cuánto tarda el armado y si la plantilla sirve. El resto de la semana no se
+prepara antes de ver ese resultado. Propuesta de Keter, sin el sí del dueño: tandas de 7 (7 plantillas, 7 paisajes y 7
+pistas) armadas y aprobadas en una sentada, con prueba de 14 días.
+
+**Con los carruseles:** con un reel diario no se puede evitar que coincidan con los 2 carruseles por semana. Esos días van
+separados por al menos 6 horas y cada pieza se lee por separado. Con reels diarios la cuenta habla sobre todo de
+reflexión: al leer los carruseles, se compara con su semana anterior a los reels.
 
 **Medición:** en meca_trading corre el experimento de carruseles del Manager. Los reels se miden aparte (vistas a 7 días
 y alcance a no seguidores, solo de los reels). El público de la cuenta es de trading: un resultado flojo ahí no
