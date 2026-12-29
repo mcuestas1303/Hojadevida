@@ -3482,3 +3482,4 @@ El dueño vio el v7e y respondió: «No me gusta lo vas a tener que trabajar con
   - Producción arma con `herramientas/reel_frases.py` en ≈ 10 min, por 0 créditos.
   - El Manager publica con el sí del dueño.
   REEL-PAI-001 está terminado: puerta PASA, commit 4b52022.
+- 2026-12-29 · Producción · REEL-PAI-001 rehecho igual a la plantilla (dueño: «necesito que sea igual a la plantilla»): 15,2 s, texto fijo de punta a punta, posiciones y puntos medidos en la vista previa. Control nuevo bloqueante `herramientas/comparar_con_plantilla.py`. v7 6563d74bf3dd: cinco oficios APROBADO, puerta PASA. Falta que el dueño confirme la firma «@meca_trading».
