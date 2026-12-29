@@ -59,16 +59,20 @@ Top del 2026-12-28 (por usos por día): «Te fe, no prisa» (576), «Tú solo so
    Quién lo hace: pendiente del dueño.
 2. Antes de exportar se borra el tramo final con el logo, como indica la ayuda de CapCut. Nada de borradores de marca
    externos.
-3. **Música:** en TikTok queda la de la plantilla; **para Facebook se cambia** por una libre (la de CapCut no vale fuera
-   de CapCut y TikTok).
-4. **Publica el Manager de redes**, con el sí del dueño a cada pieza, en la cuenta que el dueño decida.
+3. **Música:** se cambia **siempre**, porque se publica en Instagram y Facebook y la licencia de CapCut solo cubre sus
+   sonidos comerciales en CapCut y TikTok. La pista libre (Pixabay, con licencia guardada) se elige **antes de armar**:
+   el texto de la plantilla puede ir a ritmo con la música original, así que se busca una del mismo tempo (sin probar).
+4. **Publica el Manager de redes**, con el sí del dueño a cada pieza, en **Instagram y Facebook**: el mismo video
+   vertical sirve para las dos redes.
 5. Medida: vistas a 7 días por plantilla y por tema. Con 5 piezas se revisa qué tema rinde.
 
 Costo: **0 créditos** (no hay generación con IA).
 
 ## Abierto
 
-- **En qué cuenta va** y **quién aplica la plantilla en CapCut:** los decide el dueño (Keter se lo pregunta). Sin eso no se arma nada.
+- **Redes: Instagram y Facebook** (dueño, 2026-12-28, relayado por Keter, textual: «En instagran y facebook»).
+- **Qué cuentas exactamente** (nuevas o las que ya tiene) y **quién aplica la plantilla en CapCut:** sin respuesta del
+  dueño (Keter se lo pregunta). Sin eso no se arma nada.
 - Sin probar: ninguna plantilla se usó todavía; no se sabe si dejan cambiar la frase ni si las del top traen la marca de uso comercial.
 - Medida: con las primeras piezas se compara vistas a 7 días por tema de frase (esperanza,
   bendición, dominio propio). Sin medida, no se decide cuál rinde.
