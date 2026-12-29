@@ -83,6 +83,20 @@ Producción propone 3 clips y 3 pistas con enlace y licencia; el Motor elige uno
 permiso del dueño en la conversación de Producción. El paso en CapCut lo hace el dueño desde el celular (propuesto
 por Keter, sin objeción; no es un sí textual).
 
+**Elección del Motor (2026-12-28), sobre la propuesta de Producción:**
+
+- **Clip:** Pexels 31405817, «breathtaking mountain sunrise over rocky peaks», 1080 × 1920, 17 s, amanecer dorado sobre
+  picos de roca. Es el único que Producción revisó a ojo sin gente y cubre los 15,2 s de la plantilla sin estirarlo. No
+  tiene sendero: la idea pasa de «se sube paso a paso» a «la luz llega a la cima». Sirve igual para «No es suerte».
+  Licencia de Pexels: uso comercial, sin atribución.
+- **Pista:** Pixabay 613749, «Up From Ash (Inspiring Piano)», de leberch, ≈ 140 BPM (la plantilla está en ≈ 138), la
+  que más crece en los primeros 20 s (de −21,7 a −16,9 dB). Licencia de contenido de Pixabay: uso comercial, sin
+  atribución.
+- **Riesgo aceptado:** la pista dice «Content ID Registered» (las 9 revisadas también). En Instagram puede salir un aviso
+  de reclamo o silenciarse el audio. Es la prueba: si REEL-PAI-001 recibe un reclamo, las siguientes llevan otra fuente de
+  música. Se guarda el enlace de la pista y su licencia.
+- Bajar los dos archivos necesita el sí del dueño en la conversación de Producción.
+
 **Ritmo (dueño, 2026-12-28, relayado por Keter):** a «¿Arrancamos con 2 videos por semana, y solo en Instagram durante
 la prueba?», textual: «diario». Un reel por día en meca_trading. Facebook: no contestado; no se prepara nada para
 Facebook. REEL-PAI-001 va primero y solo: mide cuánto tarda el armado y si la plantilla sirve. El resto de la semana no se
