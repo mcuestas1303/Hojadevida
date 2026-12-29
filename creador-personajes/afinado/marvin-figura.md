@@ -658,3 +658,12 @@ Full-body cinematic costume photograph for a high-budget science fiction film. T
 - Cumple: toda la superficie con relieve fino y denso (celdas ovaladas en pecho y hombros, celdas chicas en el torso, puntos en muslos, cordones en costados, brazos y rodillas), sin placas ni zonas lisas, grafito mate, ceñido como segunda piel, arrugas reales en los codos; cara, corte y complexión del dueño; sin cierre, luces ni logos. Manos: verde/rojo 0,682 contra 0,719 de la cara; igualadas en edición a 0,717.
 - Reparos: (1) el pecho se divide en dos campos que recuerdan pectorales, aunque son dibujo y no placa; (2) el relieve del torso es una cuadrícula muy pareja, menos orgánica que la referencia; (3) las botas se leen como zapato de goma liso, sin el relieve del traje.
 - Veredicto del Creador: la mejor de las cuatro y la primera que se parece a la referencia del dueño en material y lectura. Pendiente de su visto; la versión sigue EN REVISIÓN hasta entonces. Si se aprueba, el color fijo de la versión cambia a grafito y hay que rehacer la ficha y las posturas (las anteriores son del traje viejo).
+
+### Reclamo del dueño · 2026-12-29
+
+Textual, al ver la v9: «Me estás gastando créditos y aun dándote referencia no me estás trabajando una réplica».
+
+- Tiene razón en lo que pidió: dijo «replicalo» y el Creador decidió por su cuenta hacer un traje «de la misma familia», descrito solo con texto. La decisión de copiar o no es del dueño; al Creador le tocaba decir el riesgo y cumplir.
+- Gasto en pruebas del traje desde que quedó en revisión: v6, v7, v8 y v9, 2 créditos cada una, **8 créditos**.
+- Cambio de método: la réplica se hace con la imagen de referencia puesta en el generador (recortada al traje, sin la cara del actor), no con texto. Riesgo dicho una vez: es el vestuario de una película; el generador puede bloquearlo (devuelve el crédito) y en un canal monetizado puede traer reclamos.
+- Límite técnico: el fotograma mide 622 × 466 y muestra solo el torso de frente y de lado; piernas, botas y espalda no se ven. Con fotogramas más grandes y de cuerpo entero la réplica es más fiel. No se genera hasta su sí.
