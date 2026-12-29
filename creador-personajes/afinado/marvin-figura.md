@@ -692,3 +692,14 @@ Comparado zona por zona con la foto de frente, puestas lado a lado:
 - Cara, corte y complexión del dueño; poker face. Manos: verde/rojo 0,703 contra 0,731 de la cara; igualadas en edición a 0,728.
 - Aprendizaje, confirmado: con la foto del vestuario como referencia sale a la primera lo que cuatro pruebas por texto no lograron.
 - Pendiente del visto del dueño. La espalda todavía no está generada: la foto de espaldas queda lista para la hoja de vueltas.
+
+### Réplica, corrección de color y botas · 2026-12-29
+
+Dueño, sobre la réplica y señalando la prueba v9 como muestra de color: «No dejes la bota izquierda abierta y hacela negra; hacé que el color se vea más como esta imagen y las botas hacelas también del mismo color».
+
+**Resultado** · `b6efc89e-1b83-412f-9c58-7a80b1845c31` · 9:16 2K · 2 créditos (saldo 61,18). Edición sobre la réplica `10b194c4-…`, con la v9 `9cdaad52-…` solo como muestra de color.
+
+- Cumple: el diseño del traje no cambió (mismo relieve, piezas, correas, acanalado y ojal del pulgar); las dos botas cerradas hasta arriba, iguales entre sí y del mismo gris que el traje, sin café.
+- El generador aclaró de más: el pecho salió en 109 de 255 (mediana) contra 66 de la muestra. Corregido gratis en edición, solo sobre el traje y las botas, sin tocar cara, manos ni fondo: queda en 68, con brillos en 106 (muestra: 66 y 94). Manos igualadas a la cara (0,716 contra 0,718).
+- **La imagen válida es la corregida en edición**, no la generación tal cual: cuando se apruebe hay que subirla al generador para que sea la referencia de cuerpo, como se hizo con el esmoquin.
+- Pendiente del visto del dueño.

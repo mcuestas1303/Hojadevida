@@ -3506,3 +3506,5 @@ El dueño vio el v7e y respondió: «No me gusta lo vas a tener que trabajar con
 - **2026-12-29 · Creador de personajes · «M» traje técnico, prueba v9 (relieve fino, grafito):** `9cdaad52-f61b-46a5-8b47-322b0b1abb16`, 2 créditos (saldo 65,18). La más cercana a la referencia del dueño. Pendiente de su visto; sigue EN REVISIÓN, no usar.
 
 - **2026-12-29 · Creador de personajes · «M» traje técnico, réplica:** con las fotos del traje que mandó el dueño como referencia, `10b194c4-7ccf-4741-9947-724b542663b4` (2 créditos; saldo 63,18). Coincide con la referencia zona por zona. Pendiente de su visto; sigue EN REVISIÓN hasta entonces.
+
+- **2026-12-29 · Creador de personajes · «M» traje técnico, réplica corregida:** color grafito como la muestra que señaló el dueño y botas cerradas del mismo color; `b6efc89e-1b83-412f-9c58-7a80b1845c31` (2 créditos; saldo 61,18), con el tono final ajustado en edición. Pendiente de su visto; sigue EN REVISIÓN.
