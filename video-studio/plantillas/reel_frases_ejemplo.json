@@ -1,0 +1,11 @@
+{
+  "clip": "ruta/al/clip_vertical.mp4",
+  "musica": "ruta/a/la/pista.mp3",
+  "salida": "reel.mp4",
+  "titulo": "No es suerte",
+  "frases": ["Son tus decisiones", "Tus hábitos", "Tu disciplina", "Tus ganas de mejorar", "Tu capacidad de levantarte", "Tu determinación de seguir"],
+  "bpm": 139.5,
+  "duracion": 16,
+  "tramo": [0, 11.0],
+  "acento": "#F2A541"
+}
