@@ -161,3 +161,23 @@ Dueño: «Sí, probala». `71c09610-81c7-49f7-8266-99bf0737ac63` · 9:16 2K · 2
   izquierda, no con la derecha como en la captura.
 - Los colores exactos de la película no se fuerzan en edición: es lo que el filtro del generador bloquea.
 - Pendiente del visto del dueño. Vueltas, cara y emociones (6 créditos, ya autorizados) esperan ese visto, porque la base será la referencia fija.
+
+### Base aprobada y tres hojas generadas · 2026-12-29
+
+Dueño, sobre la base `71c09610-…`: «Sí, seguí». **Es la referencia fija de «J».** Las tres hojas se hicieron con ella sola de referencia,
+una generación cada una, 6 créditos (saldo 67,18, contado desde la lectura de 75,18).
+
+| Hoja | Identificador | Lectura del Creador |
+|---|---|---|
+| Vueltas | `087af1e9-5346-4de2-b81d-4488e48bc8d6` | Sirve: tres cuartos, perfil y espalda, mismo cuerpo y ropa. Reparos: de espaldas lleva chancla en los dos pies (en la base el derecho va descalzo) y no tiene la chancla en la mano |
+| Cara | `524e514a-ea7e-409e-a66e-04de8faa97ce` | Cumple: frente, tres cuartos y perfil; misma pintura, rayas, labios y pañoleta. Reparo menor: el cuello de la camisa salió abotonado |
+| Emociones | `ba9ccb9d-b202-41dd-a11d-7d11d37cac11` | Cumple: serio amenazante, enojado gritando, risa burlona, sorpresa; la pintura y la pañoleta no cambian |
+
+Lo que las hojas dejaron fijo y no estaba en la captura:
+
+- **Pelo:** negro, largo, recogido en un moño bajo detrás; la pañoleta va como banda ancha sobre la frente, anudada atrás con dos puntas.
+- **Espalda:** camisa a cuadros lisa, sin dibujo.
+- **Pintura:** llega hasta delante de la oreja; orejas y cuello sin pintar. Una marca clara pequeña en el pómulo derecho de él, que se repite en las hojas.
+- **Pies, regla:** el izquierdo con chancla de dedo, el derecho descalzo; la lámina de espaldas no es referencia de los pies.
+
+Pendiente del visto del dueño sobre las tres hojas. Posturas de acción: sin cotizar hasta que un video las pida.

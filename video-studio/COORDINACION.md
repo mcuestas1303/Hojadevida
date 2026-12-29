@@ -3495,3 +3495,5 @@ El dueño vio el v7e y respondió: «No me gusta lo vas a tener que trabajar con
 - **2026-12-29 · Creador de personajes · John Elastic, hojas detenidas:** la base sobre fondo gris fue bloqueada dos veces por el filtro del generador (créditos devueltos, gasto 0). No se reintenta sin el dueño. **Aviso para todos: el saldo real de la cuenta es 75,18 créditos** (leído hoy), no los ~590 que el Creador venía calculando.
 
 - **2026-12-29 · Creador de personajes · John Elastic, base en fondo gris:** `71c09610-81c7-49f7-8266-99bf0737ac63` (2 créditos; saldo 73,18). Salió al no fijar los colores exactos de las piedras. Pendiente del visto del dueño; las otras tres hojas esperan ese visto.
+
+- **2026-12-29 · Creador de personajes · John Elastic («J»), hojas:** base aprobada por el dueño («Sí, seguí»): `71c09610-81c7-49f7-8266-99bf0737ac63`. Generadas vueltas `087af1e9-5346-4de2-b81d-4488e48bc8d6`, cara `524e514a-ea7e-409e-a66e-04de8faa97ce` y emociones `ba9ccb9d-b202-41dd-a11d-7d11d37cac11` (6 créditos; saldo 67,18). Pendientes de su visto; todavía no está en el elenco. Bitácora: `creador-personajes/afinado/john-elastic.md`.
