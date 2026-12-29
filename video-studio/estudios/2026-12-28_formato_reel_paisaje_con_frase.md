@@ -122,6 +122,16 @@ No se usa la música de CapCut ni la de TikTok Studio, aunque diga «uso comerci
 TikTok, y el reel va a Instagram. Tampoco los clips de la biblioteca de CapCut, porque su licencia fuera de CapCut no está
 comprobada. Pexels y Pixabay sí sirven en cualquier red.
 
+**Prueba en CapCut web (Producción, 2026-12-28):** la plantilla «No es suerte» no abre en el editor web («Couldn't
+edit this template»): solo funciona en la app del celular. El clip y la pista quedaron bajados con el sí del dueño en
+`Banco de recursos externos/reel_paisaje_pai001/`, con su `licencias.md`; la pista está recortada a 16 s.
+
+**Decisión del Motor:** REEL-PAI-001 lo arma el dueño en el celular con los 5 pasos (camino a). Así se mide cuánto tarda
+el armado a mano, que es el dato que falta para decidir el ritmo diario. No se cambia de plantilla para que abra en la web
+(la regla es elegir por tendencia, no por dónde abre). Manejar CapCut con Claude, desde la web o con scrcpy en el
+teléfono, choca con lo que leyó Keter en su licencia («prohíbe entrar con robots»): lo decide el dueño, y hasta entonces
+Producción no opera CapCut.
+
 **Ritmo (dueño, 2026-12-28, relayado por Keter):** a «¿Arrancamos con 2 videos por semana, y solo en Instagram durante
 la prueba?», textual: «diario». Un reel por día en meca_trading. Facebook: no contestado; no se prepara nada para
 Facebook. REEL-PAI-001 va primero y solo: mide cuánto tarda el armado y si la plantilla sirve. El resto de la semana no se
