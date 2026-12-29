@@ -24,6 +24,27 @@ Esto reemplaza la versión anterior de esta ficha («no se usa plantilla ajena»
 mismas que ofrece TikTok). Detalle del top 10, con sus ids: nodo del Cerebro
 `plantillas-de-capcut-elegir-las-de-tendencia-y-usarlas`.
 
+## Cambio del dueño (2026-12-29): se arma con herramientas propias; TikTok/CapCut solo para consultar
+
+Textual, en la conversación de Producción: «armalo con nuestras herramientas pero usa las mismas frases de las pantillas
+la idea es que usemos lo que esta en apogeo en las plantillas de tik tok es decir tik tok solo te va a servir para
+consultar». Esto reemplaza el paso 3 y los «Sin computadora» y «Decisión del Motor» de abajo: **nadie abre CapCut para
+armar** y el dueño no hace pasos en el celular.
+
+Flujo vigente de cada reel:
+
+1. **Motor:** elige la plantilla en tendencia (paso 1) y anota su título, sus **frases tal cual** (se corrige solo la
+   ortografía) y su tempo.
+2. **Motor:** elige clip de Pexels/Pixabay (paso 2) y pista sin Content ID (regla de música); marca el tramo del clip sin
+   gente.
+3. **Producción:** llena la ficha JSON y arma con `herramientas/reel_frases.py` (guía: `plantillas/reel_frases.md`);
+   tipografía, color y movimiento son del estudio. ≈ 10 min, 0 créditos. Revisión de los cinco oficios y puerta.
+4. **Manager:** publica con el sí del dueño a cada pieza.
+
+REEL-PAI-001 quedó así (Producción, commit 4b52022): frases de «No es suerte» («Tu ganas» corregido a «Tus ganas»), clip
+31405817 tramo 0–11 s (después sale gente) estirado a 16 s, pista 575881 desde su segundo 3,87, −14,2 LUFS, puerta
+PASA. Ya presentado al dueño.
+
 ## El flujo, en tres pasos
 
 ### Paso 1 · Elegir la plantilla (Motor, cada semana)
