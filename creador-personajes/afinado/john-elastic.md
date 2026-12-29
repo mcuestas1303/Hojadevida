@@ -99,3 +99,36 @@ barbilla como Thanos».
   película: eso es lo que lo mantiene parodia.
 - **En los prompts** no van el nombre de la película ni el del villano: se describe lo que se ve.
 - **Por aclarar:** el dueño dice 5 piedras; en la captura y en lo generado se cuentan 6.
+
+### Piedras, fondo y consistencia · 2026-12-29
+
+Dueño, textual: «¿Cuántas son las piedras del infinito? Con base a [eso] dejás la cantidad según la película y luego de eso generás el
+sheet del personaje, siempre en fondo gris, y no quiero que cambie el personaje en videos o fotos».
+
+- **Piedras: seis**, como en las películas, cada una de un color. Orden fijo en la tira de la chancla, de la punta al talón: **azul,
+  amarilla, roja, morada, verde, anaranjada**. Nunca blanca, nunca repetida. (El avatar ya generado trae una blanca en lugar de la
+  anaranjada: no es referencia de la chancla.)
+- **Fondo de las hojas: gris liso**, siempre.
+- **Que no cambie:** las hojas son la única referencia para cualquier video o foto; nunca un fotograma de otro video. Control por toma como en «M».
+
+## Hojas del personaje (definidas, sin generar)
+
+Nano Banana Pro, 2K, 2 créditos cada una, una generación por hoja. Orden: primero la base; se mira, y si cumple es la referencia de las demás.
+
+| Hoja | Contenido | Formato | Créditos |
+|---|---|---|---|
+| Base | Cuerpo entero de frente, los dos pies dentro del cuadro: izquierdo con chancla, derecho descalzo | 9:16 | 2 |
+| Vueltas | Tres cuartos, perfil y espalda, cuerpo entero | 16:9 | 2 |
+| Cara | Frente, tres cuartos y perfil, de hombros arriba | 16:9 | 2 |
+| Emociones | Serio amenazante (base), enojado gritando, risa burlona, sorpresa | 16:9 | 2 |
+| **Total** | | | **8** |
+
+Las posturas de acción (lanzar la chancla, caminar, sentado) se cotizan cuando haya un video que las pida.
+
+Texto de la base (referencias: `d61d5f16-…` y el recorte de la captura `e344787b-…`):
+
+```
+Full-body character reference photograph on a plain medium grey seamless studio background, soft even studio light. The exact same man as in reference image 1: heavy-set adult man with a round face, short black hair showing under a navy blue bandana with light paisley swirls tied over his head like a cap. His whole face is covered in matte lilac-purple face paint from forehead to chin, with dark vertical painted stripes on the chin and black eyeliner, visible brush marks, clearly homemade costume make-up; his neck, arms, hands and legs are his natural light brown skin. Serious frowning expression, mouth pressed down. Short-sleeved blue plaid shirt, open, over a plain yellow T-shirt; worn blue denim knee-length shorts. Standing straight facing the camera, feet apart. His right hand holds up at chest height a golden-brown slide sandal whose wide strap carries exactly six gems in one row, each a different colour, in this order from toe to heel: blue, yellow, red, purple, green, orange. His left arm hangs relaxed with the hand in a loose fist. His left foot wears the matching plain golden-brown slide sandal with no gems; his right foot is bare. The whole body is inside the frame from the top of the bandana to both feet, with clear grey margin above the head, below both feet and at both sides; nothing is cropped. Complete hands with five fingers, complete feet with five toes. No logos, no text, no weapons, no glove, no props other than the sandal. Looks like a real photograph: visible skin texture, real cloth creases.
+```
+
+Las otras tres usan el texto común «Character reference sheet, photograph, plain medium grey seamless background. The exact same man, face paint, bandana and clothes as in reference image 1 […] All figures at the same scale, fully separated, none cropped» con su contenido de la tabla; la chancla, con las seis piedras en el mismo orden.
