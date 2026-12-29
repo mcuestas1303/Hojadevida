@@ -98,8 +98,7 @@ por Keter, sin objeción; no es un sí textual).
 
 - **Pista elegida (Motor, 2026-12-28):** Pixabay 575881, «Motivational Rise Inspiring Push», de alex-morgan, ≈ 69,5 BPM
   (139,5 en doble; la plantilla está en ≈ 138), la que más crece (de −29,5 a −12,4 dB en 20 s). Sin «Content ID» en
-  su ficha (Producción leyó el HTML entero). Licencia de contenido de Pixabay. Bajarla necesita el sí del dueño en la
-  conversación de Producción. Reserva: Pixabay 645067, «Uplifting», de AtlasAudio.
+  su ficha (Producción leyó el HTML entero). Licencia de contenido de Pixabay. Se baja desde el celular del dueño (ver «Sin computadora»). Reserva: Pixabay 645067, «Uplifting», de AtlasAudio.
 
 **Regla de música (desde REEL-PAI-001): «sin Content ID» es filtro al elegir, no un cambio después.** Orden de búsqueda:
 1. Pixabay, solo pistas **sin** la marca «Content ID Registered» en su ficha.
@@ -107,6 +106,21 @@ por Keter, sin objeción; no es un sí textual).
 3. Freesound, solo CC0.
 Además del filtro: tempo cercano al de la plantilla (± 5 BPM o su mitad/doble) y que crezca en los primeros 20 s. Se
 guarda enlace, licencia y la captura de la ficha que muestra que no tiene Content ID.
+
+**Sin computadora (dueño, 2026-12-28, en la conversación de Producción), textual:** «Hay necesidad de descargarlos? la
+idea de tiktok studio era que los pasos sean automaticos y la menor cantidad de pasos si comenzamos a bajar videos a la
+compu lo volvemos menos automatico y necesitariamos mas pasos». Producción no baja nada; todo se hace en el celular del
+dueño. Pasos de cada reel (el Motor le deja preparados los tres enlaces: plantilla, clip y pista):
+
+1. En el celular, abrir el enlace de Pexels del clip y tocar «Descargar».
+2. Abrir el enlace de la pista de Pixabay y tocar «Descargar».
+3. Abrir el enlace de la plantilla en CapCut y cargar el clip.
+4. Cambiar la música por la pista de Pixabay y borrar el tramo final con el logo.
+5. Exportar y pasarle el video al Manager.
+
+No se usa la música de CapCut ni la de TikTok Studio, aunque diga «uso comercial»: su licencia solo vale dentro de CapCut y
+TikTok, y el reel va a Instagram. Tampoco los clips de la biblioteca de CapCut, porque su licencia fuera de CapCut no está
+comprobada. Pexels y Pixabay sí sirven en cualquier red.
 
 **Ritmo (dueño, 2026-12-28, relayado por Keter):** a «¿Arrancamos con 2 videos por semana, y solo en Instagram durante
 la prueba?», textual: «diario». Un reel por día en meca_trading. Facebook: no contestado; no se prepara nada para
