@@ -14,39 +14,62 @@ elimina el nombre del creador y publica».
 - Los tres de más vistas: uno de esperanza («los giros de la vida»), uno de bendición y deseo,
   uno de dominio propio («si no aprendes a calmarte…»).
 
-## Cómo lo hace el estudio (decisión técnica del Motor)
+## Cambio del dueño (2026-12-28): sí lleva plantilla de tendencia
 
-Se replica **el formato**, no el video. Ningún paso borra el nombre de otro creador: no hay nada
-ajeno que borrar.
+Textual, relayado por Keter: «Si quiero q use plantilla de tik tok studio porq quiero q use las plantillas q estén en el
+top 10 trend entonces necesito que co figuramos la selección de una plantilla en el top trend de motivación o reflexión,
+la seleccion de un video del banco de videos y la publicación».
 
-| Pieza | Regla |
+Esto reemplaza la versión anterior de esta ficha («no se usa plantilla ajena»). Las plantillas son de **CapCut** (las
+mismas que ofrece TikTok). Detalle del top 10, con sus ids: nodo del Cerebro
+`plantillas-de-capcut-elegir-las-de-tendencia-y-usarlas`.
+
+## El flujo, en tres pasos
+
+### Paso 1 · Elegir la plantilla (Motor, cada semana)
+
+1. Fuente: las secciones Motivación y Reflexión de la web de plantillas de CapCut.
+2. Filtro: pide **1 clip**, **9:16**, texto en español, y de preferencia marcada «uso comercial».
+3. Orden: **usos por día de vida**, no usos totales (una plantilla vieja siempre gana en totales).
+   Desde la segunda semana: usos de esta semana menos los de la anterior (la tendencia real).
+4. Se descarta la que ya se usó en las últimas 4 piezas de la cuenta, para no repetir.
+5. Se toma la primera que pase el filtro. La lista queda anotada con fecha, usos y id.
+
+Top del 2026-12-28 (por usos por día): «Te fe, no prisa» (576), «Tú solo sonríe» (400), «Dios concede» (369).
+
+### Paso 2 · Elegir el clip del banco (Motor elige, Producción baja)
+
+1. Bancos: Pexels o Pixabay (uso comercial libre, sin crédito), o un clip propio. Nunca un clip bajado de Facebook,
+   TikTok o Instagram.
+2. El clip **hace juego con el tema de la frase** de la plantilla:
+
+| Tema de la plantilla | Paisaje |
 |---|---|
-| Paisaje | Clip propio o de Pexels/Pixabay (uso comercial libre, sin crédito). Se guarda el enlace del clip en la ficha de la pieza. Nada de clips bajados de Facebook, TikTok o Instagram. |
-| Frase | Escrita por el estudio. Puede tomar el **tema** de una frase que rinde, nunca su texto. |
-| Plantilla | El ritmo y la forma de entrar el texto se copian como idea. No se usa una plantilla ajena con su marca o su nombre. |
-| Música | Libre para uso comercial y con licencia guardada; nada de pistas de TikTok fuera de TikTok. |
-| Marca | Sin marca de agua de ninguna app. |
-| Formato de salida | 9:16, 1080 × 1920, 20–30 s (la regla de Short de `formatos.md`). |
-| Armado | Por código (ffmpeg o HyperFrames): **0 créditos**. Lo arma Producción. |
+| Fe, esperanza, «no prisa» | amanecer, luz que entra entre nubes, camino |
+| Sonreír, amor propio | flores, campo con sol, agua clara |
+| Dios, bendición | cielo abierto, montaña, rayos de sol |
+| Vida, tiempo, «una vez se vive» | atardecer, tren o camino largo, olas |
 
-Receta de una pieza (25 s):
+3. Vertical o recortable a 9:16, al menos 1080 × 1920, sin gente reconocible ni logos, igual o más largo que la plantilla.
+4. Se anota el enlace del clip y su licencia en la ficha de la pieza.
 
-1. 0–2 s: paisaje solo, con movimiento lento (la toma del banco o un acercamiento suave).
-2. 2–3 s: entra la primera parte de la frase, la que abre la pregunta (gancho H2).
-3. 3–20 s: la frase sigue entrando por partes, una idea por pantalla, con tiempo de lectura.
-4. 20–25 s: cierre: la frase entera queda quieta; el paisaje sigue.
+### Paso 3 · Aplicar la plantilla y publicar
 
-## Por qué no se borra el nombre y se vuelve a subir
+1. **Aplicar la plantilla en CapCut lo hace una persona** (no hay API oficial y la licencia prohíbe entrar con robots).
+   Quién lo hace: pendiente del dueño.
+2. Antes de exportar se borra el tramo final con el logo, como indica la ayuda de CapCut. Nada de borradores de marca
+   externos.
+3. **Música:** en TikTok queda la de la plantilla; **para Facebook se cambia** por una libre (la de CapCut no vale fuera
+   de CapCut y TikTok).
+4. **Publica el Manager de redes**, con el sí del dueño a cada pieza, en la cuenta que el dueño decida.
+5. Medida: vistas a 7 días por plantilla y por tema. Con 5 piezas se revisa qué tema rinde.
 
-Según lo que buscó Keter (resúmenes de las páginas de Meta), Facebook baja el alcance de toda la
-cuenta y le quita la monetización a quien reutiliza seguido contenido ajeno, y los cambios menores
-no cuentan como aporte. Una cuenta que no puede monetizar no sirve aunque el video tenga vistas.
-Hacerlo con paisaje libre y frase propia cuesta lo mismo (0 créditos) y deja la cuenta limpia.
+Costo: **0 créditos** (no hay generación con IA).
 
 ## Abierto
 
-- **En qué cuenta va:** lo decide el dueño (Keter se lo pregunta). Sin eso no se arma nada.
-- No comprobado: qué piden TikTok Studio o CapCut sobre el crédito de sus plantillas.
+- **En qué cuenta va** y **quién aplica la plantilla en CapCut:** los decide el dueño (Keter se lo pregunta). Sin eso no se arma nada.
+- Sin probar: ninguna plantilla se usó todavía; no se sabe si dejan cambiar la frase ni si las del top traen la marca de uso comercial.
 - Medida: con las primeras piezas se compara vistas a 7 días por tema de frase (esperanza,
   bendición, dominio propio). Sin medida, no se decide cuál rinde.
 - Publica solo el Manager de redes, con el sí del dueño a cada pieza.
