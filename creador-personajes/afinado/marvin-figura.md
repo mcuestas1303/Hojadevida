@@ -705,3 +705,9 @@ Dueño, sobre la réplica y señalando la prueba v9 como muestra de color: «No 
 - Pendiente del visto del dueño.
 
 - **Error de edición, corregido (2026-12-29):** el dueño preguntó por una sombra en el cuello. La puse yo: la máscara con que oscurecí el traje tomó parte de la piel del cuello. Rehecha la edición con una máscara que excluye toda la piel (tonos cálidos) y solo toca traje y botas; cuello revisado en recorte, limpio. Sin costo. Control que queda: después de cualquier ajuste de color por zonas, mirar en recorte los bordes entre piel y traje (cuello y muñecas) antes de mostrar.
+
+### Visto del dueño · 2026-12-29
+
+«Sí, aprobada», sobre la réplica con el color y las botas corregidos y sin la sombra del cuello. Imagen aprobada subida al generador
+como referencia de cuerpo: `46212950-d6d1-41cf-b1c3-ce5ca8e7b18a`. Ficha rehecha en `personajes/m-traje-tecnico.md`. Gasto del traje
+desde el reclamo: 4 créditos (réplica y corrección). Faltan espalda y posturas: 6 créditos, sin generar.
