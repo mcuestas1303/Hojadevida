@@ -703,3 +703,5 @@ Dueño, sobre la réplica y señalando la prueba v9 como muestra de color: «No 
 - El generador aclaró de más: el pecho salió en 109 de 255 (mediana) contra 66 de la muestra. Corregido gratis en edición, solo sobre el traje y las botas, sin tocar cara, manos ni fondo: queda en 68, con brillos en 106 (muestra: 66 y 94). Manos igualadas a la cara (0,716 contra 0,718).
 - **La imagen válida es la corregida en edición**, no la generación tal cual: cuando se apruebe hay que subirla al generador para que sea la referencia de cuerpo, como se hizo con el esmoquin.
 - Pendiente del visto del dueño.
+
+- **Error de edición, corregido (2026-12-29):** el dueño preguntó por una sombra en el cuello. La puse yo: la máscara con que oscurecí el traje tomó parte de la piel del cuello. Rehecha la edición con una máscara que excluye toda la piel (tonos cálidos) y solo toca traje y botas; cuello revisado en recorte, limpio. Sin costo. Control que queda: después de cualquier ajuste de color por zonas, mirar en recorte los bordes entre piel y traje (cuello y muñecas) antes de mostrar.
